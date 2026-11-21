@@ -1,5 +1,8 @@
 <?php
-require __DIR__.'/../config/config.php';
+// Tìm config.php: cùng cấp (cPanel) hoặc lùi 1 cấp (local)
+$__c = file_exists(__DIR__.'/config/config.php') ? __DIR__.'/config/config.php' : dirname(__DIR__).'/config/config.php';
+require $__c;
+
 
 // Đăng xuất
 if (isset($_GET['logout'])) { session_destroy(); header('Location: /admin/'); exit; }

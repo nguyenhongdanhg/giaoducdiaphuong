@@ -1,4 +1,8 @@
-<?php require __DIR__.'/../config/config.php'; ?>
+<?php
+// Tìm config.php: cùng cấp (cPanel) hoặc lùi 1 cấp (local)
+$__c = file_exists(__DIR__.'/config/config.php') ? __DIR__.'/config/config.php' : dirname(__DIR__).'/config/config.php';
+require $__c;
+?>
 <!DOCTYPE html>
 <html lang="vi">
 <head>
