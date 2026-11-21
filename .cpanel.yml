@@ -2,4 +2,9 @@
 deployment:
   tasks:
     - export DEPLOYPATH=/home/capnhi/public_html/
-    - /bin/cp -R /home/capnhi/repositories/giaoducdiaphuong/* $DEPLOYPATH
+    - /bin/cp -R /home/capnhi/repositories/giaoducdiaphuong/public/. $DEPLOYPATH
+    - /bin/cp -R /home/capnhi/repositories/giaoducdiaphuong/admin $DEPLOYPATH
+    - /bin/cp -R /home/capnhi/repositories/giaoducdiaphuong/assets $DEPLOYPATH
+    - /bin/cp -R /home/capnhi/repositories/giaoducdiaphuong/config $DEPLOYPATH
+    - /bin/cp -R /home/capnhi/repositories/giaoducdiaphuong/sql $DEPLOYPATH
+    - /bin/cp /home/capnhi/repositories/giaoducdiaphuong/.htaccess $DEPLOYPATH
