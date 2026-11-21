@@ -65,6 +65,8 @@ body{
 /* ============ BỐ CỤC ============ */
 .wrap{max-width:1120px;margin:0 auto;padding:0 var(--sp-2)}
 section{padding:var(--sp-6) 0}
+section + section{padding-top:calc(var(--sp-6) + 24px)}
+#thong-ke{padding-top:var(--sp-3)}
 h1,h2{font-weight:800;letter-spacing:-.02em;line-height:1.18}
 h1{font-size:clamp(2rem,6vw,3.4rem)}
 h2{font-size:clamp(1.4rem,4.5vw,2.1rem);margin-bottom:var(--sp-3)}
@@ -113,12 +115,24 @@ header{position:sticky;top:12px;z-index:50;padding:0 var(--sp-2)}
 .hero .lead{margin:0 auto var(--sp-4)}
 .hero-actions{display:flex;flex-wrap:wrap;gap:var(--sp-2);justify-content:center}
 /* thanh tìm kiếm kính */
-.search{display:flex;gap:8px;align-items:center;margin:var(--sp-4) auto 0;
+.search{display:flex;gap:8px;align-items:center;margin:var(--sp-4) auto var(--sp-5);
   max-width:480px;padding:8px 8px 8px 20px;border-radius:999px}
 .search input{flex:1;background:none;border:0;color:#fff;font:inherit;font-size:.95rem;min-width:0}
 .search input::placeholder{color:rgba(255,255,255,.6)}
 .search input:focus{outline:none}
 .search:focus-within{border-color:rgba(255,255,255,.7)}
+/* ============ DẢI ẢNH CHẠY ============ */
+.marquee{overflow:hidden;position:relative;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marquee-track{display:flex;gap:var(--sp-3);width:max-content;animation:scrollx 42s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee img{height:230px;width:auto;border-radius:var(--radius);
+  border:1px solid var(--glass-border);box-shadow:var(--shadow),inset 0 1px 0 var(--glass-highlight);
+  object-fit:cover;background:var(--glass)}
+@keyframes scrollx{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* ============ VIDEO ============ */
+.video-frame{max-width:860px;margin:0 auto;border-radius:var(--radius);overflow:hidden}
+.video-frame .inner{position:relative;padding-top:56.25%}
+.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 /* ============ THỐNG KÊ ============ */
 .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-2)}
 .stat{padding:var(--sp-3);text-align:center}
@@ -201,6 +215,10 @@ footer.site a{color:#fff}
   .features{grid-template-columns:repeat(3,1fr)}
   .split{grid-template-columns:1.1fr 1fr}
 }
+@media (max-width:639px){
+  .marquee img{height:150px}
+  .video-frame{margin:0 var(--sp-2)}
+}
 </style>
 </head>
 <body>
@@ -248,12 +266,28 @@ footer.site a{color:#fff}
   </section>
 
   <!-- THỐNG KÊ -->
-  <section class="wrap" aria-label="Số liệu thư viện">
+  <section class="wrap" id="thong-ke" aria-label="Số liệu thư viện">
     <div class="stats">
       <div class="stat glass"><b>12</b><span>khối lớp 1–12</span></div>
       <div class="stat glass"><b>200+</b><span>bài học số hóa</span></div>
       <div class="stat glass"><b>36</b><span>địa danh di sản</span></div>
       <div class="stat glass"><b>1.500+</b><span>lượt đọc tháng này</span></div>
+    </div>
+  </section>
+
+  <!-- DẢI ẢNH CHẠY -->
+  <section class="marquee" id="anh" aria-label="Hình ảnh Tuyên Quang">
+    <div class="marquee-track">
+      <img src="/stock/tuyen-quang-1.jpg" alt="Thành phố Tuyên Quang" loading="lazy">
+      <img src="/stock/tan-trao-di-san.jpg" alt="Đình Tân Trào, di tích lịch sử" loading="lazy">
+      <img src="/stock/da-tan-trao.jpg" alt="Cây đa lịch sử Tân Trào" loading="lazy">
+      <img src="/stock/na-hang-thac.jpg" alt="Sông nước Tuyên Quang" loading="lazy">
+      <img src="/stock/tuyen-quang-thien-nhien.jpg" alt="Thiên nhiên Tuyên Quang" loading="lazy">
+      <img src="/stock/tuyen-quang-1.jpg" alt="" aria-hidden="true" loading="lazy">
+      <img src="/stock/tan-trao-di-san.jpg" alt="" aria-hidden="true" loading="lazy">
+      <img src="/stock/da-tan-trao.jpg" alt="" aria-hidden="true" loading="lazy">
+      <img src="/stock/na-hang-thac.jpg" alt="" aria-hidden="true" loading="lazy">
+      <img src="/stock/tuyen-quang-thien-nhien.jpg" alt="" aria-hidden="true" loading="lazy">
     </div>
   </section>
 
@@ -288,6 +322,17 @@ footer.site a{color:#fff}
       <?php $c++; endforeach; ?>
     </div>
     <p style="text-align:center;margin-top:var(--sp-3)"><a class="btn btn-glass" href="/thu-vien.php">Xem tất cả sách →</a></p>
+  </section>
+
+  <!-- VIDEO -->
+  <section class="wrap" id="video">
+    <h2 style="text-align:center">Khám phá Tuyên Quang qua video</h2>
+    <p class="lead" style="text-align:center;margin:0 auto var(--sp-4)">Những địa danh di sản của tỉnh nhà — nguồn học liệu trực quan cho bài Giáo dục địa phương.</p>
+    <div class="video-frame glass">
+      <div class="inner">
+        <iframe src="https://www.youtube-nocookie.com/embed/JT1XWK25L-o" title="Video: Địa điểm du lịch nổi tiếng Tuyên Quang" loading="lazy" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+    </div>
   </section>
 
   <!-- TIỆN ÍCH -->
@@ -338,7 +383,7 @@ footer.site a{color:#fff}
 </main>
 
 <footer class="site wrap">
-  <p>© <?= date('Y') ?> Thư viện học liệu số — Giáo dục địa phương tỉnh Tuyên Quang. Ảnh: White77 / Pixabay.</p>
+  <p>© <?= date('Y') ?> Thư viện học liệu số — Giáo dục địa phương tỉnh Tuyên Quang. Ảnh: White77, Quangpraha / Pixabay; Wikimedia Commons (CC).</p>
   <p><a href="/thu-vien.php">Thư viện</a> · <a href="/admin/">Quản trị</a> · <a href="#top">↑ Về đầu trang</a></p>
 </footer>
 

@@ -1,1 +1,8 @@
 - hoc-sinh-doc-sach.jpg: Photo by White77 on Pixabay (https://pixabay.com/photos/boys-kids-children-happy-sitting-286245/)
+- tuyen-quang-1.jpg: Tuyen Quang city, CC0 (Wikimedia Commons) https://commons.wikimedia.org/wiki/File:Tuyen_Quang_city.jpg
+- tan-trao-di-san.jpg: "Đình Tân Trào" by Bùi Thụy Đào Nguyên, CC BY-SA 4.0 (Wikimedia Commons) https://commons.wikimedia.org/wiki/File:%C4%90%C3%ACnh_T%C3%A2n_Tr%C3%A0o.jpg
+- thac-tuyen-quang.jpg: Bản tấu của Bộ Công về việc phái viên hai tỉnh Quảng Ngãi, Bình Định đã đến để chuẩn bị ra Hoàng Sa khảo sát năm Minh Mệ, Public domain (Wikimedia Commons) https://commons.wikimedia.org/wiki/File:B%E1%BA%A3n_t%E1%BA%A5u_c%E1%BB%A7a_B%E1%BB%99_C%C3%B4ng_v%E1%BB%81_vi%E1%BB%87c_ph%C3%A1i_vi%C3%AAn_hai_t%E1%BB%89nh_Qu%E1%BA%A3ng_Ng%C3%A3i,_B%C3%ACnh_%C4%90%E1%BB%8Bnh_%C4%91%C3%A3_%C4%91%E1%BA%BFn_%C4%91%E1%BB%83_chu%E1%BA%A9n_b%E1%BB%8B_ra_Ho%C3%A0ng_Sa_k
+- da-tan-trao.jpg: "Cây Đa lịch sử Tân Trào" by Liftold (thảo luận), CC BY-SA 3.0 (Wikimedia Commons) https://commons.wikimedia.org/wiki/File:C%C3%A2y_%C4%90a_l%E1%BB%8Bch_s%E1%BB%AD_T%C3%A2n_Tr%C3%A0o.JPG
+- na-hang-thac.jpg: Photo by 12019 on Pixabay (https://pixabay.com/photos/vietnam-boats-life-jackets-forest-2681566/)
+- hoc-sinh-viet-nam.jpg: Photo by JhonDL on Pixabay (https://pixabay.com/photos/education-student-boy-classroom-3670453/)
+- tuyen-quang-thien-nhien.jpg: Photo by Quangpraha on Pixabay (https://pixabay.com/photos/pretty-forest-mountain-landscape-3490085/)

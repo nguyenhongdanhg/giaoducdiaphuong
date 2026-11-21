@@ -60,6 +60,8 @@ body{
 /* ============ BỐ CỤC ============ */
 .wrap{max-width:1120px;margin:0 auto;padding:0 var(--sp-2)}
 section{padding:var(--sp-6) 0}
+section + section{padding-top:calc(var(--sp-6) + 24px)}
+#thong-ke{padding-top:var(--sp-3)}
 h1,h2{font-weight:800;letter-spacing:-.02em;line-height:1.18}
 h1{font-size:clamp(2rem,6vw,3.4rem)}
 h2{font-size:clamp(1.4rem,4.5vw,2.1rem);margin-bottom:var(--sp-3)}
@@ -108,12 +110,24 @@ header{position:sticky;top:12px;z-index:50;padding:0 var(--sp-2)}
 .hero .lead{margin:0 auto var(--sp-4)}
 .hero-actions{display:flex;flex-wrap:wrap;gap:var(--sp-2);justify-content:center}
 /* thanh tìm kiếm kính */
-.search{display:flex;gap:8px;align-items:center;margin:var(--sp-4) auto 0;
+.search{display:flex;gap:8px;align-items:center;margin:var(--sp-4) auto var(--sp-5);
   max-width:480px;padding:8px 8px 8px 20px;border-radius:999px}
 .search input{flex:1;background:none;border:0;color:#fff;font:inherit;font-size:.95rem;min-width:0}
 .search input::placeholder{color:rgba(255,255,255,.6)}
 .search input:focus{outline:none}
 .search:focus-within{border-color:rgba(255,255,255,.7)}
+/* ============ DẢI ẢNH CHẠY ============ */
+.marquee{overflow:hidden;position:relative;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marquee-track{display:flex;gap:var(--sp-3);width:max-content;animation:scrollx 42s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee img{height:230px;width:auto;border-radius:var(--radius);
+  border:1px solid var(--glass-border);box-shadow:var(--shadow),inset 0 1px 0 var(--glass-highlight);
+  object-fit:cover;background:var(--glass)}
+@keyframes scrollx{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* ============ VIDEO ============ */
+.video-frame{max-width:860px;margin:0 auto;border-radius:var(--radius);overflow:hidden}
+.video-frame .inner{position:relative;padding-top:56.25%}
+.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 /* ============ THỐNG KÊ ============ */
 .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-2)}
 .stat{padding:var(--sp-3);text-align:center}
@@ -126,6 +140,7 @@ header{position:sticky;top:12px;z-index:50;padding:0 var(--sp-2)}
   padding:8px 16px;border-radius:999px;font-weight:600;font-size:.95rem;
   background:var(--glass);border:1px solid var(--glass-border);color:var(--text);
   -webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);cursor:pointer;
+  text-decoration:none;
   box-shadow:inset 0 1px 0 var(--glass-highlight);
   transition:background var(--dur),transform var(--dur)}
 .grade:hover{background:var(--glass-strong);transform:translateY(-2px)}
@@ -195,6 +210,10 @@ footer.site a{color:#fff}
   .features{grid-template-columns:repeat(3,1fr)}
   .split{grid-template-columns:1.1fr 1fr}
 }
+@media (max-width:639px){
+  .marquee img{height:150px}
+  .video-frame{margin:0 var(--sp-2)}
+}
 </style>
 </head>
 <body>
@@ -205,21 +224,23 @@ footer.site a{color:#fff}
 
 <header>
   <nav class="nav glass" aria-label="Điều hướng chính">
-    <a class="brand" href="#"><span class="brand-mark" aria-hidden="true">📚</span> Giáo Dục Địa Phương</a>
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">📚</span> Giáo Dục Địa Phương</a>
     <ul class="nav-links">
       <li><a href="#khoi-lop">Khối lớp</a></li>
       <li><a href="#sach">Sách nổi bật</a></li>
       <li><a href="#tien-ich">Tiện ích</a></li>
       <li><a href="#gioi-thieu">Giới thiệu</a></li>
+      <li><a href="/admin/">Đăng nhập</a></li>
     </ul>
-    <a class="btn btn-white nav-cta" href="#truy-cap">Vào thư viện</a>
+    <a class="btn btn-white nav-cta" href="/thu-vien.php">Vào thư viện</a>
     <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileNav" aria-label="Mở menu">☰</button>
   </nav>
   <nav class="mobile-nav glass" id="mobileNav" aria-label="Menu di động">
     <a href="#khoi-lop">Khối lớp</a>
     <a href="#sach">Sách nổi bật</a>
     <a href="#tien-ich">Tiện ích</a>
-    <a href="#truy-cap">Vào thư viện</a>
+    <a href="/thu-vien.php">Vào thư viện</a>
+    <a href="/admin/">Đăng nhập</a>
   </nav>
 </header>
 
@@ -233,14 +254,14 @@ footer.site a{color:#fff}
       <a class="btn btn-white" href="#sach">Xem sách nổi bật</a>
       <a class="btn btn-glass" href="#khoi-lop">Chọn khối lớp của bạn</a>
     </div>
-    <form class="search glass" role="search" onsubmit="return false">
-      <input type="search" placeholder="Tìm bài học, địa danh, lễ hội… (VD: Đền Thành Yên)" aria-label="Tìm kiếm học liệu">
+    <form class="search glass" role="search" action="/thu-vien.php" method="get">
+      <input type="search" name="q" placeholder="Tìm bài học, địa danh, lễ hội… (VD: Đền Thành Yên)" aria-label="Tìm kiếm học liệu">
       <button class="btn btn-glass" type="submit" style="padding:10px 22px">Tìm</button>
     </form>
   </section>
 
   <!-- THỐNG KÊ -->
-  <section class="wrap" aria-label="Số liệu thư viện">
+  <section class="wrap" id="thong-ke" aria-label="Số liệu thư viện">
     <div class="stats">
       <div class="stat glass"><b>12</b><span>khối lớp 1–12</span></div>
       <div class="stat glass"><b>200+</b><span>bài học số hóa</span></div>
@@ -249,54 +270,74 @@ footer.site a{color:#fff}
     </div>
   </section>
 
+  <!-- DẢI ẢNH CHẠY -->
+  <section class="marquee" id="anh" aria-label="Hình ảnh Tuyên Quang">
+    <div class="marquee-track">
+      <img src="/stock/tuyen-quang-1.jpg" alt="Thành phố Tuyên Quang" loading="lazy">
+      <img src="/stock/tan-trao-di-san.jpg" alt="Đình Tân Trào, di tích lịch sử" loading="lazy">
+      <img src="/stock/da-tan-trao.jpg" alt="Cây đa lịch sử Tân Trào" loading="lazy">
+      <img src="/stock/na-hang-thac.jpg" alt="Sông nước Tuyên Quang" loading="lazy">
+      <img src="/stock/tuyen-quang-thien-nhien.jpg" alt="Thiên nhiên Tuyên Quang" loading="lazy">
+      <img src="/stock/tuyen-quang-1.jpg" alt="" aria-hidden="true" loading="lazy">
+      <img src="/stock/tan-trao-di-san.jpg" alt="" aria-hidden="true" loading="lazy">
+      <img src="/stock/da-tan-trao.jpg" alt="" aria-hidden="true" loading="lazy">
+      <img src="/stock/na-hang-thac.jpg" alt="" aria-hidden="true" loading="lazy">
+      <img src="/stock/tuyen-quang-thien-nhien.jpg" alt="" aria-hidden="true" loading="lazy">
+    </div>
+  </section>
+
   <!-- KHỐI LỚP -->
   <section class="wrap" id="khoi-lop">
     <h2 style="text-align:center">Chọn khối lớp của bạn</h2>
     <p class="lead" style="text-align:center;margin:0 auto var(--sp-4)">Mỗi khối lớp có bộ học liệu riêng, bám sát chương trình Giáo dục địa phương của tỉnh.</p>
     <div class="grades" role="group" aria-label="Danh sách khối lớp">
-      <button class="grade" aria-pressed="false">Lớp 1</button>
-      <button class="grade" aria-pressed="false">Lớp 2</button>
-      <button class="grade" aria-pressed="false">Lớp 3</button>
-      <button class="grade" aria-pressed="true">Lớp 4</button>
-      <button class="grade" aria-pressed="false">Lớp 5</button>
-      <button class="grade" aria-pressed="false">Lớp 6</button>
-      <button class="grade" aria-pressed="false">Lớp 7</button>
-      <button class="grade" aria-pressed="false">Lớp 8</button>
-      <button class="grade" aria-pressed="false">Lớp 9</button>
-      <button class="grade" aria-pressed="false">Lớp 10</button>
-      <button class="grade" aria-pressed="false">Lớp 11</button>
-      <button class="grade" aria-pressed="false">Lớp 12</button>
-    </div>
+              <a class="grade" href="/thu-vien.php?lop=1">Lớp 1</a>
+              <a class="grade" href="/thu-vien.php?lop=2">Lớp 2</a>
+              <a class="grade" href="/thu-vien.php?lop=3">Lớp 3</a>
+              <a class="grade" href="/thu-vien.php?lop=4">Lớp 4</a>
+              <a class="grade" href="/thu-vien.php?lop=5">Lớp 5</a>
+              <a class="grade" href="/thu-vien.php?lop=6">Lớp 6</a>
+              <a class="grade" href="/thu-vien.php?lop=7">Lớp 7</a>
+              <a class="grade" href="/thu-vien.php?lop=8">Lớp 8</a>
+              <a class="grade" href="/thu-vien.php?lop=9">Lớp 9</a>
+              <a class="grade" href="/thu-vien.php?lop=10">Lớp 10</a>
+              <a class="grade" href="/thu-vien.php?lop=11">Lớp 11</a>
+              <a class="grade" href="/thu-vien.php?lop=12">Lớp 12</a>
+          </div>
   </section>
 
   <!-- SÁCH NỔI BẬT -->
   <section class="wrap" id="sach">
     <h2>Sách nổi bật tháng này</h2>
     <div class="books">
-      <article class="book glass">
-        <div class="cover cover-1" aria-hidden="true">Quê hương<br>Tuyên Quang</div>
-        <div>
-          <h3>Quê hương Tuyên Quang — Lớp 4</h3>
-          <p>Vùng đất Sông Lô, núi Tanyen và những trang sử đầu tiên của tỉnh nhà.</p>
-          <span class="tag">Đã xuất bản · 10 bài</span>
-        </div>
-      </article>
-      <article class="book glass">
-        <div class="cover cover-2" aria-hidden="true">Lễ hội<br>&amp; Văn hóa</div>
-        <div>
-          <h3>Văn hóa và lễ hội — Lớp 4</h3>
-          <p>Đền Thành Yên, lễ hội Thành Tuyên và phong tục các dân tộc Tuyên Quang.</p>
-          <span class="tag">Đang biên tập · 8 bài</span>
-        </div>
-      </article>
-      <article class="book glass">
-        <div class="cover cover-3" aria-hidden="true">Địa lý<br>tự nhiên</div>
-        <div>
-          <h3>Địa lý tự nhiên — Lớp 6</h3>
-          <p>Sông núi, khí hậu và môi trường; kèm bản đồ địa danh tương tác.</p>
-          <span class="tag">Đã xuất bản · 12 bài</span>
-        </div>
-      </article>
+              <a class="book glass" href="/doc.php?book=2" style="text-decoration:none;color:inherit">
+          <div class="cover cover-1" aria-hidden="true">[MẪU] Lễ hội Đền Thành Y</div>
+          <div>
+            <h3>[MẪU] Lễ hội Đền Thành Yên — Lớp 4</h3>
+            <p>Nội dung hợp nhất mẫu, đang chờ biên tập đối chiếu.</p>
+            <span class="tag">🔀 Nội dung hợp nhất</span>
+          </div>
+        </a>
+              <a class="book glass" href="/doc.php?book=1" style="text-decoration:none;color:inherit">
+          <div class="cover cover-2" aria-hidden="true">[MẪU] Quê hương Tuyên Qu</div>
+          <div>
+            <h3>[MẪU] Quê hương Tuyên Quang - Lớp 4</h3>
+            <p>Bài học mẫu để kiểm thử trình đọc và quy trình duyệt.</p>
+            <span class="tag">📄 Tài liệu nguồn</span>
+          </div>
+        </a>
+          </div>
+    <p style="text-align:center;margin-top:var(--sp-3)"><a class="btn btn-glass" href="/thu-vien.php">Xem tất cả sách →</a></p>
+  </section>
+
+  <!-- VIDEO -->
+  <section class="wrap" id="video">
+    <h2 style="text-align:center">Khám phá Tuyên Quang qua video</h2>
+    <p class="lead" style="text-align:center;margin:0 auto var(--sp-4)">Những địa danh di sản của tỉnh nhà — nguồn học liệu trực quan cho bài Giáo dục địa phương.</p>
+    <div class="video-frame glass">
+      <div class="inner">
+        <iframe src="https://www.youtube-nocookie.com/embed/JT1XWK25L-o" title="Video: Địa điểm du lịch nổi tiếng Tuyên Quang" loading="lazy" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
     </div>
   </section>
 
@@ -340,16 +381,16 @@ footer.site a{color:#fff}
       <h2>Sẵn sàng khám phá quê hương qua từng trang sách?</h2>
       <p class="lead">Miễn phí hoàn toàn cho học sinh, giáo viên và phụ huynh Tuyên Quang.</p>
       <div class="hero-actions">
-        <a class="btn btn-white" href="#">Vào thư viện ngay</a>
-        <a class="btn btn-glass" href="#">Hướng dẫn sử dụng</a>
+        <a class="btn btn-white" href="/thu-vien.php">Vào thư viện ngay</a>
+        <a class="btn btn-glass" href="#tien-ich">Xem tiện ích</a>
       </div>
     </div>
   </section>
 </main>
 
 <footer class="site wrap">
-  <p>Trang thiết kế minh họa — không phải nội dung chính thức. Ảnh: White77 / Pixabay.</p>
-  <p><a href="#top">↑ Về đầu trang</a></p>
+  <p>© 2026 Thư viện học liệu số — Giáo dục địa phương tỉnh Tuyên Quang. Ảnh: White77, Quangpraha / Pixabay; Wikimedia Commons (CC).</p>
+  <p><a href="/thu-vien.php">Thư viện</a> · <a href="/admin/">Quản trị</a> · <a href="#top">↑ Về đầu trang</a></p>
 </footer>
 
 <script>
