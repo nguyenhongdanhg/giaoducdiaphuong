@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bộ sưu tập UI Styles — 9 phong cách website đẹp</title>
+<style>
+/* ===== Tokens của trang gallery (chrome) ===== */
+:root{
+  --bg:#0d0f14; --surface:#151821; --surface2:#1c2030;
+  --text:#e8eaf2; --muted:#9aa3b8; --border:#2a3044;
+  --accent:#6ee7c8; --accent2:#8b9cf9;
+  --r-sm:8px; --r-lg:16px;
+  --sh1:0 2px 8px rgba(0,0,0,.35); --sh2:0 12px 40px rgba(0,0,0,.5);
+  --s1:8px; --s2:16px; --s3:24px; --s4:40px; --s5:64px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+body{
+  background:var(--bg); color:var(--text);
+  font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  line-height:1.55; -webkit-font-smoothing:antialiased;
+}
+.serif{font-family:Georgia,"Times New Roman",serif}
+.wrap{max-width:1120px;margin:0 auto;padding:0 var(--s2)}
+a{color:var(--accent)}
+
+/* ===== Header ===== */
+header{padding:var(--s5) 0 var(--s4);text-align:center;position:relative;overflow:hidden}
+header::before{content:"";position:absolute;inset:-40% 20% auto;height:130%;
+  background:radial-gradient(600px 300px at 30% 20%,rgba(110,231,200,.14),transparent 70%),
+             radial-gradient(600px 300px at 70% 30%,rgba(139,156,249,.14),transparent 70%);
+  pointer-events:none}
+.kicker{color:var(--accent);letter-spacing:.18em;text-transform:uppercase;font-size:12px;font-weight:600}
+h1{font-size:clamp(30px,5vw,52px);letter-spacing:-.03em;line-height:1.1;margin:var(--s2) 0 var(--s3)}
+h1 em{font-style:italic;color:var(--accent2)}
+.lede{color:var(--muted);max-width:640px;margin:0 auto;font-size:17px}
+.toc{display:flex;flex-wrap:wrap;gap:var(--s1);justify-content:center;margin-top:var(--s3)}
+.toc a{font-size:13px;color:var(--muted);text-decoration:none;border:1px solid var(--border);
+  border-radius:99px;padding:6px 14px;transition:.15s}
+.toc a:hover,.toc a:focus-visible{color:var(--text);border-color:var(--accent);outline:none}
+
+/* ===== Section + cards ===== */
+section{padding:var(--s4) 0}
+section h2{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);
+  font-family:inherit;font-weight:600;margin-bottom:var(--s3)}
+.grid{display:grid;grid-template-columns:1fr;gap:var(--s3)}
+@media(min-width:720px){.grid{grid-template-columns:1fr 1fr}}
+.spec{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);
+  overflow:hidden;box-shadow:var(--sh1);display:flex;flex-direction:column}
+.spec:hover{box-shadow:var(--sh2);transform:translateY(-3px);border-color:#3a4260}
+.spec{transition:transform .2s ease-out,box-shadow .2s ease-out,border-color .2s ease-out}
+.stage{height:250px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.stage>*{pointer-events:none}
+.meta{padding:var(--s2) var(--s3) var(--s3)}
+.meta h3{font-size:19px;letter-spacing:-.01em;display:flex;align-items:baseline;gap:10px}
+.meta h3 .yr{font-size:11px;color:var(--muted);font-weight:400;letter-spacing:.06em}
+.meta p{color:var(--muted);font-size:14px;margin:8px 0 4px}
+.use{font-size:13px;color:var(--accent);margin-bottom:10px}
+.prompt{position:relative;background:var(--bg);border:1px solid var(--border);border-radius:var(--r-sm);
+  padding:12px 14px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;
+  color:#c8d2e8;white-space:pre-wrap;line-height:1.5;user-select:all}
+.copy{margin-top:10px;background:transparent;border:1px solid var(--border);color:var(--muted);
+  border-radius:var(--r-sm);padding:9px 16px;font-size:13px;cursor:pointer;min-height:38px;transition:.15s;font-family:inherit}
+.copy:hover,.copy:focus-visible{color:var(--text);border-color:var(--accent);outline:none}
+.copy:active{transform:scale(.97)}
+footer{padding:var(--s4) 0 var(--s5);text-align:center;color:var(--muted);font-size:13px;border-top:1px solid var(--border);margin-top:var(--s4)}
+footer a{color:var(--muted)}
+
+/* ============ 1. GLASSMORPHISM ============ */
+.s-glass{background:linear-gradient(135deg,#4f7cf0,#9b5cf0 50%,#e05fa8);width:100%;height:100%;
+  display:flex;align-items:center;justify-content:center;position:relative}
+.s-glass::before,.s-glass::after{content:"";position:absolute;border-radius:50%;filter:blur(2px)}
+.s-glass::before{width:130px;height:130px;background:rgba(255,255,255,.25);top:-30px;left:-20px}
+.s-glass::after{width:90px;height:90px;background:rgba(255,220,120,.35);bottom:10px;right:30px}
+.glass-card{background:rgba(255,255,255,.14);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+  border:1px solid rgba(255,255,255,.35);border-radius:20px;padding:26px 30px;text-align:center;
+  box-shadow:0 8px 32px rgba(0,0,0,.2), inset 0 1px 0 rgba(255,255,255,.4);max-width:290px}
+.glass-card .gc-title{color:#fff;font-weight:700;font-size:18px;letter-spacing:-.01em}
+.glass-card .gc-sub{color:rgba(255,255,255,.8);font-size:12.5px;margin:6px 0 14px}
+.glass-card .gc-btn{display:inline-block;background:rgba(255,255,255,.9);color:#4f46c0;font-weight:600;
+  font-size:12.5px;padding:8px 20px;border-radius:99px}
+
+/* ============ 2. AURORA ============ */
+.s-aurora{background:#07080f;width:100%;height:100%;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.s-aurora .au{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55}
+.s-aurora .au1{width:260px;height:180px;background:#22d3a5;top:-40px;left:8%;animation:drift 9s ease-in-out infinite alternate}
+.s-aurora .au2{width:220px;height:160px;background:#6366f1;bottom:-30px;right:5%;animation:drift 11s ease-in-out infinite alternate-reverse}
+.s-aurora .au3{width:160px;height:120px;background:#c084fc;top:30%;right:30%;opacity:.35}
+@keyframes drift{to{transform:translate(24px,16px) scale(1.08)}}
+.aurora-card{position:relative;z-index:1;text-align:center}
+.aurora-card h4{font-size:24px;letter-spacing:-.02em;color:#f2f5ff;font-weight:600}
+.aurora-card p{color:#8f9ab8;font-size:13px;margin:8px 0 16px;max-width:240px}
+.aurora-card .au-btn{display:inline-block;color:#07080f;background:linear-gradient(90deg,#22d3a5,#6366f1);
+  font-weight:600;font-size:12.5px;padding:9px 22px;border-radius:10px}
+
+/* ============ 3. NEO-BRUTALISM ============ */
+.s-brutal{background:#ffdc4d;width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+.brutal-card{background:#fff;border:3px solid #000;box-shadow:8px 8px 0 #000;padding:24px 26px;max-width:300px;text-align:center}
+.brutal-card h4{font-weight:800;font-size:20px;text-transform:uppercase;letter-spacing:-.01em}
+.brutal-card p{font-size:13px;margin:8px 0 14px;color:#333}
+.brutal-card .b-btn{display:inline-block;background:#4d7cfe;color:#fff;font-weight:700;font-size:13px;
+  padding:9px 20px;border:3px solid #000;box-shadow:4px 4px 0 #000;text-transform:uppercase}
+.brutal-tag{display:inline-block;background:#ff6b6b;border:3px solid #000;font-size:10px;font-weight:800;
+  padding:3px 10px;box-shadow:3px 3px 0 #000;text-transform:uppercase;margin-bottom:12px;color:#fff}
+
+/* ============ 4. NEUMORPHISM ============ */
+.s-neu{background:#e6e9f2;width:100%;height:100%;display:flex;align-items:center;justify-content:center;gap:18px}
+.neu-btn{width:64px;height:64px;border-radius:18px;background:#e6e9f2;
+  box-shadow:7px 7px 14px #c4c8d6,-7px -7px 14px #ffffff;display:flex;align-items:center;justify-content:center;
+  color:#5b6272;font-size:22px;font-weight:700}
+.neu-card{background:#e6e9f2;border-radius:22px;padding:20px 24px;
+  box-shadow:inset 5px 5px 10px #c4c8d6,inset -5px -5px 10px #ffffff;text-align:center}
+.neu-card h4{color:#5b6272;font-size:14px;font-weight:700}
+.neu-card p{color:#9aa0b0;font-size:11.5px;margin-top:4px}
+
+/* ============ 5. CLAYMORPHISM ============ */
+.s-clay{background:#eef1fb;width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+.clay-card{background:#fff;border-radius:30px;padding:26px 30px;text-align:center;max-width:280px;
+  box-shadow:18px 18px 36px rgba(120,130,180,.35), inset 0 -8px 16px rgba(120,130,220,.12), inset 0 8px 16px #fff}
+.clay-card .c-ico{width:56px;height:56px;margin:0 auto 12px;border-radius:18px;background:#a5b4fc;
+  display:flex;align-items:center;justify-content:center;font-size:24px;
+  box-shadow:inset 3px 3px 6px rgba(255,255,255,.7),inset -3px -3px 6px rgba(80,70,190,.4)}
+.clay-card h4{color:#4b5178;font-size:16px;font-weight:800}
+.clay-card p{color:#9aa0b8;font-size:12.5px;margin:6px 0 12px}
+.clay-card .c-btn{display:inline-block;background:#ff8fab;color:#fff;font-weight:700;font-size:12.5px;
+  padding:9px 22px;border-radius:14px;box-shadow:0 6px 14px rgba(255,120,160,.45)}
+
+/* ============ 6. BENTO GRID ============ */
+.s-bento{background:#0f1117;width:100%;height:100%;padding:18px;display:grid;gap:10px;
+  grid-template-columns:2fr 1fr 1fr;grid-template-rows:1fr 1fr}
+.bento-tile{background:#181c28;border:1px solid #262c3e;border-radius:14px;padding:12px;overflow:hidden}
+.bento-tile.big{grid-row:span 2;background:linear-gradient(160deg,#181c28,#1e2438);display:flex;flex-direction:column;justify-content:flex-end}
+.bento-tile h5{color:#e8eaf2;font-size:12.5px;font-weight:600}
+.bento-tile p{color:#7d86a0;font-size:10.5px;margin-top:3px}
+.bento-tile .stat{color:#6ee7c8;font-size:22px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.bento-dot{width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,#6ee7c8,#8b9cf9);margin-bottom:8px}
+
+/* ============ 7. EDITORIAL / SWISS ============ */
+.s-edit{background:#faf8f4;width:100%;height:100%;padding:26px 30px;display:flex;flex-direction:column;justify-content:center}
+.s-edit .rule{border:none;border-top:1px solid #d8d2c4;margin:12px 0}
+.s-edit .e-kicker{color:#b0552e;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;font-weight:700}
+.s-edit h4{font-family:Georgia,serif;color:#1e1b16;font-size:27px;line-height:1.15;letter-spacing:-.01em;font-weight:400}
+.s-edit .e-cols{display:flex;gap:24px;margin-top:10px}
+.s-edit .e-cols p{color:#6b6355;font-size:12px;max-width:170px;line-height:1.5}
+.s-edit .e-link{color:#b0552e;font-size:11.5px;text-decoration:underline;font-weight:600;margin-top:auto}
+
+/* ============ 8. DARK LUXE ============ */
+.s-luxe{background:radial-gradient(400px 240px at 50% 0%,#1c1a12,#0c0b08 70%);width:100%;height:100%;
+  display:flex;align-items:center;justify-content:center;text-align:center;padding:20px}
+.luxe-card h4{font-family:Georgia,serif;color:#e6d9a8;font-size:23px;letter-spacing:.08em;font-weight:400}
+.luxe-card .l-line{width:44px;height:1px;background:#b3a05e;margin:12px auto}
+.luxe-card p{color:#9b937e;font-size:12.5px;max-width:230px;margin:0 auto 16px}
+.luxe-card .l-btn{display:inline-block;border:1px solid #b3a05e;color:#e6d9a8;font-size:11.5px;
+  letter-spacing:.14em;text-transform:uppercase;padding:10px 26px}
+
+/* ============ 9. Y2K RETRO ============ */
+.s-y2k{background:linear-gradient(160deg,#dce9ff,#f3e6ff 55%,#ffe8f3);width:100%;height:100%;
+  display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.y2k-card{background:rgba(255,255,255,.75);border:2px solid #c9b6ff;border-radius:20px;
+  padding:22px 26px;text-align:center;box-shadow:0 0 24px rgba(160,120,255,.35), inset 0 0 18px rgba(255,255,255,.8)}
+.y2k-card h4{font-weight:800;font-size:19px;letter-spacing:-.01em;
+  background:linear-gradient(90deg,#7c6cf0,#e05fa8,#4d9ffe);-webkit-background-clip:text;background-clip:text;color:transparent}
+.y2k-card p{color:#7a6fa0;font-size:12px;margin:6px 0 12px}
+.y2k-card .y-btn{display:inline-block;background:linear-gradient(180deg,#fff,#e6dcff);border:1.5px solid #a68ef5;
+  color:#5b4bc0;font-weight:700;font-size:12px;padding:8px 20px;border-radius:99px;box-shadow:0 2px 8px rgba(120,90,220,.3)}
+.y2k-spark{position:absolute;font-size:18px;color:#b79bff}
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <div class="kicker">UI Style Gallery · 2026</div>
+  <h1 class="serif">9 phong cách giao diện website<br><em>đẹp và đang thịnh hành</em></h1>
+  <p class="lede">Mỗi mẫu dưới đây là một <strong>bản demo sống</strong> viết bằng CSS thuần, kèm mô tả, tình huống phù hợp và một <strong>prompt sẵn sàng copy</strong> để dùng với AI hoặc đưa cho lập trình viên.</p>
+  <nav class="toc" aria-label="Danh mục phong cách">
+    <a href="#glass">Glassmorphism</a><a href="#aurora">Aurora</a><a href="#brutal">Neo-Brutalism</a>
+    <a href="#neu">Neumorphism</a><a href="#clay">Claymorphism</a><a href="#bento">Bento Grid</a>
+    <a href="#edit">Editorial</a><a href="#luxe">Dark Luxe</a><a href="#y2k">Y2K</a>
+  </nav>
+</header>
+
+<main class="wrap">
+
+<section>
+  <h2>Xu hướng 2026 — đang tăng</h2>
+  <div class="grid">
+
+    <!-- 1 GLASS -->
+    <article class="spec" id="glass">
+      <div class="stage s-glass" role="img" aria-label="Demo glassmorphism: thẻ kính mờ trên nền gradient tím xanh">
+        <div class="glass-card">
+          <div class="gc-title">Sách giáo khoa số</div>
+          <div class="gc-sub">Kính mờ, trong suốt, cảm giác nổi</div>
+          <span class="gc-btn">Đọc ngay</span>
+        </div>
+      </div>
+      <div class="meta">
+        <h3>Glassmorphism <span class="yr">2020 → đang lên, được Apple "Liquid Glass" tiếp sức</span></h3>
+        <p>Thẻ kính mờ: nền bán trong suốt + <code>backdrop-filter: blur()</code>, viền sáng mỏng, bo tròn lớn.</p>
+        <p class="use">Phù hợp: header dính, thẻ ngắn nhãn, landing công nghệ. <strong>Tránh</strong> đặt đoạn văn dài lên kính — contrast không kiểm soát được.</p>
+        <div class="prompt" data-prompt="Thiết kế landing page theo phong cách Glassmorphism: nền gradient tím-xanh-hồng rực, các thẻ kính mờ (background rgba trắng 14%, backdrop-filter blur 18px, viền 1px trắng 35%, bo góc 20px, bóng đổ mềm + highlight viền trên). Nút pill trắng mờ. Dành cho website giáo dục, ưu tiên mobile.">Thiết kế landing page theo phong cách Glassmorphism: nền gradient tím-xanh-hồng rực, các thẻ kính mờ (background rgba trắng 14%, backdrop-filter blur 18px, viền 1px trắng 35%, bo góc 20px, bóng đổ mềm + highlight viền trên). Nút pill trắng mờ. Dành cho website giáo dục, ưu tiên mobile.</div>
+        <button class="copy">Copy prompt</button>
+      </div>
+    </article>
+
+    <!-- 2 AURORA -->
+    <article class="spec" id="aurora">
+      <div class="stage s-aurora" role="img" aria-label="Demo Aurora UI: dải sáng xanh bắc cực trên nền tối">
+        <div class="au au1"></div><div class="au au2"></div><div class="au au3"></div>
+        <div class="aurora-card">
+          <h4>Học nhẹ, hiểu sâu</h4>
+          <p>Băng màu phát sáng trôi chậm sau lớp giao diện mỏng</p>
+          <span class="au-btn">Khám phá</span>
+        </div>
+      </div>
+      <div class="meta">
+        <h3>Aurora UI <span class="yr">2023 → 2026</span></h3>
+        <p>Các dải gradient mờ như cực quang trôi trên nền tối, giao diện phía trên giữ mỏng và tĩnh.</p>
+        <p class="use">Phù hợp: hero của SaaS, sản phẩm AI/tech, trang giới thiệu. Chỉ 1 khoảnh khắc chuyển động mỗi trang, luôn có <code>prefers-reduced-motion</code>.</p>
+        <div class="prompt" data-prompt="Thiết kế hero theo phong cách Aurora UI: nền tối #07080f, 3 khối gradient radial (xanh ngọc #22d3a5, tím #6366f1, hồng #c084fc) filter blur 70px trôi chậm bằng animation 9-11s. Giao diện phía trên mỏng: tiêu đề lớn, 1 nút gradient. Có prefers-reduced-motion tắt animation.">Thiết kế hero theo phong cách Aurora UI: nền tối #07080f, 3 khối gradient radial (xanh ngọc #22d3a5, tím #6366f1, hồng #c084fc) filter blur 70px trôi chậm bằng animation 9-11s. Giao diện phía trên mỏng: tiêu đề lớn, 1 nút gradient. Có prefers-reduced-motion tắt animation.</div>
+        <button class="copy">Copy prompt</button>
+      </div>
+    </article>
+
+    <!-- 3 BENTO -->
+    <article class="spec" id="bento">
+      <div class="stage s-bento" role="img" aria-label="Demo bento grid: các ô lớn nhỏ khác nhau trên nền tối">
+        <div class="bento-tile big">
+          <div class="bento-dot"></div>
+          <h5>Kho sách toàn quốc</h5>
+          <p>Mỗi ô một ý — ô quan trọng chiếm nhiều chỗ nhất</p>
+        </div>
+        <div class="bento-tile"><h5>Sách đã đọc</h5><div class="stat">1.248</div></div>
+        <div class="bento-tile"><h5>Địa điểm</h5><div class="stat">63</div></div>
+        <div class="bento-tile"><h5>Luyện tập</h5><p>Câu hỏi theo lớp, đáp án ẩn/mở</p></div>
+        <div class="bento-tile"><h5>Duyệt nội dung</h5><p>Quy trình 4 bước</p></div>
+      </div>
+      <div class="meta">
+        <h3>Bento Grid <span class="yr">2023 → đang thành chuẩn mặc định</span></h3>
+        <p>Các ô chữ nhật to-nhỏ khác nhau xếp modular bằng <code>grid-template-areas</code>, mỗi ô một ý.</p>
+        <p class="use">Phù hợp: phần tính năng, dashboard, trang chủ SaaS (6–9 ô là đẹp). Bố cục là kỹ thuật — có thể khoác lên bất kỳ aesthetic nào.</p>
+        <div class="prompt" data-prompt="Thiết kế section tính năng theo Bento Grid: lưới 2 hàng, 1 ô lớn gấp đôi chiếm trái (nội dung chính), 4 ô nhỏ quanh đó, gap 10px, bo góc 14px. Nền tối, mỗi ô viền hairline #262c3e, số liệu dùng tabular numerals. Mỗi ô đúng một ý, ô quan trọng nhất chiếm diện tích lớn nhất.">Thiết kế section tính năng theo Bento Grid: lưới 2 hàng, 1 ô lớn gấp đôi chiếm trái (nội dung chính), 4 ô nhỏ quanh đó, gap 10px, bo góc 14px. Nền tối, mỗi ô viền hairline #262c3e, số liệu dùng tabular numerals. Mỗi ô đúng một ý, ô quan trọng nhất chiếm diện tích lớn nhất.</div>
+        <button class="copy">Copy prompt</button>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section>
+  <h2>Phong cách đặc trưng — chọn theo cá tính</h2>
+  <div class="grid">
+
+    <!-- 4 BRUTAL -->
+    <article class="spec" id="brutal">
+      <div class="stage s-brutal" role="img" aria-label="Demo neo-brutalism: viền dày, màu phẳng, bóng đổ gắt">
+        <div class="brutal-card">
+          <span class="brutal-tag">Mới!!</span>
+          <h4>Học thẳng, không vòng vo</h4>
+          <p>Viền 3px đen, bóng đổ cứng lệch 8px, màu phẳng rực</p>
+          <span class="b-btn">Dùng thử</span>
+        </div>
+      </div>
+      <div class="meta">
+        <h3>Neo-Brutalism <span class="yr">2021 → lắng xuống, còn lại làm điểm nhấn</span></h3>
+        <p>Viền dày, màu phẳng, bóng đổ cứng không blur, typography đậm và tự tin.</p>
+        <p class="use">Phù hợp: sản phẩm indie, công cụ sáng tạo, thương hiệu trẻ, sự kiện. 2026: nên dùng làm <em>accent</em> (1 nút CTA đậm) trong bố cục bình thường thay vì cả trang.</p>
+        <div class="prompt" data-prompt="Thiết kế theo Neo-Brutalism: nền vàng #ffdc4d, card trắng viền 3px đen, box-shadow 8px 8px 0 đen (không blur), nút xanh #4d7cfe viền 3px đen + shadow 4px 4px 0, typography uppercase đậm 800. Giữ một nút CTA duy nhất làm điểm nhấn, phần còn lại của trang tối giản.">Thiết kế theo Neo-Brutalism: nền vàng #ffdc4d, card trắng viền 3px đen, box-shadow 8px 8px 0 đen (không blur), nút xanh #4d7cfe viền 3px đen + shadow 4px 4px 0, typography uppercase đậm 800. Giữ một nút CTA duy nhất làm điểm nhấn, phần còn lại của trang tối giản.</div>
+        <button class="copy">Copy prompt</button>
+      </div>
+    </article>
+
+    <!-- 5 NEU -->
+    <article class="spec" id="neu">
+      <div class="stage s-neu" role="img" aria-label="Demo neumorphism: nút nhô và khối lõm cùng màu nền">
+        <div class="neu-btn">▶</div>
+        <div class="neu-card">
+          <h4>Bảng điều khiển</h4>
+          <p>Nhún nổi nhờ đôi bóng sáng–tối cùng màu nền</p>
+        </div>
+      </div>
+      <div class="meta">
+        <h3>Neumorphism <span class="yr">2020 → ngách ổn định</span></h3>
+        <p>Chi tiết nhô lên hay lõm xuống khỏi một mặt liên tục, ánh sáng làm hết việc, không viền.</p>
+        <p class="use">Phù hợp: widget nhỏ có trọng tâm (bảng điều khiển âm thanh, đồng hồ, onboarding). <strong>Tránh</strong> dùng cho app lớn: ranh giới, trạng thái disabled khó phân biệt.</p>
+        <div class="prompt" data-prompt="Thiết kế một widget theo Neumorphism: mọi phần tử cùng màu nền #e6e9f2, không viền. Phần tử nhô lên: box-shadow 7px 7px 14px #c4c8d6, -7px -7px 14px #fff. Phần tử lõm: inset hai bóng đối xứng. Ánh sáng từ trên-trái. Chỉ làm một widget nhỏ có trọng tâm, không làm cả app.">Thiết kế một widget theo Neumorphism: mọi phần tử cùng màu nền #e6e9f2, không viền. Phần tử nhô lên: box-shadow 7px 7px 14px #c4c8d6, -7px -7px 14px #fff. Phần tử lõm: inset hai bóng đối xứng. Ánh sáng từ trên-trái. Chỉ làm một widget nhỏ có trọng tâm, không làm cả app.</div>
+        <button class="copy">Copy prompt</button>
+      </div>
+    </article>
+
+    <!-- 6 CLAY -->
+    <article class="spec" id="clay">
+      <div class="stage s-clay" role="img" aria-label="Demo claymorphism: thẻ sáp màu pastel phồng nhẹ">
+        <div class="clay-card">
+          <div class="c-ico">📚</div>
+          <h4>Đếm sách cùng bé</h4>
+          <p>Sáp pastel phồng, thân thiện với trẻ em</p>
+          <span class="c-btn">Bắt đầu</span>
+        </div>
+      </div>
+      <div class="meta">
+        <h3>Claymorphism <span class="yr">2022 → ngách ổn định</span></h3>
+        <p>Đất nặn phồng: pastel tươi, 2 bóng inset + 1 bóng đổ màu, bo góc rất lớn. "Người kế nhiệm vui vẻ" của Neumorphism.</p>
+        <p class="use">Phù hợp: sản phẩm cho trẻ em, fintech thân thiện, onboarding. <strong>Tránh</strong> cho form dày và bảng dữ liệu.</p>
+        <div class="prompt" data-prompt="Thiết kế theo Claymorphism: nền #eef1fb, card trắng bo góc 30px với 3 lớp bóng (đổ 18px màu tím nhạt, inset dưới 8px tím, inset trên 8px trắng), icon nằm trong khối bo 18px màu #a5b4fc có inset sáng/tối, nút hồng #ff8fab bo 14px đổ bóng màu. Tông pastel, dành cho sản phẩm trẻ em.">Thiết kế theo Claymorphism: nền #eef1fb, card trắng bo góc 30px với 3 lớp bóng (đổ 18px màu tím nhạt, inset dưới 8px tím, inset trên 8px trắng), icon nằm trong khối bo 18px màu #a5b4fc có inset sáng/tối, nút hồng #ff8fab bo 14px đổ bóng màu. Tông pastel, dành cho sản phẩm trẻ em.</div>
+        <button class="copy">Copy prompt</button>
+      </div>
+    </article>
+
+    <!-- 7 EDITORIAL -->
+    <article class="spec" id="edit">
+      <div class="stage s-edit" role="img" aria-label="Demo editorial: typography serif trên nền giấy, kẻ ngang mảnh">
+        <div>
+          <div class="e-kicker">Tạp chí · Số 04</div>
+          <div class="rule"></div>
+          <h4>Đọc là trở về<br>với chữ và giấy</h4>
+          <div class="rule"></div>
+          <div class="e-cols">
+            <p>Nền giấy ngà, đường kẻ hairline, một màu cam đất làm điểm nhấn duy nhất.</p>
+            <p>Typography serif làm toàn bộ công việc. Không bóng, không gradient.</p>
+          </div>
+          <span class="e-link">Đọc bài viết →</span>
+        </div>
+      </div>
+      <div class="meta">
+        <h3>Editorial / Swiss <span class="yr">lại thịnh cùng trend "chữ to"</span></h3>
+        <p>Typography serif làm chủ, lưới rõ ràng, hairline rule, nền giấy, một màu nhấn. Không trang trí thừa.</p>
+        <p class="use">Phù hợp: tạp chí, blog dài, portfolio, thương hiệu văn hoá — và rất hợp với <strong>website sách</strong>.</p>
+        <div class="prompt" data-prompt="Thiết kế theo phong cách Editorial/Swiss: nền giấy ngà #faf8f4, chữ #1e1b16, tiêu đề Georgia 28-40px line-height 1.15, đường kẻ ngang 1px #d8d2c4 chia section, một màu nhấn cam đất #b0552e duy nhất, kicker uppercase letter-spacing 0.22em. Lưới 12 cột, thước dòng generous, không gradient không bóng.">Thiết kế theo phong cách Editorial/Swiss: nền giấy ngà #faf8f4, chữ #1e1b16, tiêu đề Georgia 28-40px line-height 1.15, đường kẻ ngang 1px #d8d2c4 chia section, một màu nhấn cam đất #b0552e duy nhất, kicker uppercase letter-spacing 0.22em. Lưới 12 cột, thước dòng generous, không gradient không bóng.</div>
+        <button class="copy">Copy prompt</button>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section>
+  <h2>Nhịp khác — khi muốn khác biệt hẳn</h2>
+  <div class="grid">
+
+    <!-- 8 LUXE -->
+    <article class="spec" id="luxe">
+      <div class="stage s-luxe" role="img" aria-label="Demo dark luxe: nền đen ánh vàng, serif cách chữ">
+        <div class="luxe-card">
+          <h4>BỘ SƯU TẬP ĐẶC BIỆT</h4>
+          <div class="l-line"></div>
+          <p>Đen tuyền, vàng cổ, serif giãn cách — sang trọng bằng khoảng trống</p>
+          <span class="l-btn">Xem bộ sưu tập</span>
+        </div>
+      </div>
+      <div class="meta">
+        <h3>Dark Luxe <span class="yr">lâu dài, không tuổi</span></h3>
+        <p>Nền đen ấm, một màu kim loại (vàng/bạc), serif giãn cách chữ, nhiều khoảng trống, hairline viền mảnh.</p>
+        <p class="use">Phù hợp: cao cấp, kỷ yếu, sách bộ sách đẹp, thương hiệu quản tộc. Luôn kiểm tra contrast ≥ 4.5:1 cho chữ phụ trên nền tối.</p>
+        <div class="prompt" data-prompt="Thiết kế theo Dark Luxe: nền đen ấm #0c0b08 với radial glow vàng rất nhẹ phía trên, chữ vàng cổ #e6d9a8, phụ đề #9b937e (contrast ≥ 4.5:1), tiêu đề Georgia uppercase letter-spacing 0.08em, hairline 1px #b3a05e, nút chỉ viền không nền. Nhiều khoảng trống, một điểm nhấn duy nhất mỗi màn hình.">Thiết kế theo Dark Luxe: nền đen ấm #0c0b08 với radial glow vàng rất nhẹ phía trên, chữ vàng cổ #e6d9a8, phụ đề #9b937e (contrast ≥ 4.5:1), tiêu đề Georgia uppercase letter-spacing 0.08em, hairline 1px #b3a05e, nút chỉ viền không nền. Nhiều khoảng trống, một điểm nhấn duy nhất mỗi màn hình.</div>
+        <button class="copy">Copy prompt</button>
+      </div>
+    </article>
+
+    <!-- 9 Y2K -->
+    <article class="spec" id="y2k">
+      <div class="stage s-y2k" role="img" aria-label="Demo Y2K: chữ gradient, thẻ bóng bẩy, ánh kim loại">
+        <span class="y2k-spark" style="top:14%;left:12%">✦</span>
+        <span class="y2k-spark" style="top:20%;right:14%">✧</span>
+        <span class="y2k-spark" style="bottom:16%;left:20%">✧</span>
+        <div class="y2k-card">
+          <h4>Chào năm 2000!</h4>
+          <p>Gradient chữ, bóng ánh kim, ánh sao lấp lánh</p>
+          <span class="y2k-btn y-btn">Nghe MP3</span>
+        </div>
+      </div>
+      <div class="meta">
+        <h3>Y2K Revival <span class="yr">2022 → ngách ổn định</span></h3>
+        <p>Chữ gradient cắt (clipped gradient text), pastel ánh kim, ánh sao, bo pill — hoài niệm thời kỳ đẹp lãng mạn của web.</p>
+        <p class="use">Phù hợp: microsite chiến dịch, âm nhạc, thời trang, sản phẩm giới trẻ. <strong>Tránh</strong> mọi nơi mà lòng tin là yếu tố quyết định chuyển đổi.</p>
+        <div class="prompt" data-prompt="Thiết kế theo Y2K Revival: nền gradient pastel xanh-hồng-tím, card trắng mờ viền tím #c9b6ff với outer glow và inner glow, tiêu đề gradient (background-clip: text) 3 màu #7c6cf0→#e05fa8→#4d9ffe, nút pill ánh kim, điểm sao ✦ trang trí. Chỉ dùng cho microsite chiến dịch, không dùng cho trang tin cậy.">Thiết kế theo Y2K Revival: nền gradient pastel xanh-hồng-tím, card trắng mờ viền tím #c9b6ff với outer glow và inner glow, tiêu đề gradient (background-clip: text) 3 màu #7c6cf0→#e05fa8→#4d9ffe, nút pill ánh kim, điểm sao ✦ trang trí. Chỉ dùng cho microsite chiến dịch, không dùng cho trang tin cậy.</div>
+        <button class="copy">Copy prompt</button>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap">
+  <p>Biên soạn dựa theo <a href="https://theplusaddons.com/blog/web-design-trends-2026/">Web Design Trends 2026</a>, <a href="https://superdesign.dev/styles">Design Styles Encyclopedia</a> và <a href="https://github.com/buracules/ui-styles">ui-styles</a> · Demo CSS thuần, không phụ thuộc thư viện ngoài.</p>
+</footer>
+
+<script>
+document.querySelectorAll('.copy').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var p = btn.parentElement.querySelector('.prompt').textContent;
+    var done = function(){ var t=btn.textContent; btn.textContent='✓ Đã copy!'; btn.disabled=true;
+      setTimeout(function(){ btn.textContent='Copy prompt'; btn.disabled=false; },1600); };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(p).then(done).catch(function(){fallback();});
+    } else fallback();
+    function fallback(){
+      var r=document.createRange(); r.selectNodeContents(btn.parentElement.querySelector('.prompt'));
+      var s=getSelection(); s.removeAllRanges(); s.addRange(r);
+      try{document.execCommand('copy');}catch(e){}
+      s.removeAllRanges(); done();
+    }
+  });
+});
+</script>
+</body>
+</html>
