@@ -59,9 +59,10 @@ body{
 }
 /* ============ BỐ CỤC ============ */
 .wrap{max-width:1120px;margin:0 auto;padding:0 var(--sp-2)}
-section{padding:var(--sp-6) 0}
-section + section{padding-top:calc(var(--sp-6) + 24px)}
-#thong-ke{padding-top:var(--sp-3)}
+section{padding:calc(var(--sp-6) + 20px) 0}
+section + section{padding-top:calc(var(--sp-6) + 44px)}
+#thong-ke{padding-top:calc(var(--sp-3) + 12px)}
+.stats{max-width:960px;margin:0 auto}
 h1,h2{font-weight:800;letter-spacing:-.02em;line-height:1.18}
 h1{font-size:clamp(2rem,6vw,3.4rem)}
 h2{font-size:clamp(1.4rem,4.5vw,2.1rem);margin-bottom:var(--sp-3)}
@@ -116,13 +117,29 @@ header{position:sticky;top:12px;z-index:50;padding:0 var(--sp-2)}
 .search input::placeholder{color:rgba(255,255,255,.6)}
 .search input:focus{outline:none}
 .search:focus-within{border-color:rgba(255,255,255,.7)}
-/* ============ DẢI ẢNH CHẠY ============ */
-.marquee{overflow:hidden;position:relative;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.marquee-track{display:flex;gap:var(--sp-3);width:max-content;animation:scrollx 42s linear infinite}
-.marquee:hover .marquee-track{animation-play-state:paused}
-.marquee img{height:230px;width:auto;border-radius:var(--radius);
-  border:1px solid var(--glass-border);box-shadow:var(--shadow),inset 0 1px 0 var(--glass-highlight);
-  object-fit:cover;background:var(--glass)}
+/* ============ DẢI ẢNH CHẠY KIỂU CUỐN PHIM ============ */
+.film{overflow:hidden;position:relative;border-radius:var(--radius);
+  background:linear-gradient(180deg,#140b30,#241552 55%,#140b30);
+  padding:26px 0;box-shadow:var(--shadow)}
+.film::before,.film::after{content:'';position:absolute;left:0;right:0;height:12px;
+  background:repeating-linear-gradient(90deg,transparent 0 14px,rgba(255,255,255,.5) 14px 30px);
+  border-radius:3px;opacity:.75}
+.film::before{top:7px}.film::after{bottom:7px}
+.film-track{display:flex;gap:20px;width:max-content;animation:scrollx 58s linear infinite}
+.film.reverse .film-track{animation-direction:reverse}
+.film:hover .film-track{animation-play-state:paused}
+.frame{position:relative;border-radius:14px;overflow:hidden;flex:none;
+  border:1px solid rgba(255,255,255,.22)}
+.frame img{height:240px;width:auto;display:block;background:#1a1040}
+.frame figcaption{position:absolute;left:10px;right:10px;bottom:10px;padding:9px 14px;
+  border-radius:11px;background:rgba(255,255,255,.14);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  color:#fff;font-size:.86rem;font-weight:500;
+  border:1px solid rgba(255,255,255,.25);
+  box-shadow:0 4px 18px rgba(20,12,60,.35)}
+/* viền mờ mềm quanh khung ảnh */
+.frame::after{content:'';position:absolute;inset:0;pointer-events:none;
+  box-shadow:inset 0 0 46px 20px rgba(16,9,40,.5);border-radius:14px}
 @keyframes scrollx{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 /* ============ VIDEO ============ */
 .video-frame{max-width:860px;margin:0 auto;border-radius:var(--radius);overflow:hidden}
@@ -211,7 +228,9 @@ footer.site a{color:#fff}
   .split{grid-template-columns:1.1fr 1fr}
 }
 @media (max-width:639px){
-  .marquee img{height:150px}
+  .frame img{height:150px}
+  .frame figcaption{font-size:.76rem;padding:7px 10px}
+  .film{padding:20px 0}
   .video-frame{margin:0 var(--sp-2)}
 }
 </style>
@@ -270,21 +289,39 @@ footer.site a{color:#fff}
     </div>
   </section>
 
-  <!-- DẢI ẢNH CHẠY -->
-  <section class="marquee" id="anh" aria-label="Hình ảnh Tuyên Quang">
-    <div class="marquee-track">
-      <img src="/stock/tuyen-quang-1.jpg" alt="Thành phố Tuyên Quang" loading="lazy">
-      <img src="/stock/tan-trao-di-san.jpg" alt="Đình Tân Trào, di tích lịch sử" loading="lazy">
-      <img src="/stock/da-tan-trao.jpg" alt="Cây đa lịch sử Tân Trào" loading="lazy">
-      <img src="/stock/na-hang-thac.jpg" alt="Sông nước Tuyên Quang" loading="lazy">
-      <img src="/stock/tuyen-quang-thien-nhien.jpg" alt="Thiên nhiên Tuyên Quang" loading="lazy">
-      <img src="/stock/tuyen-quang-1.jpg" alt="" aria-hidden="true" loading="lazy">
-      <img src="/stock/tan-trao-di-san.jpg" alt="" aria-hidden="true" loading="lazy">
-      <img src="/stock/da-tan-trao.jpg" alt="" aria-hidden="true" loading="lazy">
-      <img src="/stock/na-hang-thac.jpg" alt="" aria-hidden="true" loading="lazy">
-      <img src="/stock/tuyen-quang-thien-nhien.jpg" alt="" aria-hidden="true" loading="lazy">
-    </div>
+  <!-- DẢI ẢNH CUỐN PHIM DI TÍCH -->
+  <section class="wrap" id="phim" aria-label="Di tích thắng cảnh Tuyên Quang — Hà Giang">
+    <h2 style="text-align:center">Di sản quê hương qua từng khung hình</h2>
+    <p class="lead" style="text-align:center;margin:0 auto var(--sp-4)">Những thắng cảnh nổi tiếng của Tuyên Quang và Hà Giang — nguồn học liệu trực quan cho bài Giáo dục địa phương.</p>
   </section>
+  <div class="film" aria-label="Hàng ảnh di tích 1">
+    <div class="film-track">
+      <figure class="frame"><img src="/stock/tan-trao-di-san.jpg" alt="Đình Tân Trào" loading="lazy"><figcaption>Đình Tân Trào — nền cách mạng</figcaption></figure>
+      <figure class="frame"><img src="/stock/tuyen-quang-1.jpg" alt="Thành phố Tuyên Quang" loading="lazy"><figcaption>Bờ sông Lô — thành phố Tuyên Quang</figcaption></figure>
+      <figure class="frame"><img src="/stock/ha-giang-dong-van.jpg" alt="Cao nguyên đá Đồng Văn, Hà Giang" loading="lazy"><figcaption>Cao nguyên đá Đồng Văn — Hà Giang</figcaption></figure>
+      <figure class="frame"><img src="/stock/da-tan-trao.jpg" alt="Cây đa Tân Trào" loading="lazy"><figcaption>Cây đa Tân Trào — cổ tích lịch sử</figcaption></figure>
+      <figure class="frame"><img src="/stock/na-hang-thac.jpg" alt="Sông nước Tuyên Quang" loading="lazy"><figcaption>Sông nước vùng cao Tuyên Quang</figcaption></figure>
+      <figure class="frame" aria-hidden="true"><img src="/stock/tan-trao-di-san.jpg" alt="" loading="lazy"><figcaption>Đình Tân Trào — nền cách mạng</figcaption></figure>
+      <figure class="frame" aria-hidden="true"><img src="/stock/tuyen-quang-1.jpg" alt="" loading="lazy"><figcaption>Bờ sông Lô — thành phố Tuyên Quang</figcaption></figure>
+      <figure class="frame" aria-hidden="true"><img src="/stock/ha-giang-dong-van.jpg" alt="" loading="lazy"><figcaption>Cao nguyên đá Đồng Văn — Hà Giang</figcaption></figure>
+      <figure class="frame" aria-hidden="true"><img src="/stock/da-tan-trao.jpg" alt="" loading="lazy"><figcaption>Cây đa Tân Trào — cổ tích lịch sử</figcaption></figure>
+      <figure class="frame" aria-hidden="true"><img src="/stock/na-hang-thac.jpg" alt="" loading="lazy"><figcaption>Sông nước vùng cao Tuyên Quang</figcaption></figure>
+    </div>
+  </div>
+  <div class="film reverse" style="margin-top:20px" aria-label="Hàng ảnh di tích 2">
+    <div class="film-track">
+      <figure class="frame"><img src="/stock/lung-cu-co-flag.jpg" alt="Cột cờ Lũng Cú, Hà Giang" loading="lazy"><figcaption>Cột cờ Lũng Cú — cực Bắc tổ quốc</figcaption></figure>
+      <figure class="frame"><img src="/stock/tuyen-quang-thien-nhien.jpg" alt="Thiên nhiên Tuyên Quang" loading="lazy"><figcaption>Rừng núi thịnh vượng — Tuyên Quang</figcaption></figure>
+      <figure class="frame"><img src="/stock/na-hang-thac.jpg" alt="Chiềng sino Na Hang" loading="lazy"><figcaption>Hồ Na Hang — Đà Lạt của núi rừng</figcaption></figure>
+      <figure class="frame"><img src="/stock/ha-giang-dong-van.jpg" alt="Sủng lũng karst Hà Giang" loading="lazy"><figcaption>Sinh lung vùng đá vôi Hà Giang</figcaption></figure>
+      <figure class="frame"><img src="/stock/tan-trao-di-san.jpg" alt="Khu di tích Tân Trào" loading="lazy"><figcaption>Khu di tích quốc gia đặc biệt Tân Trào</figcaption></figure>
+      <figure class="frame" aria-hidden="true"><img src="/stock/lung-cu-co-flag.jpg" alt="" loading="lazy"><figcaption>Cột cờ Lũng Cú — cực Bắc tổ quốc</figcaption></figure>
+      <figure class="frame" aria-hidden="true"><img src="/stock/tuyen-quang-thien-nhien.jpg" alt="" loading="lazy"><figcaption>Rừng núi thịnh vượng — Tuyên Quang</figcaption></figure>
+      <figure class="frame" aria-hidden="true"><img src="/stock/na-hang-thac.jpg" alt="" loading="lazy"><figcaption>Hồ Na Hang — Đà Lạt của núi rừng</figcaption></figure>
+      <figure class="frame" aria-hidden="true"><img src="/stock/ha-giang-dong-van.jpg" alt="" loading="lazy"><figcaption>Sinh lung vùng đá vôi Hà Giang</figcaption></figure>
+      <figure class="frame" aria-hidden="true"><img src="/stock/tan-trao-di-san.jpg" alt="" loading="lazy"><figcaption>Khu di tích quốc gia đặc biệt Tân Trào</figcaption></figure>
+    </div>
+  </div>
 
   <!-- KHỐI LỚP -->
   <section class="wrap" id="khoi-lop">

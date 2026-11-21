@@ -6,3 +6,5 @@
 - na-hang-thac.jpg: Photo by 12019 on Pixabay (https://pixabay.com/photos/vietnam-boats-life-jackets-forest-2681566/)
 - hoc-sinh-viet-nam.jpg: Photo by JhonDL on Pixabay (https://pixabay.com/photos/education-student-boy-classroom-3670453/)
 - tuyen-quang-thien-nhien.jpg: Photo by Quangpraha on Pixabay (https://pixabay.com/photos/pretty-forest-mountain-landscape-3490085/)
+- ha-giang-dong-van.jpg: Karst@SinhLung DongVan HaGiang, Public domain (Wikimedia Commons) https://commons.wikimedia.org/wiki/File:Karst@SinhLung_DongVan_HaGiang.jpg
+- lung-cu-co-flag.jpg: Cột cờ Lũng Cú - Hà Giang, Public domain (Wikimedia Commons) https://commons.wikimedia.org/wiki/File:C%E1%BB%99t_c%E1%BB%9D_L%C5%A9ng_C%C3%BA_-_H%C3%A0_Giang.JPG
