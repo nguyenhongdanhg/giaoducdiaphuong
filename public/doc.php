@@ -46,7 +46,7 @@ function render_blocks(string $json): string {
 <title><?= e($book['title']) ?> — Trình đọc</title><link rel="stylesheet" href="/assets/css/style.css"></head>
 <body class="reader-body">
 <header class="reader-header">
-  <a href="/thu-vien.php">← Thư viện</a>
+  <a class="back" href="/thu-vien.php">← Thư viện</a>
   <strong><?= e($book['title']) ?></strong>
   <?php if ($book['source_ref']): ?><span class="sourceref">Nguồn: <?= e($book['source_ref']) ?></span><?php endif; ?>
 </header>
@@ -90,4 +90,5 @@ function render_blocks(string $json): string {
     </nav>
   </main>
 </div>
+<footer class="site-footer" style="padding:16px"><div class="bottom">© <?= date('Y') ?> Giaoducdiaphuong.com — Nguồn học liệu được ghi rõ trên từng trang</div></footer>
 </body></html>
