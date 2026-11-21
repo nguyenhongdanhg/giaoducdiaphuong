@@ -1,0 +1,9 @@
+# Chuyển mọi request về file PHP tương ứng (không cần rewrite vì dùng trực tiếp file)
+# Bật UTF-8 mặc định
+AddDefaultCharset UTF-8
+
+# Chống liệt kê thư mục
+Options -Indexes
+
+# Trang lỗi 404 về trang chủ
+ErrorDocument 404 /index.php
