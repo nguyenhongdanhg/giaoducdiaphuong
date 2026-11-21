@@ -1,0 +1,143 @@
+<?php
+require __DIR__.'/_bootstrap.php';
+admin_header('Quản lý sách', 'books');
+
+$msg = null; $err = null;
+$grades = db()->query("SELECT * FROM grades ORDER BY id")->fetchAll();
+$topics = db()->query("SELECT * FROM topics ORDER BY title")->fetchAll();
+
+// ===== Lưu (thêm/sửa) =====
+if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['save'])) {
+    $id = (int)($_POST['id'] ?? 0);
+    $fields = [
+        'title' => trim($_POST['title'] ?? ''),
+        'source_type' => ($_POST['source_type'] ?? '') === 'nguon' ? 'nguon' : 'hop_nhat',
+        'source_ref' => trim($_POST['source_ref'] ?? '') ?: null,
+        'grade_id' => ($_POST['grade_id'] ?? '') !== '' ? (int)$_POST['grade_id'] : null,
+        'topic_id' => ($_POST['topic_id'] ?? '') !== '' ? (int)$_POST['topic_id'] : null,
+        'description' => trim($_POST['description'] ?? '') ?: null,
+    ];
+    if ($fields['title'] === '') {
+        $err = 'Tên sách không được để trống.';
+    } elseif ($id) {
+        $st = db()->prepare("UPDATE books SET title=?,source_type=?,source_ref=?,grade_id=?,topic_id=?,description=? WHERE id=?");
+        $st->execute([...array_values($fields), $id]);
+        audit('sua', 'book', $id, $fields['title']);
+        $msg = 'Đã cập nhật sách.';
+    } else {
+        $st = db()->prepare("INSERT INTO books (title,source_type,source_ref,grade_id,topic_id,description,status,created_by) VALUES (?,?,?,?,?,?, 'nhap', ?)");
+        $st->execute([...array_values($fields), $_SESSION['uid']]);
+        $id = (int)db()->lastInsertId();
+        audit('tao', 'book', $id, $fields['title']);
+        $msg = 'Đã tạo sách mới.';
+    }
+}
+
+// ===== Đổi trạng thái (quy trình) =====
+if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['book_id'], $_POST['action'])) {
+    $transitions = ['gui_duyet'=>['nhap','cho_duyet'], 'duyet'=>['cho_duyet','da_duyet'], 'xuat_ban'=>['da_duyet','da_xuat_ban'], 'tra_lai'=>['cho_duyet','nhap']];
+    $act = $_POST['action'];
+    if (isset($transitions[$act])) {
+        // duyệt/xuất bản cần quyền kiểm duyệt hoặc admin
+        if (in_array($act, ['duyet','xuat_ban'])) require_role(['admin','kiem_duyet']);
+        [$from, $to] = $transitions[$act];
+        $bid = (int)$_POST['book_id'];
+        // lưu phiên bản trước khi xuất bản
+        if ($act === 'xuat_ban') {
+            $g = db()->prepare("SELECT * FROM books WHERE id=?"); $g->execute([$bid]); $b = $g->fetch();
+            db()->prepare("INSERT INTO book_versions (book_id,snapshot,note,created_by) VALUES (?,?,?,?)")
+               ->execute([$bid, json_encode($b, JSON_UNESCAPED_UNICODE), 'xuat_ban', $_SESSION['uid']]);
+        }
+        db()->prepare("UPDATE books SET status=? WHERE id=? AND status=?")->execute([$to, $bid, $from]);
+        audit($act, 'book', $bid);
+        $msg = 'Đã chuyển trạng thái.';
+    }
+}
+
+// ===== Xóa =====
+if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['delete'])) {
+    require_role(['admin']);
+    $bid = (int)$_POST['delete'];
+    db()->prepare("DELETE FROM books WHERE id=?")->execute([$bid]);
+    audit('xoa', 'book', $bid);
+    $msg = 'Đã xóa sách.';
+}
+
+$edit = null;
+if (isset($_GET['edit'])) {
+    $st = db()->prepare("SELECT * FROM books WHERE id=?"); $st->execute([(int)$_GET['edit']]); $edit = $st->fetch();
+}
+flash($msg); flash($err, true);
+?>
+<div class="panel">
+  <h2><?= $edit ? '✏️ Sửa sách' : '➕ Thêm sách mới' ?></h2>
+  <form method="post">
+    <input type="hidden" name="id" value="<?= (int)($edit['id'] ?? 0) ?>">
+    <div class="form-grid">
+      <label class="f full">Tên sách *
+        <input class="txt" name="title" required value="<?= e($edit['title'] ?? '') ?>">
+      </label>
+      <label class="f">Loại học liệu
+        <select class="sel" name="source_type">
+          <option value="hop_nhat" <?= ($edit['source_type'] ?? '')==='hop_nhat'?'selected':'' ?>>Nội dung hợp nhất</option>
+          <option value="nguon" <?= ($edit['source_type'] ?? '')==='nguon'?'selected':'' ?>>Tài liệu nguồn</option>
+        </select>
+      </label>
+      <label class="f">Lớp
+        <select class="sel" name="grade_id">
+          <option value="">—</option>
+          <?php foreach ($grades as $g): ?><option value="<?= $g['id'] ?>" <?= ($edit['grade_id'] ?? '')==$g['id']?'selected':'' ?>><?= e($g['name']) ?></option><?php endforeach; ?>
+        </select>
+      </label>
+      <label class="f">Chủ đề
+        <select class="sel" name="topic_id">
+          <option value="">—</option>
+          <?php foreach ($topics as $t): ?><option value="<?= $t['id'] ?>" <?= ($edit['topic_id'] ?? '')==$t['id']?'selected':'' ?>><?= e($t['title']) ?></option><?php endforeach; ?>
+        </select>
+      </label>
+      <label class="f full">Nguồn đối chiếu (sách / phiên bản / trang)
+        <input class="txt" name="source_ref" value="<?= e($edit['source_ref'] ?? '') ?>" placeholder="VD: Bản in GDĐP lớp 4, trang 3-10">
+      </label>
+      <label class="f full">Mô tả
+        <textarea class="ta" name="description" rows="2"><?= e($edit['description'] ?? '') ?></textarea>
+      </label>
+    </div>
+    <div class="toolbar" style="margin-top:14px">
+      <button class="btn" name="save" value="1"><?= $edit ? 'Lưu thay đổi' : 'Tạo sách' ?></button>
+      <?php if ($edit): ?><a class="btn gray" href="books.php">Bỏ sửa</a><?php endif; ?>
+    </div>
+  </form>
+</div>
+
+<div class="panel">
+  <h2>Danh sách sách</h2>
+  <table class="list">
+    <tr><th>Tên sách</th><th>Lớp</th><th>Loại</th><th>Trạng thái</th><th>Thao tác</th></tr>
+    <?php
+    $rows = db()->query("SELECT b.*, g.name gn FROM books b LEFT JOIN grades g ON g.id=b.grade_id ORDER BY b.id DESC")->fetchAll();
+    foreach ($rows as $b): ?>
+    <tr>
+      <td><a href="books.php?edit=<?= $b['id'] ?>"><strong><?= e($b['title']) ?></strong></a></td>
+      <td><?= e($b['gn'] ?: '—') ?></td>
+      <td><?= $b['source_type']==='nguon' ? 'Nguồn' : 'Hợp nhất' ?></td>
+      <td><span class="badge badge-<?= e($b['status']) ?>"><?= e($b['status']) ?></span></td>
+      <td class="toolbar">
+        <?php if ($b['status']==='nhap'): ?>
+          <form method="post"><input type="hidden" name="book_id" value="<?= $b['id'] ?>"><button class="btn sm" name="action" value="gui_duyet">Gửi duyệt</button></form>
+        <?php elseif ($b['status']==='cho_duyet'): ?>
+          <form method="post" class="toolbar"><input type="hidden" name="book_id" value="<?= $b['id'] ?>">
+            <button class="btn green sm" name="action" value="duyet">Duyệt</button>
+            <button class="btn gray sm" name="action" value="tra_lai">Trả lại</button></form>
+        <?php elseif ($b['status']==='da_duyet'): ?>
+          <form method="post"><input type="hidden" name="book_id" value="<?= $b['id'] ?>"><button class="btn green sm" name="action" value="xuat_ban">Xuất bản</button></form>
+        <?php endif; ?>
+        <a class="btn gray sm" href="/doc.php?book=<?= $b['id'] ?>" target="_blank">Xem</a>
+        <?php if ($U['role']==='admin'): ?>
+        <form method="post" onsubmit="return confirm('Xóa sách vĩnh viễn?')"><button class="btn red sm" name="delete" value="<?= $b['id'] ?>">Xóa</button></form>
+        <?php endif; ?>
+      </td>
+    </tr>
+    <?php endforeach; ?>
+  </table>
+</div>
+<?php admin_footer();
