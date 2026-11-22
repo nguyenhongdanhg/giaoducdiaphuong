@@ -16,16 +16,17 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['save'])) {
         'grade_id' => ($_POST['grade_id'] ?? '') !== '' ? (int)$_POST['grade_id'] : null,
         'topic_id' => ($_POST['topic_id'] ?? '') !== '' ? (int)$_POST['topic_id'] : null,
         'description' => trim($_POST['description'] ?? '') ?: null,
+        'cover_image' => trim($_POST['cover_image'] ?? '') ?: null,
     ];
     if ($fields['title'] === '') {
         $err = 'Tên sách không được để trống.';
     } elseif ($id) {
-        $st = db()->prepare("UPDATE books SET title=?,source_type=?,source_ref=?,grade_id=?,topic_id=?,description=? WHERE id=?");
+        $st = db()->prepare("UPDATE books SET title=?,source_type=?,source_ref=?,grade_id=?,topic_id=?,description=?,cover_image=? WHERE id=?");
         $st->execute([...array_values($fields), $id]);
         audit('sua', 'book', $id, $fields['title']);
         $msg = 'Đã cập nhật sách.';
     } else {
-        $st = db()->prepare("INSERT INTO books (title,source_type,source_ref,grade_id,topic_id,description,status,created_by) VALUES (?,?,?,?,?,?, 'nhap', ?)");
+        $st = db()->prepare("INSERT INTO books (title,source_type,source_ref,grade_id,topic_id,description,cover_image,status,created_by) VALUES (?,?,?,?,?,?,?, 'nhap', ?)");
         $st->execute([...array_values($fields), $_SESSION['uid']]);
         $id = (int)db()->lastInsertId();
         audit('tao', 'book', $id, $fields['title']);
@@ -98,9 +99,17 @@ flash($msg); flash($err, true);
       <label class="f full">Nguồn đối chiếu (sách / phiên bản / trang)
         <input class="txt" name="source_ref" value="<?= e($edit['source_ref'] ?? '') ?>" placeholder="VD: Bản in GDĐP lớp 4, trang 3-10">
       </label>
+      <label class="f full">Ảnh bìa (URL — để trống sẽ tự sinh bìa màu)
+        <input class="txt" name="cover_image" value="<?= e($edit['cover_image'] ?? '') ?>" placeholder="https://…/bia-sach.jpg hoặc /stock/tuyen-quang-1.jpg">
+      </label>
       <label class="f full">Mô tả
         <textarea class="ta" name="description" rows="2"><?= e($edit['description'] ?? '') ?></textarea>
       </label>
+      <?php if (!empty($edit['cover_image'])): ?>
+      <label class="f full">Xem trước bìa hiện tại
+        <img src="<?= e($edit['cover_image']) ?>" alt="" style="max-width:140px;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.15)">
+      </label>
+      <?php endif; ?>
     </div>
     <div class="toolbar" style="margin-top:14px">
       <button class="btn" name="save" value="1"><?= $edit ? 'Lưu thay đổi' : 'Tạo sách' ?></button>

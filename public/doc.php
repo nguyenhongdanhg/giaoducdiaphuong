@@ -64,34 +64,74 @@ function render_blocks(string $json): string {
 </header>
 
 <?php if ($overview): ?>
-<main style="max-width:1080px;margin:0 auto;padding:28px 18px 40px">
-  <section style="border-radius:18px;padding:34px 30px;color:#fff;background:linear-gradient(135deg,#0f3dba,#1e63d0 55%,#7c3aed);box-shadow:0 18px 40px rgba(15,61,186,.28)">
-    <p style="margin:0 0 6px;opacity:.85;font-size:.9rem;font-weight:600;letter-spacing:.04em">SÁCH GIÁO DỤC ĐỊA PHƯƠNG<?= $book['grade_name'] ? ' · '.e($book['grade_name']) : '' ?></p>
-    <h1 style="margin:0 0 10px;font-size:1.7rem"><?= e($book['title']) ?></h1>
-    <p style="margin:0;opacity:.92"><?= e($book['description'] ?: 'Thư viện học liệu số — nội dung bám sát chương trình Giáo dục địa phương.') ?></p>
-    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:18px">
-      <span style="background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:6px 14px;font-size:.85rem">📖 <?= count($pages) ?> bài học</span>
-      <span style="background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:6px 14px;font-size:.85rem"><?= $book['source_type']==='nguon' ? '📄 Tài liệu nguồn' : '🔀 Nội dung hợp nhất' ?></span>
-      <?php if ($book['source_ref']): ?><span style="background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:6px 14px;font-size:.85rem">Nguồn: <?= e($book['source_ref']) ?></span><?php endif; ?>
+<nav class="ht-crumb" style="max-width:1080px;margin:0 auto;padding:14px 18px 0;font-size:.88rem;color:#667085">
+  <a href="/thu-vien.php" style="color:#0f3dba;text-decoration:none">Sách điện tử</a>
+  <?php if ($book['grade_name']): ?> › <a href="/thu-vien.php?lop=<?= $book['grade_id'] ?>" style="color:#0f3dba;text-decoration:none"><?= e($book['grade_name']) ?></a><?php endif; ?>
+  › <span style="color:#29303e"><?= e($book['title']) ?></span>
+</nav>
+<main style="max-width:1080px;margin:0 auto;padding:20px 18px 40px;display:grid;grid-template-columns:260px 1fr;gap:34px;align-items:start" id="bookHead">
+  <div>
+    <div style="aspect-ratio:3/4;border-radius:12px;overflow:hidden;box-shadow:0 12px 28px rgba(30,40,80,.2);display:grid;place-items:center;color:#fff;font-weight:800;font-size:1.3rem;text-align:center;padding:16px;background:linear-gradient(160deg,#0f3dba,#7c3aed)">
+      <?php if ($book['cover_image']): ?><img src="<?= e($book['cover_image']) ?>" alt="Bìa <?= e($book['title']) ?>" style="width:100%;height:100%;object-fit:cover">
+      <?php else: ?><?= e(mb_substr($book['title'],0,40)) ?><?php endif; ?>
     </div>
-    <a href="?book=<?= $bookId ?>&p=<?= $pages[0]['page_no'] ?>" style="display:inline-block;margin-top:20px;background:#fff;color:var(--blue);font-weight:700;padding:11px 26px;border-radius:999px;text-decoration:none">📖 Đọc từ đầu</a>
-  </section>
+  </div>
+  <div>
+    <h1 style="margin:0 0 6px;font-size:1.75rem;color:#1d2433"><?= e($book['title']) ?></h1>
+    <p style="margin:0 0 12px;color:#98a2b3">Năm xuất bản: <?= (int)substr($book['updated_at'],0,4) ?><?= $book['grade_name'] ? ' · '.e($book['grade_name']) : '' ?></p>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:6px">
+      <span style="background:#e8edfb;color:#0f3dba;border-radius:999px;padding:6px 18px;font-weight:700;font-size:.88rem">Kích hoạt</span>
+      <span style="background:#eef1f6;color:#475467;border-radius:999px;padding:6px 18px;font-size:.88rem"><?= $book['source_type']==='nguon' ? 'Tài liệu nguồn' : 'Nội dung hợp nhất' ?></span>
+    </div>
+    <p style="margin:10px 0 0;color:#475467"><?= e($book['description'] ?: 'Thư viện học liệu số — nội dung bám sát chương trình Giáo dục địa phương.') ?></p>
 
-  <h2 style="color:var(--blue);margin:30px 0 6px">Nội dung sách</h2>
-  <p style="color:var(--muted);margin:0 0 18px">Chọn một chủ đề để bắt đầu học.</p>
-  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px">
-    <?php foreach ($pages as $i => $pg): ?>
-    <a href="?book=<?= $bookId ?>&p=<?= $pg['page_no'] ?>" style="display:flex;gap:14px;align-items:flex-start;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:0 4px 14px rgba(20,40,90,.07);transition:transform .18s,box-shadow .18s" onmouseover="this.style.transform='translateY(-3px)';this.style.boxShadow='0 10px 24px rgba(20,40,90,.13)'" onmouseout="this.style.transform='';this.style.boxShadow='0 4px 14px rgba(20,40,90,.07)'">
-      <span style="flex:none;width:44px;height:44px;display:grid;place-items:center;border-radius:12px;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--blue),#7c3aed)"><?= $i+1 ?></span>
-      <span>
-        <strong style="display:block;margin-bottom:4px"><?= e($pg['title'] ?: '(chưa có tiêu đề)') ?></strong>
-        <span style="color:var(--muted);font-size:.85rem">Bài <?= $i+1 ?> · <?= mb_strlen(trim(strip_tags(render_blocks($pg['content'] ?? '')))) > 0 ? 'có nội dung' : 'chưa soạn' ?></span>
-        <?php if ($pg['needs_review']): ?><span style="display:inline-block;margin-top:6px;background:#fff7ed;color:#b45309;border:1px solid #fdba74;border-radius:999px;padding:2px 10px;font-size:.78rem">🔍 cần kiểm tra</span><?php endif; ?>
-      </span>
-    </a>
-    <?php endforeach; ?>
+    <nav style="display:flex;gap:26px;border-bottom:1px solid #eceef2;margin-top:20px" aria-label="Tab thông tin sách">
+      <a href="#muc-luc" style="padding:12px 2px;font-weight:700;color:#0f3dba;text-decoration:none;border-bottom:3px solid #0f3dba">Mục lục</a>
+      <a href="#thong-tin" style="padding:12px 2px;font-weight:700;color:#667085;text-decoration:none;border-bottom:3px solid transparent">Thông tin</a>
+    </nav>
+
+    <div id="muc-luc" style="margin-top:6px">
+      <?php foreach ($pages as $i => $pg): $hasContent = mb_strlen(trim(strip_tags(render_blocks($pg['content'] ?? '')))) > 0; ?>
+      <details <?= $i===0?'open':'' ?> style="border-bottom:1px solid #eceef2">
+        <summary style="display:flex;justify-content:space-between;align-items:center;padding:15px 4px;cursor:pointer;font-weight:700;color:#0f3dba;list-style:none">
+          <?= e($pg['title'] ?: '(chưa có tiêu đề)') ?>
+          <?php if ($pg['needs_review']): ?><span style="background:#fff7ed;color:#b45309;border:1px solid #fdba74;border-radius:999px;padding:2px 10px;font-size:.78rem">🔍 cần kiểm tra</span><?php endif; ?>
+          <span style="color:#98a2b3">⌄</span>
+        </summary>
+        <div style="background:#eef3fe;border-radius:10px;padding:14px 18px;margin:0 4px 12px">
+          <?php if ($hasContent): ?>
+            <?php foreach (preg_split('/\n/', trim(strip_tags(render_blocks($pg['content'] ?? '')))) as $line): if (trim($line)==='') continue; ?>
+              <div style="padding:5px 0;color:#29303e">Bài <?= $i+1 ?>: <?= e(mb_substr(trim($line),0,60)) ?></div>
+            <?php endforeach; ?>
+          <?php else: ?>
+            <div style="color:#98a2b3">Bài này chưa có nội dung — sẽ sớm cập nhật.</div>
+          <?php endif; ?>
+          <a href="?book=<?= $bookId ?>&p=<?= $pg['page_no'] ?>" style="display:inline-block;margin-top:8px;color:#0f3dba;font-weight:700;text-decoration:none">📖 Đọc bài này →</a>
+        </div>
+      </details>
+      <?php endforeach; ?>
+    </div>
+
+    <div id="thong-tin" style="margin-top:22px;color:#475467;font-size:.95rem">
+      <?php if ($book['source_ref']): ?><p>📚 Nguồn học liệu: <?= e($book['source_ref']) ?></p><?php endif; ?>
+      <p>🏫 Bộ sách: Giáo dục địa phương tỉnh Tuyên Quang<?= $book['grade_name'] ? ' — '.e($book['grade_name']) : '' ?></p>
+      <p>🔁 Cập nhật lần cuối: <?= e(substr($book['updated_at'],0,10)) ?></p>
+    </div>
   </div>
 </main>
+<script>
+// Tab Mục lục / Thông tin chuyển đổi
+document.querySelectorAll('#bookHead nav[aria-label] a').forEach(a=>{
+  a.addEventListener('click',ev=>{
+    ev.preventDefault();
+    document.querySelectorAll('#bookHead nav[aria-label] a').forEach(x=>{x.style.color='#667085';x.style.borderBottom='3px solid transparent';});
+    a.style.color='#0f3dba';a.style.borderBottom='3px solid #0f3dba';
+    const t=a.getAttribute('href');
+    document.getElementById('muc-luc').style.display = t==='#muc-luc'?'block':'none';
+    document.getElementById('thong-tin').style.display = t==='#thong-tin'?'block':'none';
+  });
+});
+</script>
 <?php else: ?>
 <div class="reader-layout">
   <aside class="toc">
