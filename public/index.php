@@ -12,270 +12,215 @@ require $__c;
 <meta name="description" content="Thư viện học liệu số Giáo dục địa phương: sách theo lớp 1–12, bản đồ di sản, ngân hàng câu hỏi — đọc mọi lúc trên mọi thiết bị.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* ============ TOKENS ============ */
+/* ============ TOKENS — biên tập hiện đại, nền sáng ============ */
 :root{
-  --bg-1:#6d28d9;  /* tím */
-  --bg-2:#2563eb;  /* xanh */
-  --bg-3:#ec4899;  /* hồng */
-  --glass:rgba(255,255,255,.14);
-  --glass-strong:rgba(255,255,255,.22);
-  --glass-border:rgba(255,255,255,.35);
-  --glass-highlight:rgba(255,255,255,.55);
-  --text:#ffffff;
-  --muted:rgba(255,255,255,.78);
-  --radius:20px;
-  --radius-sm:14px;
-  --shadow:0 18px 40px rgba(31,17,73,.25);
-  --sp-1:8px; --sp-2:16px; --sp-3:24px; --sp-4:32px; --sp-5:48px; --sp-6:72px;
-  --dur:.28s;
+  --paper:#f7f5f0;      /* nền giấy ấm */
+  --paper-2:#efede5;
+  --ink:#17251f;        /* chữ chính, xanh rêu đậm */
+  --ink-soft:#4c5c54;
+  --green:#0e5a4a;      /* xanh hệ danh mục */
+  --green-deep:#0a3f34;
+  --terra:#d96c3d;      /* cam đất — điểm nhấn */
+  --gold:#c9a227;
+  --card:#ffffff;
+  --line:#e3dfd4;
+  --radius:18px;
+  --radius-sm:12px;
+  --shadow-1:0 2px 8px rgba(23,37,31,.06);
+  --shadow-2:0 16px 40px rgba(23,37,31,.12);
+  --sp-1:8px; --sp-2:16px; --sp-3:24px; --sp-4:32px; --sp-5:48px; --sp-6:88px;
+  --dur:.25s;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
   font-family:'Be Vietnam Pro',system-ui,-apple-system,sans-serif;
-  color:var(--text);
-  background:#4c1d95;
-  min-height:100vh;
-  overflow-x:hidden;
-  line-height:1.55;
+  color:var(--ink);background:var(--paper);
+  min-height:100vh;overflow-x:hidden;line-height:1.6;
+  -webkit-font-smoothing:antialiased;
 }
-/* ============ NỀN AURORA ============ */
-.aurora{position:fixed;inset:0;z-index:-2;
-  background:linear-gradient(135deg,var(--bg-1) 0%,var(--bg-2) 45%,var(--bg-3) 100%);}
-.blob{position:fixed;border-radius:50%;filter:blur(90px);opacity:.55;z-index:-1;
-  animation:drift 18s ease-in-out infinite alternate;}
-.blob-1{width:420px;height:420px;background:#c084fc;top:-120px;left:-100px}
-.blob-2{width:360px;height:360px;background:#60a5fa;top:30%;right:-120px;animation-delay:-6s}
-.blob-3{width:320px;height:320px;background:#f9a8d4;bottom:-100px;left:20%;animation-delay:-12s}
-@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(50px,40px) scale(1.12)}}
-@media (prefers-reduced-motion:reduce){
-  .blob{animation:none}
-  *{transition-duration:.01ms!important;animation-duration:.01ms!important}
-}
-/* ============ THỦY TINH (glass) ============ */
-.glass{
-  background:var(--glass);
-  -webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);
-  border:1px solid var(--glass-border);
-  border-radius:var(--radius);
-  box-shadow:var(--shadow), inset 0 1px 0 var(--glass-highlight);
-}
-/* ============ BỐ CỤC ============ */
-.wrap{max-width:1120px;margin:0 auto;padding:0 var(--sp-2)}
-section{padding:calc(var(--sp-6) + 20px) 0}
-section + section{padding-top:calc(var(--sp-6) + 44px)}
-#thong-ke{padding-top:calc(var(--sp-3) + 12px)}
-.stats{max-width:960px;margin:0 auto}
-h1,h2{font-weight:800;letter-spacing:-.02em;line-height:1.18}
-h1{font-size:clamp(2rem,6vw,3.4rem)}
-h2{font-size:clamp(1.4rem,4.5vw,2.1rem);margin-bottom:var(--sp-3)}
-.lead{color:var(--muted);font-size:clamp(1rem,2.5vw,1.15rem);max-width:56ch}
-.eyebrow{display:inline-flex;align-items:center;gap:var(--sp-1);
-  font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
-  padding:6px 14px;border-radius:999px;margin-bottom:var(--sp-3)}
-/* ============ NÚT PILL ============ */
+@media (prefers-reduced-motion:reduce){*{transition-duration:.01ms!important;animation-duration:.01ms!important}}
+.wrap{max-width:1160px;margin:0 auto;padding:0 var(--sp-3)}
+section{padding:calc(var(--sp-5) + 16px) 0}
+section + section{padding-top:0}
+h1,h2{font-weight:800;letter-spacing:-.025em;line-height:1.12;color:var(--ink)}
+h1{font-size:clamp(2.1rem,5.5vw,3.5rem)}
+h2{font-size:clamp(1.5rem,4vw,2.3rem);margin-bottom:var(--sp-2)}
+h3{font-size:1.06rem;font-weight:700}
+.lead{color:var(--ink-soft);font-size:clamp(1rem,2.2vw,1.13rem);max-width:58ch}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;font-weight:700;
+  letter-spacing:.12em;text-transform:uppercase;color:var(--terra);margin-bottom:var(--sp-3)}
+.kicker::before{content:"";width:28px;height:2px;background:var(--terra);border-radius:2px}
+/* ============ NÚT ============ */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;
-  padding:14px 30px;border-radius:999px;font-weight:600;font-size:1rem;
-  border:1px solid var(--glass-border);cursor:pointer;text-decoration:none;
-  transition:transform var(--dur),background var(--dur),box-shadow var(--dur);
-  min-height:44px;white-space:nowrap}
-.btn-white{background:rgba(255,255,255,.9);color:#5b21b6;
-  box-shadow:0 10px 26px rgba(31,17,73,.3)}
-.btn-white:hover{transform:translateY(-2px);background:#fff}
-.btn-glass{background:var(--glass);color:var(--text);
-  -webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);
-  box-shadow:inset 0 1px 0 var(--glass-highlight)}
-.btn-glass:hover{background:var(--glass-strong);transform:translateY(-2px)}
-.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.btn:active{transform:translateY(0) scale(.98)}
+  padding:13px 26px;border-radius:999px;font-weight:600;font-size:.98rem;
+  border:1.5px solid transparent;cursor:pointer;text-decoration:none;min-height:46px;
+  transition:transform var(--dur),box-shadow var(--dur),background var(--dur),border-color var(--dur);white-space:nowrap}
+.btn-dark{background:var(--green);color:#fff;box-shadow:0 10px 24px rgba(14,90,74,.28)}
+.btn-dark:hover{transform:translateY(-2px);background:var(--green-deep)}
+.btn-terra{background:var(--terra);color:#fff;box-shadow:0 10px 24px rgba(217,108,61,.3)}
+.btn-terra:hover{transform:translateY(-2px);filter:brightness(1.05)}
+.btn-ghost{background:transparent;color:var(--green);border-color:var(--green)}
+.btn-ghost:hover{background:var(--green);color:#fff}
 /* ============ HEADER ============ */
-header{position:sticky;top:12px;z-index:50;padding:0 var(--sp-2)}
-.nav{max-width:1120px;margin:0 auto;display:flex;align-items:center;
-  justify-content:space-between;padding:10px 12px 10px 20px}
-.brand{font-weight:800;font-size:1.05rem;text-decoration:none;color:var(--text);
-  display:flex;align-items:center;gap:10px}
-.brand-mark{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
-  background:rgba(255,255,255,.9);color:#6d28d9;font-size:1rem}
-.nav-links{display:none;gap:var(--sp-3);list-style:none}
-.nav-links a{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:500;
-  padding:8px 4px;transition:color var(--dur)}
-.nav-links a:hover,.nav-links a:focus-visible{color:#fff}
-.nav-cta{display:none}
+header{position:sticky;top:0;z-index:50;background:rgba(247,245,240,.86);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line)}
+.nav{max-width:1160px;margin:0 auto;padding:12px var(--sp-3);
+  display:flex;align-items:center;gap:var(--sp-3)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.02rem;
+  color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+.brand-mark{display:grid;place-items:center;width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--green),#157f68);color:#fff;font-size:1.05rem;
+  box-shadow:var(--shadow-1)}
+.nav-links{display:none;list-style:none;gap:var(--sp-3);margin-left:auto}
+.nav-links a{color:var(--ink-soft);text-decoration:none;font-weight:500;font-size:.94rem;
+  transition:color var(--dur)}
+.nav-links a:hover{color:var(--green)}
+.nav-cta{display:none;margin-left:var(--sp-2);padding:10px 22px;min-height:42px}
+.menu-btn{display:grid;place-items:center;width:44px;height:44px;border-radius:999px;
+  margin-left:auto;background:var(--card);border:1px solid var(--line);color:var(--ink);
+  font-size:1.15rem;cursor:pointer;box-shadow:var(--shadow-1)}
+.mobile-nav{display:none;flex-direction:column;gap:2px;padding:var(--sp-2) var(--sp-3) var(--sp-3);
+  border-bottom:1px solid var(--line);background:var(--paper)}
+.mobile-nav a{color:var(--ink);text-decoration:none;font-weight:600;padding:12px 14px;
+  border-radius:var(--radius-sm);transition:background var(--dur)}
+.mobile-nav a:hover,.mobile-nav a:focus-visible{background:var(--paper-2)}
+.mobile-nav.open{display:flex}
 /* ============ HERO ============ */
-.hero{padding:var(--sp-6) 0;text-align:center}
-.hero .eyebrow{background:var(--glass);border:1px solid var(--glass-border);
-  -webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);
-  box-shadow:inset 0 1px 0 var(--glass-highlight)}
-.hero h1{margin:0 auto var(--sp-3);max-width:18ch;
-  text-shadow:0 4px 24px rgba(31,17,73,.35)}
-.hero h1 em{font-style:normal;
-  background:linear-gradient(90deg,#fbcfe8,#fde68a,#a7f3d0);
-  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.hero .lead{margin:0 auto var(--sp-4)}
-.hero-actions{display:flex;flex-wrap:wrap;gap:var(--sp-2);justify-content:center}
-/* thanh tìm kiếm kính */
-.search{display:flex;gap:8px;align-items:center;margin:var(--sp-4) auto var(--sp-5);
-  max-width:480px;padding:8px 8px 8px 20px;border-radius:999px}
-.search input{flex:1;background:none;border:0;color:#fff;font:inherit;font-size:.95rem;min-width:0}
-.search input::placeholder{color:rgba(255,255,255,.6)}
-.search input:focus{outline:none}
-.search:focus-within{border-color:rgba(255,255,255,.7)}
-/* ============ BANNER SLIDER KIỂU HÀNH TRANG SỐ ============ */
-.ht-banner{max-width:1200px;margin:18px auto 0;overflow:hidden;
-  background:linear-gradient(105deg,#ffd24a 0%,#ffcf3f 55%,#f5b81e 100%);position:relative}
-.ht-slide{display:grid;grid-template-columns:1fr 1.1fr;align-items:center;min-height:300px;padding:30px 46px;gap:24px}
-.ht-kicker{margin:0 0 8px;font-weight:800;color:#b3530a;letter-spacing:.04em;font-size:.95rem}
-.ht-title{margin:0;font-size:2.2rem;line-height:1.15;color:#1d2433;font-weight:900}
-.ht-title em{font-style:normal;color:#b3530a}
-.ht-sub{margin:10px 0 18px;font-size:1.15rem;color:#1d2433;font-weight:600}
-.ht-sub span:nth-child(1){color:#2e9e5b}.ht-sub span:nth-child(2){color:#0f3dba}.ht-sub span:nth-child(3){color:#e0447c}
-.ht-cta{display:inline-block;background:#e53935;color:#fff;font-weight:800;padding:12px 34px;border-radius:10px;text-decoration:none;box-shadow:0 6px 16px rgba(180,40,30,.35)}
-.ht-covers{display:flex;justify-content:center;align-items:flex-end;gap:10px;perspective:600px}
-.ht-book{flex:none;width:104px;height:150px;border-radius:8px;display:grid;place-items:center;text-align:center;
-  color:#fff;font-weight:800;font-size:.9rem;line-height:1.3;box-shadow:0 8px 20px rgba(60,40,0,.3);
-  transform:rotateY(-14deg);border:2px solid rgba(255,255,255,.55)}
-.ht-book.b1{background:linear-gradient(160deg,#2e9e5b,#1d7a43)}.ht-book.b2{background:linear-gradient(160deg,#f5a623,#d67d0a)}
-.ht-book.b3{background:linear-gradient(160deg,#0f3dba,#2857c9)}.ht-book.b4{background:linear-gradient(160deg,#e0447c,#b72e5f)}
-.ht-book.b5{background:linear-gradient(160deg,#0aa2c0,#087f96)}
-.ht-dots{display:flex;justify-content:center;gap:10px;padding:12px 0 14px;background:#fff}
-.ht-dots .dot{width:9px;height:9px;border-radius:50%;border:0;background:#cfd6e2;cursor:pointer;padding:0}
-.ht-dots .dot.on{background:#0f3dba}
-@media (max-width:860px){
-  .ht-slide{grid-template-columns:1fr;padding:24px 20px;min-height:0;text-align:center}
-  .ht-covers{margin-top:8px}
-  .ht-book{width:74px;height:108px;font-size:.72rem}
-  .ht-title{font-size:1.5rem}
-}
-/* ============ DẢI ẢNH CHẠY KIỂU CUỐN PHIM ============ */
-.film{overflow:hidden;position:relative;border-radius:var(--radius);
-  background:linear-gradient(180deg,#140b30,#241552 55%,#140b30);
-  padding:26px 0;box-shadow:var(--shadow)}
-.film::before,.film::after{content:'';position:absolute;left:0;right:0;height:12px;
-  background:repeating-linear-gradient(90deg,transparent 0 14px,rgba(255,255,255,.5) 14px 30px);
-  border-radius:3px;opacity:.75}
-.film::before{top:7px}.film::after{bottom:7px}
-.film-track{display:flex;gap:20px;width:max-content;animation:scrollx 58s linear infinite}
-.film.reverse .film-track{animation-direction:reverse}
+.hero{display:grid;gap:var(--sp-5);align-items:center;padding-top:var(--sp-5)}
+.hero h1 em{font-style:normal;color:var(--green)}
+.hero .lead{margin:var(--sp-3) 0 var(--sp-4)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:var(--sp-4)}
+.search{display:flex;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);
+  border-radius:999px;padding:6px 6px 6px 20px;box-shadow:var(--shadow-1);max-width:560px}
+.search input{flex:1;min-width:0;border:0;outline:0;background:transparent;font:inherit;
+  color:var(--ink);min-height:40px}
+.search input::placeholder{color:#9aa69f}
+.search .btn{padding:10px 22px;min-height:40px}
+/* collage ảnh hero */
+.hero-media{position:relative;display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:200px 200px;gap:12px}
+.hero-media img{width:100%;height:100%;object-fit:cover;border-radius:var(--radius);
+  box-shadow:var(--shadow-2)}
+.hero-media img:first-child{grid-row:1/3}
+.badge-float{position:absolute;left:-14px;bottom:22px;background:var(--card);border:1px solid var(--line);
+  border-radius:14px;padding:12px 18px;box-shadow:var(--shadow-2);display:flex;gap:12px;align-items:center}
+.badge-float b{display:block;font-size:1.35rem;color:var(--green);line-height:1.1}
+.badge-float span{font-size:.78rem;color:var(--ink-soft)}
+/* ============ DÃI PHIM DI TÍCH ============ */
+.film{background:var(--paper-2);border-block:1px solid var(--line);padding:var(--sp-4) 0;overflow:hidden}
+.film-track{display:flex;gap:16px;width:max-content;animation:slide 46s linear infinite}
 .film:hover .film-track{animation-play-state:paused}
-.frame{position:relative;border-radius:14px;overflow:hidden;flex:none;
-  border:1px solid rgba(255,255,255,.22)}
-.frame img{height:240px;width:auto;display:block;background:#1a1040}
-.frame figcaption{position:absolute;left:10px;right:10px;bottom:10px;padding:9px 14px;
-  border-radius:11px;background:rgba(255,255,255,.14);
-  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
-  color:#fff;font-size:.86rem;font-weight:500;
-  border:1px solid rgba(255,255,255,.25);
-  box-shadow:0 4px 18px rgba(20,12,60,.35)}
-/* viền mờ mềm quanh khung ảnh */
-.frame::after{content:'';position:absolute;inset:0;pointer-events:none;
-  box-shadow:inset 0 0 46px 20px rgba(16,9,40,.5);border-radius:14px}
-@keyframes scrollx{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.frame{flex:none;width:270px;background:var(--card);border-radius:var(--radius-sm);overflow:hidden;
+  box-shadow:var(--shadow-1);border:1px solid var(--line)}
+.frame img{width:100%;height:170px;object-fit:cover;display:block}
+.frame figcaption{padding:10px 14px;font-size:.84rem;font-weight:600;color:var(--ink-soft)}
+/* ============ SỐ LIỆU ============ */
+.stats-band{background:var(--green-deep);border-radius:calc(var(--radius) + 6px);
+  padding:var(--sp-5) var(--sp-3);color:#fff;box-shadow:var(--shadow-2)}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-4);max-width:980px;margin:0 auto;text-align:center}
+.stat b{display:block;font-size:clamp(1.7rem,4vw,2.5rem);font-weight:800;color:#f2c94c;line-height:1.1}
+.stat span{font-size:.9rem;color:rgba(255,255,255,.75)}
+/* ============ KHỐI LỚP ============ */
+.grades{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.grade{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+  padding:18px 8px;border-radius:var(--radius-sm);background:var(--card);border:1px solid var(--line);
+  text-decoration:none;color:var(--ink);font-weight:700;font-size:.94rem;
+  box-shadow:var(--shadow-1);transition:transform var(--dur),border-color var(--dur),background var(--dur)}
+.grade small{font-weight:500;color:var(--ink-soft);font-size:.72rem}
+.grade:hover{transform:translateY(-3px);border-color:var(--green);background:#f0f7f4}
+.grade[aria-pressed="true"]{background:var(--green);color:#fff;border-color:var(--green)}
+.grade[aria-pressed="true"] small{color:rgba(255,255,255,.75)}
+/* ============ SÁCH ============ */
+.books{display:grid;grid-template-columns:1fr;gap:var(--sp-3)}
+.book{display:flex;gap:var(--sp-3);align-items:stretch;background:var(--card);
+  border:1px solid var(--line);border-radius:var(--radius);padding:var(--sp-3);
+  box-shadow:var(--shadow-1);transition:transform var(--dur),box-shadow var(--dur)}
+.book:hover{transform:translateY(-4px);box-shadow:var(--shadow-2)}
+.cover{flex:none;width:104px;aspect-ratio:3/4;border-radius:10px;display:grid;place-items:center;
+  text-align:center;color:#fff;font-weight:800;font-size:.85rem;padding:10px;line-height:1.3;
+  box-shadow:var(--shadow-1)}
+.cover-1{background:linear-gradient(150deg,#0e5a4a,#157f68)}
+.cover-2{background:linear-gradient(150deg,#b34a22,#d96c3d)}
+.cover-3{background:linear-gradient(150deg,#8a6d0d,#c9a227)}
+.book h3{margin-bottom:4px}
+.book p{font-size:.88rem;color:var(--ink-soft);margin-bottom:8px}
+.tag{display:inline-block;font-size:.74rem;font-weight:600;color:var(--green);
+  background:#e7f2ee;border-radius:999px;padding:4px 12px}
 /* ============ VIDEO ============ */
-.video-frame{max-width:860px;margin:0 auto;border-radius:var(--radius);overflow:hidden}
-#video{margin-bottom:calc(var(--sp-6) + 40px)}
-#video .video-frame{margin-top:var(--sp-4)}
+.video-frame{max-width:880px;margin:0 auto;border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow-2);border:1px solid var(--line);background:var(--card)}
 .video-frame .inner{position:relative;padding-top:56.25%}
 .video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-/* ============ THỐNG KÊ ============ */
-.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-2)}
-.stat{padding:var(--sp-3);text-align:center}
-.stat b{display:block;font-size:clamp(1.5rem,5vw,2.2rem);font-weight:800;
-  font-variant-numeric:tabular-nums}
-.stat span{font-size:.85rem;color:var(--muted)}
-/* ============ KHỐI LỚP ============ */
-.grades{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
-.grade{min-width:44px;min-height:44px;display:grid;place-items:center;
-  padding:8px 16px;border-radius:999px;font-weight:600;font-size:.95rem;
-  background:var(--glass);border:1px solid var(--glass-border);color:var(--text);
-  -webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);cursor:pointer;
-  text-decoration:none;
-  box-shadow:inset 0 1px 0 var(--glass-highlight);
-  transition:background var(--dur),transform var(--dur)}
-.grade:hover{background:var(--glass-strong);transform:translateY(-2px)}
-.grade:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.grade[aria-pressed="true"]{background:rgba(255,255,255,.92);color:#5b21b6}
-/* ============ SÁCH NỔI BẬT ============ */
-.books{display:grid;grid-template-columns:1fr;gap:var(--sp-3)}
-.book{padding:var(--sp-3);display:flex;gap:var(--sp-3);align-items:stretch;
-  transition:transform var(--dur),background var(--dur)}
-.book:hover{transform:translateY(-4px);background:var(--glass-strong)}
-.cover{flex:0 0 96px;border-radius:var(--radius-sm);display:grid;place-items:center;
-  padding:12px;text-align:center;font-weight:800;font-size:.85rem;line-height:1.3;
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 10px 22px rgba(31,17,73,.28)}
-.cover-1{background:linear-gradient(160deg,#7c3aed,#4f46e5)}
-.cover-2{background:linear-gradient(160deg,#0ea5e9,#6366f1)}
-.cover-3{background:linear-gradient(160deg,#ec4899,#a855f7)}
-.book h3{font-size:1.02rem;font-weight:600;margin-bottom:4px}
-.book p{font-size:.86rem;color:var(--muted)}
-.book .tag{display:inline-block;margin-top:10px;font-size:.75rem;font-weight:600;
-  padding:3px 10px;border-radius:999px;background:rgba(255,255,255,.18);
-  border:1px solid var(--glass-border)}
-/* ============ TÍNH NĂNG ============ */
+/* ============ TIỆN ÍCH ============ */
 .features{display:grid;grid-template-columns:1fr;gap:var(--sp-3)}
-.feature{padding:var(--sp-3)}
-.feature .ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
-  font-size:1.2rem;background:rgba(255,255,255,.2);
-  border:1px solid var(--glass-border);margin-bottom:var(--sp-2)}
-.feature h3{font-size:1.05rem;font-weight:600;margin-bottom:6px}
-.feature p{font-size:.9rem;color:var(--muted)}
-/* ============ GIỚI THIỆU CÓ ẢNH ============ */
-.split{display:grid;grid-template-columns:1fr;gap:var(--sp-4);align-items:center}
-.split img{width:100%;height:auto;border-radius:var(--radius);display:block;
-  border:1px solid var(--glass-border);box-shadow:var(--shadow)}
-.quote{padding:var(--sp-4);font-size:.95rem}
-.quote footer{margin-top:var(--sp-2);font-size:.82rem;color:var(--muted)}
-/* ============ CTA CUỐI ============ */
-.cta{text-align:center;padding:var(--sp-5) var(--sp-3)}
-.cta h2{max-width:22ch;margin:0 auto var(--sp-2)}
-.cta .lead{margin:0 auto var(--sp-4)}
-/* ============ FOOTER ============ */
-footer.site{padding:var(--sp-5) 0;text-align:center;font-size:.85rem;color:var(--muted)}
-footer.site a{color:#fff}
-/* ============ MOBILE MENU ============ */
-.menu-btn{display:grid;place-items:center;width:44px;height:44px;border-radius:999px;
-  background:var(--glass);border:1px solid var(--glass-border);color:#fff;
-  font-size:1.2rem;cursor:pointer;box-shadow:inset 0 1px 0 var(--glass-highlight)}
-.mobile-nav{display:none;flex-direction:column;gap:4px;margin-top:8px;padding:var(--sp-2)}
-.mobile-nav a{color:#fff;text-decoration:none;font-weight:500;
-  padding:12px 16px;border-radius:var(--radius-sm);transition:background var(--dur)}
-.mobile-nav a:hover,.mobile-nav a:focus-visible{background:rgba(255,255,255,.15)}
-.mobile-nav.open{display:flex}
-
+.feature{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:var(--sp-4) var(--sp-3);box-shadow:var(--shadow-1);
+  transition:transform var(--dur),border-color var(--dur)}
+.feature:hover{transform:translateY(-3px);border-color:var(--terra)}
+.feature .ico{display:grid;place-items:center;width:52px;height:52px;border-radius:14px;
+  background:#e7f2ee;font-size:1.5rem;margin-bottom:var(--sp-2)}
+.feature h3{margin-bottom:6px}
+.feature p{font-size:.92rem;color:var(--ink-soft)}
+/* ============ TRÍCH DẪN ============ */
+.split{display:grid;gap:var(--sp-4);align-items:center}
+.split>img{width:100%;border-radius:var(--radius);box-shadow:var(--shadow-2);aspect-ratio:4/3;object-fit:cover}
+.quote{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--terra);
+  border-radius:var(--radius);padding:var(--sp-4);font-size:1.05rem;font-style:italic;
+  color:var(--ink);box-shadow:var(--shadow-1)}
+.quote footer{margin-top:var(--sp-2);font-size:.86rem;font-style:normal;font-weight:600;color:var(--ink-soft)}
+/* ============ CTA + FOOTER ============ */
+.cta{background:linear-gradient(140deg,var(--green-deep),var(--green));border-radius:calc(var(--radius) + 6px);
+  text-align:center;padding:var(--sp-6) var(--sp-3);color:#fff;box-shadow:var(--shadow-2)}
+.cta h2{color:#fff;max-width:24ch;margin:0 auto var(--sp-2)}
+.cta .lead{color:rgba(255,255,255,.8);margin:0 auto var(--sp-4)}
+.cta .btn-dark{background:#fff;color:var(--green-deep);box-shadow:none}
+.cta .btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.14)}
+.cta-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+footer.site{background:var(--green-deep);color:rgba(255,255,255,.72);
+  padding:var(--sp-5) 0 var(--sp-4);margin-top:var(--sp-6);font-size:.88rem;text-align:center}
+footer.site a{color:#fff;text-decoration:none;font-weight:600}
+footer.site a:hover{text-decoration:underline}
+footer.site .foot-links{display:flex;gap:var(--sp-3);justify-content:center;margin-top:var(--sp-2)}
 /* ============ TABLET ≥ 640 ============ */
 @media (min-width:640px){
-  .wrap{padding:0 var(--sp-3)}
-  .books{grid-template-columns:repeat(2,1fr)}
+  .wrap{padding:0 var(--sp-4)}
+  .nav{padding:14px var(--sp-4)}
+  .grades{grid-template-columns:repeat(6,1fr)}
+  .books{grid-template-columns:1fr}
   .features{grid-template-columns:repeat(2,1fr)}
   .stats{grid-template-columns:repeat(4,1fr)}
-  .cover{flex-basis:110px}
+  .mobile-nav{padding:0 var(--sp-4) var(--sp-3)}
 }
 /* ============ DESKTOP ≥ 1024 ============ */
 @media (min-width:1024px){
   .nav-links,.nav-cta{display:flex}
+  .nav-links{margin-left:auto}
   .menu-btn,.mobile-nav{display:none}
-  .hero{padding-top:var(--sp-6)}
-  .books{grid-template-columns:repeat(3,1fr)}
-  .features{grid-template-columns:repeat(3,1fr)}
-  .split{grid-template-columns:1.1fr 1fr}
+  .hero{grid-template-columns:1.05fr 1fr;padding-top:var(--sp-6)}
+  .books{grid-template-columns:repeat(3,1fr);align-items:stretch}
+  .book{flex-direction:column}
+  .features{grid-template-columns:repeat(4,1fr)}
+  .split{grid-template-columns:1fr 1.1fr}
+  .stats-band{padding:var(--sp-5) var(--sp-5)}
 }
 @media (max-width:639px){
-  .frame img{height:150px}
-  .frame figcaption{font-size:.76rem;padding:7px 10px}
-  .film{padding:20px 0}
-  .video-frame{margin:0 var(--sp-2)}
+  .hero-media{grid-template-rows:160px 160px}
+  .frame{width:220px}
+  .frame img{height:140px}
+  .grades{grid-template-columns:repeat(3,1fr)}
+  .badge-float{left:10px}
 }
 </style>
 </head>
 <body>
-<div class="aurora" aria-hidden="true"></div>
-<div class="blob blob-1" aria-hidden="true"></div>
-<div class="blob blob-2" aria-hidden="true"></div>
-<div class="blob blob-3" aria-hidden="true"></div>
 
 <header>
-  <nav class="nav glass" aria-label="Điều hướng chính">
+  <nav class="nav" aria-label="Điều hướng chính">
     <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">📚</span> Giáo Dục Địa Phương</a>
     <ul class="nav-links">
       <li><a href="#khoi-lop">Khối lớp</a></li>
@@ -284,10 +229,10 @@ footer.site a{color:#fff}
       <li><a href="#gioi-thieu">Giới thiệu</a></li>
       <li><a href="/admin/">Đăng nhập</a></li>
     </ul>
-    <a class="btn btn-white nav-cta" href="/thu-vien.php">Vào thư viện</a>
+    <a class="btn btn-dark nav-cta" href="/thu-vien.php">Vào thư viện</a>
     <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileNav" aria-label="Mở menu">☰</button>
   </nav>
-  <nav class="mobile-nav glass" id="mobileNav" aria-label="Menu di động">
+  <nav class="mobile-nav" id="mobileNav" aria-label="Menu di động">
     <a href="#khoi-lop">Khối lớp</a>
     <a href="#sach">Sách nổi bật</a>
     <a href="#tien-ich">Tiện ích</a>
@@ -301,23 +246,13 @@ footer.site a{color:#fff}
 <?php if ($t === 'html'): ?>
   <?= $body /* HTML tự do, soạn trong quản trị */ ?>
 <?php elseif ($t === 'banner'): ?>
-  <!-- BANNER SLIDER KIỂU HÀNH TRANG SỐ -->
-  <section class="ht-banner" id="banner">
-    <div class="ht-slide">
-      <div class="ht-copy">
-        <p class="ht-kicker"><?= e($s['title'] ?? '') ?></p>
-        <h2 class="ht-title"><?= str_replace(['&lt;em&gt;','&lt;/em&gt;'],['<em>','</em>'], e($s['subtitle'] ?? '')) ?></h2>
-        <p class="ht-sub"><?= e($s['body'] ?? '') ?></p>
-        <?php if ($s['link_url']): ?><a class="ht-cta" href="<?= e($s['link_url']) ?>" id="bannerCta"><?= e($s['link_text'] ?: 'Xem thêm') ?></a><?php endif; ?>
-      </div>
-      <div class="ht-covers" aria-hidden="true">
-        <span class="ht-book b1">TOÁN<br>4</span><span class="ht-book b2">Tiếng Việt<br>4</span><span class="ht-book b3">Lịch sử<br>4</span><span class="ht-book b4">Địa lý<br>4</span><span class="ht-book b5">Tự nhiên<br>4</span>
-      </div>
-    </div>
-    <div class="ht-dots" role="tablist" aria-label="Chọn lớp xem nhanh">
-      <button class="dot on" data-lop="4" aria-label="Lớp 4"></button>
-      <button class="dot" data-lop="8" aria-label="Lớp 8"></button>
-      <button class="dot" data-lop="11" aria-label="Lớp 11"></button>
+  <!-- BANNER NHANH CHỌN LỚP -->
+  <section class="wrap" id="banner" style="padding-top:var(--sp-4)">
+    <div class="cta" style="display:grid;grid-template-columns:1fr;gap:var(--sp-3);text-align:left;padding:var(--sp-4)">
+      <p class="kicker" style="color:#f2c94c;margin:0"><?= e($s['title'] ?? '') ?></p>
+      <h2 style="margin:0"><?= str_replace(['&lt;em&gt;','&lt;/em&gt;'],['<em style="color:#f2c94c;font-style:normal">','</em>'], e($s['subtitle'] ?? '')) ?></h2>
+      <p class="lead" style="margin:0"><?= e($s['body'] ?? '') ?></p>
+      <?php if ($s['link_url']): ?><div><a class="btn btn-terra" href="<?= e($s['link_url']) ?>" id="bannerCta"><?= e($s['link_text'] ?: 'Xem thêm') ?></a></div><?php endif; ?>
     </div>
   </section>
 <?php elseif ($t === 'film'): ?>
@@ -329,27 +264,36 @@ footer.site a{color:#fff}
     </div>
   </div>
 <?php elseif ($t === 'hero'): ?>
-  <!-- HERO -->
+  <!-- HERO: chữ trái, ảnh phải, tìm kiếm nổi bật -->
   <section class="hero wrap" id="top">
-    <span class="eyebrow"><?= e($s['title'] ?? '') ?></span>
-    <h1><?= str_replace(['&lt;em&gt;','&lt;/em&gt;'],['<em>','</em>'], e($s['subtitle'] ?? '')) ?></h1>
-    <?php $h = array_pad(explode('|', $body), 5, ''); ?>
-    <p class="lead"><?= e($h[0]) ?></p>
-    <div class="hero-actions">
-      <?php if ($h[1] !== ''): ?><a class="btn btn-white" href="<?= e($h[1]) ?>"><?= e($h[2]) ?></a><?php endif; ?>
-      <?php if ($h[3] !== ''): ?><a class="btn btn-glass" href="<?= e($h[3]) ?>"><?= e($h[4]) ?></a><?php endif; ?>
+    <div>
+      <span class="kicker"><?= e($s['title'] ?? '') ?></span>
+      <h1><?= str_replace(['&lt;em&gt;','&lt;/em&gt;'],['<em>','</em>'], e($s['subtitle'] ?? '')) ?></h1>
+      <?php $h = array_pad(explode('|', $body), 5, ''); ?>
+      <p class="lead"><?= e($h[0]) ?></p>
+      <div class="hero-actions">
+        <?php if ($h[1] !== ''): ?><a class="btn btn-dark" href="<?= e($h[1]) ?>"><?= e($h[2]) ?></a><?php endif; ?>
+        <?php if ($h[3] !== ''): ?><a class="btn btn-ghost" href="<?= e($h[3]) ?>"><?= e($h[4]) ?></a><?php endif; ?>
+      </div>
+      <form class="search" role="search" action="/thu-vien.php" method="get">
+        <input type="search" name="q" placeholder="Tìm bài học, địa danh, lễ hội… (VD: Đền Thành Yên)" aria-label="Tìm kiếm học liệu">
+        <button class="btn btn-dark" type="submit" style="padding:10px 24px">Tìm</button>
+      </form>
     </div>
-    <form class="search glass" role="search" action="/thu-vien.php" method="get">
-      <input type="search" name="q" placeholder="Tìm bài học, địa danh, lễ hội… (VD: Đền Thành Yên)" aria-label="Tìm kiếm học liệu">
-      <button class="btn btn-glass" type="submit" style="padding:10px 22px">Tìm</button>
-    </form>
+    <div class="hero-media">
+      <img src="/stock/tuyen-quang-1.jpg" alt="Thành phố Tuyên Quang bên sông Lô" width="640" height="640" fetchpriority="high">
+      <img src="/stock/lung-cu-co-flag.jpg" alt="Cột cờ Lũng Cú, Hà Giang" width="320" height="320" loading="lazy">
+      <div class="badge-float"><b>12</b><span>khối lớp<br>1 → 12</span></div>
+    </div>
   </section>
 <?php elseif ($t === 'stats'): ?>
   <section class="wrap" id="thong-ke" aria-label="Số liệu thư viện">
-    <div class="stats">
-      <?php foreach (array_filter(array_map('trim', explode("\n", $body))) as $line): $p = array_pad(array_map('trim', explode('|', $line)), 2, ''); ?>
-      <div class="stat glass"><b><?= e($p[0]) ?></b><span><?= e($p[1]) ?></span></div>
-      <?php endforeach; ?>
+    <div class="stats-band">
+      <div class="stats">
+        <?php foreach (array_filter(array_map('trim', explode("\n", $body))) as $line): $p = array_pad(array_map('trim', explode('|', $line)), 2, ''); ?>
+        <div class="stat"><b><?= e($p[0]) ?></b><span><?= e($p[1]) ?></span></div>
+        <?php endforeach; ?>
+      </div>
     </div>
   </section>
 <?php elseif ($t === 'grades'): ?>
@@ -358,12 +302,13 @@ footer.site a{color:#fff}
     <p class="lead" style="text-align:center;margin:0 auto var(--sp-4)"><?= e($s['subtitle'] ?? '') ?></p>
     <div class="grades" role="group" aria-label="Danh sách khối lớp">
       <?php for ($i = 1; $i <= 12; $i++): ?>
-        <a class="grade" href="/thu-vien.php?lop=<?= $i ?>">Lớp <?= $i ?></a>
+        <a class="grade" href="/thu-vien.php?lop=<?= $i ?>"><span>Lớp <?= $i ?></span><small><?= $i <= 5 ? 'Tiểu học' : ($i <= 9 ? 'THCS' : 'THPT') ?></small></a>
       <?php endfor; ?>
     </div>
   </section>
 <?php elseif ($t === 'books'): ?>
   <section class="wrap" id="sach">
+    <span class="kicker">Học liệu đã xuất bản</span>
     <h2><?= e($s['title'] ?? '') ?></h2>
     <div class="books">
       <?php
@@ -371,7 +316,7 @@ footer.site a{color:#fff}
       if (!$books) echo '<p class="lead">Chưa có sách đã xuất bản. Hãy đăng nhập quản trị để nhập học liệu.</p>';
       $c = 1;
       foreach ($books as $b): ?>
-        <a class="book glass" href="/doc.php?book=<?= (int)$b['id'] ?>" style="text-decoration:none;color:inherit">
+        <a class="book" href="/doc.php?book=<?= (int)$b['id'] ?>" style="text-decoration:none;color:inherit">
           <div class="cover cover-<?= $c ?>" aria-hidden="true"><?= e(mb_substr($b['title'],0,24)) ?></div>
           <div>
             <h3><?= e($b['title']) ?><?= ($b['grade_name'] && mb_strpos($b['title'], $b['grade_name']) === false) ? ' — ' . e($b['grade_name']) : '' ?></h3>
@@ -381,14 +326,14 @@ footer.site a{color:#fff}
         </a>
       <?php $c++; endforeach; ?>
     </div>
-    <?php if ($s['link_url']): ?><p style="text-align:center;margin-top:var(--sp-3)"><a class="btn btn-glass" href="<?= e($s['link_url']) ?>"><?= e($s['link_text'] ?: 'Xem thêm') ?></a></p><?php endif; ?>
+    <?php if ($s['link_url']): ?><p style="text-align:center;margin-top:var(--sp-4)"><a class="btn btn-ghost" href="<?= e($s['link_url']) ?>"><?= e($s['link_text'] ?: 'Xem thêm') ?></a></p><?php endif; ?>
   </section>
 <?php elseif ($t === 'video'): ?>
   <section class="wrap" id="video">
     <h2 style="text-align:center"><?= e($s['title'] ?? '') ?></h2>
     <p class="lead" style="text-align:center;margin:0 auto var(--sp-4)"><?= e($s['subtitle'] ?? '') ?></p>
     <?php $vu = preg_replace('#youtu\.be/|watch\?v=#', 'embed/', $s['video_url'] ?? ''); if ($vu): ?>
-    <div class="video-frame glass">
+    <div class="video-frame">
       <div class="inner">
         <iframe src="<?= e($vu) ?>" title="Video: <?= e($s['title'] ?? 'Video') ?>" loading="lazy" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
       </div>
@@ -397,10 +342,11 @@ footer.site a{color:#fff}
   </section>
 <?php elseif ($t === 'features'): ?>
   <section class="wrap" id="tien-ich">
+    <span class="kicker">Vì sao chọn thư viện</span>
     <h2><?= e($s['title'] ?? '') ?></h2>
     <div class="features">
       <?php foreach (array_filter(array_map('trim', explode("\n", $body))) as $line): $p = array_pad(array_map('trim', explode('|', $line)), 3, ''); ?>
-      <div class="feature glass">
+      <div class="feature">
         <div class="ico" aria-hidden="true"><?= e($p[0]) ?></div>
         <h3><?= e($p[1]) ?></h3>
         <p><?= e($p[2]) ?></p>
@@ -412,8 +358,9 @@ footer.site a{color:#fff}
   <section class="wrap split" id="gioi-thieu">
     <?php if ($s['image']): ?><img src="<?= e($s['image']) ?>" alt="<?= e($s['title'] ?? '') ?>" width="1200" height="800" loading="lazy"><?php endif; ?>
     <div>
+      <span class="kicker">Cảm nhận người dùng</span>
       <h2><?= e($s['title'] ?? '') ?></h2>
-      <blockquote class="quote glass">
+      <blockquote class="quote">
         <?= e($body) ?>
         <footer><?= e($s['subtitle'] ?? '') ?></footer>
       </blockquote>
@@ -421,12 +368,12 @@ footer.site a{color:#fff}
   </section>
 <?php elseif ($t === 'cta'): ?>
   <section class="wrap" id="truy-cap">
-    <div class="cta glass">
+    <div class="cta">
       <h2><?= e($s['title'] ?? '') ?></h2>
       <p class="lead"><?= e($s['subtitle'] ?? '') ?></p>
-      <div class="hero-actions">
-        <?php if ($s['link_url']): ?><a class="btn btn-white" href="<?= e($s['link_url']) ?>"><?= e($s['link_text'] ?: 'Xem thêm') ?></a><?php endif; ?>
-        <a class="btn btn-glass" href="#tien-ich">Xem tiện ích</a>
+      <div class="cta-actions">
+        <?php if ($s['link_url']): ?><a class="btn btn-dark" href="<?= e($s['link_url']) ?>"><?= e($s['link_text'] ?: 'Xem thêm') ?></a><?php endif; ?>
+        <a class="btn btn-ghost" href="#tien-ich">Xem tiện ích</a>
       </div>
     </div>
   </section>
@@ -434,9 +381,13 @@ footer.site a{color:#fff}
 <?php endforeach; ?>
 </main>
 
-<footer class="site wrap">
-  <p>© <?= date('Y') ?> Thư viện học liệu số — Giáo dục địa phương tỉnh Tuyên Quang. Ảnh: White77, Quangpraha / Pixabay; Wikimedia Commons (CC).</p>
-  <p><a href="/thu-vien.php">Thư viện</a> · <a href="/admin/">Quản trị</a> · <a href="#top">↑ Về đầu trang</a></p>
+<footer class="site">
+  <div class="wrap">
+    <p>© <?= date('Y') ?> Thư viện học liệu số — Giáo dục địa phương tỉnh Tuyên Quang. Ảnh: White77, Quangpraha / Pixabay; Wikimedia Commons (CC).</p>
+    <div class="foot-links">
+      <a href="/thu-vien.php">Thư viện</a> · <a href="/admin/">Quản trị</a> · <a href="#top">↑ Về đầu trang</a>
+    </div>
+  </div>
 </footer>
 
 <script>
@@ -449,7 +400,7 @@ btn.addEventListener('click',()=>{
 nav.addEventListener('click',e=>{
   if(e.target.tagName==='A'){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');}
 });
-// Banner slider: đổi lớp khi bấm chấm
+// Banner: đổi lớp khi bấm chấm (giữ tương thích quản trị)
 const dots=document.querySelectorAll('.ht-dots .dot'),cta=document.getElementById('bannerCta');
 const bookNames={4:['TOÁN 4','Tiếng Việt 4','Lịch sử 4','Địa lý 4','Tự nhiên 4'],8:['TOÁN 8','Ngữ văn 8','Lịch sử 8','Địa lý 8','Khoa học 8'],11:['TOÁN 11','Ngữ văn 11','Lịch sử 11','Địa lý 11','Hóa học 11']};
 dots.forEach(d=>d.addEventListener('click',()=>{
@@ -457,7 +408,6 @@ dots.forEach(d=>d.addEventListener('click',()=>{
   const lop=d.dataset.lop;
   cta.textContent='Xem sách Lớp '+lop;
   cta.href='/thu-vien.php?lop='+lop;
-  document.querySelectorAll('.ht-book').forEach((b,i)=>{b.innerHTML=(bookNames[lop]||[])[i]||('Lớp '+lop);});
 }));
 document.querySelectorAll('.grade').forEach(g=>g.addEventListener('click',()=>{
   document.querySelectorAll('.grade').forEach(x=>x.setAttribute('aria-pressed','false'));
