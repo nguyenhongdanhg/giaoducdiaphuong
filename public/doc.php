@@ -63,9 +63,8 @@ function render_blocks(string $json): string {
   <?php if ($book['source_ref']): ?><span class="sourceref">📄 Nguồn: <?= e($book['source_ref']) ?></span><?php endif; ?>
 </header>
 
-<div class="reader-layout">
 <?php if ($overview): ?>
-<main class="reader-page" style="max-width:900px">
+<main style="max-width:1080px;margin:0 auto;padding:28px 18px 40px">
   <section style="border-radius:18px;padding:34px 30px;color:#fff;background:linear-gradient(135deg,#0f3dba,#1e63d0 55%,#7c3aed);box-shadow:0 18px 40px rgba(15,61,186,.28)">
     <p style="margin:0 0 6px;opacity:.85;font-size:.9rem;font-weight:600;letter-spacing:.04em">SÁCH GIÁO DỤC ĐỊA PHƯƠNG<?= $book['grade_name'] ? ' · '.e($book['grade_name']) : '' ?></p>
     <h1 style="margin:0 0 10px;font-size:1.7rem"><?= e($book['title']) ?></h1>
@@ -94,6 +93,7 @@ function render_blocks(string $json): string {
   </div>
 </main>
 <?php else: ?>
+<div class="reader-layout">
   <aside class="toc">
     <h4>Nội dung sách</h4>
     <?php foreach ($pages as $pg): ?>

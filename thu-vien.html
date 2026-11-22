@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thư viện sách — Giáo dục địa phương</title><link rel="stylesheet" href="/assets/css/style.css"></head>
+<body>
+<header class="site-header"><div class="container">
+  <a class="logo" href="/"><span class="mark">📖</span> Giáo dục địa phương</a>
+  <nav class="main">
+    <a href="/">Trang chủ</a>
+    <a href="/thu-vien.php" class="active">Thư viện sách</a>
+    <a href="/admin/" class="btn-login">Đăng nhập</a>
+  </nav>
+</div></header>
+
+<main class="container">
+  <section class="section">
+    <div class="section-h"><h2>Thư viện sách</h2></div>
+    <form method="get" class="filters">
+      <input type="search" name="q" placeholder="🔎 Tìm sách theo tên..." value="">
+      <select name="lop" onchange="this.form.submit()">
+        <option value="">Tất cả các lớp</option>
+                  <option value="1" >Lớp 1</option>
+                  <option value="2" >Lớp 2</option>
+                  <option value="3" >Lớp 3</option>
+                  <option value="4" >Lớp 4</option>
+                  <option value="5" >Lớp 5</option>
+                  <option value="6" >Lớp 6</option>
+                  <option value="7" >Lớp 7</option>
+                  <option value="8" >Lớp 8</option>
+                  <option value="9" >Lớp 9</option>
+                  <option value="10" >Lớp 10</option>
+                  <option value="11" >Lớp 11</option>
+                  <option value="12" >Lớp 12</option>
+              </select>
+      <button type="submit">Tìm sách</button>
+    </form>
+
+    <div class="book-grid">
+          <a class="book-card" href="/doc.php?book=2">
+        <div class="cover c2">[MẪU] Lễ hội Đền Thành Yên</div>
+        <div class="body">
+          <h3>[MẪU] Lễ hội Đền Thành Yên</h3>
+          <div class="meta">Lớp 4 · Văn hóa và lễ hội</div>
+          <span class="tag tag-hopnhat">
+            🔀 Nội dung hợp nhất          </span>
+        </div>
+      </a>
+          <a class="book-card" href="/doc.php?book=1">
+        <div class="cover c3">[MẪU] Quê hương Tuyên Quang - Lớp 4</div>
+        <div class="body">
+          <h3>[MẪU] Quê hương Tuyên Quang - Lớp 4</h3>
+          <div class="meta">Lớp 4 · Lịch sử và truyền thống quê hương</div>
+          <span class="tag tag-nguon">
+            📄 Tài liệu nguồn          </span>
+        </div>
+      </a>
+        </div>
+  </section>
+</main>
+
+<footer class="site-footer"><div class="container">
+  <div class="bottom">© 2026 Giaoducdiaphuong.com · Mọi học liệu đều ghi nguồn đối chiếu</div>
+</div></footer>
+</body></html>
