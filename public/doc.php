@@ -35,20 +35,75 @@ function render_blocks(string $json): string {
     if (!is_array($blocks)) return '<div class="callout">⚠ Nội dung trang ở dạng chưa rõ cấu trúc — cần kiểm tra.</div>';
     $html = '';
     foreach ($blocks as $b) {
+        // Ảnh/video bản cũ lưu URL trong 'text', bản mới tách riêng 'url'
+        $url = $b['url'] ?? $b['text'] ?? '';
         switch ($b['type'] ?? '') {
+            case 'title':     $html .= '<h2 style="font-size:1.6rem;color:var(--blue);margin:26px 0 10px">'.e($b['text'] ?? '').'</h2>'; break;
             case 'paragraph': $html .= '<p>'.e($b['text'] ?? '').'</p>'; break;
             case 'heading':   $html .= '<h3 style="color:var(--blue);margin:18px 0 8px">'.e($b['text'] ?? '').'</h3>'; break;
             case 'callout':   $html .= '<div class="callout">🔍 <strong>Điểm cần kiểm tra:</strong> '.e($b['text'] ?? '').'</div>'; break;
-            case 'image':     $html .= '<figure style="margin:18px 0"><img src="'.e($b['text'] ?? '').'" alt="" loading="lazy" style="width:100%;border-radius:12px"></figure>'; break;
-            case 'video':     $html .= '<figure style="margin:18px 0;position:relative;padding-top:56.25%;border-radius:12px;overflow:hidden"><iframe src="'.e($b['text'] ?? '').'" style="position:absolute;inset:0;width:100%;height:100%;border:0" allowfullscreen loading="lazy"></iframe></figure>'; break;
+            case 'image':
+                if (trim((string)$url) === '') break;
+                $html .= '<figure style="margin:18px 0"><img src="'.e($url).'" alt="'.e($b['caption'] ?? '').'" loading="lazy" style="width:100%;border-radius:12px">'
+                       . (!empty($b['caption']) ? '<figcaption style="text-align:center;color:var(--muted);font-size:.9rem;margin-top:6px">'.e($b['caption']).'</figcaption>' : '').'</figure>';
+                break;
+            case 'video':
+                if (trim((string)$url) === '') break;
+                $html .= '<figure style="margin:18px 0"><div style="position:relative;padding-top:56.25%;border-radius:12px;overflow:hidden"><iframe src="'.e(yt_embed($url)).'" style="position:absolute;inset:0;width:100%;height:100%;border:0" allowfullscreen loading="lazy"></iframe></div>'
+                       . (!empty($b['caption']) ? '<figcaption style="text-align:center;color:var(--muted);font-size:.9rem;margin-top:6px">'.e($b['caption']).'</figcaption>' : '').'</figure>';
+                break;
+            case 'html':      $html .= '<div class="block-html" style="margin:18px 0">'.($b['html'] ?? '').'</div>'; break;
+            case 'divider':   $html .= '<hr style="border:0;border-top:2px dashed var(--line);margin:26px 0">'; break;
             case 'quote':     $html .= '<blockquote style="margin:18px 0;padding:14px 20px;border-left:4px solid var(--blue);background:var(--blue-soft);border-radius:0 12px 12px 0;font-style:italic">'.e($b['text'] ?? '').'</blockquote>'; break;
             case 'list':
                 $items = array_filter(array_map('trim', explode("\n", $b['text'] ?? '')));
                 $html .= '<ul style="margin:12px 0 12px 22px">'.implode('', array_map(fn($it) => '<li style="margin:6px 0">'.e($it).'</li>', $items)).'</ul>';
                 break;
+            case 'table':
+                $rows = array_filter(array_map('trim', explode("\n", $b['text'] ?? '')));
+                if (!$rows) break;
+                $html .= '<div style="overflow-x:auto;margin:18px 0"><table style="border-collapse:collapse;width:100%;font-size:.95rem">';
+                foreach ($rows as $i => $row) {
+                    $cells = array_map('trim', explode('|', $row));
+                    $tag = $i === 0 ? 'th' : 'td';
+                    $style = 'border:1px solid var(--line);padding:8px 10px;text-align:left'.($i === 0 ? ';background:var(--blue-soft);color:var(--blue)' : '');
+                    $html .= '<tr>'.implode('', array_map(fn($c) => "<$tag style=\"$style\">".e($c)."</$tag>", $cells)).'</tr>';
+                }
+                $html .= '</table></div>';
+                break;
+            case 'quiz':      $html .= render_quiz($b); break;
             default:          $html .= '<div class="callout">⚠ Khối chưa hỗ trợ: '.e($b['type'] ?? '?').'</div>';
         }
     }
+    return $html;
+}
+
+// Chuyển link YouTube thường thành link nhúng
+function yt_embed(string $url): string {
+    if (preg_match('!(?:youtube\.com/(?:embed/|watch\?v=)|youtu\.be/)([\w-]{6,})!', $url, $m)) {
+        return 'https://www.youtube.com/embed/'.$m[1];
+    }
+    return $url;
+}
+
+// Bộ trắc nghiệm tương tác: chấm ngay trên trang, hiện giải thích sau khi nộp
+function render_quiz(array $b): string {
+    $title = $b['title'] ?? 'Bộ câu hỏi trắc nghiệm';
+    $html = '<section class="panel quiz-block" style="margin:22px 0"><h2 style="color:var(--blue)">❓ '.e($title).'</h2>';
+    foreach (($b['questions'] ?? []) as $qi => $q) {
+        $html .= '<div class="quiz-q" style="border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:10px" data-q="'.(int)$qi.'">';
+        $html .= '<p><strong>Câu '.($qi+1).'.</strong> '.e($q['q'] ?? '').'</p>';
+        foreach (($q['options'] ?? []) as $oi => $opt) {
+            $html .= '<label class="quiz-opt" style="display:flex;gap:8px;align-items:flex-start;margin:6px 0;padding:8px 10px;border:1px solid var(--line);border-radius:8px;cursor:pointer" data-oi="'.(int)$oi.'">'
+                   . '<input type="radio" name="qz'.$qi.'" value="'.(int)$oi.'" style="margin-top:3px;accent-color:var(--blue)">'
+                   . '<span><strong>'.e(mb_chr(65+$oi, 'UTF-8')).'.</strong> '.e($opt).'</span></label>';
+        }
+        $html .= '<input type="hidden" class="quiz-correct" value="'.(int)($q['correct'] ?? 0).'">';
+        $html .= !empty($q['explain']) ? '<div class="quiz-explain" style="display:none;margin-top:8px;padding:8px 12px;background:var(--blue-soft);border-radius:8px;font-size:.9rem">💡 '.e($q['explain']).'</div>' : '';
+        $html .= '</div>';
+    }
+    $html .= '<div class="toolbar" style="margin-top:12px"><button type="button" class="btn quiz-check">✔ Kiểm tra đáp án</button>'
+           . '<span class="quiz-score" style="font-weight:700;color:var(--blue);align-self:center"></span></div></section>';
     return $html;
 }
 ?>
@@ -204,4 +259,26 @@ document.querySelectorAll('#bookHead nav[aria-label] a').forEach(a=>{
 <?php endif; ?>
 
 <footer class="site-footer" style="padding:16px"><div class="bottom">© <?= date('Y') ?> Giaoducdiaphuong.com — Nguồn học liệu được ghi rõ trên từng trang</div></footer>
+<script>
+// Chấm trắc nghiệm ngay trên trang
+document.querySelectorAll('.quiz-block').forEach(function(block){
+  block.querySelector('.quiz-check').addEventListener('click', function(){
+    let right = 0, total = 0;
+    block.querySelectorAll('.quiz-q').forEach(function(q){
+      total++;
+      const correct = parseInt(q.querySelector('.quiz-correct').value, 10);
+      const picked = q.querySelector('input[type=radio]:checked');
+      q.querySelectorAll('.quiz-opt').forEach(function(o){
+        const oi = parseInt(o.dataset.oi, 10);
+        o.style.borderColor = 'var(--line)'; o.style.background = '';
+        if (oi === correct) { o.style.borderColor = '#1a9e4b'; o.style.background = '#e9f9ef'; }
+        if (picked && parseInt(picked.value,10) === oi && oi !== correct) { o.style.borderColor = '#d33'; o.style.background = '#fdecec'; }
+      });
+      if (picked && parseInt(picked.value,10) === correct) right++;
+      const ex = q.querySelector('.quiz-explain'); if (ex) ex.style.display = 'block';
+    });
+    block.querySelector('.quiz-score').textContent = 'Kết quả: ' + right + '/' + total + ' câu đúng';
+  });
+});
+</script>
 </body></html>
