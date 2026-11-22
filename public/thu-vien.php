@@ -1,5 +1,5 @@
 <?php
-require __DIR__.'/config/config.php';
+require file_exists(__DIR__.'/config/config.php') ? __DIR__.'/config/config.php' : dirname(__DIR__).'/config/config.php';
 $grade = isset($_GET['lop']) ? (int)$_GET['lop'] : 0;
 $q = trim($_GET['q'] ?? '');
 

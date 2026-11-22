@@ -107,6 +107,20 @@ CREATE TABLE questions (
   FOREIGN KEY (page_id) REFERENCES pages(id) ON DELETE CASCADE
 ) ENGINE=InnoDB;
 
+CREATE TABLE home_sections (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  type VARCHAR(30) NOT NULL,      -- banner|hero|film|stats|grades|books|video|features|quote|cta|html
+  title VARCHAR(500) DEFAULT NULL,
+  subtitle TEXT,
+  body LONGTEXT,                  -- JSON/JSON-lines tuỳ loại; type=html: HTML tự do
+  image VARCHAR(500) DEFAULT NULL,
+  video_url VARCHAR(500) DEFAULT NULL,
+  link_url VARCHAR(500) DEFAULT NULL,
+  link_text VARCHAR(200) DEFAULT NULL,
+  sort_no INT NOT NULL DEFAULT 0,
+  visible TINYINT(1) NOT NULL DEFAULT 1
+) ENGINE=InnoDB;
+
 CREATE TABLE audit_log (
   id INT AUTO_INCREMENT PRIMARY KEY,
   user_id INT NULL,

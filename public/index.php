@@ -297,14 +297,18 @@ footer.site a{color:#fff}
 </header>
 
 <main>
+<?php foreach (home_sections() as $s): $t = $s['type']; $body = (string)($s['body'] ?? ''); ?>
+<?php if ($t === 'html'): ?>
+  <?= $body /* HTML tự do, soạn trong quản trị */ ?>
+<?php elseif ($t === 'banner'): ?>
   <!-- BANNER SLIDER KIỂU HÀNH TRANG SỐ -->
   <section class="ht-banner" id="banner">
     <div class="ht-slide">
       <div class="ht-copy">
-        <p class="ht-kicker">BỘ SÁCH GIÁO DỤC ĐỊA PHƯƠNG</p>
-        <h2 class="ht-title">QUÊ HƯƠNG <em>TUYÊN QUANG</em></h2>
-        <p class="ht-sub"><span>Chuẩn mực</span> · <span>Khoa học</span> · <span>Đậm bản địa</span></p>
-        <a class="ht-cta" href="/thu-vien.php?lop=4" id="bannerCta">Xem sách Lớp 4</a>
+        <p class="ht-kicker"><?= e($s['title'] ?? '') ?></p>
+        <h2 class="ht-title"><?= str_replace(['&lt;em&gt;','&lt;/em&gt;'],['<em>','</em>'], e($s['subtitle'] ?? '')) ?></h2>
+        <p class="ht-sub"><?= e($s['body'] ?? '') ?></p>
+        <?php if ($s['link_url']): ?><a class="ht-cta" href="<?= e($s['link_url']) ?>" id="bannerCta"><?= e($s['link_text'] ?: 'Xem thêm') ?></a><?php endif; ?>
       </div>
       <div class="ht-covers" aria-hidden="true">
         <span class="ht-book b1">TOÁN<br>4</span><span class="ht-book b2">Tiếng Việt<br>4</span><span class="ht-book b3">Lịch sử<br>4</span><span class="ht-book b4">Địa lý<br>4</span><span class="ht-book b5">Tự nhiên<br>4</span>
@@ -316,64 +320,51 @@ footer.site a{color:#fff}
       <button class="dot" data-lop="11" aria-label="Lớp 11"></button>
     </div>
   </section>
-
+<?php elseif ($t === 'film'): ?>
+  <div class="film" id="phim" aria-label="Di tích thắng cảnh Tuyên Quang — Hà Giang">
+    <div class="film-track">
+      <?php $frames = json_decode($body, true) ?: []; $loop = array_merge($frames, $frames); foreach ($loop as $i => $f): ?>
+      <figure class="frame" <?= $i >= count($frames) ? 'aria-hidden="true"' : '' ?>><img src="<?= e($f[0]) ?>" alt="<?= e($f[2] ?? '') ?>" loading="lazy"><figcaption><?= e($f[1] ?? '') ?></figcaption></figure>
+      <?php endforeach; ?>
+    </div>
+  </div>
+<?php elseif ($t === 'hero'): ?>
   <!-- HERO -->
   <section class="hero wrap" id="top">
-    <span class="eyebrow">✦ Thư viện học liệu số · Tuyên Quang</span>
-    <h1>Đưa <em>Giáo dục địa phương</em> đến từng học sinh</h1>
-    <p class="lead">Sách Giáo dục địa phương lớp 1–12 dạng số: đọc trực tuyến, tra cứu bản đồ di sản, luyện câu hỏi theo bài — miễn phí cho giáo viên và học sinh tỉnh nhà.</p>
+    <span class="eyebrow"><?= e($s['title'] ?? '') ?></span>
+    <h1><?= str_replace(['&lt;em&gt;','&lt;/em&gt;'],['<em>','</em>'], e($s['subtitle'] ?? '')) ?></h1>
+    <?php $h = array_pad(explode('|', $body), 5, ''); ?>
+    <p class="lead"><?= e($h[0]) ?></p>
     <div class="hero-actions">
-      <a class="btn btn-white" href="#sach">Xem sách nổi bật</a>
-      <a class="btn btn-glass" href="#khoi-lop">Chọn khối lớp của bạn</a>
+      <?php if ($h[1] !== ''): ?><a class="btn btn-white" href="<?= e($h[1]) ?>"><?= e($h[2]) ?></a><?php endif; ?>
+      <?php if ($h[3] !== ''): ?><a class="btn btn-glass" href="<?= e($h[3]) ?>"><?= e($h[4]) ?></a><?php endif; ?>
     </div>
     <form class="search glass" role="search" action="/thu-vien.php" method="get">
       <input type="search" name="q" placeholder="Tìm bài học, địa danh, lễ hội… (VD: Đền Thành Yên)" aria-label="Tìm kiếm học liệu">
       <button class="btn btn-glass" type="submit" style="padding:10px 22px">Tìm</button>
     </form>
   </section>
-
-  <!-- DẢI PHIM 1 — NGAY DƯỚI BANNER, XEN ĐỀU TQ–HG -->
-  <div class="film" id="phim" aria-label="Di tích thắng cảnh Tuyên Quang — Hà Giang">
-    <div class="film-track">
-      <figure class="frame"><img src="/stock/tan-trao-di-san.jpg" alt="Đình Tân Trào" loading="lazy"><figcaption>Đình Tân Trào — Tuyên Quang</figcaption></figure>
-      <figure class="frame"><img src="/stock/ha-giang-dong-van.jpg" alt="Cao nguyên đá Đồng Văn, Hà Giang" loading="lazy"><figcaption>Cao nguyên đá Đồng Văn — Hà Giang</figcaption></figure>
-      <figure class="frame"><img src="/stock/tuyen-quang-1.jpg" alt="Thành phố Tuyên Quang" loading="lazy"><figcaption>Bờ sông Lô — Tuyên Quang</figcaption></figure>
-      <figure class="frame"><img src="/stock/lung-cu-co-flag.jpg" alt="Cột cờ Lũng Cú, Hà Giang" loading="lazy"><figcaption>Cột cờ Lũng Cú — Hà Giang</figcaption></figure>
-      <figure class="frame"><img src="/stock/da-tan-trao.jpg" alt="Cây đa Tân Trào" loading="lazy"><figcaption>Cây đa Tân Trào — Tuyên Quang</figcaption></figure>
-      <figure class="frame"><img src="/stock/na-hang-thac.jpg" alt="Sông nước Tuyên Quang" loading="lazy"><figcaption>Hồ Na Hang — Tuyên Quang</figcaption></figure>
-      <figure class="frame" aria-hidden="true"><img src="/stock/tan-trao-di-san.jpg" alt="" loading="lazy"><figcaption>Đình Tân Trào — Tuyên Quang</figcaption></figure>
-      <figure class="frame" aria-hidden="true"><img src="/stock/ha-giang-dong-van.jpg" alt="" loading="lazy"><figcaption>Cao nguyên đá Đồng Văn — Hà Giang</figcaption></figure>
-      <figure class="frame" aria-hidden="true"><img src="/stock/tuyen-quang-1.jpg" alt="" loading="lazy"><figcaption>Bờ sông Lô — Tuyên Quang</figcaption></figure>
-      <figure class="frame" aria-hidden="true"><img src="/stock/lung-cu-co-flag.jpg" alt="" loading="lazy"><figcaption>Cột cờ Lũng Cú — Hà Giang</figcaption></figure>
-      <figure class="frame" aria-hidden="true"><img src="/stock/da-tan-trao.jpg" alt="" loading="lazy"><figcaption>Cây đa Tân Trào — Tuyên Quang</figcaption></figure>
-      <figure class="frame" aria-hidden="true"><img src="/stock/na-hang-thac.jpg" alt="" loading="lazy"><figcaption>Hồ Na Hang — Tuyên Quang</figcaption></figure>
-    </div>
-  </div>
-
-  <!-- THỐNG KÊ -->
+<?php elseif ($t === 'stats'): ?>
   <section class="wrap" id="thong-ke" aria-label="Số liệu thư viện">
     <div class="stats">
-      <div class="stat glass"><b>12</b><span>khối lớp 1–12</span></div>
-      <div class="stat glass"><b>200+</b><span>bài học số hóa</span></div>
-      <div class="stat glass"><b>36</b><span>địa danh di sản</span></div>
-      <div class="stat glass"><b>1.500+</b><span>lượt đọc tháng này</span></div>
+      <?php foreach (array_filter(array_map('trim', explode("\n", $body))) as $line): $p = array_pad(array_map('trim', explode('|', $line)), 2, ''); ?>
+      <div class="stat glass"><b><?= e($p[0]) ?></b><span><?= e($p[1]) ?></span></div>
+      <?php endforeach; ?>
     </div>
   </section>
-
-  <!-- KHỐI LỚP -->
+<?php elseif ($t === 'grades'): ?>
   <section class="wrap" id="khoi-lop">
-    <h2 style="text-align:center">Chọn khối lớp của bạn</h2>
-    <p class="lead" style="text-align:center;margin:0 auto var(--sp-4)">Mỗi khối lớp có bộ học liệu riêng, bám sát chương trình Giáo dục địa phương của tỉnh.</p>
+    <h2 style="text-align:center"><?= e($s['title'] ?? '') ?></h2>
+    <p class="lead" style="text-align:center;margin:0 auto var(--sp-4)"><?= e($s['subtitle'] ?? '') ?></p>
     <div class="grades" role="group" aria-label="Danh sách khối lớp">
       <?php for ($i = 1; $i <= 12; $i++): ?>
         <a class="grade" href="/thu-vien.php?lop=<?= $i ?>">Lớp <?= $i ?></a>
       <?php endfor; ?>
     </div>
   </section>
-
-  <!-- SÁCH NỔI BẬT -->
+<?php elseif ($t === 'books'): ?>
   <section class="wrap" id="sach">
-    <h2>Sách nổi bật tháng này</h2>
+    <h2><?= e($s['title'] ?? '') ?></h2>
     <div class="books">
       <?php
       $books = db()->query("SELECT b.*, g.name AS grade_name FROM books b LEFT JOIN grades g ON g.id=b.grade_id WHERE b.status='da_xuat_ban' ORDER BY b.updated_at DESC LIMIT 3")->fetchAll();
@@ -390,84 +381,58 @@ footer.site a{color:#fff}
         </a>
       <?php $c++; endforeach; ?>
     </div>
-    <p style="text-align:center;margin-top:var(--sp-3)"><a class="btn btn-glass" href="/thu-vien.php">Xem tất cả sách →</a></p>
+    <?php if ($s['link_url']): ?><p style="text-align:center;margin-top:var(--sp-3)"><a class="btn btn-glass" href="<?= e($s['link_url']) ?>"><?= e($s['link_text'] ?: 'Xem thêm') ?></a></p><?php endif; ?>
   </section>
-
-  <!-- VIDEO -->
+<?php elseif ($t === 'video'): ?>
   <section class="wrap" id="video">
-    <h2 style="text-align:center">Khám phá Tuyên Quang qua video</h2>
-    <p class="lead" style="text-align:center;margin:0 auto var(--sp-4)">Những địa danh di sản của tỉnh nhà — nguồn học liệu trực quan cho bài Giáo dục địa phương.</p>
+    <h2 style="text-align:center"><?= e($s['title'] ?? '') ?></h2>
+    <p class="lead" style="text-align:center;margin:0 auto var(--sp-4)"><?= e($s['subtitle'] ?? '') ?></p>
+    <?php $vu = preg_replace('#youtu\.be/|watch\?v=#', 'embed/', $s['video_url'] ?? ''); if ($vu): ?>
     <div class="video-frame glass">
       <div class="inner">
-        <iframe src="https://www.youtube-nocookie.com/embed/JT1XWK25L-o" title="Video: Địa điểm du lịch nổi tiếng Tuyên Quang" loading="lazy" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+        <iframe src="<?= e($vu) ?>" title="Video: <?= e($s['title'] ?? 'Video') ?>" loading="lazy" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
       </div>
     </div>
+    <?php endif; ?>
   </section>
-
-  <!-- TIỆN ÍCH -->
+<?php elseif ($t === 'features'): ?>
   <section class="wrap" id="tien-ich">
-    <h2>Một thư viện — bốn tiện ích</h2>
+    <h2><?= e($s['title'] ?? '') ?></h2>
     <div class="features">
+      <?php foreach (array_filter(array_map('trim', explode("\n", $body))) as $line): $p = array_pad(array_map('trim', explode('|', $line)), 3, ''); ?>
       <div class="feature glass">
-        <div class="ico" aria-hidden="true">📖</div>
-        <h3>Trình đọc thân thiện</h3>
-        <p>Đọc trực tuyến trên điện thoại, phóng to chữ, lưu vị trí đang đọc và tiếp tục bất cứ lúc nào.</p>
+        <div class="ico" aria-hidden="true"><?= e($p[0]) ?></div>
+        <h3><?= e($p[1]) ?></h3>
+        <p><?= e($p[2]) ?></p>
       </div>
-      <div class="feature glass">
-        <div class="ico" aria-hidden="true">🗺️</div>
-        <h3>Bản đồ di sản</h3>
-        <p>Mỗi bài học gắn với địa danh thật trên bản đồ tỉnh — từ Thành Tuyên đến các lễ hội vùng cao.</p>
-      </div>
-      <div class="feature glass">
-        <div class="ico" aria-hidden="true">❓</div>
-        <h3>Ngân hàng câu hỏi</h3>
-        <p>Câu hỏi và đáp án kèm giải thích theo từng trang sách, giúp giáo viên soạn bài nhanh.</p>
-      </div>
+      <?php endforeach; ?>
     </div>
   </section>
-
-  <!-- GIỚI THIỆU CÓ ẢNH -->
+<?php elseif ($t === 'quote'): ?>
   <section class="wrap split" id="gioi-thieu">
-    <img src="/stock/hoc-sinh-doc-sach.jpg" alt="Học sinh đọc sách cùng nhau" width="1200" height="800" loading="lazy">
+    <?php if ($s['image']): ?><img src="<?= e($s['image']) ?>" alt="<?= e($s['title'] ?? '') ?>" width="1200" height="800" loading="lazy"><?php endif; ?>
     <div>
-      <h2>Dành cho thầy cô và học sinh tỉnh nhà</h2>
+      <h2><?= e($s['title'] ?? '') ?></h2>
       <blockquote class="quote glass">
-        “Trước đây giáo viên phải photo từng trang học liệu. Giờ cả tổ chỉ cần một đường link — học sinh mở điện thoại là đọc được ngay.”
-        <footer>— Cô Nguyễn Thị Hoa, Trường Tiểu học Kim Xuyên (nội dung minh họa)</footer>
+        <?= e($body) ?>
+        <footer><?= e($s['subtitle'] ?? '') ?></footer>
       </blockquote>
     </div>
   </section>
-
-  <!-- CTA -->
+<?php elseif ($t === 'cta'): ?>
   <section class="wrap" id="truy-cap">
     <div class="cta glass">
-      <h2>Sẵn sàng khám phá quê hương qua từng trang sách?</h2>
-      <p class="lead">Miễn phí hoàn toàn cho học sinh, giáo viên và phụ huynh Tuyên Quang.</p>
+      <h2><?= e($s['title'] ?? '') ?></h2>
+      <p class="lead"><?= e($s['subtitle'] ?? '') ?></p>
       <div class="hero-actions">
-        <a class="btn btn-white" href="/thu-vien.php">Vào thư viện ngay</a>
+        <?php if ($s['link_url']): ?><a class="btn btn-white" href="<?= e($s['link_url']) ?>"><?= e($s['link_text'] ?: 'Xem thêm') ?></a><?php endif; ?>
         <a class="btn btn-glass" href="#tien-ich">Xem tiện ích</a>
       </div>
     </div>
   </section>
+<?php endif; ?>
+<?php endforeach; ?>
 </main>
-
-<!-- DẢI PHIM 2 — CHÂN TRANG, XEN ĐỀU TQ–HG -->
-<div class="film reverse" id="phim-cuoi" aria-label="Thắng cảnh Tuyên Quang — Hà Giang (hàng chân trang)">
-  <div class="film-track">
-    <figure class="frame"><img src="/stock/tuyen-quang-thien-nhien.jpg" alt="Thiên nhiên Tuyên Quang" loading="lazy"><figcaption>Rừng núi Tuyên Quang</figcaption></figure>
-    <figure class="frame"><img src="/stock/ha-giang-dong-van.jpg" alt="Vùng đá vôi Hà Giang" loading="lazy"><figcaption>Cao nguyên đá — Hà Giang</figcaption></figure>
-    <figure class="frame"><img src="/stock/na-hang-thac.jpg" alt="Hồ Na Hang" loading="lazy"><figcaption>Hồ Na Hang — Đà Lạt của núi rừng</figcaption></figure>
-    <figure class="frame"><img src="/stock/tan-trao-di-san.jpg" alt="Khu di tích Tân Trào" loading="lazy"><figcaption>Khu di tích quốc gia đặc biệt Tân Trào</figcaption></figure>
-    <figure class="frame"><img src="/stock/lung-cu-co-flag.jpg" alt="Cột cờ Lũng Cú" loading="lazy"><figcaption>Cột cờ Lũng Cú — Hà Giang</figcaption></figure>
-    <figure class="frame"><img src="/stock/tuyen-quang-1.jpg" alt="Thành phố Tuyên Quang" loading="lazy"><figcaption>Thành phố Tuyên Quang</figcaption></figure>
-    <figure class="frame" aria-hidden="true"><img src="/stock/tuyen-quang-thien-nhien.jpg" alt="" loading="lazy"><figcaption>Rừng núi Tuyên Quang</figcaption></figure>
-    <figure class="frame" aria-hidden="true"><img src="/stock/ha-giang-dong-van.jpg" alt="" loading="lazy"><figcaption>Cao nguyên đá — Hà Giang</figcaption></figure>
-    <figure class="frame" aria-hidden="true"><img src="/stock/na-hang-thac.jpg" alt="" loading="lazy"><figcaption>Hồ Na Hang — Đà Lạt của núi rừng</figcaption></figure>
-    <figure class="frame" aria-hidden="true"><img src="/stock/tan-trao-di-san.jpg" alt="" loading="lazy"><figcaption>Khu di tích quốc gia đặc biệt Tân Trào</figcaption></figure>
-    <figure class="frame" aria-hidden="true"><img src="/stock/lung-cu-co-flag.jpg" alt="" loading="lazy"><figcaption>Cột cờ Lũng Cú — Hà Giang</figcaption></figure>
-    <figure class="frame" aria-hidden="true"><img src="/stock/tuyen-quang-1.jpg" alt="" loading="lazy"><figcaption>Thành phố Tuyên Quang</figcaption></figure>
-  </div>
-</div>
 
 <footer class="site wrap">
   <p>© <?= date('Y') ?> Thư viện học liệu số — Giáo dục địa phương tỉnh Tuyên Quang. Ảnh: White77, Quangpraha / Pixabay; Wikimedia Commons (CC).</p>

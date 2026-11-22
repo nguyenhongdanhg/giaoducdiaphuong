@@ -8,6 +8,7 @@ function admin_header(string $title, string $active) {
     $U = $GLOBALS['U'];
     $items = [
         'dashboard' => ['📊', 'Tổng quan', 'index.php'],
+        'home'      => ['🏠', 'Trang chủ', 'home.php'],
         'books'     => ['📚', 'Sách', 'books.php'],
         'pages'     => ['📝', 'Trang sách', 'pages.php'],
         'media'     => ['🖼️', 'Media', 'media.php'],

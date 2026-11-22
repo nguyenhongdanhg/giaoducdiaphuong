@@ -1,5 +1,5 @@
 <?php
-require __DIR__.'/config/config.php';
+require file_exists(__DIR__.'/config/config.php') ? __DIR__.'/config/config.php' : dirname(__DIR__).'/config/config.php';
 $bookId = (int)($_GET['book'] ?? 0);
 $st = db()->prepare("SELECT b.*, g.name AS grade_name FROM books b LEFT JOIN grades g ON g.id=b.grade_id WHERE b.id=?");
 $st->execute([$bookId]); $book = $st->fetch();

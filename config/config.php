@@ -33,3 +33,60 @@ function db(): PDO {
 function e(string $s): string {
     return htmlspecialchars($s, ENT_QUOTES, 'UTF-8');
 }
+
+/* ---------- Khối nội dung trang chủ (sửa/xóa/ẩn/kéo-thả trong admin/home.php) ---------- */
+
+function home_sections_ensure(): void {
+    db()->query("CREATE TABLE IF NOT EXISTS home_sections (
+        id INT AUTO_INCREMENT PRIMARY KEY,
+        type VARCHAR(30) NOT NULL,
+        title VARCHAR(500) DEFAULT NULL,
+        subtitle TEXT,
+        body LONGTEXT,
+        image VARCHAR(500) DEFAULT NULL,
+        video_url VARCHAR(500) DEFAULT NULL,
+        link_url VARCHAR(500) DEFAULT NULL,
+        link_text VARCHAR(200) DEFAULT NULL,
+        sort_no INT NOT NULL DEFAULT 0,
+        visible TINYINT(1) NOT NULL DEFAULT 1
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
+    if ((int)db()->query("SELECT COUNT(*) FROM home_sections")->fetchColumn() > 0) return;
+
+    $film1 = [
+        ['/stock/tan-trao-di-san.jpg','Đình Tân Trào — Tuyên Quang','Đình Tân Trào'],
+        ['/stock/ha-giang-dong-van.jpg','Cao nguyên đá Đồng Văn — Hà Giang','Cao nguyên đá Đồng Văn, Hà Giang'],
+        ['/stock/tuyen-quang-1.jpg','Bờ sông Lô — Tuyên Quang','Thành phố Tuyên Quang'],
+        ['/stock/lung-cu-co-flag.jpg','Cột cờ Lũng Cú — Hà Giang','Cột cờ Lũng Cú, Hà Giang'],
+        ['/stock/da-tan-trao.jpg','Cây đa Tân Trào — Tuyên Quang','Cây đa Tân Trào'],
+        ['/stock/na-hang-thac.jpg','Hồ Na Hang — Tuyên Quang','Sông nước Tuyên Quang'],
+    ];
+    $film2 = [
+        ['/stock/tuyen-quang-thien-nhien.jpg','Rừng núi Tuyên Quang','Thiên nhiên Tuyên Quang'],
+        ['/stock/ha-giang-dong-van.jpg','Cao nguyên đá — Hà Giang','Vùng đá vôi Hà Giang'],
+        ['/stock/na-hang-thac.jpg','Hồ Na Hang — Đà Lạt của núi rừng','Hồ Na Hang'],
+        ['/stock/tan-trao-di-san.jpg','Khu di tích quốc gia đặc biệt Tân Trào','Khu di tích Tân Trào'],
+        ['/stock/lung-cu-co-flag.jpg','Cột cờ Lũng Cú — Hà Giang','Cột cờ Lũng Cú'],
+        ['/stock/tuyen-quang-1.jpg','Thành phố Tuyên Quang','Thành phố Tuyên Quang'],
+    ];
+    $rows = [
+        ['banner','BỘ SÁCH GIÁO DỤC ĐỊA PHƯƠNG','QUÊ HƯƠNG <em>TUYÊN QUANG</em>','Chuẩn mực · Khoa học · Đậm bản địa',null,null,'/thu-vien.php?lop=4','Xem sách Lớp 4'],
+        ['film',null,null,json_encode($film1,JSON_UNESCAPED_UNICODE),null,null,null,null],
+        ['hero','✦ Thư viện học liệu số · Tuyên Quang','Đưa <em>Giáo dục địa phương</em> đến từng học sinh','Sách Giáo dục địa phương lớp 1–12 dạng số: đọc trực tuyến, tra cứu bản đồ di sản, luyện câu hỏi theo bài — miễn phí cho giáo viên và học sinh tỉnh nhà.|#sach|Xem sách nổi bật|#khoi-lop|Chọn khối lớp của bạn',null,null,null,null],
+        ['stats',null,null,"12 | khối lớp 1–12\n200+ | bài học số hóa\n36 | địa danh di sản\n1.500+ | lượt đọc tháng này",null,null,null,null],
+        ['grades','Chọn khối lớp của bạn','Mỗi khối lớp có bộ học liệu riêng, bám sát chương trình Giáo dục địa phương của tỉnh.',null,null,null,null,null],
+        ['books','Sách nổi bật tháng này',null,null,null,null,'/thu-vien.php','Xem tất cả sách →'],
+        ['video','Khám phá Tuyên Quang qua video','Những địa danh di sản của tỉnh nhà — nguồn học liệu trực quan cho bài Giáo dục địa phương.',null,null,'https://www.youtube-nocookie.com/embed/JT1XWK25L-o',null,null],
+        ['features','Một thư viện — bốn tiện ích',null,"📖 | Trình đọc thân thiện | Đọc trực tuyến trên điện thoại, phóng to chữ, lưu vị trí đang đọc và tiếp tục bất cứ lúc nào.\n🗺️ | Bản đồ di sản | Mỗi bài học gắn với địa danh thật trên bản đồ tỉnh — từ Thành Tuyên đến các lễ hội vùng cao.\n❓ | Ngân hàng câu hỏi | Câu hỏi và đáp án kèm giải thích theo từng trang sách, giúp giáo viên soạn bài nhanh.",null,null,null,null],
+        ['quote','Dành cho thầy cô và học sinh tỉnh nhà','— Cô Nguyễn Thị Hoa, Trường Tiểu học Kim Xuyên (nội dung minh họa)','Trước đây giáo viên phải photo từng trang học liệu. Giờ cả tổ chỉ cần một đường link — học sinh mở điện thoại là đọc được ngay.','/stock/hoc-sinh-doc-sach.jpg',null,null,null],
+        ['cta','Sẵn sàng khám phá quê hương qua từng trang sách?','Miễn phí hoàn toàn cho học sinh, giáo viên và phụ huynh Tuyên Quang.',null,null,null,'/thu-vien.php','Vào thư viện ngay'],
+        ['film',null,null,json_encode($film2,JSON_UNESCAPED_UNICODE),null,null,null,null],
+    ];
+    $st = db()->prepare("INSERT INTO home_sections (type,title,subtitle,body,image,video_url,link_url,link_text,sort_no,visible) VALUES (?,?,?,?,?,?,?,?,?,1)");
+    foreach ($rows as $i => $r) $st->execute([$r[0],$r[1],$r[2],$r[3],$r[4],$r[5],$r[6],$r[7],$i]);
+}
+
+function home_sections(bool $onlyVisible = true): array {
+    home_sections_ensure();
+    $sql = "SELECT * FROM home_sections".($onlyVisible ? " WHERE visible=1" : "")." ORDER BY sort_no, id";
+    return db()->query($sql)->fetchAll();
+}
