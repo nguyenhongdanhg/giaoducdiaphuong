@@ -124,7 +124,7 @@ function render_quiz(array $b): string {
   <?php if ($book['grade_name']): ?> › <a href="/thu-vien.php?lop=<?= $book['grade_id'] ?>" style="color:#0f3dba;text-decoration:none"><?= e($book['grade_name']) ?></a><?php endif; ?>
   › <span style="color:#29303e"><?= e($book['title']) ?></span>
 </nav>
-<main style="max-width:1080px;margin:0 auto;padding:20px 18px 40px;display:grid;grid-template-columns:260px 1fr;gap:34px;align-items:start" id="bookHead">
+<main class="book-head-grid" id="bookHead">
   <div>
     <div style="aspect-ratio:3/4;border-radius:12px;overflow:hidden;box-shadow:0 12px 28px rgba(30,40,80,.2);display:grid;place-items:center;color:#fff;font-weight:800;font-size:1.3rem;text-align:center;padding:16px;background:linear-gradient(160deg,#0f3dba,#7c3aed)">
       <?php if ($book['cover_image']): ?><img src="<?= e($book['cover_image']) ?>" alt="Bìa <?= e($book['title']) ?>" style="width:100%;height:100%;object-fit:cover">
