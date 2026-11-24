@@ -34,6 +34,22 @@ $st->execute([$page['id'], $bookId]); $quiz = $st->fetchAll();
 function render_paragraph_smart(string $text): string {
     $t = trim($text);
     if ($t === '') return '';
+    // Tách các ý bị dính chung 1 đoạn: dấu ➢, ●, a) b) c), số "1." "2." đầu câu giữa đoạn
+    $parts = preg_split('/\s+(?=[➢●▪])/u', $t);
+    $out = '';
+    foreach ($parts as $k => $part) {
+        $part = trim($part);
+        if ($part === '') continue;
+        if ($k > 0 && !preg_match('/^[➢●▪]/u', $part)) $part = '➢ '.$part; // giữ lại dấu đầu dòng nếu đoạn gốc chưa có
+        $h = render_paragraph_one($part);
+        if ($h === '') continue;
+        $out .= ($out !== '' ? "\n" : '') . $h;
+    }
+    return $out;
+}
+
+function render_paragraph_one(string $t): string {
+    if ($t === '') return '';
     // Bullet hỏng từ PDF (¾¾, •, o, - đầu dòng) → danh sách
     if (preg_match('/^[¾•o◦\-–]+\s*/u', $t) && mb_strlen($t) > 10) {
         return '<ul class="plain-li"><li>'.e(preg_replace('/^[¾•o◦\-–]+\s*/u', '', $t)).'</li></ul>';
