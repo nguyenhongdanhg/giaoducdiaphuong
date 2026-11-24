@@ -15,13 +15,21 @@ cd /home/capnachi/repositories/giaoducdiaphuong && git pull && cp -R public/. /h
 Tôi gói tất cả thành 1 file: `deploy/sach-hop-nhat.sql` (tạo book 6,7,8,9,10,11,12 hợp nhất + toàn bộ pages).
 Trên Terminal cPanel, chạy:
 
+BƯỚC BẮT BUỘC TRƯỚC TIÊN — đổi charset các bảng sang utf8mb4 (bảng trên server đang là latin1 nên tiếng Việt bị hỏng thành "?"; lỗi này đã xác minh và tái hiện trên bản giả lập DB server):
+
 ```bash
-mysql -u <USER_DB> -p <TEN_DB> < /home/capnachi/deploy/sach-hop-nhat.sql
+mysql -u <USER_DB> -p <TEN_DB> < /home/capnachi/deploy/fix-charset.sql
+```
+
+Sau đó nạp nội dung:
+
+```bash
+mysql -u <USER_DB> -p <TEN_DB> --default-character-set=utf8mb4 < /home/capnachi/deploy/sach-hop-nhat.sql
 ```
 
 (thay `<USER_DB>`, `<TEN_DB>` bằng thông số thật trong `config/config.php` trên server; lệnh sẽ hỏi mật khẩu DB anh đã đặt.)
 
-File SQL này chạy nhiều lần không sinh trùng (mỗi đầu file có xoá sách hợp nhất cũ theo tên trước khi insert — idempotent cho riêng sách hợp nhất, KHÔNG đụng dữ liệu khác).
+File SQL này chạy nhiều lần không sinh trùng (mỗi đầu file có xoá sách hợp nhất cũ theo tên trước khi insert — idempotent cho riêng sách hợp nhất, KHÔNG đụng dữ liệu khác). Nếu đã nạp sach-hop-nhat.sql TRƯỚC khi chạy fix-charset thì dữ liệu "?" đã hỏng trong DB: phải chạy fix-charset rồi nạp LẠI sach-hop-nhat.sql một lần nữa.
 
 ## Phần 3. Kiểm tra sau deploy
 
