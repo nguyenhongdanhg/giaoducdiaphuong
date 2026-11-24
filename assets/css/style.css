@@ -119,15 +119,24 @@ figcaption{font-size:12.5px;color:var(--muted);margin-top:6px}
 @media(max-width:760px){.book-head-grid{grid-template-columns:1fr;gap:20px}.book-head-grid>div:first-child{position:static;max-width:240px;margin:0 auto}}
 
 /* Trình bày nội dung bài như sách */
-.page-content h2{font-size:1.55rem;font-weight:800;color:var(--blue);margin:30px 0 12px;line-height:1.35}
-.page-content h3{font-size:1.2rem;font-weight:700;color:#1d2433;margin:20px 0 8px}
-.page-content strong{color:#1d2433}
-.page-content ul{margin:12px 0 12px 24px}
-.page-content li{margin:7px 0;line-height:1.7}
-.page-content figure{margin:20px 0}
-.page-content img{display:block;width:100%;border-radius:12px;background:var(--blue-soft);min-height:60px}
-.page-content blockquote{font-size:1.02rem}
-.page-content hr{border:0;border-top:2px dashed var(--line);margin:28px 0}
+.page-content{font-size:16.5px;color:#242b38}
+.page-content h2{font-size:1.5rem;font-weight:800;color:var(--blue);margin:34px 0 14px;line-height:1.4;padding-left:14px;border-left:5px solid var(--orange)}
+.page-content h2:first-child{margin-top:0}
+.page-content h3{font-size:1.18rem;font-weight:700;color:#1d2433;margin:24px 0 10px}
+.page-content p{margin-bottom:14px;line-height:1.9;text-align:justify}
+.page-content strong{color:#0f2a66}
+.page-content ul{margin:12px 0 16px 6px;padding-left:20px;list-style:none}
+.page-content ul li{position:relative;padding-left:16px;margin:8px 0;line-height:1.75}
+.page-content ul li::before{content:"◆";position:absolute;left:0;top:1px;font-size:.7rem;color:var(--orange)}
+.page-content ul.plain-li{list-style:none;padding-left:8px}
+.page-content ul.plain-li li{padding-left:16px}
+.fig-ref{background:#f4f7fd;border:1px dashed #c9d6ef;border-radius:10px;padding:9px 14px;margin:14px 0;color:#475467;font-size:.95rem}
+.sub-cap{font-size:1.05rem;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:#7a3e00;background:linear-gradient(90deg,#fdf1e2,transparent);padding:8px 14px;border-radius:8px;margin:26px 0 10px!important}
+.page-content figure{margin:24px 0}
+.page-content img{display:block;width:100%;border-radius:12px;background:var(--blue-soft);min-height:60px;box-shadow:0 2px 10px rgba(16,24,40,.08)}
+.page-content blockquote{font-size:1.02rem;background:#f8faff;border-left:4px solid var(--blue);border-radius:10px;padding:12px 18px;margin:18px 0}
+.page-content hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+.callout{background:#fff8ec;border-left:4px solid var(--orange);border-radius:10px;padding:12px 16px;margin:16px 0;line-height:1.7}
 
 /* ===== Admin ===== */
 .login-box{max-width:400px;margin:70px auto;background:#fff;border-radius:16px;padding:32px;box-shadow:0 14px 40px #0f3dba22}

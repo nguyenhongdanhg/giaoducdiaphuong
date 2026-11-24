@@ -30,6 +30,27 @@ $st->execute([$page['id']]); $places = $st->fetchAll();
 $st = db()->prepare("SELECT * FROM questions WHERE (page_id=? OR book_id=?) AND status='da_duyet' ORDER BY id");
 $st->execute([$page['id'], $bookId]); $quiz = $st->fetchAll();
 
+// Nhận dạng dòng đặc biệt trong nội dung gốc: bullet lỗi, chú ảnh, đề mục IN HOA
+function render_paragraph_smart(string $text): string {
+    $t = trim($text);
+    if ($t === '') return '';
+    // Bullet hỏng từ PDF (¾¾, •, o, - đầu dòng) → danh sách
+    if (preg_match('/^[¾•o◦\-–]+\s*/u', $t) && mb_strlen($t) > 10) {
+        return '<ul class="plain-li"><li>'.e(preg_replace('/^[¾•o◦\-–]+\s*/u', '', $t)).'</li></ul>';
+    }
+    // Chú thích hình: "Hình 4.1. ..." hoặc "Hình 7. ..."
+    if (preg_match('/^Hình\s+[0-9IVX]+[\.:]/u', $t)) {
+        return '<div class="fig-ref">🖼 '.e($t).'</div>';
+    }
+    // Đề mục IN HOA ngắn (MỞ ĐẦU, KIẾN THỨC MỚI, CHỦ ĐỀ 2...) → đề mục phụ
+    $letters = preg_replace('/[^A-ZÀ-Ỹ0-9]/u', '', $t);
+    $noSpace = mb_strlen(preg_replace('/\s/u', '', $t));
+    if (mb_strlen($t) <= 60 && $letters !== '' && $noSpace > 0 && mb_strlen($letters) / $noSpace > 0.8) {
+        return '<h3 class="sub-cap">'.e($t).'</h3>';
+    }
+    return '<p>'.e($t).'</p>';
+}
+
 function render_blocks(string $json): string {
     $blocks = json_decode($json, true);
     if (!is_array($blocks)) return '<div class="callout">⚠ Nội dung trang ở dạng chưa rõ cấu trúc — cần kiểm tra.</div>';
@@ -38,9 +59,9 @@ function render_blocks(string $json): string {
         // Ảnh/video bản cũ lưu URL trong 'text', bản mới tách riêng 'url'
         $url = $b['url'] ?? $b['text'] ?? '';
         switch ($b['type'] ?? '') {
-            case 'title':     $html .= '<h2 style="font-size:1.6rem;color:var(--blue);margin:26px 0 10px">'.e($b['text'] ?? '').'</h2>'; break;
-            case 'paragraph': $html .= '<p>'.e($b['text'] ?? '').'</p>'; break;
-            case 'heading':   $html .= '<h3 style="color:var(--blue);margin:18px 0 8px">'.e($b['text'] ?? '').'</h3>'; break;
+            case 'title':     $html .= '<h2>'.e($b['text'] ?? '').'</h2>'; break;
+            case 'paragraph': $html .= render_paragraph_smart($b['text'] ?? ''); break;
+            case 'heading':   $html .= '<h3>'.e($b['text'] ?? '').'</h3>'; break;
             case 'callout':   $html .= '<div class="callout">🔍 <strong>Điểm cần kiểm tra:</strong> '.e($b['text'] ?? '').'</div>'; break;
             case 'image':
                 if (trim((string)$url) === '') break;
@@ -145,23 +166,24 @@ function render_quiz(array $b): string {
       <a href="#thong-tin" style="padding:12px 2px;font-weight:700;color:#667085;text-decoration:none;border-bottom:3px solid transparent">Thông tin</a>
     </nav>
 
-    <div id="muc-luc" style="margin-top:6px">
+    <div id="muc-luc" style="margin-top:18px;display:grid;gap:12px">
       <?php foreach ($pages as $i => $pg): $hasContent = mb_strlen(trim(strip_tags(render_blocks($pg['content'] ?? '')))) > 0; ?>
-      <details <?= $i===0?'open':'' ?> style="border-bottom:1px solid #eceef2">
-        <summary style="display:flex;justify-content:space-between;align-items:center;padding:15px 4px;cursor:pointer;font-weight:700;color:#0f3dba;list-style:none">
-          <?= e($pg['title'] ?: '(chưa có tiêu đề)') ?>
-          <?php if ($pg['needs_review']): ?><span style="background:#fff7ed;color:#b45309;border:1px solid #fdba74;border-radius:999px;padding:2px 10px;font-size:.78rem">🔍 cần kiểm tra</span><?php endif; ?>
-          <span style="color:#98a2b3">⌄</span>
+      <details <?= $i===0?'open':'' ?> style="background:#fff;border:1px solid #e6eaf2;border-radius:14px;overflow:hidden;box-shadow:0 1px 4px rgba(16,24,40,.05)">
+        <summary style="display:flex;align-items:center;gap:12px;padding:16px 18px;cursor:pointer;font-weight:700;color:#1d2433;list-style:none;font-size:1.02rem">
+          <span style="flex:none;width:32px;height:32px;border-radius:9px;background:#e8edfb;color:#0f3dba;display:grid;place-items:center;font-size:.9rem"><?= $i+1 ?></span>
+          <span style="flex:1"><?= e($pg['title'] ?: '(chưa có tiêu đề)') ?></span>
+          <?php if ($pg['needs_review']): ?><span style="flex:none;background:#fff7ed;color:#b45309;border:1px solid #fdba74;border-radius:999px;padding:2px 10px;font-size:.78rem">🔍 cần kiểm tra</span><?php endif; ?>
+          <span style="flex:none;color:#98a2b3;transition:transform .2s">⌄</span>
         </summary>
-        <div style="background:#eef3fe;border-radius:10px;padding:14px 18px;margin:0 4px 12px">
+        <div style="border-top:1px solid #eef1f6;padding:14px 18px;background:#f8faff">
           <?php if ($hasContent): ?>
             <?php foreach (preg_split('/\n/', trim(strip_tags(render_blocks($pg['content'] ?? '')))) as $line): if (trim($line)==='') continue; ?>
-              <div style="padding:5px 0;color:#29303e">Bài <?= $pg['page_no'] ?>: <?= e(mb_substr(trim($line),0,60)) ?></div>
+              <div style="padding:4px 0;color:#475467;font-size:.94rem;overflow-wrap:anywhere">· <?= e(mb_substr(trim($line),0,90)) ?></div>
             <?php endforeach; ?>
           <?php else: ?>
             <div style="color:#98a2b3">Bài này chưa có nội dung — sẽ sớm cập nhật.</div>
           <?php endif; ?>
-          <a href="?book=<?= $bookId ?>&p=<?= $pg['page_no'] ?>" style="display:inline-block;margin-top:8px;color:#0f3dba;font-weight:700;text-decoration:none">📖 Đọc bài này →</a>
+          <a href="?book=<?= $bookId ?>&p=<?= $pg['page_no'] ?>" style="display:inline-block;margin-top:10px;background:#0f3dba;color:#fff;border-radius:9px;padding:8px 16px;font-weight:700;font-size:.92rem;text-decoration:none">📖 Đọc bài này →</a>
         </div>
       </details>
       <?php endforeach; ?>
