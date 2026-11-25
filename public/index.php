@@ -51,7 +51,7 @@ h2{font-size:clamp(1.5rem,4vw,2.3rem);margin-bottom:var(--sp-2)}
 h3{font-size:1.06rem;font-weight:700}
 .lead{color:var(--ink-soft);font-size:clamp(1rem,2.2vw,1.13rem);max-width:58ch}
 .kicker{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;font-weight:700;
-  letter-spacing:.12em;text-transform:uppercase;color:var(--terra);margin-bottom:var(--sp-3)}
+  letter-spacing:.12em;text-transform:uppercase;color:#b8500f;margin-bottom:var(--sp-3)}
 .kicker::before{content:"";width:28px;height:2px;background:var(--terra);border-radius:2px}
 /* ============ NÚT ============ */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;
@@ -60,7 +60,7 @@ h3{font-size:1.06rem;font-weight:700}
   transition:transform var(--dur),box-shadow var(--dur),background var(--dur),border-color var(--dur);white-space:nowrap}
 .btn-dark{background:var(--green);color:#fff;box-shadow:0 10px 24px rgba(14,90,74,.28)}
 .btn-dark:hover{transform:translateY(-2px);background:var(--green-deep)}
-.btn-terra{background:var(--terra);color:#fff;box-shadow:0 10px 24px rgba(217,108,61,.3)}
+.btn-terra{background:#a8470f;color:#fff;box-shadow:0 10px 24px rgba(217,108,61,.3)}
 .btn-terra:hover{transform:translateY(-2px);filter:brightness(1.05)}
 .btn-ghost{background:transparent;color:var(--green);border-color:var(--green)}
 .btn-ghost:hover{background:var(--green);color:#fff}
@@ -249,7 +249,7 @@ footer.site .foot-links{display:flex;gap:var(--sp-3);justify-content:center;marg
   <!-- BANNER NHANH CHỌN LỚP -->
   <section class="wrap" id="banner" style="padding-top:var(--sp-4)">
     <div class="cta" style="display:grid;grid-template-columns:1fr;gap:var(--sp-3);text-align:left;padding:var(--sp-4)">
-      <p class="kicker" style="color:#f2c94c;margin:0"><?= e($s['title'] ?? '') ?></p>
+      <p class="kicker" style="color:#ffd76e;margin:0"><?= e($s['title'] ?? '') ?></p>
       <h2 style="margin:0"><?= str_replace(['&lt;em&gt;','&lt;/em&gt;'],['<em style="color:#f2c94c;font-style:normal">','</em>'], e($s['subtitle'] ?? '')) ?></h2>
       <p class="lead" style="margin:0"><?= e($s['body'] ?? '') ?></p>
       <?php if ($s['link_url']): ?><div><a class="btn btn-terra" href="<?= e($s['link_url']) ?>" id="bannerCta"><?= e($s['link_text'] ?: 'Xem thêm') ?></a></div><?php endif; ?>

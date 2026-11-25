@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="500" viewBox="0 0 360 500">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0f3dba"/><stop offset="1" stop-color="#124abe"/></linearGradient></defs>
+<rect width="360" height="500" fill="url(#g)"/>
+<rect x="16" y="16" width="328" height="468" fill="none" stroke="#ffffff55" stroke-width="2" rx="10"/>
+<rect x="0" y="0" width="14" height="500" fill="#00000022"/>
+<text x="46" y="86" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#ffd98a" letter-spacing="2">GIÁO DỤC</text>
+<text x="46" y="114" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#ffd98a" letter-spacing="2">ĐỊA PHƯƠNG</text>
+<text x="46" y="148" font-family="Arial, sans-serif" font-size="14" fill="#ffffffcc">TỈNH TUYÊN QUANG</text>
+<g stroke="#ffffff88" stroke-width="2.5" fill="none">
+<path d="M46 320 l40 -70 32 48 26 -34 44 56"/><circle cx="86" cy="230" r="10"/>
+</g>
+<circle cx="290" cy="240" r="46" fill="#ffffff22"/>
+<circle cx="290" cy="240" r="30" fill="#ffffff2e"/>
+<text x="180" y="410" text-anchor="middle" font-family="Arial, sans-serif" font-size="64" font-weight="800" fill="#ffffff">LỚP 6</text>
+<text x="180" y="444" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#ffffffbb">SÁCH ĐIỆN TỬ · BẢN HỢP NHẤT</text>
+</svg>

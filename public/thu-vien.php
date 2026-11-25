@@ -25,9 +25,9 @@ function pub_year(?string $s): string { return $s ? (int)substr($s, 0, 4) . '' :
 .ht-gradebar{border-bottom:1px solid #eceef2;background:#fff;position:sticky;top:0;z-index:30}
 .ht-gradebar .row{display:flex;align-items:center;gap:6px;max-width:1200px;margin:0 auto;padding:10px 20px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
 .ht-gradebar .row::-webkit-scrollbar{display:none}
-.ht-gradebar .lbl{font-weight:800;color:#98a2b3;font-size:1.15rem;flex:none}
+.ht-gradebar .lbl{font-weight:800;color:#5f6d7d;font-size:1.15rem;flex:none}
 .ht-gradebar a{flex:none;min-width:44px;text-align:center;padding:8px 10px;border-radius:12px;
-  font-weight:800;font-size:1.25rem;color:#c1c8d4;text-decoration:none}
+  font-weight:800;font-size:1.25rem;color:#5b6a7d;text-decoration:none}
 .ht-gradebar a:hover{color:#0f3dba}
 .ht-gradebar a.on{background:#e8edfb;color:#0f3dba;border-radius:14px}
 .ht-tabs{display:flex;gap:28px;border-bottom:1px solid #eceef2;margin-top:6px;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
@@ -45,7 +45,7 @@ function pub_year(?string $s): string { return $s ? (int)substr($s, 0, 4) . '' :
 .shelf-book:hover .shelf-cover{transform:translateY(-6px);box-shadow:0 14px 30px rgba(30,40,80,.24)}
 .shelf-cover img{width:100%;height:100%;object-fit:cover}
 .shelf-book h3{margin:12px 0 3px;font-size:1rem;line-height:1.35}
-.shelf-book .yr{color:#98a2b3;font-size:.85rem}
+.shelf-book .yr{color:#56657a;font-size:.85rem}
 .cov-1{background:linear-gradient(160deg,#2e9e5b,#1d7a43)}.cov-2{background:linear-gradient(160deg,#f5a623,#d67d0a)}
 .cov-3{background:linear-gradient(160deg,#0f3dba,#2857c9)}.cov-4{background:linear-gradient(160deg,#e0447c,#b72e5f)}
 .cov-5{background:linear-gradient(160deg,#7c3aed,#5a21b0)}.cov-6{background:linear-gradient(160deg,#0aa2c0,#087f96)}
@@ -57,7 +57,7 @@ function pub_year(?string $s): string { return $s ? (int)substr($s, 0, 4) . '' :
 .vid-thumb .pl{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:2.4rem;
   background:rgba(20,30,70,.25);text-shadow:0 2px 12px rgba(0,0,0,.4)}
 .vid-card h4{margin:10px 0 4px;font-size:.98rem;line-height:1.3}
-.vid-card .meta{color:#98a2b3;font-size:.82rem}
+.vid-card .meta{color:#56657a;font-size:.82rem}
 @media (max-width:640px){.ht-gradebar a{font-size:1.05rem;min-width:38px}}
 </style>
 </head>
@@ -82,9 +82,8 @@ function pub_year(?string $s): string { return $s ? (int)substr($s, 0, 4) . '' :
   </div>
   <div class="ht-wrap" style="padding:0 20px">
     <nav class="ht-tabs">
-      <a href="#" class="on" onclick="return false">Sách giáo trình địa phương</a>
-      <a href="#" onclick="return false">Tài liệu tham khảo</a>
-      <a href="#" onclick="return false">Video bài giảng</a>
+      <a href="#sach" class="on">Sách giáo trình địa phương</a>
+      <a href="#video">Video bài giảng</a>
     </nav>
   </div>
 </div>
@@ -96,7 +95,7 @@ function pub_year(?string $s): string { return $s ? (int)substr($s, 0, 4) . '' :
     <button type="submit">Tìm</button>
   </form>
 
-  <h2 style="margin:8px 0 4px">Sách giáo trình địa phương<?= $grade ? ' — Lớp '.$grade : '' ?></h2>
+  <h2 id="sach" style="margin:8px 0 4px">Sách giáo trình địa phương<?= $grade ? ' — Lớp '.$grade : '' ?></h2>
 
   <div class="bookshelf">
     <?php if (!$books) echo '<p style="grid-column:1/-1;color:#98a2b3">Chưa có sách ở mục này.</p>'; $c = 0;
@@ -112,7 +111,7 @@ function pub_year(?string $s): string { return $s ? (int)substr($s, 0, 4) . '' :
     <?php endforeach; ?>
   </div>
 
-  <h2 style="margin:8px 0 0">Video bài giảng & giới thiệu</h2>
+  <h2 id="video" style="margin:8px 0 0">Video bài giảng & giới thiệu</h2>
   <div class="vid-row">
     <a class="vid-card" href="https://www.youtube.com/watch?v=JT1XWK25L-o" target="_blank" rel="noopener">
       <div class="vid-thumb"><span class="pl">▶</span><img src="/stock/na-hang-thac.jpg" alt="" loading="lazy"></div>

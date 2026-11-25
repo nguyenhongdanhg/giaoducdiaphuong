@@ -231,7 +231,7 @@ document.querySelectorAll('#bookHead nav[aria-label] a').forEach(a=>{
     <h4>Nội dung sách</h4>
     <?php foreach ($pages as $pg): ?>
       <a class="<?= (int)$pg['page_no']===$cur?'active':'' ?>" href="?book=<?= $bookId ?>&p=<?= $pg['page_no'] ?>">
-        <?= (int)$pg['page_no'] ?>. <?= e($pg['title'] ?: '(không tiêu đề)') ?><?= $pg['needs_review'] ? ' 🔍' : '' ?>
+        <?= e(preg_replace('/^\s*\d+\s*[.:–-]\s*/u', '', $pg['title']) ?: '(không tiêu đề)') ?><?= $pg['needs_review'] ? ' 🔍' : '' ?>
       </a>
     <?php endforeach; ?>
   </aside>
@@ -241,7 +241,7 @@ document.querySelectorAll('#bookHead nav[aria-label] a').forEach(a=>{
     <?php if ($page['needs_review']): ?>
       <div class="callout">🔍 Bài này có nội dung <strong>chưa rõ</strong> — cần đối chiếu với nguồn gốc trước khi tin cậy.</div>
     <?php endif; ?>
-    <h2 style="color:var(--blue);margin-bottom:16px">Bài <?= $page['page_no'] ?>: <?= e($page['title']) ?></h2>
+    <h2 style="color:var(--blue);margin-bottom:16px">Bài <?= $page['page_no'] ?>: <?= e(preg_replace('/^\s*\d+\s*[.:–-]\s*/u', '', $page['title'])) ?></h2>
     <div class="page-content"><?= render_blocks($page['content'] ?? '') ?></div>
 
     <?php if ($media): ?>
