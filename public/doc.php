@@ -82,12 +82,12 @@ function render_blocks(string $json): string {
             case 'image':
                 if (trim((string)$url) === '') break;
                 $html .= '<figure style="margin:18px 0"><img src="'.e($url).'" alt="'.e($b['caption'] ?? '').'" loading="lazy" style="width:100%;border-radius:12px">'
-                       . (!empty($b['caption']) ? '<figcaption style="text-align:center;color:var(--muted);font-size:.9rem;margin-top:6px">'.e($b['caption']).'</figcaption>' : '').'</figure>';
+                       . (!empty($b['caption']) ? '<figcaption style="text-align:center;color:#3a4352;font-weight:600;font-size:.9rem;margin-top:6px">'.e($b['caption']).'</figcaption>' : '').'</figure>';
                 break;
             case 'video':
                 if (trim((string)$url) === '') break;
                 $html .= '<figure style="margin:18px 0"><div style="position:relative;padding-top:56.25%;border-radius:12px;overflow:hidden"><iframe src="'.e(yt_embed($url)).'" style="position:absolute;inset:0;width:100%;height:100%;border:0" allowfullscreen loading="lazy"></iframe></div>'
-                       . (!empty($b['caption']) ? '<figcaption style="text-align:center;color:var(--muted);font-size:.9rem;margin-top:6px">'.e($b['caption']).'</figcaption>' : '').'</figure>';
+                       . (!empty($b['caption']) ? '<figcaption style="text-align:center;color:#3a4352;font-weight:600;font-size:.9rem;margin-top:6px">'.e($b['caption']).'</figcaption>' : '').'</figure>';
                 break;
             case 'html':      $html .= '<div class="block-html" style="margin:18px 0">'.($b['html'] ?? '').'</div>'; break;
             case 'divider':   $html .= '<hr style="border:0;border-top:2px dashed var(--line);margin:26px 0">'; break;
@@ -170,7 +170,7 @@ function render_quiz(array $b): string {
   </div>
   <div>
     <h1 style="margin:0 0 6px;font-size:1.75rem;color:#1d2433"><?= e($book['title']) ?></h1>
-    <p style="margin:0 0 12px;color:#98a2b3">Năm xuất bản: <?= (int)substr($book['updated_at'],0,4) ?><?= $book['grade_name'] ? ' · '.e($book['grade_name']) : '' ?></p>
+    <p style="margin:0 0 12px;color:#475467">Năm xuất bản: <?= (int)substr($book['updated_at'],0,4) ?><?= $book['grade_name'] ? ' · '.e($book['grade_name']) : '' ?></p>
     <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:6px">
       <span style="background:#e8edfb;color:#0f3dba;border-radius:999px;padding:6px 18px;font-weight:700;font-size:.88rem">Kích hoạt</span>
       <span style="background:#eef1f6;color:#475467;border-radius:999px;padding:6px 18px;font-size:.88rem"><?= $book['source_type']==='nguon' ? 'Tài liệu nguồn' : 'Nội dung hợp nhất' ?></span>
@@ -179,7 +179,7 @@ function render_quiz(array $b): string {
 
     <nav style="display:flex;gap:26px;border-bottom:1px solid #eceef2;margin-top:20px" aria-label="Tab thông tin sách">
       <a href="#muc-luc" style="padding:12px 2px;font-weight:700;color:#0f3dba;text-decoration:none;border-bottom:3px solid #0f3dba">Mục lục</a>
-      <a href="#thong-tin" style="padding:12px 2px;font-weight:700;color:#667085;text-decoration:none;border-bottom:3px solid transparent">Thông tin</a>
+      <a href="#thong-tin" style="padding:12px 2px;font-weight:700;color:#475467;text-decoration:none;border-bottom:3px solid transparent">Thông tin</a>
     </nav>
 
     <div id="muc-luc" style="margin-top:18px;display:grid;gap:12px">
@@ -187,8 +187,8 @@ function render_quiz(array $b): string {
       <details <?= $i===0?'open':'' ?> style="background:#fff;border:1px solid #e6eaf2;border-radius:14px;overflow:hidden;box-shadow:0 1px 4px rgba(16,24,40,.05)">
         <summary style="display:flex;align-items:center;gap:12px;padding:16px 18px;cursor:pointer;font-weight:700;color:#1d2433;list-style:none;font-size:1.02rem">
           <span style="flex:none;width:32px;height:32px;border-radius:9px;background:#e8edfb;color:#0f3dba;display:grid;place-items:center;font-size:.9rem"><?= $i+1 ?></span>
-          <span style="flex:1"><?= e($pg['title'] ?: '(chưa có tiêu đề)') ?></span>
-          <?php if ($pg['needs_review']): ?><span style="flex:none;background:#fff7ed;color:#b45309;border:1px solid #fdba74;border-radius:999px;padding:2px 10px;font-size:.78rem">🔍 cần kiểm tra</span><?php endif; ?>
+          <span class="sumline"><span class="sumtitle"><?= e($pg['title'] ?: '(chưa có tiêu đề)') ?></span>
+          <?php if ($pg['needs_review']): ?><span style="flex:none;background:#fff7ed;color:#b45309;border:1px solid #fdba74;border-radius:999px;padding:2px 10px;font-size:.78rem">🔍 cần kiểm tra</span><?php endif; ?></span>
           <span style="flex:none;color:#98a2b3;transition:transform .2s">⌄</span>
         </summary>
         <div style="border-top:1px solid #eef1f6;padding:14px 18px;background:#f8faff">
