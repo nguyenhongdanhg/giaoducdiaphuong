@@ -2,8 +2,8 @@
 require file_exists(__DIR__.'/config/config.php') ? __DIR__.'/config/config.php' : dirname(__DIR__).'/config/config.php';
 
 // Sách tham khảo gốc (bản scan PDF cũ): HG / TQ theo từng lớp
-$grade = isset($_GET['lop']) ? (int)$_GET['lop'] : 6;
-if ($grade < 1 || $grade > 12) $grade = 6;
+$grade = isset($_GET['lop']) ? (int)$_GET['lop'] : 1;
+if ($grade < 1 || $grade > 12) $grade = 1;
 
 $seri = trim($_GET['seri'] ?? 'hg');
 if (!in_array($seri, ['hg','tq'], true)) $seri = 'hg';
@@ -70,7 +70,7 @@ $total = count($pages);
   <a href="/thu-vien.php?lop=<?= $grade ?>">← Thư viện lớp <?= $grade ?></a>
   <span class="title">Sách tham khảo: <?= e($names[$seri]) ?> — Lớp <?= $grade ?></span>
   <span style="margin-left:auto;display:flex;gap:8px">
-    <?php foreach ([6,7,8,9,10,11,12] as $g): ?>
+    <?php foreach (range(1, 12) as $g): ?>
       <a href="/sach-tham-khao.php?lop=<?= $g ?>&seri=<?= $seri ?>" style="<?= $g===$grade?'color:#fff;text-decoration:underline':'' ?>">L<?= $g ?></a>
     <?php endforeach; ?>
   </span>

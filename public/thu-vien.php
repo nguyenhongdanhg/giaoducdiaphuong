@@ -115,9 +115,9 @@ function pub_year(?string $s): string { return $s ? (int)substr($s, 0, 4) . '' :
   <h2 id="tham-khao" style="margin:34px 0 4px">Sách tham khảo — bản scan nguyên bản</h2>
   <p style="color:#56657a;margin:4px 0 14px">Bản scan sách Giáo dục địa phương cũ của Hà Giang (HG) và Tuyên Quang (TQ), xem dạng lật trang.</p>
   <div class="bookshelf" style="margin-top:10px">
-    <?php if ($grade >= 6 || $grade === 0):
+    <?php if ($grade >= 1 && $grade <= 12):
       foreach (['hg' => 'Hà Giang', 'tq' => 'Tuyên Quang'] as $tk => $tkName):
-        $g0 = $grade ?: 6;
+        $g0 = $grade ?: 1;
         if (!is_dir((is_dir(__DIR__.'/assets') ? __DIR__.'/assets' : dirname(__DIR__).'/assets').'/tham-khao/'.$tk.$g0)) continue; ?>
         <a class="shelf-book" href="/sach-tham-khao.php?lop=<?= $g0 ?>&seri=<?= $tk ?>">
           <div class="shelf-cover" style="background:linear-gradient(160deg,#37507b,#1c2433)">📘<br><?= e($tkName) ?><br>Lớp <?= $g0 ?></div>
@@ -126,9 +126,9 @@ function pub_year(?string $s): string { return $s ? (int)substr($s, 0, 4) . '' :
         </a>
       <?php endforeach;
       if ($grade === 0): ?>
-        <a class="shelf-book" href="/thu-vien.php?lop=6#tham-khao">
+        <a class="shelf-book" href="/thu-vien.php?lop=1#tham-khao">
           <div class="shelf-cover" style="background:linear-gradient(160deg,#0aa2c0,#087f96)">▶ Xem các lớp khác</div>
-          <h3>Sách tham khảo lớp 6 → 12</h3>
+          <h3>Sách tham khảo lớp 1 → 12</h3>
           <div class="yr">Chọn lớp ở thanh trên</div>
         </a>
       <?php endif;
