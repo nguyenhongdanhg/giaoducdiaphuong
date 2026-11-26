@@ -75,6 +75,41 @@ html{scroll-padding-top:100px}
 @media(max-width:1199px){.site-header .nav-links,.site-header .nav-action{display:none}.site-header .menu-toggle{display:block}.site-header .mobile-nav.open{display:block}.nav{min-height:80px}.brand-heritage{max-width:calc(100% - 62px)}}
 @media(max-width:760px){html{scroll-padding-top:88px}.nav{min-height:74px;gap:8px}.brand-heritage{gap:7px;max-width:calc(100% - 52px)}.brand-emblem{width:44px;height:44px}.brand-title{font-size:clamp(8.5px,2.18vw,16px)}.brand-domain{font-size:clamp(8px,1.8vw,11px);letter-spacing:.035em}.brand-wordmark{gap:3px}.site-header .menu-toggle{flex-shrink:0;width:38px;height:38px}}
 @media(prefers-reduced-motion:reduce){.brand-title,.brand-title:after,.flag-cloth{animation:none}.brand-title:after{display:none}}
+
+/* Alternating topic gradients and restrained moving edge highlights. */
+.site-header{background:linear-gradient(115deg,#062a46 0%,#09535a 48%,#15376a 100%);border-bottom-color:#70e8d34d}
+.site-header:after{content:'';position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,transparent 15%,#74f2d8 40%,#fff0be 50%,#72baff 60%,transparent 85%);background-size:240% 100%;animation:theme-streak 10s linear infinite;pointer-events:none}
+.hero-shell{background:radial-gradient(ellipse at 85% 35%,#5743a355,transparent 58%),linear-gradient(120deg,#172e56 0%,#16375d 45%,#292c60 100%)}
+.hero-shell:before{background:radial-gradient(ellipse at 70% 15%,#7d8eff20,transparent 60%),linear-gradient(90deg,#ffffff05 1px,transparent 1px),linear-gradient(#ffffff05 1px,transparent 1px);background-size:auto,56px 56px,56px 56px}
+.hero h1 em{color:#e5ef9a}.hero .eyebrow{color:#c6f1ea}
+.section{position:relative;isolation:isolate;border-top:1px solid #ffffff80}
+.section>.wrap{position:relative;z-index:1}
+.section:before{content:'';position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,transparent 20%,var(--section-glint,#74cfc6) 45%,#fff 50%,var(--section-glint,#74cfc6) 55%,transparent 80%);background-size:280% 100%;animation:theme-streak 12s linear infinite;opacity:.8;pointer-events:none}
+.section:after{content:'';position:absolute;right:-90px;top:40px;width:260px;height:260px;border-radius:50%;background:var(--section-glow,#a1e6db);filter:blur(65px);opacity:.24;pointer-events:none;z-index:0}
+#khoi-lop{background:linear-gradient(120deg,#e7faf4 0%,#f5fff9 48%,#e4f3ed 100%);--section-glint:#51b99d;--section-glow:#89dcb4}
+#sach{background:linear-gradient(125deg,#edf1ff 0%,#f5f4ff 48%,#e6effa 100%);--section-glint:#8a9de6;--section-glow:#b8a5f2}
+#kham-pha{background:linear-gradient(120deg,#0b4656 0%,#125b67 55%,#164668 100%);color:#fff;--section-glint:#85e5e0;--section-glow:#61c0d8}
+#kham-pha .eyebrow{color:#a5f1da}#kham-pha .intro{color:#d2e7ed}
+#kham-pha .topic-tags span{color:#ecf8fb;border-color:#ffffff40;background:#ffffff0c}
+#kham-pha .primary{background:linear-gradient(115deg,#d8f5d7,#9ee8d5);color:#123e4b}
+#kham-pha .gallery-item{background:#f5fbfe;color:#174254}
+#tien-ich{background:linear-gradient(125deg,#fff3e5 0%,#fff8ef 48%,#fbe9de 100%);--section-glint:#e3b56e;--section-glow:#f4c69b}
+#tien-ich .feature{background:linear-gradient(145deg,#fffffff5,#fffaf4);border-color:#e5d9ce;box-shadow:0 9px 28px #875e2c08}
+#tien-ich .roadmap{background:linear-gradient(110deg,#f3efff,#eaf0ff);border-color:#d5d9ef}
+#video{padding-top:54px;padding-bottom:54px;background:linear-gradient(120deg,#e9edfb,#f4edff 55%,#e7f1fa);--section-glint:#ac99df;--section-glow:#c1a4e6}
+#video .video-layout{background:#ffffffdb;border-color:#ffffff;box-shadow:0 12px 36px #514b8110}
+#du-an{background:linear-gradient(120deg,#15364e 0%,#184e59 55%,#243857 100%);--section-glint:#a7d9d4;--section-glow:#83bbc2}
+#du-an .about{background:transparent;border-radius:0;padding:0}
+.custom-section:nth-of-type(even){background:linear-gradient(120deg,#edf5fb,#f4f0fc)}
+.custom-section:nth-of-type(odd){background:linear-gradient(120deg,#f2fbf7,#eaf5f3)}
+.footer{background:linear-gradient(110deg,#edf4f8,#e3eff1);border-color:#cfdee5}
+.grade,.book,.feature{transition:transform .25s,box-shadow .25s,border-color .25s}
+.book:hover,.feature:hover{border-color:#8ebbc1;box-shadow:0 15px 30px #23495c15}
+.flag-cloth{animation:flag-wave 1.7s ease-in-out infinite alternate;will-change:transform}
+@keyframes flag-wave{0%{transform:skewY(-5deg) scaleX(.9)}35%{transform:skewY(3deg) scaleX(.97)}70%{transform:skewY(-2deg) scaleX(.94)}100%{transform:skewY(4deg) scaleX(1)}}
+@keyframes theme-streak{0%{background-position:150% 0}100%{background-position:-130% 0}}
+@media(max-width:760px){#video{padding-top:36px;padding-bottom:36px}.section:after{width:170px;height:170px;filter:blur(50px);opacity:.18}}
+@media(prefers-reduced-motion:reduce){.section:before,.site-header:after,.flag-cloth{animation:none}.flag-cloth{will-change:auto}}
 </style>
 </head>
 <body>
@@ -82,7 +117,7 @@ html{scroll-padding-top:100px}
 <header class="site-header"><div class="wrap"><nav class="nav" aria-label="Điều hướng chính">
 <a class="brand brand-heritage" href="/" aria-label="Học liệu số Giáo dục địa phương — giaoducdiaphuong.com">
 <span class="brand-emblem" aria-hidden="true"><img src="/assets/img/brand-gddp-transparent.webp?v=4" alt="" width="1254" height="1254" fetchpriority="high">
-<svg viewBox="0 0 1254 1254" focusable="false" aria-hidden="true"><defs><linearGradient id="flagRed" x1="0" x2="1"><stop stop-color="#bd0715"/><stop offset=".4" stop-color="#ff3342"/><stop offset=".72" stop-color="#c90b1d"/><stop offset="1" stop-color="#ed2637"/></linearGradient></defs><g class="flag-cloth"><path d="M936 156 C1000 136 1040 181 1095 164 S1164 140 1200 156 L1200 306 C1142 286 1104 324 1057 306 S982 292 936 306 Z" fill="url(#flagRed)"/><path d="M1058 191 L1071 228 L1110 228 L1078 251 L1090 289 L1058 266 L1026 289 L1038 251 L1006 228 L1045 228 Z" fill="#ffe641"/></g></svg>
+<svg viewBox="0 0 1254 1254" focusable="false" aria-hidden="true"><defs><linearGradient id="flagRed" x1="0" x2="1"><stop stop-color="#bd0715"/><stop offset=".4" stop-color="#ff3342"/><stop offset=".72" stop-color="#c90b1d"/><stop offset="1" stop-color="#ed2637"/></linearGradient></defs><g transform="translate(936 156) scale(1.22) translate(-936 -156)"><g class="flag-cloth"><path d="M936 156 C1000 136 1040 181 1095 164 S1164 140 1200 156 L1200 306 C1142 286 1104 324 1057 306 S982 292 936 306 Z" fill="url(#flagRed)"/><path d="M1058 191 L1071 228 L1110 228 L1078 251 L1090 289 L1058 266 L1026 289 L1038 251 L1006 228 L1045 228 Z" fill="#ffe641"/></g></g></svg>
 </span><span class="brand-wordmark"><span class="brand-title" data-label="HỌC LIỆU SỐ GIÁO DỤC ĐỊA PHƯƠNG">HỌC LIỆU SỐ GIÁO DỤC ĐỊA PHƯƠNG</span><span class="brand-domain">giaoducdiaphuong.com</span></span></a>
 <div class="nav-links"><a href="#khoi-lop">Chọn lớp</a><a href="#sach">Sách điện tử</a><a href="#kham-pha">Khám phá</a><a href="#tien-ich">Học tập số</a><a href="#du-an">Dự án</a></div>
 <a class="btn primary nav-action" href="/admin/">Đăng nhập ↗</a><button class="menu-toggle" id="menuBtn" aria-label="Mở menu" aria-expanded="false" aria-controls="mobileNav">☰</button>
