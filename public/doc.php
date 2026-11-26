@@ -1,7 +1,7 @@
 <?php
 require file_exists(__DIR__.'/config/config.php') ? __DIR__.'/config/config.php' : dirname(__DIR__).'/config/config.php';
 $bookId = (int)($_GET['book'] ?? 0);
-$st = db()->prepare("SELECT b.*, g.name AS grade_name FROM books b LEFT JOIN grades g ON g.id=b.grade_id WHERE b.id=?");
+$st = db()->prepare("SELECT b.*, CONCAT('Lớp ', g.id) AS grade_name FROM books b LEFT JOIN grades g ON g.id=b.grade_id WHERE b.id=?");
 $st->execute([$bookId]); $book = $st->fetch();
 if (!$book || !in_array($book['status'], ['da_duyet','da_xuat_ban'])) { http_response_code(404); exit('Không tìm thấy sách hoặc sách chưa được duyệt.'); }
 
@@ -241,9 +241,9 @@ function render_quiz(array $b): string {
   </div>
   <div>
     <h1 style="margin:0 0 6px;font-size:1.75rem;color:#1d2433"><?= e($book['title']) ?></h1>
-    <p style="margin:0 0 12px;color:#475467">Năm xuất bản: <?= (int)substr($book['updated_at'],0,4) ?><?= $book['grade_name'] ? ' · '.e($book['grade_name']) : '' ?></p>
+    <p style="margin:0 0 12px;color:#475467">Năm cập nhật: <?= (int)substr($book['updated_at'],0,4) ?><?= $book['grade_name'] ? ' · '.e($book['grade_name']) : '' ?></p>
     <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:6px">
-      <span style="background:#e8edfb;color:#0f3dba;border-radius:999px;padding:6px 18px;font-weight:700;font-size:.88rem">Kích hoạt</span>
+      <span style="background:#e8edfb;color:#0f3dba;border-radius:999px;padding:6px 18px;font-weight:700;font-size:.88rem">Đọc trực tuyến</span>
       <span style="background:#eef1f6;color:#475467;border-radius:999px;padding:6px 18px;font-size:.88rem"><?= $book['source_type']==='nguon' ? 'Tài liệu nguồn' : 'Nội dung hợp nhất' ?></span>
     </div>
     <p style="margin:10px 0 0;color:#475467"><?= e($book['description'] ?: 'Thư viện học liệu số — nội dung bám sát chương trình Giáo dục địa phương.') ?></p>
@@ -291,7 +291,7 @@ document.querySelectorAll('#bookHead nav[aria-label] a').forEach(a=>{
     document.querySelectorAll('#bookHead nav[aria-label] a').forEach(x=>{x.style.color='#667085';x.style.borderBottom='3px solid transparent';});
     a.style.color='#0f3dba';a.style.borderBottom='3px solid #0f3dba';
     const t=a.getAttribute('href');
-    document.getElementById('muc-luc').style.display = t==='#muc-luc'?'block':'none';
+    document.getElementById('muc-luc').style.display = t==='#muc-luc'?'grid':'none';
     document.getElementById('thong-tin').style.display = t==='#thong-tin'?'block':'none';
   });
 });
@@ -310,10 +310,10 @@ document.querySelectorAll('#bookHead nav[aria-label] a').forEach(a=>{
   <main class="reader-page">
     <a href="?book=<?= $bookId ?>" style="display:inline-block;margin-bottom:14px;font-size:.9rem;color:var(--blue);text-decoration:none">← Về trang chủ đề sách</a>
     <?php if ($page['needs_review']): ?>
-      <div class="callout">🔍 Bài này có nội dung <strong>chưa rõ</strong> — cần đối chiếu với nguồn gốc trước khi tin cậy.</div>
+      <div class="callout">🔍 Bài này <strong>đang chờ đối chiếu bản gốc</strong>. Giáo viên cần kiểm tra trước khi sử dụng để dạy học.</div>
     <?php endif; ?>
     <h2 style="color:var(--blue);margin-bottom:16px">Bài <?= $page['page_no'] ?>: <?= e(preg_replace('/^\s*\d+\s*[.:–-]\s*/u', '', $page['title'])) ?></h2>
-    <?php $pageHtml = link_places(render_blocks($page['content'] ?? ''), $allPlaces); ?>
+    <?php $pageHtml = render_blocks($page['content'] ?? ''); // Map buttons remain in the explicit related-places section. ?>
     <?php if (str_contains($pageHtml, 'place-pin')): ?>
       <p class="place-hint">📍 Bấm vào địa danh có <span class="place-demo">gạch chấm</span> để xem vị trí trên bản đồ.</p>
     <?php endif; ?>
