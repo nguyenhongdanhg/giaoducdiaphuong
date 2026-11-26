@@ -3,7 +3,7 @@ require file_exists(__DIR__.'/config/config.php') ? __DIR__.'/config/config.php'
 $grade = isset($_GET['lop']) ? (int)$_GET['lop'] : 0;
 $q = trim($_GET['q'] ?? '');
 
-$sql = "SELECT b.*, g.name AS grade_name, t.title AS topic_title
+$sql = "SELECT b.*, CONCAT('Lớp ', g.id) AS grade_name, t.title AS topic_title
         FROM books b LEFT JOIN grades g ON g.id=b.grade_id LEFT JOIN topics t ON t.id=b.topic_id
         WHERE b.status IN ('da_duyet','da_xuat_ban')";
 $params = [];
@@ -122,7 +122,7 @@ function pub_year(?string $s): string { return $s ? (int)substr($s, 0, 4) . '' :
           <?php else: ?><?= e(mb_substr($b['title'],0,42)) ?><?php endif; ?>
         </div>
         <h3><?= e($b['title']) ?></h3>
-        <div class="yr">Năm xuất bản: <?= pub_year($b['updated_at']) ?><?= $b['grade_name'] ? ' · '.e($b['grade_name']) : '' ?></div>
+        <div class="yr">Năm cập nhật: <?= pub_year($b['updated_at']) ?><?= $b['grade_name'] ? ' · '.e($b['grade_name']) : '' ?></div>
       </a>
     <?php endforeach; ?>
   </div>
