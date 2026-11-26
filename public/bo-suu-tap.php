@@ -47,7 +47,7 @@ $grades = db()->query("SELECT id, name FROM grades ORDER BY id")->fetchAll();
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bộ sưu tập hình ảnh — <?= e(SITE_NAME) ?></title>
 <link rel="stylesheet" href="/assets/css/style.css">
-<?php if ($lg = brand_asset('favicon.svg')): ?><link rel="icon" href="<?= e($lg) ?>" type="image/svg+xml"><?php endif; ?>
+<?php if (function_exists('brand_asset') && ($lg = brand_asset('favicon.svg'))): ?><link rel="icon" href="<?= e($lg) ?>" type="image/svg+xml"><?php endif; ?>
 <style>
 .gal-hero{background:linear-gradient(135deg,#0f3dba,#2b5fd0 55%,#7c3aed);color:#fff;padding:38px 0 34px}
 .gal-hero h1{margin:0 0 8px;font-size:clamp(1.6rem,3.4vw,2.3rem)}
@@ -69,7 +69,7 @@ $grades = db()->query("SELECT id, name FROM grades ORDER BY id")->fetchAll();
 </head>
 <body class="ht-body">
 <header class="site-header"><div class="wrap nav">
-  <a class="brand" href="/"><?php if ($logo = brand_asset('logo.svg')): ?><img src="<?= e($logo) ?>" alt="" style="height:38px;vertical-align:middle"><?php else: ?>Giaoducdiaphuong<span>.com</span><?php endif; ?></a>
+  <a class="brand" href="/"><?php if (function_exists('brand_asset') && ($logo = brand_asset('logo.svg'))): ?><img src="<?= e($logo) ?>" alt="" style="height:38px;vertical-align:middle"><?php else: ?>Giaoducdiaphuong<span>.com</span><?php endif; ?></a>
   <a class="btn small" href="/thu-vien.php" style="text-decoration:none">📚 Thư viện sách</a>
 </div></header>
 

@@ -2,6 +2,11 @@
 require __DIR__.'/_bootstrap.php';
 require_role(['admin', 'bien_tap']);
 require dirname(__DIR__).'/inc/ai.php';
+if (!function_exists('setting')) {
+    echo '<p style="padding:24px;font-family:sans-serif">Máy chủ đang dùng <code>config/config.php</code> cũ (thiếu hàm <code>setting()</code>). '
+       . 'Hãy chép lại thư mục <code>config/</code> từ kho mã nguồn lên thư mục web rồi tải lại trang.</p>';
+    exit;
+}
 admin_header('AI — tự soạn chủ đề từ sách', 'ai');
 
 $msg = null; $err = null;

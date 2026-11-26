@@ -204,7 +204,7 @@ function render_quiz(array $b): string {
 <body class="reader-body">
 <header class="reader-header">
   <a class="back" href="/thu-vien.php">← Thư viện</a>
-  <?php if ($mark = brand_asset('logo-mark.svg')): ?><img src="<?= e($mark) ?>" alt="" style="height:30px;width:30px;border-radius:8px"><?php endif; ?>
+  <?php if (function_exists('brand_asset') && ($mark = brand_asset('logo-mark.svg'))): ?><img src="<?= e($mark) ?>" alt="" style="height:30px;width:30px;border-radius:8px"><?php endif; ?>
   <strong><?= e($book['title']) ?></strong>
   <a href="/bo-suu-tap.php?book=<?= $bookId ?>" style="font-size:.85rem;color:var(--blue);text-decoration:none">🖼 Bộ sưu tập ảnh</a>
   <?php if ($book['source_ref']): ?><span class="sourceref">📄 Nguồn: <?= e($book['source_ref']) ?></span><?php endif; ?>

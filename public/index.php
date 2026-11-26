@@ -221,7 +221,7 @@ footer.site .foot-links{display:flex;gap:var(--sp-3);justify-content:center;marg
 
 <header>
   <nav class="nav" aria-label="Điều hướng chính">
-    <a class="brand" href="/"><?php if ($logo = brand_asset('logo.svg')): ?><img src="<?= e($logo) ?>" alt="<?= e(SITE_NAME) ?>" class="brand-logo"><?php else: ?><span class="brand-mark" aria-hidden="true">📚</span> Giáo Dục Địa Phương<?php endif; ?></a>
+    <a class="brand" href="/"><?php if (function_exists('brand_asset') && ($logo = brand_asset('logo.svg'))): ?><img src="<?= e($logo) ?>" alt="<?= e(SITE_NAME) ?>" class="brand-logo"><?php else: ?><span class="brand-mark" aria-hidden="true">📚</span> Giáo Dục Địa Phương<?php endif; ?></a>
     <ul class="nav-links">
       <li><a href="#khoi-lop">Khối lớp</a></li>
       <li><a href="#sach">Sách nổi bật</a></li>
