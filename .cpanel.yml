@@ -1,10 +1,22 @@
 ---
 deployment:
   tasks:
-    - export DEPLOYPATH=/home/capnhi/giaoducdiaphuong.com/
-    - /bin/cp -R /home/capnhi/repositories/giaoducdiaphuong/public/. $DEPLOYPATH
-    - /bin/cp -R /home/capnhi/repositories/giaoducdiaphuong/admin $DEPLOYPATH
-    - /bin/cp -R /home/capnhi/repositories/giaoducdiaphuong/assets $DEPLOYPATH
-    - /bin/cp -R /home/capnhi/repositories/giaoducdiaphuong/config $DEPLOYPATH
-    - /bin/cp -R /home/capnhi/repositories/giaoducdiaphuong/sql $DEPLOYPATH
-    - /bin/cp /home/capnhi/repositories/giaoducdiaphuong/.htaccess $DEPLOYPATH
+    - >-
+      /bin/bash -ec '
+      REPO=/home/capnachi/repositories/giaoducdiaphuong;
+      WEB=/home/capnachi/giaoducdiaphuong.com;
+      test -f "$WEB/config/config.local.php" ||
+      { echo "Thieu config/config.local.php. Chua trien khai."; exit 1; };
+      mkdir -p "$WEB/admin" "$WEB/inc" "$WEB/assets/brand";
+      cp -R "$REPO/public/." "$WEB/";
+      cp -R "$REPO/admin/." "$WEB/admin/";
+      cp -R "$REPO/inc/." "$WEB/inc/";
+      for item in "$REPO"/assets/*; do
+        test "$(basename "$item")" = brand && continue;
+        cp -R "$item" "$WEB/assets/";
+      done;
+      cp -Rn "$REPO/assets/brand/." "$WEB/assets/brand/";
+      cp "$REPO/config/config.php" "$WEB/config/config.php";
+      cp "$REPO/.htaccess" "$WEB/.htaccess";
+      echo "Deploy thanh cong";
+      '
