@@ -27,7 +27,7 @@ $st = db()->prepare("SELECT p.* FROM places p JOIN page_places pp ON pp.place_id
 $st->execute([$page['id']]); $places = $st->fetchAll();
 // Từ điển địa danh để tự gắn liên kết bản đồ trong văn bản bài đọc
 try {
-    $allPlaces = db()->query("SELECT name,lat,lng,address,aliases FROM places
+    $allPlaces = db()->query("SELECT * FROM places
         WHERE lat IS NOT NULL AND lng IS NOT NULL AND CHAR_LENGTH(name)>=3
         ORDER BY CHAR_LENGTH(name) DESC")->fetchAll();
 } catch (PDOException $ex) { $allPlaces = []; }
@@ -313,7 +313,11 @@ document.querySelectorAll('#bookHead nav[aria-label] a').forEach(a=>{
       <div class="callout">🔍 Bài này có nội dung <strong>chưa rõ</strong> — cần đối chiếu với nguồn gốc trước khi tin cậy.</div>
     <?php endif; ?>
     <h2 style="color:var(--blue);margin-bottom:16px">Bài <?= $page['page_no'] ?>: <?= e(preg_replace('/^\s*\d+\s*[.:–-]\s*/u', '', $page['title'])) ?></h2>
-    <div class="page-content"><?= link_places(render_blocks($page['content'] ?? ''), $allPlaces) ?></div>
+    <?php $pageHtml = link_places(render_blocks($page['content'] ?? ''), $allPlaces); ?>
+    <?php if (str_contains($pageHtml, 'place-pin')): ?>
+      <p class="place-hint">📍 Bấm vào địa danh có <span class="place-demo">gạch chấm</span> để xem vị trí trên bản đồ.</p>
+    <?php endif; ?>
+    <div class="page-content"><?= $pageHtml ?></div>
 
     <?php if ($media): ?>
       <section class="media-list">

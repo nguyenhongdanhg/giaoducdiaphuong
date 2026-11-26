@@ -215,8 +215,10 @@ main,section{scroll-margin-top:80px}
 .media-gallery-note{font-size:.85rem;color:var(--muted);margin-top:-8px}
 
 /* Địa danh bấm được */
-.place-pin{display:inline;background:none;border:0;padding:0;font:inherit;line-height:inherit;color:inherit;cursor:pointer;
+.place-pin{display:inline;background:rgba(255,214,0,.16);border:0;border-radius:3px;padding:0 2px;font:inherit;line-height:inherit;color:inherit;cursor:pointer;
   border-bottom:2px dotted var(--red);text-decoration:none}
+.place-hint{margin:0 0 10px;font-size:13px;color:#475467;background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:7px 10px}
+.place-demo{background:rgba(255,214,0,.16);border-bottom:2px dotted var(--red);border-radius:3px;padding:0 2px}
 .place-pin:hover,.place-pin:focus-visible{color:var(--blue);border-bottom-style:solid;outline:none}
 .place-pin::after{content:"📍";font-size:.7em;margin-left:1px;vertical-align:baseline;opacity:.85}
 
