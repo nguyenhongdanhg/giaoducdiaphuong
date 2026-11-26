@@ -82,6 +82,7 @@ CREATE TABLE places (
   lat DECIMAL(10,7) NOT NULL,
   lng DECIMAL(10,7) NOT NULL,
   address VARCHAR(300),
+  aliases TEXT,                     -- tên gọi khác, cách nhau bởi dấu phẩy (cũng gắn link bản đồ)
   verified TINYINT(1) DEFAULT 0,  -- tọa độ đã kiểm chứng chưa
   description TEXT
 ) ENGINE=InnoDB;

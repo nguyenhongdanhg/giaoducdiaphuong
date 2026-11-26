@@ -27,7 +27,7 @@ $st = db()->prepare("SELECT p.* FROM places p JOIN page_places pp ON pp.place_id
 $st->execute([$page['id']]); $places = $st->fetchAll();
 // Từ điển địa danh để tự gắn liên kết bản đồ trong văn bản bài đọc
 try {
-    $allPlaces = db()->query("SELECT name,lat,lng,address FROM places
+    $allPlaces = db()->query("SELECT name,lat,lng,address,aliases FROM places
         WHERE lat IS NOT NULL AND lng IS NOT NULL AND CHAR_LENGTH(name)>=3
         ORDER BY CHAR_LENGTH(name) DESC")->fetchAll();
 } catch (PDOException $ex) { $allPlaces = []; }
@@ -147,30 +147,46 @@ function yt_embed(string $url): string {
 }
 
 // Địa danh trong bài → nút bấm mở bản đồ. Mỗi địa danh chỉ gắn 1 lần mỗi trang.
+// Các dạng tên của một địa điểm: tên chính + bí danh (cách nhau bởi dấu phẩy/chấm phẩy)
+function place_forms(array $p): array {
+    $forms = [trim((string)($p['name'] ?? ''))];
+    foreach (preg_split('/[,;\n]+/u', (string)($p['aliases'] ?? '')) as $a) {
+        $forms[] = trim($a);
+    }
+    $out = [];
+    foreach ($forms as $f) if (mb_strlen($f) >= 3) $out[mb_strtolower($f)] = $f;
+    return array_values($out);
+}
+
 function link_places(string $html, array $places, array &$used = []): string {
     if (!$places || $html === '') return $html;
-    return preg_replace_callback('/>([^<>]+)</u', function ($m) use ($places, &$used) {
+    // Dạng dài xét trước để "Thành phố Hà Giang" thắng "Hà Giang"
+    $forms = [];
+    foreach ($places as $i => $p) {
+        foreach (place_forms($p) as $f) $forms[] = ['i' => $i, 'f' => $f, 'len' => mb_strlen($f)];
+    }
+    usort($forms, fn($a, $b) => $b['len'] <=> $a['len']);
+    return preg_replace_callback('/>([^<>]+)</u', function ($m) use ($places, $forms, &$used) {
         $t = $m[1];
         if (str_contains($t, 'place-pin')) return $m[0];
-        $hit = [];
-        foreach ($places as $p) {
-            $name = (string)$p['name'];
-            if ($name === '' || isset($used[$name])) continue;
-            $pos = mb_stripos($t, $name);
+        $found = [];
+        foreach ($forms as $fm) {
+            $pos = mb_stripos($t, $fm['f']);
             if ($pos === false) continue;
-            $t = mb_substr($t, 0, $pos) . "\x01" . $name . "\x01" . mb_substr($t, $pos + mb_strlen($name));
-            $hit[$name] = true;
+            $n = count($found);
+            $found[$n] = ['i' => $fm['i'], 'text' => mb_substr($t, $pos, $fm['len'])];
+            $t = mb_substr($t, 0, $pos) . "\x01" . $n . "\x01" . mb_substr($t, $pos + $fm['len']);
         }
-        if (!$hit) return $m[0];
-        $t = preg_replace_callback('/\x01([^\x01]+)\x01/u', function ($mm) use ($places, &$used) {
-            foreach ($places as $p) {
-                if ((string)$p['name'] !== $mm[1]) continue;
-                $used[$mm[1]] = true;
-                return '<button type="button" class="place-pin" data-name="' . e($p['name'])
-                     . '" data-lat="' . e((string)$p['lat']) . '" data-lng="' . e((string)$p['lng'])
-                     . '" data-addr="' . e((string)($p['address'] ?? '')) . '">' . e($mm[1]) . '</button>';
-            }
-            return $mm[1];
+        if (!$found) return $m[0];
+        $t = preg_replace_callback('/\x01(\d+)\x01/u', function ($mm) use ($places, $found, &$used) {
+            $it = $found[(int)$mm[1]] ?? null;
+            if (!$it) return '';
+            $p = $places[$it['i']];
+            if (isset($used[$p['name']])) return e($it['text']);
+            $used[$p['name']] = true;
+            return '<button type="button" class="place-pin" data-name="' . e($p['name'])
+                 . '" data-lat="' . e((string)$p['lat']) . '" data-lng="' . e((string)$p['lng'])
+                 . '" data-addr="' . e((string)($p['address'] ?? '')) . '">' . e($it['text']) . '</button>';
         }, $t);
         return '>' . $t . '<';
     }, $html);

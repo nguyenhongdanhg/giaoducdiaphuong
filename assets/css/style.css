@@ -215,10 +215,10 @@ main,section{scroll-margin-top:80px}
 .media-gallery-note{font-size:.85rem;color:var(--muted);margin-top:-8px}
 
 /* Địa danh bấm được */
-.place-pin{display:inline;background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;
+.place-pin{display:inline;background:none;border:0;padding:0;font:inherit;line-height:inherit;color:inherit;cursor:pointer;
   border-bottom:2px dotted var(--red);text-decoration:none}
 .place-pin:hover,.place-pin:focus-visible{color:var(--blue);border-bottom-style:solid;outline:none}
-.place-pin::after{content:"📍";font-size:.72em;margin-left:2px;vertical-align:super}
+.place-pin::after{content:"📍";font-size:.7em;margin-left:1px;vertical-align:baseline;opacity:.85}
 
 /* Hộp thoại dùng chung */
 #siteModal[hidden]{display:none}
