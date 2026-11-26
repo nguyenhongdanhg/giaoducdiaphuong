@@ -7,12 +7,12 @@ function brand_color(string $v, string $fallback): string {
 
 function brand_mark_svg(string $initials, string $primary, string $accent, string $shape, int $size = 96): string {
     $rx = $shape === 'circle' ? $size / 2 : ($shape === 'square' ? 10 : 24);
-    $t  = $size * 0.40;
+    $t  = $size * 0.34;
     return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' . $size . ' ' . $size . '" width="' . $size . '" height="' . $size . '">'
         . '<rect width="' . $size . '" height="' . $size . '" rx="' . $rx . '" fill="' . $primary . '"/>'
-        . '<path d="M' . ($size * 0.22) . ' ' . ($size * 0.62) . ' L' . ($size * 0.5) . ' ' . ($size * 0.30) . ' L' . ($size * 0.78) . ' ' . ($size * 0.62) . '"'
-        . ' fill="none" stroke="' . $accent . '" stroke-width="' . ($size * 0.07) . '" stroke-linecap="round" stroke-linejoin="round"/>'
-        . '<text x="50%" y="' . ($size * 0.84) . '" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif"'
+        . '<path d="M' . ($size * 0.24) . ' ' . ($size * 0.48) . ' L' . ($size * 0.5) . ' ' . ($size * 0.19) . ' L' . ($size * 0.76) . ' ' . ($size * 0.48) . '"'
+        . ' fill="none" stroke="' . $accent . '" stroke-width="' . ($size * 0.065) . '" stroke-linecap="round" stroke-linejoin="round"/>'
+        . '<text x="50%" y="' . ($size * 0.82) . '" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif"'
         . ' font-size="' . $t . '" font-weight="800" fill="#ffffff">' . htmlspecialchars($initials, ENT_QUOTES) . '</text>'
         . '</svg>';
 }
