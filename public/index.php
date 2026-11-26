@@ -110,11 +110,48 @@ html{scroll-padding-top:100px}
 @keyframes theme-streak{0%{background-position:150% 0}100%{background-position:-130% 0}}
 @media(max-width:760px){#video{padding-top:36px;padding-bottom:36px}.section:after{width:170px;height:170px;filter:blur(50px);opacity:.18}}
 @media(prefers-reduced-motion:reduce){.section:before,.site-header:after,.flag-cloth{animation:none}.flag-cloth{will-change:auto}}
+
+/* Warm opening scene, transparent flying birds and unobstructed photo captions. */
+.hero-shell{background:radial-gradient(ellipse at 90% 15%,#e9d5f373,transparent 55%),linear-gradient(125deg,#fff4e6 0%,#fbe9dc 48%,#f4e4ea 100%);color:#293342}
+.hero-shell:before{background:linear-gradient(90deg,#9b708909 1px,transparent 1px),linear-gradient(#9b708909 1px,transparent 1px);background-size:64px 64px}
+.hero h1{color:#303547}.hero h1 em{color:#8f4b55}
+.hero .eyebrow{color:#78516a}.hero-copy>p{color:#5f5964}
+.hero .status-dot{background:#a85e53;box-shadow:0 0 0 5px #ad675317}
+.hero .light{background:linear-gradient(115deg,#954f59,#75475f);color:#fff;box-shadow:0 8px 22px #7d435a1c}
+.hero .outline{color:#70475b;background:#ffffff55;border-color:#bda2ae}
+.hero-note{color:#70616c}
+.hero-shell .trust-row{border-color:#cbb4bc80}
+.hero-shell .trust-row>div{color:#6e5d67}.hero-shell .trust-row strong{color:#44394a}
+.hero-shell .trust-row b{color:#87525b;background:#ffffff80;border-color:#d7bdc6}
+.search-bar{padding:5px 6px 5px 10px;min-height:52px;max-width:480px;border:1px solid #d7c3ca;background:#ffffffdf;border-radius:999px;box-shadow:0 6px 20px #6740560a;margin-top:24px}
+.search-bar label{color:#8b5867;padding-left:8px;font-size:1.1rem}
+.search-bar input{padding:7px 5px;font-size:.83rem}
+.search-bar .btn{background:linear-gradient(115deg,#815061,#60485f);min-height:40px;padding:9px 18px;border-radius:999px;font-size:.8rem}
+.search-bar:focus-within{outline:2px solid #b17d8d;outline-offset:3px}
+.hero-visual{display:flex;flex-direction:column;gap:13px;padding-bottom:0}
+.visual-card{flex:none;width:100%;box-shadow:0 18px 38px #634c681c;border-color:#ffffff}
+.visual-foot{position:static;animation:none;transform:none;box-shadow:none;border:1px solid #ffffff90;background:#ffffff99;backdrop-filter:blur(8px);padding:11px 16px;border-radius:13px;font-size:.76rem;gap:10px;align-self:stretch}
+.visual-foot small{font-size:.69rem}.visual-foot span:first-child{font-size:1.2rem}
+.visual-badge{top:1px;right:0;background:linear-gradient(130deg,#f6dda8,#fbeecb);color:#65472d;transform:rotate(3deg);padding:10px 14px;border:1px solid #fff3d6}
+.visual-badge strong{font-size:1.4rem}
+.slider-controls{top:30px;left:30px;bottom:auto}.slider-controls button{background:#0a263859;backdrop-filter:blur(8px);border-color:#ffffff70}
+.slide-label{bottom:25px;left:25px;right:25px}
+.site-header{isolation:isolate}.site-header>.wrap{position:relative;z-index:2}
+.header-flock{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+.flight{position:absolute;left:0;top:10%;width:28px;height:18px;opacity:0;animation:bird-flight 18s linear infinite;filter:drop-shadow(0 0 3px #dbfaff55)}
+.flight svg{display:block;width:100%;height:100%}
+.flight-1{top:30%;width:22px;animation-delay:-3.5s}.flight-2{top:56%;width:25px;animation-delay:-7s}.flight-3{top:19%;width:18px;animation-delay:-10.5s}.flight-4{top:67%;width:20px;animation-delay:-14s}
+.bird-wing{transform-box:fill-box;transform-origin:100% 100%;animation:wing-beat .65s ease-in-out infinite alternate}
+.wing-right{transform-origin:0 100%;animation-delay:-.32s}
+@keyframes bird-flight{0%{transform:translate(92vw,4px) scale(.7);opacity:0}8%{opacity:.7}70%{opacity:.75}93%{opacity:0}100%{transform:translate(20vw,-9px) scale(.45);opacity:0}}
+@keyframes wing-beat{from{transform:scaleY(1) rotate(-8deg)}to{transform:scaleY(.32) rotate(12deg)}}
+@media(max-width:760px){.search-bar{max-width:100%}.search-bar .btn{padding:9px 14px}.hero-visual{padding-left:0;padding-right:0;gap:10px}.visual-foot{max-width:none}.visual-badge{right:0}.flight{width:19px}.header-flock{opacity:.6}}
+@media(prefers-reduced-motion:reduce){.flight,.bird-wing{animation:none}.header-flock{display:none}}
 </style>
 </head>
 <body>
 <a class="skip" href="#noi-dung">Đến nội dung chính</a>
-<header class="site-header"><div class="wrap"><nav class="nav" aria-label="Điều hướng chính">
+<header class="site-header"><div class="header-flock" aria-hidden="true"><span class="flight flight-0"><svg viewBox="0 0 60 36" focusable="false"><path class="bird-wing wing-left" d="M30 24 Q17 2 3 8 Q17 10 30 24Z" fill="white"/><path class="bird-wing wing-right" d="M30 24 Q43 2 57 8 Q43 10 30 24Z" fill="white"/><path d="M27 21 Q30 17 33 21 L36 29 30 26 25 30Z" fill="#edfaff"/></svg></span><span class="flight flight-1"><svg viewBox="0 0 60 36" focusable="false"><path class="bird-wing wing-left" d="M30 24 Q17 2 3 8 Q17 10 30 24Z" fill="white"/><path class="bird-wing wing-right" d="M30 24 Q43 2 57 8 Q43 10 30 24Z" fill="white"/><path d="M27 21 Q30 17 33 21 L36 29 30 26 25 30Z" fill="#edfaff"/></svg></span><span class="flight flight-2"><svg viewBox="0 0 60 36" focusable="false"><path class="bird-wing wing-left" d="M30 24 Q17 2 3 8 Q17 10 30 24Z" fill="white"/><path class="bird-wing wing-right" d="M30 24 Q43 2 57 8 Q43 10 30 24Z" fill="white"/><path d="M27 21 Q30 17 33 21 L36 29 30 26 25 30Z" fill="#edfaff"/></svg></span><span class="flight flight-3"><svg viewBox="0 0 60 36" focusable="false"><path class="bird-wing wing-left" d="M30 24 Q17 2 3 8 Q17 10 30 24Z" fill="white"/><path class="bird-wing wing-right" d="M30 24 Q43 2 57 8 Q43 10 30 24Z" fill="white"/><path d="M27 21 Q30 17 33 21 L36 29 30 26 25 30Z" fill="#edfaff"/></svg></span><span class="flight flight-4"><svg viewBox="0 0 60 36" focusable="false"><path class="bird-wing wing-left" d="M30 24 Q17 2 3 8 Q17 10 30 24Z" fill="white"/><path class="bird-wing wing-right" d="M30 24 Q43 2 57 8 Q43 10 30 24Z" fill="white"/><path d="M27 21 Q30 17 33 21 L36 29 30 26 25 30Z" fill="#edfaff"/></svg></span></div><div class="wrap"><nav class="nav" aria-label="Điều hướng chính">
 <a class="brand brand-heritage" href="/" aria-label="Học liệu số Giáo dục địa phương — giaoducdiaphuong.com">
 <span class="brand-emblem" aria-hidden="true"><img src="/assets/img/brand-gddp-transparent.webp?v=4" alt="" width="1254" height="1254" fetchpriority="high">
 <svg viewBox="0 0 1254 1254" focusable="false" aria-hidden="true"><defs><linearGradient id="flagRed" x1="0" x2="1"><stop stop-color="#bd0715"/><stop offset=".4" stop-color="#ff3342"/><stop offset=".72" stop-color="#c90b1d"/><stop offset="1" stop-color="#ed2637"/></linearGradient></defs><g transform="translate(936 156) scale(1.22) translate(-936 -156)"><g class="flag-cloth"><path d="M936 156 C1000 136 1040 181 1095 164 S1164 140 1200 156 L1200 306 C1142 286 1104 324 1057 306 S982 292 936 306 Z" fill="url(#flagRed)"/><path d="M1058 191 L1071 228 L1110 228 L1078 251 L1090 289 L1058 266 L1026 289 L1038 251 L1006 228 L1045 228 Z" fill="#ffe641"/></g></g></svg>
