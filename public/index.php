@@ -2,13 +2,16 @@
 // Tìm config.php: cùng cấp (cPanel) hoặc lùi 1 cấp (local: public/ là docroot)
 $__c = file_exists(__DIR__.'/config/config.php') ? __DIR__.'/config/config.php' : dirname(__DIR__).'/config/config.php';
 require $__c;
+$sections = home_sections();
+$types = array_column($sections, 'type');
+$bookTarget = in_array('books', $types, true) ? '#sach' : '/thu-vien.php';
 ?>
 <!DOCTYPE html>
 <html lang="vi">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Giáo Dục Địa Phương — Thư viện học liệu số Tuyên Quang</title>
+<title>Giáo dục địa phương — Thư viện học liệu số Tuyên Quang</title>
 <meta name="description" content="Thư viện học liệu số Giáo dục địa phương: sách theo lớp 1–12, bản đồ di sản, ngân hàng câu hỏi — đọc mọi lúc trên mọi thiết bị.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -215,6 +218,29 @@ footer.site .foot-links{display:flex;gap:var(--sp-3);justify-content:center;marg
   .grades{grid-template-columns:repeat(3,1fr)}
   .badge-float{left:10px}
 }
+
+/* Layout corrections: bounded logo, balanced cards and clear section spacing. */
+.brand{flex-shrink:0;max-width:280px}
+.brand-logo{display:block;width:260px;max-width:100%;height:auto;max-height:52px;object-fit:contain}
+.nav-links{gap:16px;align-items:center}
+.nav-links a{white-space:nowrap}
+.nav-cta{margin-left:0;padding:10px 16px}
+main>section{padding-top:48px;padding-bottom:48px}
+main>.film+section{padding-top:48px}
+.hero-media{grid-template-columns:1.4fr 1fr;grid-template-rows:200px 200px}
+.hero-media img:nth-child(2){grid-row:1/3}
+.features{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+section[id]{scroll-margin-top:90px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #b8500f;outline-offset:4px}
+@media(min-width:1024px) and (max-width:1199px){
+.nav-links,.nav-cta{display:none}.menu-btn{display:grid}.mobile-nav.open{display:flex}
+}
+@media(max-width:639px){
+.brand{max-width:calc(100% - 60px)}.brand-logo{width:240px;max-height:44px}
+.hero-media{grid-template-rows:150px 150px}
+.hero-actions .btn{white-space:normal;text-align:center}
+main>section{padding-top:32px;padding-bottom:32px}
+}
 </style>
 </head>
 <body>
@@ -224,11 +250,11 @@ footer.site .foot-links{display:flex;gap:var(--sp-3);justify-content:center;marg
     <a class="brand" href="/"><?php if (function_exists('brand_asset') && ($logo = brand_asset('logo.svg'))): ?><img src="<?= e($logo) ?>" alt="<?= e(SITE_NAME) ?>" class="brand-logo"><?php else: ?><span class="brand-mark" aria-hidden="true">📚</span> Giáo Dục Địa Phương<?php endif; ?></a>
     <ul class="nav-links">
       <li><a href="#khoi-lop">Khối lớp</a></li>
-      <li><a href="#sach">Sách nổi bật</a></li>
+      <li><a href="<?= e($bookTarget) ?>">Sách nổi bật</a></li>
       <li><a href="/thu-vien.php">Thư viện</a></li>
       <li><a href="/bo-suu-tap.php">Bộ sưu tập ảnh</a></li>
       <li><a href="#tien-ich">Tiện ích</a></li>
-      <li><a href="#gioi-thieu">Giới thiệu</a></li>
+      <?php if (in_array('quote', $types, true)): ?><li><a href="#gioi-thieu">Giới thiệu</a></li><?php endif; ?>
       <li><a href="/admin/">Đăng nhập</a></li>
     </ul>
     <a class="btn btn-dark nav-cta" href="/thu-vien.php">Vào thư viện</a>
@@ -236,7 +262,7 @@ footer.site .foot-links{display:flex;gap:var(--sp-3);justify-content:center;marg
   </nav>
   <nav class="mobile-nav" id="mobileNav" aria-label="Menu di động">
     <a href="#khoi-lop">Khối lớp</a>
-    <a href="#sach">Sách nổi bật</a>
+    <a href="<?= e($bookTarget) ?>">Sách nổi bật</a>
     <a href="/bo-suu-tap.php">Bộ sưu tập ảnh</a>
     <a href="#tien-ich">Tiện ích</a>
     <a href="/thu-vien.php">Vào thư viện</a>
@@ -245,7 +271,7 @@ footer.site .foot-links{display:flex;gap:var(--sp-3);justify-content:center;marg
 </header>
 
 <main>
-<?php foreach (home_sections() as $s): $t = $s['type']; $body = (string)($s['body'] ?? ''); ?>
+<?php foreach ($sections as $s): $t = $s['type']; $body = (string)($s['body'] ?? ''); ?>
 <?php if ($t === 'html'): ?>
   <?= $body /* HTML tự do, soạn trong quản trị */ ?>
 <?php elseif ($t === 'banner'): ?>
@@ -259,7 +285,7 @@ footer.site .foot-links{display:flex;gap:var(--sp-3);justify-content:center;marg
     </div>
   </section>
 <?php elseif ($t === 'film'): ?>
-  <div class="film" id="phim" aria-label="Di tích thắng cảnh Tuyên Quang — Hà Giang">
+  <div class="film" id="phim-<?= (int)$s['id'] ?>" aria-label="Di tích thắng cảnh Tuyên Quang — Hà Giang">
     <div class="film-track">
       <?php $frames = json_decode($body, true) ?: []; $loop = array_merge($frames, $frames); foreach ($loop as $i => $f): ?>
       <figure class="frame" <?= $i >= count($frames) ? 'aria-hidden="true"' : '' ?>><img src="<?= e($f[0]) ?>" alt="<?= e($f[2] ?? '') ?>" loading="lazy"><figcaption><?= e($f[1] ?? '') ?></figcaption></figure>
@@ -275,11 +301,11 @@ footer.site .foot-links{display:flex;gap:var(--sp-3);justify-content:center;marg
       <?php $h = array_pad(explode('|', $body), 5, ''); ?>
       <p class="lead"><?= e($h[0]) ?></p>
       <div class="hero-actions">
-        <?php if ($h[1] !== ''): ?><a class="btn btn-dark" href="<?= e($h[1]) ?>"><?= e($h[2]) ?></a><?php endif; ?>
+        <?php if ($h[1] !== ''): ?><a class="btn btn-dark" href="<?= e($h[1] === '#sach' ? $bookTarget : $h[1]) ?>"><?= e($h[2]) ?></a><?php endif; ?>
         <?php if ($h[3] !== ''): ?><a class="btn btn-ghost" href="<?= e($h[3]) ?>"><?= e($h[4]) ?></a><?php endif; ?>
       </div>
       <form class="search" role="search" action="/thu-vien.php" method="get">
-        <input type="search" name="q" placeholder="Tìm bài học, địa danh, lễ hội… (VD: Đền Thành Yên)" aria-label="Tìm kiếm học liệu">
+        <input type="search" name="q" placeholder="Tìm sách theo tên…" aria-label="Tìm kiếm học liệu">
         <button class="btn btn-dark" type="submit" style="padding:10px 24px">Tìm</button>
       </form>
     </div>
@@ -290,7 +316,7 @@ footer.site .foot-links{display:flex;gap:var(--sp-3);justify-content:center;marg
     </div>
   </section>
 <?php elseif ($t === 'stats'): ?>
-  <section class="wrap" id="thong-ke" aria-label="Số liệu thư viện">
+  <section class="wrap" id="thong-ke" aria-label="Thông tin giới thiệu thư viện">
     <div class="stats-band">
       <div class="stats">
         <?php foreach (array_filter(array_map('trim', explode("\n", $body))) as $line): $p = array_pad(array_map('trim', explode('|', $line)), 2, ''); ?>
@@ -346,7 +372,7 @@ footer.site .foot-links{display:flex;gap:var(--sp-3);justify-content:center;marg
 <?php elseif ($t === 'features'): ?>
   <section class="wrap" id="tien-ich">
     <span class="kicker">Vì sao chọn thư viện</span>
-    <h2><?= e($s['title'] ?? '') ?></h2>
+    <h2>Các tiện ích học tập</h2>
     <div class="features">
       <?php foreach (array_filter(array_map('trim', explode("\n", $body))) as $line): $p = array_pad(array_map('trim', explode('|', $line)), 3, ''); ?>
       <div class="feature">
