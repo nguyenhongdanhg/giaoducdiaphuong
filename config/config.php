@@ -2,10 +2,18 @@
 // Cấu hình chung — sửa lại khi triển khai trên cPanel
 session_start();
 
-define('DB_HOST', getenv('DB_HOST') ?: 'localhost');
-define('DB_NAME', getenv('DB_NAME') ?: 'giaoduc_db');
-define('DB_USER', getenv('DB_USER') ?: 'root');
-define('DB_PASS', getenv('DB_PASS') ?: 'root');
+// Thông tin riêng của máy chủ (mật khẩu database…) đặt trong config.local.php:
+// file này KHÔNG nằm trong git và KHÔNG bị ghi đè khi cập nhật code.
+// Tạo file đó với nội dung:
+//   <?php define('DB_HOST','localhost'); define('DB_NAME','tên_db');
+//         define('DB_USER','tên_user');   define('DB_PASS','mật_khẩu');
+$__local = __DIR__ . '/config.local.php';
+if (is_file($__local)) require $__local;
+
+if (!defined('DB_HOST')) define('DB_HOST', getenv('DB_HOST') ?: 'localhost');
+if (!defined('DB_NAME')) define('DB_NAME', getenv('DB_NAME') ?: 'giaoduc_db');
+if (!defined('DB_USER')) define('DB_USER', getenv('DB_USER') ?: 'root');
+if (!defined('DB_PASS')) define('DB_PASS', getenv('DB_PASS') ?: 'root');
 
 define('SITE_NAME', 'Giáo dục địa phương');
 define('SITE_DESC', 'Nền tảng sách điện tử tương tác giáo dục địa phương Tuyên Quang, lớp 1–12');
@@ -20,12 +28,27 @@ const STATUS_PUBLISHED = 'da_xuat_ban';
 function db(): PDO {
     static $pdo = null;
     if ($pdo === null) {
-        $pdo = new PDO(
-            'mysql:host=' . DB_HOST . ';dbname=' . DB_NAME . ';charset=utf8mb4',
-            DB_USER, DB_PASS,
-            [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
-             PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC]
-        );
+        try {
+            $pdo = new PDO(
+                'mysql:host=' . DB_HOST . ';dbname=' . DB_NAME . ';charset=utf8mb4',
+                DB_USER, DB_PASS,
+                [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+                 PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC]
+            );
+        } catch (PDOException $ex) {
+            error_log('DB connect failed: ' . $ex->getMessage());
+            if (PHP_SAPI !== 'cli') {
+                http_response_code(503);
+                echo '<div style="font-family:system-ui,sans-serif;max-width:640px;margin:60px auto;padding:24px;'
+                   . 'border:1px solid #e5e7eb;border-radius:14px;background:#fff">'
+                   . '<h2 style="color:#0f3dba;margin-top:0">Tạm thời chưa kết nối được cơ sở dữ liệu</h2>'
+                   . '<p style="color:#334155;line-height:1.6">Quản trị viên kiểm tra tệp <code>config/config.local.php</code> '
+                   . 'trên máy chủ: tên database, tài khoản và mật khẩu phải khớp với cPanel → MySQL Databases.</p>'
+                   . '</div>';
+                exit;
+            }
+            throw $ex;
+        }
     }
     return $pdo;
 }
