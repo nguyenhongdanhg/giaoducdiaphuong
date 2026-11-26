@@ -50,28 +50,40 @@ if (preg_match('~(?:youtu\.be/|youtube(?:-nocookie)?\.com/(?:embed/|watch\?v=))(
 @media(max-width:400px){.grade{flex-direction:column;align-items:flex-start;gap:3px}.grade small{line-height:1.5}.hero-actions .btn{width:100%}.visual-foot{max-width:100%}.visual-badge strong{font-size:1.35rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.motion-ready .reveal{opacity:1;transform:none}}
 
-/* Heritage identity: book, karst mountains, Tan Trao inspiration and river. */
-html{scroll-padding-top:180px}
-.site-header{background:linear-gradient(110deg,#02232f,#083c48);border-bottom:1px solid #51c9cc30;box-shadow:0 8px 28px #001c291c}
-.nav{min-height:158px;gap:22px}
-.brand-heritage{position:relative;display:block;width:420px;max-width:420px;flex-shrink:0;overflow:hidden;border-radius:16px;isolation:isolate}
-.brand-heritage img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;object-position:center}
-.brand-heritage:after{content:'';position:absolute;inset:-25% auto -25% -65%;width:48%;pointer-events:none;background:linear-gradient(105deg,transparent 15%,#b7ffff12 35%,#ffffff65 50%,#e6ca8b24 63%,transparent 82%);transform:translateX(-120%) skewX(-15deg);mix-blend-mode:screen;animation:heritage-shine 7s ease-in-out infinite}
-.site-header .nav-links{gap:20px;color:#e4f3f6}
+/* Transparent identity: compact emblem and one-line metallic wordmark. */
+html{scroll-padding-top:100px}
+.site-header{background:linear-gradient(110deg,#02232f,#083c48);border-bottom:1px solid #51c9cc30;box-shadow:0 6px 24px #001c2915}
+.nav{min-height:84px;gap:20px}
+.brand-heritage{display:flex;align-items:center;gap:11px;width:auto;max-width:none;flex-shrink:0;position:relative;background:none;border:0;border-radius:0;overflow:visible}
+.brand-heritage:after{content:none;animation:none}
+.brand-emblem{display:block;position:relative;width:58px;height:58px;flex:none;background:none}
+.brand-emblem img{width:100%;height:100%;max-height:none;object-fit:contain}
+.brand-emblem svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.brand-wordmark{display:flex;flex-direction:column;gap:4px;min-width:0}
+.brand-title{display:block;white-space:nowrap;font-size:clamp(15px,1.4vw,20px);font-weight:800;line-height:1.4;letter-spacing:0;position:relative;color:#f7e7b5;background:linear-gradient(110deg,#dfb65a 0%,#fff8df 15%,#c7d8e0 27%,#fff 36%,#d8ad51 48%,#fff8df 62%,#d5e8ed 75%,#fff 83%,#ddb45d 100%);background-size:240% 100%;background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:metallic-flow 8s ease-in-out infinite;text-shadow:0 1px 8px #dbeeff12}
+.brand-title:after{content:attr(data-label);position:absolute;inset:0;white-space:nowrap;background:linear-gradient(110deg,transparent 35%,#fff8c34d 45%,#fff 50%,#ffffff55 55%,transparent 65%);background-size:350% 100%;background-position:150% 0;background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:letter-glint 5.6s ease-in-out infinite;pointer-events:none}
+.brand-domain{color:#cce7eb;font-size:12px;font-weight:500;line-height:1.4;letter-spacing:.08em}
+.site-header .nav-links{gap:18px;color:#e4f3f6;font-size:.8rem}
 .site-header .nav-links a:hover{color:#f3d68a}
 .site-header .nav-action{background:linear-gradient(120deg,#e6c16c,#fff0b8,#dcb663);color:#15343b;border-color:#f4d47d}
 .site-header .menu-toggle{background:#ffffff0c;border-color:#ffffff40;color:#fff}
 .site-header .mobile-nav a{color:#e6f3f5;border-color:#ffffff20}
-@keyframes heritage-shine{0%,15%{transform:translateX(-120%) skewX(-15deg)}55%,100%{transform:translateX(500%) skewX(-15deg)}}
-@media(max-width:1199px){.site-header .nav-links,.site-header .nav-action{display:none}.site-header .menu-toggle{display:block}.site-header .mobile-nav.open{display:block}.brand-heritage{width:390px;max-width:calc(100% - 68px)}.nav{min-height:145px}}
-@media(max-width:760px){html{scroll-padding-top:138px}.nav{min-height:116px;gap:12px}.brand-heritage{width:310px;max-width:calc(100% - 58px);border-radius:10px}.brand-heritage img{height:auto;width:100%}.site-header .menu-toggle{flex-shrink:0}}
-@media(prefers-reduced-motion:reduce){.brand-heritage:after{animation:none;display:none}}
+.flag-cloth{transform-box:fill-box;transform-origin:left center;animation:flag-wave 1.9s ease-in-out infinite alternate}
+@keyframes metallic-flow{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+@keyframes letter-glint{0%,12%{background-position:150% 0}65%,100%{background-position:-50% 0}}
+@keyframes flag-wave{0%{transform:skewY(-3deg) scaleX(.92)}50%{transform:skewY(2deg) scaleX(.98)}100%{transform:skewY(-1deg) scaleX(1)}}
+@media(max-width:1199px){.site-header .nav-links,.site-header .nav-action{display:none}.site-header .menu-toggle{display:block}.site-header .mobile-nav.open{display:block}.nav{min-height:80px}.brand-heritage{max-width:calc(100% - 62px)}}
+@media(max-width:760px){html{scroll-padding-top:88px}.nav{min-height:74px;gap:8px}.brand-heritage{gap:7px;max-width:calc(100% - 52px)}.brand-emblem{width:44px;height:44px}.brand-title{font-size:clamp(8.5px,2.18vw,16px)}.brand-domain{font-size:clamp(8px,1.8vw,11px);letter-spacing:.035em}.brand-wordmark{gap:3px}.site-header .menu-toggle{flex-shrink:0;width:38px;height:38px}}
+@media(prefers-reduced-motion:reduce){.brand-title,.brand-title:after,.flag-cloth{animation:none}.brand-title:after{display:none}}
 </style>
 </head>
 <body>
 <a class="skip" href="#noi-dung">Đến nội dung chính</a>
 <header class="site-header"><div class="wrap"><nav class="nav" aria-label="Điều hướng chính">
-<a class="brand brand-heritage" href="/" aria-label="Học liệu số Giáo dục địa phương — giaoducdiaphuong.com"><img src="/assets/img/brand-gddp-heritage.webp?v=1" alt="HỌC LIỆU SỐ GIÁO DỤC ĐỊA PHƯƠNG — giaoducdiaphuong.com" width="2172" height="724" fetchpriority="high"></a>
+<a class="brand brand-heritage" href="/" aria-label="Học liệu số Giáo dục địa phương — giaoducdiaphuong.com">
+<span class="brand-emblem" aria-hidden="true"><img src="/assets/img/brand-gddp-transparent.webp?v=2" alt="" width="1254" height="1254" fetchpriority="high">
+<svg viewBox="0 0 1254 1254" focusable="false" aria-hidden="true"><defs><linearGradient id="flagRed" x1="0" x2="1"><stop stop-color="#bd0715"/><stop offset=".4" stop-color="#ff3342"/><stop offset=".72" stop-color="#c90b1d"/><stop offset="1" stop-color="#ed2637"/></linearGradient></defs><g class="flag-cloth"><path d="M936 156 C1000 136 1040 181 1095 164 S1164 140 1200 156 L1200 306 C1142 286 1104 324 1057 306 S982 292 936 306 Z" fill="url(#flagRed)"/><path d="M1058 191 L1071 228 L1110 228 L1078 251 L1090 289 L1058 266 L1026 289 L1038 251 L1006 228 L1045 228 Z" fill="#ffe641"/></g></svg>
+</span><span class="brand-wordmark"><span class="brand-title" data-label="HỌC LIỆU SỐ GIÁO DỤC ĐỊA PHƯƠNG">HỌC LIỆU SỐ GIÁO DỤC ĐỊA PHƯƠNG</span><span class="brand-domain">giaoducdiaphuong.com</span></span></a>
 <div class="nav-links"><a href="#khoi-lop">Chọn lớp</a><a href="#sach">Sách điện tử</a><a href="#kham-pha">Khám phá</a><a href="#tien-ich">Học tập số</a><a href="#du-an">Dự án</a></div>
 <a class="btn primary nav-action" href="/admin/">Đăng nhập ↗</a><button class="menu-toggle" id="menuBtn" aria-label="Mở menu" aria-expanded="false" aria-controls="mobileNav">☰</button>
 </nav><nav class="mobile-nav" id="mobileNav" aria-label="Điều hướng di động"><a href="#khoi-lop">Chọn lớp</a><a href="#sach">Sách điện tử</a><a href="#kham-pha">Khám phá quê hương</a><a href="#tien-ich">Học tập số</a><a href="#du-an">Về dự án</a><a href="/admin/">Đăng nhập quản trị</a></nav></div></header>
