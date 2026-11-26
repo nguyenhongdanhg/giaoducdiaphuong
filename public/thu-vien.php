@@ -83,6 +83,7 @@ function pub_year(?string $s): string { return $s ? (int)substr($s, 0, 4) . '' :
   <div class="ht-wrap" style="padding:0 20px">
     <nav class="ht-tabs">
       <a href="#sach" class="on">Sách giáo trình địa phương</a>
+      <a href="#tham-khao">Sách tham khảo</a>
       <a href="#video">Video bài giảng</a>
     </nav>
   </div>
@@ -109,6 +110,31 @@ function pub_year(?string $s): string { return $s ? (int)substr($s, 0, 4) . '' :
         <div class="yr">Năm xuất bản: <?= pub_year($b['updated_at']) ?><?= $b['grade_name'] ? ' · '.e($b['grade_name']) : '' ?></div>
       </a>
     <?php endforeach; ?>
+  </div>
+
+  <h2 id="tham-khao" style="margin:34px 0 4px">Sách tham khảo — bản scan nguyên bản</h2>
+  <p style="color:#56657a;margin:4px 0 14px">Bản scan sách Giáo dục địa phương cũ của Hà Giang (HG) và Tuyên Quang (TQ), xem dạng lật trang.</p>
+  <div class="bookshelf" style="margin-top:10px">
+    <?php if ($grade >= 6 || $grade === 0):
+      foreach (['hg' => 'Hà Giang', 'tq' => 'Tuyên Quang'] as $tk => $tkName):
+        $g0 = $grade ?: 6;
+        if (!is_dir((is_dir(__DIR__.'/assets') ? __DIR__.'/assets' : dirname(__DIR__).'/assets').'/tham-khao/'.$tk.$g0)) continue; ?>
+        <a class="shelf-book" href="/sach-tham-khao.php?lop=<?= $g0 ?>&seri=<?= $tk ?>">
+          <div class="shelf-cover" style="background:linear-gradient(160deg,#37507b,#1c2433)">📘<br><?= e($tkName) ?><br>Lớp <?= $g0 ?></div>
+          <h3>Sách GDĐP <?= e($tkName) ?> — Lớp <?= $g0 ?> (bản scan)</h3>
+          <div class="yr">Xem dạng lật trang</div>
+        </a>
+      <?php endforeach;
+      if ($grade === 0): ?>
+        <a class="shelf-book" href="/thu-vien.php?lop=6#tham-khao">
+          <div class="shelf-cover" style="background:linear-gradient(160deg,#0aa2c0,#087f96)">▶ Xem các lớp khác</div>
+          <h3>Sách tham khảo lớp 6 → 12</h3>
+          <div class="yr">Chọn lớp ở thanh trên</div>
+        </a>
+      <?php endif;
+    else: ?>
+      <p style="grid-column:1/-1;color:#98a2b3">Chưa có bản scan sách tham khảo cho lớp này.</p>
+    <?php endif; ?>
   </div>
 
   <h2 id="video" style="margin:8px 0 0">Video bài giảng & giới thiệu</h2>
