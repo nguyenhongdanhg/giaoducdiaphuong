@@ -81,7 +81,7 @@ html{scroll-padding-top:100px}
 <a class="skip" href="#noi-dung">Đến nội dung chính</a>
 <header class="site-header"><div class="wrap"><nav class="nav" aria-label="Điều hướng chính">
 <a class="brand brand-heritage" href="/" aria-label="Học liệu số Giáo dục địa phương — giaoducdiaphuong.com">
-<span class="brand-emblem" aria-hidden="true"><img src="/assets/img/brand-gddp-transparent.webp?v=3" alt="" width="1254" height="1254" fetchpriority="high">
+<span class="brand-emblem" aria-hidden="true"><img src="/assets/img/brand-gddp-transparent.webp?v=4" alt="" width="1254" height="1254" fetchpriority="high">
 <svg viewBox="0 0 1254 1254" focusable="false" aria-hidden="true"><defs><linearGradient id="flagRed" x1="0" x2="1"><stop stop-color="#bd0715"/><stop offset=".4" stop-color="#ff3342"/><stop offset=".72" stop-color="#c90b1d"/><stop offset="1" stop-color="#ed2637"/></linearGradient></defs><g class="flag-cloth"><path d="M936 156 C1000 136 1040 181 1095 164 S1164 140 1200 156 L1200 306 C1142 286 1104 324 1057 306 S982 292 936 306 Z" fill="url(#flagRed)"/><path d="M1058 191 L1071 228 L1110 228 L1078 251 L1090 289 L1058 266 L1026 289 L1038 251 L1006 228 L1045 228 Z" fill="#ffe641"/></g></svg>
 </span><span class="brand-wordmark"><span class="brand-title" data-label="HỌC LIỆU SỐ GIÁO DỤC ĐỊA PHƯƠNG">HỌC LIỆU SỐ GIÁO DỤC ĐỊA PHƯƠNG</span><span class="brand-domain">giaoducdiaphuong.com</span></span></a>
 <div class="nav-links"><a href="#khoi-lop">Chọn lớp</a><a href="#sach">Sách điện tử</a><a href="#kham-pha">Khám phá</a><a href="#tien-ich">Học tập số</a><a href="#du-an">Dự án</a></div>
