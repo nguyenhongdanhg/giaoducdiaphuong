@@ -63,10 +63,11 @@ function pub_year(?string $s): string { return $s ? (int)substr($s, 0, 4) . '' :
 </head>
 <body class="ht-body">
 <header class="site-header"><div class="container">
-  <a class="logo" href="/"><span class="mark">📖</span> Giáo dục địa phương</a>
+  <a class="logo" href="/"><?php if ($logo = brand_asset('logo.svg')): ?><img src="<?= e($logo) ?>" alt="<?= e(SITE_NAME) ?>" style="height:38px;width:auto"><?php else: ?><span class="mark">📖</span> Giáo dục địa phương<?php endif; ?></a>
   <nav class="main">
     <a href="/">Trang chủ</a>
     <a href="/thu-vien.php" class="active">Sách điện tử</a>
+    <a href="/bo-suu-tap.php">Bộ sưu tập ảnh</a>
     <a href="/doc.php">Trình đọc</a>
     <a href="/admin/" class="btn-login">Đăng nhập</a>
   </nav>

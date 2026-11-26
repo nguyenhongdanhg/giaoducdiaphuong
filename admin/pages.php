@@ -32,10 +32,20 @@ function block_sanitize($b): ?array {
             $text = trim((string)($b['text'] ?? ''));
             if ($text === '') return null;
             return ['type' => $t, 'text' => $text];
-        case 'image': case 'video':
+        case 'image': case 'video': case 'audio':
             $url = trim((string)($b['url'] ?? ($b['text'] ?? '')));
             if ($url === '') return null;
             return ['type' => $t, 'url' => $url, 'caption' => trim((string)($b['caption'] ?? ''))];
+        case 'gallery':
+            $items = [];
+            foreach ((array)($b['items'] ?? []) as $it) {
+                $it = is_array($it) ? $it : [];
+                $u = trim((string)($it['url'] ?? ''));
+                if ($u === '') continue;
+                $items[] = ['url' => $u, 'caption' => trim((string)($it['caption'] ?? ''))];
+            }
+            if (!$items) return null;
+            return ['type' => 'gallery', 'items' => $items, 'caption' => trim((string)($b['caption'] ?? ''))];
         case 'html':
             $html = (string)($b['html'] ?? '');
             if (trim($html) === '') return null;
@@ -115,6 +125,8 @@ $blockTypes = [
     'paragraph' => '📝 Đoạn văn',
     'image'     => '🖼️ Ảnh (kèm chú thích)',
     'video'     => '🎬 Video (kèm chú thích)',
+    'audio'     => '🎧 Âm thanh (kèm chú thích)',
+    'gallery'   => '🖼️ Thư viện ảnh (nhiều ảnh)',
     'html'      => '🧩 HTML tự do',
     'quiz'      => '❓ Bộ câu hỏi trắc nghiệm',
     'list'      => '📋 Danh sách (mỗi dòng một ý)',
@@ -123,6 +135,9 @@ $blockTypes = [
     'callout'   => '🔍 Khối chú ý (cần kiểm tra)',
     'divider'   => '➖ Đường kẻ ngắn',
 ];
+// Thư viện media cho nút "Chọn từ thư viện" (tối đa 300 mục gần nhất)
+$mediaAll = [];
+try { $mediaAll = db()->query("SELECT id,url,type,caption FROM media ORDER BY id DESC LIMIT 300")->fetchAll(); } catch (PDOException $ex) {}
 ?>
 <div class="panel">
   <h2>Chọn sách để soạn trang</h2>
@@ -208,7 +223,8 @@ $blockTypes = [
 <script>
 const BLOCK_LABELS = {
   title:'🏷️ Tiêu đề bài', heading:'🔖 Tiêu đề mục', paragraph:'📝 Đoạn văn',
-  image:'🖼️ Ảnh (kèm chú thích)', video:'🎬 Video (kèm chú thích)', html:'🧩 HTML tự do',
+  image:'🖼️ Ảnh (kèm chú thích)', video:'🎬 Video (kèm chú thích)', audio:'🎧 Âm thanh (kèm chú thích)',
+  gallery:'🖼️ Thư viện ảnh (nhiều ảnh)', html:'🧩 HTML tự do',
   quiz:'❓ Bộ câu hỏi trắc nghiệm', list:'📋 Danh sách (mỗi dòng một ý)', quote:'❝ Trích dẫn',
   table:'📊 Bảng (ô cells ngăn bằng |)', callout:'🔍 Khối chú ý (cần kiểm tra)', divider:'➖ Đường kẻ ngắn'
 };
@@ -219,6 +235,56 @@ const HINTS = {
 };
 
 function esc(s){ const d=document.createElement('div'); d.textContent=s==null?'':s; return d.innerHTML; }
+
+// ----- thư viện media -----
+const MEDIA = <?= json_encode($mediaAll, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?>;
+
+function pickMedia(cb, multi){
+  let box = document.getElementById('mediaPicker');
+  if (!box) {
+    box = document.createElement('div');
+    box.id = 'mediaPicker';
+    box.style.cssText = 'position:fixed;inset:0;background:rgba(9,17,35,.6);z-index:99;display:grid;place-items:center;padding:16px';
+    box.innerHTML = '<div style="background:#fff;border-radius:14px;max-width:860px;width:100%;max-height:86vh;overflow:auto;padding:16px">'
+      + '<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px">'
+      + '<strong style="color:var(--blue)">Thư viện media</strong>'
+      + '<button type="button" class="btn gray sm" id="mpClose">Xong / Đóng</button></div>'
+      + '<div id="mpGrid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px"></div></div>';
+    document.body.appendChild(box);
+    box.addEventListener('click', e => {
+      if (e.target === box || e.target.id === 'mpClose') { box.remove(); return; }
+      const cell = e.target.closest('[data-mp-url]');
+      if (!cell) return;
+      cb(cell.dataset.mpUrl, cell.dataset.mpCaption || '');
+      if (!box.dataset.multi) box.remove();
+    });
+  }
+  box.dataset.multi = multi ? '1' : '';
+  const grid = box.querySelector('#mpGrid');
+  if (!MEDIA.length) {
+    grid.innerHTML = '<div style="color:#667">Thư viện đang trống — vào mục <b>Media &amp; tài nguyên</b> để tải ảnh/video/âm thanh lên.</div>';
+    return;
+  }
+  grid.innerHTML = MEDIA.map(m => `<button type="button" data-mp-url="${esc(m.url)}" data-mp-caption="${esc(m.caption||'')}"
+    style="border:1px solid var(--line);border-radius:10px;background:#fff;padding:6px;text-align:left;cursor:pointer">
+    ${m.type==='image' ? `<img src="${esc(m.url)}" alt="" style="width:100%;height:76px;object-fit:cover;border-radius:6px">` : `<div style="height:76px;display:grid;place-items:center;font-size:22px">${m.type==='video'?'🎬':'🎧'}</div>`}
+    <div style="font-size:11px;color:#556;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(m.caption || m.url.split('/').pop())}</div></button>`).join('');
+}
+
+function buildGalRow(it){
+  const div = document.createElement('div');
+  div.className = 'gal-item';
+  div.style.cssText = 'display:flex;gap:6px;align-items:center;margin:6px 0';
+  div.innerHTML = `
+    <input class="txt" data-gurl placeholder="URL ảnh…" value="${esc(it.url||'')}" style="flex:2">
+    <input class="txt" data-gcap placeholder="Chú thích ảnh…" value="${esc(it.caption||'')}" style="flex:2">
+    <button type="button" class="btn gray sm" data-act="gimg" title="Chọn từ thư viện">🗂</button>
+    <button type="button" class="btn red sm" data-act="delimg" title="Bỏ ảnh">✕</button>`;
+  div.querySelector('[data-act=gimg]').addEventListener('click', () => {
+    pickMedia((url, cap) => { div.querySelector('[data-gurl]').value = url; if (cap && !div.querySelector('[data-gcap]').value) div.querySelector('[data-gcap]').value = cap; div.closest('.block-row').dispatchEvent(new Event('input', {bubbles:true})); });
+  });
+  return div;
+}
 function ytEmbed(url){
   const m = String(url||'').match(/(?:youtube\.com\/(?:embed\/|watch\?v=)|youtu\.be\/)([\w-]{6,})/);
   return m ? 'https://www.youtube.com/embed/'+m[1] : url;
@@ -234,10 +300,20 @@ function buildRow(block){
 
   if (['title','heading','paragraph','quote','callout','list','table'].includes(t)) {
     body = `<textarea class="ta" data-field="text" rows="${t==='paragraph'?4:2}" placeholder="${esc(HINTS[t]||'')}">${esc(block.text||'')}</textarea>`;
-  } else if (t === 'image' || t === 'video') {
+  } else if (t === 'image' || t === 'video' || t === 'audio') {
+    const hint = t==='image' ? 'ảnh' : (t==='video' ? 'nhúng video (YouTube…)' : 'tệp âm thanh (mp3/m4a…)');
     body = `
-      <input class="txt" data-field="url" placeholder="Dán URL ${t==='image'?'ảnh':'nhúng video (YouTube…)'} (https://…)" value="${esc(block.url||'')}">
-      <input class="txt" data-field="caption" placeholder="Chú thích dưới ${t==='image'?'ảnh':'video'} (không bắt buộc)" value="${esc(block.caption||'')}">`;
+      <input class="txt" data-field="url" placeholder="Dán URL ${hint} (https://…) hoặc chọn từ thư viện" value="${esc(block.url||'')}">
+      <input class="txt" data-field="caption" placeholder="Chú thích dưới ${hint} (không bắt buộc)" value="${esc(block.caption||'')}">
+      <div><button type="button" class="btn gray sm" data-act="pick">🗂 Chọn từ thư viện media</button></div>`;
+  } else if (t === 'gallery') {
+    body = `
+      <input class="txt" data-field="caption" placeholder="Ghi chú chung dưới thư viện ảnh (không bắt buộc)" value="${esc(block.caption||'')}">
+      <div class="gal-list"></div>
+      <div>
+        <button type="button" class="btn gray sm" data-act="addimg">➕ Thêm ảnh</button>
+        <button type="button" class="btn gray sm" data-act="pickmulti">🗂 Chọn nhiều ảnh từ thư viện</button>
+      </div>`;
   } else if (t === 'html') {
     body = `<textarea class="ta" data-field="html" rows="5" style="font-family:monospace" placeholder="Dán mã HTML tự do (iframe, bảng, nút, slideshow…)…">${esc(block.html||'')}</textarea>`;
   } else if (t === 'quiz') {
@@ -282,6 +358,24 @@ function buildRow(block){
       if (e.target.dataset.act === 'delopt') { const opts = e.target.closest('.opts'); if (opts.children.length > 2) { e.target.closest('.opt-row').remove(); renumberOpts(opts); syncPreview(d); } }
     });
   }
+  if (t === 'gallery') {
+    const list = d.querySelector('.gal-list');
+    (block.items || []).forEach(it => list.appendChild(buildGalRow(it)));
+    list.addEventListener('input', () => syncPreview(d));
+    list.addEventListener('click', e => {
+      if (e.target.dataset.act === 'delimg') { const it = e.target.closest('.gal-item'); if (it) it.remove(); syncPreview(d); }
+    });
+  }
+  d.querySelector('.block-body').addEventListener('click', e => {
+    const act = e.target.dataset.act;
+    if (act === 'pick') pickMedia((url, cap) => {
+      d.querySelector('[data-field=url]').value = url;
+      const c = d.querySelector('[data-field=caption]'); if (cap && !c.value) c.value = cap;
+      syncPreview(d);
+    });
+    if (act === 'addimg') { d.querySelector('.gal-list').appendChild(buildGalRow({})); syncPreview(d); }
+    if (act === 'pickmulti') pickMedia((url, cap) => { d.querySelector('.gal-list').appendChild(buildGalRow({url, caption: cap})); syncPreview(d); }, true);
+  });
   d.addEventListener('input', () => syncPreview(d));
   d.dataset.block = JSON.stringify(block);
   syncPreview(d);
@@ -330,7 +424,14 @@ function collectBlock(row){
   const t = row.querySelector('select').value;
   const get = f => row.querySelector(`[data-field="${f}"]`)?.value ?? '';
   if (['title','heading','paragraph','quote','callout','list','table'].includes(t)) return {type:t, text:get('text')};
-  if (t === 'image' || t === 'video') return {type:t, url:get('url'), caption:get('caption')};
+  if (t === 'image' || t === 'video' || t === 'audio') return {type:t, url:get('url'), caption:get('caption')};
+  if (t === 'gallery') {
+    return {type:t, caption:get('caption'),
+      items: [...row.querySelectorAll('.gal-item')].map(it => ({
+        url: it.querySelector('[data-gurl]').value.trim(),
+        caption: it.querySelector('[data-gcap]').value.trim()
+      })).filter(it => it.url)};
+  }
   if (t === 'html') return {type:t, html:get('html')};
   if (t === 'quiz') {
     const questions = [...row.querySelectorAll('.qz-item')].map(item => ({
@@ -358,6 +459,14 @@ function syncPreview(row){
     html = `<img src="${esc(b.url)}" style="max-width:100%;max-height:180px;border-radius:8px" onerror="this.replaceWith('⚠ Không tải được ảnh')">` + (b.caption?`<div style="color:#667">🖼 ${esc(b.caption)}</div>`:'');
   } else if (t === 'video' && (b.url||'').trim()) {
     html = `<iframe src="${esc(ytEmbed(b.url))}" style="width:100%;aspect-ratio:16/9;border:0;border-radius:8px" loading="lazy"></iframe>` + (b.caption?`<div style="color:#667">🎬 ${esc(b.caption)}</div>`:'');
+  } else if (t === 'audio' && (b.url||'').trim()) {
+    html = `<audio controls src="${esc(b.url)}" style="width:100%"></audio>` + (b.caption?`<div style="color:#667">🎧 ${esc(b.caption)}</div>`:'');
+  } else if (t === 'gallery') {
+    const its = b.items || [];
+    html = its.length
+      ? `<div style="display:flex;gap:6px;flex-wrap:wrap">` + its.slice(0,8).map(it => `<img src="${esc(it.url)}" title="${esc(it.caption)}" style="width:74px;height:56px;object-fit:cover;border-radius:6px">`).join('') + `</div>
+         <div style="color:#667">🖼 ${its.length} ảnh</div>` + (b.caption?`<div style="color:#667">${esc(b.caption)}</div>`:'')
+      : '<div style="color:#a00">Chưa có ảnh nào trong thư viện ảnh</div>';
   } else if (t === 'html' && (b.html||'').trim()) {
     html = `<iframe sandbox srcdoc="${esc(b.html)}" style="width:100%;min-height:120px;border:1px dashed var(--line);border-radius:8px;background:#fff"></iframe>`;
   } else if (t === 'table' && (b.text||'').trim()) {

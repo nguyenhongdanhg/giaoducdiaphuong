@@ -90,3 +90,38 @@ function home_sections(bool $onlyVisible = true): array {
     $sql = "SELECT * FROM home_sections".($onlyVisible ? " WHERE visible=1" : "")." ORDER BY sort_no, id";
     return db()->query($sql)->fetchAll();
 }
+
+/* ---------- Cấu hình linh hoạt (khoá AI, bộ nhận diện) ---------- */
+
+function settings_table_ensure(): void {
+    db()->query("CREATE TABLE IF NOT EXISTS settings (
+        `key` VARCHAR(64) NOT NULL PRIMARY KEY,
+        `value` LONGTEXT NULL,
+        updated_at DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
+}
+
+function setting(string $key, ?string $default = null): ?string {
+    try {
+        $st = db()->prepare("SELECT `value` FROM settings WHERE `key`=?");
+        $st->execute([$key]);
+        $v = $st->fetchColumn();
+        return $v === false ? $default : (string)$v;
+    } catch (PDOException $ex) {
+        settings_table_ensure();
+        return $default;
+    }
+}
+
+function setting_set(string $key, ?string $value): void {
+    settings_table_ensure();
+    db()->prepare("INSERT INTO settings (`key`,`value`) VALUES (?,?) ON DUPLICATE KEY UPDATE `value`=VALUES(`value`)")
+       ->execute([$key, $value]);
+}
+
+// Bộ nhận diện: trả về URL file nếu đã tạo, ngược lại null (giao diện dùng chữ thay thế)
+function brand_asset(string $name): ?string {
+    $rel = '/assets/brand/' . $name;
+    $path = dirname(__DIR__) . '/assets/brand/' . $name;
+    return is_file($path) ? $rel . '?v=' . filemtime($path) : null;
+}

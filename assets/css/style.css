@@ -202,3 +202,44 @@ table.list th{background:var(--blue-soft);color:var(--blue)}
 main,section{scroll-margin-top:80px}
 .shelf-book .yr{color:#51617a}
 .toc summary{list-style:none}
+
+/* ===== Media trong bài đọc ===== */
+.media-figure{margin:22px 0}
+.media-figure img{border-radius:14px;box-shadow:0 10px 26px rgba(16,24,40,.12);cursor:zoom-in}
+.media-audio{display:block;width:100%;margin:6px 0}
+.media-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;margin:22px 0}
+.media-gallery figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.media-gallery img{display:block;width:100%;height:150px;object-fit:cover;cursor:zoom-in;transition:transform .3s}
+.media-gallery figure:hover img{transform:scale(1.04)}
+.media-gallery figcaption{font-size:.82rem;padding:8px 10px;color:var(--text);font-weight:600}
+.media-gallery-note{font-size:.85rem;color:var(--muted);margin-top:-8px}
+
+/* Địa danh bấm được */
+.place-pin{display:inline;background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;
+  border-bottom:2px dotted var(--red);text-decoration:none}
+.place-pin:hover,.place-pin:focus-visible{color:var(--blue);border-bottom-style:solid;outline:none}
+.place-pin::after{content:"📍";font-size:.72em;margin-left:2px;vertical-align:super}
+
+/* Hộp thoại dùng chung */
+#siteModal[hidden]{display:none}
+#siteModal{position:fixed;inset:0;z-index:200;background:rgba(9,17,35,.72);display:grid;place-items:center;padding:16px}
+#siteModal .site-modal-card{position:relative;background:#fff;border-radius:16px;max-width:900px;width:100%;
+  max-height:92vh;overflow:auto;padding:18px}
+.mm-close{position:absolute;top:8px;right:10px;border:0;background:#eef1f6;border-radius:50%;width:34px;height:34px;
+  font-size:16px;cursor:pointer;color:#344054}
+.mm-img{display:block;width:100%;height:auto;border-radius:12px}
+.mm-cap{margin-top:10px;font-size:.9rem;color:var(--text);text-align:center}
+.mm-title{margin:2px 34px 4px 0;color:var(--blue)}
+.mm-sub{margin:0 0 12px;color:#55627a;font-size:.9rem}
+.mm-map{width:100%;height:min(60vh,420px);border:0;border-radius:12px;margin-bottom:12px}
+html.modal-open{overflow:hidden}
+
+/* Logo bộ nhận diện (khi admin đã tạo) */
+.brand-logo{height:40px;width:auto;display:block}
+@media (max-width:600px){.brand-logo{height:32px}}
+
+/* Đầu trang đọc trên máy hẹp: bỏ dính để không che nội dung khi cuộn */
+@media (max-width:600px){
+  .reader-header{position:static}
+  .reader-header img{display:none}
+}

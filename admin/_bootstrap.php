@@ -13,6 +13,8 @@ function admin_header(string $title, string $active) {
         'pages'     => ['📝', 'Trang sách', 'pages.php'],
         'media'     => ['🖼️', 'Media', 'media.php'],
         'places'    => ['🗺️', 'Địa điểm', 'places.php'],
+        'ai'        => ['🤖', 'AI tạo chủ đề', 'ai.php'],
+        'brand'     => ['🎨', 'Bộ nhận diện', 'brand.php'],
         'questions' => ['❓', 'Câu hỏi', 'questions.php'],
         'users'     => ['👥', 'Người dùng', 'users.php'],
         'audit'     => ['🕘', 'Lịch sử', 'audit.php'],

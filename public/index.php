@@ -221,10 +221,12 @@ footer.site .foot-links{display:flex;gap:var(--sp-3);justify-content:center;marg
 
 <header>
   <nav class="nav" aria-label="Điều hướng chính">
-    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">📚</span> Giáo Dục Địa Phương</a>
+    <a class="brand" href="/"><?php if ($logo = brand_asset('logo.svg')): ?><img src="<?= e($logo) ?>" alt="<?= e(SITE_NAME) ?>" class="brand-logo"><?php else: ?><span class="brand-mark" aria-hidden="true">📚</span> Giáo Dục Địa Phương<?php endif; ?></a>
     <ul class="nav-links">
       <li><a href="#khoi-lop">Khối lớp</a></li>
       <li><a href="#sach">Sách nổi bật</a></li>
+      <li><a href="/thu-vien.php">Thư viện</a></li>
+      <li><a href="/bo-suu-tap.php">Bộ sưu tập ảnh</a></li>
       <li><a href="#tien-ich">Tiện ích</a></li>
       <li><a href="#gioi-thieu">Giới thiệu</a></li>
       <li><a href="/admin/">Đăng nhập</a></li>
@@ -235,6 +237,7 @@ footer.site .foot-links{display:flex;gap:var(--sp-3);justify-content:center;marg
   <nav class="mobile-nav" id="mobileNav" aria-label="Menu di động">
     <a href="#khoi-lop">Khối lớp</a>
     <a href="#sach">Sách nổi bật</a>
+    <a href="/bo-suu-tap.php">Bộ sưu tập ảnh</a>
     <a href="#tien-ich">Tiện ích</a>
     <a href="/thu-vien.php">Vào thư viện</a>
     <a href="/admin/">Đăng nhập</a>

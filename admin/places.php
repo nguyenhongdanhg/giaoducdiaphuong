@@ -25,6 +25,39 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['delete_place'])) {
     db()->prepare("DELETE FROM places WHERE id=?")->execute([(int)$_POST['delete_place']]);
     audit('xoa','place',(int)$_POST['delete_place']); $msg='Đã xóa địa điểm.';
 }
+// Nạp bộ địa danh thường gặp trong sách (toạ độ trung tâm, đánh dấu CHƯA kiểm chứng để admin đối chiếu)
+if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['seed_places'])) {
+    $seed = [
+        ['Thành phố Tuyên Quang', 21.8236, 105.2140],
+        ['Tân Trào', 21.7833, 105.3667],
+        ['Chiêm Hóa', 22.1500, 105.2833],
+        ['Na Hang', 22.3489, 105.3742],
+        ['Lâm Bình', 22.4500, 105.2000],
+        ['Thành phố Hà Giang', 22.8233, 104.9836],
+        ['Đồng Văn', 23.2784, 105.3603],
+        ['Lũng Cú', 23.3644, 105.3144],
+        ['Mèo Vạc', 23.1625, 105.4125],
+        ['Quản Bạ', 23.0497, 105.0017],
+        ['Yên Minh', 23.1236, 105.1764],
+        ['Bắc Mê', 22.7500, 105.3333],
+        ['Vị Xuyên', 22.6667, 104.9833],
+        ['Hoàng Su Phì', 22.7333, 104.6833],
+        ['Xín Mần', 22.6667, 104.5167],
+        ['Quang Bình', 22.3833, 104.6333],
+        ['Bắc Quang', 22.4833, 104.8667],
+    ];
+    $has = db()->prepare("SELECT id FROM places WHERE name=?");
+    $ins = db()->prepare("INSERT INTO places (name,lat,lng,address,verified) VALUES (?,?,?,?,0)");
+    $n = 0;
+    foreach ($seed as [$name, $lat, $lng]) {
+        $has->execute([$name]);
+        if ($has->fetchColumn()) continue;
+        $ins->execute([$name, $lat, $lng, 'Toạ độ trung tâm (ước tính)']);
+        $n++;
+    }
+    audit('nap','place',null,"Nạp $n địa danh mẫu");
+    $msg = "Đã nạp $n địa danh. Toạ độ là trung tâm ước tính — mở bản đồ đối chiếu rồi tick “đã kiểm chứng”.";
+}
 $edit = null;
 if (isset($_GET['edit'])) { $st = db()->prepare("SELECT * FROM places WHERE id=?"); $st->execute([(int)$_GET['edit']]); $edit = $st->fetch(); }
 flash($msg); flash($err, true);
@@ -51,7 +84,16 @@ flash($msg); flash($err, true);
 </div>
 
 <div class="panel">
-  <h2>Danh sách địa điểm</h2>
+  <h2 style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
+    <span>Danh sách địa điểm</span>
+    <form method="post" onsubmit="return confirm('Nạp bộ địa danh mẫu (không trùng tên đã có)?')">
+      <button class="btn gray sm" name="seed_places" value="1">📥 Nạp bộ địa danh mẫu</button>
+    </form>
+  </h2>
+  <p style="color:var(--muted);font-size:.88rem;margin:0 0 10px">
+    Mỗi địa điểm có toạ độ sẽ tự gắn liên kết bản đồ khi tên của nó xuất hiện trong bài đọc
+    (mỗi trang gắn một lần). Bấm “Bản đồ” để đối chiếu toạ độ trước khi đánh dấu đã kiểm chứng.
+  </p>
   <table class="list">
     <tr><th>Tên</th><th>Tọa độ</th><th>Trạng thái</th><th>Thao tác</th></tr>
     <?php foreach (db()->query("SELECT * FROM places ORDER BY name")->fetchAll() as $p): ?>
@@ -61,6 +103,7 @@ flash($msg); flash($err, true);
       <td><?= $p['verified'] ? '<span class="badge badge-da_xuat_ban">✅ đã kiểm chứng</span>' : '<span class="badge badge-cho_duyet">⚠ chưa kiểm chứng</span>' ?></td>
       <td class="toolbar">
         <a class="btn sm" href="places.php?edit=<?= $p['id'] ?>">Sửa</a>
+        <a class="btn gray sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=<?= e($p['lat']) ?>%2C<?= e($p['lng']) ?>">🗺 Bản đồ</a>
         <form method="post" onsubmit="return confirm('Xóa địa điểm?')"><button class="btn red sm" name="delete_place" value="<?= $p['id'] ?>">Xóa</button></form>
       </td>
     </tr>

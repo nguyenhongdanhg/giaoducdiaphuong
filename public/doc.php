@@ -25,6 +25,12 @@ $st->execute([$page['id']]); $media = $st->fetchAll();
 // địa điểm gắn với trang này
 $st = db()->prepare("SELECT p.* FROM places p JOIN page_places pp ON pp.place_id=p.id WHERE pp.page_id=?");
 $st->execute([$page['id']]); $places = $st->fetchAll();
+// Từ điển địa danh để tự gắn liên kết bản đồ trong văn bản bài đọc
+try {
+    $allPlaces = db()->query("SELECT name,lat,lng,address FROM places
+        WHERE lat IS NOT NULL AND lng IS NOT NULL AND CHAR_LENGTH(name)>=3
+        ORDER BY CHAR_LENGTH(name) DESC")->fetchAll();
+} catch (PDOException $ex) { $allPlaces = []; }
 
 // câu hỏi luyện tập (chỉ đã duyệt)
 $st = db()->prepare("SELECT * FROM questions WHERE (page_id=? OR book_id=?) AND status='da_duyet' ORDER BY id");
@@ -81,8 +87,25 @@ function render_blocks(string $json): string {
             case 'callout':   $html .= '<div class="callout">🔍 <strong>Điểm cần kiểm tra:</strong> '.e($b['text'] ?? '').'</div>'; break;
             case 'image':
                 if (trim((string)$url) === '') break;
-                $html .= '<figure style="margin:18px 0"><img src="'.e($url).'" alt="'.e($b['caption'] ?? '').'" loading="lazy" style="width:100%;border-radius:12px">'
-                       . (!empty($b['caption']) ? '<figcaption style="text-align:center;color:#3a4352;font-weight:600;font-size:.9rem;margin-top:6px">'.e($b['caption']).'</figcaption>' : '').'</figure>';
+                $html .= '<figure class="media-figure"><img class="media-zoom" src="'.e($url).'" alt="'.e($b['caption'] ?? '').'" loading="lazy" data-caption="'.e($b['caption'] ?? '').'" data-full="'.e($url).'">'
+                       . (!empty($b['caption']) ? '<figcaption>'.e($b['caption']).'</figcaption>' : '').'</figure>';
+                break;
+            case 'audio':
+                if (trim((string)$url) === '') break;
+                $html .= '<figure class="media-figure"><audio class="media-audio" controls preload="none" src="'.e($url).'">Trình duyệt không phát được âm thanh này.</audio>'
+                       . (!empty($b['caption']) ? '<figcaption>'.e($b['caption']).'</figcaption>' : '').'</figure>';
+                break;
+            case 'gallery':
+                $items = array_values(array_filter($b['items'] ?? [], fn($it) => is_array($it) && trim((string)($it['url'] ?? '')) !== ''));
+                if (!$items) break;
+                $html .= '<div class="media-gallery">';
+                foreach ($items as $it) {
+                    $cap = $it['caption'] ?? '';
+                    $html .= '<figure><img class="media-zoom" src="'.e($it['url']).'" alt="'.e($cap).'" loading="lazy" data-caption="'.e($cap).'" data-full="'.e($it['url']).'">'
+                           . ($cap !== '' ? '<figcaption>'.e($cap).'</figcaption>' : '').'</figure>';
+                }
+                $html .= '</div>';
+                if (!empty($b['caption'])) $html .= '<p class="media-gallery-note">'.e($b['caption']).'</p>';
                 break;
             case 'video':
                 if (trim((string)$url) === '') break;
@@ -123,6 +146,36 @@ function yt_embed(string $url): string {
     return $url;
 }
 
+// Địa danh trong bài → nút bấm mở bản đồ. Mỗi địa danh chỉ gắn 1 lần mỗi trang.
+function link_places(string $html, array $places, array &$used = []): string {
+    if (!$places || $html === '') return $html;
+    return preg_replace_callback('/>([^<>]+)</u', function ($m) use ($places, &$used) {
+        $t = $m[1];
+        if (str_contains($t, 'place-pin')) return $m[0];
+        $hit = [];
+        foreach ($places as $p) {
+            $name = (string)$p['name'];
+            if ($name === '' || isset($used[$name])) continue;
+            $pos = mb_stripos($t, $name);
+            if ($pos === false) continue;
+            $t = mb_substr($t, 0, $pos) . "\x01" . $name . "\x01" . mb_substr($t, $pos + mb_strlen($name));
+            $hit[$name] = true;
+        }
+        if (!$hit) return $m[0];
+        $t = preg_replace_callback('/\x01([^\x01]+)\x01/u', function ($mm) use ($places, &$used) {
+            foreach ($places as $p) {
+                if ((string)$p['name'] !== $mm[1]) continue;
+                $used[$mm[1]] = true;
+                return '<button type="button" class="place-pin" data-name="' . e($p['name'])
+                     . '" data-lat="' . e((string)$p['lat']) . '" data-lng="' . e((string)$p['lng'])
+                     . '" data-addr="' . e((string)($p['address'] ?? '')) . '">' . e($mm[1]) . '</button>';
+            }
+            return $mm[1];
+        }, $t);
+        return '>' . $t . '<';
+    }, $html);
+}
+
 // Bộ trắc nghiệm tương tác: chấm ngay trên trang, hiện giải thích sau khi nộp
 function render_quiz(array $b): string {
     $title = $b['title'] ?? 'Bộ câu hỏi trắc nghiệm';
@@ -151,7 +204,9 @@ function render_quiz(array $b): string {
 <body class="reader-body">
 <header class="reader-header">
   <a class="back" href="/thu-vien.php">← Thư viện</a>
+  <?php if ($mark = brand_asset('logo-mark.svg')): ?><img src="<?= e($mark) ?>" alt="" style="height:30px;width:30px;border-radius:8px"><?php endif; ?>
   <strong><?= e($book['title']) ?></strong>
+  <a href="/bo-suu-tap.php?book=<?= $bookId ?>" style="font-size:.85rem;color:var(--blue);text-decoration:none">🖼 Bộ sưu tập ảnh</a>
   <?php if ($book['source_ref']): ?><span class="sourceref">📄 Nguồn: <?= e($book['source_ref']) ?></span><?php endif; ?>
 </header>
 
@@ -242,7 +297,7 @@ document.querySelectorAll('#bookHead nav[aria-label] a').forEach(a=>{
       <div class="callout">🔍 Bài này có nội dung <strong>chưa rõ</strong> — cần đối chiếu với nguồn gốc trước khi tin cậy.</div>
     <?php endif; ?>
     <h2 style="color:var(--blue);margin-bottom:16px">Bài <?= $page['page_no'] ?>: <?= e(preg_replace('/^\s*\d+\s*[.:–-]\s*/u', '', $page['title'])) ?></h2>
-    <div class="page-content"><?= render_blocks($page['content'] ?? '') ?></div>
+    <div class="page-content"><?= link_places(render_blocks($page['content'] ?? ''), $allPlaces) ?></div>
 
     <?php if ($media): ?>
       <section class="media-list">
@@ -262,9 +317,15 @@ document.querySelectorAll('#bookHead nav[aria-label] a').forEach(a=>{
         <strong>🗺️ Địa điểm liên quan:</strong>
         <ul style="margin:8px 0 0 20px">
         <?php foreach ($places as $pl): ?>
-          <li><?= e($pl['name']) ?> — <code><?= e($pl['lat']) ?>, <?= e($pl['lng']) ?></code>
-          <?= $pl['verified'] ? '✅' : '⚠ chưa kiểm chứng' ?>
-          <?= $pl['address'] ? ' · '.e($pl['address']) : '' ?></li>
+          <li>
+            <?php if ($pl['lat'] !== null && $pl['lng'] !== null): ?>
+              <button type="button" class="place-pin" data-name="<?= e($pl['name']) ?>" data-lat="<?= e($pl['lat']) ?>" data-lng="<?= e($pl['lng']) ?>" data-addr="<?= e($pl['address'] ?? '') ?>"><?= e($pl['name']) ?></button>
+            <?php else: ?>
+              <?= e($pl['name']) ?>
+            <?php endif; ?>
+            <?= $pl['verified'] ? '✅' : '⚠ chưa kiểm chứng' ?>
+            <?= $pl['address'] ? ' · '.e($pl['address']) : '' ?>
+          </li>
         <?php endforeach; ?>
         </ul>
       </section>
@@ -297,6 +358,13 @@ document.querySelectorAll('#bookHead nav[aria-label] a').forEach(a=>{
 <?php endif; ?>
 
 <footer class="site-footer" style="padding:16px"><div class="bottom">© <?= date('Y') ?> Giaoducdiaphuong.com — Nguồn học liệu được ghi rõ trên từng trang</div></footer>
+<div id="siteModal" hidden>
+  <div class="site-modal-card" role="dialog" aria-modal="true">
+    <button type="button" class="mm-close" aria-label="Đóng">✕</button>
+    <div id="siteModalBody"></div>
+  </div>
+</div>
+<script src="/assets/js/site.js" defer></script>
 <script>
 // Chấm trắc nghiệm ngay trên trang
 document.querySelectorAll('.quiz-block').forEach(function(block){
