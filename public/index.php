@@ -1,447 +1,105 @@
 <?php
-// Tìm config.php: cùng cấp (cPanel) hoặc lùi 1 cấp (local: public/ là docroot)
-$__c = file_exists(__DIR__.'/config/config.php') ? __DIR__.'/config/config.php' : dirname(__DIR__).'/config/config.php';
-require $__c;
+require file_exists(__DIR__.'/config/config.php') ? __DIR__.'/config/config.php' : dirname(__DIR__).'/config/config.php';
 $sections = home_sections();
-$types = array_column($sections, 'type');
-$bookTarget = in_array('books', $types, true) ? '#sach' : '/thu-vien.php';
+$byType = [];
+foreach ($sections as $section) $byType[$section['type']][] = $section;
+$books = db()->query("SELECT b.*, CONCAT('Lớp ',b.grade_id) AS grade_label FROM books b WHERE b.status='da_xuat_ban' ORDER BY b.updated_at DESC LIMIT 6")->fetchAll();
+$bookCount = (int)db()->query("SELECT COUNT(*) FROM books WHERE status='da_xuat_ban'")->fetchColumn();
+$logo = function_exists('brand_asset') ? brand_asset('logo.svg') : null;
+$frames = [];
+foreach ($byType['film'] ?? [] as $film) {
+    foreach (json_decode((string)$film['body'], true) ?: [] as $frame) {
+        if (is_array($frame) && !empty($frame[0])) $frames[$frame[0]] = $frame;
+    }
+}
+if (!$frames) $frames = [
+    ['/stock/tan-trao-di-san.jpg','Tân Trào','Khu di tích Tân Trào'],
+    ['/stock/ha-giang-dong-van.jpg','Đồng Văn','Cao nguyên đá Đồng Văn'],
+    ['/stock/na-hang-thac.jpg','Na Hang','Cảnh quan Na Hang'],
+];
+$frames = array_slice(array_values($frames),0,6);
+$video = $byType['video'][0] ?? null;
+$videoUrl = trim((string)($video['video_url'] ?? ''));
+if (preg_match('~(?:youtu\.be/|youtube(?:-nocookie)?\.com/(?:embed/|watch\?v=))([A-Za-z0-9_-]{11})(?:[^A-Za-z0-9_-]|$)~', $videoUrl, $match)) {
+    $videoUrl = 'https://www.youtube-nocookie.com/embed/'.$match[1];
+} else $videoUrl = '';
 ?>
-<!DOCTYPE html>
+<!doctype html>
 <html lang="vi">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Giáo dục địa phương — Thư viện học liệu số Tuyên Quang</title>
-<meta name="description" content="Thư viện học liệu số Giáo dục địa phương: sách theo lớp 1–12, bản đồ di sản, ngân hàng câu hỏi — đọc mọi lúc trên mọi thiết bị.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Giáo dục địa phương Tuyên Quang — Kết nối tri thức quê hương</title>
+<meta name="description" content="Khám phá sách điện tử Giáo dục địa phương Tuyên Quang lớp 1–12, tài liệu gốc Hà Giang và Tuyên Quang, hình ảnh và học liệu theo bài.">
+<meta name="theme-color" content="#082f3b">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* ============ TOKENS — biên tập hiện đại, nền sáng ============ */
-:root{
-  --paper:#f7f5f0;      /* nền giấy ấm */
-  --paper-2:#efede5;
-  --ink:#17251f;        /* chữ chính, xanh rêu đậm */
-  --ink-soft:#4c5c54;
-  --green:#0e5a4a;      /* xanh hệ danh mục */
-  --green-deep:#0a3f34;
-  --terra:#d96c3d;      /* cam đất — điểm nhấn */
-  --gold:#c9a227;
-  --card:#ffffff;
-  --line:#e3dfd4;
-  --radius:18px;
-  --radius-sm:12px;
-  --shadow-1:0 2px 8px rgba(23,37,31,.06);
-  --shadow-2:0 16px 40px rgba(23,37,31,.12);
-  --sp-1:8px; --sp-2:16px; --sp-3:24px; --sp-4:32px; --sp-5:48px; --sp-6:88px;
-  --dur:.25s;
-}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  font-family:'Be Vietnam Pro',system-ui,-apple-system,sans-serif;
-  color:var(--ink);background:var(--paper);
-  min-height:100vh;overflow-x:hidden;line-height:1.6;
-  -webkit-font-smoothing:antialiased;
-}
-@media (prefers-reduced-motion:reduce){*{transition-duration:.01ms!important;animation-duration:.01ms!important}}
-.wrap{max-width:1160px;margin:0 auto;padding:0 var(--sp-3)}
-section{padding:calc(var(--sp-5) + 16px) 0}
-section + section{padding-top:0}
-h1,h2{font-weight:800;letter-spacing:-.025em;line-height:1.12;color:var(--ink)}
-h1{font-size:clamp(2.1rem,5.5vw,3.5rem)}
-h2{font-size:clamp(1.5rem,4vw,2.3rem);margin-bottom:var(--sp-2)}
-h3{font-size:1.06rem;font-weight:700}
-.lead{color:var(--ink-soft);font-size:clamp(1rem,2.2vw,1.13rem);max-width:58ch}
-.kicker{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;font-weight:700;
-  letter-spacing:.12em;text-transform:uppercase;color:#b8500f;margin-bottom:var(--sp-3)}
-.kicker::before{content:"";width:28px;height:2px;background:var(--terra);border-radius:2px}
-/* ============ NÚT ============ */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;
-  padding:13px 26px;border-radius:999px;font-weight:600;font-size:.98rem;
-  border:1.5px solid transparent;cursor:pointer;text-decoration:none;min-height:46px;
-  transition:transform var(--dur),box-shadow var(--dur),background var(--dur),border-color var(--dur);white-space:nowrap}
-.btn-dark{background:var(--green);color:#fff;box-shadow:0 10px 24px rgba(14,90,74,.28)}
-.btn-dark:hover{transform:translateY(-2px);background:var(--green-deep)}
-.btn-terra{background:#a8470f;color:#fff;box-shadow:0 10px 24px rgba(217,108,61,.3)}
-.btn-terra:hover{transform:translateY(-2px);filter:brightness(1.05)}
-.btn-ghost{background:transparent;color:var(--green);border-color:var(--green)}
-.btn-ghost:hover{background:var(--green);color:#fff}
-/* ============ HEADER ============ */
-header{position:sticky;top:0;z-index:50;background:rgba(247,245,240,.86);
-  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
-  border-bottom:1px solid var(--line)}
-.nav{max-width:1160px;margin:0 auto;padding:12px var(--sp-3);
-  display:flex;align-items:center;gap:var(--sp-3)}
-.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.02rem;
-  color:var(--ink);text-decoration:none;letter-spacing:-.01em}
-.brand-mark{display:grid;place-items:center;width:38px;height:38px;border-radius:11px;
-  background:linear-gradient(135deg,var(--green),#157f68);color:#fff;font-size:1.05rem;
-  box-shadow:var(--shadow-1)}
-.nav-links{display:none;list-style:none;gap:var(--sp-3);margin-left:auto}
-.nav-links a{color:var(--ink-soft);text-decoration:none;font-weight:500;font-size:.94rem;
-  transition:color var(--dur)}
-.nav-links a:hover{color:var(--green)}
-.nav-cta{display:none;margin-left:var(--sp-2);padding:10px 22px;min-height:42px}
-.menu-btn{display:grid;place-items:center;width:44px;height:44px;border-radius:999px;
-  margin-left:auto;background:var(--card);border:1px solid var(--line);color:var(--ink);
-  font-size:1.15rem;cursor:pointer;box-shadow:var(--shadow-1)}
-.mobile-nav{display:none;flex-direction:column;gap:2px;padding:var(--sp-2) var(--sp-3) var(--sp-3);
-  border-bottom:1px solid var(--line);background:var(--paper)}
-.mobile-nav a{color:var(--ink);text-decoration:none;font-weight:600;padding:12px 14px;
-  border-radius:var(--radius-sm);transition:background var(--dur)}
-.mobile-nav a:hover,.mobile-nav a:focus-visible{background:var(--paper-2)}
-.mobile-nav.open{display:flex}
-/* ============ HERO ============ */
-.hero{display:grid;gap:var(--sp-5);align-items:center;padding-top:var(--sp-5)}
-.hero h1 em{font-style:normal;color:var(--green)}
-.hero .lead{margin:var(--sp-3) 0 var(--sp-4)}
-.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:var(--sp-4)}
-.search{display:flex;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);
-  border-radius:999px;padding:6px 6px 6px 20px;box-shadow:var(--shadow-1);max-width:560px}
-.search input{flex:1;min-width:0;border:0;outline:0;background:transparent;font:inherit;
-  color:var(--ink);min-height:40px}
-.search input::placeholder{color:#9aa69f}
-.search .btn{padding:10px 22px;min-height:40px}
-/* collage ảnh hero */
-.hero-media{position:relative;display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:200px 200px;gap:12px}
-.hero-media img{width:100%;height:100%;object-fit:cover;border-radius:var(--radius);
-  box-shadow:var(--shadow-2)}
-.hero-media img:first-child{grid-row:1/3}
-.badge-float{position:absolute;left:-14px;bottom:22px;background:var(--card);border:1px solid var(--line);
-  border-radius:14px;padding:12px 18px;box-shadow:var(--shadow-2);display:flex;gap:12px;align-items:center}
-.badge-float b{display:block;font-size:1.35rem;color:var(--green);line-height:1.1}
-.badge-float span{font-size:.78rem;color:var(--ink-soft)}
-/* ============ DÃI PHIM DI TÍCH ============ */
-.film{background:var(--paper-2);border-block:1px solid var(--line);padding:var(--sp-4) 0;overflow:hidden}
-.film-track{display:flex;gap:16px;width:max-content;animation:slide 46s linear infinite}
-.film:hover .film-track{animation-play-state:paused}
-@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-.frame{flex:none;width:270px;background:var(--card);border-radius:var(--radius-sm);overflow:hidden;
-  box-shadow:var(--shadow-1);border:1px solid var(--line)}
-.frame img{width:100%;height:170px;object-fit:cover;display:block}
-.frame figcaption{padding:10px 14px;font-size:.84rem;font-weight:600;color:var(--ink-soft)}
-/* ============ SỐ LIỆU ============ */
-.stats-band{background:var(--green-deep);border-radius:calc(var(--radius) + 6px);
-  padding:var(--sp-5) var(--sp-3);color:#fff;box-shadow:var(--shadow-2)}
-.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-4);max-width:980px;margin:0 auto;text-align:center}
-.stat b{display:block;font-size:clamp(1.7rem,4vw,2.5rem);font-weight:800;color:#f2c94c;line-height:1.1}
-.stat span{font-size:.9rem;color:rgba(255,255,255,.75)}
-/* ============ KHỐI LỚP ============ */
-.grades{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-.grade{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
-  padding:18px 8px;border-radius:var(--radius-sm);background:var(--card);border:1px solid var(--line);
-  text-decoration:none;color:var(--ink);font-weight:700;font-size:.94rem;
-  box-shadow:var(--shadow-1);transition:transform var(--dur),border-color var(--dur),background var(--dur)}
-.grade small{font-weight:500;color:var(--ink-soft);font-size:.72rem}
-.grade:hover{transform:translateY(-3px);border-color:var(--green);background:#f0f7f4}
-.grade[aria-pressed="true"]{background:var(--green);color:#fff;border-color:var(--green)}
-.grade[aria-pressed="true"] small{color:rgba(255,255,255,.75)}
-/* ============ SÁCH ============ */
-.books{display:grid;grid-template-columns:1fr;gap:var(--sp-3)}
-.book{display:flex;gap:var(--sp-3);align-items:stretch;background:var(--card);
-  border:1px solid var(--line);border-radius:var(--radius);padding:var(--sp-3);
-  box-shadow:var(--shadow-1);transition:transform var(--dur),box-shadow var(--dur)}
-.book:hover{transform:translateY(-4px);box-shadow:var(--shadow-2)}
-.cover{flex:none;width:104px;aspect-ratio:3/4;border-radius:10px;display:grid;place-items:center;
-  text-align:center;color:#fff;font-weight:800;font-size:.85rem;padding:10px;line-height:1.3;
-  box-shadow:var(--shadow-1)}
-.cover-1{background:linear-gradient(150deg,#0e5a4a,#157f68)}
-.cover-2{background:linear-gradient(150deg,#b34a22,#d96c3d)}
-.cover-3{background:linear-gradient(150deg,#8a6d0d,#c9a227)}
-.book h3{margin-bottom:4px}
-.book p{font-size:.88rem;color:var(--ink-soft);margin-bottom:8px}
-.tag{display:inline-block;font-size:.74rem;font-weight:600;color:var(--green);
-  background:#e7f2ee;border-radius:999px;padding:4px 12px}
-/* ============ VIDEO ============ */
-.video-frame{max-width:880px;margin:0 auto;border-radius:var(--radius);overflow:hidden;
-  box-shadow:var(--shadow-2);border:1px solid var(--line);background:var(--card)}
-.video-frame .inner{position:relative;padding-top:56.25%}
-.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-/* ============ TIỆN ÍCH ============ */
-.features{display:grid;grid-template-columns:1fr;gap:var(--sp-3)}
-.feature{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
-  padding:var(--sp-4) var(--sp-3);box-shadow:var(--shadow-1);
-  transition:transform var(--dur),border-color var(--dur)}
-.feature:hover{transform:translateY(-3px);border-color:var(--terra)}
-.feature .ico{display:grid;place-items:center;width:52px;height:52px;border-radius:14px;
-  background:#e7f2ee;font-size:1.5rem;margin-bottom:var(--sp-2)}
-.feature h3{margin-bottom:6px}
-.feature p{font-size:.92rem;color:var(--ink-soft)}
-/* ============ TRÍCH DẪN ============ */
-.split{display:grid;gap:var(--sp-4);align-items:center}
-.split>img{width:100%;border-radius:var(--radius);box-shadow:var(--shadow-2);aspect-ratio:4/3;object-fit:cover}
-.quote{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--terra);
-  border-radius:var(--radius);padding:var(--sp-4);font-size:1.05rem;font-style:italic;
-  color:var(--ink);box-shadow:var(--shadow-1)}
-.quote footer{margin-top:var(--sp-2);font-size:.86rem;font-style:normal;font-weight:600;color:var(--ink-soft)}
-/* ============ CTA + FOOTER ============ */
-.cta{background:linear-gradient(140deg,var(--green-deep),var(--green));border-radius:calc(var(--radius) + 6px);
-  text-align:center;padding:var(--sp-6) var(--sp-3);color:#fff;box-shadow:var(--shadow-2)}
-.cta h2{color:#fff;max-width:24ch;margin:0 auto var(--sp-2)}
-.cta .lead{color:rgba(255,255,255,.8);margin:0 auto var(--sp-4)}
-.cta .btn-dark{background:#fff;color:var(--green-deep);box-shadow:none}
-.cta .btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}
-.cta .btn-ghost:hover{background:rgba(255,255,255,.14)}
-.cta-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
-footer.site{background:var(--green-deep);color:rgba(255,255,255,.72);
-  padding:var(--sp-5) 0 var(--sp-4);margin-top:var(--sp-6);font-size:.88rem;text-align:center}
-footer.site a{color:#fff;text-decoration:none;font-weight:600}
-footer.site a:hover{text-decoration:underline}
-footer.site .foot-links{display:flex;gap:var(--sp-3);justify-content:center;margin-top:var(--sp-2)}
-/* ============ TABLET ≥ 640 ============ */
-@media (min-width:640px){
-  .wrap{padding:0 var(--sp-4)}
-  .nav{padding:14px var(--sp-4)}
-  .grades{grid-template-columns:repeat(6,1fr)}
-  .books{grid-template-columns:1fr}
-  .features{grid-template-columns:repeat(2,1fr)}
-  .stats{grid-template-columns:repeat(4,1fr)}
-  .mobile-nav{padding:0 var(--sp-4) var(--sp-3)}
-}
-/* ============ DESKTOP ≥ 1024 ============ */
-@media (min-width:1024px){
-  .nav-links,.nav-cta{display:flex}
-  .nav-links{margin-left:auto}
-  .menu-btn,.mobile-nav{display:none}
-  .hero{grid-template-columns:1.05fr 1fr;padding-top:var(--sp-6)}
-  .books{grid-template-columns:repeat(3,1fr);align-items:stretch}
-  .book{flex-direction:column}
-  .features{grid-template-columns:repeat(4,1fr)}
-  .split{grid-template-columns:1fr 1.1fr}
-  .stats-band{padding:var(--sp-5) var(--sp-5)}
-}
-@media (max-width:639px){
-  .hero-media{grid-template-rows:160px 160px}
-  .frame{width:220px}
-  .frame img{height:140px}
-  .grades{grid-template-columns:repeat(3,1fr)}
-  .badge-float{left:10px}
-}
-
-/* Layout corrections: bounded logo, balanced cards and clear section spacing. */
-.brand{flex-shrink:0;max-width:280px}
-.brand-logo{display:block;width:260px;max-width:100%;height:auto;max-height:52px;object-fit:contain}
-.nav-links{gap:16px;align-items:center}
-.nav-links a{white-space:nowrap}
-.nav-cta{margin-left:0;padding:10px 16px}
-main>section{padding-top:48px;padding-bottom:48px}
-main>.film+section{padding-top:48px}
-.hero-media{grid-template-columns:1.4fr 1fr;grid-template-rows:200px 200px}
-.hero-media img:nth-child(2){grid-row:1/3}
-.features{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
-section[id]{scroll-margin-top:90px}
-a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #b8500f;outline-offset:4px}
-@media(min-width:1024px) and (max-width:1199px){
-.nav-links,.nav-cta{display:none}.menu-btn{display:grid}.mobile-nav.open{display:flex}
-}
-@media(max-width:639px){
-.brand{max-width:calc(100% - 60px)}.brand-logo{width:240px;max-height:44px}
-.hero-media{grid-template-rows:150px 150px}
-.hero-actions .btn{white-space:normal;text-align:center}
-main>section{padding-top:32px;padding-bottom:32px}
-}
+:root{--ink:#102f3c;--muted:#526b76;--teal:#007b76;--lime:#dbff78;--paper:#f5f8fa;--line:#dce6e9;--radius:24px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;font-family:'Be Vietnam Pro',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}a{color:inherit;text-decoration:none}button,input{font:inherit}button,a,input{-webkit-tap-highlight-color:transparent}button{cursor:pointer}img{max-width:100%;display:block}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.25;letter-spacing:-.035em}h1{font-size:clamp(2.25rem,4.4vw,4rem);font-weight:800}h2{font-size:clamp(1.65rem,3vw,2.4rem)}h3{font-size:1.08rem}.wrap{width:min(1180px,calc(100% - 48px));margin:auto}.section{padding:68px 0}.muted{color:var(--muted)}.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-weight:700;font-size:.73rem;color:var(--teal);display:block;margin-bottom:12px}.intro{max-width:630px;color:var(--muted);margin-top:14px}.head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:28px}.text-link{color:var(--teal);font-weight:700;font-size:.9rem;white-space:nowrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:13px;padding:13px 20px;min-height:48px;font-weight:700;font-size:.88rem;border:1px solid transparent;transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 24px #001c2620}.primary{background:var(--teal);color:#fff}.light{background:var(--lime);color:#15343b}.outline{border-color:#ffffff45;color:#fff;background:#ffffff08}.skip{position:fixed;top:-100px;left:20px;z-index:100;background:#fff;padding:12px}.skip:focus{top:10px}:focus-visible{outline:3px solid #d98613;outline-offset:5px}
+.site-header{position:sticky;top:0;z-index:50;background:#ffffffed;backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;gap:28px;min-height:80px}.brand{flex:none;max-width:265px}.brand img{width:245px;height:46px;object-fit:contain;object-position:left}.brand-text{display:flex;gap:10px;align-items:center;font-size:.92rem;font-weight:800}.brand-text b{display:grid;place-items:center;background:var(--teal);width:40px;height:40px;border-radius:13px;color:#fff}.brand-text small{display:block;color:var(--teal);font-size:.65rem;letter-spacing:.14em}.nav-links{display:flex;gap:24px;margin-left:auto;align-items:center;font-size:.85rem;font-weight:600;white-space:nowrap}.nav-links a:hover{color:var(--teal)}.nav-action{padding:10px 15px;min-height:42px}.menu-toggle{display:none;margin-left:auto;border:1px solid var(--line);background:white;width:44px;height:44px;border-radius:12px}.mobile-nav{display:none;padding:12px 0 20px}.mobile-nav a{padding:12px 4px;display:block;border-bottom:1px solid var(--line)}
+.hero-shell{position:relative;overflow:hidden;background:#082f3b;color:#fff}.hero-shell:before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 75% 20%,#008c8159,transparent 55%),linear-gradient(90deg,#ffffff06 1px,transparent 1px),linear-gradient(#ffffff06 1px,transparent 1px);background-size:auto,56px 56px,56px 56px;pointer-events:none}.hero{position:relative;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:54px;padding:64px 0 52px}.hero .eyebrow{color:#b6f4dc;display:flex;align-items:center;gap:9px}.status-dot{height:7px;width:7px;background:var(--lime);border-radius:50%;box-shadow:0 0 0 5px #dbff7815;animation:pulse 3s infinite}.hero h1 em{font-style:normal;color:var(--lime)}.hero-copy>p{color:#c4d9df;font-size:1rem;max-width:52ch;margin:22px 0}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.hero-note{font-size:.76rem;color:#adced2;margin-top:20px;display:flex;gap:8px;align-items:center}.hero-visual{position:relative;padding:14px 10px 32px 10px;min-width:0}.visual-card{position:relative;height:410px;border-radius:32px;overflow:hidden;background:#15505c;box-shadow:0 25px 70px #001e3380;border:1px solid #ffffff30}.slide{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease}.slide.active{opacity:1}.slide img{width:100%;height:100%;object-fit:cover}.slide:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#001b2ed9,transparent 65%)}.slide-label{position:absolute;bottom:28px;left:28px;right:28px;z-index:1;color:#fff}.slide-label small{display:block;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:#d5f6dd;margin-bottom:7px}.slide-label strong{font-size:1.3rem;line-height:1.35;display:block}.visual-badge{position:absolute;top:0;right:-8px;background:var(--lime);color:#15343b;padding:12px 17px;border-radius:16px;transform:rotate(5deg);box-shadow:0 8px 24px #001e3330}.visual-badge strong{font-size:1.7rem;line-height:1;display:block}.visual-badge small{font-size:.67rem}.visual-foot{position:absolute;left:-12px;bottom:7px;background:#fff;color:var(--ink);padding:15px 20px;border-radius:18px;box-shadow:0 15px 30px #001d3340;display:flex;align-items:center;gap:13px;font-size:.8rem}.visual-foot span:first-child{font-size:1.5rem}.visual-foot small{color:var(--muted);display:block;font-size:.7rem}.slider-controls{position:absolute;left:34px;top:30px;display:flex;gap:7px}.slider-controls button{border:1px solid #ffffff60;background:#ffffff20;color:#fff;border-radius:50%;width:32px;height:32px;font-size:.8rem}.trust-row{position:relative;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #ffffff20;padding:22px 0 28px;gap:20px}.trust-row>div{display:flex;gap:12px;align-items:center;font-size:.78rem;color:#d4e6eb}.trust-row b{background:#ffffff10;border:1px solid #ffffff15;border-radius:10px;padding:8px;color:var(--lime);font-size:1rem}.trust-row strong{color:#fff;display:block;font-size:.86rem}
+.search-bar{margin-top:28px;display:flex;gap:8px;background:#fff;padding:7px;border-radius:15px;max-width:510px;border:1px solid #ffffff30}.search-bar label{display:grid;place-items:center;padding-left:10px;color:var(--teal)}.search-bar input{flex:1;min-width:0;border:0;padding:8px;background:transparent;color:var(--ink);font-size:.85rem}.search-bar button{border:0}.search-bar input:focus{outline:none}.search-bar:focus-within{outline:3px solid #dbff78;outline-offset:3px}
+.grades-section{background:#fff}.level-tabs{display:flex;gap:8px;margin:22px 0;flex-wrap:wrap}.level-tab{padding:9px 17px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--muted);font-size:.82rem;font-weight:600}.level-tab[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}.grades{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:13px}.grade{position:relative;display:flex;align-items:center;gap:13px;padding:18px 14px;background:#f1f9f6;border:1px solid #d9eee5;border-radius:17px;transition:transform .2s,box-shadow .2s}.grade:hover{transform:translateY(-4px);box-shadow:0 12px 22px #123c4212}.grade>strong{font-size:1.65rem;color:#087258;width:35px;letter-spacing:-.06em}.grade span{font-size:.8rem;font-weight:700}.grade small{display:block;font-weight:500;font-size:.65rem;color:var(--muted);margin-top:4px}.grade[data-level=thcs]{background:#eef4ff;border-color:#dce7ff}.grade[data-level=thcs]>strong{color:#3759a9}.grade[data-level=thpt]{background:#fff4e9;border-color:#f4e4cc}.grade[data-level=thpt]>strong{color:#9e5f1d}.grade[hidden]{display:none}
+.books{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.book{display:flex;gap:18px;background:#fff;border:1px solid var(--line);padding:20px;border-radius:20px;transition:transform .25s,box-shadow .25s;min-width:0}.book:hover{transform:translateY(-5px);box-shadow:0 16px 35px #0c354713}.book-cover{width:102px;height:142px;flex:none;display:grid;place-items:center;border-radius:6px 12px 12px 6px;background:linear-gradient(145deg,#096a75,#194867);color:#fff;overflow:hidden;box-shadow:5px 6px 0 #dce8e9;border-left:5px solid #ffffff25}.book-cover img{height:100%;width:100%;object-fit:contain;background:#eaf1f3}.book-cover span{text-align:center;font-size:.75rem;padding:8px}.book-info{min-width:0;display:flex;flex-direction:column;align-items:start}.tag{font-size:.62rem;padding:4px 8px;border-radius:6px;background:#edf6f2;color:#176951;margin-bottom:10px;font-weight:600}.book h3{font-size:.9rem;line-height:1.6;letter-spacing:-.02em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.book-info p{color:var(--muted);font-size:.72rem;margin:8px 0}.book-info .read{color:var(--teal);font-size:.75rem;font-weight:700;margin-top:auto}.empty{background:#fff;border:1px dashed #a7c5c7;padding:28px;border-radius:18px;grid-column:1/-1;color:var(--muted)}
+.discovery{background:#eaf1f3}.discovery-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:center}.discovery-card{position:relative;aspect-ratio:1.55;border-radius:24px;overflow:hidden;background:#174852}.discovery-card img{width:100%;height:100%;object-fit:cover;transition:transform .8s}.discovery-card:hover img{transform:scale(1.04)}.discovery-card:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#082f3bd9,transparent)}.discovery-caption{position:absolute;bottom:25px;left:25px;right:25px;color:white;z-index:1;font-size:1.3rem;font-weight:700}.topic-tags{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}.topic-tags span{padding:7px 12px;border-radius:9px;border:1px solid #bfcfd4;background:#ffffff80;font-size:.75rem}.discovery-copy .intro{font-size:.9rem}.gallery-strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 0 12px;margin-top:26px}.gallery-item{flex:0 0 calc((100% - 42px)/4);border-radius:17px;background:white;overflow:hidden;scroll-snap-align:start}.gallery-item img{height:128px;width:100%;object-fit:cover}.gallery-item span{display:block;padding:11px 14px;font-size:.75rem;font-weight:600}
+.features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.feature{border:1px solid var(--line);border-radius:22px;padding:27px;background:#fff;position:relative;overflow:hidden}.feature .icon{display:grid;place-items:center;width:49px;height:49px;border-radius:15px;background:#e9f5ef;font-size:1.45rem;margin-bottom:24px}.feature:nth-child(2) .icon{background:#eaf0ff}.feature:nth-child(3) .icon{background:#fff0df}.feature p{font-size:.83rem;color:var(--muted);margin-top:12px}.feature a{display:inline-block;font-size:.8rem;color:var(--teal);font-weight:700;margin-top:20px}.roadmap{margin-top:22px;border:1px solid #d9dff1;background:#eef0fa;border-radius:18px;padding:19px 22px;display:flex;align-items:center;gap:16px}.roadmap>b{font-size:1.4rem}.roadmap p{font-size:.8rem;color:#475573}.roadmap strong{color:#263e6a}.roadmap .pill{font-size:.64rem;white-space:nowrap;padding:5px 9px;border:1px solid #bdc8e0;border-radius:999px;margin-left:auto;color:#364e7a}
+.video-section{padding-top:0}.video-layout{display:grid;grid-template-columns:1fr 1.3fr;align-items:center;gap:40px;background:white;border:1px solid var(--line);border-radius:24px;padding:30px}.video-box{aspect-ratio:16/9;border-radius:17px;overflow:hidden;background:#082f3b}.video-box iframe{width:100%;height:100%;border:0}.video-layout p{font-size:.87rem}.about{background:#082f3b;color:#fff;border-radius:30px;padding:40px;display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:start}.about h2{font-size:1.9rem}.about .eyebrow{color:var(--lime)}.about p{color:#c4d9df;font-size:.87rem;margin-top:16px}.steps{display:grid;gap:16px}.step{display:flex;align-items:start;gap:14px;border-bottom:1px solid #ffffff20;padding-bottom:16px}.step:last-child{border:0;padding:0}.step b{display:grid;place-items:center;flex:none;width:32px;height:32px;background:#ffffff12;border-radius:9px;color:var(--lime);font-size:.8rem}.step strong{display:block;font-size:.86rem}.step span{font-size:.75rem;color:#bdd3da;display:block;margin-top:5px}.footer{padding:36px 0;border-top:1px solid var(--line);font-size:.76rem;color:var(--muted)}.footer-inner{display:flex;justify-content:space-between;gap:25px}.footer-links{display:flex;gap:20px;flex-wrap:wrap}.footer small{display:block;font-size:.65rem;margin-top:7px}.custom-section{overflow-wrap:anywhere}.custom-section img,.custom-section iframe{max-width:100%}
+@keyframes pulse{50%{box-shadow:0 0 0 9px #dbff7808}}@keyframes float{50%{transform:translateY(-7px)}}.visual-foot{animation:float 6s ease-in-out infinite}.reveal{opacity:1;transform:none}.motion-ready .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s,transform .65s}.motion-ready .reveal.visible{opacity:1;transform:none}
+@media(min-width:761px) and (max-width:1099px){.nav-links{gap:15px;font-size:.77rem}.brand{max-width:200px}.brand img{width:200px}.nav-action{display:none}.hero{gap:30px}.books{grid-template-columns:repeat(2,minmax(0,1fr))}.grades{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:760px){.wrap{width:calc(100% - 32px)}.section{padding:42px 0}.nav{min-height:70px}.brand img{width:220px;max-width:100%;height:42px}.brand{max-width:calc(100% - 65px)}.nav-links,.nav-action{display:none}.menu-toggle{display:block}.mobile-nav.open{display:block}.hero{grid-template-columns:1fr;gap:32px;padding:38px 0 34px}.hero h1{max-width:16ch}.hero-copy>p{font-size:.92rem}.hero-visual{max-width:540px;width:100%;margin:auto;padding-left:12px;padding-right:12px}.visual-card{height:320px}.visual-badge{right:0}.visual-foot{left:0;font-size:.73rem}.trust-row{gap:14px;grid-template-columns:1fr}.trust-row>div{font-size:.74rem}.head{align-items:start;gap:16px}.head .text-link{font-size:.75rem;white-space:normal;text-align:right}.grades{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.grade{padding:13px 10px;gap:8px}.grade>strong{font-size:1.35rem;width:auto}.grade small{font-size:.58rem}.grade span{font-size:.7rem}.books,.features{grid-template-columns:1fr}.book{padding:18px}.book-cover{width:98px;height:136px}.book h3{font-size:.9rem}.discovery-grid,.video-layout,.about{grid-template-columns:1fr;gap:25px}.discovery-caption{font-size:1rem}.gallery-item{flex-basis:66%}.gallery-item img{height:145px}.video-layout{padding:20px}.about{padding:25px;border-radius:22px}.roadmap{align-items:start;flex-wrap:wrap}.roadmap .pill{margin-left:0}.footer-inner{flex-direction:column;gap:18px}.feature{padding:23px}.feature .icon{margin-bottom:18px}.search-bar .btn{padding:10px 14px}.video-section{padding-top:0}}
+@media(max-width:400px){.grade{flex-direction:column;align-items:flex-start;gap:3px}.grade small{line-height:1.5}.hero-actions .btn{width:100%}.visual-foot{max-width:100%}.visual-badge strong{font-size:1.35rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.motion-ready .reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-
-<header>
-  <nav class="nav" aria-label="Điều hướng chính">
-    <a class="brand" href="/"><?php if (function_exists('brand_asset') && ($logo = brand_asset('logo.svg'))): ?><img src="<?= e($logo) ?>" alt="<?= e(SITE_NAME) ?>" class="brand-logo"><?php else: ?><span class="brand-mark" aria-hidden="true">📚</span> Giáo Dục Địa Phương<?php endif; ?></a>
-    <ul class="nav-links">
-      <li><a href="#khoi-lop">Khối lớp</a></li>
-      <li><a href="<?= e($bookTarget) ?>">Sách nổi bật</a></li>
-      <li><a href="/thu-vien.php">Thư viện</a></li>
-      <li><a href="/bo-suu-tap.php">Bộ sưu tập ảnh</a></li>
-      <li><a href="#tien-ich">Tiện ích</a></li>
-      <?php if (in_array('quote', $types, true)): ?><li><a href="#gioi-thieu">Giới thiệu</a></li><?php endif; ?>
-      <li><a href="/admin/">Đăng nhập</a></li>
-    </ul>
-    <a class="btn btn-dark nav-cta" href="/thu-vien.php">Vào thư viện</a>
-    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileNav" aria-label="Mở menu">☰</button>
-  </nav>
-  <nav class="mobile-nav" id="mobileNav" aria-label="Menu di động">
-    <a href="#khoi-lop">Khối lớp</a>
-    <a href="<?= e($bookTarget) ?>">Sách nổi bật</a>
-    <a href="/bo-suu-tap.php">Bộ sưu tập ảnh</a>
-    <a href="#tien-ich">Tiện ích</a>
-    <a href="/thu-vien.php">Vào thư viện</a>
-    <a href="/admin/">Đăng nhập</a>
-  </nav>
-</header>
-
-<main>
-<?php foreach ($sections as $s): $t = $s['type']; $body = (string)($s['body'] ?? ''); ?>
-<?php if ($t === 'html'): ?>
-  <?= $body /* HTML tự do, soạn trong quản trị */ ?>
-<?php elseif ($t === 'banner'): ?>
-  <!-- BANNER NHANH CHỌN LỚP -->
-  <section class="wrap" id="banner" style="padding-top:var(--sp-4)">
-    <div class="cta" style="display:grid;grid-template-columns:1fr;gap:var(--sp-3);text-align:left;padding:var(--sp-4)">
-      <p class="kicker" style="color:#ffd76e;margin:0"><?= e($s['title'] ?? '') ?></p>
-      <h2 style="margin:0"><?= str_replace(['&lt;em&gt;','&lt;/em&gt;'],['<em style="color:#f2c94c;font-style:normal">','</em>'], e($s['subtitle'] ?? '')) ?></h2>
-      <p class="lead" style="margin:0"><?= e($s['body'] ?? '') ?></p>
-      <?php if ($s['link_url']): ?><div><a class="btn btn-terra" href="<?= e($s['link_url']) ?>" id="bannerCta"><?= e($s['link_text'] ?: 'Xem thêm') ?></a></div><?php endif; ?>
-    </div>
-  </section>
-<?php elseif ($t === 'film'): ?>
-  <div class="film" id="phim-<?= (int)$s['id'] ?>" aria-label="Di tích thắng cảnh Tuyên Quang — Hà Giang">
-    <div class="film-track">
-      <?php $frames = json_decode($body, true) ?: []; $loop = array_merge($frames, $frames); foreach ($loop as $i => $f): ?>
-      <figure class="frame" <?= $i >= count($frames) ? 'aria-hidden="true"' : '' ?>><img src="<?= e($f[0]) ?>" alt="<?= e($f[2] ?? '') ?>" loading="lazy"><figcaption><?= e($f[1] ?? '') ?></figcaption></figure>
-      <?php endforeach; ?>
-    </div>
-  </div>
-<?php elseif ($t === 'hero'): ?>
-  <!-- HERO: chữ trái, ảnh phải, tìm kiếm nổi bật -->
-  <section class="hero wrap" id="top">
-    <div>
-      <span class="kicker"><?= e($s['title'] ?? '') ?></span>
-      <h1><?= str_replace(['&lt;em&gt;','&lt;/em&gt;'],['<em>','</em>'], e($s['subtitle'] ?? '')) ?></h1>
-      <?php $h = array_pad(explode('|', $body), 5, ''); ?>
-      <p class="lead"><?= e($h[0]) ?></p>
-      <div class="hero-actions">
-        <?php if ($h[1] !== ''): ?><a class="btn btn-dark" href="<?= e($h[1] === '#sach' ? $bookTarget : $h[1]) ?>"><?= e($h[2]) ?></a><?php endif; ?>
-        <?php if ($h[3] !== ''): ?><a class="btn btn-ghost" href="<?= e($h[3]) ?>"><?= e($h[4]) ?></a><?php endif; ?>
-      </div>
-      <form class="search" role="search" action="/thu-vien.php" method="get">
-        <input type="search" name="q" placeholder="Tìm sách theo tên…" aria-label="Tìm kiếm học liệu">
-        <button class="btn btn-dark" type="submit" style="padding:10px 24px">Tìm</button>
-      </form>
-    </div>
-    <div class="hero-media">
-      <img src="/stock/tuyen-quang-1.jpg" alt="Thành phố Tuyên Quang bên sông Lô" width="640" height="640" fetchpriority="high">
-      <img src="/stock/lung-cu-co-flag.jpg" alt="Cột cờ Lũng Cú, Hà Giang" width="320" height="320" loading="lazy">
-      <div class="badge-float"><b>12</b><span>khối lớp<br>1 → 12</span></div>
-    </div>
-  </section>
-<?php elseif ($t === 'stats'): ?>
-  <section class="wrap" id="thong-ke" aria-label="Thông tin giới thiệu thư viện">
-    <div class="stats-band">
-      <div class="stats">
-        <?php foreach (array_filter(array_map('trim', explode("\n", $body))) as $line): $p = array_pad(array_map('trim', explode('|', $line)), 2, ''); ?>
-        <div class="stat"><b><?= e($p[0]) ?></b><span><?= e($p[1]) ?></span></div>
-        <?php endforeach; ?>
-      </div>
-    </div>
-  </section>
-<?php elseif ($t === 'grades'): ?>
-  <section class="wrap" id="khoi-lop">
-    <h2 style="text-align:center"><?= e($s['title'] ?? '') ?></h2>
-    <p class="lead" style="text-align:center;margin:0 auto var(--sp-4)"><?= e($s['subtitle'] ?? '') ?></p>
-    <div class="grades" role="group" aria-label="Danh sách khối lớp">
-      <?php for ($i = 1; $i <= 12; $i++): ?>
-        <a class="grade" href="/thu-vien.php?lop=<?= $i ?>"><span>Lớp <?= $i ?></span><small><?= $i <= 5 ? 'Tiểu học' : ($i <= 9 ? 'THCS' : 'THPT') ?></small></a>
-      <?php endfor; ?>
-    </div>
-  </section>
-<?php elseif ($t === 'books'): ?>
-  <section class="wrap" id="sach">
-    <span class="kicker">Học liệu đã xuất bản</span>
-    <h2><?= e($s['title'] ?? '') ?></h2>
-    <div class="books">
-      <?php
-      $books = db()->query("SELECT b.*, g.name AS grade_name FROM books b LEFT JOIN grades g ON g.id=b.grade_id WHERE b.status='da_xuat_ban' ORDER BY b.updated_at DESC LIMIT 3")->fetchAll();
-      if (!$books) echo '<p class="lead">Chưa có sách đã xuất bản. Hãy đăng nhập quản trị để nhập học liệu.</p>';
-      $c = 1;
-      foreach ($books as $b): ?>
-        <a class="book" href="/doc.php?book=<?= (int)$b['id'] ?>" style="text-decoration:none;color:inherit">
-          <div class="cover cover-<?= $c ?>" aria-hidden="true"><?= e(mb_substr($b['title'],0,24)) ?></div>
-          <div>
-            <h3><?= e($b['title']) ?><?= ($b['grade_name'] && mb_strpos($b['title'], $b['grade_name']) === false) ? ' — ' . e($b['grade_name']) : '' ?></h3>
-            <p><?= e(mb_substr($b['description'] ?? '', 0, 120)) ?></p>
-            <span class="tag"><?= $b['source_type']==='nguon' ? '📄 Tài liệu nguồn' : '🔀 Nội dung hợp nhất' ?></span>
-          </div>
-        </a>
-      <?php $c++; endforeach; ?>
-    </div>
-    <?php if ($s['link_url']): ?><p style="text-align:center;margin-top:var(--sp-4)"><a class="btn btn-ghost" href="<?= e($s['link_url']) ?>"><?= e($s['link_text'] ?: 'Xem thêm') ?></a></p><?php endif; ?>
-  </section>
-<?php elseif ($t === 'video'): ?>
-  <section class="wrap" id="video">
-    <h2 style="text-align:center"><?= e($s['title'] ?? '') ?></h2>
-    <p class="lead" style="text-align:center;margin:0 auto var(--sp-4)"><?= e($s['subtitle'] ?? '') ?></p>
-    <?php $vu = preg_replace('#youtu\.be/|watch\?v=#', 'embed/', $s['video_url'] ?? ''); if ($vu): ?>
-    <div class="video-frame">
-      <div class="inner">
-        <iframe src="<?= e($vu) ?>" title="Video: <?= e($s['title'] ?? 'Video') ?>" loading="lazy" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
-      </div>
-    </div>
-    <?php endif; ?>
-  </section>
-<?php elseif ($t === 'features'): ?>
-  <section class="wrap" id="tien-ich">
-    <span class="kicker">Vì sao chọn thư viện</span>
-    <h2>Các tiện ích học tập</h2>
-    <div class="features">
-      <?php foreach (array_filter(array_map('trim', explode("\n", $body))) as $line): $p = array_pad(array_map('trim', explode('|', $line)), 3, ''); ?>
-      <div class="feature">
-        <div class="ico" aria-hidden="true"><?= e($p[0]) ?></div>
-        <h3><?= e($p[1]) ?></h3>
-        <p><?= e($p[2]) ?></p>
-      </div>
-      <?php endforeach; ?>
-    </div>
-  </section>
-<?php elseif ($t === 'quote'): ?>
-  <section class="wrap split" id="gioi-thieu">
-    <?php if ($s['image']): ?><img src="<?= e($s['image']) ?>" alt="<?= e($s['title'] ?? '') ?>" width="1200" height="800" loading="lazy"><?php endif; ?>
-    <div>
-      <span class="kicker">Cảm nhận người dùng</span>
-      <h2><?= e($s['title'] ?? '') ?></h2>
-      <blockquote class="quote">
-        <?= e($body) ?>
-        <footer><?= e($s['subtitle'] ?? '') ?></footer>
-      </blockquote>
-    </div>
-  </section>
-<?php elseif ($t === 'cta'): ?>
-  <section class="wrap" id="truy-cap">
-    <div class="cta">
-      <h2><?= e($s['title'] ?? '') ?></h2>
-      <p class="lead"><?= e($s['subtitle'] ?? '') ?></p>
-      <div class="cta-actions">
-        <?php if ($s['link_url']): ?><a class="btn btn-dark" href="<?= e($s['link_url']) ?>"><?= e($s['link_text'] ?: 'Xem thêm') ?></a><?php endif; ?>
-        <a class="btn btn-ghost" href="#tien-ich">Xem tiện ích</a>
-      </div>
-    </div>
-  </section>
-<?php endif; ?>
-<?php endforeach; ?>
+<a class="skip" href="#noi-dung">Đến nội dung chính</a>
+<header class="site-header"><div class="wrap"><nav class="nav" aria-label="Điều hướng chính">
+<a class="brand" href="/" aria-label="Giáo dục địa phương Tuyên Quang — Trang chủ"><?php if ($logo): ?><img src="<?= e($logo) ?>" alt="Giáo dục địa phương Tuyên Quang" width="245" height="46"><?php else: ?><span class="brand-text"><b aria-hidden="true">▤</b><span>Giáo dục địa phương<small>TUYÊN QUANG</small></span></span><?php endif; ?></a>
+<div class="nav-links"><a href="#khoi-lop">Chọn lớp</a><a href="#sach">Sách điện tử</a><a href="#kham-pha">Khám phá</a><a href="#tien-ich">Học tập số</a><a href="#du-an">Dự án</a></div>
+<a class="btn primary nav-action" href="/admin/">Đăng nhập ↗</a><button class="menu-toggle" id="menuBtn" aria-label="Mở menu" aria-expanded="false" aria-controls="mobileNav">☰</button>
+</nav><nav class="mobile-nav" id="mobileNav" aria-label="Điều hướng di động"><a href="#khoi-lop">Chọn lớp</a><a href="#sach">Sách điện tử</a><a href="#kham-pha">Khám phá quê hương</a><a href="#tien-ich">Học tập số</a><a href="#du-an">Về dự án</a><a href="/admin/">Đăng nhập quản trị</a></nav></div></header>
+<main id="noi-dung">
+<div class="hero-shell"><div class="wrap"><section class="hero" aria-labelledby="hero-title">
+<div class="hero-copy"><span class="eyebrow"><i class="status-dot" aria-hidden="true"></i>Không gian học liệu số · Tuyên Quang</span>
+<h1 id="hero-title">Mở trang sách.<br>Chạm <em>miền di sản.</em></h1><p>Khám phá quê hương qua sách điện tử Giáo dục địa phương lớp 1–12. Kết nối học liệu Hà Giang và Tuyên Quang trước sáp nhập, cùng tìm hiểu tỉnh Tuyên Quang hôm nay.</p>
+<div class="hero-actions"><a class="btn light" href="#khoi-lop">Chọn lớp để bắt đầu <span aria-hidden="true">↗</span></a><a class="btn outline" href="/thu-vien.php">Vào thư viện →</a></div>
+<form class="search-bar" role="search" action="/thu-vien.php" method="get"><label for="book-search" aria-label="Tìm sách">⌕</label><input id="book-search" type="search" name="q" placeholder="Tìm sách theo tên…" aria-label="Tên sách cần tìm"><button class="btn primary" type="submit">Tìm kiếm</button></form>
+<div class="hero-note"><span aria-hidden="true">▣</span>Sách điện tử · Tài liệu gốc · Học liệu đa phương tiện</div></div>
+<div class="hero-visual"><div class="visual-card" role="region" aria-label="Hình ảnh quê hương Tuyên Quang" aria-roledescription="trình chiếu">
+<?php foreach ($frames as $i=>$frame): ?><div class="slide <?= $i===0?'active':'' ?>" aria-hidden="<?= $i===0?'false':'true' ?>"><img src="<?= e($frame[0]) ?>" alt="<?= e($frame[2] ?? $frame[1] ?? '') ?>" width="720" height="560" <?= $i===0?'fetchpriority="high"':'loading="lazy"' ?>><div class="slide-label"><small>Qua từng trang học liệu</small><strong><?= e($frame[1] ?? 'Khám phá quê hương') ?></strong></div></div><?php endforeach; ?>
+</div><div class="visual-badge"><strong>01–12</strong><small>KHỐI LỚP</small></div><div class="visual-foot"><span aria-hidden="true">📖</span><div><strong>Một quê hương · Nhiều khám phá</strong><small>Học từ sách, hiểu từ trải nghiệm</small></div></div>
+<?php if(count($frames)>1): ?><div class="slider-controls"><button id="slidePrev" aria-label="Ảnh trước">←</button><button id="slidePause" aria-label="Tạm dừng trình chiếu" aria-pressed="false">Ⅱ</button><button id="slideNext" aria-label="Ảnh tiếp theo">→</button></div><?php endif; ?></div>
+</section><div class="trust-row"><div><b aria-hidden="true">12</b><span><strong>Từ lớp 1 đến lớp 12</strong>Lựa chọn theo cấp học</span></div><div><b aria-hidden="true">▤</b><span><strong><?= $bookCount ?> sách đã xuất bản trên hệ thống</strong>Số lượng cập nhật từ thư viện</span></div><div><b aria-hidden="true">↗</b><span><strong>Kết nối hai bộ tài liệu nguồn</strong>Hà Giang cũ &amp; Tuyên Quang cũ</span></div></div></div></div>
+<section class="section grades-section" id="khoi-lop"><div class="wrap"><div class="head reveal"><div><span class="eyebrow">Bắt đầu hành trình</span><h2>Lớp của bạn, thế giới của bạn.</h2><p class="intro">Chọn khối lớp để tìm sách điện tử và tài liệu nguồn tương ứng.</p></div><a href="/thu-vien.php" class="text-link">Toàn bộ thư viện ↗</a></div>
+<div class="level-tabs" role="group" aria-label="Lọc khối lớp theo cấp học"><button class="level-tab" data-filter="all" aria-pressed="true">Tất cả</button><button class="level-tab" data-filter="th" aria-pressed="false">Tiểu học · 1–5</button><button class="level-tab" data-filter="thcs" aria-pressed="false">THCS · 6–9</button><button class="level-tab" data-filter="thpt" aria-pressed="false">THPT · 10–12</button></div>
+<div class="grades"><?php for($i=1;$i<=12;$i++): $level=$i<=5?'th':($i<=9?'thcs':'thpt'); ?><a class="grade" data-level="<?= $level ?>" href="/thu-vien.php?lop=<?= $i ?>" aria-label="Sách Giáo dục địa phương lớp <?= $i ?>"><strong><?= sprintf('%02d',$i) ?></strong><span>Lớp <?= $i ?><small><?= $i<=5?'Tiểu học':($i<=9?'Trung học cơ sở':'Trung học phổ thông') ?></small></span></a><?php endfor; ?></div></div></section>
+<section class="section" id="sach"><div class="wrap"><div class="head reveal"><div><span class="eyebrow">Tủ sách quê hương</span><h2>Mỗi cuốn sách, một hành trình.</h2><p class="intro">Các sách được xuất bản gần đây trên hệ thống. Khi sử dụng, hãy xem nguồn và trạng thái đối chiếu của từng bài.</p></div><a class="text-link" href="/thu-vien.php">Xem tất cả sách ↗</a></div>
+<div class="books"><?php foreach($books as $book): ?><a class="book reveal" href="/doc.php?book=<?= (int)$book['id'] ?>"><div class="book-cover"><?php if(!empty($book['cover_image'])): ?><img src="<?= e($book['cover_image']) ?>" alt="Bìa <?= e($book['title']) ?>" width="102" height="142" loading="lazy"><?php else: ?><span>GIÁO DỤC<br>ĐỊA PHƯƠNG<br><br><?= e($book['grade_label'] ?? '') ?></span><?php endif; ?></div><div class="book-info"><span class="tag"><?= $book['source_type']==='nguon'?'Tài liệu nguồn':'Nội dung hợp nhất' ?></span><h3><?= e($book['title']) ?></h3><p><?= e($book['grade_label'] ?? '') ?> · Đọc trực tuyến</p><span class="read">Mở sách →</span></div></a><?php endforeach; ?><?php if(!$books): ?><div class="empty">Sách đang được chuẩn bị. Bạn có thể chọn lớp trong thư viện để xem các bản scan tài liệu nguồn.</div><?php endif; ?></div></div></section>
+<section class="section discovery" id="kham-pha"><div class="wrap"><div class="discovery-grid"><a class="discovery-card reveal" href="/bo-suu-tap.php"><img src="<?= e($frames[0][0]) ?>" alt="<?= e($frames[0][2] ?? $frames[0][1] ?? 'Cảnh quan địa phương') ?>" width="720" height="460" loading="lazy"><span class="discovery-caption">Quê hương hiện lên<br>qua những góc nhìn.</span></a><div class="discovery-copy reveal"><span class="eyebrow">Từ trang sách đến cuộc sống</span><h2>Hiểu nơi mình sống.<br>Yêu điều mình biết.</h2><p class="intro">Khám phá cảnh quan, lịch sử và văn hóa qua hình ảnh học liệu. Trong bài học, các địa điểm được khai báo có thể mở vị trí trên bản đồ.</p><div class="topic-tags"><span>Lịch sử</span><span>Văn hóa</span><span>Thiên nhiên</span><span>Con người</span></div><a class="btn primary" href="/bo-suu-tap.php">Khám phá bộ sưu tập ↗</a></div></div>
+<div class="gallery-strip" aria-label="Hình ảnh địa phương"><?php foreach(array_slice($frames,1,4) as $frame): ?><a class="gallery-item" href="/bo-suu-tap.php"><img src="<?= e($frame[0]) ?>" alt="<?= e($frame[2] ?? $frame[1] ?? '') ?>" width="300" height="180" loading="lazy"><span><?= e($frame[1] ?? 'Hình ảnh địa phương') ?></span></a><?php endforeach; ?></div></div></section>
+<section class="section" id="tien-ich"><div class="wrap"><div class="head reveal"><div><span class="eyebrow">Học tập trong không gian số</span><h2>Đọc. Khám phá. Tự kiểm tra.</h2><p class="intro">Khai thác các học liệu đã được bổ sung trong từng cuốn sách.</p></div></div><div class="features">
+<article class="feature reveal"><div class="icon" aria-hidden="true">📚</div><h3>Sách điện tử theo lớp</h3><p>Mục lục theo bài, nội dung hợp nhất và các bản scan tài liệu gốc để tham khảo, đối chiếu.</p><a href="/thu-vien.php">Tìm sách của bạn →</a></article>
+<article class="feature reveal"><div class="icon" aria-hidden="true">🧭</div><h3>Hình ảnh &amp; địa điểm</h3><p>Xem bộ sưu tập ảnh; tìm hiểu vị trí của các địa điểm được gắn với bài học.</p><a href="/bo-suu-tap.php">Mở bộ sưu tập →</a></article>
+<article class="feature reveal"><div class="icon" aria-hidden="true">💡</div><h3>Câu hỏi theo bài</h3><p>Củng cố kiến thức bằng câu hỏi và trắc nghiệm ở những bài đã có học liệu luyện tập.</p><a href="/thu-vien.php">Chọn sách để luyện tập →</a></article></div>
+<div class="roadmap"><b aria-hidden="true">✦</b><p><strong>Tiếp tục phát triển: trò chơi học tập &amp; trợ lý AI.</strong><br>Định hướng hỗ trợ tìm hiểu kiến thức có dẫn nguồn, phân biệt nội dung sách và phần tham khảo bổ sung.</p><span class="pill">Định hướng dự án</span></div></div></section>
+<?php if($videoUrl): ?><section class="section video-section" id="video"><div class="wrap"><div class="video-layout reveal"><div><span class="eyebrow">Học liệu đa phương tiện</span><h2>Thêm một cách<br>khám phá quê hương.</h2><p class="intro"><?= e($video['subtitle'] ?: 'Video giới thiệu được tuyển chọn để bổ sung góc nhìn trực quan cho việc học tập.') ?></p></div><div class="video-box"><iframe src="<?= e($videoUrl) ?>" title="<?= e($video['title'] ?: 'Video giới thiệu địa phương') ?>" loading="lazy" allowfullscreen allow="encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe></div></div></div></section><?php endif; ?>
+<section class="section" id="du-an"><div class="wrap"><div class="about reveal"><div><span class="eyebrow">Về dự án</span><h2>Kết nối tri thức.<br>Gìn giữ giá trị quê hương.</h2><p>Dự án sách điện tử Giáo dục địa phương Tuyên Quang hướng tới tổ chức học liệu lớp 1–12 từ hai bộ tài liệu Hà Giang cũ và Tuyên Quang cũ, phục vụ việc dạy và học trong bối cảnh mới.</p></div><div class="steps"><div class="step"><b>01</b><div><strong>Tài liệu gốc là nền tảng</strong><span>Lưu giữ bản nguồn để đối chiếu; không tự ý cắt, thêm hoặc suy diễn kiến thức.</span></div></div><div class="step"><b>02</b><div><strong>Hợp nhất có kiểm chứng</strong><span>Nhóm chủ đề liên quan, rà soát địa danh và ghi nhận các nội dung cần kiểm tra trước khi sử dụng.</span></div></div><div class="step"><b>03</b><div><strong>Học liệu bổ sung có phân biệt</strong><span>Ảnh, video, bản đồ và câu hỏi hỗ trợ học tập được tách rõ với nội dung nguyên bản.</span></div></div></div></div></div></section>
+<?php foreach($byType['html'] ?? [] as $custom): ?><section class="section custom-section"><div class="wrap"><?= $custom['body'] /* Content authored by administrators. */ ?></div></section><?php endforeach; ?>
 </main>
-
-<footer class="site">
-  <div class="wrap">
-    <p>© <?= date('Y') ?> Thư viện học liệu số — Giáo dục địa phương tỉnh Tuyên Quang. Ảnh: White77, Quangpraha / Pixabay; Wikimedia Commons (CC).</p>
-    <div class="foot-links">
-      <a href="/thu-vien.php">Thư viện</a> · <a href="/admin/">Quản trị</a> · <a href="#top">↑ Về đầu trang</a>
-    </div>
-  </div>
-</footer>
-
+<footer class="footer"><div class="wrap footer-inner"><div><strong>Giáo dục địa phương · Tuyên Quang</strong><small>© <?= date('Y') ?> Giaoducdiaphuong.com · Kết nối tri thức quê hương.</small><small>Ảnh minh họa: Pixabay, Wikimedia Commons; thông tin ghi công trong kho mã nguồn.</small></div><div class="footer-links"><a href="/thu-vien.php">Thư viện</a><a href="#du-an">Về dự án</a><a href="/admin/">Quản trị</a><a href="#noi-dung">Về đầu trang ↑</a></div></div></footer>
 <script>
-const btn=document.getElementById('menuBtn'),nav=document.getElementById('mobileNav');
-btn.addEventListener('click',()=>{
-  const open=nav.classList.toggle('open');
-  btn.setAttribute('aria-expanded',open);
-  btn.setAttribute('aria-label',open?'Đóng menu':'Mở menu');
-});
-nav.addEventListener('click',e=>{
-  if(e.target.tagName==='A'){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');}
-});
-// Banner: đổi lớp khi bấm chấm (giữ tương thích quản trị)
-const dots=document.querySelectorAll('.ht-dots .dot'),cta=document.getElementById('bannerCta');
-const bookNames={4:['TOÁN 4','Tiếng Việt 4','Lịch sử 4','Địa lý 4','Tự nhiên 4'],8:['TOÁN 8','Ngữ văn 8','Lịch sử 8','Địa lý 8','Khoa học 8'],11:['TOÁN 11','Ngữ văn 11','Lịch sử 11','Địa lý 11','Hóa học 11']};
-dots.forEach(d=>d.addEventListener('click',()=>{
-  dots.forEach(x=>x.classList.remove('on'));d.classList.add('on');
-  const lop=d.dataset.lop;
-  cta.textContent='Xem sách Lớp '+lop;
-  cta.href='/thu-vien.php?lop='+lop;
-}));
-document.querySelectorAll('.grade').forEach(g=>g.addEventListener('click',()=>{
-  document.querySelectorAll('.grade').forEach(x=>x.setAttribute('aria-pressed','false'));
-  g.setAttribute('aria-pressed','true');
-}));
+(()=>{
+const menu=document.getElementById('menuBtn'),nav=document.getElementById('mobileNav');
+function closeMenu(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Mở menu')}
+menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Đóng menu':'Mở menu')});
+nav.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu()});document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeMenu()}});
+document.querySelectorAll('.level-tab').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.level-tab').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));document.querySelectorAll('.grade').forEach(g=>g.hidden=btn.dataset.filter!=='all'&&g.dataset.level!==btn.dataset.filter)}));
+const reduced=window.matchMedia('(prefers-reduced-motion: reduce)'),slides=[...document.querySelectorAll('.slide')];let active=0,paused=reduced.matches,timer;
+function show(n){active=(n+slides.length)%slides.length;slides.forEach((s,i)=>{s.classList.toggle('active',i===active);s.setAttribute('aria-hidden',String(i!==active))})}
+function schedule(){clearInterval(timer);if(!paused&&!document.hidden&&slides.length>1)timer=setInterval(()=>show(active+1),6000)}
+if(slides.length>1){const pause=document.getElementById('slidePause');function sync(){pause.textContent=paused?'▶':'Ⅱ';pause.setAttribute('aria-label',paused?'Tiếp tục trình chiếu':'Tạm dừng trình chiếu');pause.setAttribute('aria-pressed',String(paused));schedule()}
+document.getElementById('slidePrev').addEventListener('click',()=>{show(active-1);schedule()});document.getElementById('slideNext').addEventListener('click',()=>{show(active+1);schedule()});pause.addEventListener('click',()=>{paused=!paused;sync()});document.addEventListener('visibilitychange',schedule);reduced.addEventListener('change',e=>{paused=e.matches;sync()});sync()}
+if('IntersectionObserver'in window&&!reduced.matches){document.documentElement.classList.add('motion-ready');const observer=new IntersectionObserver(items=>items.forEach(item=>{if(item.isIntersecting){item.target.classList.add('visible');observer.unobserve(item.target)}}),{threshold:.08});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el))}
+})();
 </script>
-</body>
-</html>
+</body></html>
