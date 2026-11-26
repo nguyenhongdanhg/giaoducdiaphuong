@@ -245,3 +245,17 @@ html.modal-open{overflow:hidden}
   .reader-header{position:static}
   .reader-header img{display:none}
 }
+
+/* Reader: preserve image proportions and allow long headings to wrap. */
+.page-content img{max-width:100%;height:auto;min-height:0;object-fit:contain}
+.page-content figure{max-width:100%}
+.page-content table{max-width:100%}
+.page-content ol{padding-left:28px;margin:16px 0}
+.page-content li{overflow-wrap:anywhere}
+#muc-luc .sumline .sumtitle{min-width:0;overflow-wrap:anywhere}
+.reader-page>.pager{flex-wrap:wrap;gap:12px}
+@media(max-width:600px){
+.page-content p{text-align:left;hyphens:none}
+.reader-page{padding:18px 14px}
+.reader-header strong{font-size:1rem;line-height:1.5}
+}
