@@ -19,3 +19,11 @@ Danh mục hiển thị được khi nền bản đồ không tải được. Le
 ## Triển khai cPanel
 
 Sau khi pull main, Deploy HEAD Commit để `.cpanel.yml` chép `public/`, `assets/`, `inc/` như hiện tại. Mở `/ban-do.php`, kiểm tra bộ lọc tên có/không dấu, lớp, loại, checkbox bài liên quan, chọn điểm, mở bài, chia sẻ liên kết, điện thoại và trường hợp mạng chặn CDN. Chưa kiểm thử trình duyệt/cPanel thực tế trong đợt thay đổi này.
+
+## Sửa giao diện và nền bản đồ — 28/11/2026
+
+- Thu nhỏ header, tiêu đề, lề và bộ lọc; đưa lưu ý nguồn vào mục mở rộng. Danh sách gọn, chiều cao bản đồ theo màn hình; điện thoại ưu tiên bản đồ trước danh sách.
+- Phát hiện trên trang đang chạy: SVG lớp điểm rộng 1152 nhưng CSS chung ép thành 24px. Chuyển điểm sang Canvas (`preferCanvas`) và cô lập CSS bản đồ khỏi kiểu icon bài học.
+- Nền OSM tiêu chuẩn và nền HOT của OSM France, ghi nguồn luôn hiện. Sau 4 lỗi ảnh liên tiếp đầu phiên và chưa có ảnh thành công, chuyển một lần sang nền dự phòng; không lặp vô hạn. Có chọn nền và thử tải lại; sự kiện cũ không ghi đè trạng thái nền mới.
+- Đặt Referrer-Policy cho trang và ảnh bản đồ, giữ HTTP Referer phù hợp hướng dẫn OSM. Không proxy hoặc tải hàng loạt ảnh nền. OSM France dùng cho trang giáo dục công khai phi lợi nhuận, lưu lượng vừa phải: https://www.openstreetmap.fr/usage/ ; OSM: https://operations.osmfoundation.org/policies/tiles/ . Nếu mở rộng lưu lượng phải cấu hình nhà cung cấp phù hợp.
+- Tại thời điểm kiểm tra, nền OSM tải thành công trên trình duyệt kiểm thử, chưa tái hiện lỗi mạng của người dùng. Các kiểm tra mô phỏng đã bao gồm Canvas, chuyển nền, tải lại, hồi phục và bỏ qua sự kiện cũ. Cần Deploy để xác nhận thay đổi trên hosting; không sửa dữ liệu địa điểm/bài học trong đợt này.
