@@ -83,10 +83,16 @@ function block_sanitize($b): ?array {
             foreach ((array)($b['questions'] ?? []) as $q) {
                 $q = is_array($q) ? $q : [];
                 $qt = trim((string)($q['q'] ?? ''));
-                $opts = array_values(array_filter(array_map('trim', (array)($q['options'] ?? [])), fn($o) => $o !== ''));
-                if ($qt === '' || count($opts) < 2) continue;
-                $c = (int)($q['correct'] ?? 0);
-                if ($c < 0 || $c >= count($opts)) $c = 0;
+                if ($qt === '') continue;
+                $rawOptions = array_values((array)($q['options'] ?? []));
+                $chosen = (int)($q['correct'] ?? -1); $opts=[]; $c=-1;
+                foreach ($rawOptions as $optionIndex=>$optionText) {
+                    $optionText=trim((string)$optionText);
+                    if ($optionText==='') continue;
+                    if ($optionIndex===$chosen) $c=count($opts);
+                    $opts[]=$optionText;
+                }
+                if (count($opts)<2 || $c<0) throw new RuntimeException('Mỗi câu hỏi cần ít nhất hai đáp án và một đáp án đúng không để trống.');
                 $qs[] = ['q' => $qt, 'options' => $opts, 'correct' => $c, 'explain' => trim((string)($q['explain'] ?? ''))];
             }
             if (!$qs) return null;
