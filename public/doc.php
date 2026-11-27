@@ -279,6 +279,9 @@ function render_quiz(array $b): string {
       <a href="#thong-tin" style="padding:12px 2px;font-weight:700;color:#475467;text-decoration:none;border-bottom:3px solid transparent">Thông tin</a>
     </nav>
 
+    <?php $newDigital=($book['source_type']??'')==='hop_nhat'?array_values(array_filter(digital_lessons(),fn($l)=>$l['enabled']&&(int)$l['grade']===(int)$book['grade_id'])):[];if($newDigital): ?>
+    <section style="margin-top:18px;padding:16px;background:linear-gradient(110deg,#e8f5ef,#eef0ff);border:1px solid #c9dfda;border-radius:16px"><strong>Bài học số mới để kiểm thử</strong><div style="display:grid;gap:9px;margin-top:10px"><?php foreach($newDigital as $dl): ?><a href="/bai-hoc.php?lesson=<?= e($dl['key']) ?>" style="font-weight:650;color:#125c60"><?= e($dl['title']) ?> ↗</a><?php endforeach; ?></div></section>
+    <?php endif; ?>
     <div id="muc-luc" style="margin-top:18px;display:grid;gap:12px">
       <?php foreach ($pages as $i => $pg): $hasContent = !lesson_known_source_mismatch($book,$pg) && mb_strlen(trim(strip_tags(render_blocks($pg['content'] ?? '')))) > 0; ?>
       <details <?= $i===0?'open':'' ?> style="background:#fff;border:1px solid #e6eaf2;border-radius:14px;overflow:hidden;box-shadow:0 1px 4px rgba(16,24,40,.05)">

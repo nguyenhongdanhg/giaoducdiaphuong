@@ -1,0 +1,67 @@
+[
+  {
+    "id": "chon-noi-quy",
+    "type": "multiple",
+    "q": "Chọn tất cả nội quy cần thực hiện khi đi tham quan.",
+    "options": [
+      "Xếp hàng khi đi tham quan",
+      "Tách ra khỏi nhóm",
+      "Vứt rác bừa bãi",
+      "Giơ tay xin phát biểu ý kiến",
+      "Lắng nghe cô giáo hoặc hướng dẫn viên",
+      "Hái hoa tại địa điểm tham quan"
+    ],
+    "answer": [
+      0,
+      3,
+      4
+    ],
+    "source": "HG1, tr. 44; TQ1, tr. 37",
+    "explain": "Cần xếp hàng, lắng nghe và giơ tay xin phát biểu; không tách nhóm, vứt rác bừa bãi hoặc hái hoa."
+  },
+  {
+    "id": "dung-sai",
+    "type": "tf",
+    "q": "Chọn đúng hoặc sai theo nội quy trong bài.",
+    "items": [
+      "Em lắng nghe hướng dẫn khi tham quan.",
+      "Em tự tách ra khỏi nhóm để đi xem một mình.",
+      "Em hái hoa ở nơi tham quan."
+    ],
+    "answer": [
+      "true",
+      "false",
+      "false"
+    ],
+    "source": "HG1, tr. 44; TQ1, tr. 37",
+    "explain": "Lắng nghe là việc cần thực hiện; tách nhóm và hái hoa là việc không nên làm."
+  },
+  {
+    "id": "xin-phat-bieu",
+    "type": "single",
+    "q": "Khi muốn phát biểu ý kiến, em thực hiện việc nào trong nội quy?",
+    "options": [
+      "Giơ tay xin phát biểu",
+      "Tách ra khỏi nhóm",
+      "Hái hoa"
+    ],
+    "answer": 0,
+    "source": "HG1, tr. 44; TQ1, tr. 37",
+    "explain": "Nội quy có yêu cầu giơ tay xin phát biểu ý kiến."
+  },
+  {
+    "id": "nhan-do-dung",
+    "type": "image",
+    "q": "Đồ dùng trong hình là gì?",
+    "image": "assets/tq1-36-2.jpg",
+    "alt": "Một đồ dùng gợi ý chuẩn bị khi tham quan.",
+    "options": [
+      "Ba lô",
+      "Gấu bông",
+      "Giày dép"
+    ],
+    "answer": 0,
+    "source": "TQ1, tr. 36",
+    "explain": "Hình thứ nhất ở TQ1 trang 36 là ba lô. Việc chọn đồ dùng cho chuyến đi cụ thể cần trao đổi với người lớn."
+  }
+]

@@ -3,6 +3,8 @@
 ## Đã có bản để kiểm thử
 - Lớp 12: Ứng phó với biến đổi khí hậu (bản mẫu trước).
 - Lớp 1: Nghề đan lát quê em. 16 hoạt động có số trong hai nguồn được giữ/ghép và có ma trận đến đúng khối; 30 crop sử dụng trong bài; 6 câu tự luyện thuộc 5 dạng: nhiều phương án, sắp xếp, nhận diện ảnh, đúng/sai, ghép. Câu hỏi mở không tự chấm.
+- Lớp 1: Sắc màu nghệ thuật quê em. Giữ đủ 16 hoạt động nguồn, ánh xạ 20 dòng khi tách các câu hỏi con; 24 crop, 8 câu luyện tập. Không bổ sung tệp biểu diễn âm thanh/video chưa có nguồn.
+- Lớp 1: Cùng tham quan cảnh đẹp quê em. Giữ 13 dòng đối chiếu hoạt động/ý nhỏ của hai nguồn, 15 crop, 4 câu tự luyện. Giữ lựa chọn vẽ và yêu cầu viết; không tự chấm lựa chọn đồ dùng vì phụ thuộc chuyến đi.
 - Không có hoạt động số 3 trong các trang nguồn HG1 của chủ đề đan lát (sách đánh số 1, 2 rồi 4). Không tạo thêm câu để lấp số.
 - Phạm vi huyện Chiêm Hoá/Lâm Bình ở TQ1 là tư liệu theo thời điểm biên soạn, được giữ riêng, không tự đồng nhất với xã cùng tên hiện tại.
 

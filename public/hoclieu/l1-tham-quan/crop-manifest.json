@@ -1,0 +1,211 @@
+[
+  {
+    "path": "assets/hg1-22-1.jpg",
+    "caption": "Ba lô",
+    "source": "HG1",
+    "pdf": 22,
+    "bbox": [
+      666.3699951171875,
+      245.271240234375,
+      780.8555908203125,
+      342.6954650878906
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 387
+  },
+  {
+    "path": "assets/hg1-22-2.jpg",
+    "caption": "Chai đựng nước",
+    "source": "HG1",
+    "pdf": 22,
+    "bbox": [
+      670.0023193359375,
+      366.8610534667969,
+      730.769287109375,
+      462.8138122558594
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 388
+  },
+  {
+    "path": "assets/hg1-22-3.jpg",
+    "caption": "Đồ chơi ô tô và gấu bông",
+    "source": "HG1",
+    "pdf": 22,
+    "bbox": [
+      621.3700561523438,
+      490.9202575683594,
+      769.0393676757812,
+      581.243408203125
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 390
+  },
+  {
+    "path": "assets/hg1-22-4.jpg",
+    "caption": "Khăn giấy",
+    "source": "HG1",
+    "pdf": 22,
+    "bbox": [
+      830.9251708984375,
+      366.032958984375,
+      988.9566650390625,
+      463.6406555175781
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 392
+  },
+  {
+    "path": "assets/hg1-22-5.jpg",
+    "caption": "Giày dép",
+    "source": "HG1",
+    "pdf": 22,
+    "bbox": [
+      830.9251708984375,
+      244.25717163085938,
+      988.9566650390625,
+      342.2366943359375
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 394
+  },
+  {
+    "path": "assets/hg1-24-0.jpg",
+    "caption": "Chia sẻ những điều quan sát được",
+    "source": "HG1",
+    "pdf": 24,
+    "bbox": [
+      233.9014892578125,
+      179.85775756835938,
+      418.36212158203125,
+      513.3140258789062
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 439
+  },
+  {
+    "path": "assets/hg1-24-1.jpg",
+    "caption": "Giới thiệu cảnh đẹp",
+    "source": "HG1",
+    "pdf": 24,
+    "bbox": [
+      63.42123031616211,
+      252.99166870117188,
+      217.56643676757812,
+      474.80267333984375
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 441
+  },
+  {
+    "path": "assets/tq1-36-2.jpg",
+    "caption": "Ba lô",
+    "source": "TQ1",
+    "pdf": 36,
+    "bbox": [
+      72.6637954711914,
+      194.4438934326172,
+      209.63882446289062,
+      346.9923095703125
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 687
+  },
+  {
+    "path": "assets/tq1-36-3.jpg",
+    "caption": "Khăn giấy",
+    "source": "TQ1",
+    "pdf": 36,
+    "bbox": [
+      295.699951171875,
+      527.9447021484375,
+      440.68994140625,
+      619.960693359375
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 691
+  },
+  {
+    "path": "assets/tq1-36-4.jpg",
+    "caption": "Bình đựng nước",
+    "source": "TQ1",
+    "pdf": 36,
+    "bbox": [
+      116.46817016601562,
+      356.73663330078125,
+      171.1682891845703,
+      457.4695739746094
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 693
+  },
+  {
+    "path": "assets/tq1-36-5.jpg",
+    "caption": "Giày dép",
+    "source": "TQ1",
+    "pdf": 36,
+    "bbox": [
+      292.0394287109375,
+      207.3699188232422,
+      433.7594299316406,
+      354.0099182128906
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 697
+  },
+  {
+    "path": "assets/tq1-36-6.jpg",
+    "caption": "Kẹo",
+    "source": "TQ1",
+    "pdf": 36,
+    "bbox": [
+      301.50048828125,
+      333.236328125,
+      443.2204895019531,
+      479.8763427734375
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 701
+  },
+  {
+    "path": "assets/tq1-36-7.jpg",
+    "caption": "Gấu bông",
+    "source": "TQ1",
+    "pdf": 36,
+    "bbox": [
+      66.14175415039062,
+      475.9132080078125,
+      225.57675170898438,
+      640.8831787109375
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 705
+  },
+  {
+    "path": "assets/tq1-38-0.jpg",
+    "caption": "Các bạn chia sẻ sau buổi tham quan",
+    "source": "TQ1",
+    "pdf": 38,
+    "bbox": [
+      52.63458251953125,
+      186.70449829101562,
+      500.474609375,
+      676.3045043945312
+    ],
+    "method": "illustration_crop",
+    "embedded_xref": 0
+  },
+  {
+    "path": "assets/hg1-22-keo.jpg",
+    "caption": "Kẹo – hình gợi ý trong bài chọn đồ dùng",
+    "source": "HG1",
+    "pdf": 22,
+    "bbox": [
+      863,
+      509,
+      980,
+      571
+    ],
+    "method": "vector_crop"
+  }
+]

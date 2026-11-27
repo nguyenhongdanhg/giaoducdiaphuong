@@ -1,0 +1,129 @@
+[
+  {
+    "id": "mua-khen",
+    "type": "single",
+    "q": "Múa khèn là nghệ thuật truyền thống của dân tộc nào?",
+    "options": [
+      "Lô Lô",
+      "Mông",
+      "Pà Thẻn",
+      "Sán Dìu"
+    ],
+    "answer": 1,
+    "source": "HG1, hoạt động 4.1, tr. 29; TQ1, hoạt động 4.2, tr. 24",
+    "explain": "Cả hai nguồn đều giới thiệu múa khèn của dân tộc Mông."
+  },
+  {
+    "id": "then-tinh",
+    "type": "single",
+    "q": "Dân tộc nào nổi tiếng với hát then, đàn tính?",
+    "options": [
+      "Kinh",
+      "La Chí",
+      "Tày"
+    ],
+    "answer": 2,
+    "source": "HG1, hoạt động 4.2, tr. 29",
+    "explain": "Hát then, đàn tính gắn với người Tày."
+  },
+  {
+    "id": "dan-ca-dao",
+    "type": "single",
+    "q": "Làn điệu dân ca của dân tộc Dao được giới thiệu trong bài có tên là gì?",
+    "options": [
+      "Hát Páo dung",
+      "Hát Lượn",
+      "Hát Sli"
+    ],
+    "answer": 0,
+    "source": "HG1, hoạt động 4.3, tr. 29",
+    "explain": "Hai nguồn giới thiệu hát Páo dung của người Dao."
+  },
+  {
+    "id": "pao-dung",
+    "type": "single",
+    "q": "Hát Páo dung là dân ca của dân tộc nào?",
+    "options": [
+      "Sán Chay",
+      "Dao",
+      "Mông"
+    ],
+    "answer": 1,
+    "source": "TQ1, hoạt động 4.1, tr. 24",
+    "explain": "Hát Páo dung được tài liệu giới thiệu là dân ca của người Dao."
+  },
+  {
+    "id": "dan-ca-tay",
+    "type": "single",
+    "q": "Làn điệu dân ca của dân tộc Tày được giới thiệu trong bài có tên là gì?",
+    "options": [
+      "Hát Soọng cô",
+      "Hát Sình ca",
+      "Hát then"
+    ],
+    "answer": 2,
+    "source": "TQ1, hoạt động 4.3, tr. 24",
+    "explain": "Hát then gắn với dân tộc Tày; hát Soọng cô gắn với người Sán Dìu trong bài đọc."
+  },
+  {
+    "id": "ghep-dan-toc",
+    "type": "match",
+    "q": "Ghép các loại hình nghệ thuật với dân tộc được giới thiệu trong bài.",
+    "items": [
+      "Hát Páo dung",
+      "Hát then",
+      "Hát Soọng cô",
+      "Múa Cầu mùa"
+    ],
+    "choices": [
+      "Tày",
+      "Sán Dìu",
+      "Sán Chay",
+      "Dao"
+    ],
+    "answer": [
+      "3",
+      "0",
+      "1",
+      "2"
+    ],
+    "source": "TQ1, hoạt động 3, tr. 23",
+    "explain": "Các cặp tương ứng là Páo dung – Dao; then – Tày; Soọng cô – Sán Dìu; Cầu mùa – Sán Chay."
+  },
+  {
+    "id": "ghep-dao-cu",
+    "type": "match",
+    "q": "Ghép loại hình nghệ thuật với nhạc cụ hoặc đạo cụ phù hợp.",
+    "items": [
+      "Múa trống",
+      "Hát then",
+      "Múa khèn"
+    ],
+    "choices": [
+      "Khèn",
+      "Trống",
+      "Đàn tính"
+    ],
+    "answer": [
+      "1",
+      "2",
+      "0"
+    ],
+    "source": "HG1, hoạt động 5, tr. 30; TQ1, hoạt động 5, tr. 25",
+    "explain": "Hình ghép của HG1 nối múa trống với trống, hát then với đàn tính, múa khèn với khèn. TQ1 yêu cầu nhận ra cách dùng khèn và đàn tính."
+  },
+  {
+    "id": "nhan-nhac-cu",
+    "type": "image",
+    "q": "Nhạc cụ trong ảnh được dùng trong loại hình nghệ thuật nào ở bài học?",
+    "image": "assets/tq1-25-0.jpg",
+    "alt": "Nhạc cụ cần nhận diện, tư liệu TQ1 trang 25.",
+    "options": [
+      "Múa khèn",
+      "Hát then"
+    ],
+    "answer": 0,
+    "source": "TQ1, hoạt động 5, tr. 25",
+    "explain": "Ảnh là khèn; bài học gắn khèn với múa khèn."
+  }
+]

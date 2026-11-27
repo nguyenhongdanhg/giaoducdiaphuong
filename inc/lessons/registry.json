@@ -29,6 +29,36 @@
       ],
       "review_status": "pilot_test",
       "enabled": true
+    },
+    {
+      "key": "l1-nghe-thuat",
+      "grade": 1,
+      "group": "L1-nghethuat",
+      "title": "Sắc màu nghệ thuật quê em",
+      "asset_path": "/hoclieu/l1-nghe-thuat/",
+      "renderer": "structured",
+      "replace_title_pattern": "nghệ thuật truyền thống|loại hình nghệ thuật",
+      "source_units": [
+        "HG1.5",
+        "TQ1.4"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true
+    },
+    {
+      "key": "l1-tham-quan",
+      "grade": 1,
+      "group": "L1-trainghiem",
+      "title": "Cùng tham quan cảnh đẹp quê em",
+      "asset_path": "/hoclieu/l1-tham-quan/",
+      "renderer": "structured",
+      "replace_title_pattern": "tham quan|trải nghiệm",
+      "source_units": [
+        "HG1.8",
+        "TQ1.7"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true
     }
   ]
 }
