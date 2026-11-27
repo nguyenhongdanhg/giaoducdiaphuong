@@ -1,0 +1,683 @@
+{
+  "schema": 2,
+  "key": "l1-cac-dan-toc",
+  "grade": 1,
+  "topic_id": "L1-phong-tuc",
+  "category": "Phong tục, tập quán",
+  "title": "Các dân tộc ở quê em",
+  "subtitle": "Tìm hiểu tên gọi, trang phục và trân trọng những nét văn hoá của quê hương.",
+  "hero": {
+    "path": "assets/hg1-12-0.jpg",
+    "caption": "Trang phục nữ dân tộc Pu Péo",
+    "source": "HG1",
+    "pdf": 12,
+    "bbox": [
+      253.13381958007812,
+      351.1874694824219,
+      454.3936767578125,
+      620.764892578125
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 232
+  },
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG1",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 1",
+      "pages": "22–26",
+      "pdf": [
+        12,
+        13,
+        14
+      ],
+      "unit": "HG1.4"
+    },
+    {
+      "id": "TQ1",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 1",
+      "pages": "16–21",
+      "pdf": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "unit": "TQ1.3"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "Quan sát nét đẹp văn hoá",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "anh-mo-dau",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-12-0.jpg",
+              "caption": "Trang phục nữ dân tộc Pu Péo",
+              "source": "HG1",
+              "pdf": 12,
+              "bbox": [
+                253.13381958007812,
+                351.1874694824219,
+                454.3936767578125,
+                620.764892578125
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 232
+            },
+            {
+              "path": "assets/tq1-16-2.jpg",
+              "caption": "Trang phục trong ảnh giới thiệu dân tộc Mông",
+              "source": "TQ1",
+              "pdf": 16,
+              "bbox": [
+                49.66862487792969,
+                338.29931640625,
+                221.23016357421875,
+                497.328857421875
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 275
+            },
+            {
+              "path": "assets/tq1-16-3.jpg",
+              "caption": "Trang phục trong ảnh giới thiệu dân tộc Pà Thẻn",
+              "source": "TQ1",
+              "pdf": 16,
+              "bbox": [
+                275.02691650390625,
+                335.3505859375,
+                482.00848388671875,
+                494.47015380859375
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 277
+            },
+            {
+              "path": "assets/tq1-16-4.jpg",
+              "caption": "Trang phục trong ảnh giới thiệu dân tộc Dao",
+              "source": "TQ1",
+              "pdf": 16,
+              "bbox": [
+                137.34555053710938,
+                490.9790344238281,
+                409.4969482421875,
+                675.7167358398438
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 279
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "cung-quan-sat",
+          "type": "discussion",
+          "text": "Quan sát trang phục trong các hình. Em đã từng thấy những trang phục nào?",
+          "source": "HG1, hoạt động 4; TQ1, hoạt động 3"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "kien-thuc",
+      "title": "Khám phá các dân tộc",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "ten-dan-toc",
+          "type": "p",
+          "text": "Một số dân tộc được giới thiệu trong bài học gồm Mông, Tày, Dao, Kinh, Nùng, Giáy, La Chí, Pà Thẻn, Cờ Lao, Pu Péo, Sán Chay và Sán Dìu.",
+          "source": "HG1, tr. 22; TQ1, tr. 16"
+        },
+        {
+          "id": "van-hoa",
+          "type": "p",
+          "text": "Mỗi dân tộc có những nét văn hoá đặc sắc riêng, thể hiện qua nhà ở, trang phục, lễ hội. Văn hoá của các dân tộc góp phần tạo nên nét đẹp cho văn hoá truyền thống Việt Nam.",
+          "source": "HG1, tr. 22; TQ1, tr. 16"
+        },
+        {
+          "id": "trai-nghiem",
+          "type": "p",
+          "text": "Phần đọc giới thiệu những trải nghiệm như tham gia lễ hội và mặc trang phục truyền thống.",
+          "source": "HG1, tr. 22"
+        },
+        {
+          "id": "ke-ten",
+          "type": "question",
+          "text": "Kể tên các dân tộc được giới thiệu trong đoạn đọc. Nét văn hoá đặc sắc riêng thể hiện qua những điều gì?",
+          "source": "TQ1, hoạt động 1–2"
+        },
+        {
+          "id": "trai-nghiem-cau-hoi",
+          "type": "question",
+          "text": "Những trải nghiệm nào về lễ hội và trang phục được giới thiệu trong đoạn đọc? Văn hoá của các dân tộc góp phần tạo nên điều gì?",
+          "source": "HG1, hoạt động 1–2"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "Tìm hiểu trang phục",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "trang-phuc-hg",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-13-0.jpg",
+              "caption": "Trang phục dân tộc Mông",
+              "source": "HG1",
+              "pdf": 13,
+              "bbox": [
+                57.46723556518555,
+                147.5428466796875,
+                147.0159149169922,
+                267.7318115234375
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 241
+            },
+            {
+              "path": "assets/hg1-13-1.jpg",
+              "caption": "Trang phục dân tộc Mông",
+              "source": "HG1",
+              "pdf": 13,
+              "bbox": [
+                145.58216857910156,
+                146.59796142578125,
+                262.6871643066406,
+                267.5865478515625
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 242
+            },
+            {
+              "path": "assets/hg1-13-3.jpg",
+              "caption": "Trang phục dân tộc Cờ Lao",
+              "source": "HG1",
+              "pdf": 13,
+              "bbox": [
+                312.661376953125,
+                145.65309143066406,
+                406.30029296875,
+                270.34930419921875
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 245
+            },
+            {
+              "path": "assets/hg1-13-6.jpg",
+              "caption": "Trang phục dân tộc Giáy",
+              "source": "HG1",
+              "pdf": 13,
+              "bbox": [
+                117.98422241210938,
+                308.172607421875,
+                200.346435546875,
+                431.7159118652344
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 250
+            },
+            {
+              "path": "assets/hg1-13-4.jpg",
+              "caption": "Trang phục dân tộc Dao",
+              "source": "HG1",
+              "pdf": 13,
+              "bbox": [
+                283.1996765136719,
+                307.22784423828125,
+                454.75299072265625,
+                431.924072265625
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 246
+            },
+            {
+              "path": "assets/hg1-13-2.jpg",
+              "caption": "Trang phục dân tộc Kinh",
+              "source": "HG1",
+              "pdf": 13,
+              "bbox": [
+                64.15744018554688,
+                476.120361328125,
+                264.472412109375,
+                599.1978759765625
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 244
+            },
+            {
+              "path": "assets/hg1-13-5.jpg",
+              "caption": "Trang phục dân tộc Nùng",
+              "source": "HG1",
+              "pdf": 13,
+              "bbox": [
+                286.2047119140625,
+                475.2837829589844,
+                455.33856201171875,
+                601.852294921875
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 248
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "trang-phuc-tq",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/tq1-18-0.jpg",
+              "caption": "Trang phục dân tộc Tày",
+              "source": "TQ1",
+              "pdf": 18,
+              "bbox": [
+                52.573394775390625,
+                141.0560302734375,
+                261.62078857421875,
+                442.27508544921875
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 305
+            },
+            {
+              "path": "assets/tq1-18-1.jpg",
+              "caption": "Trang phục dân tộc Sán Chay",
+              "source": "TQ1",
+              "pdf": 18,
+              "bbox": [
+                207.57403564453125,
+                422.512939453125,
+                536.3795166015625,
+                641.7166137695312
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 307
+            },
+            {
+              "path": "assets/tq1-19-1.jpg",
+              "caption": "Trang phục dân tộc Nùng",
+              "source": "TQ1",
+              "pdf": 19,
+              "bbox": [
+                166.02774047851562,
+                39.64068603515625,
+                398.0303955078125,
+                387.64471435546875
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 328
+            },
+            {
+              "path": "assets/tq1-19-0.jpg",
+              "caption": "Trang phục dân tộc Sán Dìu",
+              "source": "TQ1",
+              "pdf": 19,
+              "bbox": [
+                117.33563232421875,
+                423.970703125,
+                445.4369201660156,
+                653.6416015625
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 326
+            },
+            {
+              "path": "assets/tq1-20-0.jpg",
+              "caption": "Trang phục dân tộc Mông",
+              "source": "TQ1",
+              "pdf": 20,
+              "bbox": [
+                107.65888977050781,
+                72.15234375,
+                435.94525146484375,
+                302.9872131347656
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 339
+            },
+            {
+              "path": "assets/tq1-20-1.jpg",
+              "caption": "Trang phục dân tộc Pà Thẻn",
+              "source": "TQ1",
+              "pdf": 20,
+              "bbox": [
+                -1.0223479270935059,
+                326.45751953125,
+                444.23956298828125,
+                631.30859375
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 341
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "trang-phuc-em-biet",
+          "type": "question",
+          "text": "Trong các hình, em biết trang phục của những dân tộc nào? Chọn một trang phục để giới thiệu.",
+          "source": "HG1, hoạt động 4; TQ1, hoạt động 3–4"
+        },
+        {
+          "id": "hoi-dap",
+          "type": "discussion",
+          "text": "Cùng hỏi – đáp về dân tộc của em và những dân tộc ở nơi em sống.",
+          "source": "HG1, hoạt động 5; TQ1, hoạt động 5"
+        },
+        {
+          "id": "hoi-dap-anh",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-13-7.jpg",
+              "caption": "Hỏi – đáp về dân tộc",
+              "source": "HG1",
+              "pdf": 13,
+              "bbox": [
+                706.8521728515625,
+                171.4286346435547,
+                917.39990234375,
+                373.02520751953125
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 252
+            },
+            {
+              "path": "assets/tq1-21-1.jpg",
+              "caption": "Trao đổi về nơi em sống",
+              "source": "TQ1",
+              "pdf": 21,
+              "bbox": [
+                91.58677673339844,
+                191.31411743164062,
+                456.49163818359375,
+                457.8913269042969
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 984
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "ve-trang-phuc",
+          "type": "question",
+          "text": "Vẽ hoặc dán ảnh trang phục của dân tộc em. Em có thể làm trên giấy, rồi giới thiệu sản phẩm với thầy cô và các bạn.",
+          "source": "HG1, hoạt động 6"
+        },
+        {
+          "id": "chia-se-trang-phuc",
+          "type": "question",
+          "text": "Chia sẻ về trang phục dân tộc em: màu sắc như thế nào; em thường mặc vào dịp nào; cảm xúc của em khi mặc trang phục đó.",
+          "source": "HG1, hoạt động 7; TQ1, hoạt động 6"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "van-dung",
+      "title": "Tôn trọng và giữ gìn",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "thao-luan-anh",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-14-0.jpg",
+              "caption": "Thảo luận cùng các bạn",
+              "source": "HG1",
+              "pdf": 14,
+              "bbox": [
+                96.3779296875,
+                290.5495300292969,
+                419.5139465332031,
+                623.62158203125
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 262
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "tinh-huong-giay",
+          "type": "question",
+          "text": "Em thấy Giàng Văn Quẩy dán giấy lên lưng áo bạn Giàng Thị Bình. Em sẽ làm gì? Cùng bạn đóng vai tình huống.",
+          "source": "HG1, hoạt động 8.1"
+        },
+        {
+          "id": "tinh-huong-ban",
+          "type": "question",
+          "text": "Hoàng A Chao thường viết, vẽ, bôi bẩn hoặc làm đổ mực lên trang phục dân tộc khi mặc. Em sẽ nói gì với bạn? Liên hệ tình huống một bạn thường làm bẩn quần áo trong bài đọc.",
+          "source": "HG1, hoạt động 8.2; TQ1, hoạt động 7"
+        }
+      ],
+      "collapsible": true
+    }
+  ],
+  "practice": [
+    {
+      "id": "ten-trong-bai",
+      "type": "multiple",
+      "q": "Trong các phương án sau, chọn những tên dân tộc xuất hiện trong đoạn đọc của bài học.",
+      "options": [
+        "Dao",
+        "Giáy",
+        "Lô Lô Hoa",
+        "Cờ Lao",
+        "Mông",
+        "Pà Thẻn"
+      ],
+      "answer": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "source": "HG1, hoạt động 3, tr. 23; đối chiếu đoạn đọc hợp nhất",
+      "explain": "Dao, Giáy, Cờ Lao, Mông và Pà Thẻn đều được nêu trong đoạn đọc. Lô Lô Hoa không xuất hiện trong đoạn này; câu hỏi không dùng để kết luận nơi cư trú của một dân tộc."
+    },
+    {
+      "id": "net-van-hoa",
+      "type": "multiple",
+      "q": "Những nét văn hoá riêng được phần đọc nêu thể hiện qua những yếu tố nào?",
+      "options": [
+        "Nhà ở",
+        "Trang phục",
+        "Lễ hội",
+        "Số thứ tự của ảnh"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "TQ1, tr. 16–17",
+      "explain": "Phần đọc nêu nhà ở, trang phục và lễ hội; số thứ tự ảnh chỉ là kí hiệu trình bày."
+    },
+    {
+      "id": "nhan-trang-phuc",
+      "type": "image",
+      "q": "Trang phục trong ảnh được sách chú thích là trang phục của dân tộc nào?",
+      "image": "assets/tq1-18-0.jpg",
+      "alt": "Ảnh trang phục để đối chiếu chú thích trong bài.",
+      "options": [
+        "Tày",
+        "Sán Dìu",
+        "Nùng"
+      ],
+      "answer": 0,
+      "source": "TQ1, tr. 18, hình 1",
+      "explain": "Chú thích ảnh số 1 ở TQ1 trang 18 là trang phục dân tộc Tày."
+    },
+    {
+      "id": "bao-ve-trang-phuc",
+      "type": "tf",
+      "q": "Chọn đúng hoặc sai cho cách ứng xử với trang phục.",
+      "items": [
+        "Giữ gìn trang phục sạch sẽ.",
+        "Tự ý dán giấy lên lưng áo của bạn.",
+        "Viết, vẽ hoặc bôi bẩn lên quần áo là việc nên làm."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "false"
+      ],
+      "source": "HG1, hoạt động 8, tr. 26; TQ1, hoạt động 7, tr. 21",
+      "explain": "Cần giữ gìn trang phục, tôn trọng bạn; không tự ý dán giấy, viết, vẽ hoặc bôi bẩn lên quần áo."
+    },
+    {
+      "id": "gop-phan",
+      "type": "single",
+      "q": "Văn hoá của các dân tộc góp phần tạo nên điều gì được nêu trong bài?",
+      "options": [
+        "Nét đẹp của văn hoá truyền thống Việt Nam",
+        "Chỉ màu sắc của trang sách",
+        "Chỉ số lượng hình ảnh"
+      ],
+      "answer": 0,
+      "source": "HG1, tr. 22; TQ1, tr. 16",
+      "explain": "Cả hai nguồn đều nêu đóng góp vào nét đẹp của văn hoá truyền thống Việt Nam."
+    }
+  ],
+  "assignment": {
+    "title": "Giới thiệu một trang phục truyền thống",
+    "prompt": "Chọn một trang phục trong bài hoặc trang phục em đã tìm hiểu. Giới thiệu tên trang phục, màu sắc và dịp sử dụng mà em biết; nêu một việc cần làm để giữ gìn trang phục. Nếu có bức vẽ hoặc ảnh trên giấy, em giới thiệu trực tiếp với thầy cô. Ô này nhận phần viết hoặc lời giới thiệu do người lớn hỗ trợ ghi lại.",
+    "source": "HG1, hoạt động 4, 6–8; TQ1, hoạt động 3–7",
+    "rubric": "Giới thiệu đúng theo tư liệu đã tìm hiểu; mô tả được màu sắc hoặc đặc điểm; biết giữ gìn trang phục và tôn trọng bạn. Không tự chấm câu trả lời mở."
+  },
+  "coverage": [
+    {
+      "unit": "HG1.4",
+      "source_activity": "1",
+      "target": "trai-nghiem-cau-hoi",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.4",
+      "source_activity": "2",
+      "target": "trai-nghiem-cau-hoi",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.4",
+      "source_activity": "3",
+      "target": "ten-trong-bai",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.4",
+      "source_activity": "4",
+      "target": "trang-phuc-em-biet",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.4",
+      "source_activity": "5",
+      "target": "hoi-dap",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.4",
+      "source_activity": "6",
+      "target": "ve-trang-phuc",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.4",
+      "source_activity": "7",
+      "target": "chia-se-trang-phuc",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.4",
+      "source_activity": "8.1",
+      "target": "tinh-huong-giay",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.4",
+      "source_activity": "8.2",
+      "target": "tinh-huong-ban",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.3",
+      "source_activity": "1",
+      "target": "ke-ten",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.3",
+      "source_activity": "2",
+      "target": "ke-ten",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.3",
+      "source_activity": "3",
+      "target": "trang-phuc-em-biet",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.3",
+      "source_activity": "4",
+      "target": "trang-phuc-em-biet",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.3",
+      "source_activity": "5",
+      "target": "hoi-dap",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.3",
+      "source_activity": "6",
+      "target": "chia-se-trang-phuc",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.3",
+      "source_activity": "7",
+      "target": "tinh-huong-ban",
+      "treatment": "integrated"
+    }
+  ],
+  "additional_sources": [
+    {
+      "title": "Danh sách các dân tộc Việt Nam",
+      "agency": "Cổng Thông tin điện tử Chính phủ",
+      "url": "https://chinhphu.vn/dan-toc/danh-sach-cac-dan-toc-viet-nam-10000494",
+      "checked_at": "2026-11-27",
+      "scope": "Chỉ đối chiếu cách viết Giáy, Cờ Lao, Pu Péo; không dùng các địa bàn trên bảng làm địa danh hành chính hiện tại."
+    }
+  ],
+  "editorial_notes": [
+    "HG1 chỉ lấy nửa trái PDF 14; nửa phải thuộc bài nghệ thuật truyền thống.",
+    "HG1 tr. 22 in “Giấy (Giáy)”; dùng “Giáy” theo tên dân tộc trên Cổng Thông tin điện tử Chính phủ, giữ dấu vết sửa chữ để đối chiếu.",
+    "Các tên nêu trong đoạn đọc là những ví dụ của hai nguồn, không phải thống kê đầy đủ các dân tộc hoặc dân số hiện tại.",
+    "Câu có phương án Lô Lô Hoa chỉ kiểm tra tên được nhắc đến trong đoạn đọc, không kết luận về sự hiện diện của cộng đồng tại địa phương.",
+    "Hoạt động hỏi – đáp về dân tộc được tổ chức trao đổi, không tạo trường bắt buộc phân loại dân tộc của học sinh trên hệ thống."
+  ]
+}

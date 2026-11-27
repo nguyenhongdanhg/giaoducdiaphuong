@@ -1,0 +1,927 @@
+{
+  "schema": 2,
+  "key": "l1-le-hoi",
+  "grade": 1,
+  "topic_id": "L1-lehoi",
+  "category": "Lễ hội truyền thống",
+  "title": "Lễ hội quê em",
+  "subtitle": "Tìm hiểu nét đẹp lễ hội và cùng thực hành ứng xử phù hợp.",
+  "hero": {
+    "path": "assets/tq1-32-2.jpg",
+    "caption": "Lễ hội Thành Tuyên",
+    "source": "TQ1",
+    "pdf": 32,
+    "bbox": [
+      66.55664825439453,
+      408.3509826660156,
+      470.36285400390625,
+      675.61328125
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 631
+  },
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG1",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 1",
+      "pages": "38–42",
+      "pdf": [
+        20,
+        21,
+        22
+      ],
+      "unit": "HG1.7"
+    },
+    {
+      "id": "TQ1",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 1",
+      "pages": "32–35",
+      "pdf": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "unit": "TQ1.6"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "Quan sát không khí lễ hội",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "anh-mo-dau",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-20-0.jpg",
+              "caption": "Mừng năm mới của dân tộc Giáy",
+              "source": "HG1",
+              "pdf": 20,
+              "bbox": [
+                107.71650695800781,
+                366.2357482910156,
+                427.6004638671875,
+                578.2037353515625
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 364
+            },
+            {
+              "path": "assets/hg1-20-2.jpg",
+              "caption": "Lễ hội Gầu Tào",
+              "source": "HG1",
+              "pdf": 20,
+              "bbox": [
+                622.724365234375,
+                161.6971435546875,
+                792.2362060546875,
+                274.8462829589844
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 365
+            },
+            {
+              "path": "assets/hg1-20-5.jpg",
+              "caption": "Lễ hội Lồng tồng",
+              "source": "HG1",
+              "pdf": 20,
+              "bbox": [
+                827.527587890625,
+                159.5946044921875,
+                997.0394287109375,
+                273.1675109863281
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 368
+            },
+            {
+              "path": "assets/tq1-32-2.jpg",
+              "caption": "Lễ hội Thành Tuyên",
+              "source": "TQ1",
+              "pdf": 32,
+              "bbox": [
+                66.55664825439453,
+                408.3509826660156,
+                470.36285400390625,
+                675.61328125
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 631
+            },
+            {
+              "path": "assets/tq1-33-4.jpg",
+              "caption": "Lễ hội Lồng tông",
+              "source": "TQ1",
+              "pdf": 33,
+              "bbox": [
+                274.2652282714844,
+                124.14251708984375,
+                504.09228515625,
+                267.06378173828125
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 648
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "em-biet",
+          "type": "discussion",
+          "text": "Em đã biết hoặc từng tham gia lễ hội nào? Cùng quan sát các hình và chia sẻ với bạn.",
+          "source": "HG1, hoạt động 6; TQ1, hoạt động 5"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "kien-thuc",
+      "title": "Khám phá lễ hội quê em",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "cac-ten",
+          "type": "p",
+          "text": "Các lễ hội và sinh hoạt nghi lễ được hai nguồn giới thiệu gồm Lồng tồng / Lồng tông, Cấp sắc, Gầu Tào, Nhảy lửa, Mừng năm mới của dân tộc Giáy, hoa Tam giác mạch, Thành Tuyên, đền Thượng – đền Hạ – đền Ỷ La, Cầu mùa ở đình Tân Trào và Động Tiên.",
+          "source": "HG1, tr. 38; TQ1, tr. 32"
+        },
+        {
+          "id": "dan-toc-le-hoi",
+          "type": "p",
+          "text": "Phần đọc giới thiệu Lồng tồng của đồng bào Tày, Nùng; Cấp sắc của người Dao; Gầu Tào của người Mông; Nhảy lửa của người Pà Thẻn; Mừng năm mới của người Giáy.",
+          "source": "HG1, tr. 38"
+        },
+        {
+          "id": "anh-le-hoi",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-20-0.jpg",
+              "caption": "Mừng năm mới của dân tộc Giáy",
+              "source": "HG1",
+              "pdf": 20,
+              "bbox": [
+                107.71650695800781,
+                366.2357482910156,
+                427.6004638671875,
+                578.2037353515625
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 364
+            },
+            {
+              "path": "assets/hg1-20-2.jpg",
+              "caption": "Lễ hội Gầu Tào",
+              "source": "HG1",
+              "pdf": 20,
+              "bbox": [
+                622.724365234375,
+                161.6971435546875,
+                792.2362060546875,
+                274.8462829589844
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 365
+            },
+            {
+              "path": "assets/hg1-20-3.jpg",
+              "caption": "Lễ Cấp sắc",
+              "source": "HG1",
+              "pdf": 20,
+              "bbox": [
+                622.251953125,
+                326.52899169921875,
+                791.7637939453125,
+                440.66693115234375
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 366
+            },
+            {
+              "path": "assets/hg1-20-4.jpg",
+              "caption": "Lễ hội hoa Tam giác mạch",
+              "source": "HG1",
+              "pdf": 20,
+              "bbox": [
+                620.3621826171875,
+                504.1788330078125,
+                789.8740234375,
+                617.0763549804688
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 367
+            },
+            {
+              "path": "assets/hg1-20-5.jpg",
+              "caption": "Lễ hội Lồng tồng",
+              "source": "HG1",
+              "pdf": 20,
+              "bbox": [
+                827.527587890625,
+                159.5946044921875,
+                997.0394287109375,
+                273.1675109863281
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 368
+            },
+            {
+              "path": "assets/hg1-20-6.jpg",
+              "caption": "Lễ hội Nhảy lửa",
+              "source": "HG1",
+              "pdf": 20,
+              "bbox": [
+                827.05517578125,
+                325.3700866699219,
+                996.5670166015625,
+                437.956298828125
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 369
+            },
+            {
+              "path": "assets/tq1-32-2.jpg",
+              "caption": "Lễ hội Thành Tuyên",
+              "source": "TQ1",
+              "pdf": 32,
+              "bbox": [
+                66.55664825439453,
+                408.3509826660156,
+                470.36285400390625,
+                675.61328125
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 631
+            },
+            {
+              "path": "assets/tq1-33-1.jpg",
+              "caption": "Lễ hội Động Tiên",
+              "source": "TQ1",
+              "pdf": 33,
+              "bbox": [
+                49.84036636352539,
+                124.14253234863281,
+                265.2902526855469,
+                267.0638122558594
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 642
+            },
+            {
+              "path": "assets/tq1-33-2.jpg",
+              "caption": "Lễ hội đền Thượng, đền Hạ, đền Ỷ La",
+              "source": "TQ1",
+              "pdf": 33,
+              "bbox": [
+                37.25590515136719,
+                302.15997314453125,
+                281.9287109375,
+                459.23992919921875
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 644
+            },
+            {
+              "path": "assets/tq1-33-4.jpg",
+              "caption": "Lễ hội Lồng tông",
+              "source": "TQ1",
+              "pdf": 33,
+              "bbox": [
+                274.2652282714844,
+                124.14251708984375,
+                504.09228515625,
+                267.06378173828125
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 648
+            },
+            {
+              "path": "assets/tq1-33-5.jpg",
+              "caption": "Lễ hội Nhảy lửa",
+              "source": "TQ1",
+              "pdf": 33,
+              "bbox": [
+                281.98779296875,
+                310.15997314453125,
+                496.36968994140625,
+                453.08123779296875
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 650
+            },
+            {
+              "path": "assets/tq1-33-6.jpg",
+              "caption": "Lễ hội Cầu mùa",
+              "source": "TQ1",
+              "pdf": 33,
+              "bbox": [
+                238.91641235351562,
+                491.62725830078125,
+                486.1988220214844,
+                646.1694946289062
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 652
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "hai-phan",
+          "type": "p",
+          "text": "Lễ hội truyền thống thường có phần lễ và phần hội. Phần lễ gồm các nghi thức cúng lễ; phần hội có biểu diễn văn nghệ và trò chơi dân gian.",
+          "source": "HG1, tr. 38; TQ1, tr. 32"
+        },
+        {
+          "id": "thoi-gian",
+          "type": "p",
+          "text": "Phần đọc nêu nhận xét nhiều lễ hội truyền thống thường được tổ chức vào mùa xuân. Đây là nhận xét chung, không phải lịch tổ chức của từng lễ hội.",
+          "source": "HG1, tr. 38, 40; TQ1, tr. 32, 34"
+        },
+        {
+          "id": "doi-chieu-cap-sac",
+          "type": "updated_evidence",
+          "title": "Thông tin đối chiếu từ nguồn chính thức",
+          "text": "Cấp sắc là một nghi lễ quan trọng trong đời sống văn hoá của người Dao.",
+          "source_name": "Trung tâm Thông tin du lịch – Cục Du lịch Quốc gia Việt Nam",
+          "source_url": "https://dantoc.vietnamtourism.gov.vn/le-cap-sac-nghi-le-quan-trong-trong-van-hoa-tam-linh-nguoi-dao/",
+          "checked_at": "2026-11-27"
+        },
+        {
+          "id": "ke-ten",
+          "type": "question",
+          "text": "Kể tên những lễ hội và sinh hoạt nghi lễ được nêu trong phần đọc. Lễ hội truyền thống thường có mấy phần?",
+          "source": "HG1, hoạt động 1–2; TQ1, hoạt động 1–2"
+        },
+        {
+          "id": "dia-ban-nguon",
+          "type": "source_note",
+          "text": "Các địa bàn sau là cách ghi trong tư liệu trước sắp xếp: đền Thượng, đền Hạ, đền Ỷ La ở thành phố Tuyên Quang; Lồng tông ở huyện Lâm Bình, huyện Chiêm Hoá; Cầu mùa tại đình Tân Trào ở huyện Sơn Dương; Nhảy lửa ở huyện Lâm Bình; Động Tiên ở huyện Hàm Yên. Không dùng các tên đơn vị cấp huyện này như địa chỉ hành chính hiện tại.",
+          "source": "TQ1, tr. 32"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "Nhận biết phần lễ, phần hội",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "anh-lua-chon",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-20-2.jpg",
+              "caption": "Lễ hội Gầu Tào",
+              "source": "HG1",
+              "pdf": 20,
+              "bbox": [
+                622.724365234375,
+                161.6971435546875,
+                792.2362060546875,
+                274.8462829589844
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 365
+            },
+            {
+              "path": "assets/hg1-20-3.jpg",
+              "caption": "Lễ Cấp sắc",
+              "source": "HG1",
+              "pdf": 20,
+              "bbox": [
+                622.251953125,
+                326.52899169921875,
+                791.7637939453125,
+                440.66693115234375
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 366
+            },
+            {
+              "path": "assets/hg1-20-4.jpg",
+              "caption": "Lễ hội hoa Tam giác mạch",
+              "source": "HG1",
+              "pdf": 20,
+              "bbox": [
+                620.3621826171875,
+                504.1788330078125,
+                789.8740234375,
+                617.0763549804688
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 367
+            },
+            {
+              "path": "assets/hg1-20-5.jpg",
+              "caption": "Lễ hội Lồng tồng",
+              "source": "HG1",
+              "pdf": 20,
+              "bbox": [
+                827.527587890625,
+                159.5946044921875,
+                997.0394287109375,
+                273.1675109863281
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 368
+            },
+            {
+              "path": "assets/hg1-20-6.jpg",
+              "caption": "Lễ hội Nhảy lửa",
+              "source": "HG1",
+              "pdf": 20,
+              "bbox": [
+                827.05517578125,
+                325.3700866699219,
+                996.5670166015625,
+                437.956298828125
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 369
+            },
+            {
+              "path": "assets/hg1-20-7.jpg",
+              "caption": "Lễ hội Cầu Trăng – hình lựa chọn trong sách",
+              "source": "HG1",
+              "pdf": 20,
+              "bbox": [
+                824.1160278320312,
+                502.93804931640625,
+                995.726318359375,
+                614.5358276367188
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 371
+            },
+            {
+              "path": "assets/tq1-33-1.jpg",
+              "caption": "Lễ hội Động Tiên",
+              "source": "TQ1",
+              "pdf": 33,
+              "bbox": [
+                49.84036636352539,
+                124.14253234863281,
+                265.2902526855469,
+                267.0638122558594
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 642
+            },
+            {
+              "path": "assets/tq1-33-2.jpg",
+              "caption": "Lễ hội đền Thượng, đền Hạ, đền Ỷ La",
+              "source": "TQ1",
+              "pdf": 33,
+              "bbox": [
+                37.25590515136719,
+                302.15997314453125,
+                281.9287109375,
+                459.23992919921875
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 644
+            },
+            {
+              "path": "assets/tq1-33-3.jpg",
+              "caption": "Đua thuyền trên sông Lô – hình lựa chọn trong sách",
+              "source": "TQ1",
+              "pdf": 33,
+              "bbox": [
+                52.10227966308594,
+                497.86151123046875,
+                263.0582580566406,
+                646.3255615234375
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 646
+            },
+            {
+              "path": "assets/tq1-33-4.jpg",
+              "caption": "Lễ hội Lồng tông",
+              "source": "TQ1",
+              "pdf": 33,
+              "bbox": [
+                274.2652282714844,
+                124.14251708984375,
+                504.09228515625,
+                267.06378173828125
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 648
+            },
+            {
+              "path": "assets/tq1-33-5.jpg",
+              "caption": "Lễ hội Nhảy lửa",
+              "source": "TQ1",
+              "pdf": 33,
+              "bbox": [
+                281.98779296875,
+                310.15997314453125,
+                496.36968994140625,
+                453.08123779296875
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 650
+            },
+            {
+              "path": "assets/tq1-33-6.jpg",
+              "caption": "Lễ hội Cầu mùa",
+              "source": "TQ1",
+              "pdf": 33,
+              "bbox": [
+                238.91641235351562,
+                491.62725830078125,
+                486.1988220214844,
+                646.1694946289062
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 652
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "luu-y-lua-chon",
+          "type": "p",
+          "text": "Đối chiếu tên dưới hình với đoạn đọc. Câu hỏi nhận biết chỉ yêu cầu tìm những tên được nêu trong đoạn, không yêu cầu kết luận một lễ hội có tồn tại hay không.",
+          "source": "HG1, hoạt động 3; TQ1, hoạt động 1"
+        },
+        {
+          "id": "anh-hai-phan",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-21-0.jpg",
+              "caption": "Hình dùng để nhận biết phần lễ",
+              "source": "HG1",
+              "pdf": 21,
+              "bbox": [
+                85.03935241699219,
+                234.89564514160156,
+                331.6535339355469,
+                399.9095458984375
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 381
+            },
+            {
+              "path": "assets/hg1-21-1.jpg",
+              "caption": "Hình dùng để nhận biết phần hội",
+              "source": "HG1",
+              "pdf": 21,
+              "bbox": [
+                204.09446716308594,
+                461.0263671875,
+                456.3779296875,
+                626.2987670898438
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 382
+            },
+            {
+              "path": "assets/tq1-34-1.jpg",
+              "caption": "Ảnh dùng để nhận biết phần lễ",
+              "source": "TQ1",
+              "pdf": 34,
+              "bbox": [
+                121.79225158691406,
+                234.01564025878906,
+                420.2196044921875,
+                433.23577880859375
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 661
+            },
+            {
+              "path": "assets/tq1-34-2.jpg",
+              "caption": "Ảnh dùng để nhận biết phần hội",
+              "source": "TQ1",
+              "pdf": 34,
+              "bbox": [
+                124.37847900390625,
+                468.08184814453125,
+                417.63336181640625,
+                667.2821044921875
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 663
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "phan-le-phan-hoi",
+          "type": "question",
+          "text": "Với mỗi hình, em hãy chỉ ra phần lễ hoặc phần hội. Giải thích dựa vào hoạt động em quan sát được.",
+          "source": "HG1, hoạt động 5; TQ1, hoạt động 4"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "van-dung",
+      "title": "Chia sẻ và ứng xử",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "chia-se",
+          "type": "question",
+          "text": "Giới thiệu một lễ hội ở nơi em sống hoặc lễ hội em biết: tên lễ hội, thời gian và địa điểm, những hoạt động em biết.",
+          "source": "HG1, hoạt động 6; TQ1, hoạt động 5"
+        },
+        {
+          "id": "yeu-thich",
+          "type": "question",
+          "text": "Em thích hoạt động nào nhất trong lễ hội? Vì sao?",
+          "source": "HG1, hoạt động 7; TQ1, hoạt động 6"
+        },
+        {
+          "id": "thao-luan-anh",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-22-0.jpg",
+              "caption": "Thảo luận các tình huống khi tham gia lễ hội",
+              "source": "HG1",
+              "pdf": 22,
+              "bbox": [
+                90.40550231933594,
+                263.5546569824219,
+                457.7420654296875,
+                575.7769775390625
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 386
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "tinh-huong-nem-da",
+          "type": "question",
+          "text": "A Chao và A Páo tham gia lễ hội Gầu Tào. A Chao lấy đá ném vào chùm ngô, thóc treo trên cây nêu. Nếu là A Páo, em sẽ nói gì với bạn?",
+          "source": "HG1, hoạt động 8.1"
+        },
+        {
+          "id": "tinh-huong-cay-ruong",
+          "type": "question",
+          "text": "Hai chị em Hoàng A Chung xem thi cày ruộng trong lễ hội Lồng tồng. Em trai Chung muốn chạy xuống ruộng nghịch. Nếu là A Chung, em sẽ làm gì? Liên hệ tình huống hai chị em Ngân cùng xem nghi lễ cày ruộng trong lễ hội Lồng tông.",
+          "source": "HG1, hoạt động 8.2; TQ1, hoạt động 7.2"
+        },
+        {
+          "id": "tinh-huong-den-long",
+          "type": "question",
+          "text": "Hùng và Trung tham gia lễ hội Thành Tuyên. Trung định chạy theo giật đuôi mô hình đèn lồng hình con cá đang được rước. Nếu là Hùng, em sẽ nói gì với bạn?",
+          "source": "TQ1, hoạt động 7.1"
+        }
+      ],
+      "collapsible": true
+    }
+  ],
+  "practice": [
+    {
+      "id": "le-hoi-trong-bai",
+      "type": "multiple",
+      "q": "Chọn những tên lễ hội, nghi lễ được nêu trong đoạn đọc Khám phá của bài này.",
+      "options": [
+        "Gầu Tào",
+        "Lồng tồng / Lồng tông",
+        "Cấp sắc",
+        "Nhảy lửa",
+        "Hoa Tam giác mạch",
+        "Cầu Trăng",
+        "Động Tiên",
+        "Đền Thượng, đền Hạ, đền Ỷ La",
+        "Đua thuyền trên sông Lô",
+        "Cầu mùa"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        9
+      ],
+      "source": "HG1, tr. 38–39; TQ1, tr. 32–33",
+      "explain": "Cầu Trăng và đua thuyền trên sông Lô có trong hình lựa chọn của sách nhưng không được nêu trong đoạn đọc đang xét. Điều này không phủ nhận các hoạt động đó có ngoài thực tế."
+    },
+    {
+      "id": "mua-le-hoi",
+      "type": "single",
+      "q": "Theo nhận xét chung trong phần đọc, nhiều lễ hội truyền thống thường được tổ chức vào mùa nào?",
+      "options": [
+        "Mùa xuân",
+        "Mùa hè",
+        "Mùa thu",
+        "Mùa đông"
+      ],
+      "answer": 0,
+      "source": "HG1, hoạt động 4, tr. 40; TQ1, hoạt động 3, tr. 34",
+      "explain": "Phần đọc nêu nhận xét chung về mùa xuân; không có nghĩa mọi lễ hội đều diễn ra vào mùa xuân."
+    },
+    {
+      "id": "ghep-phan",
+      "type": "match",
+      "q": "Ghép mỗi phần của lễ hội với nội dung phù hợp trong bài đọc.",
+      "items": [
+        "Phần lễ",
+        "Phần hội"
+      ],
+      "choices": [
+        "Biểu diễn văn nghệ, trò chơi dân gian",
+        "Các nghi thức cúng lễ"
+      ],
+      "answer": [
+        "1",
+        "0"
+      ],
+      "source": "HG1, tr. 38; TQ1, tr. 32",
+      "explain": "Phần lễ gắn với nghi thức; phần hội có biểu diễn văn nghệ và trò chơi dân gian."
+    },
+    {
+      "id": "nhan-phan-le",
+      "type": "image",
+      "q": "Ảnh trong hoạt động nhận biết được dùng để chỉ phần nào của lễ hội?",
+      "image": "assets/tq1-34-1.jpg",
+      "alt": "Ảnh trong hoạt động phân biệt hai phần của lễ hội.",
+      "options": [
+        "Phần lễ",
+        "Phần hội"
+      ],
+      "answer": 0,
+      "source": "TQ1, hoạt động 4, tr. 34, ảnh 1",
+      "explain": "Ảnh 1 thể hiện nghi thức, tương ứng với phần lễ."
+    },
+    {
+      "id": "nhan-phan-hoi",
+      "type": "image",
+      "q": "Ảnh dưới đây tương ứng với phần nào?",
+      "image": "assets/hg1-21-1.jpg",
+      "alt": "Ảnh hoạt động trong bài nhận biết các phần lễ hội.",
+      "options": [
+        "Phần lễ",
+        "Phần hội"
+      ],
+      "answer": 1,
+      "source": "HG1, hoạt động 5, tr. 40, ảnh 2",
+      "explain": "Ảnh hoạt động trò chơi đông người được dùng để nhận biết phần hội."
+    },
+    {
+      "id": "ung-xu",
+      "type": "tf",
+      "q": "Chọn đúng hoặc sai với cách ứng xử khi tham gia lễ hội.",
+      "items": [
+        "Ném đá vào chùm ngô, thóc treo trên cây nêu.",
+        "Giật đuôi mô hình đèn lồng đang được rước.",
+        "Ngăn em nhỏ tự chạy xuống nơi đang diễn ra nghi lễ hoặc thi cày ruộng."
+      ],
+      "answer": [
+        "false",
+        "false",
+        "true"
+      ],
+      "source": "HG1, hoạt động 8, tr. 42; TQ1, hoạt động 7, tr. 35",
+      "explain": "Cần tôn trọng nghi lễ, đồ dùng và người tham gia; không ném đá, giật mô hình hoặc chạy vào khu vực đang diễn ra hoạt động."
+    }
+  ],
+  "assignment": {
+    "title": "Giới thiệu một lễ hội và cách ứng xử phù hợp",
+    "prompt": "Em giới thiệu tên một lễ hội, thời gian/địa điểm và hoạt động em đã tìm hiểu. Nêu điều em thích và cách em xử lí một tình huống trong bài. Nếu chưa biết thông tin nào, em trao đổi thêm với người thân hoặc thầy cô, không tự đoán.",
+    "source": "HG1, hoạt động 6–8; TQ1, hoạt động 5–7",
+    "rubric": "Giới thiệu đúng thông tin đã tìm hiểu; nêu hoạt động yêu thích và lí do; đề xuất cách ứng xử phù hợp. Giáo viên nhận xét, không tự chấm bằng từ khoá."
+  },
+  "coverage": [
+    {
+      "unit": "HG1.7",
+      "source_activity": "1",
+      "target": "ke-ten",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.7",
+      "source_activity": "2",
+      "target": "ke-ten",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.7",
+      "source_activity": "3",
+      "target": "le-hoi-trong-bai",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.7",
+      "source_activity": "4",
+      "target": "mua-le-hoi",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.7",
+      "source_activity": "5",
+      "target": "phan-le-phan-hoi",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.7",
+      "source_activity": "6",
+      "target": "chia-se",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.7",
+      "source_activity": "7",
+      "target": "yeu-thich",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.7",
+      "source_activity": "8.1",
+      "target": "tinh-huong-nem-da",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.7",
+      "source_activity": "8.2",
+      "target": "tinh-huong-cay-ruong",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.6",
+      "source_activity": "1",
+      "target": "le-hoi-trong-bai",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.6",
+      "source_activity": "2",
+      "target": "ke-ten",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.6",
+      "source_activity": "3",
+      "target": "mua-le-hoi",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.6",
+      "source_activity": "4",
+      "target": "phan-le-phan-hoi",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.6",
+      "source_activity": "5",
+      "target": "chia-se",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.6",
+      "source_activity": "6",
+      "target": "yeu-thich",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.6",
+      "source_activity": "7.1",
+      "target": "tinh-huong-den-long",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.6",
+      "source_activity": "7.2",
+      "target": "tinh-huong-cay-ruong",
+      "treatment": "integrated"
+    }
+  ],
+  "additional_sources": [
+    {
+      "title": "Lễ cấp sắc – Nghi lễ quan trọng trong văn hoá tâm linh người Dao",
+      "agency": "Trung tâm Thông tin du lịch – Cục Du lịch Quốc gia Việt Nam",
+      "url": "https://dantoc.vietnamtourism.gov.vn/le-cap-sac-nghi-le-quan-trong-trong-van-hoa-tam-linh-nguoi-dao/",
+      "checked_at": "2026-11-27",
+      "scope": "Chỉ dùng nhận định về tính chất nghi lễ của cấp sắc; không chuyển địa danh hoặc số liệu trong bài web thành hiện trạng toàn tỉnh."
+    }
+  ],
+  "editorial_notes": [
+    "Chỉ nửa trái PDF 22 của HG1 thuộc chủ đề lễ hội; không lấy lẫn phần tham quan ở nửa phải.",
+    "Giữ hai cách ghi Lồng tồng/Lồng tông để đối chiếu nguồn; không coi khác cách viết là hai lễ hội độc lập trong bài này.",
+    "Mùa xuân là nhận xét chung của tài liệu; không chấm từng lễ hội có lịch khác mùa bằng nhận xét này.",
+    "Cầu Trăng và đua thuyền trên sông Lô là phương án hình trong nguồn; câu hỏi chỉ xét việc được nhắc trong đoạn đọc.",
+    "Các địa bàn cấp huyện ở TQ1 được giữ trong hộp tư liệu lịch sử; chưa quy đổi cả huyện thành xã cùng tên.",
+    "Hai tình huống trẻ chạy xuống ruộng được gộp một hoạt động, giữ cả tên và bối cảnh hai nguồn để đối chiếu."
+  ]
+}

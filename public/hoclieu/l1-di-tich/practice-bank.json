@@ -1,0 +1,90 @@
+[
+  {
+    "id": "cot-co",
+    "type": "single",
+    "q": "Di tích nào được đoạn đọc giới thiệu là dấu ấn thiêng liêng nơi địa đầu Tổ quốc?",
+    "options": [
+      "Cột cờ Lũng Cú",
+      "Tiểu khu Trọng Con",
+      "Dinh thự họ Vương"
+    ],
+    "answer": 0,
+    "source": "HG1, hoạt động 2, tr. 16",
+    "explain": "Đoạn đọc dùng lời giới thiệu này cho Cột cờ Lũng Cú; không coi cột cờ là toạ độ chính xác của điểm cực Bắc."
+  },
+  {
+    "id": "ten-trong-bai",
+    "type": "multiple",
+    "q": "Chọn các di tích được nêu trong đoạn đọc Khám phá, trong những phương án sau.",
+    "options": [
+      "Phố cổ Đồng Văn",
+      "Cột cờ Lũng Cú",
+      "Tiểu khu Trọng Con",
+      "Dinh thự họ Vương"
+    ],
+    "answer": [
+      1,
+      2,
+      3
+    ],
+    "source": "HG1, hoạt động 3, tr. 17",
+    "explain": "Ba tên được nêu trong đoạn đọc là Cột cờ Lũng Cú, Tiểu khu Trọng Con và Dinh thự họ Vương. Phố cổ Đồng Văn là hình lựa chọn, không xuất hiện trong đoạn đọc đang xét; không từ đó kết luận nơi này không phải di tích."
+  },
+  {
+    "id": "ghep-dia-diem",
+    "type": "match",
+    "q": "Ghép từng di tích với xã hiện nay theo khối địa danh đã đối chiếu.",
+    "items": [
+      "Dinh thự họ Vương",
+      "Căng Bắc Mê",
+      "Cột cờ Lũng Cú",
+      "Tiểu khu Trọng Con"
+    ],
+    "choices": [
+      "Xã Bằng Hành",
+      "Xã Lũng Cú",
+      "Xã Sà Phìn",
+      "Xã Yên Cường"
+    ],
+    "answer": [
+      "2",
+      "3",
+      "1",
+      "0"
+    ],
+    "source": "Chuyển thể hoạt động 4 HG1; địa chỉ đối chiếu từ Sổ tay du lịch Tuyên Quang và Cổng thông tin điện tử tỉnh, ngày 27/11/2026",
+    "explain": "Các cặp hiện nay: Dinh thự họ Vương – Sà Phìn; Căng Bắc Mê – Yên Cường; Cột cờ Lũng Cú – Lũng Cú; Tiểu khu Trọng Con – Bằng Hành. Đây là địa chỉ từng di tích, không phải phép đổi toàn bộ huyện cũ thành xã."
+  },
+  {
+    "id": "ung-xu-di-tich",
+    "type": "tf",
+    "q": "Chọn đúng hoặc sai với cách ứng xử phù hợp khi tham quan.",
+    "items": [
+      "Tự ý sờ tay vào hiện vật trưng bày khi chưa được cho phép.",
+      "Đi theo đúng chỉ dẫn của Ban quản lý di tích.",
+      "Bỏ rác đúng nơi quy định."
+    ],
+    "answer": [
+      "false",
+      "true",
+      "true"
+    ],
+    "source": "HG1, hoạt động 7.1, 7.2, 7.4, tr. 20",
+    "explain": "Cần làm theo chỉ dẫn, giữ vệ sinh và không tự ý chạm hiện vật. Tình huống nói chuyện/tranh luận được giữ ở hoạt động trao đổi để làm rõ bối cảnh."
+  },
+  {
+    "id": "nhan-di-tich",
+    "type": "image",
+    "q": "Di tích trong ảnh được sách chú thích là gì?",
+    "image": "assets/hg1-9-0.jpg",
+    "alt": "Ảnh một di tích trong bài học.",
+    "options": [
+      "Dinh thự họ Vương",
+      "Di tích Kỳ Đài",
+      "Cột cờ Lũng Cú"
+    ],
+    "answer": 1,
+    "source": "HG1, tr. 16",
+    "explain": "Chú thích của ảnh là di tích Kỳ Đài."
+  }
+]

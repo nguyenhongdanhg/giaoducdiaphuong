@@ -1,0 +1,109 @@
+[
+  {
+    "id": "le-hoi-trong-bai",
+    "type": "multiple",
+    "q": "Chọn những tên lễ hội, nghi lễ được nêu trong đoạn đọc Khám phá của bài này.",
+    "options": [
+      "Gầu Tào",
+      "Lồng tồng / Lồng tông",
+      "Cấp sắc",
+      "Nhảy lửa",
+      "Hoa Tam giác mạch",
+      "Cầu Trăng",
+      "Động Tiên",
+      "Đền Thượng, đền Hạ, đền Ỷ La",
+      "Đua thuyền trên sông Lô",
+      "Cầu mùa"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      9
+    ],
+    "source": "HG1, tr. 38–39; TQ1, tr. 32–33",
+    "explain": "Cầu Trăng và đua thuyền trên sông Lô có trong hình lựa chọn của sách nhưng không được nêu trong đoạn đọc đang xét. Điều này không phủ nhận các hoạt động đó có ngoài thực tế."
+  },
+  {
+    "id": "mua-le-hoi",
+    "type": "single",
+    "q": "Theo nhận xét chung trong phần đọc, nhiều lễ hội truyền thống thường được tổ chức vào mùa nào?",
+    "options": [
+      "Mùa xuân",
+      "Mùa hè",
+      "Mùa thu",
+      "Mùa đông"
+    ],
+    "answer": 0,
+    "source": "HG1, hoạt động 4, tr. 40; TQ1, hoạt động 3, tr. 34",
+    "explain": "Phần đọc nêu nhận xét chung về mùa xuân; không có nghĩa mọi lễ hội đều diễn ra vào mùa xuân."
+  },
+  {
+    "id": "ghep-phan",
+    "type": "match",
+    "q": "Ghép mỗi phần của lễ hội với nội dung phù hợp trong bài đọc.",
+    "items": [
+      "Phần lễ",
+      "Phần hội"
+    ],
+    "choices": [
+      "Biểu diễn văn nghệ, trò chơi dân gian",
+      "Các nghi thức cúng lễ"
+    ],
+    "answer": [
+      "1",
+      "0"
+    ],
+    "source": "HG1, tr. 38; TQ1, tr. 32",
+    "explain": "Phần lễ gắn với nghi thức; phần hội có biểu diễn văn nghệ và trò chơi dân gian."
+  },
+  {
+    "id": "nhan-phan-le",
+    "type": "image",
+    "q": "Ảnh trong hoạt động nhận biết được dùng để chỉ phần nào của lễ hội?",
+    "image": "assets/tq1-34-1.jpg",
+    "alt": "Ảnh trong hoạt động phân biệt hai phần của lễ hội.",
+    "options": [
+      "Phần lễ",
+      "Phần hội"
+    ],
+    "answer": 0,
+    "source": "TQ1, hoạt động 4, tr. 34, ảnh 1",
+    "explain": "Ảnh 1 thể hiện nghi thức, tương ứng với phần lễ."
+  },
+  {
+    "id": "nhan-phan-hoi",
+    "type": "image",
+    "q": "Ảnh dưới đây tương ứng với phần nào?",
+    "image": "assets/hg1-21-1.jpg",
+    "alt": "Ảnh hoạt động trong bài nhận biết các phần lễ hội.",
+    "options": [
+      "Phần lễ",
+      "Phần hội"
+    ],
+    "answer": 1,
+    "source": "HG1, hoạt động 5, tr. 40, ảnh 2",
+    "explain": "Ảnh hoạt động trò chơi đông người được dùng để nhận biết phần hội."
+  },
+  {
+    "id": "ung-xu",
+    "type": "tf",
+    "q": "Chọn đúng hoặc sai với cách ứng xử khi tham gia lễ hội.",
+    "items": [
+      "Ném đá vào chùm ngô, thóc treo trên cây nêu.",
+      "Giật đuôi mô hình đèn lồng đang được rước.",
+      "Ngăn em nhỏ tự chạy xuống nơi đang diễn ra nghi lễ hoặc thi cày ruộng."
+    ],
+    "answer": [
+      "false",
+      "false",
+      "true"
+    ],
+    "source": "HG1, hoạt động 8, tr. 42; TQ1, hoạt động 7, tr. 35",
+    "explain": "Cần tôn trọng nghi lễ, đồ dùng và người tham gia; không ném đá, giật mô hình hoặc chạy vào khu vực đang diễn ra hoạt động."
+  }
+]

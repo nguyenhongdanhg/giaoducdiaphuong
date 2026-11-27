@@ -1,0 +1,282 @@
+[
+  {
+    "path": "assets/hg1-12-0.jpg",
+    "caption": "Trang phục nữ dân tộc Pu Péo",
+    "source": "HG1",
+    "pdf": 12,
+    "bbox": [
+      253.13381958007812,
+      351.1874694824219,
+      454.3936767578125,
+      620.764892578125
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 232
+  },
+  {
+    "path": "assets/hg1-13-0.jpg",
+    "caption": "Trang phục dân tộc Mông",
+    "source": "HG1",
+    "pdf": 13,
+    "bbox": [
+      57.46723556518555,
+      147.5428466796875,
+      147.0159149169922,
+      267.7318115234375
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 241
+  },
+  {
+    "path": "assets/hg1-13-1.jpg",
+    "caption": "Trang phục dân tộc Mông",
+    "source": "HG1",
+    "pdf": 13,
+    "bbox": [
+      145.58216857910156,
+      146.59796142578125,
+      262.6871643066406,
+      267.5865478515625
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 242
+  },
+  {
+    "path": "assets/hg1-13-3.jpg",
+    "caption": "Trang phục dân tộc Cờ Lao",
+    "source": "HG1",
+    "pdf": 13,
+    "bbox": [
+      312.661376953125,
+      145.65309143066406,
+      406.30029296875,
+      270.34930419921875
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 245
+  },
+  {
+    "path": "assets/hg1-13-6.jpg",
+    "caption": "Trang phục dân tộc Giáy",
+    "source": "HG1",
+    "pdf": 13,
+    "bbox": [
+      117.98422241210938,
+      308.172607421875,
+      200.346435546875,
+      431.7159118652344
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 250
+  },
+  {
+    "path": "assets/hg1-13-4.jpg",
+    "caption": "Trang phục dân tộc Dao",
+    "source": "HG1",
+    "pdf": 13,
+    "bbox": [
+      283.1996765136719,
+      307.22784423828125,
+      454.75299072265625,
+      431.924072265625
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 246
+  },
+  {
+    "path": "assets/hg1-13-2.jpg",
+    "caption": "Trang phục dân tộc Kinh",
+    "source": "HG1",
+    "pdf": 13,
+    "bbox": [
+      64.15744018554688,
+      476.120361328125,
+      264.472412109375,
+      599.1978759765625
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 244
+  },
+  {
+    "path": "assets/hg1-13-5.jpg",
+    "caption": "Trang phục dân tộc Nùng",
+    "source": "HG1",
+    "pdf": 13,
+    "bbox": [
+      286.2047119140625,
+      475.2837829589844,
+      455.33856201171875,
+      601.852294921875
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 248
+  },
+  {
+    "path": "assets/hg1-13-7.jpg",
+    "caption": "Hỏi – đáp về dân tộc",
+    "source": "HG1",
+    "pdf": 13,
+    "bbox": [
+      706.8521728515625,
+      171.4286346435547,
+      917.39990234375,
+      373.02520751953125
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 252
+  },
+  {
+    "path": "assets/hg1-14-0.jpg",
+    "caption": "Thảo luận cùng các bạn",
+    "source": "HG1",
+    "pdf": 14,
+    "bbox": [
+      96.3779296875,
+      290.5495300292969,
+      419.5139465332031,
+      623.62158203125
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 262
+  },
+  {
+    "path": "assets/tq1-16-2.jpg",
+    "caption": "Trang phục trong ảnh giới thiệu dân tộc Mông",
+    "source": "TQ1",
+    "pdf": 16,
+    "bbox": [
+      49.66862487792969,
+      338.29931640625,
+      221.23016357421875,
+      497.328857421875
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 275
+  },
+  {
+    "path": "assets/tq1-16-3.jpg",
+    "caption": "Trang phục trong ảnh giới thiệu dân tộc Pà Thẻn",
+    "source": "TQ1",
+    "pdf": 16,
+    "bbox": [
+      275.02691650390625,
+      335.3505859375,
+      482.00848388671875,
+      494.47015380859375
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 277
+  },
+  {
+    "path": "assets/tq1-16-4.jpg",
+    "caption": "Trang phục trong ảnh giới thiệu dân tộc Dao",
+    "source": "TQ1",
+    "pdf": 16,
+    "bbox": [
+      137.34555053710938,
+      490.9790344238281,
+      409.4969482421875,
+      675.7167358398438
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 279
+  },
+  {
+    "path": "assets/tq1-18-0.jpg",
+    "caption": "Trang phục dân tộc Tày",
+    "source": "TQ1",
+    "pdf": 18,
+    "bbox": [
+      52.573394775390625,
+      141.0560302734375,
+      261.62078857421875,
+      442.27508544921875
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 305
+  },
+  {
+    "path": "assets/tq1-18-1.jpg",
+    "caption": "Trang phục dân tộc Sán Chay",
+    "source": "TQ1",
+    "pdf": 18,
+    "bbox": [
+      207.57403564453125,
+      422.512939453125,
+      536.3795166015625,
+      641.7166137695312
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 307
+  },
+  {
+    "path": "assets/tq1-19-1.jpg",
+    "caption": "Trang phục dân tộc Nùng",
+    "source": "TQ1",
+    "pdf": 19,
+    "bbox": [
+      166.02774047851562,
+      39.64068603515625,
+      398.0303955078125,
+      387.64471435546875
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 328
+  },
+  {
+    "path": "assets/tq1-19-0.jpg",
+    "caption": "Trang phục dân tộc Sán Dìu",
+    "source": "TQ1",
+    "pdf": 19,
+    "bbox": [
+      117.33563232421875,
+      423.970703125,
+      445.4369201660156,
+      653.6416015625
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 326
+  },
+  {
+    "path": "assets/tq1-20-0.jpg",
+    "caption": "Trang phục dân tộc Mông",
+    "source": "TQ1",
+    "pdf": 20,
+    "bbox": [
+      107.65888977050781,
+      72.15234375,
+      435.94525146484375,
+      302.9872131347656
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 339
+  },
+  {
+    "path": "assets/tq1-20-1.jpg",
+    "caption": "Trang phục dân tộc Pà Thẻn",
+    "source": "TQ1",
+    "pdf": 20,
+    "bbox": [
+      -1.0223479270935059,
+      326.45751953125,
+      444.23956298828125,
+      631.30859375
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 341
+  },
+  {
+    "path": "assets/tq1-21-1.jpg",
+    "caption": "Trao đổi về nơi em sống",
+    "source": "TQ1",
+    "pdf": 21,
+    "bbox": [
+      91.58677673339844,
+      191.31411743164062,
+      456.49163818359375,
+      457.8913269042969
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 984
+  }
+]

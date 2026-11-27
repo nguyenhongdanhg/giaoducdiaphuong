@@ -56,8 +56,11 @@
 - Bộ kiểu chữ mới chỉ gắn với bài hợp nhất/bài số; sách HTML nguồn giữ kiểu riêng để đối chiếu.
 
 ## Phạm vi công bố và thay thế
-- Kho PDF/chữ gốc/OCR giữ riêng ngoài webroot và repo công khai, phục vụ đối chiếu có phân quyền; không tự công khai toàn văn nguồn chưa được xác định quyền công bố.
+- Kho PDF/chữ gốc/OCR giữ riêng ngoài webroot và repo công khai, phục vụ đối chiếu có phân quyền. Repository Private không thay thế xác nhận về phạm vi cho phép đưa toàn văn lên GitHub và quyền sử dụng. Chỉ đồng bộ toàn văn sau khi có căn cứ phù hợp và thao tác được xét duyệt lại; không chuyển kênh tải để vượt quyết định từ chối. Không tự công khai toàn văn nguồn chưa được xác định quyền công bố.
 - Repo công khai chứa mã, ma trận, nội dung biên tập và media được phép công bố. Giữ nguyên phạm vi hành động đã được duyệt; không dùng thay đổi nơi lưu để công khai lại toàn văn đã bị chặn.
 - Một đợt thay thế phải có danh sách khối/chủ đề/bài cũ → bài mới; đủ đối chiếu chữ, hình/bảng, hoạt động, địa danh; kiểm thử đường dẫn, luyện tập và bài nộp.
 - Sao lưu dữ liệu/phiên bản trước khi thay. Giữ ID hoặc có ánh xạ ID; không xoá bài nộp, tài khoản, phân quyền hay HTML nguồn. Kiểm tra hoàn tất trên hosting trước khi báo đã lên web.
 - Chỉ thay toàn bộ khi từng nhóm trong đợt đều đạt các bước trên. Không coi dữ liệu đã OCR hoặc khung chủ đề là bài dạy đã hoàn thiện.
+
+- Câu hỏi nhận biết chỉ dựa trên đoạn đọc phải nói rõ phạm vi; không biến phương án không xuất hiện trong đoạn đọc thành kết luận rằng một dân tộc/lễ hội không tồn tại tại địa phương.
+- Nhận xét chung về mùa lễ hội không dùng để chấm lịch của từng lễ hội riêng. Thông tin đối chiếu bên ngoài có khối riêng, tên cơ quan, link và ngày kiểm tra.

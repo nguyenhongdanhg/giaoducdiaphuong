@@ -28,3 +28,14 @@ function digital_page_key(array $book,array $page): ?string {
  foreach(digital_lessons() as $l)if($l['enabled']&&digital_lesson_structure_valid($l)&&(int)$book['grade_id']===$l['grade']&&preg_match('~'.$l['replace_title_pattern'].'~iu',(string)$page['title']))return $l['key'];
  return null;
 }
+
+/** Technical coverage gate only; does not imply pedagogical acceptance. */
+function digital_grade_release(int $grade): bool {
+ $file=__DIR__.'/lessons/releases.json';if(!is_file($file))return false;
+ $release=json_decode(file_get_contents($file),true)['grades'][(string)$grade]??null;
+ if(!$release||($release['status']??'')!=='pilot_test')return false;
+ $plans=json_decode(file_get_contents(__DIR__.'/lessons/topics.json'),true)['plans'];$expected=[];$actual=[];
+ foreach($plans as $p)if(str_starts_with($p['group'],'L'.$grade.'-'))$expected=array_merge($expected,$p['source_units']);
+ foreach($release['lessons'] as $key){$l=digital_lesson($key);if(!$l||(int)$l['grade']!==$grade)return false;$actual=array_merge($actual,$l['source_units']);}
+ sort($expected);sort($actual);return $expected!==[]&&$expected===$actual;
+}

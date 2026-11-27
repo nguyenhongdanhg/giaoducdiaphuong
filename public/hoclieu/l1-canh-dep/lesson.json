@@ -1,0 +1,1048 @@
+{
+  "schema": 2,
+  "key": "l1-canh-dep",
+  "grade": 1,
+  "topic_id": "L1-canhdep",
+  "category": "Danh lam thắng cảnh",
+  "title": "Cảnh đẹp quê em",
+  "subtitle": "Khám phá cảnh đẹp, chia sẻ điều em yêu thích và cùng giữ gìn quê hương.",
+  "hero": {
+    "path": "assets/hg1-6-3.jpg",
+    "caption": "Ruộng bậc thang Hoàng Su Phì",
+    "source": "HG1",
+    "pdf": 6,
+    "bbox": [
+      605.5747680664062,
+      475.1053771972656,
+      801.6377563476562,
+      589.426513671875
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 132
+  },
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG1",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 1",
+      "pages": "10–15",
+      "pdf": [
+        6,
+        7,
+        8
+      ],
+      "unit": "HG1.2"
+    },
+    {
+      "id": "TQ1",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 1",
+      "pages": "10–15",
+      "pdf": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "unit": "TQ1.2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "Quan sát cảnh đẹp",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "anh-mo-dau",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-6-0.jpg",
+              "caption": "Cảnh đẹp trong phần đọc",
+              "source": "HG1",
+              "pdf": 6,
+              "bbox": [
+                111.40155029296875,
+                383.65069580078125,
+                433.15155029296875,
+                581.6506958007812
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 129
+            },
+            {
+              "path": "assets/hg1-6-3.jpg",
+              "caption": "Ruộng bậc thang Hoàng Su Phì",
+              "source": "HG1",
+              "pdf": 6,
+              "bbox": [
+                605.5747680664062,
+                475.1053771972656,
+                801.6377563476562,
+                589.426513671875
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 132
+            },
+            {
+              "path": "assets/tq1-10-2.jpg",
+              "caption": "Danh thắng Cọc Vài",
+              "source": "TQ1",
+              "pdf": 10,
+              "bbox": [
+                4.73377799987793,
+                370.24395751953125,
+                315.8852844238281,
+                581.9791870117188
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 185
+            },
+            {
+              "path": "assets/tq1-10-3.jpg",
+              "caption": "Thác Khuổi Nhi",
+              "source": "TQ1",
+              "pdf": 10,
+              "bbox": [
+                283.03363037109375,
+                369.20654296875,
+                497.47857666015625,
+                583.0462646484375
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 187
+            },
+            {
+              "path": "assets/tq1-12-1.jpg",
+              "caption": "Núi Pắc Tạ",
+              "source": "TQ1",
+              "pdf": 12,
+              "bbox": [
+                44.61866760253906,
+                79.54417419433594,
+                294.11602783203125,
+                245.89059448242188
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 215
+            },
+            {
+              "path": "assets/tq1-12-0.jpg",
+              "caption": "Ruộng bậc thang Hồng Thái",
+              "source": "TQ1",
+              "pdf": 12,
+              "bbox": [
+                27.794601440429688,
+                454.6629638671875,
+                309.4393310546875,
+                613.088134765625
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 213
+            },
+            {
+              "path": "assets/tq1-12-2.jpg",
+              "caption": "Thác Bản Ba",
+              "source": "TQ1",
+              "pdf": 12,
+              "bbox": [
+                251.95333862304688,
+                262.6629638671875,
+                535.87744140625,
+                422.3702392578125
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 217
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "cung-quan-sat",
+          "type": "discussion",
+          "text": "Em biết cảnh đẹp nào trong các hình? Cảnh đẹp nào gần nơi em sống?",
+          "source": "HG1, hoạt động 4; TQ1, hoạt động 2, 5"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "kien-thuc",
+      "title": "Khám phá cảnh đẹp quê hương",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "ve-dep",
+          "type": "p",
+          "text": "Cảnh vật được giới thiệu có vẻ đẹp hoang sơ, bí ẩn, với núi, đèo, ruộng bậc thang, hồ, sông suối, thác nước và hang động.",
+          "source": "HG1, tr. 10; TQ1, tr. 10"
+        },
+        {
+          "id": "nui-ruong",
+          "type": "p",
+          "text": "Trong phần đọc có ruộng bậc thang Hoàng Su Phì, ruộng bậc thang Hồng Thái; đèo Mã Pì Lèng, núi đôi Quản Bạ và núi Pắc Tạ.",
+          "source": "HG1, tr. 10; TQ1, tr. 10"
+        },
+        {
+          "id": "nuoc",
+          "type": "p",
+          "text": "Các danh thắng, hồ và thác được nêu gồm Cọc Vài, hồ Quang Minh, hồ thuỷ điện Tuyên Quang; thác Tiên đèo Gió, thác Mơ, thác Bản Ba và thác Khuổi Nhi.",
+          "source": "HG1, tr. 10; TQ1, tr. 10"
+        },
+        {
+          "id": "hang-dong",
+          "type": "p",
+          "text": "Phần đọc còn giới thiệu hang Lùng Khúy, hang Rồng, động Song Long và Động Tiên.",
+          "source": "HG1, tr. 10; TQ1, tr. 10"
+        },
+        {
+          "id": "anh-phan-doc",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-6-2.jpg",
+              "caption": "Núi đôi Quản Bạ",
+              "source": "HG1",
+              "pdf": 6,
+              "bbox": [
+                602.9290771484375,
+                312.5664367675781,
+                797.9526977539062,
+                424.7664489746094
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 131
+            },
+            {
+              "path": "assets/hg1-6-3.jpg",
+              "caption": "Ruộng bậc thang Hoàng Su Phì",
+              "source": "HG1",
+              "pdf": 6,
+              "bbox": [
+                605.5747680664062,
+                475.1053771972656,
+                801.6377563476562,
+                589.426513671875
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 132
+            },
+            {
+              "path": "assets/hg1-6-5.jpg",
+              "caption": "Hang Lùng Khúy",
+              "source": "HG1",
+              "pdf": 6,
+              "bbox": [
+                814.9606323242188,
+                313.7002868652344,
+                1010.5512084960938,
+                425.9002990722656
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 134
+            },
+            {
+              "path": "assets/hg1-6-6.jpg",
+              "caption": "Đèo Mã Pì Lèng",
+              "source": "HG1",
+              "pdf": 6,
+              "bbox": [
+                818.1732177734375,
+                475.9365234375,
+                1014.9448852539062,
+                590.670654296875
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 135
+            },
+            {
+              "path": "assets/tq1-10-2.jpg",
+              "caption": "Danh thắng Cọc Vài",
+              "source": "TQ1",
+              "pdf": 10,
+              "bbox": [
+                4.73377799987793,
+                370.24395751953125,
+                315.8852844238281,
+                581.9791870117188
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 185
+            },
+            {
+              "path": "assets/tq1-10-3.jpg",
+              "caption": "Thác Khuổi Nhi",
+              "source": "TQ1",
+              "pdf": 10,
+              "bbox": [
+                283.03363037109375,
+                369.20654296875,
+                497.47857666015625,
+                583.0462646484375
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 187
+            },
+            {
+              "path": "assets/tq1-11-2.jpg",
+              "caption": "Động Tiên",
+              "source": "TQ1",
+              "pdf": 11,
+              "bbox": [
+                55.110633850097656,
+                503.6768798828125,
+                291.6779479980469,
+                662.10205078125
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 204
+            },
+            {
+              "path": "assets/tq1-12-1.jpg",
+              "caption": "Núi Pắc Tạ",
+              "source": "TQ1",
+              "pdf": 12,
+              "bbox": [
+                44.61866760253906,
+                79.54417419433594,
+                294.11602783203125,
+                245.89059448242188
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 215
+            },
+            {
+              "path": "assets/tq1-12-0.jpg",
+              "caption": "Ruộng bậc thang Hồng Thái",
+              "source": "TQ1",
+              "pdf": 12,
+              "bbox": [
+                27.794601440429688,
+                454.6629638671875,
+                309.4393310546875,
+                613.088134765625
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 213
+            },
+            {
+              "path": "assets/tq1-12-2.jpg",
+              "caption": "Thác Bản Ba",
+              "source": "TQ1",
+              "pdf": 12,
+              "bbox": [
+                251.95333862304688,
+                262.6629638671875,
+                535.87744140625,
+                422.3702392578125
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 217
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "ke-ten",
+          "type": "question",
+          "text": "Kể tên các cảnh đẹp được nhắc đến trong phần đọc. Cảnh vật được giới thiệu như thế nào? Nêu tên một thác nước được nhắc đến.",
+          "source": "HG1, hoạt động 1–2; TQ1, hoạt động 1"
+        },
+        {
+          "id": "doi-chieu-hang",
+          "type": "updated_evidence",
+          "title": "Tên địa danh được đối chiếu",
+          "text": "Trong bản biên tập dùng cách viết “hang Lùng Khúy”. Tư liệu sách có cách ghi “Lùng Khuý”; cả hai cách ghi được lưu trong hồ sơ đối chiếu.",
+          "source_name": "Trang thông tin điện tử Du lịch Tuyên Quang – Trung tâm Xúc tiến du lịch",
+          "source_url": "https://dulichtuyenquang.gov.vn/DetailView/53153/25/16/Ve-dep-ky-ao-cua-hang-Lung-Khuy.html",
+          "checked_at": "2026-11-27"
+        },
+        {
+          "id": "pham-vi-cu",
+          "type": "source_note",
+          "text": "Địa bàn trong sách được ghi theo thời điểm trước sắp xếp: đèo Mã Pì Lèng gắn với Mèo Vạc; thác Tiên đèo Gió với Xín Mần; hồ Quang Minh với Bắc Quang; núi đôi, hang Lùng Khuý với Quản Bạ; hang Rồng với Đồng Văn. Ảnh TQ1 ghi Cọc Vài, Khuổi Nhi ở huyện Lâm Bình; cây đa Tân Trào ở huyện Sơn Dương; Hồ và Đài tưởng niệm ở thành phố Tuyên Quang; Động Tiên ở huyện Hàm Yên; núi Pắc Tạ và ruộng Hồng Thái ở huyện Na Hang; thác Bản Ba ở huyện Chiêm Hoá. Các phạm vi cấp huyện này không được dùng như địa chỉ hành chính hiện tại.",
+          "source": "HG1, tr. 10; TQ1, tr. 10–12"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "Liên hệ và tạo tranh, ảnh",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "anh-lua-chon",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-6-1.jpg",
+              "caption": "Cao nguyên đá Đồng Văn – hình lựa chọn",
+              "source": "HG1",
+              "pdf": 6,
+              "bbox": [
+                602.7401123046875,
+                153.0703887939453,
+                799.5117797851562,
+                265.2703857421875
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 130
+            },
+            {
+              "path": "assets/hg1-6-2.jpg",
+              "caption": "Núi đôi Quản Bạ",
+              "source": "HG1",
+              "pdf": 6,
+              "bbox": [
+                602.9290771484375,
+                312.5664367675781,
+                797.9526977539062,
+                424.7664489746094
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 131
+            },
+            {
+              "path": "assets/hg1-6-3.jpg",
+              "caption": "Ruộng bậc thang Hoàng Su Phì",
+              "source": "HG1",
+              "pdf": 6,
+              "bbox": [
+                605.5747680664062,
+                475.1053771972656,
+                801.6377563476562,
+                589.426513671875
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 132
+            },
+            {
+              "path": "assets/hg1-6-4.jpg",
+              "caption": "Hang Khố Mỷ – hình lựa chọn",
+              "source": "HG1",
+              "pdf": 6,
+              "bbox": [
+                815.3385620117188,
+                153.04083251953125,
+                1011.4015502929688,
+                267.6126403808594
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 133
+            },
+            {
+              "path": "assets/hg1-6-5.jpg",
+              "caption": "Hang Lùng Khúy",
+              "source": "HG1",
+              "pdf": 6,
+              "bbox": [
+                814.9606323242188,
+                313.7002868652344,
+                1010.5512084960938,
+                425.9002990722656
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 134
+            },
+            {
+              "path": "assets/hg1-6-6.jpg",
+              "caption": "Đèo Mã Pì Lèng",
+              "source": "HG1",
+              "pdf": 6,
+              "bbox": [
+                818.1732177734375,
+                475.9365234375,
+                1014.9448852539062,
+                590.670654296875
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 135
+            },
+            {
+              "path": "assets/tq1-11-1.jpg",
+              "caption": "Cây đa Tân Trào – hình lựa chọn",
+              "source": "TQ1",
+              "pdf": 11,
+              "bbox": [
+                56.81153869628906,
+                153.56658935546875,
+                297.26129150390625,
+                313.9003601074219
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 202
+            },
+            {
+              "path": "assets/tq1-11-2.jpg",
+              "caption": "Động Tiên",
+              "source": "TQ1",
+              "pdf": 11,
+              "bbox": [
+                55.110633850097656,
+                503.6768798828125,
+                291.6779479980469,
+                662.10205078125
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 204
+            },
+            {
+              "path": "assets/tq1-11-3.jpg",
+              "caption": "Hồ và Đài tưởng niệm – hình lựa chọn",
+              "source": "TQ1",
+              "pdf": 11,
+              "bbox": [
+                286.6286315917969,
+                310.34686279296875,
+                506.7392578125,
+                479.28179931640625
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 206
+            },
+            {
+              "path": "assets/tq1-12-1.jpg",
+              "caption": "Núi Pắc Tạ",
+              "source": "TQ1",
+              "pdf": 12,
+              "bbox": [
+                44.61866760253906,
+                79.54417419433594,
+                294.11602783203125,
+                245.89059448242188
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 215
+            },
+            {
+              "path": "assets/tq1-12-0.jpg",
+              "caption": "Ruộng bậc thang Hồng Thái",
+              "source": "TQ1",
+              "pdf": 12,
+              "bbox": [
+                27.794601440429688,
+                454.6629638671875,
+                309.4393310546875,
+                613.088134765625
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 213
+            },
+            {
+              "path": "assets/tq1-12-2.jpg",
+              "caption": "Thác Bản Ba",
+              "source": "TQ1",
+              "pdf": 12,
+              "bbox": [
+                251.95333862304688,
+                262.6629638671875,
+                535.87744140625,
+                422.3702392578125
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 217
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "anh-lien-he",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-7-0.jpg",
+              "caption": "Cảnh gợi ý liên hệ nơi em sống – hình 1",
+              "source": "HG1",
+              "pdf": 7,
+              "bbox": [
+                67.46257019042969,
+                111.25935363769531,
+                316.0649108886719,
+                268.156982421875
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 145
+            },
+            {
+              "path": "assets/hg1-7-1.jpg",
+              "caption": "Cảnh gợi ý liên hệ nơi em sống – hình 2",
+              "source": "HG1",
+              "pdf": 7,
+              "bbox": [
+                230.52862548828125,
+                284.17279052734375,
+                477.28076171875,
+                449.99957275390625
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 146
+            },
+            {
+              "path": "assets/hg1-7-2.jpg",
+              "caption": "Cảnh gợi ý liên hệ nơi em sống – hình 3",
+              "source": "HG1",
+              "pdf": 7,
+              "bbox": [
+                71.71649169921875,
+                471.20703125,
+                323.61566162109375,
+                656.9285888671875
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 148
+            },
+            {
+              "path": "assets/tq1-13-0.jpg",
+              "caption": "Cảnh gợi ý liên hệ nơi em sống – hình 1",
+              "source": "TQ1",
+              "pdf": 13,
+              "bbox": [
+                118.5152587890625,
+                141.6075439453125,
+                509.1826477050781,
+                361.00634765625
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 222
+            },
+            {
+              "path": "assets/tq1-13-1.jpg",
+              "caption": "Cảnh gợi ý liên hệ nơi em sống – hình 2",
+              "source": "TQ1",
+              "pdf": 13,
+              "bbox": [
+                129.4380645751953,
+                386.8352966308594,
+                471.973876953125,
+                583.4794921875
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 224
+            },
+            {
+              "path": "assets/tq1-14-0.jpg",
+              "caption": "Cảnh gợi ý liên hệ nơi em sống – hình 3",
+              "source": "TQ1",
+              "pdf": 14,
+              "bbox": [
+                152.29393005371094,
+                132.97828674316406,
+                429.99920654296875,
+                337.49444580078125
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 231
+            },
+            {
+              "path": "assets/tq1-14-1.jpg",
+              "caption": "Cảnh gợi ý liên hệ nơi em sống – hình 4",
+              "source": "TQ1",
+              "pdf": 14,
+              "bbox": [
+                84.68257904052734,
+                385.8938293457031,
+                429.2691650390625,
+                582.57568359375
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 233
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "lien-he",
+          "type": "question",
+          "text": "Trong các hình, cảnh đẹp nào giống hoặc gần giống với nơi em sống? Em thích cảnh đẹp nào nhất?",
+          "source": "HG1, hoạt động 4; TQ1, hoạt động 2, 4–5"
+        },
+        {
+          "id": "tao-tranh",
+          "type": "question",
+          "text": "Vẽ tranh, dán ảnh hoặc sưu tầm ảnh về cảnh đẹp ở bản, làng, khu phố, xã/phường nơi em sống. Em có thể thực hiện trên giấy.",
+          "source": "HG1, hoạt động 5; TQ1, hoạt động 6"
+        },
+        {
+          "id": "anh-chia-se",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-8-0.jpg",
+              "caption": "Chia sẻ về bức tranh hoặc ảnh",
+              "source": "HG1",
+              "pdf": 8,
+              "bbox": [
+                51.712100982666016,
+                141.73175048828125,
+                463.6514892578125,
+                520.2987060546875
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 152
+            },
+            {
+              "path": "assets/tq1-15-0.jpg",
+              "caption": "Chia sẻ về tranh hoặc ảnh cảnh đẹp",
+              "source": "TQ1",
+              "pdf": 15,
+              "bbox": [
+                96.58187866210938,
+                107.71961975097656,
+                454.84490966796875,
+                319.8064880371094
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 240
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "chia-se",
+          "type": "question",
+          "text": "Giới thiệu tranh hoặc ảnh: đó là cảnh gì, ở đâu, em thích nhất điều gì ở cảnh đẹp đó?",
+          "source": "HG1, hoạt động 6; TQ1, hoạt động 7"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "van-dung",
+      "title": "Giữ gìn cảnh đẹp",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "anh-ung-xu",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-8-1.jpg",
+              "caption": "Tranh tình huống giữ gìn cảnh đẹp – hình 1",
+              "source": "HG1",
+              "pdf": 8,
+              "bbox": [
+                598.9606323242188,
+                121.09510803222656,
+                805.8897705078125,
+                295.5967712402344
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 154
+            },
+            {
+              "path": "assets/hg1-8-2.jpg",
+              "caption": "Tranh tình huống giữ gìn cảnh đẹp – hình 2",
+              "source": "HG1",
+              "pdf": 8,
+              "bbox": [
+                815.2982177734375,
+                176.83416748046875,
+                1015.6939086914062,
+                345.8262634277344
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 156
+            },
+            {
+              "path": "assets/hg1-8-3.jpg",
+              "caption": "Tranh tình huống giữ gìn cảnh đẹp – hình 3",
+              "source": "HG1",
+              "pdf": 8,
+              "bbox": [
+                597.9732055664062,
+                337.32232666015625,
+                808.724365234375,
+                515.047119140625
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 158
+            },
+            {
+              "path": "assets/hg1-8-4.jpg",
+              "caption": "Tranh tình huống giữ gìn cảnh đẹp – hình 4",
+              "source": "HG1",
+              "pdf": 8,
+              "bbox": [
+                819.0219116210938,
+                410.219970703125,
+                1014.8050537109375,
+                581.1018676757812
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 160
+            },
+            {
+              "path": "assets/tq1-15-1.jpg",
+              "caption": "Tranh tình huống ứng xử tại cảnh đẹp – hình 1",
+              "source": "TQ1",
+              "pdf": 15,
+              "bbox": [
+                67.0816879272461,
+                364.72857666015625,
+                253.81838989257812,
+                517.524169921875
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 244
+            },
+            {
+              "path": "assets/tq1-15-3.jpg",
+              "caption": "Tranh tình huống ứng xử tại cảnh đẹp – hình 3",
+              "source": "TQ1",
+              "pdf": 15,
+              "bbox": [
+                258.15771484375,
+                351.25115966796875,
+                498.87335205078125,
+                519.1475830078125
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 252
+            },
+            {
+              "path": "assets/tq1-15-2.jpg",
+              "caption": "Tranh tình huống ứng xử tại cảnh đẹp – hình 2",
+              "source": "TQ1",
+              "pdf": 15,
+              "bbox": [
+                52.829856872558594,
+                540.0969848632812,
+                268.0701599121094,
+                694.9017333984375
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 248
+            },
+            {
+              "path": "assets/tq1-15-4.jpg",
+              "caption": "Tranh tình huống ứng xử tại cảnh đẹp – hình 4",
+              "source": "TQ1",
+              "pdf": 15,
+              "bbox": [
+                283.1576843261719,
+                538.2423095703125,
+                493.36920166015625,
+                697.9926147460938
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 256
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "giu-gin",
+          "type": "question",
+          "text": "Quan sát tranh và chia sẻ những hành động nên làm, không nên làm để giữ gìn cảnh đẹp quê hương.",
+          "source": "HG1, hoạt động 7; TQ1, hoạt động 8"
+        }
+      ],
+      "collapsible": true
+    }
+  ],
+  "practice": [
+    {
+      "id": "canh-trong-bai",
+      "type": "multiple",
+      "q": "Chọn các cảnh đẹp được nêu trong đoạn đọc Khám phá, trong những phương án sau.",
+      "options": [
+        "Cao nguyên đá Đồng Văn",
+        "Núi đôi Quản Bạ",
+        "Ruộng bậc thang Hoàng Su Phì",
+        "Hang Khố Mỷ",
+        "Hang Lùng Khúy",
+        "Đèo Mã Pì Lèng",
+        "Cây đa Tân Trào",
+        "Hồ và Đài tưởng niệm",
+        "Động Tiên",
+        "Núi Pắc Tạ",
+        "Ruộng bậc thang Hồng Thái",
+        "Thác Bản Ba"
+      ],
+      "answer": [
+        1,
+        2,
+        4,
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "source": "HG1, hoạt động 3; TQ1, hoạt động 3; đối chiếu hai đoạn đọc",
+      "explain": "Bốn tên Cao nguyên đá Đồng Văn, hang Khố Mỷ, cây đa Tân Trào, Hồ và Đài tưởng niệm xuất hiện trong hình lựa chọn nhưng không được nêu trong hai đoạn đọc đang xét. Không dùng kết quả này để kết luận chúng không có ở địa phương."
+    },
+    {
+      "id": "ten-thac",
+      "type": "single",
+      "q": "Thác nước nào được nêu trong đoạn đọc của HG1?",
+      "options": [
+        "Thác Tiên đèo Gió",
+        "Hang Rồng",
+        "Núi đôi Quản Bạ"
+      ],
+      "answer": 0,
+      "source": "HG1, hoạt động 2, tr. 10",
+      "explain": "Thác Tiên đèo Gió được đoạn đọc nêu tên; hang Rồng và núi đôi không phải tên thác trong câu hỏi này."
+    },
+    {
+      "id": "nhan-canh",
+      "type": "image",
+      "q": "Cảnh trong ảnh có chú thích gì trong sách?",
+      "image": "assets/tq1-12-0.jpg",
+      "alt": "Một cảnh đẹp trong bài để nhận diện theo chú thích.",
+      "options": [
+        "Ruộng bậc thang Hồng Thái",
+        "Động Tiên",
+        "Thác Bản Ba"
+      ],
+      "answer": 0,
+      "source": "TQ1, tr. 12, hình 5",
+      "explain": "Hình 5 ở TQ1 trang 12 chú thích ruộng bậc thang Hồng Thái."
+    },
+    {
+      "id": "giu-canh-dep",
+      "type": "tf",
+      "q": "Chọn đúng hoặc sai cho các cách ứng xử.",
+      "items": [
+        "Đọc và thực hiện quy định tham quan.",
+        "Tự ý viết, vẽ lên tường tại nơi tham quan.",
+        "Tự ý hái hoa ở nơi tham quan."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "false"
+      ],
+      "source": "HG1, hoạt động 7; TQ1, hoạt động 8",
+      "explain": "Cần thực hiện quy định, giữ gìn cảnh quan; không viết vẽ bừa bãi hoặc tự ý hái hoa."
+    }
+  ],
+  "assignment": {
+    "title": "Giới thiệu cảnh đẹp qua tranh hoặc ảnh",
+    "prompt": "Giới thiệu cảnh đẹp em đã vẽ hoặc sưu tầm: tên cảnh, nơi có cảnh đó, điều em thích và việc em có thể làm để giữ gìn. Sản phẩm giấy được chia sẻ trực tiếp với thầy cô; ô này nhận phần giới thiệu.",
+    "source": "HG1, hoạt động 4–7; TQ1, hoạt động 4–8",
+    "rubric": "Giới thiệu được cảnh và điều yêu thích; nêu địa điểm theo điều đã tìm hiểu; có việc làm phù hợp để giữ gìn. Không tự đoán địa danh hoặc chấm câu mở bằng từ khoá."
+  },
+  "coverage": [
+    {
+      "unit": "HG1.2",
+      "source_activity": "1",
+      "target": "ke-ten",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.2",
+      "source_activity": "2",
+      "target": "ke-ten",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.2",
+      "source_activity": "3",
+      "target": "canh-trong-bai",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.2",
+      "source_activity": "4",
+      "target": "lien-he",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.2",
+      "source_activity": "5",
+      "target": "tao-tranh",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.2",
+      "source_activity": "6",
+      "target": "chia-se",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.2",
+      "source_activity": "7",
+      "target": "giu-gin",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.2",
+      "source_activity": "1",
+      "target": "ke-ten",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.2",
+      "source_activity": "2",
+      "target": "lien-he",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.2",
+      "source_activity": "3",
+      "target": "canh-trong-bai",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.2",
+      "source_activity": "4",
+      "target": "lien-he",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.2",
+      "source_activity": "5",
+      "target": "lien-he",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.2",
+      "source_activity": "6",
+      "target": "tao-tranh",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.2",
+      "source_activity": "7",
+      "target": "chia-se",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.2",
+      "source_activity": "8",
+      "target": "giu-gin",
+      "treatment": "integrated"
+    }
+  ],
+  "additional_sources": [
+    {
+      "title": "Vẻ đẹp kỳ ảo của hang Lùng Khúy",
+      "agency": "Trung tâm Xúc tiến du lịch – Sở Văn hoá, Thể thao và Du lịch tỉnh Tuyên Quang",
+      "url": "https://dulichtuyenquang.gov.vn/DetailView/53153/25/16/Ve-dep-ky-ao-cua-hang-Lung-Khuy.html",
+      "checked_at": "2026-11-27",
+      "scope": "Đối chiếu cách viết tên hang, không lấy số liệu đo đạc để thêm vào yêu cầu lớp 1."
+    },
+    {
+      "title": "Du lịch Tuyên Quang – Sổ tay khám phá và trải nghiệm",
+      "agency": "Trang Du lịch Tuyên Quang",
+      "url": "https://dulichtuyenquang.gov.vn/vanban/dulichHG.pdf",
+      "checked_at": "2026-11-27",
+      "scope": "Đối chiếu cách viết Mã Pì Lèng; không đưa số liệu/địa danh ngoài phạm vi cần thiết vào bài."
+    }
+  ],
+  "editorial_notes": [
+    "Các tên địa điểm không đổi được dùng trực tiếp, không gắn chú thích trước sáp nhập cho mọi tên riêng.",
+    "HG1 có hai cách ghi Mã Pì/Mã Pí Lèng; thống nhất Mã Pì Lèng theo tư liệu du lịch chính thức, giữ dấu vết ở hồ sơ.",
+    "Hình lựa chọn không xuất hiện trong đoạn đọc không bị coi là cảnh không tồn tại hoặc không thuộc địa phương.",
+    "Các địa bàn cấp huyện trong chú thích nguồn giữ riêng theo thời điểm; không đổi cả huyện thành một xã."
+  ]
+}

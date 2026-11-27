@@ -1,0 +1,78 @@
+[
+  {
+    "id": "canh-trong-bai",
+    "type": "multiple",
+    "q": "Chọn các cảnh đẹp được nêu trong đoạn đọc Khám phá, trong những phương án sau.",
+    "options": [
+      "Cao nguyên đá Đồng Văn",
+      "Núi đôi Quản Bạ",
+      "Ruộng bậc thang Hoàng Su Phì",
+      "Hang Khố Mỷ",
+      "Hang Lùng Khúy",
+      "Đèo Mã Pì Lèng",
+      "Cây đa Tân Trào",
+      "Hồ và Đài tưởng niệm",
+      "Động Tiên",
+      "Núi Pắc Tạ",
+      "Ruộng bậc thang Hồng Thái",
+      "Thác Bản Ba"
+    ],
+    "answer": [
+      1,
+      2,
+      4,
+      5,
+      8,
+      9,
+      10,
+      11
+    ],
+    "source": "HG1, hoạt động 3; TQ1, hoạt động 3; đối chiếu hai đoạn đọc",
+    "explain": "Bốn tên Cao nguyên đá Đồng Văn, hang Khố Mỷ, cây đa Tân Trào, Hồ và Đài tưởng niệm xuất hiện trong hình lựa chọn nhưng không được nêu trong hai đoạn đọc đang xét. Không dùng kết quả này để kết luận chúng không có ở địa phương."
+  },
+  {
+    "id": "ten-thac",
+    "type": "single",
+    "q": "Thác nước nào được nêu trong đoạn đọc của HG1?",
+    "options": [
+      "Thác Tiên đèo Gió",
+      "Hang Rồng",
+      "Núi đôi Quản Bạ"
+    ],
+    "answer": 0,
+    "source": "HG1, hoạt động 2, tr. 10",
+    "explain": "Thác Tiên đèo Gió được đoạn đọc nêu tên; hang Rồng và núi đôi không phải tên thác trong câu hỏi này."
+  },
+  {
+    "id": "nhan-canh",
+    "type": "image",
+    "q": "Cảnh trong ảnh có chú thích gì trong sách?",
+    "image": "assets/tq1-12-0.jpg",
+    "alt": "Một cảnh đẹp trong bài để nhận diện theo chú thích.",
+    "options": [
+      "Ruộng bậc thang Hồng Thái",
+      "Động Tiên",
+      "Thác Bản Ba"
+    ],
+    "answer": 0,
+    "source": "TQ1, tr. 12, hình 5",
+    "explain": "Hình 5 ở TQ1 trang 12 chú thích ruộng bậc thang Hồng Thái."
+  },
+  {
+    "id": "giu-canh-dep",
+    "type": "tf",
+    "q": "Chọn đúng hoặc sai cho các cách ứng xử.",
+    "items": [
+      "Đọc và thực hiện quy định tham quan.",
+      "Tự ý viết, vẽ lên tường tại nơi tham quan.",
+      "Tự ý hái hoa ở nơi tham quan."
+    ],
+    "answer": [
+      "true",
+      "false",
+      "false"
+    ],
+    "source": "HG1, hoạt động 7; TQ1, hoạt động 8",
+    "explain": "Cần thực hiện quy định, giữ gìn cảnh quan; không viết vẽ bừa bãi hoặc tự ý hái hoa."
+  }
+]

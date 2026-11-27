@@ -33,3 +33,18 @@ Duyệt tự động đã từ chối tải toàn văn nguồn chưa nghiệm th
 - Mục lục chủ đề cũ mở danh sách bài, không tự lấy bài con đầu tiên. Giữ nguyên ID/URL của bài đã có và dữ liệu bài nộp.
 - Bộ font/khoảng cách dùng chung nằm ở `assets/css/lesson-typography.css`, áp dụng bài số và bài hợp nhất; HTML nguồn giữ bộ kiểu riêng.
 - Chỉ số hoá/kiểm kê hoặc có khung chủ đề không đồng nghĩa đã hoàn thiện nội dung để thay toàn bộ. Thay từng nhóm đã đạt đối chiếu và kiểm thử; khi đủ cả đợt mới thay toàn bộ đợt, có sao lưu/ánh xạ ID.
+
+## Đợt tiếp theo: dân tộc, lễ hội và dữ liệu đối chiếu riêng
+
+- Lớp 1: Các dân tộc ở quê em, trong chủ đề Phong tục, tập quán. 20 crop, 16 dòng đối chiếu (gồm các tình huống con), 5 câu tự luyện. Giữ đủ 15 hoạt động có số của hai nguồn.
+- Lớp 1: Lễ hội quê em, trong chủ đề Lễ hội truyền thống. 19 crop, 17 dòng đối chiếu, 6 câu tự luyện. Giữ ba tình huống khác nhau; hai tình huống em nhỏ chạy xuống ruộng được ghép nhưng giữ bối cảnh hai nguồn.
+- Đã xác nhận repo Private và một lần tải thử được chấp nhận. Đợt đồng bộ toàn bộ chữ nguồn tiếp tục bị duyệt tự động từ chối vì chưa có xác nhận cụ thể cho phép đưa toàn văn lên GitHub và quyền sử dụng chưa rõ. Không ghép các tệp toàn văn vào nhánh main. Kho chữ vẫn giữ riêng và chưa nghiệm thu.
+- Cơ chế quản trị đã có tiếp tục dùng GDDP_EDITORIAL_SOURCE_DIR cho kho đối chiếu riêng; không triển khai thêm bản sao dữ liệu gốc lên hosting để thay cho thao tác GitHub bị chặn.
+
+## Đợt kiểm thử trọn lớp 1
+- Bổ sung Bản, làng, khu phố nơi em ở (46 crop, 14 dòng đối chiếu); Cảnh đẹp quê em (32 crop, 15 dòng); Di tích lịch sử quê hương (7 crop, 11 dòng).
+- Tổng cộng tám bài lớp 1 bao phủ 15 đơn vị nguồn của HG1 và TQ1. Đây là bản kiểm thử, chưa thay thế nghiệm thu chuyên môn.
+- Bài di tích có thẻ địa danh mới với nguồn chính thức và ngày đối chiếu; bản đồ tra cứu theo tên, không gán tọa độ suy đoán.
+- Khi đủ tám bài và khớp toàn bộ đơn vị nguồn, trình đọc sách hợp nhất lớp 1 chuyển sang danh mục/bài mới. Giữ nguyên dữ liệu cũ để đối chiếu, HTML sách nguồn và chế độ xem trước của biên tập viên.
+- Các khối lớp khác chưa được chuyển hàng loạt. Không đưa kho toàn văn vào commit này.
+

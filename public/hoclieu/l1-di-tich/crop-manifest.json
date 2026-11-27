@@ -1,0 +1,100 @@
+[
+  {
+    "path": "assets/hg1-9-0.jpg",
+    "caption": "Di tích Kỳ Đài",
+    "source": "HG1",
+    "pdf": 9,
+    "bbox": [
+      94.3936767578125,
+      365.66876220703125,
+      444.3936767578125,
+      599.1187744140625
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 175
+  },
+  {
+    "path": "assets/hg1-9-1.jpg",
+    "caption": "Phố cổ Đồng Văn – hình lựa chọn",
+    "source": "HG1",
+    "pdf": 9,
+    "bbox": [
+      603.6145629882812,
+      169.660888671875,
+      800.2252197265625,
+      301.0937805175781
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 176
+  },
+  {
+    "path": "assets/hg1-9-2.jpg",
+    "caption": "Tiểu khu Trọng Con",
+    "source": "HG1",
+    "pdf": 9,
+    "bbox": [
+      603.59912109375,
+      407.1924743652344,
+      800.2142333984375,
+      532.2916870117188
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 177
+  },
+  {
+    "path": "assets/hg1-9-3.jpg",
+    "caption": "Cột cờ Lũng Cú",
+    "source": "HG1",
+    "pdf": 9,
+    "bbox": [
+      823.842529296875,
+      169.8381805419922,
+      1018.4225463867188,
+      304.3273010253906
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 178
+  },
+  {
+    "path": "assets/hg1-9-4.jpg",
+    "caption": "Dinh thự họ Vương",
+    "source": "HG1",
+    "pdf": 9,
+    "bbox": [
+      822.7035522460938,
+      404.47784423828125,
+      1019.5615844726562,
+      534.05859375
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 179
+  },
+  {
+    "path": "assets/hg1-10-4.jpg",
+    "caption": "Chia sẻ về một di tích",
+    "source": "HG1",
+    "pdf": 10,
+    "bbox": [
+      618.094482421875,
+      249.80661010742188,
+      1015.653564453125,
+      627.6223754882812
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 213
+  },
+  {
+    "path": "assets/hg1-11-0.jpg",
+    "caption": "Đóng vai tình huống khi tham quan di tích",
+    "source": "HG1",
+    "pdf": 11,
+    "bbox": [
+      615.9684448242188,
+      166.55615234375,
+      1000.0628662109375,
+      477.7578125
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 217
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "grades": {
+    "1": {
+      "status": "pilot_test",
+      "lessons": [
+        "l1-dan-lat",
+        "l1-nghe-thuat",
+        "l1-tham-quan",
+        "l1-cac-dan-toc",
+        "l1-le-hoi",
+        "l1-que-huong",
+        "l1-canh-dep",
+        "l1-di-tich"
+      ]
+    }
+  }
+}

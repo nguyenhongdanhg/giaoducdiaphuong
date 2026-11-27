@@ -22,6 +22,7 @@ $digitalTopic=digital_page_topic($book,$page);
 if(!$overview && !$editorPreview && $digitalTopic){$_GET['lop']=(int)$book['grade_id'];$_GET['chu-de']=$digitalTopic;require __DIR__.'/bai-hoc-so.php';exit;}
 $digitalKey=digital_page_key($book,$page);
 if (!$overview && $digitalKey && !$editorPreview) { $_GET['lesson']=$digitalKey; require __DIR__.'/bai-hoc.php'; exit; }
+if(!$editorPreview && ($book['source_type']??'')==='hop_nhat' && digital_grade_release((int)$book['grade_id'])) { $_GET['lop']=(int)$book['grade_id']; unset($_GET['chu-de']); require __DIR__.'/bai-hoc-so.php'; exit; }
 $idx = array_search($page, $pages, true);
 $prev = $pages[$idx-1]['page_no'] ?? null;
 $next = $pages[$idx+1]['page_no'] ?? null;

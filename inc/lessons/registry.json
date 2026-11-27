@@ -67,6 +67,90 @@
       "enabled": true,
       "topic_id": "L1-trai-nghiem",
       "order": 1
+    },
+    {
+      "key": "l1-cac-dan-toc",
+      "grade": 1,
+      "group": "L1-dantoc",
+      "topic_id": "L1-phong-tuc",
+      "title": "Các dân tộc ở quê em",
+      "order": 1,
+      "asset_path": "/hoclieu/l1-cac-dan-toc/",
+      "renderer": "structured",
+      "replace_title_pattern": "các dân tộc|trang phục.*dân tộc",
+      "source_units": [
+        "HG1.4",
+        "TQ1.3"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true
+    },
+    {
+      "key": "l1-le-hoi",
+      "grade": 1,
+      "group": "L1-lehoi",
+      "topic_id": "L1-lehoi",
+      "title": "Lễ hội quê em",
+      "order": 1,
+      "asset_path": "/hoclieu/l1-le-hoi/",
+      "renderer": "structured",
+      "replace_title_pattern": "lễ hội",
+      "source_units": [
+        "HG1.7",
+        "TQ1.6"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true
+    },
+    {
+      "key": "l1-que-huong",
+      "grade": 1,
+      "group": "L1-quehuong",
+      "topic_id": "L1-quehuong",
+      "title": "Bản, làng, khu phố nơi em ở",
+      "order": 1,
+      "asset_path": "/hoclieu/l1-que-huong/",
+      "renderer": "structured",
+      "replace_title_pattern": "bản.*làng|khu phố|nơi em ở",
+      "source_units": [
+        "HG1.1",
+        "TQ1.1"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true
+    },
+    {
+      "key": "l1-canh-dep",
+      "grade": 1,
+      "group": "L1-canhdep",
+      "topic_id": "L1-canhdep",
+      "title": "Cảnh đẹp quê em",
+      "order": 1,
+      "asset_path": "/hoclieu/l1-canh-dep/",
+      "renderer": "structured",
+      "replace_title_pattern": "cảnh đẹp",
+      "source_units": [
+        "HG1.2",
+        "TQ1.2"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true
+    },
+    {
+      "key": "l1-di-tich",
+      "grade": 1,
+      "group": "L1-ditich",
+      "topic_id": "L1-ditich",
+      "title": "Di tích lịch sử quê hương",
+      "order": 1,
+      "asset_path": "/hoclieu/l1-di-tich/",
+      "renderer": "structured",
+      "replace_title_pattern": "di tích",
+      "source_units": [
+        "HG1.3"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true
     }
   ]
 }

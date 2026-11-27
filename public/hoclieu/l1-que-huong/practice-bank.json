@@ -1,0 +1,74 @@
+[
+  {
+    "id": "nhan-san-vat",
+    "type": "image",
+    "q": "Sản vật trong ảnh được chú thích là gì?",
+    "image": "assets/hg1-4-0.jpg",
+    "alt": "Một sản vật trong bài để nhận diện.",
+    "options": [
+      "Hồng không hạt",
+      "Cam sành",
+      "Chè Shan tuyết"
+    ],
+    "answer": 0,
+    "source": "HG1, tr. 6",
+    "explain": "Chú thích của ảnh trong sách là hồng không hạt."
+  },
+  {
+    "id": "chon-cong-viec",
+    "type": "multiple",
+    "q": "Chọn các phương án là tên công việc được nêu trong bài.",
+    "options": [
+      "Đan lát",
+      "Dệt lanh",
+      "Cam sành",
+      "Hái chè",
+      "Phân luồng giao thông",
+      "Chăn, khăn thổ cẩm",
+      "Làm giấy bản",
+      "Chạm ngọc"
+    ],
+    "answer": [
+      0,
+      1,
+      3,
+      4,
+      6,
+      7
+    ],
+    "source": "HG1, tr. 7; TQ1, tr. 7",
+    "explain": "Cam sành và chăn, khăn thổ cẩm là tên sản vật/sản phẩm trong bài; các phương án còn lại là công việc."
+  },
+  {
+    "id": "nhan-nghe",
+    "type": "image",
+    "q": "Công việc được giới thiệu trong ảnh là gì?",
+    "image": "assets/tq1-7-0.jpg",
+    "alt": "Ảnh một công việc trong tài liệu.",
+    "options": [
+      "Gặt lúa",
+      "Phân luồng giao thông",
+      "Đan lát"
+    ],
+    "answer": 1,
+    "source": "TQ1, tr. 7, hình 1",
+    "explain": "Ảnh số 1 ở TQ1 trang 7 được chú thích là phân luồng giao thông."
+  },
+  {
+    "id": "xanh-sach-dep",
+    "type": "tf",
+    "q": "Xác định cách làm phù hợp để giữ quê hương xanh, sạch, đẹp.",
+    "items": [
+      "Bỏ rác đúng nơi quy định.",
+      "Cùng chăm sóc cây xanh.",
+      "Vứt rác bừa bãi."
+    ],
+    "answer": [
+      "true",
+      "true",
+      "false"
+    ],
+    "source": "HG1, hoạt động 7, tr. 9; TQ1, hoạt động 7, tr. 9",
+    "explain": "Các tranh gợi ý việc giữ vệ sinh, bỏ rác đúng nơi và chăm sóc cây xanh; vứt rác bừa bãi không phù hợp."
+  }
+]

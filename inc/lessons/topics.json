@@ -27,7 +27,7 @@
     {
       "id": "L1-ditich",
       "grade": 1,
-      "title": "Di tích lịch sử, văn hoá và danh thắng",
+      "title": "Di tích lịch sử",
       "color": "teal",
       "icon": "📖",
       "groups": [
@@ -38,16 +38,17 @@
       ]
     },
     {
-      "id": "L1-dantoc",
+      "id": "L1-phong-tuc",
       "grade": 1,
-      "title": "Các dân tộc và nét văn hoá",
-      "color": "teal",
-      "icon": "📖",
+      "title": "Phong tục, tập quán",
+      "color": "violet",
+      "icon": "🧵",
       "groups": [
         "L1-dantoc"
       ],
       "legacy_aliases": [
-        "Các dân tộc và nét văn hoá"
+        "Phong tục tập quán",
+        "Phong tục, tập quán"
       ]
     },
     {
@@ -1677,7 +1678,7 @@
     },
     {
       "group": "L1-dantoc",
-      "topic_id": "L1-dantoc",
+      "topic_id": "L1-phong-tuc",
       "proposed_lesson_title": "Các dân tộc và nét văn hoá",
       "source_units": [
         "HG1.4",

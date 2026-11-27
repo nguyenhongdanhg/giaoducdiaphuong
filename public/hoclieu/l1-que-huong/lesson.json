@@ -1,0 +1,999 @@
+{
+  "schema": 2,
+  "key": "l1-que-huong",
+  "grade": 1,
+  "topic_id": "L1-quehuong",
+  "category": "Quê hương em",
+  "title": "Bản, làng, khu phố nơi em ở",
+  "subtitle": "Quan sát nơi sống, tìm hiểu sản vật, công việc và những việc làm đẹp quê hương.",
+  "hero": {
+    "path": "assets/hg1-3-1.jpg",
+    "caption": "Vùng nông thôn",
+    "source": "HG1",
+    "pdf": 3,
+    "bbox": [
+      604.6298828125,
+      382.8183898925781,
+      780.6298828125,
+      498.75634765625
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 58
+  },
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG1",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 1",
+      "pages": "5–9",
+      "pdf": [
+        3,
+        4,
+        5
+      ],
+      "unit": "HG1.1"
+    },
+    {
+      "id": "TQ1",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 1",
+      "pages": "5–9",
+      "pdf": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "unit": "TQ1.1"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "Nơi em sống",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "canh-noi-song",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-3-0.jpg",
+              "caption": "Vùng núi cao",
+              "source": "HG1",
+              "pdf": 3,
+              "bbox": [
+                732.18896484375,
+                233.14907836914062,
+                908.18896484375,
+                348.6490783691406
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 57
+            },
+            {
+              "path": "assets/hg1-3-1.jpg",
+              "caption": "Vùng nông thôn",
+              "source": "HG1",
+              "pdf": 3,
+              "bbox": [
+                604.6298828125,
+                382.8183898925781,
+                780.6298828125,
+                498.75634765625
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 58
+            },
+            {
+              "path": "assets/hg1-3-2.jpg",
+              "caption": "Vùng núi thấp",
+              "source": "HG1",
+              "pdf": 3,
+              "bbox": [
+                839.905517578125,
+                381.968017578125,
+                1015.905517578125,
+                498.5729675292969
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 59
+            },
+            {
+              "path": "assets/hg1-3-3.jpg",
+              "caption": "Cảnh quan đô thị",
+              "source": "HG1",
+              "pdf": 3,
+              "bbox": [
+                730.7716064453125,
+                532.2042236328125,
+                906.7716064453125,
+                648.8593139648438
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 60
+            },
+            {
+              "path": "assets/tq1-5-2.jpg",
+              "caption": "Khung cảnh nơi sống – hình 1",
+              "source": "TQ1",
+              "pdf": 5,
+              "bbox": [
+                60.668697357177734,
+                275.6416931152344,
+                261.5310363769531,
+                438.2656555175781
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 81
+            },
+            {
+              "path": "assets/tq1-5-4.jpg",
+              "caption": "Khung cảnh nơi sống – hình 2",
+              "source": "TQ1",
+              "pdf": 5,
+              "bbox": [
+                289.5648193359375,
+                275.6416931152344,
+                490.42718505859375,
+                438.2656555175781
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 85
+            },
+            {
+              "path": "assets/tq1-5-3.jpg",
+              "caption": "Khung cảnh nơi sống – hình 3",
+              "source": "TQ1",
+              "pdf": 5,
+              "bbox": [
+                60.643558502197266,
+                498.0704040527344,
+                261.5561828613281,
+                660.7681884765625
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 83
+            },
+            {
+              "path": "assets/tq1-5-5.jpg",
+              "caption": "Khung cảnh nơi sống – hình 4",
+              "source": "TQ1",
+              "pdf": 5,
+              "bbox": [
+                289.6112060546875,
+                498.0704040527344,
+                490.38067626953125,
+                660.76708984375
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 87
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "chon-canh",
+          "type": "discussion",
+          "text": "Em sống ở vùng nào? Khung cảnh trong những hình nào giống hoặc gần giống nơi em sống?",
+          "source": "HG1, hoạt động 1; TQ1, hoạt động 1"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "kien-thuc",
+      "title": "Sản vật và công việc quê em",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "san-vat",
+          "type": "p",
+          "text": "Những sản vật được giới thiệu gồm hồng không hạt, chè Shan tuyết, bánh tam giác mạch, thịt trâu gác bếp, lạp xưởng, cơm lam, cam sành, mật ong, gạo Già Dui; cam sành Hàm Yên, chăn và khăn thổ cẩm, cây mía, bánh gai, bún khô.",
+          "source": "HG1, tr. 6; TQ1, tr. 6"
+        },
+        {
+          "id": "anh-san-vat",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-4-0.jpg",
+              "caption": "Hồng không hạt",
+              "source": "HG1",
+              "pdf": 4,
+              "bbox": [
+                51.5535888671875,
+                150.94439697265625,
+                181.4541778564453,
+                247.14895629882812
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 63
+            },
+            {
+              "path": "assets/hg1-4-9.jpg",
+              "caption": "Chè Shan tuyết",
+              "source": "HG1",
+              "pdf": 4,
+              "bbox": [
+                51.556739807128906,
+                301.57232666015625,
+                181.4447021484375,
+                399.8848876953125
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 91
+            },
+            {
+              "path": "assets/hg1-4-10.jpg",
+              "caption": "Bánh tam giác mạch",
+              "source": "HG1",
+              "pdf": 4,
+              "bbox": [
+                53.520721435546875,
+                459.6845397949219,
+                182.0382843017578,
+                555.8890991210938
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 67
+            },
+            {
+              "path": "assets/hg1-4-11.jpg",
+              "caption": "Thịt trâu gác bếp",
+              "source": "HG1",
+              "pdf": 4,
+              "bbox": [
+                206.138671875,
+                151.653076171875,
+                334.1447448730469,
+                247.85763549804688
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 68
+            },
+            {
+              "path": "assets/hg1-4-12.jpg",
+              "caption": "Lạp xưởng",
+              "source": "HG1",
+              "pdf": 4,
+              "bbox": [
+                205.34349060058594,
+                303.30657958984375,
+                334.93988037109375,
+                399.51116943359375
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 70
+            },
+            {
+              "path": "assets/hg1-4-13.jpg",
+              "caption": "Cơm lam",
+              "source": "HG1",
+              "pdf": 4,
+              "bbox": [
+                206.5520782470703,
+                460.3932189941406,
+                336.282470703125,
+                556.5977783203125
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 71
+            },
+            {
+              "path": "assets/hg1-4-14.jpg",
+              "caption": "Cam sành",
+              "source": "HG1",
+              "pdf": 4,
+              "bbox": [
+                356.8396911621094,
+                152.3616943359375,
+                486.4674377441406,
+                248.56625366210938
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 73
+            },
+            {
+              "path": "assets/hg1-4-15.jpg",
+              "caption": "Mật ong",
+              "source": "HG1",
+              "pdf": 4,
+              "bbox": [
+                357.5171813964844,
+                304.0152893066406,
+                485.7899169921875,
+                400.2198486328125
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 75
+            },
+            {
+              "path": "assets/hg1-4-16.jpg",
+              "caption": "Gạo Già Dui",
+              "source": "HG1",
+              "pdf": 4,
+              "bbox": [
+                359.14959716796875,
+                460.040771484375,
+                486.7086486816406,
+                558.3675537109375
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 77
+            },
+            {
+              "path": "assets/tq1-6-5.jpg",
+              "caption": "Cam sành Hàm Yên",
+              "source": "TQ1",
+              "pdf": 6,
+              "bbox": [
+                62.46384811401367,
+                120.47187805175781,
+                243.34136962890625,
+                266.7431335449219
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 108
+            },
+            {
+              "path": "assets/tq1-6-2.jpg",
+              "caption": "Chăn, khăn thổ cẩm",
+              "source": "TQ1",
+              "pdf": 6,
+              "bbox": [
+                297.4390869140625,
+                120.74589538574219,
+                478.47540283203125,
+                261.00982666015625
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 102
+            },
+            {
+              "path": "assets/tq1-6-1.jpg",
+              "caption": "Cây mía",
+              "source": "TQ1",
+              "pdf": 6,
+              "bbox": [
+                62.396671295166016,
+                310.47186279296875,
+                243.40853881835938,
+                456.86004638671875
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 100
+            },
+            {
+              "path": "assets/tq1-6-4.jpg",
+              "caption": "Bánh gai",
+              "source": "TQ1",
+              "pdf": 6,
+              "bbox": [
+                298.74017333984375,
+                309.36944580078125,
+                479.33526611328125,
+                457.8787841796875
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 106
+            },
+            {
+              "path": "assets/tq1-6-0.jpg",
+              "caption": "Bún khô",
+              "source": "TQ1",
+              "pdf": 6,
+              "bbox": [
+                63.2066650390625,
+                510.4040222167969,
+                242.05848693847656,
+                658.8604736328125
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 98
+            },
+            {
+              "path": "assets/tq1-6-3.jpg",
+              "caption": "Hồng không hạt",
+              "source": "TQ1",
+              "pdf": 6,
+              "bbox": [
+                298.48126220703125,
+                511.689208984375,
+                479.3370361328125,
+                658.077392578125
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 104
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "san-vat-que-em",
+          "type": "question",
+          "text": "Kể tên những món ăn, loại quả hoặc sản phẩm có ở quê em. Trong những hình của bài học, em đã biết những sản vật nào?",
+          "source": "HG1, hoạt động 2; TQ1, hoạt động 2"
+        },
+        {
+          "id": "cong-viec",
+          "type": "p",
+          "text": "Các hình giới thiệu công việc gặt lúa, chăn nuôi gia súc, chạm ngọc, đan lát, dệt lanh, làm giấy bản, bán hàng ở chợ, dạy học (giáo viên), phân luồng giao thông, hái chè và nuôi lợn.",
+          "source": "HG1, tr. 7; TQ1, tr. 7"
+        },
+        {
+          "id": "anh-cong-viec",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-4-1.jpg",
+              "caption": "Gặt lúa",
+              "source": "HG1",
+              "pdf": 4,
+              "bbox": [
+                635.0435791015625,
+                129.68460083007812,
+                794.373779296875,
+                225.88916015625
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 65
+            },
+            {
+              "path": "assets/hg1-4-2.jpg",
+              "caption": "Chăn nuôi gia súc",
+              "source": "HG1",
+              "pdf": 4,
+              "bbox": [
+                638.1732177734375,
+                263.52227783203125,
+                795.0236206054688,
+                361.815185546875
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 79
+            },
+            {
+              "path": "assets/hg1-4-3.jpg",
+              "caption": "Chạm ngọc",
+              "source": "HG1",
+              "pdf": 4,
+              "bbox": [
+                641.0078125,
+                402.83331298828125,
+                797.8582153320312,
+                501.2442626953125
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 81
+            },
+            {
+              "path": "assets/hg1-4-4.jpg",
+              "caption": "Đan lát",
+              "source": "HG1",
+              "pdf": 4,
+              "bbox": [
+                642.8975830078125,
+                542.5493774414062,
+                799.7479858398438,
+                641.2133178710938
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 83
+            },
+            {
+              "path": "assets/hg1-4-5.jpg",
+              "caption": "Dệt lanh",
+              "source": "HG1",
+              "pdf": 4,
+              "bbox": [
+                814.757568359375,
+                130.86563110351562,
+                973.71484375,
+                228.29107666015625
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 85
+            },
+            {
+              "path": "assets/hg1-4-6.jpg",
+              "caption": "Làm giấy bản",
+              "source": "HG1",
+              "pdf": 4,
+              "bbox": [
+                816.3623657226562,
+                265.7475280761719,
+                975.889404296875,
+                363.1729736328125
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 86
+            },
+            {
+              "path": "assets/hg1-4-7.jpg",
+              "caption": "Bán hàng ở chợ",
+              "source": "HG1",
+              "pdf": 4,
+              "bbox": [
+                820.535400390625,
+                403.81201171875,
+                977.3858032226562,
+                502.62774658203125
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 88
+            },
+            {
+              "path": "assets/hg1-4-8.jpg",
+              "caption": "Giáo viên",
+              "source": "HG1",
+              "pdf": 4,
+              "bbox": [
+                822.4251708984375,
+                543.0972290039062,
+                979.2755737304688,
+                641.6102905273438
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 90
+            },
+            {
+              "path": "assets/tq1-7-0.jpg",
+              "caption": "Phân luồng giao thông",
+              "source": "TQ1",
+              "pdf": 7,
+              "bbox": [
+                68.06932830810547,
+                121.48666381835938,
+                240.31048583984375,
+                277.4680480957031
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 116
+            },
+            {
+              "path": "assets/tq1-7-2.jpg",
+              "caption": "Hái chè",
+              "source": "TQ1",
+              "pdf": 7,
+              "bbox": [
+                293.49859619140625,
+                122.50621032714844,
+                523.7017822265625,
+                276.1280212402344
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 120
+            },
+            {
+              "path": "assets/tq1-7-1.jpg",
+              "caption": "Dạy học",
+              "source": "TQ1",
+              "pdf": 7,
+              "bbox": [
+                43.2137451171875,
+                325.3505859375,
+                284.32421875,
+                478.92730712890625
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 118
+            },
+            {
+              "path": "assets/tq1-7-4.jpg",
+              "caption": "Nuôi lợn",
+              "source": "TQ1",
+              "pdf": 7,
+              "bbox": [
+                273.3995361328125,
+                320.4248046875,
+                487.80670166015625,
+                471.27032470703125
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 124
+            },
+            {
+              "path": "assets/tq1-7-3.jpg",
+              "caption": "Gặt lúa",
+              "source": "TQ1",
+              "pdf": 7,
+              "bbox": [
+                47.71110534667969,
+                513.188720703125,
+                278.0279846191406,
+                666.810546875
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 122
+            },
+            {
+              "path": "assets/tq1-7-5.jpg",
+              "caption": "Đan lát",
+              "source": "TQ1",
+              "pdf": 7,
+              "bbox": [
+                215.62266540527344,
+                513.188720703125,
+                488.7281494140625,
+                666.810546875
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 126
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "viec-que-em",
+          "type": "question",
+          "text": "Dựa vào hình ảnh, nói về những công việc của người dân nơi em ở.",
+          "source": "HG1, hoạt động 3; TQ1, hoạt động 3"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "Cùng giới thiệu quê hương",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "anh-hoi-dap",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-5-0.jpg",
+              "caption": "Hỏi – đáp về nơi em sống",
+              "source": "HG1",
+              "pdf": 5,
+              "bbox": [
+                160.15744018554688,
+                412.44049072265625,
+                370.19586181640625,
+                628.937255859375
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 107
+            },
+            {
+              "path": "assets/hg1-5-1.jpg",
+              "caption": "Phong bì minh hoạ trong tài liệu",
+              "source": "HG1",
+              "pdf": 5,
+              "bbox": [
+                101.68500518798828,
+                195.65176391601562,
+                398.9944763183594,
+                349.9834899902344
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 108
+            },
+            {
+              "path": "assets/tq1-8-2.jpg",
+              "caption": "Chia sẻ về nơi em sống",
+              "source": "TQ1",
+              "pdf": 8,
+              "bbox": [
+                55.775779724121094,
+                282.5985107421875,
+                469.67498779296875,
+                597.1412963867188
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 145
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "noi-em-o",
+          "type": "discussion",
+          "text": "Chia sẻ với bạn về nơi em sống: tên bản, thôn hoặc tổ dân phố; xã/phường hiện nay; các sản vật và công việc của người dân. Địa chỉ hiện nay được gia đình xác nhận.",
+          "source": "HG1, hoạt động 4; TQ1, hoạt động 4"
+        },
+        {
+          "id": "dia-chi-minh-hoa-cu",
+          "type": "source_note",
+          "text": "Hai địa chỉ minh hoạ trong sách, thuộc thời điểm trước sắp xếp: “Bác Phạm Đức An, số nhà 8, đường Lâm Đồng, phường Trần Phú, thành phố Hà Giang”; “Cháu Trần Minh An, thôn Làng Nùng, xã Đạo Đức, huyện Vị Xuyên, tỉnh Hà Giang”. Đây là ví dụ trong tài liệu, không dùng làm mẫu địa chỉ hành chính hiện tại.",
+          "source": "HG1, tr. 8"
+        },
+        {
+          "id": "san-vat-yeu-thich",
+          "type": "question",
+          "text": "Giới thiệu một món ăn, một loại quả hoặc một sản phẩm ở nơi em sống mà em thích nhất.",
+          "source": "HG1, hoạt động 5; TQ1, hoạt động 5"
+        },
+        {
+          "id": "cong-viec-nguoi-than",
+          "type": "question",
+          "text": "Chia sẻ với thầy cô và các bạn về công việc của những người thân trong gia đình em.",
+          "source": "HG1, hoạt động 6; TQ1, hoạt động 6"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "van-dung",
+      "title": "Quê hương xanh, sạch, đẹp",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "anh-viec-tot",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-5-2.jpg",
+              "caption": "Tranh gợi ý quê hương xanh, sạch, đẹp",
+              "source": "HG1",
+              "pdf": 5,
+              "bbox": [
+                601.7952270507812,
+                239.7408447265625,
+                791.7164916992188,
+                399.3289489746094
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 110
+            },
+            {
+              "path": "assets/hg1-5-3.jpg",
+              "caption": "Tranh gợi ý quê hương xanh, sạch, đẹp",
+              "source": "HG1",
+              "pdf": 5,
+              "bbox": [
+                809.7137451171875,
+                321.7318115234375,
+                1013.246826171875,
+                493.36962890625
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 112
+            },
+            {
+              "path": "assets/hg1-5-4.jpg",
+              "caption": "Tranh gợi ý quê hương xanh, sạch, đẹp",
+              "source": "HG1",
+              "pdf": 5,
+              "bbox": [
+                603.2125854492188,
+                439.73828125,
+                792.7601928710938,
+                594.9712524414062
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 114
+            },
+            {
+              "path": "assets/tq1-9-2.jpg",
+              "caption": "Tranh gợi ý góp phần giữ quê hương xanh, sạch, đẹp",
+              "source": "TQ1",
+              "pdf": 9,
+              "bbox": [
+                0.046508800238370895,
+                170.4051971435547,
+                294.9618835449219,
+                394.5262145996094
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 902
+            },
+            {
+              "path": "assets/tq1-9-6.jpg",
+              "caption": "Tranh gợi ý góp phần giữ quê hương xanh, sạch, đẹp",
+              "source": "TQ1",
+              "pdf": 9,
+              "bbox": [
+                180.03944396972656,
+                309.04656982421875,
+                522.87060546875,
+                569.5811767578125
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 917
+            },
+            {
+              "path": "assets/tq1-9-4.jpg",
+              "caption": "Tranh gợi ý góp phần giữ quê hương xanh, sạch, đẹp",
+              "source": "TQ1",
+              "pdf": 9,
+              "bbox": [
+                19.432098388671875,
+                490.292236328125,
+                291.781494140625,
+                697.2642211914062
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 896
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "viec-em-lam",
+          "type": "question",
+          "text": "Kể một việc em hoặc các bạn đã làm để góp phần giúp quê hương xanh, sạch, đẹp.",
+          "source": "HG1, hoạt động 7; TQ1, hoạt động 7"
+        }
+      ],
+      "collapsible": true
+    }
+  ],
+  "practice": [
+    {
+      "id": "nhan-san-vat",
+      "type": "image",
+      "q": "Sản vật trong ảnh được chú thích là gì?",
+      "image": "assets/hg1-4-0.jpg",
+      "alt": "Một sản vật trong bài để nhận diện.",
+      "options": [
+        "Hồng không hạt",
+        "Cam sành",
+        "Chè Shan tuyết"
+      ],
+      "answer": 0,
+      "source": "HG1, tr. 6",
+      "explain": "Chú thích của ảnh trong sách là hồng không hạt."
+    },
+    {
+      "id": "chon-cong-viec",
+      "type": "multiple",
+      "q": "Chọn các phương án là tên công việc được nêu trong bài.",
+      "options": [
+        "Đan lát",
+        "Dệt lanh",
+        "Cam sành",
+        "Hái chè",
+        "Phân luồng giao thông",
+        "Chăn, khăn thổ cẩm",
+        "Làm giấy bản",
+        "Chạm ngọc"
+      ],
+      "answer": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7
+      ],
+      "source": "HG1, tr. 7; TQ1, tr. 7",
+      "explain": "Cam sành và chăn, khăn thổ cẩm là tên sản vật/sản phẩm trong bài; các phương án còn lại là công việc."
+    },
+    {
+      "id": "nhan-nghe",
+      "type": "image",
+      "q": "Công việc được giới thiệu trong ảnh là gì?",
+      "image": "assets/tq1-7-0.jpg",
+      "alt": "Ảnh một công việc trong tài liệu.",
+      "options": [
+        "Gặt lúa",
+        "Phân luồng giao thông",
+        "Đan lát"
+      ],
+      "answer": 1,
+      "source": "TQ1, tr. 7, hình 1",
+      "explain": "Ảnh số 1 ở TQ1 trang 7 được chú thích là phân luồng giao thông."
+    },
+    {
+      "id": "xanh-sach-dep",
+      "type": "tf",
+      "q": "Xác định cách làm phù hợp để giữ quê hương xanh, sạch, đẹp.",
+      "items": [
+        "Bỏ rác đúng nơi quy định.",
+        "Cùng chăm sóc cây xanh.",
+        "Vứt rác bừa bãi."
+      ],
+      "answer": [
+        "true",
+        "true",
+        "false"
+      ],
+      "source": "HG1, hoạt động 7, tr. 9; TQ1, hoạt động 7, tr. 9",
+      "explain": "Các tranh gợi ý việc giữ vệ sinh, bỏ rác đúng nơi và chăm sóc cây xanh; vứt rác bừa bãi không phù hợp."
+    }
+  ],
+  "assignment": {
+    "title": "Giới thiệu một điều em yêu thích ở quê hương",
+    "prompt": "Em giới thiệu một sản vật hoặc công việc ở nơi em sống và kể một việc em đã làm để quê hương xanh, sạch, đẹp. Có thể nhờ người lớn hỗ trợ ghi lại lời kể. Phần chia sẻ địa chỉ được thực hiện khi trao đổi với thầy cô, không yêu cầu nhập số nhà vào ô bài nộp.",
+    "source": "HG1, hoạt động 2–7; TQ1, hoạt động 2–7",
+    "rubric": "Gọi đúng tên sản vật hoặc công việc đã tìm hiểu; nêu được điều yêu thích; kể được việc làm phù hợp. Giáo viên nhận xét câu trả lời mở."
+  },
+  "coverage": [
+    {
+      "unit": "HG1.1",
+      "source_activity": "1",
+      "target": "chon-canh",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.1",
+      "source_activity": "2",
+      "target": "san-vat-que-em",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.1",
+      "source_activity": "3",
+      "target": "viec-que-em",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.1",
+      "source_activity": "4",
+      "target": "noi-em-o",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.1",
+      "source_activity": "5",
+      "target": "san-vat-yeu-thich",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.1",
+      "source_activity": "6",
+      "target": "cong-viec-nguoi-than",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.1",
+      "source_activity": "7",
+      "target": "viec-em-lam",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.1",
+      "source_activity": "1",
+      "target": "chon-canh",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.1",
+      "source_activity": "2",
+      "target": "san-vat-que-em",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.1",
+      "source_activity": "3",
+      "target": "viec-que-em",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.1",
+      "source_activity": "4",
+      "target": "noi-em-o",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.1",
+      "source_activity": "5",
+      "target": "san-vat-yeu-thich",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.1",
+      "source_activity": "6",
+      "target": "cong-viec-nguoi-than",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.1",
+      "source_activity": "7",
+      "target": "viec-em-lam",
+      "treatment": "integrated"
+    }
+  ],
+  "editorial_notes": [
+    "HG1 chỉ lấy nửa phải PDF 3; nửa trái là lời nói đầu.",
+    "Hai địa chỉ mẫu của HG1 được giữ trong hộp tư liệu lịch sử để đối chiếu, không tự chuyển thông tin cá nhân/địa chỉ ví dụ thành địa chỉ hiện tại.",
+    "Chia sẻ nơi ở là hoạt động trao đổi; không tạo trường bắt buộc thu số nhà của học sinh.",
+    "Các tên vùng trong hình là cảnh quan để liên hệ; cảnh quan đô thị không đồng nghĩa một đơn vị hành chính cấp thành phố hiện tại."
+  ]
+}

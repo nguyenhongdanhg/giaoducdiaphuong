@@ -1,0 +1,646 @@
+[
+  {
+    "path": "assets/hg1-3-0.jpg",
+    "caption": "Vùng núi cao",
+    "source": "HG1",
+    "pdf": 3,
+    "bbox": [
+      732.18896484375,
+      233.14907836914062,
+      908.18896484375,
+      348.6490783691406
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 57
+  },
+  {
+    "path": "assets/hg1-3-1.jpg",
+    "caption": "Vùng nông thôn",
+    "source": "HG1",
+    "pdf": 3,
+    "bbox": [
+      604.6298828125,
+      382.8183898925781,
+      780.6298828125,
+      498.75634765625
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 58
+  },
+  {
+    "path": "assets/hg1-3-2.jpg",
+    "caption": "Vùng núi thấp",
+    "source": "HG1",
+    "pdf": 3,
+    "bbox": [
+      839.905517578125,
+      381.968017578125,
+      1015.905517578125,
+      498.5729675292969
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 59
+  },
+  {
+    "path": "assets/hg1-3-3.jpg",
+    "caption": "Cảnh quan đô thị",
+    "source": "HG1",
+    "pdf": 3,
+    "bbox": [
+      730.7716064453125,
+      532.2042236328125,
+      906.7716064453125,
+      648.8593139648438
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 60
+  },
+  {
+    "path": "assets/hg1-4-0.jpg",
+    "caption": "Hồng không hạt",
+    "source": "HG1",
+    "pdf": 4,
+    "bbox": [
+      51.5535888671875,
+      150.94439697265625,
+      181.4541778564453,
+      247.14895629882812
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 63
+  },
+  {
+    "path": "assets/hg1-4-9.jpg",
+    "caption": "Chè Shan tuyết",
+    "source": "HG1",
+    "pdf": 4,
+    "bbox": [
+      51.556739807128906,
+      301.57232666015625,
+      181.4447021484375,
+      399.8848876953125
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 91
+  },
+  {
+    "path": "assets/hg1-4-10.jpg",
+    "caption": "Bánh tam giác mạch",
+    "source": "HG1",
+    "pdf": 4,
+    "bbox": [
+      53.520721435546875,
+      459.6845397949219,
+      182.0382843017578,
+      555.8890991210938
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 67
+  },
+  {
+    "path": "assets/hg1-4-11.jpg",
+    "caption": "Thịt trâu gác bếp",
+    "source": "HG1",
+    "pdf": 4,
+    "bbox": [
+      206.138671875,
+      151.653076171875,
+      334.1447448730469,
+      247.85763549804688
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 68
+  },
+  {
+    "path": "assets/hg1-4-12.jpg",
+    "caption": "Lạp xưởng",
+    "source": "HG1",
+    "pdf": 4,
+    "bbox": [
+      205.34349060058594,
+      303.30657958984375,
+      334.93988037109375,
+      399.51116943359375
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 70
+  },
+  {
+    "path": "assets/hg1-4-13.jpg",
+    "caption": "Cơm lam",
+    "source": "HG1",
+    "pdf": 4,
+    "bbox": [
+      206.5520782470703,
+      460.3932189941406,
+      336.282470703125,
+      556.5977783203125
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 71
+  },
+  {
+    "path": "assets/hg1-4-14.jpg",
+    "caption": "Cam sành",
+    "source": "HG1",
+    "pdf": 4,
+    "bbox": [
+      356.8396911621094,
+      152.3616943359375,
+      486.4674377441406,
+      248.56625366210938
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 73
+  },
+  {
+    "path": "assets/hg1-4-15.jpg",
+    "caption": "Mật ong",
+    "source": "HG1",
+    "pdf": 4,
+    "bbox": [
+      357.5171813964844,
+      304.0152893066406,
+      485.7899169921875,
+      400.2198486328125
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 75
+  },
+  {
+    "path": "assets/hg1-4-16.jpg",
+    "caption": "Gạo Già Dui",
+    "source": "HG1",
+    "pdf": 4,
+    "bbox": [
+      359.14959716796875,
+      460.040771484375,
+      486.7086486816406,
+      558.3675537109375
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 77
+  },
+  {
+    "path": "assets/hg1-4-1.jpg",
+    "caption": "Gặt lúa",
+    "source": "HG1",
+    "pdf": 4,
+    "bbox": [
+      635.0435791015625,
+      129.68460083007812,
+      794.373779296875,
+      225.88916015625
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 65
+  },
+  {
+    "path": "assets/hg1-4-2.jpg",
+    "caption": "Chăn nuôi gia súc",
+    "source": "HG1",
+    "pdf": 4,
+    "bbox": [
+      638.1732177734375,
+      263.52227783203125,
+      795.0236206054688,
+      361.815185546875
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 79
+  },
+  {
+    "path": "assets/hg1-4-3.jpg",
+    "caption": "Chạm ngọc",
+    "source": "HG1",
+    "pdf": 4,
+    "bbox": [
+      641.0078125,
+      402.83331298828125,
+      797.8582153320312,
+      501.2442626953125
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 81
+  },
+  {
+    "path": "assets/hg1-4-4.jpg",
+    "caption": "Đan lát",
+    "source": "HG1",
+    "pdf": 4,
+    "bbox": [
+      642.8975830078125,
+      542.5493774414062,
+      799.7479858398438,
+      641.2133178710938
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 83
+  },
+  {
+    "path": "assets/hg1-4-5.jpg",
+    "caption": "Dệt lanh",
+    "source": "HG1",
+    "pdf": 4,
+    "bbox": [
+      814.757568359375,
+      130.86563110351562,
+      973.71484375,
+      228.29107666015625
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 85
+  },
+  {
+    "path": "assets/hg1-4-6.jpg",
+    "caption": "Làm giấy bản",
+    "source": "HG1",
+    "pdf": 4,
+    "bbox": [
+      816.3623657226562,
+      265.7475280761719,
+      975.889404296875,
+      363.1729736328125
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 86
+  },
+  {
+    "path": "assets/hg1-4-7.jpg",
+    "caption": "Bán hàng ở chợ",
+    "source": "HG1",
+    "pdf": 4,
+    "bbox": [
+      820.535400390625,
+      403.81201171875,
+      977.3858032226562,
+      502.62774658203125
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 88
+  },
+  {
+    "path": "assets/hg1-4-8.jpg",
+    "caption": "Giáo viên",
+    "source": "HG1",
+    "pdf": 4,
+    "bbox": [
+      822.4251708984375,
+      543.0972290039062,
+      979.2755737304688,
+      641.6102905273438
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 90
+  },
+  {
+    "path": "assets/hg1-5-0.jpg",
+    "caption": "Hỏi – đáp về nơi em sống",
+    "source": "HG1",
+    "pdf": 5,
+    "bbox": [
+      160.15744018554688,
+      412.44049072265625,
+      370.19586181640625,
+      628.937255859375
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 107
+  },
+  {
+    "path": "assets/hg1-5-1.jpg",
+    "caption": "Phong bì minh hoạ trong tài liệu",
+    "source": "HG1",
+    "pdf": 5,
+    "bbox": [
+      101.68500518798828,
+      195.65176391601562,
+      398.9944763183594,
+      349.9834899902344
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 108
+  },
+  {
+    "path": "assets/hg1-5-2.jpg",
+    "caption": "Tranh gợi ý quê hương xanh, sạch, đẹp",
+    "source": "HG1",
+    "pdf": 5,
+    "bbox": [
+      601.7952270507812,
+      239.7408447265625,
+      791.7164916992188,
+      399.3289489746094
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 110
+  },
+  {
+    "path": "assets/hg1-5-3.jpg",
+    "caption": "Tranh gợi ý quê hương xanh, sạch, đẹp",
+    "source": "HG1",
+    "pdf": 5,
+    "bbox": [
+      809.7137451171875,
+      321.7318115234375,
+      1013.246826171875,
+      493.36962890625
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 112
+  },
+  {
+    "path": "assets/hg1-5-4.jpg",
+    "caption": "Tranh gợi ý quê hương xanh, sạch, đẹp",
+    "source": "HG1",
+    "pdf": 5,
+    "bbox": [
+      603.2125854492188,
+      439.73828125,
+      792.7601928710938,
+      594.9712524414062
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 114
+  },
+  {
+    "path": "assets/tq1-5-2.jpg",
+    "caption": "Khung cảnh nơi sống – hình 1",
+    "source": "TQ1",
+    "pdf": 5,
+    "bbox": [
+      60.668697357177734,
+      275.6416931152344,
+      261.5310363769531,
+      438.2656555175781
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 81
+  },
+  {
+    "path": "assets/tq1-5-4.jpg",
+    "caption": "Khung cảnh nơi sống – hình 2",
+    "source": "TQ1",
+    "pdf": 5,
+    "bbox": [
+      289.5648193359375,
+      275.6416931152344,
+      490.42718505859375,
+      438.2656555175781
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 85
+  },
+  {
+    "path": "assets/tq1-5-3.jpg",
+    "caption": "Khung cảnh nơi sống – hình 3",
+    "source": "TQ1",
+    "pdf": 5,
+    "bbox": [
+      60.643558502197266,
+      498.0704040527344,
+      261.5561828613281,
+      660.7681884765625
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 83
+  },
+  {
+    "path": "assets/tq1-5-5.jpg",
+    "caption": "Khung cảnh nơi sống – hình 4",
+    "source": "TQ1",
+    "pdf": 5,
+    "bbox": [
+      289.6112060546875,
+      498.0704040527344,
+      490.38067626953125,
+      660.76708984375
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 87
+  },
+  {
+    "path": "assets/tq1-6-5.jpg",
+    "caption": "Cam sành Hàm Yên",
+    "source": "TQ1",
+    "pdf": 6,
+    "bbox": [
+      62.46384811401367,
+      120.47187805175781,
+      243.34136962890625,
+      266.7431335449219
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 108
+  },
+  {
+    "path": "assets/tq1-6-2.jpg",
+    "caption": "Chăn, khăn thổ cẩm",
+    "source": "TQ1",
+    "pdf": 6,
+    "bbox": [
+      297.4390869140625,
+      120.74589538574219,
+      478.47540283203125,
+      261.00982666015625
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 102
+  },
+  {
+    "path": "assets/tq1-6-1.jpg",
+    "caption": "Cây mía",
+    "source": "TQ1",
+    "pdf": 6,
+    "bbox": [
+      62.396671295166016,
+      310.47186279296875,
+      243.40853881835938,
+      456.86004638671875
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 100
+  },
+  {
+    "path": "assets/tq1-6-4.jpg",
+    "caption": "Bánh gai",
+    "source": "TQ1",
+    "pdf": 6,
+    "bbox": [
+      298.74017333984375,
+      309.36944580078125,
+      479.33526611328125,
+      457.8787841796875
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 106
+  },
+  {
+    "path": "assets/tq1-6-0.jpg",
+    "caption": "Bún khô",
+    "source": "TQ1",
+    "pdf": 6,
+    "bbox": [
+      63.2066650390625,
+      510.4040222167969,
+      242.05848693847656,
+      658.8604736328125
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 98
+  },
+  {
+    "path": "assets/tq1-6-3.jpg",
+    "caption": "Hồng không hạt",
+    "source": "TQ1",
+    "pdf": 6,
+    "bbox": [
+      298.48126220703125,
+      511.689208984375,
+      479.3370361328125,
+      658.077392578125
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 104
+  },
+  {
+    "path": "assets/tq1-7-0.jpg",
+    "caption": "Phân luồng giao thông",
+    "source": "TQ1",
+    "pdf": 7,
+    "bbox": [
+      68.06932830810547,
+      121.48666381835938,
+      240.31048583984375,
+      277.4680480957031
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 116
+  },
+  {
+    "path": "assets/tq1-7-2.jpg",
+    "caption": "Hái chè",
+    "source": "TQ1",
+    "pdf": 7,
+    "bbox": [
+      293.49859619140625,
+      122.50621032714844,
+      523.7017822265625,
+      276.1280212402344
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 120
+  },
+  {
+    "path": "assets/tq1-7-1.jpg",
+    "caption": "Dạy học",
+    "source": "TQ1",
+    "pdf": 7,
+    "bbox": [
+      43.2137451171875,
+      325.3505859375,
+      284.32421875,
+      478.92730712890625
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 118
+  },
+  {
+    "path": "assets/tq1-7-4.jpg",
+    "caption": "Nuôi lợn",
+    "source": "TQ1",
+    "pdf": 7,
+    "bbox": [
+      273.3995361328125,
+      320.4248046875,
+      487.80670166015625,
+      471.27032470703125
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 124
+  },
+  {
+    "path": "assets/tq1-7-3.jpg",
+    "caption": "Gặt lúa",
+    "source": "TQ1",
+    "pdf": 7,
+    "bbox": [
+      47.71110534667969,
+      513.188720703125,
+      278.0279846191406,
+      666.810546875
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 122
+  },
+  {
+    "path": "assets/tq1-7-5.jpg",
+    "caption": "Đan lát",
+    "source": "TQ1",
+    "pdf": 7,
+    "bbox": [
+      215.62266540527344,
+      513.188720703125,
+      488.7281494140625,
+      666.810546875
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 126
+  },
+  {
+    "path": "assets/tq1-8-2.jpg",
+    "caption": "Chia sẻ về nơi em sống",
+    "source": "TQ1",
+    "pdf": 8,
+    "bbox": [
+      55.775779724121094,
+      282.5985107421875,
+      469.67498779296875,
+      597.1412963867188
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 145
+  },
+  {
+    "path": "assets/tq1-9-2.jpg",
+    "caption": "Tranh gợi ý góp phần giữ quê hương xanh, sạch, đẹp",
+    "source": "TQ1",
+    "pdf": 9,
+    "bbox": [
+      0.046508800238370895,
+      170.4051971435547,
+      294.9618835449219,
+      394.5262145996094
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 902
+  },
+  {
+    "path": "assets/tq1-9-6.jpg",
+    "caption": "Tranh gợi ý góp phần giữ quê hương xanh, sạch, đẹp",
+    "source": "TQ1",
+    "pdf": 9,
+    "bbox": [
+      180.03944396972656,
+      309.04656982421875,
+      522.87060546875,
+      569.5811767578125
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 917
+  },
+  {
+    "path": "assets/tq1-9-4.jpg",
+    "caption": "Tranh gợi ý góp phần giữ quê hương xanh, sạch, đẹp",
+    "source": "TQ1",
+    "pdf": 9,
+    "bbox": [
+      19.432098388671875,
+      490.292236328125,
+      291.781494140625,
+      697.2642211914062
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 896
+  }
+]

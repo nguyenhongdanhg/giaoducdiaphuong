@@ -1,0 +1,596 @@
+{
+  "schema": 2,
+  "key": "l1-di-tich",
+  "grade": 1,
+  "topic_id": "L1-ditich",
+  "category": "Di tích lịch sử",
+  "title": "Di tích lịch sử quê hương",
+  "subtitle": "Nhận biết di tích, tìm hiểu địa danh và ứng xử phù hợp khi tham quan.",
+  "hero": {
+    "path": "assets/hg1-9-3.jpg",
+    "caption": "Cột cờ Lũng Cú",
+    "source": "HG1",
+    "pdf": 9,
+    "bbox": [
+      823.842529296875,
+      169.8381805419922,
+      1018.4225463867188,
+      304.3273010253906
+    ],
+    "method": "embedded_image_crop",
+    "embedded_xref": 178
+  },
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG1",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 1",
+      "pages": "16–21",
+      "pdf": [
+        9,
+        10,
+        11
+      ],
+      "unit": "HG1.3"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "Những địa danh em biết",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "anh-mo-dau",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-9-0.jpg",
+              "caption": "Di tích Kỳ Đài",
+              "source": "HG1",
+              "pdf": 9,
+              "bbox": [
+                94.3936767578125,
+                365.66876220703125,
+                444.3936767578125,
+                599.1187744140625
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 175
+            },
+            {
+              "path": "assets/hg1-9-2.jpg",
+              "caption": "Tiểu khu Trọng Con",
+              "source": "HG1",
+              "pdf": 9,
+              "bbox": [
+                603.59912109375,
+                407.1924743652344,
+                800.2142333984375,
+                532.2916870117188
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 177
+            },
+            {
+              "path": "assets/hg1-9-3.jpg",
+              "caption": "Cột cờ Lũng Cú",
+              "source": "HG1",
+              "pdf": 9,
+              "bbox": [
+                823.842529296875,
+                169.8381805419922,
+                1018.4225463867188,
+                304.3273010253906
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 178
+            },
+            {
+              "path": "assets/hg1-9-4.jpg",
+              "caption": "Dinh thự họ Vương",
+              "source": "HG1",
+              "pdf": 9,
+              "bbox": [
+                822.7035522460938,
+                404.47784423828125,
+                1019.5615844726562,
+                534.05859375
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 179
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "quan-sat",
+          "type": "discussion",
+          "text": "Em đã biết hoặc từng nghe tên di tích nào trong các hình?",
+          "source": "HG1, hoạt động 1, 5"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "kien-thuc",
+      "title": "Khám phá di tích quê hương",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "cac-di-tich",
+          "type": "p",
+          "text": "Bài học giới thiệu Dinh thự họ Vương, Tiểu khu Trọng Con, Căng Bắc Mê và di tích Kỳ Đài, những địa danh gắn với các sự kiện quan trọng của đất nước. Cột cờ Lũng Cú được giới thiệu là dấu ấn thiêng liêng nơi địa đầu Tổ quốc.",
+          "source": "HG1, tr. 16"
+        },
+        {
+          "id": "anh-di-tich",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-9-0.jpg",
+              "caption": "Di tích Kỳ Đài",
+              "source": "HG1",
+              "pdf": 9,
+              "bbox": [
+                94.3936767578125,
+                365.66876220703125,
+                444.3936767578125,
+                599.1187744140625
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 175
+            },
+            {
+              "path": "assets/hg1-9-2.jpg",
+              "caption": "Tiểu khu Trọng Con",
+              "source": "HG1",
+              "pdf": 9,
+              "bbox": [
+                603.59912109375,
+                407.1924743652344,
+                800.2142333984375,
+                532.2916870117188
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 177
+            },
+            {
+              "path": "assets/hg1-9-3.jpg",
+              "caption": "Cột cờ Lũng Cú",
+              "source": "HG1",
+              "pdf": 9,
+              "bbox": [
+                823.842529296875,
+                169.8381805419922,
+                1018.4225463867188,
+                304.3273010253906
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 178
+            },
+            {
+              "path": "assets/hg1-9-4.jpg",
+              "caption": "Dinh thự họ Vương",
+              "source": "HG1",
+              "pdf": 9,
+              "bbox": [
+                822.7035522460938,
+                404.47784423828125,
+                1019.5615844726562,
+                534.05859375
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 179
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "ke-ten",
+          "type": "question",
+          "text": "Kể tên một số di tích trong bài. Di tích nào được giới thiệu là dấu ấn thiêng liêng nơi địa đầu Tổ quốc?",
+          "source": "HG1, hoạt động 1–2"
+        },
+        {
+          "id": "dia-danh-hien-nay",
+          "type": "place_cards",
+          "title": "Địa danh đã đối chiếu sau sắp xếp",
+          "items": [
+            {
+              "name": "Dinh thự họ Vương",
+              "locality": "Xã Sà Phìn, tỉnh Tuyên Quang",
+              "source_url": "https://dulichtuyenquang.gov.vn/vanban/dulichHG.pdf",
+              "source_name": "Sổ tay du lịch trên Trang Du lịch Tuyên Quang",
+              "checked_at": "2026-11-27"
+            },
+            {
+              "name": "Căng Bắc Mê",
+              "locality": "Xã Yên Cường, tỉnh Tuyên Quang",
+              "source_url": "https://doingoai.tuyenquang.gov.vn/vi/post/tuyen-quang-tu-hao-noi-khoi-nguon-khat-vong-doc-lap?id=152669&type=NEWS",
+              "source_name": "Cổng thông tin điện tử tỉnh Tuyên Quang – Chuyên trang Đối ngoại",
+              "checked_at": "2026-11-27"
+            },
+            {
+              "name": "Cột cờ Lũng Cú",
+              "locality": "Xã Lũng Cú, tỉnh Tuyên Quang",
+              "source_url": "https://dulichtuyenquang.gov.vn/vanban/dulichHG.pdf",
+              "source_name": "Sổ tay du lịch trên Trang Du lịch Tuyên Quang",
+              "checked_at": "2026-11-27"
+            },
+            {
+              "name": "Tiểu khu Trọng Con",
+              "locality": "Xã Bằng Hành, tỉnh Tuyên Quang",
+              "source_url": "https://doingoai.tuyenquang.gov.vn/vi/post/tuyen-quang-tu-hao-noi-khoi-nguon-khat-vong-doc-lap?id=152669&type=NEWS",
+              "source_name": "Cổng thông tin điện tử tỉnh Tuyên Quang – Chuyên trang Đối ngoại",
+              "checked_at": "2026-11-27"
+            },
+            {
+              "name": "Di tích Kỳ Đài",
+              "locality": "Phường Hà Giang 1, tỉnh Tuyên Quang",
+              "source_url": "https://hdndtuyenquang.gov.vn/dai-bieu-voi-cu-tri/tra-loi-y-kien/dia-phuong/xem-chi-tiet-191.html",
+              "source_name": "Hội đồng nhân dân tỉnh Tuyên Quang",
+              "checked_at": "2026-11-27"
+            }
+          ]
+        },
+        {
+          "id": "pham-vi-nguon",
+          "type": "source_note",
+          "text": "Trong sách, Dinh thự họ Vương và Cột cờ Lũng Cú gắn với huyện Đồng Văn; Căng Bắc Mê với huyện Bắc Mê; Tiểu khu Trọng Con với huyện Bắc Quang; Kỳ Đài với thành phố Hà Giang. Đây là phạm vi hành chính trong tư liệu trước sắp xếp. Hoạt động ghép hiện nay dùng địa điểm của từng di tích đã được đối chiếu ở khối phía trên, không đổi cả huyện thành xã.",
+          "source": "HG1, tr. 16, 18"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "Nhận biết và tìm hiểu di tích",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "anh-lua-chon",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-9-1.jpg",
+              "caption": "Phố cổ Đồng Văn – hình lựa chọn",
+              "source": "HG1",
+              "pdf": 9,
+              "bbox": [
+                603.6145629882812,
+                169.660888671875,
+                800.2252197265625,
+                301.0937805175781
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 176
+            },
+            {
+              "path": "assets/hg1-9-2.jpg",
+              "caption": "Tiểu khu Trọng Con",
+              "source": "HG1",
+              "pdf": 9,
+              "bbox": [
+                603.59912109375,
+                407.1924743652344,
+                800.2142333984375,
+                532.2916870117188
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 177
+            },
+            {
+              "path": "assets/hg1-9-3.jpg",
+              "caption": "Cột cờ Lũng Cú",
+              "source": "HG1",
+              "pdf": 9,
+              "bbox": [
+                823.842529296875,
+                169.8381805419922,
+                1018.4225463867188,
+                304.3273010253906
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 178
+            },
+            {
+              "path": "assets/hg1-9-4.jpg",
+              "caption": "Dinh thự họ Vương",
+              "source": "HG1",
+              "pdf": 9,
+              "bbox": [
+                822.7035522460938,
+                404.47784423828125,
+                1019.5615844726562,
+                534.05859375
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 179
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "tim-hieu",
+          "type": "question",
+          "text": "Tìm hiểu một di tích ở bản, làng, khu phố hoặc xã/phường nơi em sống: tên di tích là gì, ở đâu? Hỏi thầy cô hoặc người thân nếu chưa rõ.",
+          "source": "HG1, hoạt động 5"
+        },
+        {
+          "id": "anh-chia-se",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-10-4.jpg",
+              "caption": "Chia sẻ về một di tích",
+              "source": "HG1",
+              "pdf": 10,
+              "bbox": [
+                618.094482421875,
+                249.80661010742188,
+                1015.653564453125,
+                627.6223754882812
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 213
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "chia-se",
+          "type": "question",
+          "text": "Giới thiệu với bạn về di tích em đã tìm hiểu.",
+          "source": "HG1, hoạt động 6"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "van-dung",
+      "title": "Ứng xử khi tham quan",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "cac-tinh-huong",
+          "type": "p",
+          "text": "Các tình huống trong sách gồm: sờ tay vào hiện vật trưng bày; đi theo chỉ dẫn của Ban quản lý; nói chuyện, tranh luận với bạn khi tham quan; bỏ rác đúng nơi quy định.",
+          "source": "HG1, hoạt động 7"
+        },
+        {
+          "id": "trao-doi-khi-tham-quan",
+          "type": "discussion",
+          "text": "Cùng trao đổi tình huống “nói chuyện, tranh luận với bạn khi tham quan”: khi nào cần lắng nghe, khi nào có thể trao đổi theo hướng dẫn? Thầy cô giúp làm rõ bối cảnh trước khi nhận xét.",
+          "source": "HG1, hoạt động 7.3"
+        },
+        {
+          "id": "anh-dong-vai",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-11-0.jpg",
+              "caption": "Đóng vai tình huống khi tham quan di tích",
+              "source": "HG1",
+              "pdf": 11,
+              "bbox": [
+                615.9684448242188,
+                166.55615234375,
+                1000.0628662109375,
+                477.7578125
+              ],
+              "method": "embedded_image_crop",
+              "embedded_xref": 217
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "dong-vai",
+          "type": "question",
+          "text": "Chọn một trong các tình huống trên để đóng vai. Nêu cách ứng xử và giải thích lựa chọn của em.",
+          "source": "HG1, hoạt động 8"
+        }
+      ],
+      "collapsible": true
+    }
+  ],
+  "practice": [
+    {
+      "id": "cot-co",
+      "type": "single",
+      "q": "Di tích nào được đoạn đọc giới thiệu là dấu ấn thiêng liêng nơi địa đầu Tổ quốc?",
+      "options": [
+        "Cột cờ Lũng Cú",
+        "Tiểu khu Trọng Con",
+        "Dinh thự họ Vương"
+      ],
+      "answer": 0,
+      "source": "HG1, hoạt động 2, tr. 16",
+      "explain": "Đoạn đọc dùng lời giới thiệu này cho Cột cờ Lũng Cú; không coi cột cờ là toạ độ chính xác của điểm cực Bắc."
+    },
+    {
+      "id": "ten-trong-bai",
+      "type": "multiple",
+      "q": "Chọn các di tích được nêu trong đoạn đọc Khám phá, trong những phương án sau.",
+      "options": [
+        "Phố cổ Đồng Văn",
+        "Cột cờ Lũng Cú",
+        "Tiểu khu Trọng Con",
+        "Dinh thự họ Vương"
+      ],
+      "answer": [
+        1,
+        2,
+        3
+      ],
+      "source": "HG1, hoạt động 3, tr. 17",
+      "explain": "Ba tên được nêu trong đoạn đọc là Cột cờ Lũng Cú, Tiểu khu Trọng Con và Dinh thự họ Vương. Phố cổ Đồng Văn là hình lựa chọn, không xuất hiện trong đoạn đọc đang xét; không từ đó kết luận nơi này không phải di tích."
+    },
+    {
+      "id": "ghep-dia-diem",
+      "type": "match",
+      "q": "Ghép từng di tích với xã hiện nay theo khối địa danh đã đối chiếu.",
+      "items": [
+        "Dinh thự họ Vương",
+        "Căng Bắc Mê",
+        "Cột cờ Lũng Cú",
+        "Tiểu khu Trọng Con"
+      ],
+      "choices": [
+        "Xã Bằng Hành",
+        "Xã Lũng Cú",
+        "Xã Sà Phìn",
+        "Xã Yên Cường"
+      ],
+      "answer": [
+        "2",
+        "3",
+        "1",
+        "0"
+      ],
+      "source": "Chuyển thể hoạt động 4 HG1; địa chỉ đối chiếu từ Sổ tay du lịch Tuyên Quang và Cổng thông tin điện tử tỉnh, ngày 27/11/2026",
+      "explain": "Các cặp hiện nay: Dinh thự họ Vương – Sà Phìn; Căng Bắc Mê – Yên Cường; Cột cờ Lũng Cú – Lũng Cú; Tiểu khu Trọng Con – Bằng Hành. Đây là địa chỉ từng di tích, không phải phép đổi toàn bộ huyện cũ thành xã."
+    },
+    {
+      "id": "ung-xu-di-tich",
+      "type": "tf",
+      "q": "Chọn đúng hoặc sai với cách ứng xử phù hợp khi tham quan.",
+      "items": [
+        "Tự ý sờ tay vào hiện vật trưng bày khi chưa được cho phép.",
+        "Đi theo đúng chỉ dẫn của Ban quản lý di tích.",
+        "Bỏ rác đúng nơi quy định."
+      ],
+      "answer": [
+        "false",
+        "true",
+        "true"
+      ],
+      "source": "HG1, hoạt động 7.1, 7.2, 7.4, tr. 20",
+      "explain": "Cần làm theo chỉ dẫn, giữ vệ sinh và không tự ý chạm hiện vật. Tình huống nói chuyện/tranh luận được giữ ở hoạt động trao đổi để làm rõ bối cảnh."
+    },
+    {
+      "id": "nhan-di-tich",
+      "type": "image",
+      "q": "Di tích trong ảnh được sách chú thích là gì?",
+      "image": "assets/hg1-9-0.jpg",
+      "alt": "Ảnh một di tích trong bài học.",
+      "options": [
+        "Dinh thự họ Vương",
+        "Di tích Kỳ Đài",
+        "Cột cờ Lũng Cú"
+      ],
+      "answer": 1,
+      "source": "HG1, tr. 16",
+      "explain": "Chú thích của ảnh là di tích Kỳ Đài."
+    }
+  ],
+  "assignment": {
+    "title": "Giới thiệu một di tích và cách ứng xử",
+    "prompt": "Giới thiệu tên, nơi có di tích em đã tìm hiểu và một cách ứng xử phù hợp khi tham quan. Dùng địa danh hiện nay đã được xác nhận; nếu chưa rõ thì hỏi thầy cô hoặc người thân, không tự đoán.",
+    "source": "HG1, hoạt động 5–8",
+    "rubric": "Nêu đúng tên và địa điểm đã tìm hiểu; chia sẻ được điều đã biết; có cách ứng xử phù hợp. Giáo viên nhận xét phần trao đổi, không chấm câu mơ hồ bằng từ khoá."
+  },
+  "coverage": [
+    {
+      "unit": "HG1.3",
+      "source_activity": "1",
+      "target": "ke-ten",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.3",
+      "source_activity": "2",
+      "target": "cot-co",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.3",
+      "source_activity": "3",
+      "target": "ten-trong-bai",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.3",
+      "source_activity": "4",
+      "target": "ghep-dia-diem",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.3",
+      "source_activity": "5",
+      "target": "tim-hieu",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.3",
+      "source_activity": "6",
+      "target": "chia-se",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.3",
+      "source_activity": "7.1",
+      "target": "ung-xu-di-tich",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.3",
+      "source_activity": "7.2",
+      "target": "ung-xu-di-tich",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.3",
+      "source_activity": "7.3",
+      "target": "trao-doi-khi-tham-quan",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.3",
+      "source_activity": "7.4",
+      "target": "ung-xu-di-tich",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.3",
+      "source_activity": "8",
+      "target": "dong-vai",
+      "treatment": "integrated"
+    }
+  ],
+  "additional_sources": [
+    {
+      "title": "Du lịch Tuyên Quang – Sổ tay khám phá và trải nghiệm",
+      "agency": "Trang Du lịch Tuyên Quang",
+      "url": "https://dulichtuyenquang.gov.vn/vanban/dulichHG.pdf",
+      "checked_at": "2026-11-27",
+      "scope": "Chỉ đối chiếu địa chỉ Dinh thự họ Vương và Cột cờ Lũng Cú, không đưa số đo/niên đại ngoài sách vào bài."
+    },
+    {
+      "title": "Tuyên Quang – Tự hào nơi khởi nguồn khát vọng độc lập",
+      "agency": "Cổng thông tin điện tử tỉnh Tuyên Quang – Chuyên trang Đối ngoại",
+      "url": "https://doingoai.tuyenquang.gov.vn/vi/post/tuyen-quang-tu-hao-noi-khoi-nguon-khat-vong-doc-lap?id=152669&type=NEWS",
+      "checked_at": "2026-11-27",
+      "scope": "Đối chiếu địa chỉ Căng Bắc Mê ở xã Yên Cường và Tiểu khu Trọng Con ở xã Bằng Hành."
+    },
+    {
+      "title": "Trả lời kiến nghị cử tri về di tích lịch sử Kỳ Đài",
+      "agency": "Hội đồng nhân dân tỉnh Tuyên Quang",
+      "url": "https://hdndtuyenquang.gov.vn/dai-bieu-voi-cu-tri/tra-loi-y-kien/dia-phuong/xem-chi-tiet-191.html",
+      "checked_at": "2026-11-27",
+      "scope": "Đối chiếu địa điểm Kỳ Đài thuộc phường Hà Giang 1; không thêm nội dung về tình trạng công trình vào yêu cầu lớp 1."
+    }
+  ],
+  "editorial_notes": [
+    "Chủ đề chỉ có trong HG1 ở lớp 1, giữ thành bài độc lập; không lấy nội dung lớp khác của TQ để ghép.",
+    "Bốn vòng tròn ở HG1 tr. 18 là nhãn chữ trong hoạt động ghép, không phải ảnh di tích. Đã dựng lại bằng câu ghép thay vì đưa hình nhãn chữ như ảnh minh hoạ.",
+    "Hoạt động ghép dùng xã hiện nay của từng di tích sau khi đối chiếu nguồn chính thức; giữ các cặp địa bàn cấp huyện gốc trong hồ sơ nguồn.",
+    "Câu nói chuyện/tranh luận thiếu bối cảnh được chuyển sang thảo luận có giáo viên hướng dẫn, không tự đặt một đáp án đúng/sai duy nhất.",
+    "Liên kết bản đồ là tìm kiếm theo tên và địa danh, không phải toạ độ di tích đã đo hoặc điểm GPS được xác nhận."
+  ]
+}
