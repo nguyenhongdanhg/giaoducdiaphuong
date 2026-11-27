@@ -3,7 +3,9 @@ require file_exists(__DIR__.'/config/config.php') ? __DIR__.'/config/config.php'
 $bookId = (int)($_GET['book'] ?? 0);
 $st = db()->prepare("SELECT b.*, CONCAT('Lớp ', g.id) AS grade_name FROM books b LEFT JOIN grades g ON g.id=b.grade_id WHERE b.id=?");
 $st->execute([$bookId]); $book = $st->fetch();
-if (!$book || !in_array($book['status'], ['da_duyet','da_xuat_ban'])) { http_response_code(404); exit('Không tìm thấy sách hoặc sách chưa được duyệt.'); }
+$editorPreview=($_GET['preview']??'')==='1' && isset($_SESSION['uid']) && in_array($_SESSION['role']??'', ['admin','bien_tap','kiem_duyet'],true);
+if (!$book || (!$editorPreview && !in_array($book['status'], ['da_duyet','da_xuat_ban']))) { http_response_code(404); exit('Không tìm thấy sách hoặc sách chưa được duyệt.'); }
+if ($editorPreview) header('Cache-Control: private, no-store');
 
 $st = db()->prepare("SELECT id,page_no,title,content,needs_review FROM pages WHERE book_id=? ORDER BY page_no");
 $st->execute([$bookId]); $pages = $st->fetchAll();
@@ -94,6 +96,26 @@ function render_blocks(string $json): string {
                 if (trim((string)$url) === '') break;
                 $html .= '<figure class="media-figure"><audio class="media-audio" controls preload="none" src="'.e($url).'">Trình duyệt không phát được âm thanh này.</audio>'
                        . (!empty($b['caption']) ? '<figcaption>'.e($b['caption']).'</figcaption>' : '').'</figure>';
+                break;
+            case 'media_row':
+                $columns=max(1,min(4,(int)($b['columns']??2)));
+                $ratio=in_array($b['ratio']??'', ['wide_left','wide_right'],true)?$b['ratio']:'equal';
+                $fit=($b['fit']??'')==='cover'?'cover':'contain';
+                $html.='<section class="lesson-media-row media-cols-'.$columns.' media-ratio-'.e($ratio).'" style="--media-fit:'.$fit.'">';
+                foreach((array)($b['items']??[]) as $item){
+                    if(!is_array($item))continue;
+                    $u=(string)($item['url']??'');if(!preg_match('~^(https?://|/(?!/))~i',$u))continue;
+                    $cap=(string)($item['caption']??'');$kind=$item['type']??'image';
+                    $html.='<figure class="media-figure">';
+                    if($kind==='image')$html.='<img class="media-zoom" src="'.e($u).'" alt="'.e($cap).'" data-full="'.e($u).'" data-caption="'.e($cap).'" loading="lazy">';
+                    elseif($kind==='audio')$html.='<audio controls preload="none" src="'.e($u).'"></audio>';
+                    elseif(preg_match('~\.(mp4|webm)(?:[?#]|$)~i',$u))$html.='<video controls preload="metadata" src="'.e($u).'"></video>';
+                    else $html.='<iframe title="Video học liệu" src="'.e(yt_embed($u)).'" loading="lazy" allowfullscreen></iframe>';
+                    if($cap!==''||!empty($item['source']))$html.='<figcaption>'.e($cap).(!empty($item['source'])?'<small>Nguồn: '.e($item['source']).'</small>':'').'</figcaption>';
+                    $html.='</figure>';
+                }
+                $html.='</section>';
+                if(!empty($b['caption']))$html.='<p class="media-gallery-note">'.e($b['caption']).'</p>';
                 break;
             case 'gallery':
                 $items = array_values(array_filter($b['items'] ?? [], fn($it) => is_array($it) && trim((string)($it['url'] ?? '')) !== ''));
@@ -194,6 +216,7 @@ function link_places(string $html, array $places, array &$used = []): string {
 
 // Bộ trắc nghiệm tương tác: chấm ngay trên trang, hiện giải thích sau khi nộp
 function render_quiz(array $b): string {
+    static $instance=0;$instance++;
     $title = $b['title'] ?? 'Bộ câu hỏi trắc nghiệm';
     $html = '<section class="panel quiz-block" style="margin:22px 0"><h2 style="color:var(--blue)">❓ '.e($title).'</h2>';
     foreach (($b['questions'] ?? []) as $qi => $q) {
@@ -201,7 +224,7 @@ function render_quiz(array $b): string {
         $html .= '<p><strong>Câu '.($qi+1).'.</strong> '.e($q['q'] ?? '').'</p>';
         foreach (($q['options'] ?? []) as $oi => $opt) {
             $html .= '<label class="quiz-opt" style="display:flex;gap:8px;align-items:flex-start;margin:6px 0;padding:8px 10px;border:1px solid var(--line);border-radius:8px;cursor:pointer" data-oi="'.(int)$oi.'">'
-                   . '<input type="radio" name="qz'.$qi.'" value="'.(int)$oi.'" style="margin-top:3px;accent-color:var(--blue)">'
+                   . '<input type="radio" name="qz'.$instance.'-'.$qi.'" value="'.(int)$oi.'" style="margin-top:3px;accent-color:var(--blue)">'
                    . '<span><strong>'.e(mb_chr(65+$oi, 'UTF-8')).'.</strong> '.e($opt).'</span></label>';
         }
         $html .= '<input type="hidden" class="quiz-correct" value="'.(int)($q['correct'] ?? 0).'">';
@@ -216,8 +239,11 @@ function render_quiz(array $b): string {
 <!DOCTYPE html>
 <html lang="vi">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title><?= e($book['title']) ?> — Trình đọc</title><link rel="stylesheet" href="/assets/css/style.css"></head>
+<title><?= e($book['title']) ?> — Trình đọc</title><link rel="stylesheet" href="/assets/css/style.css"><style>
+.lesson-media-row{display:grid;gap:16px;margin:24px 0;align-items:start}.lesson-media-row.media-cols-1{grid-template-columns:minmax(0,1fr)}.lesson-media-row.media-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.lesson-media-row.media-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.lesson-media-row.media-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.lesson-media-row.media-cols-2.media-ratio-wide_left{grid-template-columns:2fr 1fr}.lesson-media-row.media-cols-2.media-ratio-wide_right{grid-template-columns:1fr 2fr}.page-content .lesson-media-row figure{margin:0;min-width:0}.page-content .lesson-media-row img{height:220px;width:100%;object-fit:var(--media-fit,contain);background:#f3f6fa}.lesson-media-row iframe,.lesson-media-row video{width:100%;aspect-ratio:16/9;border:0;border-radius:12px}.lesson-media-row audio{width:100%}.lesson-media-row figcaption small{display:block;font-size:.8em;font-weight:400;color:#566576}@media(max-width:600px){.lesson-media-row[class*="media-cols-"]{grid-template-columns:1fr!important}.page-content .lesson-media-row img{height:auto;max-height:420px}}
+</style></head>
 <body class="reader-body">
+<?php if($editorPreview): ?><div class="callout" style="margin:12px">Bản xem trước dành cho biên tập · nội dung chưa nhất thiết đã xuất bản. <a href="/admin/pages.php?book=<?= $bookId ?>&edit=<?= (int)$page['id'] ?>">Quay lại soạn bài</a></div><?php endif; ?>
 <header class="reader-header">
   <a class="back" href="/thu-vien.php">← Thư viện</a>
   <?php if (function_exists('brand_asset') && ($mark = brand_asset('logo-mark.svg'))): ?><img src="<?= e($mark) ?>" alt="" style="height:30px;width:30px;border-radius:8px"><?php endif; ?>

@@ -1,6 +1,8 @@
 <?php
 require __DIR__.'/_bootstrap.php';
-admin_header('Tổng quan', 'dashboard');
+admin_header('Không gian làm việc', 'dashboard');
+echo '<div class="admin-intro"><h2>Biên soạn học liệu, bắt đầu từ một cuốn sách</h2><p>Chọn sách → chọn bài → chèn nội dung và media → xem trước → lưu. Giữ nguyên tài liệu nguồn khi đối chiếu.</p></div><div class="admin-quicklinks"><a class="panel" href="books.php"><h2>📚 Mở sách để chỉnh sửa</h2><p>Tìm theo lớp và trạng thái, vào ngay mục lục sách.</p></a><a class="panel" href="media.php"><h2>▦ Chuẩn bị media</h2><p>Tải ảnh, video, âm thanh và bổ sung nguồn ghi công.</p></a><a class="panel" href="pages.php"><h2>✎ Soạn bài & bố cục</h2><p>Tạo hàng media 1–4 cột, xem trước và lưu phiên bản.</p></a></div>';
+
 
 $c = fn($q) => (int)db()->query($q)->fetchColumn();
 $stats = [
@@ -19,6 +21,10 @@ foreach ($stats as [$ic, $lbl, $num, $cls]) {
 }
 echo '</div>';
 
+$recent=db()->query("SELECT b.id,b.title,b.grade_id,(SELECT COUNT(*) FROM pages p WHERE p.book_id=b.id) page_count FROM books b ORDER BY updated_at DESC,id DESC LIMIT 6")->fetchAll();
+echo '<div class="panel"><h2>Sách cập nhật gần đây</h2><div class="recent-books">';
+foreach($recent as $book) echo '<a class="recent-book" href="pages.php?book='.(int)$book['id'].'"><strong>'.e($book['title']).'</strong><span>Lớp '.(int)$book['grade_id'].' · '.(int)$book['page_count'].' bài</span><b>Tiếp tục soạn →</b></a>';
+echo '</div></div>';
 echo '<div class="panel"><h2>Sách chờ duyệt</h2><table class="list"><tr><th>Tên</th><th>Lớp</th><th>Trạng thái</th></tr>';
 $rows = db()->query("SELECT b.id,b.title,b.status,g.name gn FROM books b LEFT JOIN grades g ON g.id=b.grade_id WHERE b.status='cho_duyet' LIMIT 10")->fetchAll();
 if (!$rows) echo '<tr><td colspan="3" style="color:var(--muted)">Không có gì chờ duyệt 🎉</td></tr>';

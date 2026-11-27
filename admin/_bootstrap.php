@@ -6,31 +6,28 @@ $U = ['name' => $_SESSION['name'], 'role' => $_SESSION['role']];
 
 function admin_header(string $title, string $active) {
     $U = $GLOBALS['U'];
-    $items = [
-        'dashboard' => ['📊', 'Tổng quan', 'index.php'],
-        'home'      => ['🏠', 'Trang chủ', 'home.php'],
-        'books'     => ['📚', 'Sách', 'books.php'],
-        'pages'     => ['📝', 'Trang sách', 'pages.php'],
-        'media'     => ['🖼️', 'Media', 'media.php'],
-        'places'    => ['🗺️', 'Địa điểm', 'places.php'],
-        'ai'        => ['🤖', 'AI tạo chủ đề', 'ai.php'],
-        'brand'     => ['🎨', 'Bộ nhận diện', 'brand.php'],
-        'questions' => ['❓', 'Câu hỏi', 'questions.php'],
-        'users'     => ['👥', 'Người dùng', 'users.php'],
-        'audit'     => ['🕘', 'Lịch sử', 'audit.php'],
+    $groups = [
+        'Không gian làm việc'=>['dashboard'=>['◫','Tổng quan','dashboard.php'],'books'=>['📚','Sách & học liệu','books.php'],'pages'=>['✎','Soạn bài & trang sách','pages.php'],'media'=>['▦','Thư viện media','media.php']],
+        'Học liệu bổ trợ'=>['places'=>['⌖','Địa điểm & bản đồ','places.php'],'questions'=>['?','Ngân hàng câu hỏi','questions.php']],
+        'Quản lý hệ thống'=>['settings'=>['⚙','Cài đặt & công cụ','settings.php'],'home'=>['⌂','Nội dung trang chủ','home.php'],'brand'=>['◈','Bộ nhận diện','brand.php'],'ai'=>['✦','Công cụ AI','ai.php'],'users'=>['♙','Tài khoản & quyền','users.php'],'audit'=>['↺','Lịch sử thao tác','audit.php']],
     ];
     echo '<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>'.e($title).' — Quản trị</title><link rel="stylesheet" href="/assets/css/style.css"><link rel="stylesheet" href="/assets/css/admin.css"></head>
-<body><div class="admin-layout">
+<title>'.e($title).' — Quản trị</title><link rel="stylesheet" href="/assets/css/style.css"><link rel="stylesheet" href="/assets/css/admin.css?v=2"></head>
+<body class="admin-body"><div class="admin-layout">
 <aside class="sidebar">
   <div class="brand"><span class="mark">📖</span><span class="txt">Quản trị GDDP</span></div>';
-    foreach ($items as $k => [$ic, $lbl, $href]) {
-        $cls = $k === $active ? 'item active' : 'item';
-        echo "<a class=\"$cls\" href=\"/admin/$href\">$ic<span class=\"txt\">$lbl</span></a>";
+    foreach ($groups as $label=>$items) {
+        echo '<div class="nav-group-label">'.e($label).'</div>';
+        foreach ($items as $key=>[$icon,$name,$href]) {
+            if (in_array($key,['settings','brand','users','audit'],true) && $U['role']!=='admin') continue;
+            if ($key==='ai' && $U['role']==='kiem_duyet') continue;
+            $class=$key===$active?'item active':'item';
+            echo '<a class="'.e($class).'" href="/admin/'.e($href).'"'.($key===$active?' aria-current="page"':'').'><span aria-hidden="true">'.$icon.'</span><span class="txt">'.e($name).'</span></a>';
+        }
     }
     echo '</aside><main class="main-area">
 <div class="topbar"><h1>'.e($title).'</h1>
-<div class="toolbar"><span style="color:var(--muted);font-size:14px">'.e($U['name']).' ('.e($U['role']).')</span>
+<div class="toolbar"><span style="color:var(--muted);font-size:14px">'.e($U['name']).' ('.e(['admin'=>'Quản trị','bien_tap'=>'Biên tập','kiem_duyet'=>'Kiểm duyệt'][$U['role']]??$U['role']).')</span>
 <a class="btn gray sm" href="/">Xem site</a><a class="btn red sm" href="index.php?logout=1">Thoát</a></div></div>';
 }
 function admin_footer() { echo '</main></div></body></html>'; }
@@ -43,4 +40,18 @@ function require_role(array $roles) {
 function audit(string $action, string $entity, ?int $id = null, ?string $detail = null) {
     db()->prepare("INSERT INTO audit_log (user_id, action, entity, entity_id, detail) VALUES (?,?,?,?,?)")
        ->execute([$_SESSION['uid'], $action, $entity, $id, $detail]);
+}
+
+function admin_csrf_token(): string {
+    if (empty($_SESSION['editor_csrf'])) $_SESSION['editor_csrf']=bin2hex(random_bytes(24));
+    return $_SESSION['editor_csrf'];
+}
+function admin_csrf_field(): string { return '<input type="hidden" name="_csrf" value="'.e(admin_csrf_token()).'">'; }
+function admin_verify_csrf(): void {
+    if (!hash_equals(admin_csrf_token(),(string)($_POST['_csrf']??''))) {
+        http_response_code(403);
+        if (str_contains($_SERVER['HTTP_ACCEPT']??'','application/json') || basename($_SERVER['SCRIPT_NAME']??'')==='upload.php') echo json_encode(['ok'=>false,'error'=>'Phiên làm việc đã thay đổi. Tải lại trang trước khi lưu.'],JSON_UNESCAPED_UNICODE);
+        else echo 'Phiên làm việc đã thay đổi. Tải lại trang trước khi lưu; bản nháp trong tab vẫn được giữ.';
+        exit;
+    }
 }

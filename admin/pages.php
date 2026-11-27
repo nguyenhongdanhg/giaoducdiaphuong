@@ -1,27 +1,42 @@
 <?php
 require __DIR__.'/_bootstrap.php';
-if (!isset($_SESSION['uid'])) { header('Location: index.php'); exit; }
+require_role(['admin','bien_tap','kiem_duyet']);
+if ($_SERVER['REQUEST_METHOD'] === 'POST') admin_verify_csrf();
 
 $msg = null; $err = null;
 $books = db()->query("SELECT id,title FROM books ORDER BY title")->fetchAll();
 $bookId = (int)($_GET['book'] ?? ($_POST['book_id'] ?? 0));
 
-// Kéo-thả sắp xếp lại thứ tự trang (gọi bằng fetch từ JS) — phải chạy trước khi render header
+// Reorder the complete book inside one transaction, with membership checks.
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['reorder'])) {
     header('Content-Type: application/json; charset=utf-8');
-    $order = json_decode($_POST['reorder'] ?? '[]', true);
-    if (!is_array($order)) { echo json_encode(['ok'=>false]); exit; }
-    // Gán số tạm âm để tránh đụng ràng buộc duy nhất (book_id, page_no), rồi mới gán số thật
-    $st = db()->prepare("UPDATE pages SET page_no=? WHERE id=? AND book_id=".$bookId);
-    $i = 0;
-    foreach ($order as $id) $st->execute([--$i, (int)$id]);
-    $i = 0;
-    foreach ($order as $id) $st->execute([++$i, (int)$id]);
-    audit('sua', 'page', 0, 'Sắp xếp lại thứ tự trang sách #'.$bookId);
-    echo json_encode(['ok'=>true]); exit;
+    try {
+        $order = json_decode($_POST['reorder'], true, 512, JSON_THROW_ON_ERROR);
+        if (!is_array($order) || !$bookId) throw new RuntimeException('Thiếu sách hoặc danh sách bài.');
+        $order = array_map('intval', $order);
+        db()->beginTransaction();
+        $q = db()->prepare('SELECT id FROM pages WHERE book_id=? ORDER BY page_no FOR UPDATE');
+        $q->execute([$bookId]); $actual = array_map('intval', $q->fetchAll(PDO::FETCH_COLUMN));
+        $check = $order; sort($check); $expected = $actual; sort($expected);
+        if ($check !== $expected || count(array_unique($order)) !== count($order)) throw new RuntimeException('Danh sách đã thay đổi. Hãy tải lại trang.');
+        $q = db()->prepare('UPDATE pages SET page_no=? WHERE id=? AND book_id=?');
+        foreach ($order as $i=>$id) $q->execute([-($i+1), $id, $bookId]);
+        foreach ($order as $i=>$id) $q->execute([$i+1, $id, $bookId]);
+        audit('sap_xep', 'book', $bookId);
+        db()->commit(); echo json_encode(['ok'=>true]);
+    } catch (Throwable $ex) {
+        if (db()->inTransaction()) db()->rollBack();
+        http_response_code(409); echo json_encode(['ok'=>false,'error'=>$ex->getMessage()],JSON_UNESCAPED_UNICODE);
+    }
+    exit;
 }
-
-admin_header('Trang sách', 'pages');
+function page_revision(array $page, string $note): void {
+    db()->prepare('INSERT INTO book_versions (book_id,snapshot,note,created_by) VALUES (?,?,?,?)')
+       ->execute([$page['book_id'], json_encode(['page'=>$page],JSON_UNESCAPED_UNICODE|JSON_THROW_ON_ERROR), $note, $_SESSION['uid']]);
+}
+function page_fingerprint(array $p): string {
+    return hash('sha256', json_encode([$p['title'],$p['content'],(int)$p['needs_review']]));
+}
 
 // Chuẩn hóa 1 khối nội dung từ JSON do trình soạn thảo gửi lên; trả về null nếu khối rỗng/không hợp lệ
 function block_sanitize($b): ?array {
@@ -36,6 +51,17 @@ function block_sanitize($b): ?array {
             $url = trim((string)($b['url'] ?? ($b['text'] ?? '')));
             if ($url === '') return null;
             return ['type' => $t, 'url' => $url, 'caption' => trim((string)($b['caption'] ?? ''))];
+        case 'media_row':
+            $items = [];
+            foreach ((array)($b['items'] ?? []) as $it) {
+                if (!is_array($it)) continue;
+                $url = trim((string)($it['url'] ?? ''));
+                if ($url === '') continue;
+                if (!preg_match('~^(https?://|/(?!/))~i', $url)) throw new RuntimeException('Media phải dùng URL http(s) hoặc đường dẫn nội bộ.');
+                $items[] = ['type'=>in_array($it['type'] ?? '', ['image','video','audio'],true)?$it['type']:'image', 'url'=>$url, 'caption'=>(string)($it['caption'] ?? ''), 'source'=>(string)($it['source'] ?? '')];
+            }
+            if (!$items) return null;
+            return ['type'=>'media_row','columns'=>max(1,min(4,(int)($b['columns'] ?? 2))), 'ratio'=>in_array($b['ratio'] ?? '', ['equal','wide_left','wide_right'],true)?$b['ratio']:'equal', 'fit'=>($b['fit'] ?? '')==='cover'?'cover':'contain', 'caption'=>(string)($b['caption'] ?? ''), 'items'=>$items];
         case 'gallery':
             $items = [];
             foreach ((array)($b['items'] ?? []) as $it) {
@@ -66,48 +92,91 @@ function block_sanitize($b): ?array {
             if (!$qs) return null;
             return ['type' => 'quiz', 'title' => trim((string)($b['title'] ?? '')) ?: 'Bộ câu hỏi trắc nghiệm', 'questions' => $qs];
     }
-    return null;
+    throw new RuntimeException('Có loại khối chưa được hỗ trợ. Nội dung chưa được lưu để tránh mất dữ liệu.');
 }
 
-// Lưu trang
+// Save with conflict protection and a snapshot of the exact previous content.
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['save_page'])) {
-    $pid = (int)($_POST['page_id'] ?? 0);
-    $blocks = [];
-    foreach ((array)($_POST['block_json'] ?? []) as $raw) {
-        $b = block_sanitize(json_decode((string)$raw, true));
-        if ($b) $blocks[] = $b;
+    try {
+        $pid = (int)($_POST['page_id'] ?? 0);
+        $wasNew=$pid===0;
+        if (!$bookId) throw new RuntimeException('Chưa chọn sách.');
+        if ((int)($_POST['block_count']??-1)!==count((array)($_POST['block_json']??[]))) throw new RuntimeException('Dữ liệu bài chưa đầy đủ. Giữ bản nháp và kiểm tra giới hạn max_input_vars của hosting.');
+        $blocks = [];
+        foreach ((array)($_POST['block_json'] ?? []) as $raw) {
+            $block = block_sanitize(json_decode((string)$raw,true,512,JSON_THROW_ON_ERROR));
+            if ($block !== null) $blocks[] = $block;
+        }
+        $json = json_encode($blocks, JSON_UNESCAPED_UNICODE|JSON_THROW_ON_ERROR);
+        $title = trim($_POST['title'] ?? '');
+        if ($title === '' || mb_strlen($title)>200) throw new RuntimeException('Tiêu đề cần từ 1 đến 200 ký tự.');
+        $needs = isset($_POST['needs_review']) ? 1 : 0;
+        db()->beginTransaction();
+        $lock = db()->prepare('SELECT id FROM books WHERE id=? FOR UPDATE'); $lock->execute([$bookId]);
+        if (!$lock->fetch()) throw new RuntimeException('Không tìm thấy sách.');
+        if ($pid) {
+            $q=db()->prepare('SELECT * FROM pages WHERE id=? AND book_id=? FOR UPDATE'); $q->execute([$pid,$bookId]); $old=$q->fetch();
+            if (!$old || !hash_equals(page_fingerprint($old),(string)($_POST['version_token'] ?? ''))) throw new RuntimeException('Bài đã được sửa ở cửa sổ khác. Bản nháp của bạn được giữ trên trình duyệt; hãy tải lại và đối chiếu trước khi lưu.');
+            page_revision($old,'page_edit:'.$pid);
+            db()->prepare('UPDATE pages SET title=?,content=?,needs_review=? WHERE id=? AND book_id=?')->execute([$title,$json,$needs,$pid,$bookId]);
+        } else {
+            $q=db()->prepare('SELECT COALESCE(MAX(page_no),0)+1 FROM pages WHERE book_id=?'); $q->execute([$bookId]); $no=(int)$q->fetchColumn();
+            db()->prepare("INSERT INTO pages (book_id,page_no,title,content,needs_review,status) VALUES (?,?,?,?,?,'nhap')")->execute([$bookId,$no,$title,$json,$needs]);
+            $pid=(int)db()->lastInsertId();
+        }
+        db()->prepare('UPDATE books SET updated_at=CURRENT_TIMESTAMP WHERE id=?')->execute([$bookId]);
+        audit('luu_bai','page',$pid,$title); db()->commit();
+        header('Location: pages.php?book='.$bookId.'&edit='.$pid.'&saved=1'.($wasNew?'&from_new=1':'')); exit;
+    } catch (Throwable $ex) {
+        if (db()->inTransaction()) db()->rollBack();
+        $err=$ex instanceof PDOException?'Không lưu được. Vui lòng kiểm tra dữ liệu và thử lại; bản nháp vẫn được giữ.':$ex->getMessage();
     }
-    $json = json_encode($blocks, JSON_UNESCAPED_UNICODE);
-    $title = trim($_POST['title'] ?? '');
-    $needs = isset($_POST['needs_review']) ? 1 : 0;
-    if ($pid) {
-        db()->prepare("UPDATE pages SET title=?, content=?, needs_review=? WHERE id=?")->execute([$title, $json, $needs, $pid]);
-        audit('sua', 'page', $pid, $title);
-    } else {
-        $pageNo = (int)$_POST['page_no'];
-        db()->prepare("INSERT INTO pages (book_id,page_no,title,content,needs_review,status) VALUES (?,?,?,?,?,'nhap')")
-           ->execute([$bookId, $pageNo, $title, $json, $needs]);
-        audit('tao', 'page', (int)db()->lastInsertId(), $title);
-    }
-    flash('Đã lưu trang.');
-    header('Location: pages.php?book='.$bookId.($pid ? '&edit='.$pid : '')); exit;
 }
-
-// Xóa trang
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['delete_page'])) {
-    db()->prepare("DELETE FROM pages WHERE id=?")->execute([(int)$_POST['delete_page']]);
-    audit('xoa', 'page', (int)$_POST['delete_page']);
-    flash('Đã xóa trang.');
-    header('Location: pages.php?book='.$bookId); exit;
+    require_role(['admin']);
+    try {
+        db()->beginTransaction();
+        $q=db()->prepare('SELECT * FROM pages WHERE id=? AND book_id=? FOR UPDATE'); $q->execute([(int)$_POST['delete_page'],$bookId]); $old=$q->fetch();
+        if (!$old) throw new RuntimeException('Không tìm thấy bài.');
+        page_revision($old,'page_delete:'.$old['id']);
+        db()->prepare('DELETE FROM pages WHERE id=? AND book_id=?')->execute([$old['id'],$bookId]);
+        audit('xoa','page',$old['id']); db()->commit();
+        header('Location: pages.php?book='.$bookId); exit;
+    } catch (Throwable $ex) { if(db()->inTransaction())db()->rollBack(); $err='Không xóa được bài.'; }
+}
+if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['restore_revision'])) {
+    try {
+        db()->beginTransaction();
+        $q=db()->prepare('SELECT * FROM book_versions WHERE id=? AND book_id=?'); $q->execute([(int)$_POST['restore_revision'],$bookId]); $v=$q->fetch();
+        $snapshot=$v?json_decode($v['snapshot'],true):null; $restore=$snapshot['page']??null;
+        if (!$restore || (int)$restore['book_id']!==$bookId) throw new RuntimeException('Phiên bản không hợp lệ.');
+        $q=db()->prepare('SELECT * FROM pages WHERE id=? AND book_id=? FOR UPDATE'); $q->execute([(int)$restore['id'],$bookId]); $old=$q->fetch();
+        if (!$old || !hash_equals(page_fingerprint($old),(string)($_POST['version_token']??''))) throw new RuntimeException('Bài đã thay đổi. Tải lại trước khi khôi phục.');
+        page_revision($old,'page_restore:'.$old['id']);
+        db()->prepare('UPDATE pages SET title=?,content=?,needs_review=? WHERE id=? AND book_id=?')->execute([$restore['title'],$restore['content'],$restore['needs_review'],$old['id'],$bookId]);
+        db()->prepare('UPDATE books SET updated_at=CURRENT_TIMESTAMP WHERE id=?')->execute([$bookId]);
+        audit('khoi_phuc','page',$old['id']);db()->commit();
+        header('Location: pages.php?book='.$bookId.'&edit='.$old['id'].'&saved=1');exit;
+    }catch(Throwable $ex){if(db()->inTransaction())db()->rollBack();$err='Không khôi phục được: '.$ex->getMessage();}
 }
 
 $editPage = null; $pages = [];
 if ($bookId) {
     $st = db()->prepare("SELECT * FROM pages WHERE book_id=? ORDER BY page_no"); $st->execute([$bookId]); $pages = $st->fetchAll();
     if (isset($_GET['edit'])) {
-        foreach ($pages as $p) if ($p['id'] === (int)$_GET['edit']) $editPage = $p;
+        foreach ($pages as $p) if ((int)$p['id'] === (int)$_GET['edit']) $editPage = $p;
     }
 }
+// Keep submitted edits visible after a validation error.
+if ($err && isset($_POST['save_page'])) {
+    $editPage = $editPage ?: ['id'=>(int)($_POST['page_id']??0),'page_no'=>(int)($_POST['page_no']??1),'content'=>'[]'];
+    $editPage['title']=$_POST['title']??'';
+    $editPage['needs_review']=isset($_POST['needs_review'])?1:0;
+    $editPage['content']='['.implode(',',(array)($_POST['block_json']??[])).']';
+}
+admin_header('Biên soạn bài & trang sách','pages');
+flash($err,true);
+if (isset($_GET['saved'])) flash('Đã lưu bài. Phiên bản trước được giữ trong lịch sử.');
 // Khối cũ lưu dạng {type,text} → quy về dạng mới để trình soạn thảo hiểu
 $blocks = $editPage ? (json_decode($editPage['content'], true) ?: []) : [];
 $blocks = array_map(function ($b) {
@@ -126,6 +195,7 @@ $blockTypes = [
     'image'     => '🖼️ Ảnh (kèm chú thích)',
     'video'     => '🎬 Video (kèm chú thích)',
     'audio'     => '🎧 Âm thanh (kèm chú thích)',
+    'media_row' => '▦ Hàng media (1–4 cột)',
     'gallery'   => '🖼️ Thư viện ảnh (nhiều ảnh)',
     'html'      => '🧩 HTML tự do',
     'quiz'      => '❓ Bộ câu hỏi trắc nghiệm',
@@ -139,10 +209,10 @@ $blockTypes = [
 $mediaAll = [];
 try { $mediaAll = db()->query("SELECT id,url,type,caption FROM media ORDER BY id DESC LIMIT 300")->fetchAll(); } catch (PDOException $ex) {}
 ?>
-<div class="panel">
+<div class="panel book-selector">
   <h2>Chọn sách để soạn trang</h2>
   <form method="get" class="toolbar">
-    <select class="sel" name="book" onchange="this.form.submit()">
+    <input class="txt" id="bookSearch" type="search" placeholder="Gõ tên sách để lọc…" aria-label="Lọc sách"><select class="sel" id="bookSelect" name="book" onchange="this.form.submit()">
       <option value="">— Chọn sách —</option>
       <?php foreach ($books as $b): ?><option value="<?= $b['id'] ?>" <?= $bookId===(int)$b['id']?'selected':'' ?>><?= e($b['title']) ?></option><?php endforeach; ?>
     </select>
@@ -153,14 +223,18 @@ try { $mediaAll = db()->query("SELECT id,url,type,caption FROM media ORDER BY id
 <div class="panel">
   <h2><?= $editPage ? '✏️ Sửa bài #'.(int)$editPage['page_no'] : '➕ Thêm bài mới' ?></h2>
   <form method="post" id="pageForm">
+    <?= admin_csrf_field() ?>
+    <input type="hidden" name="block_count" value="0">
+    <input type="hidden" name="version_token" value="<?= e($err ? (string)($_POST['version_token']??'') : ($editPage ? page_fingerprint($editPage) : '')) ?>">
+    <div class="editor-commandbar"><span id="draftStatus" role="status">Sẵn sàng soạn thảo</span><div class="toolbar"><button type="button" class="btn gray sm" id="previewDraft">Xem trước bản đang sửa</button><button class="btn" name="save_page" value="1">Lưu bài <kbd>⌘/Ctrl S</kbd></button></div></div>
     <input type="hidden" name="book_id" value="<?= $bookId ?>">
     <input type="hidden" name="page_id" value="<?= (int)($editPage['id'] ?? 0) ?>">
     <div class="form-grid">
-      <label class="f">Số bài <input class="txt" type="number" name="page_no" value="<?= (int)($editPage['page_no'] ?? (count($pages)+1)) ?>" <?= $editPage?'readonly':'' ?>></label>
-      <label class="f">Tiêu đề bài <input class="txt" name="title" value="<?= e($editPage['title'] ?? '') ?>" required></label>
+      <label class="f">Số thứ tự (tự động) <input class="txt" type="number" name="page_no" value="<?= (int)($editPage['page_no'] ?? (count($pages)+1)) ?>" readonly></label>
+      <label class="f">Tiêu đề bài <input class="txt" name="title" maxlength="200" value="<?= e($editPage['title'] ?? '') ?>" required></label>
     </div>
     <p style="margin:14px 0 6px;font-weight:600;font-size:13.5px">Nội dung dạng khối — bấm nút để chèn khối mới, kéo biểu tượng ⠿ để sắp xếp lại:</p>
-    <div class="blocks-editor" id="blocks"></div>
+    <div class="editor-tools toolbar"><button type="button" class="btn gray sm" id="collapseBlocks">Thu gọn khối</button><button type="button" class="btn gray sm" id="expandBlocks">Mở tất cả</button><button type="button" class="btn gray sm" onclick="addBlock('media_row')">▦ Thêm hàng media</button></div><div class="blocks-editor" id="blocks"></div>
     <div class="toolbar" style="flex-wrap:wrap;gap:8px;border:1px dashed var(--line);border-radius:12px;padding:10px;background:var(--bg,#f6f8fc)">
       <span style="font-weight:600;font-size:13px;color:var(--muted)">➕ Chèn khối:</span>
       <?php foreach ($blockTypes as $v=>$l): ?>
@@ -174,13 +248,13 @@ try { $mediaAll = db()->query("SELECT id,url,type,caption FROM media ORDER BY id
     <div class="toolbar" style="margin-top:14px">
       <button class="btn" name="save_page" value="1">💾 Lưu bài</button>
       <?php if ($editPage): ?><a class="btn gray" href="pages.php?book=<?= $bookId ?>">Bỏ sửa</a><?php endif; ?>
-      <a class="btn gray" href="../doc.php?book=<?= $bookId ?>" target="_blank">👁 Xem trước trên website</a>
+      <?php if ($editPage): ?><a class="btn gray" href="/doc.php?book=<?= $bookId ?>&p=<?= (int)$editPage['page_no'] ?>&preview=1" target="_blank" rel="noopener">Mở bản đã lưu trên website</a><?php endif; ?>
     </div>
   </form>
 </div>
 
 <div class="panel" id="pageListPanel">
-  <h2>Bài của sách (<?= count($pages) ?>)</h2>
+  <h2>Mục lục sách · <?= count($pages) ?> bài</h2><a class="btn sm" href="pages.php?book=<?= $bookId ?>">＋ Thêm bài mới</a><input class="txt" id="pageSearch" type="search" placeholder="Tìm bài theo tên hoặc số bài…" aria-label="Tìm bài trong sách">
   <p style="color:var(--muted);font-size:13.5px;margin:0 0 12px">Kéo thẻ bài lên xuống để sắp xếp thứ tự — hệ thống tự lưu ngay.</p>
   <div id="pageList" style="display:flex;flex-direction:column;gap:8px">
   <?php foreach ($pages as $p): ?>
@@ -194,13 +268,17 @@ try { $mediaAll = db()->query("SELECT id,url,type,caption FROM media ORDER BY id
     </div>
     <div class="toolbar" style="flex:none">
       <a class="btn sm" href="pages.php?book=<?= $bookId ?>&edit=<?= $p['id'] ?>">Sửa</a>
-      <form method="post" onsubmit="return confirm('Xóa bài này?')"><input type="hidden" name="book_id" value="<?= $bookId ?>"><button class="btn red sm" name="delete_page" value="<?= $p['id'] ?>">Xóa</button></form>
+      <?php if ($U['role']==='admin'): ?><form method="post" onsubmit="return confirm('Xóa bài này?')"><?= admin_csrf_field() ?><input type="hidden" name="book_id" value="<?= $bookId ?>"><button class="btn red sm" name="delete_page" value="<?= $p['id'] ?>">Xóa</button></form><?php endif; ?>
     </div>
   </div>
   <?php endforeach; ?>
   </div>
 </div>
 
+<?php if ($editPage && !$err): $revisions=db()->prepare("SELECT id,snapshot,created_at FROM book_versions WHERE book_id=? AND note IN (?,?) ORDER BY id DESC LIMIT 12");$revisions->execute([$bookId,'page_edit:'.$editPage['id'],'page_restore:'.$editPage['id']]); ?>
+<details class="panel revision-panel"><summary>Lịch sử bài · khôi phục phiên bản trước</summary><p class="help">Mỗi lần lưu đều giữ nguyên bản trước. Khôi phục cũng tạo một bản sao lưu.</p>
+<?php foreach($revisions->fetchAll() as $revision): ?><form method="post" class="toolbar"><?= admin_csrf_field() ?><input type="hidden" name="book_id" value="<?= $bookId ?>"><input type="hidden" name="version_token" value="<?= e(page_fingerprint($editPage)) ?>"><span><?= e($revision['created_at']) ?></span><button class="btn gray sm" name="restore_revision" value="<?= (int)$revision['id'] ?>" onclick="return confirm('Khôi phục nội dung bản này? Bản hiện tại sẽ được sao lưu.');">Khôi phục bản này</button></form><?php endforeach; ?></details>
+<?php endif; ?>
 <style>
 .block-row{border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:10px;background:#fff;transition:box-shadow .15s,border-color .15s}
 .block-row.dragging{opacity:.45;border-style:dashed}
@@ -221,10 +299,14 @@ try { $mediaAll = db()->query("SELECT id,url,type,caption FROM media ORDER BY id
 </style>
 
 <script>
+const EDITOR_CSRF=<?= json_encode(admin_csrf_token()) ?>;
+const EDITOR_CONTEXT=<?= json_encode(['uid'=>$_SESSION['uid'],'book'=>$bookId,'page'=>(int)($editPage['id']??0),'columns'=>(int)setting('editor_columns','2'),'saved'=>isset($_GET['saved']),'fromNew'=>isset($_GET['from_new'])],JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT) ?>;
+</script><script src="/assets/js/editor-workspace.js?v=1"></script>
+<script>
 const BLOCK_LABELS = {
   title:'🏷️ Tiêu đề bài', heading:'🔖 Tiêu đề mục', paragraph:'📝 Đoạn văn',
   image:'🖼️ Ảnh (kèm chú thích)', video:'🎬 Video (kèm chú thích)', audio:'🎧 Âm thanh (kèm chú thích)',
-  gallery:'🖼️ Thư viện ảnh (nhiều ảnh)', html:'🧩 HTML tự do',
+  media_row:'▦ Hàng media (1–4 cột)', gallery:'🖼️ Thư viện ảnh (nhiều ảnh)', html:'🧩 HTML tự do',
   quiz:'❓ Bộ câu hỏi trắc nghiệm', list:'📋 Danh sách (mỗi dòng một ý)', quote:'❝ Trích dẫn',
   table:'📊 Bảng (ô cells ngăn bằng |)', callout:'🔍 Khối chú ý (cần kiểm tra)', divider:'➖ Đường kẻ ngắn'
 };
@@ -234,10 +316,10 @@ const HINTS = {
   list:'Mỗi dòng một ý danh sách…', table:'Mỗi dòng một hàng, các ô ngăn bằng | (hàng đầu là tiêu đề cột)…'
 };
 
-function esc(s){ const d=document.createElement('div'); d.textContent=s==null?'':s; return d.innerHTML; }
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 
 // ----- thư viện media -----
-const MEDIA = <?= json_encode($mediaAll, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?>;
+const MEDIA = <?= json_encode($mediaAll, JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) ?>;
 
 function pickMedia(cb, multi){
   let box = document.getElementById('mediaPicker');
@@ -255,17 +337,19 @@ function pickMedia(cb, multi){
       if (e.target === box || e.target.id === 'mpClose') { box.remove(); return; }
       const cell = e.target.closest('[data-mp-url]');
       if (!cell) return;
-      cb(cell.dataset.mpUrl, cell.dataset.mpCaption || '');
+      box.onPick(cell.dataset.mpUrl, cell.dataset.mpCaption || '', cell.dataset.mpType || 'image');
       if (!box.dataset.multi) box.remove();
     });
   }
+  box.onPick=cb;
   box.dataset.multi = multi ? '1' : '';
+  setupMediaPicker(box);
   const grid = box.querySelector('#mpGrid');
   if (!MEDIA.length) {
     grid.innerHTML = '<div style="color:#667">Thư viện đang trống — vào mục <b>Media &amp; tài nguyên</b> để tải ảnh/video/âm thanh lên.</div>';
     return;
   }
-  grid.innerHTML = MEDIA.map(m => `<button type="button" data-mp-url="${esc(m.url)}" data-mp-caption="${esc(m.caption||'')}"
+  grid.innerHTML = MEDIA.map(m => `<button type="button" data-mp-url="${esc(m.url)}" data-mp-caption="${esc(m.caption||'')}" data-mp-type="${esc(m.type)}"
     style="border:1px solid var(--line);border-radius:10px;background:#fff;padding:6px;text-align:left;cursor:pointer">
     ${m.type==='image' ? `<img src="${esc(m.url)}" alt="" style="width:100%;height:76px;object-fit:cover;border-radius:6px">` : `<div style="height:76px;display:grid;place-items:center;font-size:22px">${m.type==='video'?'🎬':'🎧'}</div>`}
     <div style="font-size:11px;color:#556;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(m.caption || m.url.split('/').pop())}</div></button>`).join('');
@@ -294,7 +378,8 @@ function ytEmbed(url){
 function buildRow(block){
   const d = document.createElement('div');
   d.className = 'block-row';
-  d.draggable = true;
+  d.draggable = false;
+  d.dataset.kind = block.type || 'paragraph';
   const t = block.type || 'paragraph';
   let body = '';
 
@@ -306,6 +391,8 @@ function buildRow(block){
       <input class="txt" data-field="url" placeholder="Dán URL ${hint} (https://…) hoặc chọn từ thư viện" value="${esc(block.url||'')}">
       <input class="txt" data-field="caption" placeholder="Chú thích dưới ${hint} (không bắt buộc)" value="${esc(block.caption||'')}">
       <div><button type="button" class="btn gray sm" data-act="pick">🗂 Chọn từ thư viện media</button></div>`;
+  } else if (t === 'media_row') {
+    body = mediaRowFields(block);
   } else if (t === 'gallery') {
     body = `
       <input class="txt" data-field="caption" placeholder="Ghi chú chung dưới thư viện ảnh (không bắt buộc)" value="${esc(block.caption||'')}">
@@ -331,17 +418,21 @@ function buildRow(block){
       <select class="sel">${Object.entries(BLOCK_LABELS).map(([v,l])=>`<option value="${v}" ${v===t?'selected':''}>${l}</option>`).join('')}</select>
       <button type="button" class="btn gray sm" data-act="up" title="Đưa lên">↑</button>
       <button type="button" class="btn gray sm" data-act="down" title="Đưa xuống">↓</button>
-      <button type="button" class="btn red sm" data-act="del">Xóa khối</button>
+      <button type="button" class="btn gray sm" data-act="duplicate">Nhân bản</button><button type="button" class="btn gray sm" data-act="insert">Chèn dưới</button><button type="button" class="btn red sm" data-act="del">Xóa khối</button>
     </div>
     <div class="block-body">${body}</div>
     <div class="block-preview"></div>`;
 
+  d.querySelector('.drag-handle').draggable=true;
   d.querySelector('select').value = t;
-  d.querySelector('select').addEventListener('change', () => rebuildRow(d, {type: d.querySelector('select').value}));
+  d.querySelector('select').addEventListener('change', () => {const next=d.querySelector('select').value;d.querySelector('select').value=t;if(confirm('Đổi loại khối sẽ thay nội dung khối này. Tiếp tục?'))rebuildRow(d,{type:next});});
   d.querySelector('[data-act=up]').addEventListener('click', () => moveRow(d, -1));
   d.querySelector('[data-act=down]').addEventListener('click', () => moveRow(d, 1));
-  d.querySelector('[data-act=del]').addEventListener('click', () => { if (confirm('Xóa khối này?')) d.remove(), updateWordCount(); });
+  d.querySelector('[data-act=del]').addEventListener('click', () => { if (confirm('Xóa khối này?')) d.remove(), updateWordCount(), markDirty(); });
 
+  d.querySelector('[data-act=duplicate]').addEventListener('click',()=>{d.after(buildRow(collectBlock(d)));markDirty();});
+  d.querySelector('[data-act=insert]').addEventListener('click',()=>{d.after(buildRow({type:'paragraph',text:''}));markDirty();});
+  if (t === 'media_row') initMediaRow(d,block);
   if (t === 'quiz') {
     const list = d.querySelector('.qz-list');
     (block.questions && block.questions.length ? block.questions : [{q:'',options:['','','',''],correct:0,explain:''}])
@@ -353,7 +444,7 @@ function buildRow(block){
       if (e.target.dataset.act === 'addopt') {
         const item = e.target.closest('.qz-item');
         const opts = item.querySelector('.opts'); const n = opts.children.length;
-        if (n < 6) { opts.appendChild(buildOpt('', 0, n)); syncPreview(d); }
+        if (n < 6) { const opt=buildOpt('', 0, n);opt.querySelector('input[type=radio]').name=item.dataset.radioName;opts.appendChild(opt); syncPreview(d); }
       }
       if (e.target.dataset.act === 'delopt') { const opts = e.target.closest('.opts'); if (opts.children.length > 2) { e.target.closest('.opt-row').remove(); renumberOpts(opts); syncPreview(d); } }
     });
@@ -368,6 +459,7 @@ function buildRow(block){
   }
   d.querySelector('.block-body').addEventListener('click', e => {
     const act = e.target.dataset.act;
+    if (act === 'addq') { d.querySelector('.qz-list').appendChild(buildQuestion({q:'',options:['','','',''],correct:0,explain:''})); syncPreview(d); }
     if (act === 'pick') pickMedia((url, cap) => {
       d.querySelector('[data-field=url]').value = url;
       const c = d.querySelector('[data-field=caption]'); if (cap && !c.value) c.value = cap;
@@ -395,6 +487,7 @@ function buildOpt(val, correct, idx){
 function renumberOpts(opts){
   [...opts.children].forEach((r,i)=>{ r.querySelector('span').textContent = String.fromCharCode(65+i); r.querySelector('[data-opt]').placeholder = 'Nội dung đáp án '+String.fromCharCode(65+i)+'…'; });
 }
+let questionSerial=0;
 function buildQuestion(q){
   const div = document.createElement('div');
   div.className = 'qz-item';
@@ -409,12 +502,15 @@ function buildQuestion(q){
     <input class="txt" data-explain value="${esc(q.explain||'')}">
     <div style="margin-top:6px;text-align:right"><button type="button" class="btn red sm" data-act="delq">Xóa câu hỏi</button></div>`;
   const box = div.querySelector('.opts');
+  div.dataset.radioName='answer-'+(++questionSerial);
   opts.forEach((o,i)=> box.appendChild(buildOpt(o, (q.correct|0)===i, i)));
+  box.querySelectorAll('input[type=radio]').forEach(r=>r.name=div.dataset.radioName);
   return div;
 }
 
-function rebuildRow(row, block){ const fresh = buildRow(block); row.replaceWith(fresh); updateWordCount(); }
+function rebuildRow(row, block){ const fresh=buildRow(block);row.replaceWith(fresh);updateWordCount();markDirty(); }
 function moveRow(row, dir){
+  markDirty();
   if (dir < 0 && row.previousElementSibling) row.parentNode.insertBefore(row, row.previousElementSibling);
   else if (dir > 0 && row.nextElementSibling) row.parentNode.insertBefore(row.nextElementSibling, row);
 }
@@ -425,6 +521,7 @@ function collectBlock(row){
   const get = f => row.querySelector(`[data-field="${f}"]`)?.value ?? '';
   if (['title','heading','paragraph','quote','callout','list','table'].includes(t)) return {type:t, text:get('text')};
   if (t === 'image' || t === 'video' || t === 'audio') return {type:t, url:get('url'), caption:get('caption')};
+  if (t === 'media_row') return collectMediaRow(row);
   if (t === 'gallery') {
     return {type:t, caption:get('caption'),
       items: [...row.querySelectorAll('.gal-item')].map(it => ({
@@ -461,6 +558,8 @@ function syncPreview(row){
     html = `<iframe src="${esc(ytEmbed(b.url))}" style="width:100%;aspect-ratio:16/9;border:0;border-radius:8px" loading="lazy"></iframe>` + (b.caption?`<div style="color:#667">🎬 ${esc(b.caption)}</div>`:'');
   } else if (t === 'audio' && (b.url||'').trim()) {
     html = `<audio controls src="${esc(b.url)}" style="width:100%"></audio>` + (b.caption?`<div style="color:#667">🎧 ${esc(b.caption)}</div>`:'');
+  } else if (t === 'media_row') {
+    html = previewMediaRow(b);
   } else if (t === 'gallery') {
     const its = b.items || [];
     html = its.length
@@ -501,6 +600,7 @@ function addBlock(type){
   };
   const row = buildRow(seeds[type] || {type});
   document.getElementById('blocks').appendChild(row);
+  markDirty();
   row.scrollIntoView({behavior:'smooth', block:'center'});
   const first = row.querySelector('textarea,input.txt');
   if (first) first.focus();
@@ -519,7 +619,7 @@ function updateWordCount(){
 // Kéo-thả khối nội dung (HTML5 drag trên chính .block-row)
 const blocksEl = document.getElementById('blocks');
 blocksEl.addEventListener('dragstart', e => {
-  const row = e.target.closest('.block-row'); if (!row) return;
+  const row = e.target.closest('.block-row'); if (!row || !e.target.closest('.drag-handle')) return;
   e.dataTransfer.effectAllowed = 'move';
   e.dataTransfer.setData('text/plain','block'); window.__dragRow = row; row.classList.add('dragging');
 });
@@ -554,13 +654,14 @@ if (pageList){
     fetch(location.pathname+'?book=<?= $bookId ?>', {
       method:'POST',
       headers:{'Content-Type':'application/x-www-form-urlencoded'},
-      body:'reorder=' + encodeURIComponent(JSON.stringify(ids))
+      body:'_csrf='+encodeURIComponent(EDITOR_CSRF)+'&reorder=' + encodeURIComponent(JSON.stringify(ids))
     }).then(r=>r.json()).then(d=>{
+      if(!d.ok)throw new Error(d.error||'Không lưu được thứ tự');
       if (d.ok){ [...pageList.querySelectorAll('.page-item')].forEach((el,i)=>{
         const badge = el.querySelector('span[style*="font-weight:700"]');
         if (badge) badge.textContent = 'Bài ' + (i+1);
       }); }
-    });
+    }).catch(()=>alert('Chưa lưu được thứ tự bài. Tải lại trang để kiểm tra.'));
   });
   pageList.addEventListener('dragover', e=>{
     const item = e.target.closest('.page-item'); if (!item || item === dragEl) return;
@@ -577,10 +678,11 @@ if (pageList){
 }
 
 // Khởi tạo: dựng giao diện cho các khối đã lưu
-const __initBlocks = <?= json_encode($blocks, JSON_UNESCAPED_UNICODE) ?: '[]' ?>;
+const __initBlocks = <?= json_encode($blocks, JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) ?: '[]' ?>;
 __initBlocks.forEach(b => blocksEl.appendChild(buildRow(b)));
 if (!__initBlocks.length) addBlock('paragraph');
 updateWordCount();
+initWorkspace();
 </script>
 <?php endif; ?>
 <?php admin_footer(); ?>
