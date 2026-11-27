@@ -1,0 +1,60 @@
+[
+  {
+    "id": "ghep-anh",
+    "type": "match",
+    "q": "Ghép ảnh mở đầu với tên.",
+    "items": [
+      "Hình 1",
+      "Hình 2",
+      "Hình 3"
+    ],
+    "choices": [
+      "Đường Hạnh Phúc",
+      "Cột cờ Lũng Cú",
+      "Kỳ Đài"
+    ],
+    "answer": [
+      "2",
+      "1",
+      "0"
+    ],
+    "source": "HG2, tr. 13",
+    "explain": "Ghép theo ba hình mở đầu."
+  },
+  {
+    "id": "net-van-hoa",
+    "type": "single",
+    "q": "Ngoài nhà cổ, đoạn đọc giới thiệu nét văn hoá nào?",
+    "options": [
+      "Lễ hội",
+      "Chợ phiên"
+    ],
+    "answer": 1,
+    "source": "HG2, hoạt động 3, tr. 15",
+    "explain": "Đoạn đọc giới thiệu chợ phiên."
+  },
+  {
+    "id": "den-cho",
+    "type": "single",
+    "q": "Người dân đến chợ phiên để làm gì theo đoạn đọc?",
+    "options": [
+      "Mua bán, giao lưu, kết bạn",
+      "Chỉ tham gia trò chơi"
+    ],
+    "answer": 0,
+    "source": "HG2, hoạt động 3, tr. 15",
+    "explain": "Giữ đủ ba hoạt động mua bán, giao lưu, kết bạn."
+  },
+  {
+    "id": "loai-di-tich",
+    "type": "single",
+    "q": "Tư liệu ghi phố cổ được xếp hạng loại di tích nào?",
+    "options": [
+      "Di tích lịch sử quốc gia",
+      "Di tích kiến trúc nghệ thuật quốc gia"
+    ],
+    "answer": 1,
+    "source": "HG2, hoạt động 3, tr. 15",
+    "explain": "Nguồn ghi loại Di tích kiến trúc nghệ thuật quốc gia. Mốc năm trong HG2 khác nguồn chính thức đối chiếu; không tự chấm năm."
+  }
+]

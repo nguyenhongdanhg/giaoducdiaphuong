@@ -1,0 +1,47 @@
+[
+  {
+    "id": "so-do-can-gi",
+    "type": "multiple",
+    "q": "Sơ đồ tìm hiểu nơi em sống có những nội dung nào?",
+    "options": [
+      "Tên xã/phường",
+      "Nơi giáp ranh",
+      "Các dân tộc sinh sống",
+      "Cảnh đẹp, nghệ thuật truyền thống",
+      "Mật khẩu tài khoản"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "source": "HG2, tr. 5–9; TQ2, tr. 5–10",
+    "explain": "Sơ đồ không yêu cầu mật khẩu hay số nhà của học sinh."
+  },
+  {
+    "id": "hoat-dong-ke-hoach",
+    "type": "match",
+    "q": "Ghép nội dung kế hoạch với nhóm thông tin.",
+    "items": [
+      "Mẹ, Minh và chị gái",
+      "Vệ sinh khu vực nhà văn hoá",
+      "Sáng chủ nhật",
+      "Chổi, găng tay"
+    ],
+    "choices": [
+      "Nhiệm vụ",
+      "Thời gian",
+      "Người thực hiện",
+      "Chuẩn bị"
+    ],
+    "answer": [
+      "2",
+      "0",
+      "1",
+      "3"
+    ],
+    "source": "HG2, tr. 9",
+    "explain": "Ghép theo mẫu kế hoạch; học sinh lập kế hoạch riêng cùng người thân."
+  }
+]

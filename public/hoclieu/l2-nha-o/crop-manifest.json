@@ -1,0 +1,262 @@
+[
+  {
+    "path": "assets/hg2-18-1.jpg",
+    "caption": "Nhà trình tường của người Mông – hình 1",
+    "source": "HG2",
+    "pdf": 18,
+    "bbox": [
+      53.85830078125,
+      353.0550842285156,
+      312.37814453125,
+      510.80310058593756
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-18-2.jpg",
+    "caption": "Nhà trình tường của người Mông – hình 2",
+    "source": "HG2",
+    "pdf": 18,
+    "bbox": [
+      226.20486328125,
+      510.80310058593756,
+      490.110537109375,
+      668.5511169433594
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-19-3.jpg",
+    "caption": "Nhà sàn của người Tày",
+    "source": "HG2",
+    "pdf": 19,
+    "bbox": [
+      81.8646171875,
+      100.65825805664063,
+      462.104220703125,
+      341.78736877441406
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-19-4.jpg",
+    "caption": "Nhà sàn của người Giáy",
+    "source": "HG2",
+    "pdf": 19,
+    "bbox": [
+      73.2472890625,
+      408.64248046875,
+      454.0254755859375,
+      613.7149017333984
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/tq2-32-5.jpg",
+    "caption": "Nhà sàn",
+    "source": "TQ2",
+    "pdf": 32,
+    "bbox": [
+      42.24,
+      485.55,
+      258.71999999999997,
+      642.42
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/tq2-32-6.jpg",
+    "caption": "Nhà đất",
+    "source": "TQ2",
+    "pdf": 32,
+    "bbox": [
+      279.84000000000003,
+      485.55,
+      496.32,
+      642.42
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-20-7.jpg",
+    "caption": "Lá cọ",
+    "source": "HG2",
+    "pdf": 20,
+    "bbox": [
+      43.086640625,
+      135.21258544921875,
+      301.60648437500004,
+      292.9606018066406
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-20-8.jpg",
+    "caption": "Tre",
+    "source": "HG2",
+    "pdf": 20,
+    "bbox": [
+      231.590693359375,
+      323.0078430175781,
+      500.88219726562505,
+      480.755859375
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-20-9.jpg",
+    "caption": "Ngói âm dương",
+    "source": "HG2",
+    "pdf": 20,
+    "bbox": [
+      43.086640625,
+      503.2912902832032,
+      306.99231445312495,
+      661.039306640625
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/tq2-33-10.jpg",
+    "caption": "Lá cọ",
+    "source": "TQ2",
+    "pdf": 33,
+    "bbox": [
+      80.22000000000001,
+      377.91,
+      435.48,
+      622.4399999999999
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/tq2-34-11.jpg",
+    "caption": "Tre",
+    "source": "TQ2",
+    "pdf": 34,
+    "bbox": [
+      79.2,
+      67.32,
+      427.68,
+      329.12
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/tq2-34-12.jpg",
+    "caption": "Ngói âm dương",
+    "source": "TQ2",
+    "pdf": 34,
+    "bbox": [
+      79.2,
+      403.92,
+      427.68,
+      643.28
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/tq2-35-13.jpg",
+    "caption": "Cầu thang",
+    "source": "TQ2",
+    "pdf": 35,
+    "bbox": [
+      28.700000000000003,
+      222.29999999999998,
+      258.3,
+      370.5
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/tq2-35-14.jpg",
+    "caption": "Bếp lửa",
+    "source": "TQ2",
+    "pdf": 35,
+    "bbox": [
+      281.26,
+      266.76,
+      505.12,
+      407.55
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/tq2-35-15.jpg",
+    "caption": "Gian khách",
+    "source": "TQ2",
+    "pdf": 35,
+    "bbox": [
+      28.700000000000003,
+      437.19,
+      258.3,
+      570.57
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/tq2-35-16.jpg",
+    "caption": "Khu vực sân vườn",
+    "source": "TQ2",
+    "pdf": 35,
+    "bbox": [
+      281.26,
+      481.65000000000003,
+      505.12,
+      607.62
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-22-17.jpg",
+    "caption": "Tranh ngôi nhà mơ ước",
+    "source": "HG2",
+    "pdf": 22,
+    "bbox": [
+      102.330771484375,
+      255.40155029296878,
+      425.48057617187504,
+      450.7086181640625
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-22-18.jpg",
+    "caption": "Bếp lửa trong nhà",
+    "source": "HG2",
+    "pdf": 22,
+    "bbox": [
+      102.330771484375,
+      480.755859375,
+      425.48057617187504,
+      668.5511169433594
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/tq2-36-19.jpg",
+    "caption": "Nhà ở truyền thống – ảnh sưu tầm 1",
+    "source": "TQ2",
+    "pdf": 36,
+    "bbox": [
+      95.39999999999999,
+      194.48000000000002,
+      413.40000000000003,
+      426.35999999999996
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/tq2-36-20.jpg",
+    "caption": "Nhà ở truyền thống – ảnh sưu tầm 2",
+    "source": "TQ2",
+    "pdf": 36,
+    "bbox": [
+      95.39999999999999,
+      471.24,
+      413.40000000000003,
+      695.64
+    ],
+    "method": "reviewed_illustration_crop"
+  }
+]

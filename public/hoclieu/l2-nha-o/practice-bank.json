@@ -1,0 +1,56 @@
+[
+  {
+    "id": "nha-tq",
+    "type": "multiple",
+    "q": "Theo đoạn đọc, các kiểu nhà nào được giới thiệu?",
+    "options": [
+      "Nhà sàn",
+      "Nhà đất",
+      "Nhà nửa sàn nửa đất",
+      "Nhà bằng băng"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "source": "TQ2, tr. 31",
+    "explain": "Đoạn đọc giới thiệu ba kiểu nhà này."
+  },
+  {
+    "id": "dung-ve-nha",
+    "type": "tf",
+    "q": "Chọn đúng hoặc sai theo nội dung bài.",
+    "items": [
+      "Thiết kế nhà có liên quan địa bàn cư trú và phong tục.",
+      "Chỉ có tre, cỏ gianh, lá cọ được dùng làm nhà.",
+      "Nhà truyền thống cần được trân trọng, giữ gìn."
+    ],
+    "answer": [
+      "true",
+      "false",
+      "true"
+    ],
+    "source": "TQ2, hoạt động 2, tr. 32",
+    "explain": "Vật liệu còn có gỗ, nứa và ngói âm dương."
+  },
+  {
+    "id": "ghep-nha",
+    "type": "match",
+    "q": "Ghép đặc điểm điển hình trong hoạt động nguồn.",
+    "items": [
+      "Tường bằng đất, có hàng rào đá",
+      "Có cầu thang, chủ yếu dùng tre và gỗ"
+    ],
+    "choices": [
+      "Nhà trình tường",
+      "Nhà sàn"
+    ],
+    "answer": [
+      "0",
+      "1"
+    ],
+    "source": "HG2, hoạt động 3, tr. 21",
+    "explain": "Ghép theo các đặc điểm gợi ý trong nguồn, không coi là mô tả mọi ngôi nhà."
+  }
+]

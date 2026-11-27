@@ -13,6 +13,7 @@ foreach(digital_lessons() as $entry){
  if(!$entry['enabled']||($entry['renderer']??'')!=='structured')continue;
  $html=shell_exec(escapeshellarg(PHP_BINARY).' -n '.escapeshellarg(__FILE__).' --render '.escapeshellarg($entry['key']));
  presentation_check(is_string($html)&&!str_contains($html,'Warning:')&&!str_contains($html,'Fatal error:'),'Clean render '.$entry['key']);
+ presentation_check((bool)preg_match('/class="sl-eyebrow">LỚP [0-9]+ · \S/u',$html),'Nonempty subject heading');
  $data=json_decode(file_get_contents(__DIR__.'/../public/hoclieu/'.$entry['key'].'/lesson.json'),true);
  $practiceIds=array_column($data['practice'],'id');
  foreach($data['coverage'] as $row)presentation_check(str_contains($html,'id="'.$row['target'].'"')||in_array($row['target'],$practiceIds,true),'Every source activity survives layout change');

@@ -1,0 +1,33 @@
+[
+  {
+    "id": "nam-xep-hang",
+    "type": "single",
+    "q": "Theo tư liệu, Động Tiên được xếp hạng Di tích quốc gia năm nào?",
+    "options": [
+      "2005",
+      "2012",
+      "2019"
+    ],
+    "answer": 0,
+    "source": "TQ2, hoạt động 2, tr. 12",
+    "explain": "Mốc xếp hạng được ghi là năm 2005."
+  },
+  {
+    "id": "hang-trong-bai",
+    "type": "multiple",
+    "q": "Những tên hang nào xuất hiện trong đoạn đọc?",
+    "options": [
+      "Thiên Cung",
+      "Thạch Sanh",
+      "Âm Phủ",
+      "Sơn Đoòng"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "source": "TQ2, tr. 11",
+    "explain": "Chọn theo tên trong đoạn đọc, không khẳng định về những hang khác."
+  }
+]

@@ -1,0 +1,452 @@
+{
+  "schema": 2,
+  "key": "l2-cham-bac-giay-ban",
+  "grade": 2,
+  "title": "Nghề chạm bạc và làm giấy bản",
+  "topic_id": "L2-lang-nghe",
+  "category": "",
+  "subtitle": "Tìm hiểu sản phẩm, nguyên liệu và những việc làm để giữ nghề, giữ môi trường.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG2",
+      "unit": "HG2.6",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 2",
+      "pages": "27–31",
+      "pdf": [
+        27,
+        28,
+        29,
+        30,
+        31
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "Nghề truyền thống em biết",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "khoi-dong",
+          "type": "discussion",
+          "text": "Nghe thầy cô giới thiệu nghề truyền thống ở quê hương.",
+          "source": "HG2, mở đầu tr. 27"
+        },
+        {
+          "id": "hai-nghe",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg2-27-1.jpg",
+              "caption": "Nghề chạm bạc của người Nùng; chú thích nguồn: thôn Tà Đản, xã Pờ Ly Ngài, huyện Hoàng Su Phì trước sáp nhập",
+              "source": "HG2",
+              "pdf": 27,
+              "bbox": [
+                102.330771484375,
+                413.1495666503907,
+                463.18138671875,
+                661.039306640625
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/hg2-28-2.jpg",
+              "caption": "Nghề làm giấy bản của người Dao; chú thích nguồn: thôn Thanh Sơn, thị trấn Việt Quang, huyện Bắc Quang trước sáp nhập",
+              "source": "HG2",
+              "pdf": 28,
+              "bbox": [
+                80.78745117187499,
+                240.3779296875,
+                463.18138671875,
+                525.8267211914062
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "kien-thuc",
+      "title": "Hai nghề và các sản phẩm",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "cham-bac",
+          "type": "p",
+          "text": "Nghề chạm bạc truyền thống của người Nùng ở Pờ Ly Ngài đã có từ lâu đời. Sản phẩm là đồ trang sức như vòng cổ, hoa tai, xà tích, nhẫn… Kĩ thuật chạm bạc của người Nùng đã được đưa vào danh mục Di sản văn hoá phi vật thể quốc gia.",
+          "source": "HG2, tr. 27"
+        },
+        {
+          "id": "giay-ban",
+          "type": "p",
+          "text": "Nghề làm giấy bản truyền thống của người Dao được giới thiệu ở Thanh Sơn. Giấy làm chủ yếu từ cây vầu non, màu vàng nhạt, dai và bền; dùng cắt giấy tiền, vàng hương trong tục thờ cúng, dán bàn thờ tổ tiên và trang trí trong nhà. Kĩ thuật làm giấy bản của người Dao đã được đưa vào danh mục Di sản văn hoá phi vật thể quốc gia.",
+          "source": "HG2, tr. 28"
+        },
+        {
+          "id": "dia-chi-nguon",
+          "type": "source_note",
+          "text": "Địa chỉ lịch sử trong nguồn: nghề chạm bạc tại thôn Tà Đản, xã Pờ Ly Ngài, huyện Hoàng Su Phì; nghề giấy bản tại thôn Thanh Sơn, thị trấn Việt Quang, huyện Bắc Quang. Các huyện/thị trấn ở đây là địa danh trước sắp xếp; không chuyển cả huyện thành một xã.",
+          "source": "HG2, tr. 27–28"
+        },
+        {
+          "id": "huyen-trong-nguon",
+          "type": "question",
+          "text": "Đối chiếu địa danh lịch sử ở trang 28: trong ba huyện Hoàng Su Phì, Vị Xuyên, Bắc Quang của tư liệu trước sáp nhập, nơi nào được giới thiệu có nghề làm giấy bản?",
+          "source": "HG2, hoạt động 1, tr. 28"
+        },
+        {
+          "id": "san-pham-bac",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg2-29-3.jpg",
+              "caption": "Sản phẩm chạm bạc – hình 3",
+              "source": "HG2",
+              "pdf": 29,
+              "bbox": [
+                43.086640625,
+                135.21258544921875,
+                280.0631640625,
+                315.49603271484375
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/hg2-29-4.jpg",
+              "caption": "Sản phẩm chạm bạc – hình 4",
+              "source": "HG2",
+              "pdf": 29,
+              "bbox": [
+                258.51984375,
+                323.0078430175781,
+                495.4963671875,
+                495.77947998046875
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/hg2-29-5.jpg",
+              "caption": "Sản phẩm chạm bạc – hình 5",
+              "source": "HG2",
+              "pdf": 29,
+              "bbox": [
+                43.086640625,
+                495.77947998046875,
+                280.0631640625,
+                676.0629272460938
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "ke-san-pham",
+          "type": "question",
+          "text": "Kể tên các sản phẩm nghề chạm bạc.",
+          "source": "HG2, hoạt động 2, tr. 29"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "Các bước làm giấy bản",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "quy-trinh-giay",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg2-30-6.jpg",
+              "caption": "Ngâm cây vầu",
+              "source": "HG2",
+              "pdf": 30,
+              "bbox": [
+                59.244130859375,
+                165.25982666015625,
+                247.74818359375,
+                330.5196533203125
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/hg2-30-7.jpg",
+              "caption": "Xay nhuyễn cây vầu thành bột giấy",
+              "source": "HG2",
+              "pdf": 30,
+              "bbox": [
+                296.220654296875,
+                165.25982666015625,
+                473.953046875,
+                330.5196533203125
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/hg2-30-8.jpg",
+              "caption": "Tráng giấy theo khuôn",
+              "source": "HG2",
+              "pdf": 30,
+              "bbox": [
+                59.244130859375,
+                353.0550842285156,
+                247.74818359375,
+                503.2912902832032
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/hg2-30-9.jpg",
+              "caption": "Ép giấy",
+              "source": "HG2",
+              "pdf": 30,
+              "bbox": [
+                296.220654296875,
+                353.0550842285156,
+                473.953046875,
+                503.2912902832032
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/hg2-30-10.jpg",
+              "caption": "Bóc tách từng tờ giấy",
+              "source": "HG2",
+              "pdf": 30,
+              "bbox": [
+                64.6299609375,
+                525.8267211914062,
+                242.36235351562502,
+                683.5747375488281
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/hg2-30-11.jpg",
+              "caption": "Phơi giấy",
+              "source": "HG2",
+              "pdf": 30,
+              "bbox": [
+                296.220654296875,
+                525.8267211914062,
+                473.953046875,
+                683.5747375488281
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "gioi-thieu-quy-trinh",
+          "type": "question",
+          "text": "Quan sát, giới thiệu các bước chính: ngâm cây vầu; xay nhuyễn thành bột; tráng theo khuôn; ép; bóc tách từng tờ; phơi giấy.",
+          "source": "HG2, hoạt động 3, tr. 30"
+        },
+        {
+          "id": "su-dung-bac",
+          "type": "question",
+          "text": "Chia sẻ những việc nên làm khi sử dụng sản phẩm chạm bạc.",
+          "source": "HG2, hoạt động 4, tr. 31"
+        },
+        {
+          "id": "giu-nghe",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg2-31-12.jpg",
+              "caption": "Sử dụng sản phẩm chạm bạc",
+              "source": "HG2",
+              "pdf": 31,
+              "bbox": [
+                220.81903320312497,
+                105.16534423828126,
+                495.4963671875,
+                345.54327392578125
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/hg2-31-13.jpg",
+              "caption": "Sử dụng đồ trang sức bạc",
+              "source": "HG2",
+              "pdf": 31,
+              "bbox": [
+                43.086640625,
+                420.66137695312506,
+                258.51984375,
+                638.5038757324219
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/hg2-31-14.jpg",
+              "caption": "Xem nghệ nhân hướng dẫn làm giấy bản",
+              "source": "HG2",
+              "pdf": 31,
+              "bbox": [
+                274.677333984375,
+                420.66137695312506,
+                495.4963671875,
+                638.5038757324219
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "van-dung",
+      "title": "Giữ nghề và môi trường",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "duy-tri-nghe",
+          "type": "question",
+          "text": "Nêu những việc nên làm để duy trì nghề truyền thống ở quê hương.",
+          "source": "HG2, hoạt động 5, tr. 31"
+        },
+        {
+          "id": "lang-nghe-sach",
+          "type": "question",
+          "text": "Chia sẻ những việc nên làm để giữ gìn làng nghề sạch đẹp.",
+          "source": "HG2, hoạt động 6, tr. 31"
+        }
+      ],
+      "collapsible": true
+    }
+  ],
+  "practice": [
+    {
+      "id": "nguyen-lieu",
+      "type": "single",
+      "q": "Giấy bản trong bài được làm chủ yếu từ nguyên liệu nào?",
+      "options": [
+        "Cây vầu non",
+        "Bạc",
+        "Đá"
+      ],
+      "answer": 0,
+      "source": "HG2, tr. 28",
+      "explain": "Bài đọc ghi cây vầu non."
+    },
+    {
+      "id": "san-pham",
+      "type": "multiple",
+      "q": "Những sản phẩm nào thuộc nghề chạm bạc trong đoạn đọc?",
+      "options": [
+        "Vòng cổ",
+        "Hoa tai",
+        "Xà tích",
+        "Nhẫn",
+        "Tờ giấy"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "source": "HG2, tr. 27",
+      "explain": "Tờ giấy là sản phẩm của nghề làm giấy bản."
+    },
+    {
+      "id": "thu-tu-giay",
+      "type": "order",
+      "q": "Sắp xếp các bước làm giấy bản theo chuỗi hình nguồn.",
+      "items": [
+        "Ngâm cây vầu",
+        "Xay thành bột giấy",
+        "Tráng giấy theo khuôn",
+        "Ép giấy",
+        "Bóc tách từng tờ",
+        "Phơi giấy"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "source": "HG2, hoạt động 3, tr. 30",
+      "explain": "Giữ thứ tự chuỗi hình tư liệu; không xem đây là hướng dẫn tự dùng dụng cụ khi chưa có người lớn hướng dẫn."
+    }
+  ],
+  "coverage": [
+    {
+      "unit": "HG2.6",
+      "source_activity": "1",
+      "target": "huyen-trong-nguon",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG2.6",
+      "source_activity": "2",
+      "target": "ke-san-pham",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG2.6",
+      "source_activity": "3",
+      "target": "gioi-thieu-quy-trinh",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG2.6",
+      "source_activity": "4",
+      "target": "su-dung-bac",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG2.6",
+      "source_activity": "5",
+      "target": "duy-tri-nghe",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG2.6",
+      "source_activity": "6",
+      "target": "lang-nghe-sach",
+      "treatment": "integrated"
+    }
+  ],
+  "editorial_notes": [
+    "HG2 tr. 30 có hai ảnh cùng số 9; dùng ID ảnh riêng và giữ tên công đoạn, không đoán sửa số ảnh.",
+    "Câu địa danh lịch sử được giữ trong phần đối chiếu, không dùng để dạy huyện cũ là cấp hành chính hiện hành."
+  ],
+  "hero": {
+    "path": "assets/hg2-27-1.jpg",
+    "caption": "Nghề chạm bạc của người Nùng; chú thích nguồn: thôn Tà Đản, xã Pờ Ly Ngài, huyện Hoàng Su Phì trước sáp nhập",
+    "source": "HG2",
+    "pdf": 27,
+    "bbox": [
+      102.330771484375,
+      413.1495666503907,
+      463.18138671875,
+      661.039306640625
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  "assignment": {
+    "title": "Giới thiệu một nghề",
+    "prompt": "Chọn nghề chạm bạc hoặc giấy bản để giới thiệu sản phẩm, nguyên liệu và một việc nên làm để giữ nghề, bảo vệ môi trường.",
+    "source": "HG2, tr. 27–31",
+    "rubric": "Phân biệt đúng hai nghề; trình bày thông tin có căn cứ và việc làm phù hợp."
+  }
+}

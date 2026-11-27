@@ -1,0 +1,338 @@
+{
+  "schema": 2,
+  "key": "l2-dong-tien",
+  "grade": 2,
+  "title": "Động Tiên",
+  "topic_id": "L2-canhdep",
+  "category": "",
+  "subtitle": "Tìm hiểu thắng cảnh, ngắm nhũ đá và chia sẻ cách giữ gìn cảnh đẹp.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ2",
+      "unit": "TQ2.2",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 2",
+      "pages": "11–15",
+      "pdf": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "Em biết những cảnh đẹp nào?",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "khoi-dong",
+          "type": "discussion",
+          "text": "Kể tên những cảnh đẹp quê hương mà em biết.",
+          "source": "TQ2, mở đầu tr. 11"
+        },
+        {
+          "id": "anh-dong-tien",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/tq2-12-1.jpg",
+              "caption": "Động Tiên",
+              "source": "TQ2",
+              "pdf": 12,
+              "bbox": [
+                89.93,
+                447.59999999999997,
+                423.20000000000005,
+                678.86
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "kien-thuc",
+      "title": "Thắng cảnh Động Tiên",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "vi-tri",
+          "type": "p",
+          "text": "Động Tiên ở trong núi Chân Quỳ, bên phải quốc lộ 2, chen giữa núi Đá Đen và núi Bạch Mã; thuộc xã Yên Phú, tỉnh Tuyên Quang.",
+          "source": "TQ2, tr. 11; Cổng thông tin xã Yên Phú, thông tin lễ hội Động Tiên năm 2026"
+        },
+        {
+          "id": "ve-dep",
+          "type": "p",
+          "text": "Thắng cảnh gồm nhiều hang động với vẻ đẹp hoang sơ, kì vĩ như Đàn Đá, Thiên Đình, Thiên Cung, Thạch Sanh, Tam Cung, Âm Phủ… Năm 2005, Động Tiên được Bộ Văn hoá – Thông tin, nay là Bộ Văn hoá, Thể thao và Du lịch, xếp hạng Di tích quốc gia.",
+          "source": "TQ2, tr. 11"
+        },
+        {
+          "id": "ngoai-trong-dong",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/tq2-13-2.jpg",
+              "caption": "Khung cảnh thanh bình bên ngoài Động Tiên",
+              "source": "TQ2",
+              "pdf": 13,
+              "bbox": [
+                39.830000000000005,
+                310.8,
+                472.27,
+                614.1999999999999
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-14-3.jpg",
+              "caption": "Hang động gắn với những câu chuyện li kì",
+              "source": "TQ2",
+              "pdf": 14,
+              "bbox": [
+                89.93,
+                67.23,
+                439.07,
+                313.74
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-14-4.jpg",
+              "caption": "Nhũ đá với nhiều hình thù khác nhau",
+              "source": "TQ2",
+              "pdf": 14,
+              "bbox": [
+                89.93,
+                395.91,
+                439.07,
+                642.42
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-15-5.jpg",
+              "caption": "Khối trụ đá chống trời trong hình tư liệu",
+              "source": "TQ2",
+              "pdf": 15,
+              "bbox": [
+                74.23,
+                59.2,
+                439.67,
+                296.0
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-15-6.jpg",
+              "caption": "Hình nhũ đá bên trong động",
+              "source": "TQ2",
+              "pdf": 15,
+              "bbox": [
+                74.23,
+                407.00000000000006,
+                439.67,
+                636.4
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "dia-diem-nam",
+          "type": "question",
+          "text": "Thắng cảnh Động Tiên ở đâu? Được xếp hạng Di tích quốc gia năm nào?",
+          "source": "TQ2, hoạt động 1–2, tr. 12"
+        },
+        {
+          "id": "truyen-thuyet",
+          "type": "discussion",
+          "text": "Nghe thầy cô kể truyền thuyết Động Tiên.",
+          "source": "TQ2, hoạt động 3, tr. 12"
+        },
+        {
+          "id": "dia-danh-doi-chieu",
+          "type": "updated_evidence",
+          "title": "Địa danh đã đối chiếu",
+          "text": "Cổng thông tin xã Yên Phú đăng thông tin Lễ hội Thắng cảnh quốc gia Động Tiên – Chợ quê năm 2026 diễn ra tại xã Yên Phú. Tên xã Yên Phú vẫn được dùng; không thêm chú thích địa danh cũ cho tên còn tồn tại.",
+          "source_name": "Ủy ban nhân dân xã Yên Phú",
+          "source_url": "https://yenphu.tuyenquang.gov.vn/vi/tin-bai/xa-yen-phu-to-chuc-thanh-cong-le-hoi-dong-tien-cho-que-nam-2026?id=213241&type=NEWS",
+          "checked_at": "2026-11-27"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "Em làm hướng dẫn viên",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "huong-dan-vien",
+          "type": "question",
+          "text": "Đóng vai hướng dẫn viên du lịch giới thiệu thắng cảnh Động Tiên.",
+          "source": "TQ2, hoạt động 4, tr. 12"
+        },
+        {
+          "id": "dieu-em-thich",
+          "type": "question",
+          "text": "Chia sẻ điều em thích nhất ở Động Tiên.",
+          "source": "TQ2, hoạt động 5, tr. 14"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "van-dung",
+      "title": "Giữ gìn cảnh đẹp quê hương",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "canh-dep-noi-o",
+          "type": "question",
+          "text": "Giới thiệu một cảnh đẹp nơi em ở: tên, địa điểm và điều em thích nhất.",
+          "source": "TQ2, hoạt động 6, tr. 15"
+        },
+        {
+          "id": "giu-gin-canh-dep",
+          "type": "question",
+          "text": "Kể những việc em nên làm để giữ gìn cảnh đẹp quê hương.",
+          "source": "TQ2, hoạt động 7, tr. 15"
+        },
+        {
+          "id": "cay-xanh",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/tq2-16-7.jpg",
+              "caption": "Chia sẻ việc chăm sóc cây xanh",
+              "source": "TQ2",
+              "pdf": 16,
+              "bbox": [
+                42.24,
+                433.26,
+                469.92,
+                679.77
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        }
+      ],
+      "collapsible": true
+    }
+  ],
+  "practice": [
+    {
+      "id": "nam-xep-hang",
+      "type": "single",
+      "q": "Theo tư liệu, Động Tiên được xếp hạng Di tích quốc gia năm nào?",
+      "options": [
+        "2005",
+        "2012",
+        "2019"
+      ],
+      "answer": 0,
+      "source": "TQ2, hoạt động 2, tr. 12",
+      "explain": "Mốc xếp hạng được ghi là năm 2005."
+    },
+    {
+      "id": "hang-trong-bai",
+      "type": "multiple",
+      "q": "Những tên hang nào xuất hiện trong đoạn đọc?",
+      "options": [
+        "Thiên Cung",
+        "Thạch Sanh",
+        "Âm Phủ",
+        "Sơn Đoòng"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "TQ2, tr. 11",
+      "explain": "Chọn theo tên trong đoạn đọc, không khẳng định về những hang khác."
+    }
+  ],
+  "coverage": [
+    {
+      "unit": "TQ2.2",
+      "source_activity": "1",
+      "target": "dia-diem-nam",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.2",
+      "source_activity": "2",
+      "target": "dia-diem-nam",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.2",
+      "source_activity": "3",
+      "target": "truyen-thuyet",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.2",
+      "source_activity": "4",
+      "target": "huong-dan-vien",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.2",
+      "source_activity": "5",
+      "target": "dieu-em-thich",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.2",
+      "source_activity": "6",
+      "target": "canh-dep-noi-o",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.2",
+      "source_activity": "7",
+      "target": "giu-gin-canh-dep",
+      "treatment": "integrated"
+    }
+  ],
+  "editorial_notes": [
+    "Chưa có bản văn truyền thuyết trong tài liệu: giữ yêu cầu nghe giáo viên kể, không tự sáng tác nội dung.",
+    "Bỏ cấp huyện khỏi địa chỉ hiện tại; không coi toàn địa bàn huyện Hàm Yên cũ là xã Hàm Yên."
+  ],
+  "hero": {
+    "path": "assets/tq2-12-1.jpg",
+    "caption": "Động Tiên",
+    "source": "TQ2",
+    "pdf": 12,
+    "bbox": [
+      89.93,
+      447.59999999999997,
+      423.20000000000005,
+      678.86
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  "assignment": {
+    "title": "Giới thiệu thắng cảnh",
+    "prompt": "Giới thiệu Động Tiên hoặc một cảnh đẹp nơi em ở, nói điều yêu thích và việc nên làm để giữ gìn.",
+    "source": "TQ2, tr. 11–15",
+    "rubric": "Thông tin đúng nguồn; phân biệt truyền thuyết và thông tin địa danh; việc làm phù hợp."
+  }
+}

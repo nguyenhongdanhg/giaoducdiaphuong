@@ -1,0 +1,40 @@
+[
+  {
+    "id": "thong-tin-dung",
+    "type": "multiple",
+    "q": "Chọn những câu đúng theo đoạn đọc.",
+    "options": [
+      "Được xếp hạng Di tích Quốc gia năm 2011 và 2016",
+      "Chỉ mới hình thành vài chục năm",
+      "Được tạo nên bởi nhiều dân tộc ở Hoàng Su Phì"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "source": "HG2, hoạt động 2, tr. 11",
+    "explain": "Nguồn ghi lịch sử hàng trăm năm; không phải vài chục năm."
+  },
+  {
+    "id": "mua-ruong",
+    "type": "match",
+    "q": "Ghép thời điểm với vẻ đẹp.",
+    "items": [
+      "Mùa nước đổ",
+      "Khi lúa xanh",
+      "Khi lúa chín"
+    ],
+    "choices": [
+      "Vàng óng ả",
+      "Sóng nước lấp lánh",
+      "Hoà cùng màu núi rừng"
+    ],
+    "answer": [
+      "1",
+      "2",
+      "0"
+    ],
+    "source": "HG2, tr. 10",
+    "explain": "Miêu tả theo đoạn đọc, không phải lịch mùa vụ cố định."
+  }
+]

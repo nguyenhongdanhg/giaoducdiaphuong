@@ -55,3 +55,14 @@ Duyệt tự động đã từ chối tải toàn văn nguồn chưa nghiệm th
 - Hồ sơ nguồn thu gọn nhưng giữ đủ; nguồn ảnh không bị bỏ. Cỡ chữ và khoảng dòng tiếp tục theo hồ sơ chung; icon/màu nằm trong cấu hình dùng chung. Bản gốc và nội dung lesson.json không bị sửa trong đợt này.
 - Kiểm tra PHP: tám bài render không lỗi, ID duy nhất, đích đối chiếu còn đủ, thứ tự luyện tập/vận dụng đúng. Kiểm tra DOM: chuyển câu, chấm đáp án, lưu ghi chú, thu/mở khối, đổi cỡ chữ và chuyển lưới ảnh đều đạt trên tám bài.
 - Chưa kiểm tra hình thức trực quan trên thiết bị thật; chưa tuyên bố đã triển khai cPanel. Công cụ hỏi đáp AI, media thu sẵn và giao diện quản trị sửa presentation.json không được bổ sung trong đợt này.
+
+
+## Đợt lớp 2: bản kiểm thử gồm đủ các chủ đề nguồn
+- 12 bài thuộc các chủ đề chung; bao phủ 8 đơn vị HG2 và 7 đơn vị TQ2. Hai cảnh đẹp thành hai bài trong chủ đề Danh lam thắng cảnh; dệt thổ cẩm tách bài riêng trong Làng nghề truyền thống. Nghề chạm bạc và giấy bản giữ hai mảng trong cùng bài nguồn.
+- 126 crop ảnh, 99 dòng đối chiếu hoạt động/ý nhỏ, 33 câu tự luyện. Câu mở do giáo viên đánh giá; không tự chấm bằng từ khoá. Chưa bổ sung video/thu âm khi chưa có tệp kiểm chứng.
+- Đã đối chiếu trực quan các trang bài học HG2 5–37 và TQ2 PDF 6–39 (trang in 5–38). Không nhập trang thuật ngữ/ấn chỉ thành bài trải nghiệm. Thuật ngữ có liên quan được diễn đạt trong mảng kiến thức.
+- TQ2 có chữ trích sai dấu nhiều; không dùng nguyên native/OCR để tạo bài. Đã kiểm tra tên chợ Ruộc, tên trò đánh pam (đánh pàm), thứ tự hoạt động 3/4 bài khèn và các số hoạt động bị khuyết trên bản in.
+- HG2 tr. 14 ghi năm 2019, khác Sổ tay Du lịch Tuyên Quang ghi Quyết định 4195/QĐ-BVHTTDL ngày 16/11/2009. Bài Phố cổ giữ dấu vết khác biệt, có hộp nguồn chính thức và không chấm câu về năm này. Không âm thầm sửa sách HTML nguồn.
+- Nguồn địa danh hiện tại được giới hạn đúng phạm vi đã kiểm tra; địa danh huyện/thị trấn lịch sử nằm ở hồ sơ/bối cảnh hoặc chú thích nguồn. Không chuyển huyện cũ thành xã cùng tên.
+- Kiểm thử PHP, nguồn/ảnh, câu hỏi phía máy chủ, 20 bài lớp 1–2 render, DOM 12 bài lớp 2 (chuyển câu, chấm đáp án, ghi chú, thu gọn, cỡ chữ) đạt. Chưa xác nhận kiểm thử trình duyệt trực quan và MySQL trực tiếp trên hosting.
+- Trình đọc hợp nhất lớp 2 chuyển theo đợt kiểm thử khi khớp đủ 15 đơn vị nguồn; giữ nguyên HTML gốc và ID bài nộp. Lớp 3–12 chưa được thay toàn bộ; lớp 12 chỉ có bài mẫu biến đổi khí hậu trước đó. Đây không phải xác nhận nghiệm thu chuyên môn.

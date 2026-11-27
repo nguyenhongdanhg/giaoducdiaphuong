@@ -1,0 +1,54 @@
+[
+  {
+    "path": "assets/hg2-10-1.jpg",
+    "caption": "Ruộng bậc thang Hoàng Su Phì",
+    "source": "HG2",
+    "pdf": 10,
+    "bbox": [
+      177.732392578125,
+      465.73223876953125,
+      500.88219726562505,
+      691.0865478515625
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-11-2.jpg",
+    "caption": "Ruộng bậc thang mùa nước đổ",
+    "source": "HG2",
+    "pdf": 11,
+    "bbox": [
+      107.7166015625,
+      405.63775634765625,
+      447.023896484375,
+      668.5511169433594
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-12-3.jpg",
+    "caption": "Ruộng bậc thang khi lúa xanh",
+    "source": "HG2",
+    "pdf": 12,
+    "bbox": [
+      45.24097265625,
+      97.65353393554688,
+      243.97810253906252,
+      291.45823974609374
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-12-4.jpg",
+    "caption": "Ruộng bậc thang khi lúa chín",
+    "source": "HG2",
+    "pdf": 12,
+    "bbox": [
+      290.2962412109375,
+      96.90235290527345,
+      490.110537109375,
+      292.9606018066406
+    ],
+    "method": "reviewed_illustration_crop"
+  }
+]

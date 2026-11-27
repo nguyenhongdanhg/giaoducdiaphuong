@@ -151,6 +151,201 @@
       ],
       "review_status": "pilot_test",
       "enabled": true
+    },
+    {
+      "key": "l2-nha-o",
+      "grade": 2,
+      "group": "L2-nhao",
+      "topic_id": "L2-nhao",
+      "title": "Nhà ở truyền thống",
+      "order": 1,
+      "asset_path": "/hoclieu/l2-nha-o/",
+      "renderer": "structured",
+      "replace_title_pattern": "nhà ở|nhà sàn|trình tường",
+      "source_units": [
+        "HG2.4",
+        "TQ2.6"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true
+    },
+    {
+      "key": "l2-le-hoi",
+      "grade": 2,
+      "group": "L2-lehoi",
+      "topic_id": "L2-lehoi",
+      "title": "Lễ hội Lồng tồng",
+      "order": 2,
+      "asset_path": "/hoclieu/l2-le-hoi/",
+      "renderer": "structured",
+      "replace_title_pattern": "Lồng tồng|Lồng tông",
+      "source_units": [
+        "HG2.7",
+        "TQ2.5"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true
+    },
+    {
+      "key": "l2-nghe-thuat-khen",
+      "grade": 2,
+      "group": "L2-nghethuat",
+      "topic_id": "L2-nghe-thuat",
+      "title": "Nghệ thuật khèn",
+      "order": 3,
+      "asset_path": "/hoclieu/l2-nghe-thuat-khen/",
+      "renderer": "structured",
+      "replace_title_pattern": "nghệ thuật khèn|khèn Mông",
+      "source_units": [
+        "HG2.5"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true
+    },
+    {
+      "key": "l2-ruong-bac-thang",
+      "grade": 2,
+      "group": "L2-canhdep",
+      "topic_id": "L2-canhdep",
+      "title": "Ruộng bậc thang Hoàng Su Phì",
+      "order": 4,
+      "asset_path": "/hoclieu/l2-ruong-bac-thang/",
+      "renderer": "structured",
+      "replace_title_pattern": "ruộng bậc thang|Hoàng Su Phì",
+      "source_units": [
+        "HG2.2"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true
+    },
+    {
+      "key": "l2-dong-tien",
+      "grade": 2,
+      "group": "L2-canhdep",
+      "topic_id": "L2-canhdep",
+      "title": "Động Tiên",
+      "order": 5,
+      "asset_path": "/hoclieu/l2-dong-tien/",
+      "renderer": "structured",
+      "replace_title_pattern": "Động Tiên",
+      "source_units": [
+        "TQ2.2"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true
+    },
+    {
+      "key": "l2-pho-co",
+      "grade": 2,
+      "group": "L2-phoco",
+      "topic_id": "L2-phoco",
+      "title": "Phố cổ Đồng Văn",
+      "order": 6,
+      "asset_path": "/hoclieu/l2-pho-co/",
+      "renderer": "structured",
+      "replace_title_pattern": "phố cổ Đồng Văn",
+      "source_units": [
+        "HG2.3"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true
+    },
+    {
+      "key": "l2-cham-bac-giay-ban",
+      "grade": 2,
+      "group": "L2-nghe",
+      "topic_id": "L2-lang-nghe",
+      "title": "Nghề chạm bạc và làm giấy bản",
+      "order": 7,
+      "asset_path": "/hoclieu/l2-cham-bac-giay-ban/",
+      "renderer": "structured",
+      "replace_title_pattern": "chạm bạc|giấy bản",
+      "source_units": [
+        "HG2.6"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true
+    },
+    {
+      "key": "l2-det-tho-cam",
+      "grade": 2,
+      "group": "L2-nghe",
+      "topic_id": "L2-lang-nghe",
+      "title": "Nghề dệt thổ cẩm",
+      "order": 8,
+      "asset_path": "/hoclieu/l2-det-tho-cam/",
+      "renderer": "structured",
+      "replace_title_pattern": "dệt thổ cẩm",
+      "source_units": [
+        "TQ2.4"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true
+    },
+    {
+      "key": "l2-trang-phuc-dao-do",
+      "grade": 2,
+      "group": "L2-trangphuc",
+      "topic_id": "L2-trangphuc",
+      "title": "Nghệ thuật trang trí trang phục người Dao Đỏ",
+      "order": 9,
+      "asset_path": "/hoclieu/l2-trang-phuc-dao-do/",
+      "renderer": "structured",
+      "replace_title_pattern": "trang phục.*Dao Đỏ|trang trí.*trang phục",
+      "source_units": [
+        "TQ2.3"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true
+    },
+    {
+      "key": "l2-que-huong",
+      "grade": 2,
+      "group": "L2-quehuong",
+      "topic_id": "L2-quehuong",
+      "title": "Xã, phường nơi em sống",
+      "order": 10,
+      "asset_path": "/hoclieu/l2-que-huong/",
+      "renderer": "structured",
+      "replace_title_pattern": "xã.*phường.*nơi em",
+      "source_units": [
+        "HG2.1",
+        "TQ2.1"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true
+    },
+    {
+      "key": "l2-trai-nghiem-nghe",
+      "grade": 2,
+      "group": "L2-trainghiemnghe",
+      "topic_id": "L2-trai-nghiem",
+      "title": "Trải nghiệm nghề truyền thống",
+      "order": 11,
+      "asset_path": "/hoclieu/l2-trai-nghiem-nghe/",
+      "renderer": "structured",
+      "replace_title_pattern": "trải nghiệm.*nghề|trải nghiệm.*làng nghề",
+      "source_units": [
+        "HG2.8"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true
+    },
+    {
+      "key": "l2-trai-nghiem-nghe-thuat",
+      "grade": 2,
+      "group": "L2-trainghiemnghethuat",
+      "topic_id": "L2-trai-nghiem",
+      "title": "Trải nghiệm nghệ thuật truyền thống",
+      "order": 12,
+      "asset_path": "/hoclieu/l2-trai-nghiem-nghe-thuat/",
+      "renderer": "structured",
+      "replace_title_pattern": "trải nghiệm.*nghệ thuật",
+      "source_units": [
+        "TQ2.7"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true
     }
   ]
 }

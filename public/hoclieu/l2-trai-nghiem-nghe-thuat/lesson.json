@@ -1,0 +1,242 @@
+{
+  "schema": 2,
+  "key": "l2-trai-nghiem-nghe-thuat",
+  "grade": 2,
+  "title": "Trải nghiệm nghệ thuật truyền thống",
+  "topic_id": "L2-trai-nghiem",
+  "category": "",
+  "subtitle": "Chuẩn bị và tham gia một hoạt động nghệ thuật truyền thống, rồi kể lại cảm nhận của em.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ2",
+      "unit": "TQ2.7",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 2",
+      "pages": "36–38",
+      "pdf": [
+        37,
+        38,
+        39
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "Loại hình nghệ thuật em muốn trải nghiệm",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "chon-nghe-thuat",
+          "type": "question",
+          "text": "Tìm hiểu một loại hình nghệ thuật truyền thống quê hương: tên gọi, dân tộc, địa điểm biểu diễn, trang phục/nhạc cụ; mô tả động tác điệu múa hoặc đọc lời ca.",
+          "source": "TQ2, hoạt động 1, tr. 36"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "kien-thuc",
+      "title": "Cùng chuẩn bị",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "chuan-bi",
+          "type": "question",
+          "text": "Tìm hiểu những việc cần chuẩn bị khi tham gia trải nghiệm nghệ thuật truyền thống quê hương. Hình gợi ý một buổi học hát Páo dung ở bảo tàng.",
+          "source": "TQ2, hoạt động 2, tr. 36"
+        },
+        {
+          "id": "anh-chuan-bi",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/tq2-37-1.jpg",
+              "caption": "Thảo luận chuẩn bị cho trải nghiệm hát Páo dung",
+              "source": "TQ2",
+              "pdf": 37,
+              "bbox": [
+                91.68,
+                444.0,
+                458.40000000000003,
+                680.8000000000001
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "Tham gia hoạt động nghệ thuật",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "tham-gia",
+          "type": "discussion",
+          "text": "Trải nghiệm một loại hình nghệ thuật truyền thống ở địa phương hoặc tại bảo tàng theo tổ chức của thầy cô.",
+          "source": "TQ2, hoạt động 3, tr. 37"
+        },
+        {
+          "id": "hoc-nghe-thuat",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/tq2-38-2.jpg",
+              "caption": "Nghệ nhân ưu tú Ma Văn Đức hướng dẫn học sinh Trường Tiểu học Bình Thuận sử dụng đàn Tính; tên theo ảnh nguồn",
+              "source": "TQ2",
+              "pdf": 38,
+              "bbox": [
+                105.80000000000001,
+                142.12,
+                402.04,
+                351.56
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-38-3.jpg",
+              "caption": "Học sinh học hát Páo dung tại Trường Tiểu học Thổ Bình; địa danh huyện Lâm Bình trong chú thích nguồn là địa danh trước sáp nhập",
+              "source": "TQ2",
+              "pdf": 38,
+              "bbox": [
+                105.80000000000001,
+                433.84,
+                402.04,
+                635.8
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "van-dung",
+      "title": "Điều em thích sau buổi học",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "cam-nhan",
+          "type": "question",
+          "text": "Chia sẻ cảm nhận sau khi tham gia trải nghiệm: điều em thích nhất, điều đã học được và điều muốn tìm hiểu thêm.",
+          "source": "TQ2, hoạt động 4, tr. 38"
+        },
+        {
+          "id": "chia-se-cam-nhan",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/tq2-39-4.jpg",
+              "caption": "Chia sẻ cảm nhận sau trải nghiệm",
+              "source": "TQ2",
+              "pdf": 39,
+              "bbox": [
+                34.44,
+                162.8,
+                493.64,
+                599.4000000000001
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        }
+      ],
+      "collapsible": true
+    }
+  ],
+  "practice": [
+    {
+      "id": "so-do-nghe-thuat",
+      "type": "multiple",
+      "q": "Sơ đồ tìm hiểu nghệ thuật trong bài gồm những ý nào?",
+      "options": [
+        "Tên gọi, dân tộc",
+        "Địa điểm biểu diễn",
+        "Trang phục hoặc nhạc cụ",
+        "Mô tả động tác hoặc đọc lời ca",
+        "Mật khẩu cá nhân"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "source": "TQ2, hoạt động 1, tr. 36",
+      "explain": "Chỉ chọn những nhánh thông tin của hoạt động."
+    },
+    {
+      "id": "sau-trai-nghiem",
+      "type": "single",
+      "q": "Theo hoạt động cuối, em cần làm gì sau trải nghiệm?",
+      "options": [
+        "Chia sẻ cảm nhận",
+        "Bịa một buổi trải nghiệm chưa tham gia",
+        "Chỉ nhớ tên tác giả sách"
+      ],
+      "answer": 0,
+      "source": "TQ2, hoạt động 4, tr. 38",
+      "explain": "Chia sẻ điều em thực sự cảm nhận sau hoạt động."
+    }
+  ],
+  "coverage": [
+    {
+      "unit": "TQ2.7",
+      "source_activity": "1",
+      "target": "chon-nghe-thuat",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.7",
+      "source_activity": "2",
+      "target": "chuan-bi",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.7",
+      "source_activity": "3",
+      "target": "tham-gia",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.7",
+      "source_activity": "4",
+      "target": "cam-nhan",
+      "treatment": "integrated"
+    }
+  ],
+  "editorial_notes": [
+    "Bài kết thúc PDF 39, trang in 38; không lẫn trang thuật ngữ, tác giả và ấn chỉ.",
+    "Tên bảo tàng, nghệ nhân, trường học được giữ gắn ảnh lịch sử; chưa dùng làm địa chỉ tổ chức hiện nay."
+  ],
+  "hero": {
+    "path": "assets/tq2-37-1.jpg",
+    "caption": "Thảo luận chuẩn bị cho trải nghiệm hát Páo dung",
+    "source": "TQ2",
+    "pdf": 37,
+    "bbox": [
+      91.68,
+      444.0,
+      458.40000000000003,
+      680.8000000000001
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  "assignment": {
+    "title": "Cảm nhận về trải nghiệm nghệ thuật",
+    "prompt": "Kể tên hoạt động đã tham gia, điều học được và cảm nhận của em. Nếu chưa tham gia, trao đổi với giáo viên để được giao hoạt động phù hợp; không kể như đã trải nghiệm.",
+    "source": "TQ2, tr. 36–38",
+    "rubric": "Trình bày trung thực; đúng hoạt động, có cảm nhận riêng; thầy cô nhận xét câu mở."
+  }
+}

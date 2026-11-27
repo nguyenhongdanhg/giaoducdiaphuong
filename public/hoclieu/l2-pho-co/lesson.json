@@ -1,0 +1,385 @@
+{
+  "schema": 2,
+  "key": "l2-pho-co",
+  "grade": 2,
+  "title": "Phố cổ Đồng Văn",
+  "topic_id": "L2-phoco",
+  "category": "",
+  "subtitle": "Khám phá nhà cổ, chợ phiên và cách ứng xử khi tham quan di tích.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG2",
+      "unit": "HG2.3",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 2",
+      "pages": "13–17",
+      "pdf": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "Nhận diện qua hình ảnh",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "nhan-dien-di-tich",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg2-13-1.jpg",
+              "caption": "Kỳ Đài",
+              "source": "HG2",
+              "pdf": 13,
+              "bbox": [
+                37.700810546875005,
+                292.9606018066406,
+                247.74818359375,
+                480.755859375
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/hg2-13-2.jpg",
+              "caption": "Cột cờ Lũng Cú",
+              "source": "HG2",
+              "pdf": 13,
+              "bbox": [
+                285.448994140625,
+                368.0787048339844,
+                500.88219726562505,
+                555.8739624023438
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/hg2-13-3.jpg",
+              "caption": "Đường Hạnh Phúc",
+              "source": "HG2",
+              "pdf": 13,
+              "bbox": [
+                37.700810546875005,
+                503.2912902832032,
+                247.74818359375,
+                691.0865478515625
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "ghep-ten",
+          "type": "discussion",
+          "text": "Ghép các hình với tên Kỳ Đài, Đường Hạnh Phúc và Cột cờ Lũng Cú.",
+          "source": "HG2, mở đầu tr. 13"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "kien-thuc",
+      "title": "Nhà cổ và chợ phiên",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "dia-diem",
+          "type": "p",
+          "text": "Phố cổ Đồng Văn nằm ở xã Đồng Văn, tỉnh Tuyên Quang.",
+          "source": "Sổ tay khám phá và trải nghiệm Du lịch Tuyên Quang"
+        },
+        {
+          "id": "nha-co",
+          "type": "p",
+          "text": "Những ngôi nhà được giới thiệu trong tư liệu có tuổi đời trên một trăm năm, có những nét tương đồng: nhà hai tầng, tường bằng đất hoặc gạch không nung, lợp ngói âm dương.",
+          "source": "HG2, tr. 14"
+        },
+        {
+          "id": "cho-phien",
+          "type": "p",
+          "text": "Chợ phiên thể hiện nét văn hoá đặc trưng vùng cao nguyên đá. Người dân đến để mua bán, giao lưu, kết bạn. Phố cổ Đồng Văn được xếp hạng Di tích kiến trúc nghệ thuật quốc gia.",
+          "source": "HG2, tr. 14"
+        },
+        {
+          "id": "moc-nam-sach",
+          "type": "source_note",
+          "text": "HG2 trang 14 ghi mốc năm 2019. Thông tin này khác mốc 2009 trong sổ tay du lịch chính thức; giữ bản gốc để đối chiếu và không dùng năm 2019 làm đáp án tự luyện.",
+          "source": "HG2, tr. 14"
+        },
+        {
+          "id": "moc-nam-doi-chieu",
+          "type": "updated_evidence",
+          "title": "Thông tin xếp hạng đối chiếu",
+          "text": "Sổ tay Du lịch Tuyên Quang ghi phố cổ Đồng Văn được xếp hạng Di tích kiến trúc nghệ thuật cấp quốc gia theo Quyết định số 4195/QĐ-BVHTTDL ngày 16/11/2009. Đây là mốc đối chiếu bổ sung; trang sách gốc vẫn giữ nguyên.",
+          "source_name": "Trang Du lịch Tuyên Quang – Sổ tay khám phá và trải nghiệm, trang 24",
+          "source_url": "https://dulichtuyenquang.gov.vn/vanban/dulichHG.pdf",
+          "checked_at": "2026-11-27"
+        },
+        {
+          "id": "nha-va-cho",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg2-14-4.jpg",
+              "caption": "Phố cổ Đồng Văn",
+              "source": "HG2",
+              "pdf": 14,
+              "bbox": [
+                48.472470703125,
+                330.5196533203125,
+                490.110537109375,
+                638.5038757324219
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/hg2-16-5.jpg",
+              "caption": "Những mái nhà ở phố cổ Đồng Văn",
+              "source": "HG2",
+              "pdf": 16,
+              "bbox": [
+                59.244130859375,
+                180.283447265625,
+                328.535634765625,
+                428.1731872558593
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/hg2-16-6.jpg",
+              "caption": "Chợ phiên Đồng Văn",
+              "source": "HG2",
+              "pdf": 16,
+              "bbox": [
+                183.11822265625003,
+                443.1968078613281,
+                500.88219726562505,
+                691.0865478515625
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "thoi-gian-dac-diem",
+          "type": "question",
+          "text": "Những ngôi nhà trong tư liệu được xây dựng từ bao giờ? Nêu những nét tương đồng của chúng.",
+          "source": "HG2, hoạt động 1–2, tr. 15"
+        },
+        {
+          "id": "vi-tri-hien-nay",
+          "type": "place_cards",
+          "title": "Địa danh hiện nay",
+          "items": [
+            {
+              "name": "Phố cổ Đồng Văn",
+              "locality": "Xã Đồng Văn, tỉnh Tuyên Quang",
+              "source_name": "Trang Du lịch Tuyên Quang – Sổ tay khám phá và trải nghiệm",
+              "source_url": "https://dulichtuyenquang.gov.vn/vanban/dulichHG.pdf",
+              "checked_at": "2026-11-27"
+            }
+          ]
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "Đóng vai hướng dẫn viên",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "gioi-thieu-pho-co",
+          "type": "question",
+          "text": "Đóng vai hướng dẫn viên giới thiệu phố cổ Đồng Văn.",
+          "source": "HG2, hoạt động 4, tr. 16"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "van-dung",
+      "title": "Tôn trọng di tích",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "ung-xu-di-tich",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg2-17-7.jpg",
+              "caption": "Tình huống Huy định viết lên tường nhà cổ",
+              "source": "HG2",
+              "pdf": 17,
+              "bbox": [
+                118.48826171875,
+                172.77163696289062,
+                436.25223632812504,
+                428.1731872558593
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "nhac-huy",
+          "type": "question",
+          "text": "Lớp em đi tham quan phố cổ Đồng Văn, Huy định viết lên tường nhà cổ. Em sẽ nói gì với bạn?",
+          "source": "HG2, hoạt động 5, tr. 17"
+        },
+        {
+          "id": "di-tich-dia-phuong",
+          "type": "question",
+          "text": "Tìm hiểu một di tích ở địa phương: tên, địa điểm và điều em ấn tượng nhất.",
+          "source": "HG2, hoạt động 6, tr. 17"
+        }
+      ],
+      "collapsible": true
+    }
+  ],
+  "practice": [
+    {
+      "id": "ghep-anh",
+      "type": "match",
+      "q": "Ghép ảnh mở đầu với tên.",
+      "items": [
+        "Hình 1",
+        "Hình 2",
+        "Hình 3"
+      ],
+      "choices": [
+        "Đường Hạnh Phúc",
+        "Cột cờ Lũng Cú",
+        "Kỳ Đài"
+      ],
+      "answer": [
+        "2",
+        "1",
+        "0"
+      ],
+      "source": "HG2, tr. 13",
+      "explain": "Ghép theo ba hình mở đầu."
+    },
+    {
+      "id": "net-van-hoa",
+      "type": "single",
+      "q": "Ngoài nhà cổ, đoạn đọc giới thiệu nét văn hoá nào?",
+      "options": [
+        "Lễ hội",
+        "Chợ phiên"
+      ],
+      "answer": 1,
+      "source": "HG2, hoạt động 3, tr. 15",
+      "explain": "Đoạn đọc giới thiệu chợ phiên."
+    },
+    {
+      "id": "den-cho",
+      "type": "single",
+      "q": "Người dân đến chợ phiên để làm gì theo đoạn đọc?",
+      "options": [
+        "Mua bán, giao lưu, kết bạn",
+        "Chỉ tham gia trò chơi"
+      ],
+      "answer": 0,
+      "source": "HG2, hoạt động 3, tr. 15",
+      "explain": "Giữ đủ ba hoạt động mua bán, giao lưu, kết bạn."
+    },
+    {
+      "id": "loai-di-tich",
+      "type": "single",
+      "q": "Tư liệu ghi phố cổ được xếp hạng loại di tích nào?",
+      "options": [
+        "Di tích lịch sử quốc gia",
+        "Di tích kiến trúc nghệ thuật quốc gia"
+      ],
+      "answer": 1,
+      "source": "HG2, hoạt động 3, tr. 15",
+      "explain": "Nguồn ghi loại Di tích kiến trúc nghệ thuật quốc gia. Mốc năm trong HG2 khác nguồn chính thức đối chiếu; không tự chấm năm."
+    }
+  ],
+  "coverage": [
+    {
+      "unit": "HG2.3",
+      "source_activity": "1",
+      "target": "thoi-gian-dac-diem",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG2.3",
+      "source_activity": "2",
+      "target": "thoi-gian-dac-diem",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG2.3",
+      "source_activity": "3.1",
+      "target": "net-van-hoa",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG2.3",
+      "source_activity": "3.2",
+      "target": "den-cho",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG2.3",
+      "source_activity": "3.3",
+      "target": "loai-di-tich",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG2.3",
+      "source_activity": "4",
+      "target": "gioi-thieu-pho-co",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG2.3",
+      "source_activity": "5",
+      "target": "nhac-huy",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG2.3",
+      "source_activity": "6",
+      "target": "di-tich-dia-phuong",
+      "treatment": "integrated"
+    }
+  ],
+  "editorial_notes": [
+    "Tên Kì đài trong nguồn được chuẩn hoá cách viết Kỳ Đài, không thay hình hoặc chủ thể.",
+    "Thời gian trên một trăm năm là mô tả tư liệu, không tự tính ra một năm xây dựng chung cho mọi nhà."
+  ],
+  "hero": {
+    "path": "assets/hg2-14-4.jpg",
+    "caption": "Phố cổ Đồng Văn",
+    "source": "HG2",
+    "pdf": 14,
+    "bbox": [
+      48.472470703125,
+      330.5196533203125,
+      490.110537109375,
+      638.5038757324219
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  "assignment": {
+    "title": "Di tích em tìm hiểu",
+    "prompt": "Giới thiệu một di tích và điều em có thể làm để giữ gìn.",
+    "source": "HG2, tr. 13–17",
+    "rubric": "Thông tin rõ, có căn cứ; cách ứng xử tôn trọng di tích."
+  }
+}

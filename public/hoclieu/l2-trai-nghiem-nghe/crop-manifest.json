@@ -1,0 +1,54 @@
+[
+  {
+    "path": "assets/hg2-35-1.jpg",
+    "caption": "Thảo luận trước chuyến trải nghiệm",
+    "source": "HG2",
+    "pdf": 35,
+    "bbox": [
+      140.03158203125,
+      428.1731872558593,
+      398.55142578125,
+      698.5983581542969
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-36-2.jpg",
+    "caption": "Trải nghiệm nghề chạm bạc có hướng dẫn",
+    "source": "HG2",
+    "pdf": 36,
+    "bbox": [
+      53.85830078125,
+      172.77163696289062,
+      301.60648437500004,
+      428.1731872558593
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-36-3.jpg",
+    "caption": "Trải nghiệm tại làng nghề thổ cẩm",
+    "source": "HG2",
+    "pdf": 36,
+    "bbox": [
+      242.36235351562502,
+      443.1968078613281,
+      500.88219726562505,
+      691.0865478515625
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-37-4.jpg",
+    "caption": "Học sinh Trường Tiểu học Sính Lủng trải nghiệm nghề đan lát của người Cờ Lao; tên trường theo ảnh nguồn",
+    "source": "HG2",
+    "pdf": 37,
+    "bbox": [
+      121.18117675781251,
+      103.66298217773438,
+      415.2474990234375,
+      310.9889465332031
+    ],
+    "method": "reviewed_illustration_crop"
+  }
+]

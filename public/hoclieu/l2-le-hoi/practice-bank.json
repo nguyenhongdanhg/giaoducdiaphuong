@@ -1,0 +1,75 @@
+[
+  {
+    "id": "ten-khac",
+    "type": "single",
+    "q": "Tên gọi nào cũng chỉ lễ hội Lồng tồng trong bài?",
+    "options": [
+      "Lễ hội xuống đồng",
+      "Lễ hội đua thuyền",
+      "Lễ hội hoa đăng"
+    ],
+    "answer": 0,
+    "source": "HG2, tr. 32–34; TQ2, tr. 26–30",
+    "explain": "Hai nguồn đều ghi tên gọi lễ hội xuống đồng."
+  },
+  {
+    "id": "ghep-hoat-dong",
+    "type": "match",
+    "q": "Ghép hình nguồn HG2 tr. 33 với tên hoạt động.",
+    "items": [
+      "Hình 2",
+      "Hình 3",
+      "Hình 4",
+      "Hình 5"
+    ],
+    "choices": [
+      "Cúng lễ",
+      "Ném còn",
+      "Đánh yến",
+      "Đẩy gậy"
+    ],
+    "answer": [
+      "1",
+      "3",
+      "0",
+      "2"
+    ],
+    "source": "HG2, hoạt động 4, tr. 33",
+    "explain": "Hình 2 ném còn; hình 3 đẩy gậy; hình 4 cúng lễ; hình 5 đánh yến."
+  },
+  {
+    "id": "y-nghia-dung",
+    "type": "multiple",
+    "q": "Những ước nguyện nào được nêu trong đoạn đọc?",
+    "options": [
+      "Mưa thuận, gió hoà",
+      "Mùa màng bội thu",
+      "Gia đình ấm no, hạnh phúc",
+      "Vứt rác tự do"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "source": "HG2, tr. 32–34; TQ2, tr. 26–30",
+    "explain": "Các ước nguyện tốt đẹp được nêu trong hai tư liệu."
+  },
+  {
+    "id": "ung-xu-hoi",
+    "type": "tf",
+    "q": "Việc làm nào phù hợp khi dự hội?",
+    "items": [
+      "Bỏ vỏ kẹo vào thùng rác.",
+      "Tự ý chen lấn, tách đoàn.",
+      "Giữ gìn vệ sinh khu vực lễ hội."
+    ],
+    "answer": [
+      "true",
+      "false",
+      "true"
+    ],
+    "source": "HG2, hoạt động 6; TQ2, hoạt động 5",
+    "explain": "Các tình huống nguồn gợi trao đổi cách giữ vệ sinh và an toàn; câu mở do thầy cô nhận xét."
+  }
+]

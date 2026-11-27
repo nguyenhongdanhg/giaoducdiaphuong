@@ -1,0 +1,706 @@
+{
+  "schema": 2,
+  "key": "l2-que-huong",
+  "grade": 2,
+  "title": "Xã, phường nơi em sống",
+  "topic_id": "L2-quehuong",
+  "category": "",
+  "subtitle": "Tìm hiểu nơi ở, công trình công cộng, sản vật và cùng làm quê hương xanh, sạch, đẹp.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG2",
+      "unit": "HG2.1",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 2",
+      "pages": "5–9",
+      "pdf": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "TQ2",
+      "unit": "TQ2.1",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 2",
+      "pages": "5–10",
+      "pdf": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "Quê hương trong lời hát, lời kể",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "khoi-dong",
+          "type": "discussion",
+          "text": "Hát, vận động theo một bài hát về quê hương; chia sẻ về bản, làng hoặc khu phố nơi em ở.",
+          "source": "HG2, mở đầu tr. 5; TQ2, mở đầu tr. 5"
+        },
+        {
+          "id": "ten-noi-o",
+          "type": "discussion",
+          "text": "Kể tên xã, phường nơi em đang sống theo tên hiện nay được thầy cô xác nhận.",
+          "source": "HG2, hoạt động 1; TQ2, hoạt động 1"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "kien-thuc",
+      "title": "Tìm hiểu nơi em sống",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "so-do-noi-o",
+          "type": "question",
+          "text": "Nghe thầy cô giới thiệu và hoàn thiện sơ đồ: tên xã/phường; nơi giáp ranh; các dân tộc sinh sống; cảnh đẹp; nghệ thuật truyền thống.",
+          "source": "HG2, hoạt động 2; TQ2, hoạt động 2"
+        },
+        {
+          "id": "cong-trinh",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg2-6-1.jpg",
+              "caption": "Trụ sở Ủy ban nhân dân trong tư liệu; tên nguồn: phường Minh Khai, thành phố Hà Giang trước sắp xếp",
+              "source": "HG2",
+              "pdf": 6,
+              "bbox": [
+                43.086640625,
+                195.30706787109375,
+                263.905673828125,
+                360.56689453125
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/hg2-6-2.jpg",
+              "caption": "Quảng trường 26 tháng 3",
+              "source": "HG2",
+              "pdf": 6,
+              "bbox": [
+                274.677333984375,
+                262.9133605957031,
+                500.88219726562505,
+                428.1731872558593
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/hg2-6-3.jpg",
+              "caption": "Bảo tàng trong tư liệu Hà Giang cũ",
+              "source": "HG2",
+              "pdf": 6,
+              "bbox": [
+                43.086640625,
+                450.7086181640625,
+                263.905673828125,
+                600.94482421875
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/hg2-6-4.jpg",
+              "caption": "Chợ phiên Du Già",
+              "source": "HG2",
+              "pdf": 6,
+              "bbox": [
+                274.677333984375,
+                518.3149108886719,
+                500.88219726562505,
+                676.0629272460938
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-7-13.jpg",
+              "caption": "Trụ sở Ủy ban nhân dân trong tư liệu; tên nguồn: xã Phú Thịnh, huyện Yên Sơn trước sắp xếp",
+              "source": "TQ2",
+              "pdf": 7,
+              "bbox": [
+                114.0,
+                140.6,
+                404.7,
+                355.2
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-7-14.jpg",
+              "caption": "Công viên, khu vui chơi trong tư liệu",
+              "source": "TQ2",
+              "pdf": 7,
+              "bbox": [
+                108.3,
+                429.2,
+                404.7,
+                621.6
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-8-15.jpg",
+              "caption": "Trường Tiểu học Hoàng Khai",
+              "source": "TQ2",
+              "pdf": 8,
+              "bbox": [
+                116.82000000000001,
+                89.75999999999999,
+                435.41999999999996,
+                329.12
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-8-16.jpg",
+              "caption": "Bảo tàng trong tư liệu Tuyên Quang cũ",
+              "source": "TQ2",
+              "pdf": 8,
+              "bbox": [
+                116.82000000000001,
+                411.40000000000003,
+                435.41999999999996,
+                643.28
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "cong-trinh-cong-cong",
+          "type": "question",
+          "text": "Nói tên công trình công cộng nơi em ở. Người dân thường làm gì ở mỗi công trình đó?",
+          "source": "HG2, hoạt động 3; TQ2, hoạt động 3"
+        },
+        {
+          "id": "nhan-dien-anh-nguon",
+          "type": "source_note",
+          "text": "Một số chú thích ảnh dùng tên tại thời điểm biên soạn: phường Minh Khai, thành phố Hà Giang; xã Du Già, huyện Yên Minh; thị trấn Hồ Thầu, huyện Hoàng Su Phì; xã Sủng Thài, huyện Yên Minh; xã Phú Thịnh và Trường Tiểu học Hoàng Khai thuộc huyện Yên Sơn; công viên phường Phan Thiết, thành phố Tuyên Quang; xã Hồng Thái, huyện Na Hang; xã Phù Lưu, huyện Hàm Yên; chợ Ruộc, xã An Khang, thành phố Tuyên Quang. Đây là chú thích địa danh nguồn trước sắp xếp; không tự dùng làm địa chỉ hiện tại.",
+          "source": "HG2, tr. 6–8; TQ2, tr. 6–8"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "Sản vật, hoạt động và trò chơi phóng viên",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "san-vat",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg2-7-5.jpg",
+              "caption": "Cam sành Hà Giang",
+              "source": "HG2",
+              "pdf": 7,
+              "bbox": [
+                43.086640625,
+                255.40155029296878,
+                263.905673828125,
+                413.1495666503907
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/hg2-7-6.jpg",
+              "caption": "Chè Shan tuyết cổ thụ Hoàng Su Phì",
+              "source": "HG2",
+              "pdf": 7,
+              "bbox": [
+                274.677333984375,
+                255.40155029296878,
+                500.88219726562505,
+                413.1495666503907
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-10-21.jpg",
+              "caption": "Cam sành",
+              "source": "TQ2",
+              "pdf": 10,
+              "bbox": [
+                68.77,
+                179.28,
+                201.02,
+                313.74
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-10-22.jpg",
+              "caption": "Hồng không hạt",
+              "source": "TQ2",
+              "pdf": 10,
+              "bbox": [
+                211.60000000000002,
+                179.28,
+                343.85,
+                313.74
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-10-23.jpg",
+              "caption": "Mật ong bạc hà",
+              "source": "TQ2",
+              "pdf": 10,
+              "bbox": [
+                359.72,
+                179.28,
+                486.68,
+                313.74
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "gioi-thieu-san-vat",
+          "type": "question",
+          "text": "Giới thiệu sản vật nơi em ở: tên, đặc điểm và điều em thích nhất.",
+          "source": "HG2, hoạt động 4; TQ2, hoạt động 5"
+        },
+        {
+          "id": "hoat-dong-nguoi-dan",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg2-7-7.jpg",
+              "caption": "Chơi trò chơi dân gian tại lễ hội Lồng tồng",
+              "source": "HG2",
+              "pdf": 7,
+              "bbox": [
+                43.086640625,
+                510.80310058593756,
+                263.905673828125,
+                676.0629272460938
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/hg2-7-8.jpg",
+              "caption": "Nuôi ong lấy mật",
+              "source": "HG2",
+              "pdf": 7,
+              "bbox": [
+                274.677333984375,
+                510.80310058593756,
+                500.88219726562505,
+                676.0629272460938
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/hg2-8-9.jpg",
+              "caption": "Vệ sinh môi trường",
+              "source": "HG2",
+              "pdf": 8,
+              "bbox": [
+                43.086640625,
+                97.65353393554688,
+                263.905673828125,
+                270.4251708984375
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/hg2-8-10.jpg",
+              "caption": "Mua bán tại chợ phiên Đồng Văn",
+              "source": "HG2",
+              "pdf": 8,
+              "bbox": [
+                274.677333984375,
+                97.65353393554688,
+                500.88219726562505,
+                270.4251708984375
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-9-17.jpg",
+              "caption": "Chơi trò Bịt mắt bắt vịt tại lễ hội Động Tiên",
+              "source": "TQ2",
+              "pdf": 9,
+              "bbox": [
+                28.650000000000002,
+                125.80000000000001,
+                269.31,
+                288.6
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-9-18.jpg",
+              "caption": "Thu hoạch lúa",
+              "source": "TQ2",
+              "pdf": 9,
+              "bbox": [
+                280.77,
+                125.80000000000001,
+                521.4300000000001,
+                288.6
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-9-19.jpg",
+              "caption": "Vệ sinh môi trường",
+              "source": "TQ2",
+              "pdf": 9,
+              "bbox": [
+                28.650000000000002,
+                392.20000000000005,
+                269.31,
+                555.0
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-9-20.jpg",
+              "caption": "Mua bán tại chợ Ruộc",
+              "source": "TQ2",
+              "pdf": 9,
+              "bbox": [
+                280.77,
+                392.20000000000005,
+                521.4300000000001,
+                555.0
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "hoat-dong-noi-o",
+          "type": "question",
+          "text": "Dựa vào hình gợi ý, nói về những hoạt động của người dân nơi em ở.",
+          "source": "HG2, hoạt động 5; TQ2, hoạt động 4"
+        },
+        {
+          "id": "tro-choi-phong-vien",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg2-8-11.jpg",
+              "caption": "Trò chơi Em là phóng viên – gợi ý nguồn Hà Giang cũ",
+              "source": "HG2",
+              "pdf": 8,
+              "bbox": [
+                40.393725585937496,
+                368.0787048339844,
+                522.425517578125,
+                713.6219787597656
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-10-24.jpg",
+              "caption": "Trò chơi Em là phóng viên – gợi ý nguồn Tuyên Quang cũ",
+              "source": "TQ2",
+              "pdf": 10,
+              "bbox": [
+                52.900000000000006,
+                452.68199999999996,
+                518.42,
+                685.746
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "em-la-phong-vien",
+          "type": "discussion",
+          "text": "Chơi Em là phóng viên: phỏng vấn các bạn về tên xã/phường hiện nay, dân tộc sinh sống, cảnh đẹp, sản vật, nghề hoặc nghệ thuật truyền thống.",
+          "source": "HG2, hoạt động 6; TQ2, hoạt động 6"
+        },
+        {
+          "id": "loi-thoai-mau",
+          "type": "source_note",
+          "text": "Lời thoại trong HG2 lấy ví dụ xã Phương Độ, có nhiều dân tộc, ruộng bậc thang và chè Shan tuyết cổ thụ. TQ2 lấy ví dụ xã Thượng Lâm, có nhiều dân tộc, nghề dệt thổ cẩm và đan lát mây tre. Đó là lời thoại mẫu của tư liệu, không tự thay bằng địa chỉ của học sinh. TQ2 chú thích cam sành ở huyện Hàm Yên, hồng không hạt ở huyện Yên Sơn và mật ong bạc hà của Hợp tác xã Phong Thổ, thành phố Tuyên Quang theo địa danh nguồn trước sắp xếp.",
+          "source": "HG2, tr. 8; TQ2, tr. 9"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "van-dung",
+      "title": "Cùng làm quê hương xanh, sạch, đẹp",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "ke-hoach-mau",
+          "type": "table",
+          "head": [
+            "Nguồn gợi ý",
+            "Người thực hiện",
+            "Nhiệm vụ",
+            "Thời gian, nơi thực hiện",
+            "Chuẩn bị"
+          ],
+          "rows": [
+            [
+              "HG2",
+              "Mẹ, Minh và chị gái",
+              "Vệ sinh khu vực nhà văn hoá xã",
+              "Sáng chủ nhật hằng tuần; đường vào nhà văn hoá",
+              "Chổi, găng tay vải"
+            ],
+            [
+              "TQ2",
+              "Mẹ và Minh",
+              "Vệ sinh nhà văn hoá thôn Nà Thon",
+              "Chủ nhật; nhà văn hoá thôn Nà Thon",
+              "Găng tay vải, chổi"
+            ],
+            [
+              "TQ2",
+              "Bố",
+              "Tỉa cây hoa",
+              "Cùng kế hoạch chủ nhật tại nhà văn hoá",
+              "Kéo"
+            ]
+          ],
+          "source": "HG2, tr. 5–9; TQ2, tr. 5–10"
+        },
+        {
+          "id": "ke-hoach-cua-em",
+          "type": "question",
+          "text": "Cùng người thân lập kế hoạch và thực hiện việc làm góp phần giúp quê hương xanh, sạch, đẹp: người thực hiện, nhiệm vụ, thời gian, địa điểm và chuẩn bị.",
+          "source": "HG2, hoạt động 7; TQ2, hoạt động 7"
+        },
+        {
+          "id": "cung-nguoi-than",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg2-9-12.jpg",
+              "caption": "Cùng người thân giữ vệ sinh",
+              "source": "HG2",
+              "pdf": 9,
+              "bbox": [
+                70.015791015625,
+                307.9842224121094,
+                468.567216796875,
+                615.9684448242188
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-11-25.jpg",
+              "caption": "Giữ vệ sinh nhà văn hoá",
+              "source": "TQ2",
+              "pdf": 11,
+              "bbox": [
+                74.23,
+                392.20000000000005,
+                433.96,
+                629.0
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "cam-nghi",
+          "type": "question",
+          "text": "Chia sẻ cảm nghĩ sau khi tham gia hoạt động.",
+          "source": "HG2, hoạt động 8; TQ2, hoạt động 8"
+        }
+      ],
+      "collapsible": true
+    }
+  ],
+  "practice": [
+    {
+      "id": "so-do-can-gi",
+      "type": "multiple",
+      "q": "Sơ đồ tìm hiểu nơi em sống có những nội dung nào?",
+      "options": [
+        "Tên xã/phường",
+        "Nơi giáp ranh",
+        "Các dân tộc sinh sống",
+        "Cảnh đẹp, nghệ thuật truyền thống",
+        "Mật khẩu tài khoản"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "source": "HG2, tr. 5–9; TQ2, tr. 5–10",
+      "explain": "Sơ đồ không yêu cầu mật khẩu hay số nhà của học sinh."
+    },
+    {
+      "id": "hoat-dong-ke-hoach",
+      "type": "match",
+      "q": "Ghép nội dung kế hoạch với nhóm thông tin.",
+      "items": [
+        "Mẹ, Minh và chị gái",
+        "Vệ sinh khu vực nhà văn hoá",
+        "Sáng chủ nhật",
+        "Chổi, găng tay"
+      ],
+      "choices": [
+        "Nhiệm vụ",
+        "Thời gian",
+        "Người thực hiện",
+        "Chuẩn bị"
+      ],
+      "answer": [
+        "2",
+        "0",
+        "1",
+        "3"
+      ],
+      "source": "HG2, tr. 9",
+      "explain": "Ghép theo mẫu kế hoạch; học sinh lập kế hoạch riêng cùng người thân."
+    }
+  ],
+  "coverage": [
+    {
+      "unit": "HG2.1",
+      "source_activity": "1",
+      "target": "ten-noi-o",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG2.1",
+      "source_activity": "2",
+      "target": "so-do-noi-o",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG2.1",
+      "source_activity": "3",
+      "target": "cong-trinh-cong-cong",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG2.1",
+      "source_activity": "4",
+      "target": "gioi-thieu-san-vat",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG2.1",
+      "source_activity": "5",
+      "target": "hoat-dong-noi-o",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG2.1",
+      "source_activity": "6",
+      "target": "em-la-phong-vien",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG2.1",
+      "source_activity": "7",
+      "target": "ke-hoach-cua-em",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG2.1",
+      "source_activity": "8",
+      "target": "cam-nghi",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.1",
+      "source_activity": "1",
+      "target": "ten-noi-o",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.1",
+      "source_activity": "2",
+      "target": "so-do-noi-o",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.1",
+      "source_activity": "3",
+      "target": "cong-trinh-cong-cong",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.1",
+      "source_activity": "4",
+      "target": "hoat-dong-noi-o",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.1",
+      "source_activity": "5",
+      "target": "gioi-thieu-san-vat",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.1",
+      "source_activity": "6",
+      "target": "em-la-phong-vien",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.1",
+      "source_activity": "7",
+      "target": "ke-hoach-cua-em",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.1",
+      "source_activity": "8",
+      "target": "cam-nghi",
+      "treatment": "integrated"
+    }
+  ],
+  "editorial_notes": [
+    "Tiêu đề mới không dùng thị trấn như một loại đơn vị hành chính hiện hành; tên chủ đề nguồn được giữ trong hồ sơ.",
+    "Mẫu kế hoạch của hai nguồn được giữ đủ các ý, không áp tên người trong mẫu cho học sinh."
+  ],
+  "hero": {
+    "path": "assets/hg2-9-12.jpg",
+    "caption": "Cùng người thân giữ vệ sinh",
+    "source": "HG2",
+    "pdf": 9,
+    "bbox": [
+      70.015791015625,
+      307.9842224121094,
+      468.567216796875,
+      615.9684448242188
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  "assignment": {
+    "title": "Việc em làm cho quê hương",
+    "prompt": "Nêu kế hoạch cùng người thân, việc đã thực hiện và cảm nghĩ của em. Không cần nhập số nhà hoặc thông tin riêng của gia đình.",
+    "source": "HG2, tr. 5–9; TQ2, tr. 5–10",
+    "rubric": "Kế hoạch rõ, phù hợp tuổi; có việc thực hiện và cảm nghĩ. Người lớn thực hiện phần dùng dụng cụ cần hướng dẫn."
+  }
+}

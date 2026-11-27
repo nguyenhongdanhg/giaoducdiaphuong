@@ -1,0 +1,38 @@
+[
+  {
+    "id": "noi-dung-tim-hieu",
+    "type": "multiple",
+    "q": "Trước trải nghiệm, em tìm hiểu những nội dung nào trong sơ đồ?",
+    "options": [
+      "Nguyên liệu",
+      "Sản phẩm chính",
+      "Các bước làm sản phẩm",
+      "Lợi ích của làng nghề"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "source": "HG2, tr. 35",
+    "explain": "Giữ đủ các nhánh sơ đồ ngoài tên nghề/làng nghề."
+  },
+  {
+    "id": "an-toan",
+    "type": "tf",
+    "q": "Chọn đúng hoặc sai.",
+    "items": [
+      "Tự ý sử dụng dụng cụ ở làng nghề.",
+      "Chuẩn bị trước khi trải nghiệm.",
+      "Chia sẻ cảm xúc và việc giữ môi trường sau trải nghiệm."
+    ],
+    "answer": [
+      "false",
+      "true",
+      "true"
+    ],
+    "source": "HG2, tr. 35–37",
+    "explain": "Nguồn nhắc không tự ý dùng dụng cụ."
+  }
+]

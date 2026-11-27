@@ -1,0 +1,35 @@
+[
+  {
+    "id": "so-do-nghe-thuat",
+    "type": "multiple",
+    "q": "Sơ đồ tìm hiểu nghệ thuật trong bài gồm những ý nào?",
+    "options": [
+      "Tên gọi, dân tộc",
+      "Địa điểm biểu diễn",
+      "Trang phục hoặc nhạc cụ",
+      "Mô tả động tác hoặc đọc lời ca",
+      "Mật khẩu cá nhân"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "source": "TQ2, hoạt động 1, tr. 36",
+    "explain": "Chỉ chọn những nhánh thông tin của hoạt động."
+  },
+  {
+    "id": "sau-trai-nghiem",
+    "type": "single",
+    "q": "Theo hoạt động cuối, em cần làm gì sau trải nghiệm?",
+    "options": [
+      "Chia sẻ cảm nhận",
+      "Bịa một buổi trải nghiệm chưa tham gia",
+      "Chỉ nhớ tên tác giả sách"
+    ],
+    "answer": 0,
+    "source": "TQ2, hoạt động 4, tr. 38",
+    "explain": "Chia sẻ điều em thực sự cảm nhận sau hoạt động."
+  }
+]

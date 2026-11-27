@@ -30,7 +30,8 @@
       "grade": 2,
       "pages": 43,
       "sha256": "e305212b9c0325b078bb43ddedb928b6c48e0f5c8a422dfe19d309908f760e8a",
-      "method": "native-unverified"
+      "method": "native-unverified",
+      "quality_note": "Native extracted text has extensive lost accents and OCR-like errors; grade-two editorial text was checked against page images. Native extraction is not approved text."
     },
     {
       "key": "HG3",
@@ -2577,21 +2578,9 @@
         {
           "pdf": 37,
           "side": ""
-        },
-        {
-          "pdf": 38,
-          "side": ""
-        },
-        {
-          "pdf": 39,
-          "side": ""
-        },
-        {
-          "pdf": 40,
-          "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "visually-checked-excludes-glossary-and-credits",
       "checks": {
         "text": false,
         "media": false,
@@ -2844,25 +2833,9 @@
         {
           "pdf": 39,
           "side": ""
-        },
-        {
-          "pdf": 40,
-          "side": ""
-        },
-        {
-          "pdf": 41,
-          "side": ""
-        },
-        {
-          "pdf": 42,
-          "side": ""
-        },
-        {
-          "pdf": 43,
-          "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "visually-checked-excludes-glossary-and-credits",
       "checks": {
         "text": false,
         "media": false,

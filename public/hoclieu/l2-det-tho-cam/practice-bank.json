@@ -1,0 +1,49 @@
+[
+  {
+    "id": "chat-lieu",
+    "type": "single",
+    "q": "Nguyên liệu chính được nêu trong bài là gì?",
+    "options": [
+      "Bông",
+      "Bạc",
+      "Đá"
+    ],
+    "answer": 0,
+    "source": "TQ2, tr. 21",
+    "explain": "Nguồn ghi nguyên liệu chính là bông."
+  },
+  {
+    "id": "thu-tu-det",
+    "type": "order",
+    "q": "Sắp xếp ba bước chính theo bài đọc.",
+    "items": [
+      "Kéo sợi",
+      "Nhuộm màu",
+      "Dệt vải"
+    ],
+    "answer": [
+      "0",
+      "1",
+      "2"
+    ],
+    "source": "TQ2, tr. 21, hoạt động 3 tr. 24",
+    "explain": "Kéo sợi, nhuộm màu, dệt vải."
+  },
+  {
+    "id": "giu-moi-truong",
+    "type": "tf",
+    "q": "Những việc nào phù hợp với gợi ý trong bài?",
+    "items": [
+      "Tìm hiểu nghề dệt thổ cẩm.",
+      "Đổ nước nhuộm xuống sông, suối.",
+      "Trân trọng và sử dụng sản phẩm thổ cẩm."
+    ],
+    "answer": [
+      "true",
+      "false",
+      "true"
+    ],
+    "source": "TQ2, tr. 25",
+    "explain": "Tranh nhắc không đổ nước nhuộm xuống sông, suối."
+  }
+]

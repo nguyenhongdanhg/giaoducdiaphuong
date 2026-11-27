@@ -1,0 +1,592 @@
+{
+  "schema": 2,
+  "key": "l2-nha-o",
+  "grade": 2,
+  "title": "Nhà ở truyền thống",
+  "topic_id": "L2-nhao",
+  "category": "",
+  "subtitle": "Quan sát các kiểu nhà, vật liệu và nét đẹp trong không gian sống của một số dân tộc.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG2",
+      "unit": "HG2.4",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 2",
+      "pages": "18–22",
+      "pdf": [
+        18,
+        19,
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "id": "TQ2",
+      "unit": "TQ2.6",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 2",
+      "pages": "31–35",
+      "pdf": [
+        32,
+        33,
+        34,
+        35,
+        36
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "Cùng nhận biết các kiểu nhà",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "khoi-dong",
+          "type": "discussion",
+          "text": "Kể tên một số dân tộc ở quê hương. Hát và vận động theo bài Đi tới trường cùng thầy cô.",
+          "source": "HG2, mở đầu tr. 18; TQ2, mở đầu tr. 31"
+        },
+        {
+          "id": "cac-kieu-nha",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg2-18-1.jpg",
+              "caption": "Nhà trình tường của người Mông – hình 1",
+              "source": "HG2",
+              "pdf": 18,
+              "bbox": [
+                53.85830078125,
+                353.0550842285156,
+                312.37814453125,
+                510.80310058593756
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/hg2-18-2.jpg",
+              "caption": "Nhà trình tường của người Mông – hình 2",
+              "source": "HG2",
+              "pdf": 18,
+              "bbox": [
+                226.20486328125,
+                510.80310058593756,
+                490.110537109375,
+                668.5511169433594
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/hg2-19-3.jpg",
+              "caption": "Nhà sàn của người Tày",
+              "source": "HG2",
+              "pdf": 19,
+              "bbox": [
+                81.8646171875,
+                100.65825805664063,
+                462.104220703125,
+                341.78736877441406
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/hg2-19-4.jpg",
+              "caption": "Nhà sàn của người Giáy",
+              "source": "HG2",
+              "pdf": 19,
+              "bbox": [
+                73.2472890625,
+                408.64248046875,
+                454.0254755859375,
+                613.7149017333984
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-32-5.jpg",
+              "caption": "Nhà sàn",
+              "source": "TQ2",
+              "pdf": 32,
+              "bbox": [
+                42.24,
+                485.55,
+                258.71999999999997,
+                642.42
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-32-6.jpg",
+              "caption": "Nhà đất",
+              "source": "TQ2",
+              "pdf": 32,
+              "bbox": [
+                279.84000000000003,
+                485.55,
+                496.32,
+                642.42
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "kien-thuc",
+      "title": "Kiểu nhà và vật liệu",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "net-dep-nha",
+          "type": "p",
+          "text": "Nhà ở truyền thống có thiết kế khác nhau tùy địa bàn cư trú và phong tục của từng dân tộc. Các kiểu nhà được giới thiệu gồm nhà trình tường, nhà sàn, nhà đất và nhà nửa sàn nửa đất.",
+          "source": "HG2, tr. 18–22; TQ2, tr. 31–35"
+        },
+        {
+          "id": "dan-toc-va-nha",
+          "type": "p",
+          "text": "Nhà trình tường được giới thiệu qua ảnh nhà người Mông; nhà sàn qua ảnh nhà người Tày và người Giáy. Nhà sàn còn được giới thiệu ở người Tày, Nùng, Sán Chay, Dao; nhà đất ở người Mông, Pà Thẻn, Sán Dìu, Dao; nhà nửa sàn nửa đất ở người Dao. Đây là các ví dụ, không phải mỗi dân tộc chỉ có một kiểu nhà.",
+          "source": "HG2, tr. 18–19; TQ2, tr. 31"
+        },
+        {
+          "id": "vat-lieu",
+          "type": "p",
+          "text": "Những vật liệu được giới thiệu gồm gỗ, tre, nứa, cỏ gianh, lá cọ, ngói âm dương. Ngày nay, nhà ở có nhiều thay đổi, nhưng những ngôi nhà truyền thống vẫn là nét đẹp văn hoá cần được trân trọng, giữ gìn.",
+          "source": "TQ2, tr. 31; HG2, tr. 20"
+        },
+        {
+          "id": "anh-vat-lieu",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg2-20-7.jpg",
+              "caption": "Lá cọ",
+              "source": "HG2",
+              "pdf": 20,
+              "bbox": [
+                43.086640625,
+                135.21258544921875,
+                301.60648437500004,
+                292.9606018066406
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/hg2-20-8.jpg",
+              "caption": "Tre",
+              "source": "HG2",
+              "pdf": 20,
+              "bbox": [
+                231.590693359375,
+                323.0078430175781,
+                500.88219726562505,
+                480.755859375
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/hg2-20-9.jpg",
+              "caption": "Ngói âm dương",
+              "source": "HG2",
+              "pdf": 20,
+              "bbox": [
+                43.086640625,
+                503.2912902832032,
+                306.99231445312495,
+                661.039306640625
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-33-10.jpg",
+              "caption": "Lá cọ",
+              "source": "TQ2",
+              "pdf": 33,
+              "bbox": [
+                80.22000000000001,
+                377.91,
+                435.48,
+                622.4399999999999
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-34-11.jpg",
+              "caption": "Tre",
+              "source": "TQ2",
+              "pdf": 34,
+              "bbox": [
+                79.2,
+                67.32,
+                427.68,
+                329.12
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-34-12.jpg",
+              "caption": "Ngói âm dương",
+              "source": "TQ2",
+              "pdf": 34,
+              "bbox": [
+                79.2,
+                403.92,
+                427.68,
+                643.28
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "Tìm hiểu đặc điểm ngôi nhà",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "nhan-biet-nha",
+          "type": "discussion",
+          "text": "Quan sát các hình và nói tên nhà ở truyền thống, các dân tộc được giới thiệu. Chia sẻ về các vật liệu chính dùng để làm nhà.",
+          "source": "HG2, tr. 18–22; TQ2, tr. 31–35"
+        },
+        {
+          "id": "dac-diem",
+          "type": "table",
+          "head": [
+            "Nhà trình tường",
+            "Nhà sàn"
+          ],
+          "rows": [
+            [
+              "Tường bằng đất; có hàng rào đá; mái thường lợp ngói âm dương.",
+              "Có cầu thang; chủ yếu dùng tre, gỗ để xây dựng; mái lợp lá cọ, cỏ tranh, ngói âm dương…"
+            ]
+          ],
+          "source": "HG2, hoạt động 3, tr. 21"
+        },
+        {
+          "id": "khong-gian-nha",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/tq2-35-13.jpg",
+              "caption": "Cầu thang",
+              "source": "TQ2",
+              "pdf": 35,
+              "bbox": [
+                28.700000000000003,
+                222.29999999999998,
+                258.3,
+                370.5
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-35-14.jpg",
+              "caption": "Bếp lửa",
+              "source": "TQ2",
+              "pdf": 35,
+              "bbox": [
+                281.26,
+                266.76,
+                505.12,
+                407.55
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-35-15.jpg",
+              "caption": "Gian khách",
+              "source": "TQ2",
+              "pdf": 35,
+              "bbox": [
+                28.700000000000003,
+                437.19,
+                258.3,
+                570.57
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-35-16.jpg",
+              "caption": "Khu vực sân vườn",
+              "source": "TQ2",
+              "pdf": 35,
+              "bbox": [
+                281.26,
+                481.65000000000003,
+                505.12,
+                607.62
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "gioi-thieu-nha",
+          "type": "question",
+          "text": "Giới thiệu một ngôi nhà truyền thống: tên kiểu nhà; vật liệu; hàng rào, cầu thang, sân, vườn và vật liệu làm chúng; bên trong ngôi nhà (nếu biết); điều em ấn tượng nhất.",
+          "source": "HG2, hoạt động 4; TQ2, hoạt động 4"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "van-dung",
+      "title": "Chia sẻ và triển lãm",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "chia-se-nguoi-than",
+          "type": "discussion",
+          "text": "Chia sẻ với người thân về nhà ở truyền thống của một số dân tộc.",
+          "source": "HG2, hoạt động 5; TQ2, hoạt động 5"
+        },
+        {
+          "id": "ve-suu-tam",
+          "type": "question",
+          "text": "Vẽ ngôi nhà mơ ước hoặc sưu tầm ảnh về nhà ở; có thể vẽ hoặc sưu tầm nhà ở truyền thống của dân tộc em.",
+          "source": "HG2, hoạt động 6; TQ2, hoạt động 6"
+        },
+        {
+          "id": "trien-lam",
+          "type": "discussion",
+          "text": "Cùng các bạn tổ chức triển lãm tranh, ảnh về nhà ở.",
+          "source": "HG2, hoạt động 7"
+        },
+        {
+          "id": "tranh-anh-nha",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg2-22-17.jpg",
+              "caption": "Tranh ngôi nhà mơ ước",
+              "source": "HG2",
+              "pdf": 22,
+              "bbox": [
+                102.330771484375,
+                255.40155029296878,
+                425.48057617187504,
+                450.7086181640625
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/hg2-22-18.jpg",
+              "caption": "Bếp lửa trong nhà",
+              "source": "HG2",
+              "pdf": 22,
+              "bbox": [
+                102.330771484375,
+                480.755859375,
+                425.48057617187504,
+                668.5511169433594
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-36-19.jpg",
+              "caption": "Nhà ở truyền thống – ảnh sưu tầm 1",
+              "source": "TQ2",
+              "pdf": 36,
+              "bbox": [
+                95.39999999999999,
+                194.48000000000002,
+                413.40000000000003,
+                426.35999999999996
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-36-20.jpg",
+              "caption": "Nhà ở truyền thống – ảnh sưu tầm 2",
+              "source": "TQ2",
+              "pdf": 36,
+              "bbox": [
+                95.39999999999999,
+                471.24,
+                413.40000000000003,
+                695.64
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        }
+      ],
+      "collapsible": true
+    }
+  ],
+  "practice": [
+    {
+      "id": "nha-tq",
+      "type": "multiple",
+      "q": "Theo đoạn đọc, các kiểu nhà nào được giới thiệu?",
+      "options": [
+        "Nhà sàn",
+        "Nhà đất",
+        "Nhà nửa sàn nửa đất",
+        "Nhà bằng băng"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "TQ2, tr. 31",
+      "explain": "Đoạn đọc giới thiệu ba kiểu nhà này."
+    },
+    {
+      "id": "dung-ve-nha",
+      "type": "tf",
+      "q": "Chọn đúng hoặc sai theo nội dung bài.",
+      "items": [
+        "Thiết kế nhà có liên quan địa bàn cư trú và phong tục.",
+        "Chỉ có tre, cỏ gianh, lá cọ được dùng làm nhà.",
+        "Nhà truyền thống cần được trân trọng, giữ gìn."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "true"
+      ],
+      "source": "TQ2, hoạt động 2, tr. 32",
+      "explain": "Vật liệu còn có gỗ, nứa và ngói âm dương."
+    },
+    {
+      "id": "ghep-nha",
+      "type": "match",
+      "q": "Ghép đặc điểm điển hình trong hoạt động nguồn.",
+      "items": [
+        "Tường bằng đất, có hàng rào đá",
+        "Có cầu thang, chủ yếu dùng tre và gỗ"
+      ],
+      "choices": [
+        "Nhà trình tường",
+        "Nhà sàn"
+      ],
+      "answer": [
+        "0",
+        "1"
+      ],
+      "source": "HG2, hoạt động 3, tr. 21",
+      "explain": "Ghép theo các đặc điểm gợi ý trong nguồn, không coi là mô tả mọi ngôi nhà."
+    }
+  ],
+  "coverage": [
+    {
+      "unit": "HG2.4",
+      "source_activity": "1",
+      "target": "nhan-biet-nha",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG2.4",
+      "source_activity": "2",
+      "target": "anh-vat-lieu",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG2.4",
+      "source_activity": "3",
+      "target": "dac-diem",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG2.4",
+      "source_activity": "4",
+      "target": "gioi-thieu-nha",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG2.4",
+      "source_activity": "5",
+      "target": "chia-se-nguoi-than",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG2.4",
+      "source_activity": "6",
+      "target": "ve-suu-tam",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG2.4",
+      "source_activity": "7",
+      "target": "trien-lam",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.6",
+      "source_activity": "1",
+      "target": "nhan-biet-nha",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.6",
+      "source_activity": "2",
+      "target": "dung-ve-nha",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.6",
+      "source_activity": "3",
+      "target": "anh-vat-lieu",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.6",
+      "source_activity": "4",
+      "target": "gioi-thieu-nha",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.6",
+      "source_activity": "5",
+      "target": "chia-se-nguoi-than",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.6",
+      "source_activity": "6",
+      "target": "ve-suu-tam",
+      "treatment": "integrated"
+    }
+  ],
+  "editorial_notes": [
+    "Bảng đặc điểm được chuyển từ hoạt động ghép HG2 tr. 21; không bổ sung đặc điểm ngoài nguồn.",
+    "Các ví dụ dân tộc/kiểu nhà giữ theo hai nguồn, không biến thành quy tắc tuyệt đối."
+  ],
+  "hero": {
+    "path": "assets/hg2-18-1.jpg",
+    "caption": "Nhà trình tường của người Mông – hình 1",
+    "source": "HG2",
+    "pdf": 18,
+    "bbox": [
+      53.85830078125,
+      353.0550842285156,
+      312.37814453125,
+      510.80310058593756
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  "assignment": {
+    "title": "Giới thiệu ngôi nhà em yêu thích",
+    "prompt": "Giới thiệu một kiểu nhà, vật liệu, đặc điểm và điều em yêu thích. Có thể nhờ người lớn ghi lại lời kể; tranh/ảnh được chia sẻ trong triển lãm của lớp.",
+    "source": "HG2, tr. 18–22; TQ2, tr. 31–35",
+    "rubric": "Nói đúng đặc điểm đã quan sát; phân biệt điều nhìn thấy và điều chưa biết; nêu được cảm nhận của bản thân."
+  }
+}

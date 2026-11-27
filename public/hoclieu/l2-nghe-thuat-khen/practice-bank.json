@@ -1,0 +1,63 @@
+[
+  {
+    "id": "ghep-vat-lieu",
+    "type": "match",
+    "q": "Ghép bộ phận khèn với vật liệu.",
+    "items": [
+      "Thân khèn",
+      "Ống khèn",
+      "Lưỡi khèn"
+    ],
+    "choices": [
+      "Đồng",
+      "Gỗ",
+      "Trúc"
+    ],
+    "answer": [
+      "1",
+      "2",
+      "0"
+    ],
+    "source": "HG2, hoạt động 1, tr. 24",
+    "explain": "Thân bằng gỗ; ống bằng trúc; lưỡi bằng đồng."
+  },
+  {
+    "id": "hoi-dap-khen",
+    "type": "match",
+    "q": "Ghép câu hỏi với thông tin bài đọc.",
+    "items": [
+      "Khèn thường do ai sử dụng?",
+      "Người thổi khèn cần biết làm gì?",
+      "Khèn được dùng trong những dịp nào?"
+    ],
+    "choices": [
+      "Nghi lễ, tết, đi chơi, đi chợ",
+      "Nam giới",
+      "Kết hợp động tác để vừa thổi vừa múa"
+    ],
+    "answer": [
+      "1",
+      "2",
+      "0"
+    ],
+    "source": "HG2, hoạt động 2, tr. 24",
+    "explain": "Từ “thường” không có nghĩa là chỉ nam giới mới được dùng."
+  },
+  {
+    "id": "tieng-khen",
+    "type": "tf",
+    "q": "Chọn đúng hoặc sai.",
+    "items": [
+      "Tiếng khèn thể hiện suy nghĩ, tình cảm.",
+      "Ống khèn làm bằng đồng.",
+      "Thổi khèn có thể kết hợp động tác múa."
+    ],
+    "answer": [
+      "true",
+      "false",
+      "true"
+    ],
+    "source": "HG2, tr. 23–26",
+    "explain": "Ống làm bằng trúc; lưỡi khèn bằng đồng."
+  }
+]

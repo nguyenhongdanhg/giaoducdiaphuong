@@ -1,0 +1,327 @@
+[
+  {
+    "path": "assets/hg2-6-1.jpg",
+    "caption": "Trụ sở Ủy ban nhân dân trong tư liệu; tên nguồn: phường Minh Khai, thành phố Hà Giang trước sắp xếp",
+    "source": "HG2",
+    "pdf": 6,
+    "bbox": [
+      43.086640625,
+      195.30706787109375,
+      263.905673828125,
+      360.56689453125
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-6-2.jpg",
+    "caption": "Quảng trường 26 tháng 3",
+    "source": "HG2",
+    "pdf": 6,
+    "bbox": [
+      274.677333984375,
+      262.9133605957031,
+      500.88219726562505,
+      428.1731872558593
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-6-3.jpg",
+    "caption": "Bảo tàng trong tư liệu Hà Giang cũ",
+    "source": "HG2",
+    "pdf": 6,
+    "bbox": [
+      43.086640625,
+      450.7086181640625,
+      263.905673828125,
+      600.94482421875
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-6-4.jpg",
+    "caption": "Chợ phiên Du Già",
+    "source": "HG2",
+    "pdf": 6,
+    "bbox": [
+      274.677333984375,
+      518.3149108886719,
+      500.88219726562505,
+      676.0629272460938
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-7-5.jpg",
+    "caption": "Cam sành Hà Giang",
+    "source": "HG2",
+    "pdf": 7,
+    "bbox": [
+      43.086640625,
+      255.40155029296878,
+      263.905673828125,
+      413.1495666503907
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-7-6.jpg",
+    "caption": "Chè Shan tuyết cổ thụ Hoàng Su Phì",
+    "source": "HG2",
+    "pdf": 7,
+    "bbox": [
+      274.677333984375,
+      255.40155029296878,
+      500.88219726562505,
+      413.1495666503907
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-7-7.jpg",
+    "caption": "Chơi trò chơi dân gian tại lễ hội Lồng tồng",
+    "source": "HG2",
+    "pdf": 7,
+    "bbox": [
+      43.086640625,
+      510.80310058593756,
+      263.905673828125,
+      676.0629272460938
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-7-8.jpg",
+    "caption": "Nuôi ong lấy mật",
+    "source": "HG2",
+    "pdf": 7,
+    "bbox": [
+      274.677333984375,
+      510.80310058593756,
+      500.88219726562505,
+      676.0629272460938
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-8-9.jpg",
+    "caption": "Vệ sinh môi trường",
+    "source": "HG2",
+    "pdf": 8,
+    "bbox": [
+      43.086640625,
+      97.65353393554688,
+      263.905673828125,
+      270.4251708984375
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-8-10.jpg",
+    "caption": "Mua bán tại chợ phiên Đồng Văn",
+    "source": "HG2",
+    "pdf": 8,
+    "bbox": [
+      274.677333984375,
+      97.65353393554688,
+      500.88219726562505,
+      270.4251708984375
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-8-11.jpg",
+    "caption": "Trò chơi Em là phóng viên – gợi ý nguồn Hà Giang cũ",
+    "source": "HG2",
+    "pdf": 8,
+    "bbox": [
+      40.393725585937496,
+      368.0787048339844,
+      522.425517578125,
+      713.6219787597656
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-9-12.jpg",
+    "caption": "Cùng người thân giữ vệ sinh",
+    "source": "HG2",
+    "pdf": 9,
+    "bbox": [
+      70.015791015625,
+      307.9842224121094,
+      468.567216796875,
+      615.9684448242188
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/tq2-7-13.jpg",
+    "caption": "Trụ sở Ủy ban nhân dân trong tư liệu; tên nguồn: xã Phú Thịnh, huyện Yên Sơn trước sắp xếp",
+    "source": "TQ2",
+    "pdf": 7,
+    "bbox": [
+      114.0,
+      140.6,
+      404.7,
+      355.2
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/tq2-7-14.jpg",
+    "caption": "Công viên, khu vui chơi trong tư liệu",
+    "source": "TQ2",
+    "pdf": 7,
+    "bbox": [
+      108.3,
+      429.2,
+      404.7,
+      621.6
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/tq2-8-15.jpg",
+    "caption": "Trường Tiểu học Hoàng Khai",
+    "source": "TQ2",
+    "pdf": 8,
+    "bbox": [
+      116.82000000000001,
+      89.75999999999999,
+      435.41999999999996,
+      329.12
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/tq2-8-16.jpg",
+    "caption": "Bảo tàng trong tư liệu Tuyên Quang cũ",
+    "source": "TQ2",
+    "pdf": 8,
+    "bbox": [
+      116.82000000000001,
+      411.40000000000003,
+      435.41999999999996,
+      643.28
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/tq2-9-17.jpg",
+    "caption": "Chơi trò Bịt mắt bắt vịt tại lễ hội Động Tiên",
+    "source": "TQ2",
+    "pdf": 9,
+    "bbox": [
+      28.650000000000002,
+      125.80000000000001,
+      269.31,
+      288.6
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/tq2-9-18.jpg",
+    "caption": "Thu hoạch lúa",
+    "source": "TQ2",
+    "pdf": 9,
+    "bbox": [
+      280.77,
+      125.80000000000001,
+      521.4300000000001,
+      288.6
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/tq2-9-19.jpg",
+    "caption": "Vệ sinh môi trường",
+    "source": "TQ2",
+    "pdf": 9,
+    "bbox": [
+      28.650000000000002,
+      392.20000000000005,
+      269.31,
+      555.0
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/tq2-9-20.jpg",
+    "caption": "Mua bán tại chợ Ruộc",
+    "source": "TQ2",
+    "pdf": 9,
+    "bbox": [
+      280.77,
+      392.20000000000005,
+      521.4300000000001,
+      555.0
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/tq2-10-21.jpg",
+    "caption": "Cam sành",
+    "source": "TQ2",
+    "pdf": 10,
+    "bbox": [
+      68.77,
+      179.28,
+      201.02,
+      313.74
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/tq2-10-22.jpg",
+    "caption": "Hồng không hạt",
+    "source": "TQ2",
+    "pdf": 10,
+    "bbox": [
+      211.60000000000002,
+      179.28,
+      343.85,
+      313.74
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/tq2-10-23.jpg",
+    "caption": "Mật ong bạc hà",
+    "source": "TQ2",
+    "pdf": 10,
+    "bbox": [
+      359.72,
+      179.28,
+      486.68,
+      313.74
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/tq2-10-24.jpg",
+    "caption": "Trò chơi Em là phóng viên – gợi ý nguồn Tuyên Quang cũ",
+    "source": "TQ2",
+    "pdf": 10,
+    "bbox": [
+      52.900000000000006,
+      452.68199999999996,
+      518.42,
+      685.746
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/tq2-11-25.jpg",
+    "caption": "Giữ vệ sinh nhà văn hoá",
+    "source": "TQ2",
+    "pdf": 11,
+    "bbox": [
+      74.23,
+      392.20000000000005,
+      433.96,
+      629.0
+    ],
+    "method": "reviewed_illustration_crop"
+  }
+]

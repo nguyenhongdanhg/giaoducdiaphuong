@@ -1,0 +1,58 @@
+[
+  {
+    "id": "nguyen-lieu",
+    "type": "single",
+    "q": "Giấy bản trong bài được làm chủ yếu từ nguyên liệu nào?",
+    "options": [
+      "Cây vầu non",
+      "Bạc",
+      "Đá"
+    ],
+    "answer": 0,
+    "source": "HG2, tr. 28",
+    "explain": "Bài đọc ghi cây vầu non."
+  },
+  {
+    "id": "san-pham",
+    "type": "multiple",
+    "q": "Những sản phẩm nào thuộc nghề chạm bạc trong đoạn đọc?",
+    "options": [
+      "Vòng cổ",
+      "Hoa tai",
+      "Xà tích",
+      "Nhẫn",
+      "Tờ giấy"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "source": "HG2, tr. 27",
+    "explain": "Tờ giấy là sản phẩm của nghề làm giấy bản."
+  },
+  {
+    "id": "thu-tu-giay",
+    "type": "order",
+    "q": "Sắp xếp các bước làm giấy bản theo chuỗi hình nguồn.",
+    "items": [
+      "Ngâm cây vầu",
+      "Xay thành bột giấy",
+      "Tráng giấy theo khuôn",
+      "Ép giấy",
+      "Bóc tách từng tờ",
+      "Phơi giấy"
+    ],
+    "answer": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "source": "HG2, hoạt động 3, tr. 30",
+    "explain": "Giữ thứ tự chuỗi hình tư liệu; không xem đây là hướng dẫn tự dùng dụng cụ khi chưa có người lớn hướng dẫn."
+  }
+]

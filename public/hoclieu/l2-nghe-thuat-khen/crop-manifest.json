@@ -1,0 +1,54 @@
+[
+  {
+    "path": "assets/hg2-23-1.jpg",
+    "caption": "Múa khèn",
+    "source": "HG2",
+    "pdf": 23,
+    "bbox": [
+      80.78745117187499,
+      420.66137695312506,
+      457.79555664062497,
+      683.5747375488281
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-25-2.jpg",
+    "caption": "Múa khèn tại Sảng Tủng; địa danh theo chú thích nguồn trước sáp nhập",
+    "source": "HG2",
+    "pdf": 25,
+    "bbox": [
+      80.78745117187499,
+      202.81887817382812,
+      425.48057617187504,
+      428.1731872558593
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-25-3.jpg",
+    "caption": "Múa khèn tại phố cổ Đồng Văn",
+    "source": "HG2",
+    "pdf": 25,
+    "bbox": [
+      86.17328125,
+      465.73223876953125,
+      425.48057617187504,
+      683.5747375488281
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-26-4.jpg",
+    "caption": "Chia sẻ việc học và giữ gìn nghệ thuật truyền thống",
+    "source": "HG2",
+    "pdf": 26,
+    "bbox": [
+      86.17328125,
+      435.6849975585937,
+      500.88219726562505,
+      683.5747375488281
+    ],
+    "method": "reviewed_illustration_crop"
+  }
+]

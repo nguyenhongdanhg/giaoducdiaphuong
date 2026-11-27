@@ -1,0 +1,41 @@
+[
+  {
+    "id": "mau-chu-dao",
+    "type": "single",
+    "q": "Màu chủ đạo trên trang phục Dao Đỏ theo bài đọc?",
+    "options": [
+      "Vàng",
+      "Đỏ",
+      "Trắng"
+    ],
+    "answer": 1,
+    "source": "TQ2, hoạt động 2 câu 1, tr. 17",
+    "explain": "Màu đỏ là màu chủ đạo."
+  },
+  {
+    "id": "hoa-van-doi-song",
+    "type": "single",
+    "q": "Hoa văn được giới thiệu là những hình ảnh thế nào?",
+    "options": [
+      "Không có trong sinh hoạt hằng ngày",
+      "Ít thấy trong sinh hoạt hằng ngày",
+      "Thường thấy trong sinh hoạt hằng ngày"
+    ],
+    "answer": 2,
+    "source": "TQ2, hoạt động 2 câu 2, tr. 17",
+    "explain": "Cỏ cây, hoa lá, các loài động vật là hình ảnh trong đời sống."
+  },
+  {
+    "id": "di-san",
+    "type": "single",
+    "q": "Theo tài liệu, nghệ thuật này được ghi danh loại nào?",
+    "options": [
+      "Di sản văn hoá phi vật thể quốc gia",
+      "Di sản văn hoá vật thể quốc gia",
+      "Di sản văn hoá phi vật thể đại diện nhân loại"
+    ],
+    "answer": 0,
+    "source": "TQ2, hoạt động 2 câu 3, tr. 17",
+    "explain": "Không tự nâng mức ghi danh từ quốc gia lên danh sách của nhân loại."
+  }
+]

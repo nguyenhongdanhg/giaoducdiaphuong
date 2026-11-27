@@ -13,6 +13,23 @@
         "l1-canh-dep",
         "l1-di-tich"
       ]
+    },
+    "2": {
+      "status": "pilot_test",
+      "lessons": [
+        "l2-nha-o",
+        "l2-le-hoi",
+        "l2-nghe-thuat-khen",
+        "l2-ruong-bac-thang",
+        "l2-dong-tien",
+        "l2-pho-co",
+        "l2-cham-bac-giay-ban",
+        "l2-det-tho-cam",
+        "l2-trang-phuc-dao-do",
+        "l2-que-huong",
+        "l2-trai-nghiem-nghe",
+        "l2-trai-nghiem-nghe-thuat"
+      ]
     }
   }
 }

@@ -1,0 +1,404 @@
+{
+  "schema": 2,
+  "key": "l2-det-tho-cam",
+  "grade": 2,
+  "title": "Nghề dệt thổ cẩm",
+  "topic_id": "L2-lang-nghe",
+  "category": "",
+  "subtitle": "Khám phá sản phẩm, nguyên liệu, các bước dệt và công dụng của thổ cẩm.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ2",
+      "unit": "TQ2.4",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 2",
+      "pages": "21–25",
+      "pdf": [
+        22,
+        23,
+        24,
+        25,
+        26
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "Em biết nghề nào?",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "khoi-dong",
+          "type": "discussion",
+          "text": "Kể tên nghề truyền thống quê hương mà em biết.",
+          "source": "TQ2, mở đầu tr. 21"
+        },
+        {
+          "id": "nghe-det",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/tq2-22-1.jpg",
+              "caption": "Dệt thổ cẩm; chú thích nguồn: Thượng Lâm, huyện Lâm Bình trước sáp nhập",
+              "source": "TQ2",
+              "pdf": 22,
+              "bbox": [
+                68.25,
+                456.28,
+                246.75,
+                635.8
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-22-2.jpg",
+              "caption": "Dệt thổ cẩm; chú thích nguồn: thị trấn Tân Yên, huyện Hàm Yên trước sáp nhập",
+              "source": "TQ2",
+              "pdf": 22,
+              "bbox": [
+                294.0,
+                456.28,
+                472.5,
+                635.8
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "kien-thuc",
+      "title": "Từ bông đến tấm vải",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "san-pham",
+          "type": "p",
+          "text": "Nghề dệt thổ cẩm có từ lâu đời. Sản phẩm đa dạng gồm khăn, chăn, gối, túi, quần áo… Nguyên liệu chính là bông. Những bước chính gồm kéo sợi, nhuộm màu và dệt vải.",
+          "source": "TQ2, tr. 21"
+        },
+        {
+          "id": "cong-cu",
+          "type": "p",
+          "text": "Trước đây, dệt vải hoàn toàn thủ công nên cần nhiều thời gian để làm một tấm thổ cẩm. Tài liệu giới thiệu việc sử dụng máy dệt, máy làm sợi, máy tạo mẫu mã đã giúp rút ngắn thời gian tạo sản phẩm. Đây là mô tả của tư liệu, không phải khẳng định mọi cơ sở đều sử dụng cùng công cụ.",
+          "source": "TQ2, tr. 21"
+        },
+        {
+          "id": "san-pham-tho-cam",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/tq2-23-3.jpg",
+              "caption": "Chăn",
+              "source": "TQ2",
+              "pdf": 23,
+              "bbox": [
+                97.58000000000001,
+                103.74000000000001,
+                407.53999999999996,
+                318.63
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-23-4.jpg",
+              "caption": "Túi",
+              "source": "TQ2",
+              "pdf": 23,
+              "bbox": [
+                97.58000000000001,
+                385.32,
+                407.53999999999996,
+                615.03
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-24-5.jpg",
+              "caption": "Cái địu",
+              "source": "TQ2",
+              "pdf": 24,
+              "bbox": [
+                125.75999999999999,
+                74.7,
+                393.0,
+                246.51000000000002
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-24-6.jpg",
+              "caption": "Quần áo – hình 6",
+              "source": "TQ2",
+              "pdf": 24,
+              "bbox": [
+                41.92,
+                298.8,
+                241.04000000000002,
+                597.6
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-24-7.jpg",
+              "caption": "Quần áo – hình 7",
+              "source": "TQ2",
+              "pdf": 24,
+              "bbox": [
+                282.96000000000004,
+                298.8,
+                476.84000000000003,
+                597.6
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "ke-san-pham",
+          "type": "question",
+          "text": "Kể tên các sản phẩm dệt thổ cẩm.",
+          "source": "TQ2, hoạt động 1, tr. 22"
+        },
+        {
+          "id": "cong-cu-det",
+          "type": "question",
+          "text": "Những công cụ nào được tư liệu giới thiệu trong việc dệt vải?",
+          "source": "TQ2, hoạt động 2, tr. 23"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "Các bước và công dụng",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "cac-buoc",
+          "type": "question",
+          "text": "Kể tên các bước chính để làm ra sản phẩm dệt thổ cẩm.",
+          "source": "TQ2, hoạt động 3, tr. 24"
+        },
+        {
+          "id": "cong-dung",
+          "type": "question",
+          "text": "Nêu công dụng của một số sản phẩm dệt thổ cẩm; hình gợi ý khăn dùng để quàng cổ, em nói tiếp công dụng của chăn và các sản phẩm khác.",
+          "source": "TQ2, hoạt động 4, tr. 24"
+        },
+        {
+          "id": "chia-se-cong-dung",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/tq2-25-8.jpg",
+              "caption": "Chia sẻ công dụng sản phẩm thổ cẩm",
+              "source": "TQ2",
+              "pdf": 25,
+              "bbox": [
+                28.650000000000002,
+                259.34999999999997,
+                492.78,
+                644.67
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "van-dung",
+      "title": "Giữ nghề và bảo vệ môi trường",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "phat-trien-nghe",
+          "type": "question",
+          "text": "Nêu việc nên làm để duy trì và phát triển nghề dệt thổ cẩm.",
+          "source": "TQ2, hoạt động 5, tr. 25"
+        },
+        {
+          "id": "tim-hieu-su-dung",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/tq2-26-9.jpg",
+              "caption": "Tìm hiểu nghề dệt thổ cẩm",
+              "source": "TQ2",
+              "pdf": 26,
+              "bbox": [
+                47.25,
+                172.04000000000002,
+                252.0,
+                336.6
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-26-10.jpg",
+              "caption": "Sử dụng sản phẩm thổ cẩm",
+              "source": "TQ2",
+              "pdf": 26,
+              "bbox": [
+                278.25,
+                172.04000000000002,
+                483.0,
+                336.6
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "moi-truong",
+          "type": "question",
+          "text": "Chia sẻ việc nên làm để bảo vệ môi trường làng nghề dệt thổ cẩm. Tranh gợi ý: không đổ nước nhuộm màu xuống sông, suối.",
+          "source": "TQ2, hoạt động 6, tr. 25"
+        },
+        {
+          "id": "bao-ve-moi-truong",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/tq2-26-11.jpg",
+              "caption": "Thảo luận giữ môi trường làng nghề",
+              "source": "TQ2",
+              "pdf": 26,
+              "bbox": [
+                84.0,
+                448.05199999999996,
+                498.75,
+                685.916
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        }
+      ],
+      "collapsible": true
+    }
+  ],
+  "practice": [
+    {
+      "id": "chat-lieu",
+      "type": "single",
+      "q": "Nguyên liệu chính được nêu trong bài là gì?",
+      "options": [
+        "Bông",
+        "Bạc",
+        "Đá"
+      ],
+      "answer": 0,
+      "source": "TQ2, tr. 21",
+      "explain": "Nguồn ghi nguyên liệu chính là bông."
+    },
+    {
+      "id": "thu-tu-det",
+      "type": "order",
+      "q": "Sắp xếp ba bước chính theo bài đọc.",
+      "items": [
+        "Kéo sợi",
+        "Nhuộm màu",
+        "Dệt vải"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2"
+      ],
+      "source": "TQ2, tr. 21, hoạt động 3 tr. 24",
+      "explain": "Kéo sợi, nhuộm màu, dệt vải."
+    },
+    {
+      "id": "giu-moi-truong",
+      "type": "tf",
+      "q": "Những việc nào phù hợp với gợi ý trong bài?",
+      "items": [
+        "Tìm hiểu nghề dệt thổ cẩm.",
+        "Đổ nước nhuộm xuống sông, suối.",
+        "Trân trọng và sử dụng sản phẩm thổ cẩm."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "true"
+      ],
+      "source": "TQ2, tr. 25",
+      "explain": "Tranh nhắc không đổ nước nhuộm xuống sông, suối."
+    }
+  ],
+  "coverage": [
+    {
+      "unit": "TQ2.4",
+      "source_activity": "1",
+      "target": "ke-san-pham",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.4",
+      "source_activity": "2",
+      "target": "cong-cu-det",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.4",
+      "source_activity": "3",
+      "target": "cac-buoc",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.4",
+      "source_activity": "4",
+      "target": "cong-dung",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.4",
+      "source_activity": "5",
+      "target": "phat-trien-nghe",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.4",
+      "source_activity": "6",
+      "target": "moi-truong",
+      "treatment": "integrated"
+    }
+  ],
+  "editorial_notes": [
+    "Không suy rộng công cụ sản xuất của thời điểm tài liệu thành hiện trạng mọi cơ sở."
+  ],
+  "hero": {
+    "path": "assets/tq2-22-1.jpg",
+    "caption": "Dệt thổ cẩm; chú thích nguồn: Thượng Lâm, huyện Lâm Bình trước sáp nhập",
+    "source": "TQ2",
+    "pdf": 22,
+    "bbox": [
+      68.25,
+      456.28,
+      246.75,
+      635.8
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  "assignment": {
+    "title": "Sản phẩm thổ cẩm em chọn",
+    "prompt": "Giới thiệu một sản phẩm thổ cẩm, công dụng và việc làm để giữ nghề hoặc bảo vệ môi trường.",
+    "source": "TQ2, tr. 21–25",
+    "rubric": "Gọi đúng tên, công dụng; việc làm phù hợp, có căn cứ."
+  }
+}

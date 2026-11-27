@@ -1,0 +1,93 @@
+[
+  {
+    "path": "assets/hg2-13-1.jpg",
+    "caption": "Kỳ Đài",
+    "source": "HG2",
+    "pdf": 13,
+    "bbox": [
+      37.700810546875005,
+      292.9606018066406,
+      247.74818359375,
+      480.755859375
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-13-2.jpg",
+    "caption": "Cột cờ Lũng Cú",
+    "source": "HG2",
+    "pdf": 13,
+    "bbox": [
+      285.448994140625,
+      368.0787048339844,
+      500.88219726562505,
+      555.8739624023438
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-13-3.jpg",
+    "caption": "Đường Hạnh Phúc",
+    "source": "HG2",
+    "pdf": 13,
+    "bbox": [
+      37.700810546875005,
+      503.2912902832032,
+      247.74818359375,
+      691.0865478515625
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-14-4.jpg",
+    "caption": "Phố cổ Đồng Văn",
+    "source": "HG2",
+    "pdf": 14,
+    "bbox": [
+      48.472470703125,
+      330.5196533203125,
+      490.110537109375,
+      638.5038757324219
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-16-5.jpg",
+    "caption": "Những mái nhà ở phố cổ Đồng Văn",
+    "source": "HG2",
+    "pdf": 16,
+    "bbox": [
+      59.244130859375,
+      180.283447265625,
+      328.535634765625,
+      428.1731872558593
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-16-6.jpg",
+    "caption": "Chợ phiên Đồng Văn",
+    "source": "HG2",
+    "pdf": 16,
+    "bbox": [
+      183.11822265625003,
+      443.1968078613281,
+      500.88219726562505,
+      691.0865478515625
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/hg2-17-7.jpg",
+    "caption": "Tình huống Huy định viết lên tường nhà cổ",
+    "source": "HG2",
+    "pdf": 17,
+    "bbox": [
+      118.48826171875,
+      172.77163696289062,
+      436.25223632812504,
+      428.1731872558593
+    ],
+    "method": "reviewed_illustration_crop"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "path": "assets/tq2-37-1.jpg",
+    "caption": "Thảo luận chuẩn bị cho trải nghiệm hát Páo dung",
+    "source": "TQ2",
+    "pdf": 37,
+    "bbox": [
+      91.68,
+      444.0,
+      458.40000000000003,
+      680.8000000000001
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/tq2-38-2.jpg",
+    "caption": "Nghệ nhân ưu tú Ma Văn Đức hướng dẫn học sinh Trường Tiểu học Bình Thuận sử dụng đàn Tính; tên theo ảnh nguồn",
+    "source": "TQ2",
+    "pdf": 38,
+    "bbox": [
+      105.80000000000001,
+      142.12,
+      402.04,
+      351.56
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/tq2-38-3.jpg",
+    "caption": "Học sinh học hát Páo dung tại Trường Tiểu học Thổ Bình; địa danh huyện Lâm Bình trong chú thích nguồn là địa danh trước sáp nhập",
+    "source": "TQ2",
+    "pdf": 38,
+    "bbox": [
+      105.80000000000001,
+      433.84,
+      402.04,
+      635.8
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  {
+    "path": "assets/tq2-39-4.jpg",
+    "caption": "Chia sẻ cảm nhận sau trải nghiệm",
+    "source": "TQ2",
+    "pdf": 39,
+    "bbox": [
+      34.44,
+      162.8,
+      493.64,
+      599.4000000000001
+    ],
+    "method": "reviewed_illustration_crop"
+  }
+]

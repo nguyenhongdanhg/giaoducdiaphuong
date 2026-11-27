@@ -1,0 +1,250 @@
+{
+  "schema": 2,
+  "key": "l2-trai-nghiem-nghe",
+  "grade": 2,
+  "title": "Trải nghiệm nghề truyền thống",
+  "topic_id": "L2-trai-nghiem",
+  "category": "",
+  "subtitle": "Chuẩn bị, trải nghiệm có hướng dẫn và chia sẻ điều em học được về nghề quê hương.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG2",
+      "unit": "HG2.8",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 2",
+      "pages": "35–37",
+      "pdf": [
+        35,
+        36,
+        37
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "Chọn nghề để tìm hiểu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "tim-hieu-nghe",
+          "type": "question",
+          "text": "Tìm hiểu một nghề hoặc làng nghề quê hương sẽ trải nghiệm: tên nghề/làng nghề, nguyên liệu, sản phẩm chính, các bước làm ra sản phẩm và lợi ích.",
+          "source": "HG2, hoạt động 1, tr. 35"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "kien-thuc",
+      "title": "Chuẩn bị trước trải nghiệm",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "nen-khong-nen",
+          "type": "discussion",
+          "text": "Chia sẻ việc nên và không nên làm khi trải nghiệm. Tranh gợi ý: không tự ý sử dụng các dụng cụ ở làng nghề.",
+          "source": "HG2, hoạt động 2, tr. 35"
+        },
+        {
+          "id": "truoc-chuyen-di",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg2-35-1.jpg",
+              "caption": "Thảo luận trước chuyến trải nghiệm",
+              "source": "HG2",
+              "pdf": 35,
+              "bbox": [
+                140.03158203125,
+                428.1731872558593,
+                398.55142578125,
+                698.5983581542969
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "chuan-bi",
+          "type": "question",
+          "text": "Nêu những việc em cần chuẩn bị trước khi tham gia trải nghiệm một nghề/làng nghề.",
+          "source": "HG2, hoạt động 3, tr. 36"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "Trải nghiệm cùng người hướng dẫn",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "trai-nghiem",
+          "type": "discussion",
+          "text": "Tham gia trải nghiệm một nghề hoặc làng nghề quê hương theo tổ chức, hướng dẫn của thầy cô và người lớn.",
+          "source": "HG2, hoạt động 4, tr. 36"
+        },
+        {
+          "id": "anh-trai-nghiem",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg2-36-2.jpg",
+              "caption": "Trải nghiệm nghề chạm bạc có hướng dẫn",
+              "source": "HG2",
+              "pdf": 36,
+              "bbox": [
+                53.85830078125,
+                172.77163696289062,
+                301.60648437500004,
+                428.1731872558593
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/hg2-36-3.jpg",
+              "caption": "Trải nghiệm tại làng nghề thổ cẩm",
+              "source": "HG2",
+              "pdf": 36,
+              "bbox": [
+                242.36235351562502,
+                443.1968078613281,
+                500.88219726562505,
+                691.0865478515625
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/hg2-37-4.jpg",
+              "caption": "Học sinh Trường Tiểu học Sính Lủng trải nghiệm nghề đan lát của người Cờ Lao; tên trường theo ảnh nguồn",
+              "source": "HG2",
+              "pdf": 37,
+              "bbox": [
+                121.18117675781251,
+                103.66298217773438,
+                415.2474990234375,
+                310.9889465332031
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "van-dung",
+      "title": "Chia sẻ sau trải nghiệm",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "gioi-thieu-sau",
+          "type": "question",
+          "text": "Giới thiệu nghề/làng nghề em đã trải nghiệm: tên, hiểu biết về nghề, cảm xúc và những việc giữ gìn, bảo vệ môi trường làng nghề.",
+          "source": "HG2, hoạt động 6, tr. 37"
+        }
+      ],
+      "collapsible": true
+    }
+  ],
+  "practice": [
+    {
+      "id": "noi-dung-tim-hieu",
+      "type": "multiple",
+      "q": "Trước trải nghiệm, em tìm hiểu những nội dung nào trong sơ đồ?",
+      "options": [
+        "Nguyên liệu",
+        "Sản phẩm chính",
+        "Các bước làm sản phẩm",
+        "Lợi ích của làng nghề"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "source": "HG2, tr. 35",
+      "explain": "Giữ đủ các nhánh sơ đồ ngoài tên nghề/làng nghề."
+    },
+    {
+      "id": "an-toan",
+      "type": "tf",
+      "q": "Chọn đúng hoặc sai.",
+      "items": [
+        "Tự ý sử dụng dụng cụ ở làng nghề.",
+        "Chuẩn bị trước khi trải nghiệm.",
+        "Chia sẻ cảm xúc và việc giữ môi trường sau trải nghiệm."
+      ],
+      "answer": [
+        "false",
+        "true",
+        "true"
+      ],
+      "source": "HG2, tr. 35–37",
+      "explain": "Nguồn nhắc không tự ý dùng dụng cụ."
+    }
+  ],
+  "coverage": [
+    {
+      "unit": "HG2.8",
+      "source_activity": "1",
+      "target": "tim-hieu-nghe",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG2.8",
+      "source_activity": "2",
+      "target": "nen-khong-nen",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG2.8",
+      "source_activity": "3",
+      "target": "chuan-bi",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG2.8",
+      "source_activity": "4",
+      "target": "trai-nghiem",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG2.8",
+      "source_activity": "6",
+      "target": "gioi-thieu-sau",
+      "treatment": "integrated"
+    }
+  ],
+  "editorial_notes": [
+    "Bài kết thúc ở tr. 37; không lấy trang thuật ngữ 38, danh sách tác giả 39, ấn chỉ 40 làm bài học.",
+    "Không có hoạt động số 5 trên các trang nguồn; giữ đánh số đối chiếu 1,2,3,4,6."
+  ],
+  "hero": {
+    "path": "assets/hg2-35-1.jpg",
+    "caption": "Thảo luận trước chuyến trải nghiệm",
+    "source": "HG2",
+    "pdf": 35,
+    "bbox": [
+      140.03158203125,
+      428.1731872558593,
+      398.55142578125,
+      698.5983581542969
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  "assignment": {
+    "title": "Nhật ký trải nghiệm nghề",
+    "prompt": "Giới thiệu nghề đã trải nghiệm, hiểu biết mới, cảm xúc và một việc bảo vệ môi trường làng nghề.",
+    "source": "HG2, tr. 35–37",
+    "rubric": "Kể đúng trải nghiệm thực tế; nêu điều học được và việc làm phù hợp."
+  }
+}

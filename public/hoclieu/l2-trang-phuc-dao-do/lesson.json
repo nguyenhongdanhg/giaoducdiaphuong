@@ -1,0 +1,414 @@
+{
+  "schema": 2,
+  "key": "l2-trang-phuc-dao-do",
+  "grade": 2,
+  "title": "Nghệ thuật trang trí trang phục người Dao Đỏ",
+  "topic_id": "L2-trangphuc",
+  "category": "",
+  "subtitle": "Quan sát màu sắc, hoa văn và chia sẻ cách gìn giữ trang phục truyền thống.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ2",
+      "unit": "TQ2.3",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 2",
+      "pages": "16–20",
+      "pdf": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "Ngắm những bộ trang phục",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "video-nguon",
+          "type": "discussion",
+          "text": "Cùng thầy cô xem video “Vinh danh nghệ thuật trang trí trên trang phục truyền thống của người Dao Đỏ”.",
+          "source": "TQ2, mở đầu tr. 16"
+        },
+        {
+          "id": "nghe-thuat-trang-phuc",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/tq2-17-1.jpg",
+              "caption": "Khâu thêu trang phục",
+              "source": "TQ2",
+              "pdf": 17,
+              "bbox": [
+                22.72,
+                481.0,
+                244.24,
+                621.6
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-17-2.jpg",
+              "caption": "Trình diễn trang phục",
+              "source": "TQ2",
+              "pdf": 17,
+              "bbox": [
+                278.32,
+                481.0,
+                488.48,
+                621.6
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "kien-thuc",
+      "title": "Màu sắc và hoa văn",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "bo-phan",
+          "type": "p",
+          "text": "Trang phục truyền thống người Dao Đỏ gồm áo, quần, khăn vấn đầu, thắt lưng và các đồ trang sức khác. Năm màu cơ bản thường gặp là đỏ, xanh, vàng, trắng, đen; màu đỏ chủ đạo. Theo quan niệm người Dao Đỏ, màu đỏ mang lại may mắn, hạnh phúc.",
+          "source": "TQ2, tr. 16"
+        },
+        {
+          "id": "hoa-van",
+          "type": "p",
+          "text": "Hoa văn trang trí thường là những hình ảnh thấy trong sinh hoạt hằng ngày như cỏ cây, hoa lá, các loài động vật. Nghệ thuật trang trí trên trang phục truyền thống người Dao Đỏ được giới thiệu trong tài liệu đã được đưa vào danh mục Di sản văn hoá phi vật thể quốc gia.",
+          "source": "TQ2, tr. 16"
+        },
+        {
+          "id": "pham-vi-dan-cu",
+          "type": "source_note",
+          "text": "Mô tả dân cư trong tài liệu gắn với địa bàn các huyện Na Hang, Lâm Bình, Chiêm Hoá của tỉnh Tuyên Quang trước sáp nhập. Đây là phạm vi tư liệu, không phải tên cấp huyện đang hoạt động hiện nay.",
+          "source": "TQ2, tr. 16"
+        },
+        {
+          "id": "bo-phan-trang-phuc",
+          "type": "question",
+          "text": "Trang phục truyền thống của người Dao Đỏ gồm những bộ phận nào?",
+          "source": "TQ2, hoạt động 1, tr. 17"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "Quan sát và giới thiệu",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "hoa-van-trang-phuc",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/tq2-19-3.jpg",
+              "caption": "Chi tiết trang phục người Dao Đỏ",
+              "source": "TQ2",
+              "pdf": 19,
+              "bbox": [
+                347.7,
+                59.2,
+                461.70000000000005,
+                207.20000000000002
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-19-4.jpg",
+              "caption": "Trang phục người Dao Đỏ; chú thích nguồn: Đà Vị, huyện Na Hang trước sáp nhập",
+              "source": "TQ2",
+              "pdf": 19,
+              "bbox": [
+                22.8,
+                259.0,
+                222.3,
+                547.6
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-19-5.jpg",
+              "caption": "Trang phục người Dao Đỏ; chú thích nguồn: Thổ Bình, huyện Lâm Bình trước sáp nhập",
+              "source": "TQ2",
+              "pdf": 19,
+              "bbox": [
+                250.8,
+                266.4,
+                478.79999999999995,
+                407.00000000000006
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-19-6.jpg",
+              "caption": "Trang phục người Dao Đỏ; chú thích nguồn: Phù Lưu, huyện Hàm Yên trước sáp nhập",
+              "source": "TQ2",
+              "pdf": 19,
+              "bbox": [
+                250.8,
+                481.0,
+                478.79999999999995,
+                599.4000000000001
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "mo-ta-hoa-van",
+          "type": "question",
+          "text": "Quan sát hình và mô tả hoa văn trang trí trên trang phục truyền thống người Dao Đỏ.",
+          "source": "TQ2, hoạt động 3, tr. 18"
+        },
+        {
+          "id": "nguoi-dia-phuong",
+          "type": "question",
+          "text": "Đóng vai người dân địa phương, giới thiệu một bộ trang phục người Dao Đỏ trong hình.",
+          "source": "TQ2, hoạt động 4, tr. 18"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "van-dung",
+      "title": "Tìm hiểu trang phục quê em",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "chon-nhiem-vu",
+          "type": "question",
+          "text": "Thực hiện một trong hai việc: tìm hiểu trang phục truyền thống của dân tộc em theo các chi tiết, màu sắc, hoa văn; hoặc sưu tầm tranh, ảnh về trang phục.",
+          "source": "TQ2, hoạt động 5, tr. 19"
+        },
+        {
+          "id": "trang-phuc-tham-khao",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/tq2-20-7.jpg",
+              "caption": "Học sinh dân tộc Tày; địa danh trong nguồn: Tân Trào, huyện Sơn Dương trước sáp nhập",
+              "source": "TQ2",
+              "pdf": 20,
+              "bbox": [
+                15.84,
+                432.67999999999995,
+                153.11999999999998,
+                619.18
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-20-8.jpg",
+              "caption": "Học sinh dân tộc Mông; địa danh trong nguồn: Yên Lâm, huyện Hàm Yên trước sáp nhập",
+              "source": "TQ2",
+              "pdf": 20,
+              "bbox": [
+                179.52,
+                432.67999999999995,
+                311.52,
+                619.18
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-20-9.jpg",
+              "caption": "Học sinh dân tộc Dao Quần Chẹt; địa danh trong nguồn: Ninh Lai, huyện Sơn Dương trước sáp nhập",
+              "source": "TQ2",
+              "pdf": 20,
+              "bbox": [
+                348.48,
+                432.67999999999995,
+                480.48,
+                619.18
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "gioi-thieu-trang-phuc",
+          "type": "discussion",
+          "text": "Giới thiệu trang phục truyền thống của dân tộc em với các bạn.",
+          "source": "TQ2, hoạt động 6, tr. 20"
+        },
+        {
+          "id": "giu-gin-trang-phuc",
+          "type": "question",
+          "text": "Em nên làm gì để giữ gìn trang phục truyền thống?",
+          "source": "TQ2, hoạt động 7, tr. 20"
+        },
+        {
+          "id": "chia-se-trai-nghiem",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/tq2-21-10.jpg",
+              "caption": "Giới thiệu trang phục của dân tộc mình",
+              "source": "TQ2",
+              "pdf": 21,
+              "bbox": [
+                63.14,
+                125.80000000000001,
+                470.67999999999995,
+                333.0
+              ],
+              "method": "reviewed_illustration_crop"
+            },
+            {
+              "path": "assets/tq2-21-11.jpg",
+              "caption": "Trải nghiệm làm trang phục Dao Đỏ; chú thích nguồn: thị trấn Lăng Can, huyện Lâm Bình trước sáp nhập",
+              "source": "TQ2",
+              "pdf": 21,
+              "bbox": [
+                97.58000000000001,
+                429.2,
+                441.98,
+                621.6
+              ],
+              "method": "reviewed_illustration_crop"
+            }
+          ],
+          "layout": "slides"
+        }
+      ],
+      "collapsible": true
+    }
+  ],
+  "practice": [
+    {
+      "id": "mau-chu-dao",
+      "type": "single",
+      "q": "Màu chủ đạo trên trang phục Dao Đỏ theo bài đọc?",
+      "options": [
+        "Vàng",
+        "Đỏ",
+        "Trắng"
+      ],
+      "answer": 1,
+      "source": "TQ2, hoạt động 2 câu 1, tr. 17",
+      "explain": "Màu đỏ là màu chủ đạo."
+    },
+    {
+      "id": "hoa-van-doi-song",
+      "type": "single",
+      "q": "Hoa văn được giới thiệu là những hình ảnh thế nào?",
+      "options": [
+        "Không có trong sinh hoạt hằng ngày",
+        "Ít thấy trong sinh hoạt hằng ngày",
+        "Thường thấy trong sinh hoạt hằng ngày"
+      ],
+      "answer": 2,
+      "source": "TQ2, hoạt động 2 câu 2, tr. 17",
+      "explain": "Cỏ cây, hoa lá, các loài động vật là hình ảnh trong đời sống."
+    },
+    {
+      "id": "di-san",
+      "type": "single",
+      "q": "Theo tài liệu, nghệ thuật này được ghi danh loại nào?",
+      "options": [
+        "Di sản văn hoá phi vật thể quốc gia",
+        "Di sản văn hoá vật thể quốc gia",
+        "Di sản văn hoá phi vật thể đại diện nhân loại"
+      ],
+      "answer": 0,
+      "source": "TQ2, hoạt động 2 câu 3, tr. 17",
+      "explain": "Không tự nâng mức ghi danh từ quốc gia lên danh sách của nhân loại."
+    }
+  ],
+  "coverage": [
+    {
+      "unit": "TQ2.3",
+      "source_activity": "1",
+      "target": "bo-phan-trang-phuc",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.3",
+      "source_activity": "2.1",
+      "target": "mau-chu-dao",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.3",
+      "source_activity": "2.2",
+      "target": "hoa-van-doi-song",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.3",
+      "source_activity": "2.3",
+      "target": "di-san",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.3",
+      "source_activity": "3",
+      "target": "mo-ta-hoa-van",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.3",
+      "source_activity": "4",
+      "target": "nguoi-dia-phuong",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.3",
+      "source_activity": "5",
+      "target": "chon-nhiem-vu",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.3",
+      "source_activity": "6",
+      "target": "gioi-thieu-trang-phuc",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ2.3",
+      "source_activity": "7",
+      "target": "giu-gin-trang-phuc",
+      "treatment": "integrated"
+    }
+  ],
+  "editorial_notes": [
+    "Giữ yêu cầu xem video nhưng chưa gắn video chưa kiểm chứng.",
+    "Không bắt học sinh khai dân tộc vào trường dữ liệu cá nhân; chia sẻ là hoạt động nói/thảo luận."
+  ],
+  "hero": {
+    "path": "assets/tq2-17-1.jpg",
+    "caption": "Khâu thêu trang phục",
+    "source": "TQ2",
+    "pdf": 17,
+    "bbox": [
+      22.72,
+      481.0,
+      244.24,
+      621.6
+    ],
+    "method": "reviewed_illustration_crop"
+  },
+  "assignment": {
+    "title": "Trang phục truyền thống em tìm hiểu",
+    "prompt": "Chọn một bộ trang phục để giới thiệu chi tiết, màu sắc, hoa văn và cách giữ gìn.",
+    "source": "TQ2, tr. 16–20",
+    "rubric": "Quan sát đúng; ghi rõ bộ trang phục/dân tộc; không suy đoán ý nghĩa hoa văn chưa có căn cứ."
+  }
+}
