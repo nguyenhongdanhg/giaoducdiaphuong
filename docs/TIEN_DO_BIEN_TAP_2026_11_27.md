@@ -25,3 +25,11 @@
 ## Giới hạn công bố kho chữ
 
 Duyệt tự động đã từ chối tải toàn văn nguồn chưa nghiệm thu lên GitHub công khai do phạm vi quyền công bố chưa rõ. Vì vậy commit này chỉ có manifest và mã công cụ; toàn văn 24 sách không đưa vào cây Git. Kho chữ cần giữ riêng, ngoài webroot. Đây không phải thao tác xuất bản 133 bài đã hoàn thiện.
+
+## Cập nhật khung chủ đề và trình bày
+
+- Khối lớp → Chủ đề chung → Bài học → Mảng hoạt động. Ví dụ Làng nghề truyền thống → Nghề đan lát.
+- `inc/lessons/topics.json` chứa khung phân nhóm cho 133 nhóm nguồn, vẫn là kế hoạch chờ đối chiếu. Cho phép bổ sung bài riêng trong cùng chủ đề; không cố định tổng số bài bằng 133.
+- Mục lục chủ đề cũ mở danh sách bài, không tự lấy bài con đầu tiên. Giữ nguyên ID/URL của bài đã có và dữ liệu bài nộp.
+- Bộ font/khoảng cách dùng chung nằm ở `assets/css/lesson-typography.css`, áp dụng bài số và bài hợp nhất; HTML nguồn giữ bộ kiểu riêng.
+- Chỉ số hoá/kiểm kê hoặc có khung chủ đề không đồng nghĩa đã hoàn thiện nội dung để thay toàn bộ. Thay từng nhóm đã đạt đối chiếu và kiểm thử; khi đủ cả đợt mới thay toàn bộ đợt, có sao lưu/ánh xạ ID.

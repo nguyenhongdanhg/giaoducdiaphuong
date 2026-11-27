@@ -2,8 +2,8 @@
   "schema": 2,
   "key": "l1-tham-quan",
   "grade": 1,
-  "category": "HOẠT ĐỘNG TRẢI NGHIỆM",
-  "title": "Cùng tham quan cảnh đẹp quê em",
+  "category": "Hoạt động trải nghiệm",
+  "title": "Tham quan cảnh đẹp quê em",
   "subtitle": "Chuẩn bị chu đáo, thực hiện nội quy và chia sẻ điều em khám phá.",
   "hero": {
     "path": "assets/tq1-38-0.jpg",
@@ -538,5 +538,6 @@
     "Không tự chấm đúng/sai việc chọn đồ dùng vì phụ thuộc chuyến đi; câu luyện tập nhận diện chỉ kiểm tra tên đồ dùng trong hình.",
     "Các hình lá và ô màu chỉ dẫn ở nội quy được thay bằng khối chữ rõ ràng; giữ nguyên sáu hành vi có ý nghĩa trong nguồn.",
     "Ô bài nộp hiện nhận văn bản; không báo đã tải ảnh hoặc sản phẩm giấy lên hệ thống."
-  ]
+  ],
+  "topic_id": "L1-trai-nghiem"
 }

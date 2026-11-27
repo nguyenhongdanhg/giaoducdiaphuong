@@ -1,0 +1,3034 @@
+{
+  "schema": 1,
+  "notice": "Khung chủ đề và kế hoạch biên tập; không phải bộ bài đã nghiệm thu. Số bài có thể tăng khi giữ phần riêng.",
+  "topics": [
+    {
+      "id": "L1-quehuong",
+      "grade": 1,
+      "title": "Quê hương em",
+      "color": "teal",
+      "icon": "🏡",
+      "groups": [
+        "L1-quehuong"
+      ],
+      "legacy_aliases": []
+    },
+    {
+      "id": "L1-canhdep",
+      "grade": 1,
+      "title": "Danh lam thắng cảnh",
+      "color": "teal",
+      "icon": "⛰",
+      "groups": [
+        "L1-canhdep"
+      ],
+      "legacy_aliases": []
+    },
+    {
+      "id": "L1-ditich",
+      "grade": 1,
+      "title": "Di tích lịch sử, văn hoá và danh thắng",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L1-ditich"
+      ],
+      "legacy_aliases": [
+        "Di tích lịch sử, văn hoá và danh thắng"
+      ]
+    },
+    {
+      "id": "L1-dantoc",
+      "grade": 1,
+      "title": "Các dân tộc và nét văn hoá",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L1-dantoc"
+      ],
+      "legacy_aliases": [
+        "Các dân tộc và nét văn hoá"
+      ]
+    },
+    {
+      "id": "L1-nghe-thuat",
+      "grade": 1,
+      "title": "Các loại hình nghệ thuật truyền thống",
+      "color": "violet",
+      "icon": "🎭",
+      "groups": [
+        "L1-nghethuat"
+      ],
+      "legacy_aliases": [
+        "Các loại hình nghệ thuật truyền thống"
+      ]
+    },
+    {
+      "id": "L1-lang-nghe",
+      "grade": 1,
+      "title": "Làng nghề truyền thống",
+      "color": "orange",
+      "icon": "🧺",
+      "groups": [
+        "L1-danlat"
+      ],
+      "legacy_aliases": [
+        "Làng nghề truyền thống",
+        "Nghề và làng nghề truyền thống"
+      ]
+    },
+    {
+      "id": "L1-lehoi",
+      "grade": 1,
+      "title": "Lễ hội truyền thống",
+      "color": "rose",
+      "icon": "🏮",
+      "groups": [
+        "L1-lehoi"
+      ],
+      "legacy_aliases": []
+    },
+    {
+      "id": "L1-trai-nghiem",
+      "grade": 1,
+      "title": "Hoạt động trải nghiệm",
+      "color": "teal",
+      "icon": "🧭",
+      "groups": [
+        "L1-trainghiem"
+      ],
+      "legacy_aliases": [
+        "Hoạt động trải nghiệm"
+      ]
+    },
+    {
+      "id": "L2-quehuong",
+      "grade": 2,
+      "title": "Quê hương em",
+      "color": "teal",
+      "icon": "🏡",
+      "groups": [
+        "L2-quehuong"
+      ],
+      "legacy_aliases": []
+    },
+    {
+      "id": "L2-canhdep",
+      "grade": 2,
+      "title": "Danh lam thắng cảnh",
+      "color": "teal",
+      "icon": "⛰",
+      "groups": [
+        "L2-canhdep"
+      ],
+      "legacy_aliases": []
+    },
+    {
+      "id": "L2-phoco",
+      "grade": 2,
+      "title": "Phố cổ Đồng Văn",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L2-phoco"
+      ],
+      "legacy_aliases": [
+        "Phố cổ Đồng Văn"
+      ]
+    },
+    {
+      "id": "L2-nhao",
+      "grade": 2,
+      "title": "Nhà ở truyền thống",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L2-nhao"
+      ],
+      "legacy_aliases": [
+        "Nhà ở truyền thống"
+      ]
+    },
+    {
+      "id": "L2-nghe-thuat",
+      "grade": 2,
+      "title": "Các loại hình nghệ thuật truyền thống",
+      "color": "violet",
+      "icon": "🎭",
+      "groups": [
+        "L2-nghethuat"
+      ],
+      "legacy_aliases": []
+    },
+    {
+      "id": "L2-lang-nghe",
+      "grade": 2,
+      "title": "Làng nghề truyền thống",
+      "color": "orange",
+      "icon": "🧺",
+      "groups": [
+        "L2-nghe"
+      ],
+      "legacy_aliases": [
+        "Nghề và làng nghề truyền thống"
+      ]
+    },
+    {
+      "id": "L2-lehoi",
+      "grade": 2,
+      "title": "Lễ hội truyền thống",
+      "color": "rose",
+      "icon": "🏮",
+      "groups": [
+        "L2-lehoi"
+      ],
+      "legacy_aliases": []
+    },
+    {
+      "id": "L2-trai-nghiem",
+      "grade": 2,
+      "title": "Hoạt động trải nghiệm",
+      "color": "teal",
+      "icon": "🧭",
+      "groups": [
+        "L2-trainghiemnghe",
+        "L2-trainghiemnghethuat"
+      ],
+      "legacy_aliases": []
+    },
+    {
+      "id": "L2-trangphuc",
+      "grade": 2,
+      "title": "Trang phục và hoa văn truyền thống",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L2-trangphuc"
+      ],
+      "legacy_aliases": [
+        "Trang phục và hoa văn truyền thống"
+      ]
+    },
+    {
+      "id": "L3-quehuong",
+      "grade": 3,
+      "title": "Quê hương em",
+      "color": "teal",
+      "icon": "🏡",
+      "groups": [
+        "L3-quehuong"
+      ],
+      "legacy_aliases": []
+    },
+    {
+      "id": "L3-canhdep",
+      "grade": 3,
+      "title": "Danh lam thắng cảnh",
+      "color": "teal",
+      "icon": "⛰",
+      "groups": [
+        "L3-canhdep"
+      ],
+      "legacy_aliases": []
+    },
+    {
+      "id": "L3-ditich",
+      "grade": 3,
+      "title": "Di tích lịch sử, văn hoá và danh thắng",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L3-ditich"
+      ],
+      "legacy_aliases": [
+        "Di tích lịch sử, văn hoá và danh thắng"
+      ]
+    },
+    {
+      "id": "L3-trangphuc",
+      "grade": 3,
+      "title": "Trang phục và hoa văn truyền thống",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L3-trangphuc"
+      ],
+      "legacy_aliases": [
+        "Trang phục và hoa văn truyền thống"
+      ]
+    },
+    {
+      "id": "L3-nghe-thuat",
+      "grade": 3,
+      "title": "Các loại hình nghệ thuật truyền thống",
+      "color": "violet",
+      "icon": "🎭",
+      "groups": [
+        "L3-hatthen"
+      ],
+      "legacy_aliases": []
+    },
+    {
+      "id": "L3-lang-nghe",
+      "grade": 3,
+      "title": "Làng nghề truyền thống",
+      "color": "orange",
+      "icon": "🧺",
+      "groups": [
+        "L3-nghe"
+      ],
+      "legacy_aliases": [
+        "Nghề và làng nghề truyền thống"
+      ]
+    },
+    {
+      "id": "L3-lehoi",
+      "grade": 3,
+      "title": "Lễ hội truyền thống",
+      "color": "rose",
+      "icon": "🏮",
+      "groups": [
+        "L3-lehoi"
+      ],
+      "legacy_aliases": []
+    },
+    {
+      "id": "L3-trai-nghiem",
+      "grade": 3,
+      "title": "Hoạt động trải nghiệm",
+      "color": "teal",
+      "icon": "🧭",
+      "groups": [
+        "L3-trainghiemlehoi"
+      ],
+      "legacy_aliases": []
+    },
+    {
+      "id": "L4-thiennhien",
+      "grade": 4,
+      "title": "Thiên nhiên, tài nguyên và con người",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L4-thiennhien"
+      ],
+      "legacy_aliases": [
+        "Thiên nhiên, tài nguyên và con người"
+      ]
+    },
+    {
+      "id": "L4-khihau",
+      "grade": 4,
+      "title": "Khí hậu quê hương",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L4-khihau"
+      ],
+      "legacy_aliases": [
+        "Khí hậu quê hương"
+      ]
+    },
+    {
+      "id": "L4-nhanvat",
+      "grade": 4,
+      "title": "Nhân vật lịch sử",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L4-nhanvat"
+      ],
+      "legacy_aliases": [
+        "Nhân vật lịch sử"
+      ]
+    },
+    {
+      "id": "L4-canhdep",
+      "grade": 4,
+      "title": "Danh lam thắng cảnh",
+      "color": "teal",
+      "icon": "⛰",
+      "groups": [
+        "L4-canhdep"
+      ],
+      "legacy_aliases": []
+    },
+    {
+      "id": "L4-vanhoc",
+      "grade": 4,
+      "title": "Văn học địa phương",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L4-vanhoc"
+      ],
+      "legacy_aliases": [
+        "Văn học địa phương"
+      ]
+    },
+    {
+      "id": "L4-lang-nghe",
+      "grade": 4,
+      "title": "Làng nghề truyền thống",
+      "color": "orange",
+      "icon": "🧺",
+      "groups": [
+        "L4-nghe"
+      ],
+      "legacy_aliases": [
+        "Nghề và làng nghề truyền thống"
+      ]
+    },
+    {
+      "id": "L4-lehoi",
+      "grade": 4,
+      "title": "Lễ hội truyền thống",
+      "color": "rose",
+      "icon": "🏮",
+      "groups": [
+        "L4-lehoi"
+      ],
+      "legacy_aliases": []
+    },
+    {
+      "id": "L4-phongtuc",
+      "grade": 4,
+      "title": "Phong tục, tập quán",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L4-phongtuc"
+      ],
+      "legacy_aliases": [
+        "Phong tục, tập quán"
+      ]
+    },
+    {
+      "id": "L4-nghe-thuat",
+      "grade": 4,
+      "title": "Các loại hình nghệ thuật truyền thống",
+      "color": "violet",
+      "icon": "🎭",
+      "groups": [
+        "L4-nghethuat"
+      ],
+      "legacy_aliases": []
+    },
+    {
+      "id": "L4-amthuc",
+      "grade": 4,
+      "title": "Ẩm thực truyền thống",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L4-amthuc"
+      ],
+      "legacy_aliases": [
+        "Ẩm thực truyền thống"
+      ]
+    },
+    {
+      "id": "L5-vanhoc",
+      "grade": 5,
+      "title": "Văn học địa phương",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L5-vanhoc"
+      ],
+      "legacy_aliases": [
+        "Văn học địa phương"
+      ]
+    },
+    {
+      "id": "L5-lehoi",
+      "grade": 5,
+      "title": "Lễ hội truyền thống",
+      "color": "rose",
+      "icon": "🏮",
+      "groups": [
+        "L5-lehoi"
+      ],
+      "legacy_aliases": []
+    },
+    {
+      "id": "L5-ditich",
+      "grade": 5,
+      "title": "Di tích lịch sử, văn hoá và danh thắng",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L5-ditich"
+      ],
+      "legacy_aliases": [
+        "Di tích lịch sử, văn hoá và danh thắng"
+      ]
+    },
+    {
+      "id": "L5-canhdep",
+      "grade": 5,
+      "title": "Danh lam thắng cảnh",
+      "color": "teal",
+      "icon": "⛰",
+      "groups": [
+        "L5-canhdep"
+      ],
+      "legacy_aliases": []
+    },
+    {
+      "id": "L5-nongnghiep",
+      "grade": 5,
+      "title": "Sản phẩm nông nghiệp",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L5-nongnghiep"
+      ],
+      "legacy_aliases": [
+        "Sản phẩm nông nghiệp"
+      ]
+    },
+    {
+      "id": "L5-amthuc",
+      "grade": 5,
+      "title": "Ẩm thực truyền thống",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L5-amthuc"
+      ],
+      "legacy_aliases": [
+        "Ẩm thực truyền thống"
+      ]
+    },
+    {
+      "id": "L5-lang-nghe",
+      "grade": 5,
+      "title": "Làng nghề truyền thống",
+      "color": "orange",
+      "icon": "🧺",
+      "groups": [
+        "L5-nghe"
+      ],
+      "legacy_aliases": [
+        "Nghề và làng nghề truyền thống"
+      ]
+    },
+    {
+      "id": "L5-baoton",
+      "grade": 5,
+      "title": "Khu bảo tồn thiên nhiên",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L5-baoton"
+      ],
+      "legacy_aliases": [
+        "Khu bảo tồn thiên nhiên"
+      ]
+    },
+    {
+      "id": "L5-quehuong",
+      "grade": 5,
+      "title": "Quê hương em",
+      "color": "teal",
+      "icon": "🏡",
+      "groups": [
+        "L5-quehuong"
+      ],
+      "legacy_aliases": []
+    },
+    {
+      "id": "L5-nghe-thuat",
+      "grade": 5,
+      "title": "Các loại hình nghệ thuật truyền thống",
+      "color": "violet",
+      "icon": "🎭",
+      "groups": [
+        "L5-nghethuat"
+      ],
+      "legacy_aliases": []
+    },
+    {
+      "id": "L6-lichsu",
+      "grade": 6,
+      "title": "Lịch sử địa phương",
+      "color": "orange",
+      "icon": "🏛",
+      "groups": [
+        "L6-lichsu"
+      ],
+      "legacy_aliases": []
+    },
+    {
+      "id": "L6-amnhac",
+      "grade": 6,
+      "title": "Âm nhạc quê hương",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L6-amnhac"
+      ],
+      "legacy_aliases": [
+        "Âm nhạc quê hương"
+      ]
+    },
+    {
+      "id": "L6-truyencodan",
+      "grade": 6,
+      "title": "Truyện cổ dân gian",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L6-truyencodan"
+      ],
+      "legacy_aliases": [
+        "Truyện cổ dân gian"
+      ]
+    },
+    {
+      "id": "L6-amthuc",
+      "grade": 6,
+      "title": "Ẩm thực truyền thống",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L6-amthuc"
+      ],
+      "legacy_aliases": [
+        "Ẩm thực truyền thống"
+      ]
+    },
+    {
+      "id": "L6-trangphuc",
+      "grade": 6,
+      "title": "Trang phục và hoa văn truyền thống",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L6-trangphuc"
+      ],
+      "legacy_aliases": [
+        "Trang phục và hoa văn truyền thống"
+      ]
+    },
+    {
+      "id": "L6-dialy",
+      "grade": 6,
+      "title": "Vị trí địa lí và phạm vi lãnh thổ",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L6-dialy"
+      ],
+      "legacy_aliases": [
+        "Vị trí địa lí và phạm vi lãnh thổ"
+      ]
+    },
+    {
+      "id": "L6-lang-nghe",
+      "grade": 6,
+      "title": "Làng nghề truyền thống",
+      "color": "orange",
+      "icon": "🧺",
+      "groups": [
+        "L6-nghe"
+      ],
+      "legacy_aliases": [
+        "Nghề và làng nghề truyền thống"
+      ]
+    },
+    {
+      "id": "L6-taisan",
+      "grade": 6,
+      "title": "Bảo vệ tài sản nhà nước và lợi ích công cộng",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L6-taisan"
+      ],
+      "legacy_aliases": [
+        "Bảo vệ tài sản nhà nước và lợi ích công cộng"
+      ]
+    },
+    {
+      "id": "L6-lehoi",
+      "grade": 6,
+      "title": "Lễ hội truyền thống",
+      "color": "rose",
+      "icon": "🏮",
+      "groups": [
+        "L6-lehoi"
+      ],
+      "legacy_aliases": []
+    },
+    {
+      "id": "L6-trochoi",
+      "grade": 6,
+      "title": "Trò chơi dân gian",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L6-trochoi"
+      ],
+      "legacy_aliases": [
+        "Trò chơi dân gian"
+      ]
+    },
+    {
+      "id": "L6-thiennhien",
+      "grade": 6,
+      "title": "Thiên nhiên, tài nguyên và con người",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L6-thiennhien"
+      ],
+      "legacy_aliases": [
+        "Thiên nhiên, tài nguyên và con người"
+      ]
+    },
+    {
+      "id": "L6-chinhquyen",
+      "grade": 6,
+      "title": "Tổ chức chính quyền địa phương",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L6-chinhquyen"
+      ],
+      "legacy_aliases": [
+        "Tổ chức chính quyền địa phương"
+      ]
+    },
+    {
+      "id": "L6-sinhhoc",
+      "grade": 6,
+      "title": "Đa dạng sinh học",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L6-sinhhoc"
+      ],
+      "legacy_aliases": [
+        "Đa dạng sinh học"
+      ]
+    },
+    {
+      "id": "L6-dongvat",
+      "grade": 6,
+      "title": "Bảo vệ động vật hoang dã",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L6-dongvat"
+      ],
+      "legacy_aliases": [
+        "Bảo vệ động vật hoang dã"
+      ]
+    },
+    {
+      "id": "L7-lichsu",
+      "grade": 7,
+      "title": "Lịch sử địa phương",
+      "color": "orange",
+      "icon": "🏛",
+      "groups": [
+        "L7-lichsu"
+      ],
+      "legacy_aliases": []
+    },
+    {
+      "id": "L7-vanhoc",
+      "grade": 7,
+      "title": "Văn học địa phương",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L7-vanhoc"
+      ],
+      "legacy_aliases": [
+        "Văn học địa phương"
+      ]
+    },
+    {
+      "id": "L7-nhao",
+      "grade": 7,
+      "title": "Nhà ở truyền thống",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L7-nhao"
+      ],
+      "legacy_aliases": [
+        "Nhà ở truyền thống"
+      ]
+    },
+    {
+      "id": "L7-lehoi",
+      "grade": 7,
+      "title": "Lễ hội truyền thống",
+      "color": "rose",
+      "icon": "🏮",
+      "groups": [
+        "L7-lehoi"
+      ],
+      "legacy_aliases": []
+    },
+    {
+      "id": "L7-ditich",
+      "grade": 7,
+      "title": "Di tích lịch sử, văn hoá và danh thắng",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L7-ditich"
+      ],
+      "legacy_aliases": [
+        "Di tích lịch sử, văn hoá và danh thắng"
+      ]
+    },
+    {
+      "id": "L7-huongnghiep",
+      "grade": 7,
+      "title": "Nghề nghiệp và định hướng tương lai",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L7-huongnghiep"
+      ],
+      "legacy_aliases": [
+        "Nghề nghiệp và định hướng tương lai"
+      ]
+    },
+    {
+      "id": "L7-baoluc",
+      "grade": 7,
+      "title": "Phòng, chống bạo lực học đường",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L7-baoluc"
+      ],
+      "legacy_aliases": [
+        "Phòng, chống bạo lực học đường"
+      ]
+    },
+    {
+      "id": "L7-giaothong",
+      "grade": 7,
+      "title": "An toàn giao thông",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L7-giaothong"
+      ],
+      "legacy_aliases": [
+        "An toàn giao thông"
+      ]
+    },
+    {
+      "id": "L7-truyenthong",
+      "grade": 7,
+      "title": "Giữ gìn và phát huy truyền thống tốt đẹp",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L7-truyenthong"
+      ],
+      "legacy_aliases": [
+        "Giữ gìn và phát huy truyền thống tốt đẹp"
+      ]
+    },
+    {
+      "id": "L7-sinhhoc",
+      "grade": 7,
+      "title": "Đa dạng sinh học",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L7-sinhhoc"
+      ],
+      "legacy_aliases": [
+        "Đa dạng sinh học"
+      ]
+    },
+    {
+      "id": "L7-nghe-thuat",
+      "grade": 7,
+      "title": "Các loại hình nghệ thuật truyền thống",
+      "color": "violet",
+      "icon": "🎭",
+      "groups": [
+        "L7-nghethuat"
+      ],
+      "legacy_aliases": []
+    },
+    {
+      "id": "L7-dancu",
+      "grade": 7,
+      "title": "Dân cư, lao động và đô thị hoá",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L7-dancu"
+      ],
+      "legacy_aliases": [
+        "Dân cư, lao động và đô thị hoá"
+      ]
+    },
+    {
+      "id": "L7-kinhte",
+      "grade": 7,
+      "title": "Kinh tế địa phương",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L7-kinhte"
+      ],
+      "legacy_aliases": [
+        "Kinh tế địa phương"
+      ]
+    },
+    {
+      "id": "L7-rung",
+      "grade": 7,
+      "title": "Bảo vệ và sử dụng bền vững tài nguyên rừng",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L7-rung"
+      ],
+      "legacy_aliases": [
+        "Bảo vệ và sử dụng bền vững tài nguyên rừng"
+      ]
+    },
+    {
+      "id": "L8-lichsu",
+      "grade": 8,
+      "title": "Lịch sử địa phương",
+      "color": "orange",
+      "icon": "🏛",
+      "groups": [
+        "L8-lichsu"
+      ],
+      "legacy_aliases": []
+    },
+    {
+      "id": "L8-phongtuc",
+      "grade": 8,
+      "title": "Phong tục, tập quán",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L8-phongtuc"
+      ],
+      "legacy_aliases": [
+        "Phong tục, tập quán"
+      ]
+    },
+    {
+      "id": "L8-amnhac",
+      "grade": 8,
+      "title": "Âm nhạc quê hương",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L8-amnhac"
+      ],
+      "legacy_aliases": [
+        "Âm nhạc quê hương"
+      ]
+    },
+    {
+      "id": "L8-thiennhien",
+      "grade": 8,
+      "title": "Thiên nhiên, tài nguyên và con người",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L8-thiennhien"
+      ],
+      "legacy_aliases": [
+        "Thiên nhiên, tài nguyên và con người"
+      ]
+    },
+    {
+      "id": "L8-dulich",
+      "grade": 8,
+      "title": "Du lịch và truyền thông du lịch",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L8-dulich"
+      ],
+      "legacy_aliases": [
+        "Du lịch và truyền thông du lịch"
+      ]
+    },
+    {
+      "id": "L8-trongcay",
+      "grade": 8,
+      "title": "Trồng cây ăn quả và cây lâu năm",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L8-trongcay"
+      ],
+      "legacy_aliases": [
+        "Trồng cây ăn quả và cây lâu năm"
+      ]
+    },
+    {
+      "id": "L8-tenan",
+      "grade": 8,
+      "title": "Phòng, chống tệ nạn xã hội",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L8-tenan"
+      ],
+      "legacy_aliases": [
+        "Phòng, chống tệ nạn xã hội"
+      ]
+    },
+    {
+      "id": "L8-truyenthong",
+      "grade": 8,
+      "title": "Giữ gìn và phát huy truyền thống tốt đẹp",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L8-truyenthong"
+      ],
+      "legacy_aliases": [
+        "Giữ gìn và phát huy truyền thống tốt đẹp"
+      ]
+    },
+    {
+      "id": "L8-moi-truong",
+      "grade": 8,
+      "title": "Môi trường và cuộc sống",
+      "color": "teal",
+      "icon": "🌿",
+      "groups": [
+        "L8-biendoikhihau",
+        "L8-moitruong"
+      ],
+      "legacy_aliases": [
+        "Biến đổi khí hậu và phòng, chống thiên tai",
+        "Bảo vệ môi trường"
+      ]
+    },
+    {
+      "id": "L8-nghe-thuat",
+      "grade": 8,
+      "title": "Các loại hình nghệ thuật truyền thống",
+      "color": "violet",
+      "icon": "🎭",
+      "groups": [
+        "L8-nhaccu"
+      ],
+      "legacy_aliases": []
+    },
+    {
+      "id": "L8-trangphuc",
+      "grade": 8,
+      "title": "Trang phục và hoa văn truyền thống",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L8-trangphuc"
+      ],
+      "legacy_aliases": [
+        "Trang phục và hoa văn truyền thống"
+      ]
+    },
+    {
+      "id": "L8-nhanvat",
+      "grade": 8,
+      "title": "Nhân vật lịch sử",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L8-nhanvat"
+      ],
+      "legacy_aliases": [
+        "Nhân vật lịch sử"
+      ]
+    },
+    {
+      "id": "L8-nonglam",
+      "grade": 8,
+      "title": "Nông, lâm nghiệp và thuỷ sản",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L8-nonglam"
+      ],
+      "legacy_aliases": [
+        "Nông, lâm nghiệp và thuỷ sản"
+      ]
+    },
+    {
+      "id": "L8-congnghiep",
+      "grade": 8,
+      "title": "Công nghiệp địa phương",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L8-congnghiep"
+      ],
+      "legacy_aliases": [
+        "Công nghiệp địa phương"
+      ]
+    },
+    {
+      "id": "L8-laodong",
+      "grade": 8,
+      "title": "Lao động và việc làm",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L8-laodong"
+      ],
+      "legacy_aliases": [
+        "Lao động và việc làm"
+      ]
+    },
+    {
+      "id": "L8-doanket",
+      "grade": 8,
+      "title": "Đoàn kết và xây dựng đời sống văn hoá",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L8-doanket"
+      ],
+      "legacy_aliases": [
+        "Đoàn kết và xây dựng đời sống văn hoá"
+      ]
+    },
+    {
+      "id": "L9-lichsu",
+      "grade": 9,
+      "title": "Lịch sử địa phương",
+      "color": "orange",
+      "icon": "🏛",
+      "groups": [
+        "L9-lichsu1",
+        "L9-lichsu2"
+      ],
+      "legacy_aliases": []
+    },
+    {
+      "id": "L9-vanhoc",
+      "grade": 9,
+      "title": "Văn học địa phương",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L9-vanhoc"
+      ],
+      "legacy_aliases": [
+        "Văn học địa phương"
+      ]
+    },
+    {
+      "id": "L9-dancu",
+      "grade": 9,
+      "title": "Dân cư, lao động và đô thị hoá",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L9-dancu"
+      ],
+      "legacy_aliases": [
+        "Dân cư, lao động và đô thị hoá"
+      ]
+    },
+    {
+      "id": "L9-kinhte",
+      "grade": 9,
+      "title": "Kinh tế địa phương",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L9-kinhte"
+      ],
+      "legacy_aliases": [
+        "Kinh tế địa phương"
+      ]
+    },
+    {
+      "id": "L9-huongnghiep",
+      "grade": 9,
+      "title": "Nghề nghiệp và định hướng tương lai",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L9-huongnghiep"
+      ],
+      "legacy_aliases": [
+        "Nghề nghiệp và định hướng tương lai"
+      ]
+    },
+    {
+      "id": "L9-doanket",
+      "grade": 9,
+      "title": "Đoàn kết và xây dựng đời sống văn hoá",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L9-doanket"
+      ],
+      "legacy_aliases": [
+        "Đoàn kết và xây dựng đời sống văn hoá"
+      ]
+    },
+    {
+      "id": "L9-muabannguoi",
+      "grade": 9,
+      "title": "Phòng, chống mua bán người",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L9-muabannguoi"
+      ],
+      "legacy_aliases": [
+        "Phòng, chống mua bán người"
+      ]
+    },
+    {
+      "id": "L9-ngonngu",
+      "grade": 9,
+      "title": "Ngôn ngữ các dân tộc",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L9-ngonngu"
+      ],
+      "legacy_aliases": [
+        "Ngôn ngữ các dân tộc"
+      ]
+    },
+    {
+      "id": "L9-disan",
+      "grade": 9,
+      "title": "Di sản văn hoá phi vật thể",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L9-disan"
+      ],
+      "legacy_aliases": [
+        "Di sản văn hoá phi vật thể"
+      ]
+    },
+    {
+      "id": "L9-dichvu",
+      "grade": 9,
+      "title": "Các ngành dịch vụ",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L9-dichvu"
+      ],
+      "legacy_aliases": [
+        "Các ngành dịch vụ"
+      ]
+    },
+    {
+      "id": "L9-chebiengo",
+      "grade": 9,
+      "title": "Công nghiệp chế biến gỗ",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L9-chebiengo"
+      ],
+      "legacy_aliases": [
+        "Công nghiệp chế biến gỗ"
+      ]
+    },
+    {
+      "id": "L9-giadinhcocong",
+      "grade": 9,
+      "title": "Chính sách đối với gia đình có công",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L9-giadinhcocong"
+      ],
+      "legacy_aliases": [
+        "Chính sách đối với gia đình có công"
+      ]
+    },
+    {
+      "id": "L9-moi-truong",
+      "grade": 9,
+      "title": "Môi trường và cuộc sống",
+      "color": "teal",
+      "icon": "🌿",
+      "groups": [
+        "L9-moitruong"
+      ],
+      "legacy_aliases": [
+        "Bảo vệ môi trường"
+      ]
+    },
+    {
+      "id": "L10-ditich",
+      "grade": 10,
+      "title": "Di tích lịch sử, văn hoá và danh thắng",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L10-ditich"
+      ],
+      "legacy_aliases": [
+        "Di tích lịch sử, văn hoá và danh thắng"
+      ]
+    },
+    {
+      "id": "L10-vanhoc",
+      "grade": 10,
+      "title": "Văn học địa phương",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L10-vanhoc"
+      ],
+      "legacy_aliases": [
+        "Văn học địa phương"
+      ]
+    },
+    {
+      "id": "L10-nguonluc",
+      "grade": 10,
+      "title": "Nguồn lực phát triển kinh tế",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L10-nguonluc"
+      ],
+      "legacy_aliases": [
+        "Nguồn lực phát triển kinh tế"
+      ]
+    },
+    {
+      "id": "L10-laodong",
+      "grade": 10,
+      "title": "Lao động và việc làm",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L10-laodong"
+      ],
+      "legacy_aliases": [
+        "Lao động và việc làm"
+      ]
+    },
+    {
+      "id": "L10-huongnghiep",
+      "grade": 10,
+      "title": "Nghề nghiệp và định hướng tương lai",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L10-huongnghiep"
+      ],
+      "legacy_aliases": [
+        "Nghề nghiệp và định hướng tương lai"
+      ]
+    },
+    {
+      "id": "L10-phapluat",
+      "grade": 10,
+      "title": "Giáo dục pháp luật",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L10-phapluat"
+      ],
+      "legacy_aliases": [
+        "Giáo dục pháp luật"
+      ]
+    },
+    {
+      "id": "L10-canhquan",
+      "grade": 10,
+      "title": "Bảo tồn và phát triển cảnh quan thiên nhiên",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L10-canhquan"
+      ],
+      "legacy_aliases": [
+        "Bảo tồn và phát triển cảnh quan thiên nhiên"
+      ]
+    },
+    {
+      "id": "L10-kientruc",
+      "grade": 10,
+      "title": "Kiến trúc truyền thống",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L10-kientruc"
+      ],
+      "legacy_aliases": [
+        "Kiến trúc truyền thống"
+      ]
+    },
+    {
+      "id": "L10-tieuchikinhte",
+      "grade": 10,
+      "title": "Tiêu chí đánh giá phát triển kinh tế",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L10-tieuchikinhte"
+      ],
+      "legacy_aliases": [
+        "Tiêu chí đánh giá phát triển kinh tế"
+      ]
+    },
+    {
+      "id": "L11-langxa",
+      "grade": 11,
+      "title": "Làng, xã trong lịch sử và văn hoá",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L11-langxa"
+      ],
+      "legacy_aliases": [
+        "Làng, xã trong lịch sử và văn hoá"
+      ]
+    },
+    {
+      "id": "L11-nghile",
+      "grade": 11,
+      "title": "Nghi lễ truyền thống",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L11-nghile"
+      ],
+      "legacy_aliases": [
+        "Nghi lễ truyền thống"
+      ]
+    },
+    {
+      "id": "L11-kinhte",
+      "grade": 11,
+      "title": "Kinh tế địa phương",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L11-kinhte"
+      ],
+      "legacy_aliases": [
+        "Kinh tế địa phương"
+      ]
+    },
+    {
+      "id": "L11-dulich",
+      "grade": 11,
+      "title": "Du lịch và truyền thông du lịch",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L11-dulich"
+      ],
+      "legacy_aliases": [
+        "Du lịch và truyền thông du lịch"
+      ]
+    },
+    {
+      "id": "L11-huongnghiep",
+      "grade": 11,
+      "title": "Nghề nghiệp và định hướng tương lai",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L11-huongnghiep"
+      ],
+      "legacy_aliases": [
+        "Nghề nghiệp và định hướng tương lai"
+      ]
+    },
+    {
+      "id": "L11-binhdanggioi",
+      "grade": 11,
+      "title": "Bình đẳng giới",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L11-binhdanggioi"
+      ],
+      "legacy_aliases": [
+        "Bình đẳng giới"
+      ]
+    },
+    {
+      "id": "L11-nongnghiepxanh",
+      "grade": 11,
+      "title": "Nông nghiệp xanh",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L11-nongnghiepxanh"
+      ],
+      "legacy_aliases": [
+        "Nông nghiệp xanh"
+      ]
+    },
+    {
+      "id": "L11-vanhoc",
+      "grade": 11,
+      "title": "Văn học địa phương",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L11-vanhoc"
+      ],
+      "legacy_aliases": [
+        "Văn học địa phương"
+      ]
+    },
+    {
+      "id": "L11-bacHo",
+      "grade": 11,
+      "title": "Bác Hồ với quê hương",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L11-bacHo"
+      ],
+      "legacy_aliases": [
+        "Bác Hồ với quê hương"
+      ]
+    },
+    {
+      "id": "L12-bacHo",
+      "grade": 12,
+      "title": "Bác Hồ với quê hương",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L12-bacHo"
+      ],
+      "legacy_aliases": [
+        "Bác Hồ với quê hương"
+      ]
+    },
+    {
+      "id": "L12-doimoi",
+      "grade": 12,
+      "title": "Đổi mới và hội nhập quốc tế",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L12-doimoi"
+      ],
+      "legacy_aliases": [
+        "Đổi mới và hội nhập quốc tế"
+      ]
+    },
+    {
+      "id": "L12-vanhoc",
+      "grade": 12,
+      "title": "Văn học địa phương",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L12-vanhoc"
+      ],
+      "legacy_aliases": [
+        "Văn học địa phương"
+      ]
+    },
+    {
+      "id": "L12-dichvu",
+      "grade": 12,
+      "title": "Các ngành dịch vụ",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L12-dichvu"
+      ],
+      "legacy_aliases": [
+        "Các ngành dịch vụ"
+      ]
+    },
+    {
+      "id": "L12-dinhhuongkinhte",
+      "grade": 12,
+      "title": "Định hướng phát triển kinh tế",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L12-dinhhuongkinhte"
+      ],
+      "legacy_aliases": [
+        "Định hướng phát triển kinh tế"
+      ]
+    },
+    {
+      "id": "L12-huongnghiep",
+      "grade": 12,
+      "title": "Nghề nghiệp và định hướng tương lai",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L12-huongnghiep"
+      ],
+      "legacy_aliases": [
+        "Nghề nghiệp và định hướng tương lai"
+      ]
+    },
+    {
+      "id": "L12-ansinh",
+      "grade": 12,
+      "title": "Bảo hiểm và an sinh xã hội",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L12-ansinh"
+      ],
+      "legacy_aliases": [
+        "Bảo hiểm và an sinh xã hội"
+      ]
+    },
+    {
+      "id": "L12-moi-truong",
+      "grade": 12,
+      "title": "Môi trường và cuộc sống",
+      "color": "teal",
+      "icon": "🌿",
+      "groups": [
+        "L12-biendoikhihau"
+      ],
+      "legacy_aliases": [
+        "Biến đổi khí hậu và phòng, chống thiên tai"
+      ]
+    },
+    {
+      "id": "L12-truyenthong",
+      "grade": 12,
+      "title": "Giữ gìn và phát huy truyền thống tốt đẹp",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L12-truyenthong"
+      ],
+      "legacy_aliases": [
+        "Giữ gìn và phát huy truyền thống tốt đẹp"
+      ]
+    },
+    {
+      "id": "L12-lanhthokinhte",
+      "grade": 12,
+      "title": "Tổ chức lãnh thổ nông nghiệp và công nghiệp",
+      "color": "teal",
+      "icon": "📖",
+      "groups": [
+        "L12-lanhthokinhte"
+      ],
+      "legacy_aliases": [
+        "Tổ chức lãnh thổ nông nghiệp và công nghiệp"
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "group": "L1-quehuong",
+      "topic_id": "L1-quehuong",
+      "proposed_lesson_title": "Quê hương và nơi em sống",
+      "source_units": [
+        "HG1.1",
+        "TQ1.1"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L1-canhdep",
+      "topic_id": "L1-canhdep",
+      "proposed_lesson_title": "Khám phá cảnh đẹp quê hương",
+      "source_units": [
+        "HG1.2",
+        "TQ1.2"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L1-ditich",
+      "topic_id": "L1-ditich",
+      "proposed_lesson_title": "Di tích lịch sử, văn hoá và danh thắng",
+      "source_units": [
+        "HG1.3"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L1-dantoc",
+      "topic_id": "L1-dantoc",
+      "proposed_lesson_title": "Các dân tộc và nét văn hoá",
+      "source_units": [
+        "HG1.4",
+        "TQ1.3"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L1-nghethuat",
+      "topic_id": "L1-nghe-thuat",
+      "proposed_lesson_title": "Nghệ thuật truyền thống",
+      "source_units": [
+        "HG1.5",
+        "TQ1.4"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L1-danlat",
+      "topic_id": "L1-lang-nghe",
+      "proposed_lesson_title": "Nghề đan lát",
+      "source_units": [
+        "HG1.6",
+        "TQ1.5"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L1-lehoi",
+      "topic_id": "L1-lehoi",
+      "proposed_lesson_title": "Lễ hội và nghi lễ truyền thống",
+      "source_units": [
+        "HG1.7",
+        "TQ1.6"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L1-trainghiem",
+      "topic_id": "L1-trai-nghiem",
+      "proposed_lesson_title": "Trải nghiệm cảnh đẹp quê hương",
+      "source_units": [
+        "HG1.8",
+        "TQ1.7"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L2-quehuong",
+      "topic_id": "L2-quehuong",
+      "proposed_lesson_title": "Quê hương và nơi em sống",
+      "source_units": [
+        "HG2.1",
+        "TQ2.1"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L2-canhdep",
+      "topic_id": "L2-canhdep",
+      "proposed_lesson_title": "Khám phá cảnh đẹp quê hương",
+      "source_units": [
+        "HG2.2",
+        "TQ2.2"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L2-phoco",
+      "topic_id": "L2-phoco",
+      "proposed_lesson_title": "Phố cổ Đồng Văn",
+      "source_units": [
+        "HG2.3"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L2-nhao",
+      "topic_id": "L2-nhao",
+      "proposed_lesson_title": "Nhà ở truyền thống",
+      "source_units": [
+        "HG2.4",
+        "TQ2.6"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L2-nghethuat",
+      "topic_id": "L2-nghe-thuat",
+      "proposed_lesson_title": "Nghệ thuật truyền thống",
+      "source_units": [
+        "HG2.5"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L2-nghe",
+      "topic_id": "L2-lang-nghe",
+      "proposed_lesson_title": "Nghề và làng nghề truyền thống",
+      "source_units": [
+        "HG2.6",
+        "TQ2.4"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L2-lehoi",
+      "topic_id": "L2-lehoi",
+      "proposed_lesson_title": "Lễ hội và nghi lễ truyền thống",
+      "source_units": [
+        "HG2.7",
+        "TQ2.5"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L2-trainghiemnghe",
+      "topic_id": "L2-trai-nghiem",
+      "proposed_lesson_title": "Trải nghiệm nghề truyền thống",
+      "source_units": [
+        "HG2.8"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L2-trangphuc",
+      "topic_id": "L2-trangphuc",
+      "proposed_lesson_title": "Trang phục và hoa văn truyền thống",
+      "source_units": [
+        "TQ2.3"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L2-trainghiemnghethuat",
+      "topic_id": "L2-trai-nghiem",
+      "proposed_lesson_title": "Trải nghiệm nghệ thuật truyền thống",
+      "source_units": [
+        "TQ2.7"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L3-quehuong",
+      "topic_id": "L3-quehuong",
+      "proposed_lesson_title": "Quê hương và nơi em sống",
+      "source_units": [
+        "HG3.1",
+        "TQ3.1"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L3-canhdep",
+      "topic_id": "L3-canhdep",
+      "proposed_lesson_title": "Khám phá cảnh đẹp quê hương",
+      "source_units": [
+        "HG3.2",
+        "TQ3.2"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L3-ditich",
+      "topic_id": "L3-ditich",
+      "proposed_lesson_title": "Di tích lịch sử, văn hoá và danh thắng",
+      "source_units": [
+        "HG3.3"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L3-trangphuc",
+      "topic_id": "L3-trangphuc",
+      "proposed_lesson_title": "Trang phục và hoa văn truyền thống",
+      "source_units": [
+        "HG3.4",
+        "TQ3.6"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L3-hatthen",
+      "topic_id": "L3-nghe-thuat",
+      "proposed_lesson_title": "Hát then và đàn tính",
+      "source_units": [
+        "HG3.5",
+        "TQ3.3"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L3-nghe",
+      "topic_id": "L3-lang-nghe",
+      "proposed_lesson_title": "Nghề và làng nghề truyền thống",
+      "source_units": [
+        "HG3.6",
+        "TQ3.4"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L3-lehoi",
+      "topic_id": "L3-lehoi",
+      "proposed_lesson_title": "Lễ hội và nghi lễ truyền thống",
+      "source_units": [
+        "HG3.7",
+        "TQ3.5"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L3-trainghiemlehoi",
+      "topic_id": "L3-trai-nghiem",
+      "proposed_lesson_title": "Trải nghiệm lễ hội",
+      "source_units": [
+        "HG3.8",
+        "TQ3.7"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L4-thiennhien",
+      "topic_id": "L4-thiennhien",
+      "proposed_lesson_title": "Thiên nhiên, tài nguyên và con người",
+      "source_units": [
+        "HG4.1",
+        "TQ4.1"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L4-khihau",
+      "topic_id": "L4-khihau",
+      "proposed_lesson_title": "Khí hậu quê hương",
+      "source_units": [
+        "HG4.2"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L4-nhanvat",
+      "topic_id": "L4-nhanvat",
+      "proposed_lesson_title": "Nhân vật lịch sử",
+      "source_units": [
+        "HG4.3"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L4-canhdep",
+      "topic_id": "L4-canhdep",
+      "proposed_lesson_title": "Khám phá cảnh đẹp quê hương",
+      "source_units": [
+        "HG4.4",
+        "TQ4.2"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L4-vanhoc",
+      "topic_id": "L4-vanhoc",
+      "proposed_lesson_title": "Văn học địa phương",
+      "source_units": [
+        "HG4.5"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L4-nghe",
+      "topic_id": "L4-lang-nghe",
+      "proposed_lesson_title": "Nghề và làng nghề truyền thống",
+      "source_units": [
+        "HG4.6",
+        "TQ4.4"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L4-lehoi",
+      "topic_id": "L4-lehoi",
+      "proposed_lesson_title": "Lễ hội và nghi lễ truyền thống",
+      "source_units": [
+        "HG4.7",
+        "TQ4.5"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L4-phongtuc",
+      "topic_id": "L4-phongtuc",
+      "proposed_lesson_title": "Phong tục, tập quán",
+      "source_units": [
+        "HG4.8"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L4-nghethuat",
+      "topic_id": "L4-nghe-thuat",
+      "proposed_lesson_title": "Nghệ thuật truyền thống",
+      "source_units": [
+        "TQ4.3"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L4-amthuc",
+      "topic_id": "L4-amthuc",
+      "proposed_lesson_title": "Ẩm thực truyền thống",
+      "source_units": [
+        "TQ4.6"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L5-vanhoc",
+      "topic_id": "L5-vanhoc",
+      "proposed_lesson_title": "Văn học địa phương",
+      "source_units": [
+        "HG5.1"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L5-lehoi",
+      "topic_id": "L5-lehoi",
+      "proposed_lesson_title": "Lễ hội và nghi lễ truyền thống",
+      "source_units": [
+        "HG5.2",
+        "TQ5.5"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L5-ditich",
+      "topic_id": "L5-ditich",
+      "proposed_lesson_title": "Di tích lịch sử, văn hoá và danh thắng",
+      "source_units": [
+        "HG5.3",
+        "TQ5.6"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L5-canhdep",
+      "topic_id": "L5-canhdep",
+      "proposed_lesson_title": "Khám phá cảnh đẹp quê hương",
+      "source_units": [
+        "HG5.4"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L5-nongnghiep",
+      "topic_id": "L5-nongnghiep",
+      "proposed_lesson_title": "Sản phẩm nông nghiệp",
+      "source_units": [
+        "HG5.5"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L5-amthuc",
+      "topic_id": "L5-amthuc",
+      "proposed_lesson_title": "Ẩm thực truyền thống",
+      "source_units": [
+        "HG5.6"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L5-nghe",
+      "topic_id": "L5-lang-nghe",
+      "proposed_lesson_title": "Nghề và làng nghề truyền thống",
+      "source_units": [
+        "HG5.7",
+        "TQ5.4"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L5-baoton",
+      "topic_id": "L5-baoton",
+      "proposed_lesson_title": "Khu bảo tồn thiên nhiên",
+      "source_units": [
+        "HG5.8",
+        "TQ5.2"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L5-quehuong",
+      "topic_id": "L5-quehuong",
+      "proposed_lesson_title": "Quê hương và nơi em sống",
+      "source_units": [
+        "TQ5.1"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L5-nghethuat",
+      "topic_id": "L5-nghe-thuat",
+      "proposed_lesson_title": "Nghệ thuật truyền thống",
+      "source_units": [
+        "TQ5.3"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L6-lichsu",
+      "topic_id": "L6-lichsu",
+      "proposed_lesson_title": "Lịch sử địa phương theo giai đoạn",
+      "source_units": [
+        "HG6.1",
+        "TQ6.4"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L6-amnhac",
+      "topic_id": "L6-amnhac",
+      "proposed_lesson_title": "Âm nhạc quê hương",
+      "source_units": [
+        "HG6.2"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L6-truyencodan",
+      "topic_id": "L6-truyencodan",
+      "proposed_lesson_title": "Truyện cổ dân gian",
+      "source_units": [
+        "HG6.3",
+        "HG6.4",
+        "TQ6.2"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L6-amthuc",
+      "topic_id": "L6-amthuc",
+      "proposed_lesson_title": "Ẩm thực truyền thống",
+      "source_units": [
+        "HG6.5"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L6-trangphuc",
+      "topic_id": "L6-trangphuc",
+      "proposed_lesson_title": "Trang phục và hoa văn truyền thống",
+      "source_units": [
+        "HG6.6"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L6-dialy",
+      "topic_id": "L6-dialy",
+      "proposed_lesson_title": "Vị trí địa lí và phạm vi lãnh thổ",
+      "source_units": [
+        "HG6.7",
+        "TQ6.5"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L6-nghe",
+      "topic_id": "L6-lang-nghe",
+      "proposed_lesson_title": "Nghề và làng nghề truyền thống",
+      "source_units": [
+        "HG6.8",
+        "TQ6.7"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L6-taisan",
+      "topic_id": "L6-taisan",
+      "proposed_lesson_title": "Bảo vệ tài sản nhà nước và lợi ích công cộng",
+      "source_units": [
+        "HG6.9"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L6-lehoi",
+      "topic_id": "L6-lehoi",
+      "proposed_lesson_title": "Lễ hội và nghi lễ truyền thống",
+      "source_units": [
+        "TQ6.1"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L6-trochoi",
+      "topic_id": "L6-trochoi",
+      "proposed_lesson_title": "Trò chơi dân gian",
+      "source_units": [
+        "TQ6.3"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L6-thiennhien",
+      "topic_id": "L6-thiennhien",
+      "proposed_lesson_title": "Thiên nhiên, tài nguyên và con người",
+      "source_units": [
+        "TQ6.6"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L6-chinhquyen",
+      "topic_id": "L6-chinhquyen",
+      "proposed_lesson_title": "Tổ chức chính quyền địa phương",
+      "source_units": [
+        "TQ6.8"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L6-sinhhoc",
+      "topic_id": "L6-sinhhoc",
+      "proposed_lesson_title": "Đa dạng sinh học",
+      "source_units": [
+        "TQ6.9"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L6-dongvat",
+      "topic_id": "L6-dongvat",
+      "proposed_lesson_title": "Bảo vệ động vật hoang dã",
+      "source_units": [
+        "TQ6.10"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L7-lichsu",
+      "topic_id": "L7-lichsu",
+      "proposed_lesson_title": "Lịch sử địa phương theo giai đoạn",
+      "source_units": [
+        "HG7.1",
+        "TQ7.3"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L7-vanhoc",
+      "topic_id": "L7-vanhoc",
+      "proposed_lesson_title": "Văn học địa phương",
+      "source_units": [
+        "HG7.2",
+        "TQ7.1"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L7-nhao",
+      "topic_id": "L7-nhao",
+      "proposed_lesson_title": "Nhà ở truyền thống",
+      "source_units": [
+        "HG7.3"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L7-lehoi",
+      "topic_id": "L7-lehoi",
+      "proposed_lesson_title": "Lễ hội và nghi lễ truyền thống",
+      "source_units": [
+        "HG7.4"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L7-ditich",
+      "topic_id": "L7-ditich",
+      "proposed_lesson_title": "Di tích lịch sử, văn hoá và danh thắng",
+      "source_units": [
+        "HG7.5",
+        "TQ7.4"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L7-huongnghiep",
+      "topic_id": "L7-huongnghiep",
+      "proposed_lesson_title": "Nghề nghiệp và định hướng tương lai",
+      "source_units": [
+        "HG7.6",
+        "TQ7.7"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L7-baoluc",
+      "topic_id": "L7-baoluc",
+      "proposed_lesson_title": "Phòng, chống bạo lực học đường",
+      "source_units": [
+        "HG7.7"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L7-giaothong",
+      "topic_id": "L7-giaothong",
+      "proposed_lesson_title": "An toàn giao thông",
+      "source_units": [
+        "HG7.8"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L7-truyenthong",
+      "topic_id": "L7-truyenthong",
+      "proposed_lesson_title": "Giữ gìn và phát huy truyền thống tốt đẹp",
+      "source_units": [
+        "HG7.9",
+        "TQ7.8"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L7-sinhhoc",
+      "topic_id": "L7-sinhhoc",
+      "proposed_lesson_title": "Đa dạng sinh học",
+      "source_units": [
+        "HG7.10"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L7-nghethuat",
+      "topic_id": "L7-nghe-thuat",
+      "proposed_lesson_title": "Nghệ thuật truyền thống",
+      "source_units": [
+        "TQ7.2"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L7-dancu",
+      "topic_id": "L7-dancu",
+      "proposed_lesson_title": "Dân cư, lao động và đô thị hoá",
+      "source_units": [
+        "TQ7.5"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L7-kinhte",
+      "topic_id": "L7-kinhte",
+      "proposed_lesson_title": "Kinh tế địa phương",
+      "source_units": [
+        "TQ7.6"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L7-rung",
+      "topic_id": "L7-rung",
+      "proposed_lesson_title": "Bảo vệ và sử dụng bền vững tài nguyên rừng",
+      "source_units": [
+        "TQ7.9"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L8-lichsu",
+      "topic_id": "L8-lichsu",
+      "proposed_lesson_title": "Lịch sử địa phương theo giai đoạn",
+      "source_units": [
+        "HG8.1",
+        "TQ8.3"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L8-phongtuc",
+      "topic_id": "L8-phongtuc",
+      "proposed_lesson_title": "Phong tục, tập quán",
+      "source_units": [
+        "HG8.2"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L8-amnhac",
+      "topic_id": "L8-amnhac",
+      "proposed_lesson_title": "Âm nhạc quê hương",
+      "source_units": [
+        "HG8.3"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L8-thiennhien",
+      "topic_id": "L8-thiennhien",
+      "proposed_lesson_title": "Thiên nhiên, tài nguyên và con người",
+      "source_units": [
+        "HG8.4"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L8-dulich",
+      "topic_id": "L8-dulich",
+      "proposed_lesson_title": "Du lịch và truyền thông du lịch",
+      "source_units": [
+        "HG8.5"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L8-trongcay",
+      "topic_id": "L8-trongcay",
+      "proposed_lesson_title": "Trồng cây ăn quả và cây lâu năm",
+      "source_units": [
+        "HG8.6",
+        "TQ8.7"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L8-tenan",
+      "topic_id": "L8-tenan",
+      "proposed_lesson_title": "Phòng, chống tệ nạn xã hội",
+      "source_units": [
+        "HG8.7"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L8-truyenthong",
+      "topic_id": "L8-truyenthong",
+      "proposed_lesson_title": "Giữ gìn và phát huy truyền thống tốt đẹp",
+      "source_units": [
+        "HG8.8"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L8-biendoikhihau",
+      "topic_id": "L8-moi-truong",
+      "proposed_lesson_title": "Biến đổi khí hậu và phòng, chống thiên tai",
+      "source_units": [
+        "HG8.9",
+        "TQ8.10"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L8-moitruong",
+      "topic_id": "L8-moi-truong",
+      "proposed_lesson_title": "Bảo vệ môi trường",
+      "source_units": [
+        "HG8.10"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L8-nhaccu",
+      "topic_id": "L8-nghe-thuat",
+      "proposed_lesson_title": "Nhạc cụ truyền thống",
+      "source_units": [
+        "TQ8.1"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L8-trangphuc",
+      "topic_id": "L8-trangphuc",
+      "proposed_lesson_title": "Trang phục và hoa văn truyền thống",
+      "source_units": [
+        "TQ8.2"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L8-nhanvat",
+      "topic_id": "L8-nhanvat",
+      "proposed_lesson_title": "Nhân vật lịch sử",
+      "source_units": [
+        "TQ8.4"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L8-nonglam",
+      "topic_id": "L8-nonglam",
+      "proposed_lesson_title": "Nông, lâm nghiệp và thuỷ sản",
+      "source_units": [
+        "TQ8.5"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L8-congnghiep",
+      "topic_id": "L8-congnghiep",
+      "proposed_lesson_title": "Công nghiệp địa phương",
+      "source_units": [
+        "TQ8.6"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L8-laodong",
+      "topic_id": "L8-laodong",
+      "proposed_lesson_title": "Lao động và việc làm",
+      "source_units": [
+        "TQ8.8"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L8-doanket",
+      "topic_id": "L8-doanket",
+      "proposed_lesson_title": "Đoàn kết và xây dựng đời sống văn hoá",
+      "source_units": [
+        "TQ8.9"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L9-lichsu1",
+      "topic_id": "L9-lichsu",
+      "proposed_lesson_title": "Lịch sử địa phương từ sau Chiến tranh thế giới thứ nhất",
+      "source_units": [
+        "HG9.1",
+        "TQ9.3"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L9-lichsu2",
+      "topic_id": "L9-lichsu",
+      "proposed_lesson_title": "Xây dựng và bảo vệ quê hương qua các giai đoạn",
+      "source_units": [
+        "HG9.2",
+        "TQ9.4"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L9-vanhoc",
+      "topic_id": "L9-vanhoc",
+      "proposed_lesson_title": "Văn học địa phương",
+      "source_units": [
+        "HG9.3"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L9-dancu",
+      "topic_id": "L9-dancu",
+      "proposed_lesson_title": "Dân cư, lao động và đô thị hoá",
+      "source_units": [
+        "HG9.4"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L9-kinhte",
+      "topic_id": "L9-kinhte",
+      "proposed_lesson_title": "Kinh tế địa phương",
+      "source_units": [
+        "HG9.5"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L9-huongnghiep",
+      "topic_id": "L9-huongnghiep",
+      "proposed_lesson_title": "Nghề nghiệp và định hướng tương lai",
+      "source_units": [
+        "HG9.6",
+        "TQ9.7"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L9-doanket",
+      "topic_id": "L9-doanket",
+      "proposed_lesson_title": "Đoàn kết và xây dựng đời sống văn hoá",
+      "source_units": [
+        "HG9.7"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L9-muabannguoi",
+      "topic_id": "L9-muabannguoi",
+      "proposed_lesson_title": "Phòng, chống mua bán người",
+      "source_units": [
+        "HG9.8"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L9-ngonngu",
+      "topic_id": "L9-ngonngu",
+      "proposed_lesson_title": "Ngôn ngữ các dân tộc",
+      "source_units": [
+        "TQ9.1"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L9-disan",
+      "topic_id": "L9-disan",
+      "proposed_lesson_title": "Di sản văn hoá phi vật thể",
+      "source_units": [
+        "TQ9.2"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L9-dichvu",
+      "topic_id": "L9-dichvu",
+      "proposed_lesson_title": "Các ngành dịch vụ",
+      "source_units": [
+        "TQ9.5"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L9-chebiengo",
+      "topic_id": "L9-chebiengo",
+      "proposed_lesson_title": "Công nghiệp chế biến gỗ",
+      "source_units": [
+        "TQ9.6"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L9-giadinhcocong",
+      "topic_id": "L9-giadinhcocong",
+      "proposed_lesson_title": "Chính sách đối với gia đình có công",
+      "source_units": [
+        "TQ9.8"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L9-moitruong",
+      "topic_id": "L9-moi-truong",
+      "proposed_lesson_title": "Bảo vệ môi trường",
+      "source_units": [
+        "TQ9.9"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L10-ditich",
+      "topic_id": "L10-ditich",
+      "proposed_lesson_title": "Di tích lịch sử, văn hoá và danh thắng",
+      "source_units": [
+        "HG10.1",
+        "TQ10.3"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L10-vanhoc",
+      "topic_id": "L10-vanhoc",
+      "proposed_lesson_title": "Văn học địa phương",
+      "source_units": [
+        "HG10.2",
+        "TQ10.2"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L10-nguonluc",
+      "topic_id": "L10-nguonluc",
+      "proposed_lesson_title": "Nguồn lực phát triển kinh tế",
+      "source_units": [
+        "HG10.3",
+        "TQ10.4"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L10-laodong",
+      "topic_id": "L10-laodong",
+      "proposed_lesson_title": "Lao động và việc làm",
+      "source_units": [
+        "HG10.4"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L10-huongnghiep",
+      "topic_id": "L10-huongnghiep",
+      "proposed_lesson_title": "Nghề nghiệp và định hướng tương lai",
+      "source_units": [
+        "HG10.5",
+        "TQ10.6"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L10-phapluat",
+      "topic_id": "L10-phapluat",
+      "proposed_lesson_title": "Giáo dục pháp luật",
+      "source_units": [
+        "HG10.6",
+        "TQ10.7"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L10-canhquan",
+      "topic_id": "L10-canhquan",
+      "proposed_lesson_title": "Bảo tồn và phát triển cảnh quan thiên nhiên",
+      "source_units": [
+        "HG10.7",
+        "TQ10.8"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L10-kientruc",
+      "topic_id": "L10-kientruc",
+      "proposed_lesson_title": "Kiến trúc truyền thống",
+      "source_units": [
+        "TQ10.1"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L10-tieuchikinhte",
+      "topic_id": "L10-tieuchikinhte",
+      "proposed_lesson_title": "Tiêu chí đánh giá phát triển kinh tế",
+      "source_units": [
+        "TQ10.5"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L11-langxa",
+      "topic_id": "L11-langxa",
+      "proposed_lesson_title": "Làng, xã trong lịch sử và văn hoá",
+      "source_units": [
+        "HG11.1"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L11-nghile",
+      "topic_id": "L11-nghile",
+      "proposed_lesson_title": "Nghi lễ truyền thống",
+      "source_units": [
+        "HG11.2"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L11-kinhte",
+      "topic_id": "L11-kinhte",
+      "proposed_lesson_title": "Kinh tế địa phương",
+      "source_units": [
+        "HG11.3",
+        "TQ11.3"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L11-dulich",
+      "topic_id": "L11-dulich",
+      "proposed_lesson_title": "Du lịch và truyền thông du lịch",
+      "source_units": [
+        "HG11.4"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L11-huongnghiep",
+      "topic_id": "L11-huongnghiep",
+      "proposed_lesson_title": "Nghề nghiệp và định hướng tương lai",
+      "source_units": [
+        "HG11.5",
+        "TQ11.4"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L11-binhdanggioi",
+      "topic_id": "L11-binhdanggioi",
+      "proposed_lesson_title": "Bình đẳng giới",
+      "source_units": [
+        "HG11.6",
+        "TQ11.5"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L11-nongnghiepxanh",
+      "topic_id": "L11-nongnghiepxanh",
+      "proposed_lesson_title": "Nông nghiệp xanh",
+      "source_units": [
+        "HG11.7",
+        "TQ11.6"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L11-vanhoc",
+      "topic_id": "L11-vanhoc",
+      "proposed_lesson_title": "Văn học địa phương",
+      "source_units": [
+        "TQ11.1"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L11-bacHo",
+      "topic_id": "L11-bacHo",
+      "proposed_lesson_title": "Bác Hồ với quê hương",
+      "source_units": [
+        "TQ11.2"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L12-bacHo",
+      "topic_id": "L12-bacHo",
+      "proposed_lesson_title": "Bác Hồ với quê hương",
+      "source_units": [
+        "HG12.1"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L12-doimoi",
+      "topic_id": "L12-doimoi",
+      "proposed_lesson_title": "Đổi mới và hội nhập quốc tế",
+      "source_units": [
+        "HG12.2"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L12-vanhoc",
+      "topic_id": "L12-vanhoc",
+      "proposed_lesson_title": "Văn học địa phương",
+      "source_units": [
+        "HG12.3",
+        "TQ12.1"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L12-dichvu",
+      "topic_id": "L12-dichvu",
+      "proposed_lesson_title": "Các ngành dịch vụ",
+      "source_units": [
+        "HG12.4"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L12-dinhhuongkinhte",
+      "topic_id": "L12-dinhhuongkinhte",
+      "proposed_lesson_title": "Định hướng phát triển kinh tế",
+      "source_units": [
+        "HG12.5"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L12-huongnghiep",
+      "topic_id": "L12-huongnghiep",
+      "proposed_lesson_title": "Nghề nghiệp và định hướng tương lai",
+      "source_units": [
+        "HG12.6",
+        "TQ12.4"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L12-ansinh",
+      "topic_id": "L12-ansinh",
+      "proposed_lesson_title": "Bảo hiểm và an sinh xã hội",
+      "source_units": [
+        "HG12.7",
+        "TQ12.5"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L12-biendoikhihau",
+      "topic_id": "L12-moi-truong",
+      "proposed_lesson_title": "Biến đổi khí hậu và phòng, chống thiên tai",
+      "source_units": [
+        "HG12.8",
+        "TQ12.6"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L12-truyenthong",
+      "topic_id": "L12-truyenthong",
+      "proposed_lesson_title": "Giữ gìn và phát huy truyền thống tốt đẹp",
+      "source_units": [
+        "TQ12.2"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    },
+    {
+      "group": "L12-lanhthokinhte",
+      "topic_id": "L12-lanhthokinhte",
+      "proposed_lesson_title": "Tổ chức lãnh thổ nông nghiệp và công nghiệp",
+      "source_units": [
+        "TQ12.3"
+      ],
+      "status": "awaiting_editorial_review",
+      "allow_additional_lessons": true
+    }
+  ]
+}

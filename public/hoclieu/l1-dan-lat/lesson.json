@@ -2,7 +2,7 @@
   "schema": 2,
   "key": "l1-dan-lat",
   "grade": 1,
-  "title": "Nghề đan lát quê em",
+  "title": "Nghề đan lát",
   "subtitle": "Nhận biết nguyên liệu, sản phẩm và trân trọng nghề truyền thống.",
   "hero": {
     "path": "assets/tq1-28-2.jpg",
@@ -1055,5 +1055,7 @@
     "Địa bàn huyện trong TQ1 được giữ trong hộp tư liệu lịch sử; chưa quy đổi sang xã hiện tại khi không đủ căn cứ vị trí làng nghề.",
     "Các câu hỏi tự kiểm tra là chuyển thể số từ hoạt động nguồn; câu mở do giáo viên đánh giá.",
     "Đoạn đọc HG1, tr. 33 có ghi nguồn Cổng thông tin điện tử tỉnh Hà Giang; giữ thông tin này trong hồ sơ nguồn, không coi là đã kiểm chứng một bài web cụ thể."
-  ]
+  ],
+  "topic_id": "L1-lang-nghe",
+  "category": "Làng nghề truyền thống"
 }

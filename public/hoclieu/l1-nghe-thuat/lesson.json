@@ -2,8 +2,8 @@
   "schema": 2,
   "key": "l1-nghe-thuat",
   "grade": 1,
-  "category": "NGHỆ THUẬT TRUYỀN THỐNG",
-  "title": "Sắc màu nghệ thuật quê em",
+  "category": "Các loại hình nghệ thuật truyền thống",
+  "title": "Nghệ thuật truyền thống",
   "subtitle": "Nhận biết làn điệu dân ca, điệu múa và cùng giữ gìn nét đẹp văn hoá.",
   "hero": {
     "path": "assets/tq1-22-2.jpg",
@@ -875,5 +875,6 @@
     "Các câu hỏi cùng ý về múa khèn được gộp, giữ hợp các phương án phân biệt từ hai nguồn; những câu hỏi khác cách hỏi vẫn được giữ riêng.",
     "Nhạc cụ/đạo cụ có hình vẽ (trống) được cắt riêng từ hình gốc; không dùng ảnh sáng tác để thay tư liệu.",
     "Bản số chưa bổ sung tệp âm thanh biểu diễn hoặc video từ nguồn ngoài. Nút nghe đọc chỉ đọc văn bản bằng giọng của thiết bị."
-  ]
+  ],
+  "topic_id": "L1-nghe-thuat"
 }

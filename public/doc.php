@@ -18,6 +18,8 @@ $page = null;
 foreach ($pages as $pg) if ((int)$pg['page_no'] === $cur) $page = $pg;
 if (!$page) $page = $pages[0];
 require_once file_exists(__DIR__.'/inc/digital_lessons.php')?__DIR__.'/inc/digital_lessons.php':dirname(__DIR__).'/inc/digital_lessons.php';
+$digitalTopic=digital_page_topic($book,$page);
+if(!$overview && !$editorPreview && $digitalTopic){$_GET['lop']=(int)$book['grade_id'];$_GET['chu-de']=$digitalTopic;require __DIR__.'/bai-hoc-so.php';exit;}
 $digitalKey=digital_page_key($book,$page);
 if (!$overview && $digitalKey && !$editorPreview) { $_GET['lesson']=$digitalKey; require __DIR__.'/bai-hoc.php'; exit; }
 $idx = array_search($page, $pages, true);
@@ -241,8 +243,8 @@ function render_quiz(array $b): string {
 .page-content .media-gallery{margin:26px 0}.page-content table{font-family:system-ui,sans-serif;line-height:1.7}.page-content hr{margin:32px 0}
 @media(max-width:760px){.reader-page{padding:24px 18px}.page-content,.page-content p{font-size:17px;line-height:1.85}.lesson-illustrations{grid-template-columns:1fr;gap:18px}.lesson-title{margin-bottom:24px}.page-content h2{padding:10px 12px;font-size:1.18rem}}
 @media print{.toc,.reader-header,.pager,.site-footer,.back{display:none!important}.reader-page{border:0;padding:0;box-shadow:none}.page-content{max-width:none}.page-content figure,.page-content h2,.page-content h3{break-inside:avoid}.page-content h2,.page-content h3{break-after:avoid}}
-</style></head>
-<body class="reader-body">
+</style><?php if(($book['source_type']??'')==='hop_nhat'): ?><link rel="stylesheet" href="/assets/css/lesson-typography.css"><?php endif; ?></head>
+<body class="reader-body" data-grade="<?= (int)$book['grade_id'] ?>">
 <?php if($editorPreview): ?><div class="callout" style="margin:12px">Bản xem trước dành cho biên tập · nội dung chưa nhất thiết đã xuất bản. <a href="/admin/pages.php?book=<?= $bookId ?>&edit=<?= (int)$page['id'] ?>">Quay lại soạn bài</a></div><?php endif; ?>
 <header class="reader-header">
   <a class="back" href="/thu-vien.php">← Thư viện</a>
@@ -280,7 +282,7 @@ function render_quiz(array $b): string {
     </nav>
 
     <?php $newDigital=($book['source_type']??'')==='hop_nhat'?array_values(array_filter(digital_lessons(),fn($l)=>$l['enabled']&&(int)$l['grade']===(int)$book['grade_id'])):[];if($newDigital): ?>
-    <section style="margin-top:18px;padding:16px;background:linear-gradient(110deg,#e8f5ef,#eef0ff);border:1px solid #c9dfda;border-radius:16px"><strong>Bài học số mới để kiểm thử</strong><div style="display:grid;gap:9px;margin-top:10px"><?php foreach($newDigital as $dl): ?><a href="/bai-hoc.php?lesson=<?= e($dl['key']) ?>" style="font-weight:650;color:#125c60"><?= e($dl['title']) ?> ↗</a><?php endforeach; ?></div></section>
+    <section style="margin-top:18px;padding:16px;background:linear-gradient(110deg,#e8f5ef,#eef0ff);border:1px solid #c9dfda;border-radius:16px"><strong>Bài học số mới để kiểm thử</strong><div style="display:grid;gap:9px;margin-top:10px"><?php foreach($newDigital as $dl): ?><a href="/bai-hoc.php?lesson=<?= e($dl['key']) ?>" style="font-weight:650;color:#125c60"><?= e((digital_topic($dl['topic_id']??'')['title']??'Bài học').' → '.$dl['title']) ?> ↗</a><?php endforeach; ?></div></section>
     <?php endif; ?>
     <div id="muc-luc" style="margin-top:18px;display:grid;gap:12px">
       <?php foreach ($pages as $i => $pg): $hasContent = !lesson_known_source_mismatch($book,$pg) && mb_strlen(trim(strip_tags(render_blocks($pg['content'] ?? '')))) > 0; ?>

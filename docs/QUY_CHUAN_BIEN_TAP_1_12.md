@@ -37,3 +37,27 @@
 3. Kiểm tra câu bổ trợ và media; rà bố cục, chính tả; thử máy tính/điện thoại.
 4. Thầy/cô duyệt, sửa; thay đúng bài hợp nhất có lưu đường lui. Không ghi đè sách nguồn.
 5. Lặp từng bài cho các khối 1–12; không thay toàn bộ bằng nháp chưa đối chiếu.
+
+## Cấu trúc khối lớp – chủ đề – bài học
+- Khối lớp → Chủ đề chung → Bài học → Mảng hoạt động. Không dùng tên một nghề, một di tích hoặc một tác phẩm để thay cho tên toàn bộ chủ đề rộng.
+- Ví dụ lớp 1: **Làng nghề truyền thống → Nghề đan lát**; **Các loại hình nghệ thuật truyền thống → Nghệ thuật truyền thống**; **Hoạt động trải nghiệm → Tham quan cảnh đẹp quê em**.
+- Ví dụ lớp 12: **Môi trường và cuộc sống → Ứng phó với biến đổi khí hậu**.
+- Ý trùng thực sự được ghép một lần, giữ dẫn chứng và hoạt động riêng. Phần riêng có quy mô độc lập thành bài riêng trong cùng chủ đề; phần nhỏ thành mục riêng trong bài. Không ghép chéo khối hoặc tạo bài rỗng.
+- 133 là số nhóm nguồn dự kiến, không phải số bài cố định hoặc số bài đã hoàn thiện. Số bài có thể tăng khi giữ các phần riêng.
+- Giữ ID bài để bảo toàn bài nộp, quyền và lịch sử. Tiêu đề của chủ đề rộng mở danh sách các bài trong chủ đề, không tự trỏ đến bài con đầu tiên.
+
+## Hồ sơ trình bày dùng chung
+- Nội dung dùng LessonSans (font DejaVu Sans đã có trong dự án), dự phòng Arial/sans-serif; tiêu đề lớn Georgia. Tiêu đề mục dùng cùng font nội dung. Không đưa font mới theo từng đoạn.
+- Lớp 1–5: nội dung 19px, giãn dòng 1,50. Lớp 6–12: 17px, giãn dòng 1,55. Khoảng đoạn mặc định 10px; mobile 9px. Font, khoảng cách nằm trong `/assets/css/lesson-typography.css`, không rải kiểu trực tiếp trong text.
+- Tiêu đề h1 → mục h2 → ý nhỏ h3, đề mục 1. → 1.1. → a). Dấu chấm, phẩy, chấm phẩy theo ý; không ngắt dòng thủ công giữa câu hoặc giữa từ.
+- Màu khối và icon nhận diện chức năng dùng cố định; khối co gọn, ảnh trượt/lưới giữ đầy đủ nội dung khi chuyển chế độ.
+- Chú thích 13px, giãn dòng 1,4. Ảnh giữ tỉ lệ; chú thích gắn đúng ảnh. Bảng rộng cuộn ngang. Không giấu nội dung bị tràn để tạo cảm giác đã sửa lỗi.
+- Font không sửa được lỗi OCR, ví dụ `L?p` hay ký tự lửng. Các lỗi chữ phải đối chiếu nguồn rồi biên tập có căn cứ.
+- Bộ kiểu chữ mới chỉ gắn với bài hợp nhất/bài số; sách HTML nguồn giữ kiểu riêng để đối chiếu.
+
+## Phạm vi công bố và thay thế
+- Kho PDF/chữ gốc/OCR giữ riêng ngoài webroot và repo công khai, phục vụ đối chiếu có phân quyền; không tự công khai toàn văn nguồn chưa được xác định quyền công bố.
+- Repo công khai chứa mã, ma trận, nội dung biên tập và media được phép công bố. Giữ nguyên phạm vi hành động đã được duyệt; không dùng thay đổi nơi lưu để công khai lại toàn văn đã bị chặn.
+- Một đợt thay thế phải có danh sách khối/chủ đề/bài cũ → bài mới; đủ đối chiếu chữ, hình/bảng, hoạt động, địa danh; kiểm thử đường dẫn, luyện tập và bài nộp.
+- Sao lưu dữ liệu/phiên bản trước khi thay. Giữ ID hoặc có ánh xạ ID; không xoá bài nộp, tài khoản, phân quyền hay HTML nguồn. Kiểm tra hoàn tất trên hosting trước khi báo đã lên web.
+- Chỉ thay toàn bộ khi từng nhóm trong đợt đều đạt các bước trên. Không coi dữ liệu đã OCR hoặc khung chủ đề là bài dạy đã hoàn thiện.

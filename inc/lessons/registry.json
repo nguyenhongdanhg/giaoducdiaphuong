@@ -5,7 +5,7 @@
       "key": "l12-bdkh",
       "grade": 12,
       "group": "L12-biendoikhihau",
-      "title": "Ứng phó với biến đổi khí hậu ở Tuyên Quang",
+      "title": "Ứng phó với biến đổi khí hậu",
       "asset_path": "/hoclieu/l12-bdkh/",
       "replace_title_pattern": "biến đổi khí hậu|Biến đổi khí hậu",
       "source_units": [
@@ -13,43 +13,49 @@
         "TQ12.6"
       ],
       "review_status": "pilot_test",
-      "enabled": true
+      "enabled": true,
+      "topic_id": "L12-moi-truong",
+      "order": 1
     },
     {
       "key": "l1-dan-lat",
       "grade": 1,
       "group": "L1-danlat",
-      "title": "Nghề đan lát quê em",
+      "title": "Nghề đan lát",
       "asset_path": "/hoclieu/l1-dan-lat/",
       "renderer": "structured",
-      "replace_title_pattern": "làng nghề|nghề đan lát",
+      "replace_title_pattern": "nghề đan lát",
       "source_units": [
         "HG1.6",
         "TQ1.5"
       ],
       "review_status": "pilot_test",
-      "enabled": true
+      "enabled": true,
+      "topic_id": "L1-lang-nghe",
+      "order": 1
     },
     {
       "key": "l1-nghe-thuat",
       "grade": 1,
       "group": "L1-nghethuat",
-      "title": "Sắc màu nghệ thuật quê em",
+      "title": "Nghệ thuật truyền thống",
       "asset_path": "/hoclieu/l1-nghe-thuat/",
       "renderer": "structured",
-      "replace_title_pattern": "nghệ thuật truyền thống|loại hình nghệ thuật",
+      "replace_title_pattern": "nghệ thuật truyền thống|sắc màu nghệ thuật",
       "source_units": [
         "HG1.5",
         "TQ1.4"
       ],
       "review_status": "pilot_test",
-      "enabled": true
+      "enabled": true,
+      "topic_id": "L1-nghe-thuat",
+      "order": 1
     },
     {
       "key": "l1-tham-quan",
       "grade": 1,
       "group": "L1-trainghiem",
-      "title": "Cùng tham quan cảnh đẹp quê em",
+      "title": "Tham quan cảnh đẹp quê em",
       "asset_path": "/hoclieu/l1-tham-quan/",
       "renderer": "structured",
       "replace_title_pattern": "tham quan|trải nghiệm",
@@ -58,7 +64,9 @@
         "TQ1.7"
       ],
       "review_status": "pilot_test",
-      "enabled": true
+      "enabled": true,
+      "topic_id": "L1-trai-nghiem",
+      "order": 1
     }
   ]
 }
