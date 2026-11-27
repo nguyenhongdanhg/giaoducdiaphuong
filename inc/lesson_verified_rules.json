@@ -82,5 +82,483 @@
     ],
     "label": "Tách chú thích Hình 4.5 khỏi câu văn theo bản scan",
     "source": "/assets/tham-khao/tq6/p-27.jpg"
+  },
+  {
+    "grade": 8,
+    "before": "« Kể tên và nêu được một số đặc điểm của nhạc cụ truyền thống ởtỉnh Tuyên Quang.",
+    "after": [
+      {
+        "type": "paragraph",
+        "text": "• Kể tên và nêu được một số đặc điểm của nhạc cụ truyền thống ở tỉnh Tuyên Quang."
+      }
+    ],
+    "label": "Đối chiếu TQ8: « Kể tên",
+    "source": "/assets/source-review/tq8-scan-8.jpg"
+  },
+  {
+    "grade": 8,
+    "before": "»_ Nêu được ý nghĩa, giá trị của một số nhạc cụ truyền thống trong đời sống tinh thần các dân tộc ở tỉnh Tuyên Quang.",
+    "after": [
+      {
+        "type": "paragraph",
+        "text": "• Nêu được ý nghĩa, giá trị của một số nhạc cụ truyền thống trong đời sống tinh thần các dân tộc ở tỉnh Tuyên Quang."
+      }
+    ],
+    "label": "Đối chiếu TQ8: »_ Nêu được",
+    "source": "/assets/source-review/tq8-scan-8.jpg"
+  },
+  {
+    "grade": 8,
+    "before": "«_ Có thái độ tôn trọng, ý thức giữ gìn, bảo tồn và phát huy các nhạc cụ truyền thống ở tỉnh Tuyên Quang.",
+    "after": [
+      {
+        "type": "paragraph",
+        "text": "• Có thái độ tôn trọng, ý thức giữ gìn, bảo tồn và phát huy các nhạc cụ truyền thống ở tỉnh Tuyên Quang."
+      }
+    ],
+    "label": "Đối chiếu TQ8: «_ Có thái độ",
+    "source": "/assets/source-review/tq8-scan-8.jpg"
+  },
+  {
+    "grade": 8,
+    "before": "@rre",
+    "after": [
+      {
+        "type": "heading",
+        "text": "MỞ ĐẦU"
+      }
+    ],
+    "label": "Đối chiếu TQ8: @rre",
+    "source": "/assets/source-review/tq8-scan-8.jpg"
+  },
+  {
+    "grade": 8,
+    "before": "KIÊN THỨC MỨI",
+    "after": [
+      {
+        "type": "heading",
+        "text": "KIẾN THỨC MỚI"
+      }
+    ],
+    "label": "Đối chiếu TQ8: KIÊN THỨC MỨI",
+    "source": "/assets/source-review/tq8-scan-8.jpg"
+  },
+  {
+    "grade": 8,
+    "before": [
+      "NHẠC CỤ TRUYỀN THỐNG CỦA MỘT SỐ DÂN TỘC Ở",
+      "TỈNH TUYÊN QUANG"
+    ],
+    "after": [
+      {
+        "type": "heading",
+        "text": "NHẠC CỤ TRUYỀN THỐNG CỦA MỘT SỐ DÂN TỘC Ở TỈNH TUYÊN QUANG"
+      }
+    ],
+    "label": "Nối tiêu đề bị tách thành hai khối",
+    "source": "/assets/source-review/tq8-scan-8.jpg"
+  },
+  {
+    "grade": 8,
+    "before": [
+      "Nhạc cụ truyền thống mang những giá trị văn hoá sâu sắc, là một phần không thể thiếu trong văn hoá, cuộc sống của người dân. Là một tỉnh miền núi có 22 dân tộc cùng chung sống, mỗi dân tộc ở Tuyên Quang đều có những nhạc cụ riêng thể hiện đặc trưng văn hoá của từng dân tộc, tạo nên bức tranh văn hoá đa dạng nơi đây: Đàn tính của người Tày, trống tang sành của người Cao Lan, kèn pí lè của người Dao, khèn của người Mông,... Các nhạc cụ truyền thống thường được làm từ các chất liệu tự nhiên và chủ yếu làm thủ công, được truyền lại qua nhiều",
+      "Bì thế hệ. Mỗi nhạc cụ đều có chức năng riêng và được các nghệ nhân dân gian dày công chế tác."
+    ],
+    "after": [
+      {
+        "type": "paragraph",
+        "text": "Nhạc cụ truyền thống mang những giá trị văn hoá sâu sắc, là một phần không thể thiếu trong văn hoá, cuộc sống của người dân. Là một tỉnh miền núi có 22 dân tộc cùng chung sống, mỗi dân tộc ở Tuyên Quang đều có những nhạc cụ riêng thể hiện đặc trưng văn hoá của từng dân tộc, tạo nên bức tranh văn hoá đa dạng nơi đây: Đàn tính của người Tày, trống tang sành của người Cao Lan, kèn pí lè của người Dao, khèn của người Mông,... Các nhạc cụ truyền thống thường được làm từ các chất liệu tự nhiên và chủ yếu làm thủ công, được truyền lại qua nhiều thế hệ. Mỗi nhạc cụ đều có chức năng riêng và được các nghệ nhân dân gian dày công chế tác."
+      }
+    ],
+    "label": "Nối câu qua trang; bỏ ký tự OCR của số trang",
+    "source": "/assets/source-review/tq8-scan-9.jpg"
+  },
+  {
+    "grade": 8,
+    "before": [
+      "HOA VĂN TRÊN TRANG PHỤC H10) /2)) THỐNG CỦA MỘT số",
+      "DÂN TỘC Ở TỈNH TUYÊN QUANG"
+    ],
+    "after": [
+      {
+        "type": "heading",
+        "text": "HOA VĂN TRÊN TRANG PHỤC TRUYỀN THỐNG CỦA MỘT SỐ DÂN TỘC Ở TỈNH TUYÊN QUANG"
+      }
+    ],
+    "label": "Khôi phục tiêu đề chủ đề 2 đúng bản gốc",
+    "source": "/assets/source-review/tq8-scan-16.jpg"
+  },
+  {
+    "grade": 8,
+    "before": "« _ Trình bày được đặc điểm hoa văn trên trang phục truyền thống của một số dân tộc ở tỉnh Tuyên Quang.",
+    "after": [
+      {
+        "type": "paragraph",
+        "text": "• Trình bày được đặc điểm hoa văn trên trang phục truyền thống của một số dân tộc ở tỉnh Tuyên Quang."
+      }
+    ],
+    "label": "Đối chiếu TQ8: « _ Trình bày",
+    "source": "/assets/source-review/tq8-scan-16.jpg"
+  },
+  {
+    "grade": 8,
+    "before": [
+      "'",
+      "1!",
+      ": Nêu được ý nghĩa của một số hoạ tiết hoa văn trên trang phục truyền thống : của một số dân tộc ở tỉnh Tuyên Quang."
+    ],
+    "after": [
+      {
+        "type": "paragraph",
+        "text": "• Nêu được ý nghĩa của một số hoạ tiết hoa văn trên trang phục truyền thống của một số dân tộc ở tỉnh Tuyên Quang."
+      }
+    ],
+    "label": "Khôi phục gạch đầu dòng; bỏ ký tự nhận dạng thừa",
+    "source": "/assets/source-review/tq8-scan-16.jpg"
+  },
+  {
+    "grade": 8,
+    "before": "TT SG nan Anh gS g[casä nã“.",
+    "after": [
+      {
+        "type": "heading",
+        "text": "MỞ ĐẦU"
+      }
+    ],
+    "label": "Đối chiếu TQ8: TT SG nan",
+    "source": "/assets/source-review/tq8-scan-16.jpg"
+  },
+  {
+    "grade": 8,
+    "before": [
+      "Hoa văn trên trang phục truyền thống ở tỉnh Tuyên Quang biểu trưng cho bản sắc văn hoá, lịch sử, đời sống sinh hoạt, tín ngưỡng, tâm linh, sự kết nối giữa con người với thiên nhiên của mỗi một dân tộc. Đồng thời, hoa văn cũng thể hiện tài năng, sáng tạo, khả năng thẩm mĩ của người nghệ nhân tạo hình, nói rộng ra là của",
+      "cả một cộng đồng dân cư."
+    ],
+    "after": [
+      {
+        "type": "paragraph",
+        "text": "Hoa văn trên trang phục truyền thống ở tỉnh Tuyên Quang biểu trưng cho bản sắc văn hoá, lịch sử, đời sống sinh hoạt, tín ngưỡng, tâm linh, sự kết nối giữa con người với thiên nhiên của mỗi một dân tộc. Đồng thời, hoa văn cũng thể hiện tài năng, sáng tạo, khả năng thẩm mĩ của người nghệ nhân tạo hình, nói rộng ra là của cả một cộng đồng dân cư."
+      }
+    ],
+    "label": "Nối đoạn bị ngắt sai giữa câu",
+    "source": "/assets/source-review/tq8-scan-17.jpg"
+  },
+  {
+    "grade": 8,
+    "before": "Đồng bào các dân tộc đã sáng tạo và gửi gắm vào trang phục truyền thống của mình nếp sống cộng đồng thông qua nghệ thuật trang trí đầy tài hoa, tỉnh tế. Mỗi dân tộc có cách tạo hình hoa văn và phối hợp màu sắc khác nhau: hoa văn trên trang phục người Mông thường là hình động vật, cây cối, yếu tố tự nhiên...; hoa văn trên trang phục người Dao thường là hình cây thông, quả trám, hình thập,... Kiểu mẫu hoa văn thường được tạo nên thông qua kĩ thuật dệt thêu thổ cẩm bằng các loại chỉ màu khác nhau, chủ yếu là năm màu cơ bản: đen, xanh, vàng, đỏ, trắng. Một số dân tộc lại có thêm một cách thức trang trí trên vải khác khá độc đáo, đó chính là kĩ thuật vẽ, in sáp ong.",
+    "after": [
+      {
+        "type": "paragraph",
+        "text": "Đồng bào các dân tộc đã sáng tạo và gửi gắm vào trang phục truyền thống của mình nếp sống cộng đồng thông qua nghệ thuật trang trí đầy tài hoa, tinh tế. Mỗi dân tộc có cách tạo hình hoa văn và phối hợp màu sắc khác nhau: hoa văn trên trang phục người Mông thường là hình động vật, cây cối, yếu tố tự nhiên...; hoa văn trên trang phục người Dao thường là hình cây thông, quả trám, hình thập,... Kiểu mẫu hoa văn thường được tạo nên thông qua kĩ thuật dệt thêu thổ cẩm bằng các loại chỉ màu khác nhau, chủ yếu là năm màu cơ bản: đen, xanh, vàng, đỏ, trắng. Một số dân tộc lại có thêm một cách thức trang trí trên vải khác khá độc đáo, đó chính là kĩ thuật vẽ, in sáp ong."
+      }
+    ],
+    "label": "Đối chiếu TQ8: Đồng bào các dân tộc đã sáng tạo",
+    "source": "/assets/source-review/tq8-scan-17.jpg"
+  },
+  {
+    "grade": 8,
+    "before": "Hình 1.1. Đàn tính",
+    "after": [
+      {
+        "type": "image",
+        "url": "/assets/source-review/tq8-hinh-1-1.jpg",
+        "caption": "Hình 1.1. Đàn tính",
+        "source": "TQ8, trang in 6; trang PDF 9"
+      }
+    ],
+    "label": "Khôi phục ảnh Đàn tính từ đúng sách gốc",
+    "source": "/assets/source-review/tq8-scan-9.jpg"
+  },
+  {
+    "grade": 8,
+    "before": "Hình 2.2 Hình 2.3 KIÊN THỨC MỚI",
+    "after": [
+      {
+        "type": "image",
+        "url": "/assets/source-review/tq8-hinh-2-1.jpg",
+        "caption": "Hình 2.1",
+        "source": "TQ8, trang in 13; trang PDF 16"
+      },
+      {
+        "type": "image",
+        "url": "/assets/source-review/tq8-hinh-2-2.jpg",
+        "caption": "Hình 2.2",
+        "source": "TQ8, trang in 13; trang PDF 16"
+      },
+      {
+        "type": "image",
+        "url": "/assets/source-review/tq8-hinh-2-3.jpg",
+        "caption": "Hình 2.3",
+        "source": "TQ8, trang in 13; trang PDF 16"
+      },
+      {
+        "type": "heading",
+        "text": "KIẾN THỨC MỚI"
+      }
+    ],
+    "label": "Khôi phục ba hình trang phục và nhãn kiến thức mới",
+    "source": "/assets/source-review/tq8-scan-16.jpg"
+  },
+  {
+    "grade": 8,
+    "before": "Đàn tính (tính tẩu) là nhạc cụ được sử dụng phổ biến của dân tộc Tày. Đàn tính gồm 3 bộ phận chính: bầu đàn, dây đàn, cần đàn. Bầu đàn được làm bằng nửa quả bầu khô có miệng tròn, đường kính từ 7 cm đến 10 cm, được đục lỗ xung quanh để tạo âm cho đàn. Dây đàn được làm bằng sợi dây nilon hoặc sợi lụa, sợi cước. Dây đàn được căng qua thân đàn và chạy qua các móc đặt trên đầu đàn và đuôi đàn. Cần đàn thường được làm từ gỗ cây đổi, gỗ sồi hoặc gỗ khác có đặc tính cứng và nhẹ. Cần có hình dạng đẹp, dài, thon, chiều dài trung bình từ 80 cm đến 100 cm, trên cùng cần đàn là phần thủ đàn hình lưỡi liềm, thường có chạm khắc hoa văn tỉnh xảo.",
+    "after": [
+      {
+        "type": "paragraph",
+        "text": "Đàn tính (tính tẩu) là nhạc cụ được sử dụng phổ biến của dân tộc Tày. Đàn tính gồm 3 bộ phận chính: bầu đàn, dây đàn, cần đàn. Bầu đàn được làm bằng nửa quả bầu khô có miệng tròn, đường kính từ 7 cm đến 10 cm, được đục lỗ xung quanh để tạo âm cho đàn. Dây đàn được làm bằng sợi dây nilon hoặc sợi lụa, sợi cước. Dây đàn được căng qua thân đàn và chạy qua các móc đặt trên đầu đàn và đuôi đàn. Cần đàn thường được làm từ gỗ cây dổi, gỗ sồi hoặc gỗ khác có đặc tính cứng và nhẹ. Cần có hình dạng đẹp, dài, thon, chiều dài trung bình từ 80 cm đến 100 cm, trên cùng cần đàn là phần thủ đàn hình lưỡi liềm, thường có chạm khắc hoa văn tinh xảo."
+      }
+    ],
+    "label": "Sửa OCR theo bản scan TQ8: Đàn tính (tính tẩu)",
+    "source": "/assets/source-review/tq8-scan-9.jpg"
+  },
+  {
+    "grade": 8,
+    "before": [
+      "Theo các nghệ nhân, để hoàn thành một cây đàn tính phải mất 4 đến 5 ngày công. Từ chọn cần đàn, ngâm bầu rồi chà nắp. Khi bầu đàn đã được gắn với cần đàn và nắp đàn, dây đàn thì lúc đó mới xong được 80% công việc chế tác. Việc cuối cùng",
+      "Œ",
+      "là đục lỗ và mài nhắn, phun sơn lên bầu đàn. Một cây đàn hay ngoài âm thanh tốt nó cũng phải bảo đảm tính thẩm mi. Việc chế tác đàn tính ngoài việc tìm được bầu đàn tốt thì còn đòi hỏi người thợ phải kiên trì, có đôi bàn tay khéo và hiểu biết về đàn tính. Có một điều đặc biệt là người làm nhạc cụ không chỉ là một người thợ thông thường mà còn phải là nghệ sĩ để họ có thể nghe được âm thanh, thử dây, chỉnh đàn, mới tạo ra được một nhạc cụ hoàn chỉnh."
+    ],
+    "after": [
+      {
+        "type": "paragraph",
+        "text": "Theo các nghệ nhân, để hoàn thành một cây đàn tính phải mất 4 đến 5 ngày công. Từ chọn cần đàn, ngâm bầu rồi chà nắp. Khi bầu đàn đã được gắn với cần đàn và nắp đàn, dây đàn thì lúc đó mới xong được 80% công việc chế tác. Việc cuối cùng là đục lỗ và mài nhẵn, phun sơn lên bầu đàn. Một cây đàn hay ngoài âm thanh tốt nó cũng phải bảo đảm tính thẩm mĩ. Việc chế tác đàn tính ngoài việc tìm được bầu đàn tốt thì còn đòi hỏi người thợ phải kiên trì, có đôi bàn tay khéo và hiểu biết về đàn tính. Có một điều đặc biệt là người làm nhạc cụ không chỉ là một người thợ thông thường mà còn phải là nghệ sĩ để họ có thể nghe được âm thanh, thử dây, chỉnh đàn, mới tạo ra được một nhạc cụ hoàn chỉnh."
+      }
+    ],
+    "label": "Nối đoạn chế tác đàn tính qua trang và sửa lỗi OCR",
+    "source": "/assets/source-review/tq8-scan-10.jpg"
+  },
+  {
+    "grade": 8,
+    "before": [
+      "Khèn là nhạc cụ nổi tiếng của dân tộc Mông. Cây khèn rất quan trọng với người Mông, có những thứ không thể nói bằng lời được thì dùng tiếng khèn để thay cho",
+      "+",
+      "lời nói. Cây khèn vừa là nhạc cụ, vừa là đạo cụ để múa, có cấu tạo phù hợp với dáng khum người và các thế quay, nhảy với những bước nhún, bước đảo, bước quay hoặc vừa ôm khèn, vừa lăn mình trên nền đất tạo nên vũ đạo rất đẹp."
+    ],
+    "after": [
+      {
+        "type": "paragraph",
+        "text": "Khèn là nhạc cụ nổi tiếng của dân tộc Mông. Cây khèn rất quan trọng với người Mông, có những thứ không thể nói bằng lời được thì dùng tiếng khèn để thay cho lời nói. Cây khèn vừa là nhạc cụ, vừa là đạo cụ để múa, có cấu tạo phù hợp với dáng khum người và các thế quay, nhảy với những bước nhún, bước đảo, bước quay hoặc vừa ôm khèn, vừa lăn mình trên nền đất tạo nên vũ đạo rất đẹp."
+      }
+    ],
+    "label": "Nối câu về khèn; bỏ ký tự nhận nhầm số trang",
+    "source": "/assets/source-review/tq8-scan-11.jpg"
+  },
+  {
+    "grade": 8,
+    "before": "Chiếc khèn do chính những người đàn ông Mông kì công chế tác. Để làm ra một chiếc khèn tốn không ít thời gian, từ khâu đục bầu, lựa ống khèn, rèn lưỡi gà bằng đồng với nhiều công đoạn hết sức phức tạp, đòi hỏi sự kì công của người thợ. Khèn Mông có 6 ống lầm từ một loại trúc gắn trên một cái bầu bằng gỗ khoét rỗng, kết nối bằng nhựa cây và vỏ cây đào rừng. Thứ duy nhất làm bằng kim loại là lam đồng (lưỡi gà). Bầu đàn thường được làm từ loại gỗ thông như: thông đá, pơ mu hoặc kim giao.",
+    "after": [
+      {
+        "type": "paragraph",
+        "text": "Chiếc khèn do chính những người đàn ông Mông kì công chế tác. Để làm ra một chiếc khèn tốn không ít thời gian, từ khâu đục bầu, lựa ống khèn, rèn lưỡi gà bằng đồng với nhiều công đoạn hết sức phức tạp, đòi hỏi sự kì công của người thợ. Khèn Mông có 6 ống làm từ một loại trúc gắn trên một cái bầu bằng gỗ khoét rỗng, kết nối bằng nhựa cây và vỏ cây đào rừng. Thứ duy nhất làm bằng kim loại là lam đồng (lưỡi gà). Bầu đàn thường được làm từ loại gỗ thông như: thông đá, pơ mu hoặc kim giao."
+      }
+    ],
+    "label": "Sửa OCR theo bản scan TQ8: Chiếc khèn",
+    "source": "/assets/source-review/tq8-scan-11.jpg"
+  },
+  {
+    "grade": 8,
+    "before": [
+      "Trống tang sành có cấu tạo đơn giản nhưng đây tinh tế. Thân trống được làm từ đất nung, hình viên trụ, thắt eo ở giữa, hai đầu thân trống có đường kính không bằng nhau (khoảng 16 cm, 25 cm), chiều dài khoảng 40 cm. Mặt trống thường được làm bằng da động vật (da trâu, da bò, da đê, kì đà, trăn,...). Dây trống được ngoắc vào các móc sắt ở xung quanh mặt trống và đan chéo dọc thân",
+      "cổ",
+      "trống, quấn ngang phần thắt eo ở giữa giúp hai mặt trống luôn được căng. Khi đánh, âm thanh truyền qua phần thắt eo tạo ra sự trầm bổng khác nhau. Hiện nay, các nghệ nhân làm trống tang sành không nhiều, kĩ thuật làm trống tang sành cũng bị mai một, thất truyền nên làm được một chiếc trống tang sành mới đúng kĩ thuật không đơn giản. Để tạo da mặt trống căng, đánh kêu vang và có hồn, người ta thường ngâm trống tang sành vào nước từ một đến hai ngày trước khi sử dụng. Cách thức biểu diễn trống tang sành cũng tuỳ theo không gian. Tại các lễ cúng, người ta đặt trống vào giữa hai cổ chân để đánh. Còn ở các lễ hội, chương trình văn nghệ, người ta dùng dây vải buộc hai đầu trống rồi đeo ngang người, giống như mang trống cơm, khi biểu diễn lấy bốn đầu ngón tay chụm lại vỗ một mặt trống, mặt kia gõ bằng dùi nhỏ và âm thanh phát ra là âm của sành."
+    ],
+    "after": [
+      {
+        "type": "paragraph",
+        "text": "Trống tang sành có cấu tạo đơn giản nhưng đầy tinh tế. Thân trống được làm từ đất nung, hình viên trụ, thắt eo ở giữa, hai đầu thân trống có đường kính không bằng nhau (khoảng 16 cm, 25 cm), chiều dài khoảng 40 cm. Mặt trống thường được làm bằng da động vật (da trâu, da bò, da dê, kì đà, trăn,...). Dây trống được ngoắc vào các móc sắt ở xung quanh mặt trống và đan chéo dọc thân trống, quấn ngang phần thắt eo ở giữa giúp hai mặt trống luôn được căng. Khi đánh, âm thanh truyền qua phần thắt eo tạo ra sự trầm bổng khác nhau. Hiện nay, các nghệ nhân làm trống tang sành không nhiều, kĩ thuật làm trống tang sành cũng bị mai một, thất truyền nên làm được một chiếc trống tang sành mới đúng kĩ thuật không đơn giản. Để tạo da mặt trống căng, đánh kêu vang và có hồn, người ta thường ngâm trống tang sành vào nước từ một đến hai ngày trước khi sử dụng. Cách thức biểu diễn trống tang sành cũng tuỳ theo không gian. Tại các lễ cúng, người ta đặt trống vào giữa hai cổ chân để đánh. Còn ở các lễ hội, chương trình văn nghệ, người ta dùng dây vải buộc hai đầu trống rồi đeo ngang người, giống như mang trống cơm, khi biểu diễn lấy bốn đầu ngón tay chụm lại vỗ một mặt trống, mặt kia gõ bằng dùi nhỏ và âm thanh phát ra là âm của sành."
+      }
+    ],
+    "label": "Nối đoạn cấu tạo trống và sửa lỗi OCR",
+    "source": "/assets/source-review/tq8-scan-12.jpg"
+  },
+  {
+    "grade": 8,
+    "before": [
+      "Trống tang sành được coi là báu vật của bản làng, chỉ người đức độ, có uy tín mới được sử dụng và bảo quản. Khi lấy ra sử dụng phải có lễ vật xin thần linh để được sử dụng trống. Có như vậy, tiếng trống mới vang vọng được hết mọi cung bậc, thể hiện được mơ ước, khát vọng của đồng bào Cao Lan giúp con người vượt qua",
+      "mọi khó khăn, trở ngại. Trước đây, tiếng trống tang sành chỉ được cất lên trong những địp lễ trọng đại của bản làng. Ngày nay, cùng với các hoạt động tín ngưỡng tâm linh (cúng thần linh, làm lễ cầu mưa, cầu mùa, cầu may, cầu mát,...), trống tang sành được sử dụng như một nhạc cụ biểu diễn trong lễ hội và sự kiện văn hoá truyền thống (đệm cho các tiết mục múa Múa chim gâu, Múa xúc tép, Múa tam nguyên, Múa khai đao phát lộ), giao lưu văn hoá và trình diễn nghệ thuật,... đưa tiếng trống tới gần hơn với đời sống hàng ngày của người Cao Lan."
+    ],
+    "after": [
+      {
+        "type": "paragraph",
+        "text": "Trống tang sành được coi là báu vật của bản làng, chỉ người đức độ, có uy tín mới được sử dụng và bảo quản. Khi lấy ra sử dụng phải có lễ vật xin thần linh để được sử dụng trống. Có như vậy, tiếng trống mới vang vọng được hết mọi cung bậc, thể hiện được mơ ước, khát vọng của đồng bào Cao Lan giúp con người vượt qua mọi khó khăn, trở ngại. Trước đây, tiếng trống tang sành chỉ được cất lên trong những dịp lễ trọng đại của bản làng. Ngày nay, cùng với các hoạt động tín ngưỡng tâm linh (cúng thần linh, làm lễ cầu mưa, cầu mùa, cầu may, cầu mát,...), trống tang sành được sử dụng như một nhạc cụ biểu diễn trong lễ hội và sự kiện văn hoá truyền thống (đệm cho các tiết mục múa Múa chim gâu, Múa xúc tép, Múa tam nguyên, Múa khai đao phát lộ), giao lưu văn hoá và trình diễn nghệ thuật,... đưa tiếng trống tới gần hơn với đời sống hàng ngày của người Cao Lan."
+      }
+    ],
+    "label": "Nối đoạn về trống tang sành qua trang",
+    "source": "/assets/source-review/tq8-scan-13.jpg"
+  },
+  {
+    "grade": 8,
+    "before": "Trong quá trình sinh sống và phát triển, người Dao đã sáng tạo ra nhiều loại nhạc cụ phục vụ cho đời sống tỉnh thần của mình như: sáo, kèn pí lè, chiêng, trống,... Trong đó, nổi bật và sáng tạo nhất là cây kèn pí lè.",
+    "after": [
+      {
+        "type": "paragraph",
+        "text": "Trong quá trình sinh sống và phát triển, người Dao đã sáng tạo ra nhiều loại nhạc cụ phục vụ cho đời sống tinh thần của mình như: sáo, kèn pí lè, chiêng, trống,... Trong đó, nổi bật và sáng tạo nhất là cây kèn pí lè."
+      }
+    ],
+    "label": "Sửa OCR theo bản scan TQ8: Trong quá trình sinh sống",
+    "source": "/assets/source-review/tq8-scan-13.jpg"
+  },
+  {
+    "grade": 8,
+    "before": "Theo phong tục, kèn pí lè được sử dụng thường xuyên trong đời sống tỉnh thần, nét văn hoá tâm linh của người dân. Lễ cấp sắc, đám cưới, ma chay,... tất cả đều không thể thiếu tiếng kèn pí lè (việc vui thổi bài có tiết tấu vui nhộn, trầm bổng; ngược lại việc buồn thổi bài trầm lắng, da diết). Cái chung nhất trong một bài kèn thổi bất kì trong nghỉ lễ nào đều phải có 3 hổi mở màn, sau đó mới đến bài chính thổi trong nghỉ lễ, đến khi kết thúc một bài chính chuyển sang bài khác lại phải có 3 hồi kết thúc. Theo phong tục từ xa xưa truyền lại, đối với người Dao, đặc biệt người Dao Đỏ, đám cưới là nghỉ lễ quan trọng nhất trong đời người nên dù trong hoàn cảnh nào thì cũng phải có tiếng kèn. Tiếng kèn cất vang thể hiện sự trang trọng, đàng hoàng của gia đình. Kèn pí lè là vật thiêng, xua đi sự xui xẻo, mang lại sự may mắn, bình an. Chính vì vậy, trên đường đưa dâu, đội kèn luôn đi trước.",
+    "after": [
+      {
+        "type": "paragraph",
+        "text": "Theo phong tục, kèn pí lè được sử dụng thường xuyên trong đời sống tinh thần, nét văn hoá tâm linh của người dân. Lễ cấp sắc, đám cưới, ma chay,... tất cả đều không thể thiếu tiếng kèn pí lè (việc vui thổi bài có tiết tấu vui nhộn, trầm bổng; ngược lại việc buồn thổi bài trầm lắng, da diết). Cái chung nhất trong một bài kèn thổi bất kì trong nghi lễ nào đều phải có 3 hồi mở màn, sau đó mới đến bài chính thổi trong nghi lễ, đến khi kết thúc một bài chính chuyển sang bài khác lại phải có 3 hồi kết thúc. Theo phong tục từ xa xưa truyền lại, đối với người Dao, đặc biệt người Dao Đỏ, đám cưới là nghi lễ quan trọng nhất trong đời người nên dù trong hoàn cảnh nào thì cũng phải có tiếng kèn. Tiếng kèn cất vang thể hiện sự trang trọng, đàng hoàng của gia đình. Kèn pí lè là vật thiêng, xua đi sự xui xẻo, mang lại sự may mắn, bình an. Chính vì vậy, trên đường đưa dâu, đội kèn luôn đi trước."
+      }
+    ],
+    "label": "Sửa OCR theo bản scan TQ8: Theo phong tục, kèn",
+    "source": "/assets/source-review/tq8-scan-14.jpg"
+  },
+  {
+    "grade": 8,
+    "before": "Khi thổi, người thổi phải đưa tay bấm nhịp sao cho âm thanh phát ra du dương theo làn điệu bài hát của dân tộc và tuỳ thuộc vào tính chất của nghỉ lễ mà có những giai điệu thổi phù hợp. Vì vậy, người thổi kèn pí lè hay phải biết cách lấy hơi, giữ hơi, đổi hơi thì thanh âm phát ra mới du dương, trầm bổng. Đổi hơi là một kĩ thuật rất khó, phải qua khổ luyện công phu và chỉ có những ai thực sự tâm huyết, đam mê mới thực hiện được.",
+    "after": [
+      {
+        "type": "paragraph",
+        "text": "Khi thổi, người thổi phải đưa tay bấm nhịp sao cho âm thanh phát ra du dương theo làn điệu bài hát của dân tộc và tuỳ thuộc vào tính chất của nghi lễ mà có những giai điệu thổi phù hợp. Vì vậy, người thổi kèn pí lè hay phải biết cách lấy hơi, giữ hơi, đổi hơi thì thanh âm phát ra mới du dương, trầm bổng. Đổi hơi là một kĩ thuật rất khó, phải qua khổ luyện công phu và chỉ có những ai thực sự tâm huyết, đam mê mới thực hiện được."
+      }
+    ],
+    "label": "Sửa OCR theo bản scan TQ8: Khi thổi, người thổi",
+    "source": "/assets/source-review/tq8-scan-14.jpg"
+  },
+  {
+    "grade": 8,
+    "before": "@ LUYỆN TẬP",
+    "after": [
+      {
+        "type": "heading",
+        "text": "LUYỆN TẬP"
+      }
+    ],
+    "label": "Đối chiếu TQ8: @ LUYỆN TẬP",
+    "source": "/assets/source-review/tq8-scan-15.jpg"
+  },
+  {
+    "grade": 8,
+    "before": "@rmn",
+    "after": [
+      {
+        "type": "heading",
+        "text": "VẬN DỤNG"
+      }
+    ],
+    "label": "Đối chiếu TQ8: @rmn",
+    "source": "/assets/source-review/tq8-scan-15.jpg"
+  },
+  {
+    "grade": 8,
+    "before": [
+      "| Nhạc cụ Dân tộc | „ng Ez- — Ý nghĩa Đàn tính ? † ? ? Khèn | ? ? ? ?",
+      "| Trống tang sành H | H | ? ?",
+      "¡ Kèn pílè ? | ? ? ?"
+    ],
+    "after": [
+      {
+        "type": "table",
+        "text": "Nhạc cụ | Dân tộc | Đặc điểm cấu tạo | Hoàn cảnh sử dụng | Ý nghĩa\nĐàn tính | ? | ? | ? | ?\nKhèn | ? | ? | ? | ?\nTrống tang sành | ? | ? | ? | ?\nKèn pí lè | ? | ? | ? | ?"
+      }
+    ],
+    "label": "Khôi phục bảng luyện tập nguyên bản; giữ câu hỏi chưa điền đáp án",
+    "source": "/assets/source-review/tq8-scan-15.jpg"
+  },
+  {
+    "grade": 8,
+    "before": [
+      "2. Nghe và cảm nhận âm sắc, phân biệt một vài nhạc cụ truyền thống của các",
+      "dân tộc ở tỉnh Tuyên Quang."
+    ],
+    "after": [
+      {
+        "type": "paragraph",
+        "text": "2. Nghe và cảm nhận âm sắc, phân biệt một vài nhạc cụ truyền thống của các dân tộc ở tỉnh Tuyên Quang."
+      }
+    ],
+    "label": "Nối yêu cầu luyện tập bị ngắt dòng",
+    "source": "/assets/source-review/tq8-scan-15.jpg"
+  },
+  {
+    "grade": 8,
+    "before": [
+      "1. Đóng vai hướng dẫn viên du lịch để giới thiệu về một trong số nhạc cụ",
+      "truyền thống ở Tuyên Quang cho khách du lịch. 2. Tập sử dụng một nhạc cụ truyền thống ở Tuyên Quang. 3. Sưu tầm tranh ảnh, video về các loại nhạc cụ truyền thống ở Tuyên Quang."
+    ],
+    "after": [
+      {
+        "type": "paragraph",
+        "text": "1. Đóng vai hướng dẫn viên du lịch để giới thiệu về một trong số nhạc cụ truyền thống ở Tuyên Quang cho khách du lịch."
+      },
+      {
+        "type": "paragraph",
+        "text": "2. Tập sử dụng một nhạc cụ truyền thống ở Tuyên Quang."
+      },
+      {
+        "type": "paragraph",
+        "text": "3. Sưu tầm tranh ảnh, video về các loại nhạc cụ truyền thống ở Tuyên Quang."
+      }
+    ],
+    "label": "Tách đúng ba yêu cầu vận dụng",
+    "source": "/assets/source-review/tq8-scan-15.jpg"
+  },
+  {
+    "grade": 8,
+    "before": [
+      "4. Chia sẻ những việc em nên làm để giữ gìn và bảo tồn các loại nhạc cụ",
+      "truyền thống ở Tuyên Quang."
+    ],
+    "after": [
+      {
+        "type": "paragraph",
+        "text": "4. Chia sẻ những việc em nên làm để giữ gìn và bảo tồn các loại nhạc cụ truyền thống ở Tuyên Quang."
+      }
+    ],
+    "label": "Nối câu vận dụng bị ngắt giữa ý",
+    "source": "/assets/source-review/tq8-scan-15.jpg"
+  },
+  {
+    "grade": 8,
+    "before": "Hình L2. Khèn",
+    "after": [
+      {
+        "type": "image",
+        "url": "/assets/source-review/tq8-hinh-1-2.jpg",
+        "caption": "Hình 1.2. Khèn",
+        "source": "TQ8, trang in 7; trang PDF 10"
+      }
+    ],
+    "label": "Khôi phục ảnh Khèn và số hình đúng",
+    "source": "/assets/source-review/tq8-scan-10.jpg"
+  },
+  {
+    "grade": 8,
+    "before": "Hình 1.3. Trống tang sành",
+    "after": [
+      {
+        "type": "image",
+        "url": "/assets/source-review/tq8-hinh-1-3.jpg",
+        "caption": "Hình 1.3. Trống tang sành",
+        "source": "TQ8, trang in 9; trang PDF 12"
+      }
+    ],
+    "label": "Khôi phục ảnh Trống tang sành",
+    "source": "/assets/source-review/tq8-scan-12.jpg"
+  },
+  {
+    "grade": 8,
+    "before": "Hình 1.4. Kèn pí lè Kèn pí lè gồm 3 phần: đầu thổi, thân kèn và loa kèn. Đầu thổi là một ống đồng nhỏ nối liền với thân kèn. Thân kèn là một ống gỗ tròn hình trụ đục rỗng, có chiều đài từ 30 cm đến 40 cm, chia làm 7 đốt, mỗi đốt được dùi lỗ nhỏ hình tròn, khoảng cách đều nhau tạo thành hàng đọc. Loa kèn được làm bằng lá đồng mỏng, uốn hình chóp cụt, có độ dài khoảng 10 cm, đường kính 16 cm, đầu nhỏ của loa nối liền với thân kèn.",
+    "after": [
+      {
+        "type": "image",
+        "url": "/assets/source-review/tq8-hinh-1-4.jpg",
+        "caption": "Hình 1.4. Kèn pí lè",
+        "source": "TQ8, trang in 10; trang PDF 13"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kèn pí lè gồm 3 phần: đầu thổi, thân kèn và loa kèn. Đầu thổi là một ống đồng nhỏ nối liền với thân kèn. Thân kèn là một ống gỗ tròn hình trụ đục rỗng, có chiều dài từ 30 cm đến 40 cm, chia làm 7 đốt, mỗi đốt được dùi lỗ nhỏ hình tròn, khoảng cách đều nhau tạo thành hàng dọc. Loa kèn được làm bằng lá đồng mỏng, uốn hình chóp cụt, có độ dài khoảng 10 cm, đường kính 16 cm, đầu nhỏ của loa nối liền với thân kèn."
+      }
+    ],
+    "label": "Khôi phục ảnh kèn; tách chú thích khỏi văn bản cấu tạo",
+    "source": "/assets/source-review/tq8-scan-14.jpg"
   }
 ]

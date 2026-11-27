@@ -39,14 +39,21 @@ function lesson_rule_key(string $text): string {
 function lesson_editorial_plan(array $page): array {
     $blocks=json_decode($page['content']??'',true);$issues=[];$changes=[];
     if(!is_array($blocks))return ['blocks'=>null,'issues'=>[['label'=>'Nội dung JSON không hợp lệ','index'=>0,'excerpt'=>'Cần mở bản gốc để kiểm tra.']],'changes'=>[]];
-    $new=[];$rules=lesson_verified_rules();
+    $allText=implode("\n",array_column(array_filter($blocks,'is_array'),'text'));
+    if((int)($page['grade_id']??0)===8 && str_contains($allText,'Hoa văn trên trang phục truyền thống ở tỉnh Tuyên Quang') && !str_contains($allText,'Hoa văn trên trang phục người Dao'))$issues[]=['label'=>'Thiếu phần II của chủ đề hoa văn so với TQ8: cần khôi phục từ trang in 14 trở đi','index'=>0,'excerpt'=>'Bản hiện tại kết thúc phần giới thiệu rồi chuyển sang phong tục Hà Giang. Không được coi chủ đề này đã đủ nội dung.'];
+    $new=[];$rules=lesson_verified_rules();$skipThrough=-1;
     foreach($blocks as $index=>$block){
+        if($index<=$skipThrough)continue;
         if(!is_array($block)){$new[]=$block;continue;}
         $replaced=false;
         foreach($rules as $rule){
-            if(($block['type']??'')==='paragraph' && lesson_rule_key((string)($block['text']??''))===lesson_rule_key($rule['before']) && (int)($page['grade_id']??0)===(int)$rule['grade']){
+            $before=is_array($rule['before'])?$rule['before']:[$rule['before']];$matched=(int)($page['grade_id']??0)===(int)$rule['grade'];
+            foreach($before as $offset=>$expected){$candidate=$blocks[$index+$offset]??[];if(($candidate['type']??'')!=='paragraph'||lesson_rule_key((string)($candidate['text']??''))!==lesson_rule_key($expected)){$matched=false;break;}}
+            if($matched){
                 foreach($rule['after'] as $replacement)$new[]=$replacement;
-                if(json_encode([$block],JSON_UNESCAPED_UNICODE)!==json_encode($rule['after'],JSON_UNESCAPED_UNICODE)) $changes[]=['label'=>$rule['label'],'index'=>$index,'source'=>$rule['source'],'before'=>$block['text'],'after'=>implode("\n\n",array_column($rule['after'],'text'))];$replaced=true;break;
+                $original=array_slice($blocks,$index,count($before));
+                if(json_encode($original,JSON_UNESCAPED_UNICODE)!==json_encode($rule['after'],JSON_UNESCAPED_UNICODE))$changes[]=['label'=>$rule['label'],'index'=>$index,'source'=>$rule['source'],'before'=>implode("\n\n",$before),'after'=>implode("\n\n",array_map(fn($b)=>$b['text']??($b['caption']??'').' '.($b['url']??''),$rule['after']))];
+                $skipThrough=$index+count($before)-1;$replaced=true;break;
             }
         }
         if($replaced)continue;
@@ -59,6 +66,7 @@ function lesson_editorial_plan(array $page): array {
             if(mb_strlen($text)<180 && mb_strlen($letters)>5 && mb_strlen($upper)/mb_strlen($letters)>.75 && $letters!==mb_strtoupper($letters))$issues[]=['label'=>'Tiêu đề có chữ hoa / thường lẫn lộn hoặc số chen vào chữ','index'=>$index,'excerpt'=>$text];
             if(preg_match('/(?<!^)Hình\h+[0-9]+(?:\.[0-9]+)*/u',$text))$issues[]=['label'=>'Chú thích hình có thể lẫn vào câu văn','index'=>$index,'excerpt'=>mb_substr($text,0,240)];
             if(mb_strlen($text)>1800)$issues[]=['label'=>'Đoạn dài: kiểm tra ranh giới ý / đề mục từ sách gốc','index'=>$index,'excerpt'=>mb_substr($text,0,180)];
+            if(preg_match('/(?:^[@«»_]|^[^\p{L}\p{N}]{1,8}$|^\d+[!)]$|\?{2,})/u',$text))$issues[]=['label'=>'Ký tự rời hoặc dấu hiệu OCR hỏng: cần đối chiếu trang gốc','index'=>$index,'excerpt'=>mb_substr($text,0,220)];
             if(preg_match('/\x{FFFD}|\b(?:khển|Khển|nệt|phệp|khoệt|kệo dài|ghể)\b/u',$text))$issues[]=['label'=>'Từ nghi lỗi OCR: cần đối chiếu nguồn','index'=>$index,'excerpt'=>mb_substr($text,0,220)];
             if(preg_match('/[\x{0300}-\x{036f}]/u',$text))$issues[]=['label'=>'Dấu tiếng Việt dạng rời: kiểm tra mã Unicode','index'=>$index,'excerpt'=>mb_substr($text,0,180)];
         }

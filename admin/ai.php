@@ -7,6 +7,7 @@ if (!function_exists('setting')) {
        . 'Hãy chép lại thư mục <code>config/</code> từ kho mã nguồn lên thư mục web rồi tải lại trang.</p>';
     exit;
 }
+if ($_SERVER['REQUEST_METHOD'] === 'POST') admin_verify_csrf();
 admin_header('AI — tự soạn chủ đề từ sách', 'ai');
 
 $msg = null; $err = null;
@@ -104,7 +105,7 @@ $cfg = ai_config();
     Dùng được mọi dịch vụ tương thích OpenAI (OpenAI, Groq, Together, OpenRouter, mô hình tự dựng…).
     Khoá lưu trong bảng <code>settings</code> của database và chỉ hiển thị 4 ký tự cuối. Không khoá nào bị ghi ra file hay log.
   </p>
-  <form method="post">
+  <form method="post"><?= admin_csrf_field() ?>
     <div class="form-grid">
       <label class="f">Base URL <input class="txt" name="base_url" value="<?= e($cfg['base_url']) ?>" placeholder="https://api.openai.com/v1"></label>
       <label class="f">Model <input class="txt" name="model" value="<?= e($cfg['model']) ?>" placeholder="gpt-4o-mini"></label>
@@ -123,12 +124,12 @@ $cfg = ai_config();
 
 <div class="panel">
   <h2>🤖 Soạn chủ đề mới từ dữ liệu sách</h2>
-  <form method="post">
+  <form method="post"><?= admin_csrf_field() ?>
     <label class="f full" style="display:block;margin-bottom:10px">Sách làm nguồn dữ liệu
       <div style="max-height:240px;overflow:auto;border:1px solid var(--line);border-radius:10px;padding:10px;margin-top:6px">
         <?php $lastGrade = null; foreach ($books as $b): ?>
-          <?php if ($b['grade_name'] !== $lastGrade): $lastGrade = $b['grade_name']; ?>
-            <div style="font-weight:800;color:var(--blue);margin:8px 0 4px;font-size:.85rem"><?= e($b['grade_name'] ?: 'Chưa gán lớp') ?></div>
+          <?php if ($b['grade_id'] !== $lastGrade): $lastGrade = $b['grade_id']; ?>
+            <div style="font-weight:800;color:var(--blue);margin:8px 0 4px;font-size:.85rem"><?= e($b['grade_id'] ? 'Lớp '.(int)$b['grade_id'] : 'Chưa gán lớp') ?></div>
           <?php endif; ?>
           <label style="display:flex;gap:8px;align-items:center;font-weight:500;font-size:.9rem;padding:2px 0">
             <input type="checkbox" name="books[]" value="<?= (int)$b['id'] ?>"> <?= e($b['title']) ?>
@@ -144,7 +145,7 @@ $cfg = ai_config();
         <select class="txt" name="grade_id">
           <option value="0">— không gán —</option>
           <?php foreach ($grades as $g): ?>
-            <option value="<?= (int)$g['id'] ?>" <?= (int)($_POST['grade_id'] ?? 0) === (int)$g['id'] ? 'selected' : '' ?>><?= e($g['name']) ?></option>
+            <option value="<?= (int)$g['id'] ?>" <?= (int)($_POST['grade_id'] ?? 0) === (int)$g['id'] ? 'selected' : '' ?>><?= e('Lớp '.(int)$g['id']) ?></option>
           <?php endforeach; ?>
         </select>
       </label>
@@ -175,3 +176,4 @@ $cfg = ai_config();
 </div>
 <?php endif; ?>
 <?php admin_footer();
+

@@ -8,7 +8,7 @@ verify(str_contains(lesson_paragraph_html("Câu một.\nCâu hai."),'<br>'),'Gi�
 verify(substr_count(lesson_paragraph_html('➢ Ý một ➢ Ý hai'),'<li>')===2,'Tách dấu đầu dòng rõ ràng');
 $page=['grade_id'=>6,'title'=>'Bài thử','needs_review'=>1,'content'=>'[]'];
 foreach(lesson_verified_rules() as $rule){
-    $page['content']=json_encode([['type'=>'paragraph','text'=>$rule['before']]],JSON_UNESCAPED_UNICODE);
+    $page['grade_id']=$rule['grade'];$page['content']=json_encode(array_map(fn($t)=>['type'=>'paragraph','text'=>$t],is_array($rule['before'])?$rule['before']:[$rule['before']]),JSON_UNESCAPED_UNICODE);
     $plan=lesson_editorial_plan($page);
     verify($plan['blocks']===$rule['after'],'Khớp bản sửa đã đối chiếu');
     $page['content']=json_encode($plan['blocks'],JSON_UNESCAPED_UNICODE);

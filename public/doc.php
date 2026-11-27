@@ -62,7 +62,7 @@ function render_blocks(string $json): string {
                 $decorative=in_array($url,['/assets/img/gddp/lop6/img-tq6-024-078.jpg','/assets/img/gddp/lop6/img-tq6-024-079.jpg','/assets/img/gddp/lop6/img-tq6-024-080.jpg'],true);
                 if($decorative)$html.='<details class="source-decoration"><summary>Chi tiết trang trí từ trang sách gốc</summary>';
                 $html .= '<figure class="media-figure"><img class="media-zoom" src="'.e($url).'" alt="'.e($b['caption'] ?? '').'" loading="lazy" data-caption="'.e($b['caption'] ?? '').'" data-full="'.e($url).'">'
-                       . (!empty($b['caption']) ? '<figcaption>'.e($b['caption']).'</figcaption>' : '').'</figure>';
+                       . (!empty($b['caption'])||!empty($b['source']) ? '<figcaption>'.e($b['caption']??'').(!empty($b['source'])?'<small style="display:block">Nguồn: '.e($b['source']).'</small>':'').'</figcaption>' : '').'</figure>';
                 if($decorative)$html.='</details>';
                 break;
             case 'audio':
@@ -220,10 +220,10 @@ function render_quiz(array $b): string {
 .reader-page{padding:36px 42px;border:1px solid #e0e6eb}
 .lesson-title{font-family:system-ui,sans-serif;font-size:clamp(1.45rem,2.7vw,2rem);line-height:1.45;letter-spacing:-.02em;color:#173b61;margin:0 0 30px;padding:0 0 20px;border-bottom:2px solid #dce8f2;overflow-wrap:anywhere}
 .page-content{font-family:Georgia,'Times New Roman',serif;font-size:18px;line-height:1.9;color:#263442;max-width:82ch;margin:auto}
-.page-content p{font-size:18px;line-height:1.9;letter-spacing:0;text-align:left;hyphens:none;margin:0 0 19px;overflow-wrap:break-word}
+.page-content p{font-size:18px;line-height:1.75;letter-spacing:0;text-align:left;hyphens:none;margin:0 0 14px;overflow-wrap:break-word}
 .page-content h2,.page-content h3{font-family:system-ui,sans-serif;text-wrap:pretty;letter-spacing:0;line-height:1.55;overflow-wrap:break-word}
-.page-content h2{font-size:1.3rem;padding:12px 16px;margin:34px 0 20px}
-.page-content h3,.page-content .lesson-subheading{font-size:1.1rem;margin:30px 0 14px;color:#234d71}
+.page-content h2{font-size:1.3rem;padding:12px 16px;margin:26px 0 14px}
+.page-content h3,.page-content .lesson-subheading{font-size:1.1rem;margin:24px 0 12px;color:#234d71}
 .page-content .lesson-list{margin:12px 0 24px;padding-left:25px;list-style:disc}
 .page-content .lesson-list li{padding:0;margin:10px 0;line-height:1.85}.page-content .lesson-list li:before{content:none}
 .page-content .fig-ref{font-family:system-ui,sans-serif;font-size:.87rem;line-height:1.65;font-style:italic;margin:15px 0 24px;background:#f3f6f8;padding:10px 13px;border-left:3px solid #9ab9c7;color:#4e6576}
