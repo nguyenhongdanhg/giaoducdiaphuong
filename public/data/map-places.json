@@ -1,0 +1,850 @@
+{
+  "schema": 1,
+  "source_name": "Bản đồ số của Trường PTDTNT THCS&THPT Xín Mần",
+  "source_url": "https://noitruxinman.edu.vn/bandoso/",
+  "imported_at": "2026-11-27",
+  "coordinate_status": "Tọa độ tham khảo từ kho bản đồ; chưa xác minh thực địa.",
+  "places": [
+    {
+      "id": "bds-ee232b7ece38",
+      "name": "Thác Bản Ba",
+      "category": "Thắng cảnh",
+      "lat": 22.34322,
+      "lng": 105.05944,
+      "lessons": [
+        "l1-canh-dep"
+      ],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-0d52381af7d5",
+      "name": "Di tích Nhà Vương",
+      "category": "Di tích lịch sử",
+      "lat": 23.25625,
+      "lng": 105.26209,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-5628ca28c96b",
+      "name": "Cột Cờ Lũng Cú",
+      "category": "Di tích lịch sử",
+      "lat": 23.36341,
+      "lng": 105.31634,
+      "lessons": [
+        "l1-di-tich"
+      ],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-e9004898fc0e",
+      "name": "Suối khoáng Mỹ Lâm",
+      "category": "Du lịch sinh thái",
+      "lat": 21.76652,
+      "lng": 105.12351,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-53242bc82e14",
+      "name": "Làng nghề chè Bó Củng",
+      "category": "Làng nghề",
+      "lat": 22.76486,
+      "lng": 104.8653,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-f28ae18e4cb0",
+      "name": "Đình Hồng Thái",
+      "category": "Di tích lịch sử",
+      "lat": 22.53417,
+      "lng": 105.56111,
+      "lessons": [
+        "l1-canh-dep"
+      ],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-7db5486205b5",
+      "name": "Sông nho Quế",
+      "category": "Du lịch sinh thái",
+      "lat": 23.18446,
+      "lng": 105.47563,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-a7994a1f4524",
+      "name": "Núi đôi Quản Bạ",
+      "category": "Di sản thiên nhiên",
+      "lat": 23.00644,
+      "lng": 104.95481,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-56d01e994e58",
+      "name": "Thành nhà Mạc",
+      "category": "Di tích lịch sử",
+      "lat": 21.81924,
+      "lng": 105.21501,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-985491724f7f",
+      "name": "Cổng trời Quản Bạ",
+      "category": "Di sản thiên nhiên",
+      "lat": 23.033,
+      "lng": 104.966,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-3349ba1d2122",
+      "name": "Làng Văn Hóa Người Mông",
+      "category": "Làng văn hoá",
+      "lat": 23.05676,
+      "lng": 105.01153,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-84f1357bdbcb",
+      "name": "Khu bảo tồn Na Hang - Lâm Bình",
+      "category": "Khu bảo tồn thiên nhiên",
+      "lat": 22.45646,
+      "lng": 105.21626,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-fd98a727db25",
+      "name": "Chùa An Vinh",
+      "category": "Di sản văn hoá tâm linh",
+      "lat": 21.79961,
+      "lng": 105.21119,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-9eeb58b45047",
+      "name": "Đền Hạ - đền Thượng - đền Ỷ La",
+      "category": "Di sản văn hoá tâm linh",
+      "lat": 21.81273,
+      "lng": 105.21486,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-4263b5aeecd5",
+      "name": "Bãi đá cổ Nấm Dẩn",
+      "category": "Di tích lịch sử",
+      "lat": 22.61572,
+      "lng": 104.47933,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-7de18a79a170",
+      "name": "Đền Cấm Sơn",
+      "category": "Di sản văn hoá tâm linh",
+      "lat": 21.79297,
+      "lng": 105.22131,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-b8a782f99d84",
+      "name": "Sân Kỳ Đài",
+      "category": "Di tích lịch sử",
+      "lat": 22.82652,
+      "lng": 104.98331,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-19664c1c0633",
+      "name": "Căng Bắc Mê",
+      "category": "Di tích lịch sử",
+      "lat": 22.73087,
+      "lng": 105.37455,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-42aeaeda9669",
+      "name": "Di Tích Nàn Ma",
+      "category": "Di tích lịch sử",
+      "lat": 22.66546,
+      "lng": 104.42885,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-a3bc79695706",
+      "name": "Di tích Cách mạng Tiểu khu Trọng Con",
+      "category": "Di tích lịch sử",
+      "lat": 22.423,
+      "lng": 104.9183,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-751d1adcefb6",
+      "name": "Chùa Sùng Khánh",
+      "category": "Di sản văn hoá tâm linh",
+      "lat": 22.76136,
+      "lng": 104.99771,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-d146836191d8",
+      "name": "Đèo Mã Pì Lèng",
+      "category": "Di sản thiên nhiên",
+      "lat": 23.24001,
+      "lng": 105.4,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-ddeba1bde2ab",
+      "name": "Lán Nà Nưa",
+      "category": "Di tích lịch sử",
+      "lat": 21.77499,
+      "lng": 105.4834,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-10f42e684c91",
+      "name": "Quảng trường Nguyễn Tất Thành",
+      "category": "Di tích lịch sử",
+      "lat": 21.82002,
+      "lng": 105.21732,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-82d7d5c6a226",
+      "name": "Bảo tàng tỉnh Tuyên Quang",
+      "category": "Bảo tàng lịch sử",
+      "lat": 21.81958,
+      "lng": 105.20964,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-ec0d6cc03856",
+      "name": "Hang Bòng",
+      "category": "Di sản thiên nhiên",
+      "lat": 21.85806,
+      "lng": 105.43472,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-46d202db38fb",
+      "name": "An Toàn Khu Kim Quan",
+      "category": "Di tích lịch sử",
+      "lat": 21.8585,
+      "lng": 105.4387,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-8900070581f6",
+      "name": "Thác Nặm Me",
+      "category": "Di sản thiên nhiên",
+      "lat": 22.56959,
+      "lng": 105.2898,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-fc5a318cfa4b",
+      "name": "Động Song Long",
+      "category": "Di sản thiên nhiên",
+      "lat": 22.57245,
+      "lng": 105.28612,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-19297308c0e9",
+      "name": "Thác Tiên đèo Gió",
+      "category": "Danh lam Thắng cảnh",
+      "lat": 22.5812,
+      "lng": 104.49204,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-1c0796e98cc2",
+      "name": "Thảo nguyên Suôi Thầu",
+      "category": "Thảo nguyên",
+      "lat": 22.68077,
+      "lng": 104.4395,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-8b59e1f37ae4",
+      "name": "Đền Hoàng Vần Thùng",
+      "category": "Di tích lịch sử, văn hoá",
+      "lat": 22.6846,
+      "lng": 104.45834,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-5e397e03c378",
+      "name": "Bốt gác đèo Gió",
+      "category": "Di tích lịch sử",
+      "lat": 22.57541,
+      "lng": 104.49124,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-5568a0c7ae39",
+      "name": "Suối nước khoáng nóng Nậm Choong",
+      "category": "Du lịch sinh thái",
+      "lat": 22.54557,
+      "lng": 104.56368,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-ec44642737b5",
+      "name": "Cửa khẩu Long Tuyền",
+      "category": "Cửa khẩu",
+      "lat": 22.78549,
+      "lng": 104.51114,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-7e3688ff35b6",
+      "name": "Ruộng bậc thang Hoàng Su Phì",
+      "category": "Di sản thiên nhiên",
+      "lat": 22.69942,
+      "lng": 104.65564,
+      "lessons": [
+        "l2-ruong-bac-thang",
+        "l1-canh-dep"
+      ],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-276c964b6cce",
+      "name": "Đồn Pố Lũng",
+      "category": "Di tích lịch sử",
+      "lat": 22.75195,
+      "lng": 104.75639,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-b010399508e4",
+      "name": "Khu mộ cổ dân tộc La Chí",
+      "category": "Di tích lịch sử, văn hoá",
+      "lat": 22.8029,
+      "lng": 104.80534,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-7dba06521cb9",
+      "name": "Đỉnh Kiều Liêu Ti",
+      "category": "Di sản thiên nhiên",
+      "lat": 22.66107,
+      "lng": 104.60285,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-85e9be8a874a",
+      "name": "Đỉnh Tây Côn Lĩnh",
+      "category": "Di sản thiên nhiên",
+      "lat": 22.80188,
+      "lng": 104.80627,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-598a45b317cc",
+      "name": "Làng văn hoá dân tộc Khâu Vai",
+      "category": "Làng văn hoá du lịch cộng đồng",
+      "lat": 23.1235,
+      "lng": 105.49144,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-ca998ddd7b25",
+      "name": "Cao nguyên đá Đồng Văn",
+      "category": "Công viên Địa chất Toàn cầu",
+      "lat": 23.26035,
+      "lng": 105.25726,
+      "lessons": [
+        "l1-canh-dep"
+      ],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-e0c3287217a2",
+      "name": "Hang Tướng phỉ Vàng Vạn Ly",
+      "category": "Di tích lịch sử",
+      "lat": 23.16044,
+      "lng": 105.18555,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-33700719f638",
+      "name": "Phố cổ Đồng Văn",
+      "category": "Di tích lịch sử",
+      "lat": 23.27827,
+      "lng": 105.36138,
+      "lessons": [
+        "l2-pho-co"
+      ],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-e53db1cf6476",
+      "name": "Thung lũng Sủng Là",
+      "category": "Di sản thiên nhiên",
+      "lat": 23.24498,
+      "lng": 105.21363,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-25f93582fe54",
+      "name": "Làng văn hoá Lũng Cẩm Trên",
+      "category": "Làng văn hoá",
+      "lat": 23.22682,
+      "lng": 105.20179,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-3615f2426e97",
+      "name": "Khu di tích Sùng Chứ Đà",
+      "category": "Di tích lịch sử",
+      "lat": 23.16051,
+      "lng": 105.20124,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-55a21bb73655",
+      "name": "Đồn Lũng Hồ",
+      "category": "Di tích lịch sử",
+      "lat": 22.91825,
+      "lng": 105.18065,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-ab5a8abdae6c",
+      "name": "Nghĩa trang Thanh niên Xung phong",
+      "category": "Nghĩa trang",
+      "lat": 23.1175,
+      "lng": 105.14722,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-81b92596224b",
+      "name": "Dốc Thẩm Mã",
+      "category": "Di sản thiên nhiên",
+      "lat": 23.1687,
+      "lng": 105.19415,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-1f810845f88f",
+      "name": "Rừng thông Yên Minh",
+      "category": "Di sản thiên nhiên",
+      "lat": 23.16722,
+      "lng": 105.0551,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-436871f7de54",
+      "name": "Thị trấn Phố Bảng",
+      "category": "Làng văn hoá du lịch cộng đồng",
+      "lat": 23.25464,
+      "lng": 105.18326,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-2ff772f7912c",
+      "name": "Bản Du Già",
+      "category": "Làng văn hoá, du lịch cộng đồng",
+      "lat": 22.92986,
+      "lng": 105.20148,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-e2cf4905a758",
+      "name": "Kiến trúc nghệ thuật đồn Pháp",
+      "category": "Di tích lịch sử",
+      "lat": 22.99236,
+      "lng": 105.21803,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-a7cc5de4ba84",
+      "name": "Nghĩa trang Liệt sĩ Quốc gia Vị Xuyên",
+      "category": "Di tích lịch sử",
+      "lat": 22.68962,
+      "lng": 104.96835,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-fb759e7d3f6b",
+      "name": "Đền thờ các Anh hùng Liệt sĩ Mặt trận Vị Xuyên",
+      "category": "Di tích lịch sử",
+      "lat": 22.9097,
+      "lng": 104.84637,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-02d5eaaa41db",
+      "name": "Chùa Nậm Dầu",
+      "category": "Di sản văn hoá, tâm linh",
+      "lat": 22.66453,
+      "lng": 104.99918,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-1811c73deaf1",
+      "name": "Đền Đôi Cô - Cầu Má",
+      "category": "Di sản văn hoá, tâm linh",
+      "lat": 22.71907,
+      "lng": 104.97014,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-49dcebc52d3e",
+      "name": "Thôn Xà Phìn",
+      "category": "Làng văn hoá du lịch công cộng",
+      "lat": 22.83723,
+      "lng": 104.87144,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-5ba07fcb8ddb",
+      "name": "Hồ Noong",
+      "category": "Di sản thiên nhiên",
+      "lat": 22.69651,
+      "lng": 104.99687,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-738667a60a66",
+      "name": "Hang Tùng Bá",
+      "category": "Di sản thiên nhiên",
+      "lat": 22.86644,
+      "lng": 105.07168,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-eebf5ff82c09",
+      "name": "Cửa khẩu quốc tế Thanh Thuỷ",
+      "category": "Cửa khẩu",
+      "lat": 22.93588,
+      "lng": 104.8502,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-505f66b4b276",
+      "name": "Hồ thuỷ điện sông Chừng",
+      "category": "Khu du lịch sinh thái",
+      "lat": 22.42967,
+      "lng": 104.63556,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-dd044c896c54",
+      "name": "Hang Tiên",
+      "category": "Di sản thiên nhiên",
+      "lat": 22.33788,
+      "lng": 104.64759,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-8cfa6c36f386",
+      "name": "Làng Văn hoá - Du lịch Cộng đồng thôn Buông",
+      "category": "Làng văn hoá",
+      "lat": 22.33772,
+      "lng": 104.64532,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-7cf0de4dca68",
+      "name": "Làng nghề dệt thổ cẩm thôn My Bắc",
+      "category": "Làng nghề truyền thống",
+      "lat": 22.41702,
+      "lng": 104.8021,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-0ac722adb656",
+      "name": "Thác Thúy",
+      "category": "Di sản thiên nhiên",
+      "lat": 22.43033,
+      "lng": 104.80006,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-23d8bb207d44",
+      "name": "Thác Nặm Pạu",
+      "category": "Di sản thiên nhiên",
+      "lat": 22.3113,
+      "lng": 105.03966,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-e4ab5fd92844",
+      "name": "Hang Nặm Pạu",
+      "category": "Di sản thiên nhiên",
+      "lat": 22.423,
+      "lng": 104.9183,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-21f2f972e1e8",
+      "name": "Hồ thuỷ điện Nậm Mu",
+      "category": "Di sản thiên nhiên",
+      "lat": 22.53331,
+      "lng": 104.89116,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-76581143976c",
+      "name": "Làng nghề dệt lanh Lùng Tám",
+      "category": "Làng nghề",
+      "lat": 23.04442,
+      "lng": 105.06743,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-36bd9fc1dcc8",
+      "name": "Thác số 6",
+      "category": "Di sản thiên nhiên",
+      "lat": 22.838,
+      "lng": 104.93223,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-d6c4e7494fdc",
+      "name": "Cột mốc số 0 Hà Giang (cũ)",
+      "category": "Điểm dừng chân, di sản văn hoá",
+      "lat": 22.82744,
+      "lng": 104.98419,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-321917223433",
+      "name": "Bảo tàng Hà Giang (cũ)",
+      "category": "Bảo tàng",
+      "lat": 22.83063,
+      "lng": 104.98379,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-7f23bb179922",
+      "name": "Đài Liệt sĩ Quang Bình",
+      "category": "Đài tưởng niệm",
+      "lat": 22.40637,
+      "lng": 104.58986,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-5126ebd62683",
+      "name": "Mỏm đá tử thần",
+      "category": "Di sản thiên nhiên",
+      "lat": 23.2429,
+      "lng": 105.39731,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-21f11ae424b5",
+      "name": "Mỏm đá Rồng A Páo",
+      "category": "DI sản thiên nhiên",
+      "lat": 23.24986,
+      "lng": 105.39561,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-14373d0e31e1",
+      "name": "Đèo Tà Làng",
+      "category": "Di sản thiên nhiên",
+      "lat": 23.25911,
+      "lng": 105.39198,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-05360de272b1",
+      "name": "Bia Đá Tưởng Niệm Con Đường Hạnh phúc",
+      "category": "Di tích lịch sử",
+      "lat": 23.24059,
+      "lng": 105.41187,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-b12435dfa395",
+      "name": "Điểm ngắm toàn cảnh Khe Lía",
+      "category": "Di sản thiên nhiên",
+      "lat": 23.29418,
+      "lng": 105.31071,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-4cf592a06c65",
+      "name": "Làng cổ Thiên Hương",
+      "category": "Làng cổ",
+      "lat": 23.30845,
+      "lng": 105.3628,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-9cd22bae7ba0",
+      "name": "Phim trường \"Chuyện của Pao\"",
+      "category": "Làng văn hoá, du lịch cộng đồng",
+      "lat": 23.2258,
+      "lng": 105.20376,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-ca36c2b20593",
+      "name": "Lô Lô Chải",
+      "category": "Bản du lịch",
+      "lat": 23.36336,
+      "lng": 105.3098,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-65b10a399992",
+      "name": "Thác Nai Nậm Đăm",
+      "category": "Di sản thiên nhiên",
+      "lat": 23.03429,
+      "lng": 105.0254,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-f35f45569600",
+      "name": "Thạch Lâm Viên - Tuyên Quang",
+      "category": "Bảo tàng",
+      "lat": 22.84656,
+      "lng": 104.96344,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-f44adfe1e61f",
+      "name": "Thạch Sơn Thần",
+      "category": "Di sản thiên nhiên",
+      "lat": 23.02659,
+      "lng": 104.97021,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-fe137ee88e47",
+      "name": "Mê cung đá Khâu Vai",
+      "category": "Di sản thiên nhiên",
+      "lat": 23.09379,
+      "lng": 105.49209,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-585f6a3f53e2",
+      "name": "Thác Khuổi Nhi",
+      "category": "Di sản thiên nhiên",
+      "lat": 22.48501,
+      "lng": 105.37472,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-837fd06a773e",
+      "name": "Đồn Pháp đỉnh núi Cấm",
+      "category": "Di tích lịch sử",
+      "lat": 22.82337,
+      "lng": 104.97834,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-337c0d421457",
+      "name": "Đồn Cao",
+      "category": "Di tích lịch sử",
+      "lat": 23.28083,
+      "lng": 105.36197,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-ff6236abc351",
+      "name": "Bãi đá Mặt Trăng",
+      "category": "Di sản thiên nhiên",
+      "lat": 23.21482,
+      "lng": 105.28385,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    },
+    {
+      "id": "bds-3ca82819dde3",
+      "name": "Hang Thầm Lín",
+      "category": "Di sản thiên nhiên",
+      "lat": 23.01065,
+      "lng": 105.30378,
+      "lessons": [],
+      "review_status": "reference_unverified"
+    }
+  ]
+}
