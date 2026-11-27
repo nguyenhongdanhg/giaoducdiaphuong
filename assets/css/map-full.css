@@ -1,0 +1,2 @@
+/* Preserve the complete original map, with compact typography. */
+body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}#sidebar{font-size:15px}#info-panel{font-size:15px}#info-desc,#info-itinerary{line-height:1.55}#info-title{font-size:22px}#info-category{font-size:14px}button,input,select{font-family:inherit}.info-content iframe{width:100%;border:0}

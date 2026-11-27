@@ -1,0 +1,2044 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8' />
+    <title>Bản đồ số Văn hóa, Du lịch và Giáo dục địa phương Tuyên Quang</title>
+    <meta name='viewport' content='initial-scale=1,maximum-scale=1,user-scalable=no' />
+
+    <script src='https://api.mapbox.com/mapbox-gl-js/v2.9.1/mapbox-gl.js'></script>
+    <link href='https://api.mapbox.com/mapbox-gl-js/v2.9.1/mapbox-gl.css' rel='stylesheet' />
+    <script src="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-directions/v4.1.0/mapbox-gl-directions.js"></script>
+    <link rel="stylesheet" href="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-directions/v4.1.0/mapbox-gl-directions.css" type="text/css">
+    <script src="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-draw/v1.3.0/mapbox-gl-draw.js"></script>
+    <link rel="stylesheet" href="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-draw/v1.3.0/mapbox-gl-draw.css" type="text/css">
+    <script src="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-geocoder/v5.0.0/mapbox-gl-geocoder.min.js"></script>
+    <link rel="stylesheet" href="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-geocoder/v5.0.0/mapbox-gl-geocoder.css" type="text/css">
+
+    <script src="https://npmcdn.com/@turf/turf/turf.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <style>
+        /* === 1. CSS CƠ BẢN === */
+        * { box-sizing: border-box; outline: none; }
+        body { margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; display: flex; height: 100vh; overflow: hidden; background: #f5f7fa; }
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #ccc; border-radius: 3px; }
+        ::-webkit-scrollbar-thumb:hover { background: #aaa; }
+
+        /* === 2. MAP CONTAINER === */
+        #map-container { flex-grow: 1; position: relative; height: 100%; width: 100%; }
+        #map { position: absolute; top: 0; bottom: 0; width: 100%; }
+        .mapboxgl-ctrl-logo, .mapboxgl-ctrl-attrib { opacity: 0.0; transition: 0.3s; }
+        .mapboxgl-ctrl-logo:hover, .mapboxgl-ctrl-attrib:hover { opacity: 1; }
+        
+        /* FIX LỖI CHỈ ĐƯỜNG */
+        .mapbox-directions-inputs { display: block !important; height: auto !important; }
+        .mapbox-directions-origin, .mapbox-directions-destination { display: block !important; }
+        
+        /* === 3. SIDEBAR TRÁI === */
+        #sidebar {
+            position: absolute; top: 20px; left: 20px; bottom: 20px; width: 340px;
+            background: rgba(255, 255, 255, 0.98); border-radius: 12px; 
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+            display: flex; flex-direction: column; z-index: 50;
+            transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1); overflow: visible;
+        }
+        #sidebar.collapsed { transform: translateX(-360px); }
+
+        .sidebar-header { 
+            background: linear-gradient(135deg, #005a9c, #0078d4); 
+            color: white; padding: 15px 20px; 
+            text-align: left; flex-shrink: 0; border-radius: 12px 12px 0 0; 
+            position: relative; display: flex; align-items: center; justify-content: space-between;
+        }
+        .header-text h2 { margin: 0; font-size: 16px; font-weight: 700; letter-spacing: 0.5px; }
+        .header-text p { margin: 4px 0 0; font-size: 11px; opacity: 0.85; }
+
+        #sidebar-toggle-btn {
+            width: 32px; height: 32px; background: rgba(255,255,255,0.2); 
+            color: white; border: 1px solid rgba(255,255,255,0.3); border-radius: 6px;
+            font-size: 14px; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;
+        }
+        #sidebar-toggle-btn:hover { background: rgba(255,255,255,0.4); }
+        #sidebar.collapsed #sidebar-toggle-btn {
+            position: absolute; right: -50px; top: 20px;
+            background: #005a9c; box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+            border-radius: 0 8px 8px 0; width: 40px; height: 40px; font-size: 18px; border: none;
+        }
+
+        .sidebar-content { padding: 15px; overflow-y: auto; flex-grow: 1; background: white; border-radius: 0 0 12px 12px; }
+        .sidebar-section { background: white; border-radius: 8px; padding: 0; margin-bottom: 20px; }
+        .sidebar-section h3 { margin: 0 0 10px 0; color: #005a9c; font-size: 13px; font-weight: 700; text-transform: uppercase; display: flex; align-items: center; gap: 6px; }
+
+        /* Inputs */
+        .mapboxgl-ctrl-geocoder--icon-search,
+.mapboxgl-ctrl-geocoder--icon-close {
+    display: none !important;
+}
+        .search-wrapper { position: relative; margin-bottom: 10px; }
+        input[type="text"], select { width: 100%; padding: 0 12px; border: 1px solid #ddd; border-radius: 6px; font-size: 13px; background: #f9f9f9; color: #333; transition: 0.2s; height: 40px; line-height: 40px; }
+        input[type="text"]:focus, select:focus { background: white; border-color: #005a9c; box-shadow: 0 0 0 3px rgba(0,90,156,0.1); }
+
+        #geocoder-container .mapboxgl-ctrl-geocoder { width: 100% !important; max-width: none !important; box-shadow: none !important; margin: 0 !important; background-color: transparent !important; }
+        #geocoder-container .mapboxgl-ctrl-geocoder--input { height: 40px !important; padding: 0 12px 0 35px !important; border: 1px solid #ddd !important; border-radius: 6px !important; font-size: 13px !important; background-color: #f9f9f9 !important; color: #333 !important; outline: none !important; }
+        #geocoder-container .mapboxgl-ctrl-geocoder--input:focus { background: white !important; border-color: #005a9c !important; box-shadow: 0 0 0 3px rgba(0,90,156,0.1) !important; }
+        #geocoder-container .mapboxgl-ctrl-geocoder--icon-search { top: 10px !important; left: 10px !important; fill: #777 !important; }
+        .mapboxgl-ctrl-geocoder--button { top: 10px !important; background: transparent !important; }
+        .mapboxgl-ctrl-geocoder--icon-loading { display: none !important; }
+
+        #search-input { padding-right: 35px; }
+        #btn-voice-record { position: absolute; right: 5px; top: 50%; transform: translateY(-50%); background: none; border: none; color: #888; cursor: pointer; font-size: 16px; height: 30px; width: 30px; display: flex; align-items: center; justify-content: center; }
+        #btn-voice-record:hover { color: #005a9c; background: rgba(0,0,0,0.05); border-radius: 50%; }
+        .listening { color: #dc3545 !important; animation: pulse 1s infinite; }
+        @keyframes pulse { 0% { opacity: 1; transform: translateY(-50%) scale(1); } 50% { opacity: 0.5; transform: translateY(-50%) scale(1.2); } 100% { opacity: 1; transform: translateY(-50%) scale(1); } }
+
+        #lookup-result { max-height: 150px; overflow-y: auto; border: 1px solid #eee; border-radius: 6px; background: #fff; display: none; margin-top: 5px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        .lookup-item { padding: 8px 12px; border-bottom: 1px solid #f5f5f5; cursor: pointer; font-size: 13px; }
+        .lookup-item:hover { background: #eef7ff; color: #005a9c; }
+        .location-item { padding: 10px; border-bottom: 1px solid #f0f0f0; cursor: pointer; transition: 0.2s; display: flex; flex-direction: column; }
+        .location-item:hover { background: #f0f8ff; padding-left: 15px; }
+        .location-item strong { font-size: 13px; color: #333; margin-bottom: 2px; }
+        .location-item span { font-size: 11px; color: #777; }
+        .location-distance { font-size: 11px; color: #005a9c; font-weight: 600; margin-top: 2px; }
+
+        /* === 4. TOOLS & PANELS === */
+        #tools-bar { position: absolute; top: 10px; right: 40px; display: flex; flex-direction: column; gap: 8px; z-index: 50; align-items: flex-end; }
+        .tool-btn { 
+            height: 40px; background: white; border: none; border-radius: 20px; 
+            box-shadow: 0 2px 6px rgba(0,0,0,0.15); cursor: pointer; 
+            font-size: 14px; color: #444; font-weight: 600;
+            display: flex; align-items: center; justify-content: flex-start; gap: 10px;
+            padding: 0 15px 0 10px; transition: 0.2s; min-width: 130px; 
+        }
+        .tool-btn:hover { background: #f0f0f0; color: #005a9c; transform: translateX(-5px); }
+        .tool-btn span { flex-grow: 1; text-align: left; }
+        .tool-icon { font-size: 18px; width: 20px; text-align: center; }
+
+        /* Directions Panel */
+        #directions-panel { 
+            position: absolute; top: 50px; left: 370px; width: 320px; 
+            background: white; border-radius: 8px; box-shadow: 0 2px 15px rgba(0,0,0,0.2); z-index: 40; 
+            display: none; flex-direction: column; overflow: hidden; 
+            animation: slideRight 0.3s ease;
+        }
+        .directions-header { background: #005a9c; color: white; padding: 10px; display: flex; justify-content: space-between; align-items: center; font-weight: bold; font-size: 14px; }
+        .mapboxgl-ctrl-directions { width: 100% !important; min-width: 100% !important; max-width: 100% !important; box-shadow: none !important; margin: 0 !important; }
+        
+        @keyframes slideRight { from {transform: translateX(-20px); opacity: 0;} to {transform: translateX(0); opacity: 1;} }
+
+        /* === 5. INFO PANEL (RIGHT SLIDE-OUT) === */
+        #info-panel {
+            position: absolute; top: 20px; right: -420px; bottom: 20px; width: 380px; 
+            background: white; border-radius: 12px; box-shadow: -5px 0 25px rgba(0,0,0,0.15); z-index: 60;
+            transition: right 0.4s cubic-bezier(0.25, 0.8, 0.25, 1); display: flex; flex-direction: column; overflow: hidden;
+        }
+        #info-panel.active { right: 20px; }
+
+        .info-header { position: relative; height: 180px; background-size: cover; background-position: center; background-color: #eee; flex-shrink: 0; }
+        .info-header::after { content: ''; position: absolute; bottom: 0; left: 0; width: 100%; height: 60%; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); }
+        .info-title-overlay { position: absolute; bottom: 15px; left: 15px; right: 15px; color: white; z-index: 2; }
+        .info-title-overlay h2 { margin: 0; font-size: 18px; text-shadow: 0 2px 4px rgba(0,0,0,0.5); }
+        .info-title-overlay span { font-size: 12px; opacity: 0.9; }
+        
+        .btn-close-info { position: absolute; top: 10px; right: 10px; z-index: 10; width: 30px; height: 30px; background: rgba(0,0,0,0.3); color: white; border-radius: 50%; border: none; cursor: pointer; font-size: 18px; display: flex; align-items: center; justify-content: center; backdrop-filter: blur(4px); }
+        .btn-close-info:hover { background: rgba(0,0,0,0.6); }
+        
+        .info-tabs { display: flex; border-bottom: 1px solid #eee; background: white; flex-shrink: 0; }
+        .info-tab { flex: 1; padding: 12px 0; text-align: center; font-size: 13px; font-weight: 600; color: #666; cursor: pointer; border-bottom: 3px solid transparent; transition: 0.2s; }
+        .info-tab.active { color: #005a9c; border-bottom-color: #005a9c; }
+        
+        .info-body { flex-grow: 1; overflow-y: auto; padding: 20px; background: #fff; }
+        .info-content { display: none; font-size: 14px; line-height: 1.6; color: #444; }
+        .info-content.active { display: block; animation: fadeIn 0.3s; }
+        .info-content iframe { width: 100%; border-radius: 8px; height: 200px; border: none; }
+        
+        .info-actions { padding: 15px; border-top: 1px solid #eee; background: #f8f9fa; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; flex-shrink: 0; }
+        .action-btn { border: none; padding: 10px; border-radius: 6px; font-size: 12px; font-weight: 600; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 5px; background: white; box-shadow: 0 1px 3px rgba(0,0,0,0.1); transition: 0.2s; color: #555; }
+        .action-btn:hover { transform: translateY(-2px); box-shadow: 0 4px 6px rgba(0,0,0,0.1); color: #005a9c; }
+
+        /* === 6. MODALS === */
+        .modal-overlay { display: none; position: fixed; z-index: 3000; left: 0; top: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); backdrop-filter: blur(3px); align-items: center; justify-content: center; pointer-events: auto; }
+        
+        /* Detail Card */
+        .detail-card { background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.4); width: 95%; max-width: 600px; animation: zoomIn 0.3s; }
+        .detail-header { background: #337ab7; color: white; padding: 12px 20px; font-weight: bold; display: flex; justify-content: space-between; align-items: center; }
+        .detail-table { width: 100%; border-collapse: collapse; }
+        .detail-table td { padding: 12px 15px; border-bottom: 1px solid #eee; font-size: 14px; }
+        .detail-table tr:last-child td { border-bottom: none; }
+        .detail-table td:first-child { font-weight: 600; color: #555; background: #f9f9f9; width: 35%; }
+        .fly-btn { width: 100%; padding: 12px; background: #28a745; color: white; border: none; font-weight: bold; cursor: pointer; transition: 0.2s; }
+        .fly-btn:hover { background: #218838; }
+        
+        /* Quiz Grid */
+        .quiz-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; padding: 20px; }
+        .quiz-btn { padding: 20px; border: 1px solid #eee; border-radius: 10px; background: #f9f9f9; text-decoration: none; color: #333; text-align: center; font-weight: bold; transition: 0.2s; display: flex; flex-direction: column; gap: 8px; align-items: center; cursor: pointer; }
+        .quiz-btn:hover { background: #e3f2fd; border-color: #005a9c; transform: translateY(-3px); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .quiz-btn span { font-size: 32px; }
+
+        /* CSS BỔ SUNG CHO GAME */
+        .quiz-option-btn {
+            width: 100%; padding: 15px; margin-bottom: 10px;
+            border: 2px solid #e0e0e0; background: white; border-radius: 10px;
+            cursor: pointer; text-align: left; font-size: 15px; transition: 0.2s;
+            display: flex; align-items: center;
+        }
+        .quiz-option-btn:hover { border-color: #005a9c; background: #f0f8ff; }
+        .quiz-option-btn.correct { background: #d4edda; border-color: #28a745; color: #155724; }
+        .quiz-option-btn.wrong { background: #f8d7da; border-color: #dc3545; color: #721c24; }
+
+        /* Game ghép đôi */
+        .matching-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-top: 20px; }
+        .match-item {
+            padding: 15px; border: 2px solid #ddd; border-radius: 8px;
+            text-align: center; cursor: pointer; background: white; font-weight: 500;
+        }
+        .match-item.selected { border-color: #005a9c; background: #e3f2fd; box-shadow: 0 0 5px #005a9c; }
+        .match-item.matched { border-color: #28a745; background: #d4edda; opacity: 0.6; pointer-events: none; }
+        .match-img { width: 80px; height: 80px; object-fit: cover; border-radius: 50%; margin: 0 auto 5px; display: block; }
+
+        /* Game bản đồ */
+        #geo-game-instruction {
+            position: absolute; top: 10px; left: 50%; transform: translateX(-50%);
+            background: rgba(255, 255, 255, 0.95); padding: 15px 25px; border-radius: 30px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2); z-index: 100; text-align: center;
+            border: 2px solid #005a9c; animation: slideDown 0.5s;
+        }
+        #geo-game-instruction h3 { margin: 0; color: #005a9c; }
+        #geo-game-instruction p { margin: 5px 0 0; font-size: 13px; color: #555; }
+
+        /* Welcome */
+        .simple-modal-content { background: white; width: 90%; max-width: 500px; padding: 30px; border-radius: 12px; text-align: center; box-shadow: 0 15px 40px rgba(0,0,0,0.3); animation: slideDown 0.3s; }
+        @keyframes slideDown { from {transform: translateY(-20px); opacity: 0;} to {transform: translateY(0); opacity: 1;} }
+        @keyframes zoomIn { from {transform: scale(0.9); opacity: 0;} to {transform: scale(1); opacity: 1;} }
+        @keyframes slideRight { from {transform: translateX(-20px); opacity: 0;} to {transform: translateX(0); opacity: 1;} }
+        #welcome-overlay { display: flex; background: linear-gradient(135deg, #005a9c, #00d2ff); pointer-events: auto; }
+        
+        /* === CSS CHATBOX === */
+        #yourgpt-chatbot-container iframe {
+            width: 50px !important; height: 50px !important; border-radius: 50% !important;
+        }
+        #chat-label {
+            position: fixed; bottom: 85px; right: 80px;
+            background: white; padding: 5px 10px; border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2); font-size: 12px; font-weight: bold;
+            color: #005a9c; z-index: 1999; pointer-events: none;
+            animation: float 2s infinite ease-in-out; opacity: 0.8;
+        }
+        #chat-label::after {
+            content: ''; position: absolute; bottom: -5px; right: 15px;
+            border-width: 5px 5px 0; border-style: solid;
+            border-color: white transparent; display: block; width: 0;
+        }
+        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+
+        /* Mobile */
+        #mobile-toggle-btn { display: none; }
+        @media(max-width:768px) {
+    /* 1. Sidebar & Panels (Giữ nguyên) */
+    #sidebar { top: auto; bottom: 0; left: 0; right: 0; width: 100%; border-radius: 20px 20px 0 0; max-height: 50vh; transform: translateY(100%); }
+    #sidebar.active { transform: translateY(0); }
+    #sidebar-toggle-btn { display: none; } 
+    #mobile-toggle-btn { display: block; position: absolute; bottom: 20px; left: 20px; z-index: 60; background: #005a9c; color: white; border: none; width: 50px; height: 50px; border-radius: 50%; font-size: 24px; box-shadow: 0 4px 12px rgba(0,0,0,0.3); }
+    
+    /* 2. Điều chỉnh vị trí thanh công cụ trên Mobile */
+    #tools-bar { 
+        top: 50px; /* Đặt top cố định 50px trên mobile để tránh xung đột và cắt xén */
+        bottom: auto; /* Bỏ thuộc tính bottom */
+    }
+    
+    /* 3. Điều chỉnh các Panels và Geocoder (Giữ nguyên phần còn lại của bạn) */
+    #directions-panel { left: 50%; transform: translateX(-50%); width: 95%; top: 100px; }
+    #info-panel { top: auto; bottom: 0; right: 0; left: 0; width: 100%; height: 80vh; border-radius: 20px 20px 0 0; transform: translateY(100%); transition: transform 0.3s; }
+    #info-panel.active { transform: translateY(0); right: 0; }
+    
+    .mapboxgl-ctrl-geocoder { width: 90% !important; min-width: auto !important; }
+    /* Đẩy Mapbox Controls ở góc dưới bên phải xuống thấp hơn nữa để tránh các điểm dữ liệu */
+    .mapboxgl-ctrl-bottom-right { bottom: 120px !important; } 
+
+    /* === Điều chỉnh kích thước nút công cụ giữ lại Label (Từ yêu cầu trước) === */
+    .tool-btn {
+        height: 38px;       
+        min-width: 100px;   
+        padding: 0 12px 0 8px; 
+        border-radius: 19px; 
+        box-shadow: 0 1px 4px rgba(0,0,0,0.15); 
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        font-size: 13px;    
+        gap: 8px;           
+    }
+    
+    .tool-icon {
+        font-size: 16px;    
+        width: 16px;        
+        text-align: center;
+    }
+    
+    .tool-btn:hover { 
+        transform: none; 
+    }
+    
+    /* === Ẩn các Control Mapbox mặc định có thể xuất hiện ở góc trên bên phải === */
+    /* Nút Navigation/Zoom nếu chưa được định vị lại */
+    .mapboxgl-ctrl-top-right .mapboxgl-ctrl-group {
+        display: none !important;
+    }
+}
+
+
+/* Ẩn hoàn toàn các nút điều khiển mặc định của Mapbox Draw (bao gồm biểu tượng thùng rác nhỏ màu đen) */
+.mapbox-gl-draw-controls {
+    display: none !important; 
+}
+        /* --- CSS CHO KHO TÀI LIỆU --- */
+.book-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); 
+    gap: 15px; 
+    padding: 20px; 
+    max-height: 400px; 
+    overflow-y: auto; 
+}
+.book-card { 
+    border: 1px solid #eee; 
+    border-radius: 8px; 
+    overflow: hidden; 
+    cursor: pointer; 
+    transition: 0.2s; 
+    background: #fff; 
+}
+.book-card:hover { 
+    transform: translateY(-3px); 
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1); 
+    border-color: #005a9c; 
+}
+.book-cover { 
+    height: 140px; 
+    background: #f8f9fa; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    font-size: 40px; 
+    color: #ccc; 
+}
+.book-title { 
+    padding: 10px; 
+    font-size: 13px; 
+    font-weight: bold; 
+    text-align: center; 
+    color: #333; 
+    line-height: 1.4;
+}
+/* --- CSS CHO MODAL TÀI LIỆU (TỪ PHẦN ĐÃ BỎ SÓT) --- */
+.center-modal {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+    animation: zoomIn 0.3s;
+}
+
+.center-modal-header {
+    background: linear-gradient(135deg, #005a9c, #0078d4);
+    color: white;
+    padding: 12px 20px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 16px;
+}
+
+.center-modal-close {
+    cursor: pointer;
+    font-size: 24px;
+    font-weight: normal;
+    transition: transform 0.2s;
+}
+.center-modal-close:hover {
+    transform: rotate(90deg);
+}
+
+.modal-tab {
+    padding: 10px 15px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #666;
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    transition: all 0.2s;
+}
+
+.modal-tab:hover {
+    color: #005a9c;
+    background: #eef7ff;
+}
+
+.modal-tab.active {
+    color: #005a9c;
+    border-bottom-color: #005a9c;
+    background: #e3f2fd;
+}
+
+/* Chế độ mobile */
+@media (max-width: 768px) {
+
+    /* Hiển thị nút menu */
+    #mobile-menu-toggle {
+        display: block;
+    }
+
+    /* Menu gốc bên phải ẩn đi */
+    .right-menu-container {
+        display: none !important;
+    }
+
+    /* Khi mở menu → hiện dạng popup */
+    .right-menu-container.open {
+        display: block !important;
+        position: fixed;
+        top: 150px;
+        right: 15px;
+        background: rgba(0,0,0,0.7);
+        padding: 15px;
+        border-radius: 12px;
+        z-index: 9998;
+        backdrop-filter: blur(6px);
+    }
+
+    /* Các nút trong menu thu gọn lại */
+    .right-menu-container.open .side-menu-item {
+        margin-bottom: 12px;
+        transform: scale(0.9);
+    }
+}
+
+
+    </style>
+<link rel="stylesheet" href="/assets/css/map-full.css?v=20261128-2"></head>
+<body>
+
+<div id="welcome-overlay" class="modal-overlay" style="display:flex; z-index: 3000; background: rgba(0,0,0,0.7);">
+    <div class="detail-card" style="
+        padding: 40px 30px; 
+        text-align: center; 
+        max-width: 600px; 
+        width: 90%; 
+        border-radius: 16px; 
+        background: linear-gradient(to bottom right, #ffffff, #f0f9ff);
+        box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+        border: 1px solid #e1e4e8;
+    ">
+        <p style="
+            font-size: 14px; 
+            color: #666; 
+            margin-bottom: 10px; 
+            text-transform: uppercase; 
+            letter-spacing: 1.5px;
+            font-weight: 600;
+        ">✨ Chào mừng các bạn đến với ✨</p>
+        
+        <h1 style="
+            color: #005a9c; 
+            margin: 0 0 25px 0; 
+            font-size: 24px; 
+            font-weight: 800; 
+            line-height: 1.4;
+            text-shadow: 1px 1px 0px rgba(0,0,0,0.1);
+        ">
+            BẢN ĐỒ VĂN HÓA, DU LỊCH  <br>
+            <span style="color: #d9534f;">VÀ GIÁO DỤC ĐỊA PHƯƠNG TUYÊN QUANG</span>
+        </h1>
+        
+        <hr style="border: 0; height: 2px; background: linear-gradient(to right, transparent, #005a9c, transparent); margin: 0 auto 25px; width: 60%;">
+
+        <div style="
+            display: grid; 
+            grid-template-columns: 1fr 1fr; 
+            gap: 15px; 
+            text-align: left; 
+            margin-bottom: 35px;
+        ">
+            <div style="display: flex; align-items: center; gap: 12px; padding: 12px; background: #fff; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); border: 1px solid #eee;">
+                <div style="font-size: 24px; background: #e3f2fd; width: 40px; height: 40px; display:flex; align-items:center; justify-content:center; border-radius: 50%;">🔍</div>
+                <div>
+                    <strong style="color:#005a9c; display:block; font-size:14px;">Tra cứu nhanh</strong>
+                    <span style="font-size:12px; color:#777;">Xã phường sau sát nhập, các địa danh...</span>
+                </div>
+            </div>
+
+            <div style="display: flex; align-items: center; gap: 12px; padding: 12px; background: #fff; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); border: 1px solid #eee;">
+                <div style="font-size: 24px; background: #fff3cd; width: 40px; height: 40px; display:flex; align-items:center; justify-content:center; border-radius: 50%;">🎮</div>
+                <div>
+                    <strong style="color:#856404; display:block; font-size:14px;">Trò chơi kiến thức</strong>
+                    <span style="font-size:12px; color:#777;">Truy tìm kho báu, Ghép nối, Vượt qua thử thách...</span>
+                </div>
+            </div>
+
+            <div style="display: flex; align-items: center; gap: 12px; padding: 12px; background: #fff; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); border: 1px solid #eee;">
+                <div style="font-size: 24px; background: #d4edda; width: 40px; height: 40px; display:flex; align-items:center; justify-content:center; border-radius: 50%;">🤖</div>
+                <div>
+                    <strong style="color:#155724; display:block; font-size:14px;">Trợ lý ảo AI</strong>
+                    <span style="font-size:12px; color:#777;">Hỏi đáp, hỗ trợ thông minh</span>
+                </div>
+            </div>
+
+            <div style="display: flex; align-items: center; gap: 12px; padding: 12px; background: #fff; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); border: 1px solid #eee;">
+                <div style="font-size: 24px; background: #f8d7da; width: 40px; height: 40px; display:flex; align-items:center; justify-content:center; border-radius: 50%;">🗺️</div>
+                <div>
+                    <strong style="color:#721c24; display:block; font-size:14px;">Bản đồ số</strong>
+                    <span style="font-size:12px; color:#777;">3D, Vệ tinh, Chỉ đường, Đo đạc..</span>
+                </div>
+            </div>
+        </div>
+
+        <button class="fly-btn" onclick="closeWelcome()" id="btn-start" style="
+            background: linear-gradient(135deg, #005a9c, #0078d4);
+            font-size: 16px; 
+            font-weight: bold;
+            padding: 15px 50px; 
+            border-radius: 30px; 
+            box-shadow: 0 8px 20px rgba(0,90,156,0.3);
+            transition: all 0.3s ease;
+            border: none;
+            color: white;
+            cursor: pointer;
+        " onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 12px 25px rgba(0,90,156,0.4)'" 
+           onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 8px 20px rgba(0,90,156,0.3)'">
+            BẮT ĐẦU KHÁM PHÁ 🚀
+        </button>
+    </div>
+</div>
+
+<div id="chat-label">Hỏi gì mình nhé! 😊</div>
+
+<div id='sidebar'>
+    <div class="sidebar-header">
+        <div class="header-text">
+            <h2 id="lbl-header-title">BẢN ĐỒ SỐ TUYÊN QUANG</h2>
+            <p id="lbl-header-sub">Văn hóa - Du lịch - Giáo dục địa phương</p>
+        </div>
+        <button id="sidebar-toggle-btn" onclick="toggleSidebar()" title="Thu gọn">◀</button>
+    </div>
+
+    <div class="sidebar-content">
+        <div class="sidebar-section">
+            <h3 id="lbl-global-search">🌎 Tìm kiếm toàn cầu</h3>
+            <div id="geocoder-container"></div>
+        </div>
+
+        <div class="sidebar-section">
+            <h3 id="lbl-commune-search">🔍 Tra cứu Sáp nhập 2025</h3>
+            <div style="position: relative;">
+                <input type="text" id="old-name-input" placeholder="Nhập tên xã cũ/mới..." autocomplete="off">
+                <div id="lookup-result"></div>
+            </div>
+        </div>
+
+        <div class="sidebar-section">
+            <h3 id="lbl-data-search">📍 Tìm trong dữ liệu</h3>
+            <div class="search-wrapper">
+                <input type="text" id="search-input" placeholder="Nhập tên địa điểm..." autocomplete="off">
+                <button id="btn-voice-record" title="Nói để tìm">🎤</button>
+            </div>
+            <select id="category-filter" onchange="performFilter()">
+                <option value="all" id="opt-all">🏠 Tất cả loại hình</option>
+            </select>
+        </div>
+
+        <div class="sidebar-section">
+            <h3 id="lbl-stats">📊 Thống kê</h3>
+            <div style="height: 120px;"><canvas id="statsChart"></canvas></div>
+            <div style="text-align:center; font-size:12px; margin-top:5px;"><span id="lbl-total">Tổng:</span> <strong id="total-count-chart" style="color:#005a9c">0</strong> <span id="lbl-points">điểm</span></div>
+        </div>
+
+        <div class="sidebar-section">
+            <h3 id="lbl-list">📃 Danh sách (<span id="count-display">0</span>)</h3>
+            <div id="location-list"></div>
+        </div>
+    </div>
+</div>
+
+<button id="mobile-toggle-btn" onclick="toggleSidebar()">🔍</button>
+
+<div id="map-container">
+    <div id="map"></div>
+    
+    <div id="tools-bar">
+        <button class="tool-btn" onclick="changeLanguage()" id="btn-lang" data-tooltip="English/Tiếng Việt">
+            <span class="tool-icon">🇬🇧</span> <span id="lbl-tool-lang">English</span>
+        </button>
+        <button class="tool-btn" data-tooltip="Hướng dẫn" onclick="openHelp()">
+            <span class="tool-icon">❓</span> <span id="lbl-tool-help">Hướng dẫn</span>
+        </button>
+        <button class="tool-btn" data-tooltip="Trò chơi/Quiz" onclick="openQuiz()">
+            <span class="tool-icon">🧩</span> <span id="lbl-tool-quiz">Trò chơi</span>
+        </button>
+        <button class="tool-btn" onclick="openTextbook()" style="background:#e3f2fd; color:#005a9c; border:1px solid #b3d7ff;">
+    <span class="tool-icon">📖</span> <span id="lbl-tool-book">Tài liệu</span>
+</button>
+        <button class="tool-btn" data-tooltip="Vệ tinh/Phố" onclick="switchBaseMap()">
+            <span class="tool-icon">🗺️</span> <span id="lbl-tool-map">Đổi bản đồ</span>
+        </button>
+        <button class="tool-btn" data-tooltip="3D/2D" id="btn-3d" onclick="toggle3D()">
+            <span class="tool-icon">🏔️</span> <span id="lbl-tool-3d">Bật 3D</span>
+        </button>
+        <button class="tool-btn" data-tooltip="Chỉ đường" onclick="toggleDirections()">
+            <span class="tool-icon">🚗</span> <span id="lbl-tool-dir">Chỉ đường</span>
+        </button>
+        <button class="tool-btn" data-tooltip="Quanh tôi (Top 3)" onclick="findNearby()">
+            <span class="tool-icon">🎯</span> <span id="lbl-tool-near">Quanh tôi</span>
+        </button>
+        <button class="tool-btn" data-tooltip="Đo đạc" id="btn-measure">
+            <span class="tool-icon">📏</span> <span id="lbl-tool-measure">Đo đạc</span>
+        </button>
+        <button class="tool-btn" style="display:none; color:red;" id="btn-delete-measure" onclick="clearDraw()">
+            <span class="tool-icon">🗑️</span> <span>Xóa đo</span>
+        </button>
+        <button class="tool-btn" data-tooltip="Bản đồ nhiệt" id="btn-heatmap" onclick="toggleHeatmap()">
+            <span class="tool-icon">🔥</span> <span id="lbl-tool-heat">Bản đồ nhiệt</span>
+        </button>
+                <button class="tool-btn" onclick="openSurveyModal()" style="background:#fff3cd; color:#856404; border:1px solid #ffeeba;">
+    <span class="tool-icon">📝</span> <span id="lbl-tool-survey">Khảo sát</span>
+</button>
+    </div>
+
+    <div id="directions-panel" style="display:none;">
+        <div class="directions-header">
+            <span style="color:#005a9c" id="lbl-dir-title">🚗 Chỉ đường</span>
+            <span style="cursor:pointer" onclick="toggleDirections()">×</span>
+        </div>
+        <div id="directions-content"></div>
+    </div>
+</div>
+
+<div id="info-panel">
+    <div class="info-header" id="info-header-bg">
+        <button class="btn-close-info" onclick="closeInfoPanel()">×</button>
+        <div class="info-title-overlay">
+            <h2 id="info-title">Tên Địa Điểm</h2>
+            <span id="info-category">Loại hình</span>
+        </div>
+    </div>
+    <div class="info-tabs">
+        <div class="info-tab active" onclick="switchInfoTab('tab-info')" id="tab-lbl-info">Thông tin</div>
+        <div class="info-tab" onclick="switchInfoTab('tab-video')" id="tab-lbl-video">Video</div>
+        <div class="info-tab" onclick="switchInfoTab('tab-itinerary')" id="tab-lbl-itinerary">Hành trình</div>
+    </div>
+    <div class="info-body">
+        <div id="tab-info" class="info-content active">
+            <p id="info-desc">Mô tả đang cập nhật...</p>
+        </div>
+        <div id="tab-video" class="info-content">
+            <div id="info-video-container"></div>
+        </div>
+        <div id="tab-itinerary" class="info-content">
+            <p id="info-itinerary"></p>
+        </div>
+    </div>
+    <div class="info-actions">
+        <button class="action-btn" id="btn-speak-panel">🔊 <span id="lbl-speak">Đọc</span></button>
+        <button class="action-btn" id="btn-share-panel">🔗 <span id="lbl-share">Chia sẻ</span></button>
+        <button class="action-btn" id="btn-report-panel">⚠️ <span id="lbl-report">Báo sai</span></button>
+    </div>
+</div>
+
+<div id="quiz-modal" class="modal-overlay">
+    <div id="quiz-menu-view" class="detail-card" style="max-width:600px;">
+        <div class="detail-header">
+            <span id="lbl-quiz-title">Hỏi đáp & Trò chơi</span>
+            <span style="cursor:pointer; font-size:20px;" onclick="closeQuizModal()">×</span>
+        </div>
+        <div class="quiz-grid">
+            <div class="quiz-btn" id="btn-game-history"><span>🏰</span> <div>Lịch sử Tuyên Quang</div></div>
+            <div class="quiz-btn" id="btn-game-tourism"><span>🏞️</span> <div>Thử tài Du lịch</div></div>
+            <div class="quiz-btn" id="btn-game-culture"><span>👘</span> <div>Văn hóa Dân tộc</div></div>
+            <div class="quiz-btn" id="btn-game-geo"><span>🗺️</span> <div>Địa lý Địa phương</div></div>
+        </div>
+    </div>
+
+    <div id="quiz-game-container" class="detail-card" style="max-width:600px; display:none;">
+    </div>
+</div>
+
+<div id="detail-modal" class="modal-overlay">
+    <div class="detail-card">
+        <div class="detail-header">
+            <span id="lbl-detail-title">Thông tin Đơn vị Hành chính</span>
+            <span style="cursor:pointer; font-size:20px;" onclick="document.getElementById('detail-modal').style.display='none'">×</span>
+        </div>
+        <table class="detail-table">
+            <tr><td id="lbl-new-name">Tên Mới</td><td id="modal-new-name" style="color:#005a9c; font-weight:bold;"></td></tr>
+            <tr><td id="lbl-merged">Sáp nhập từ</td><td id="modal-merged-from"></td></tr>
+            <tr><td id="lbl-area">Diện tích</td><td id="modal-area"></td></tr>
+            <tr><td id="lbl-pop">Dân số</td><td id="modal-population"></td></tr>
+        </table>
+        <button id="modal-fly-btn" class="fly-btn">📍 (Các thông tin khác đang cập nhật  thêm) </button>
+    </div>t
+</div>
+<div id="survey-modal" class="modal-overlay">
+    <div class="simple-modal-content" style="max-width:450px;">
+        <h2 style="color:#005a9c;">✨ Tham gia Khảo sát!</h2>
+        <p style="color:#555; font-size:14px; margin-bottom: 20px;">
+            Chúng tôi mong muốn nhận được ý kiến của bạn để nâng cao trải nghiệm và chất lượng nội dung Văn hóa, Du lịch và giáo dục địa phương trên Bản đồ số Tuyên Quang.
+        </p>
+        <button 
+            class="fly-btn" 
+            onclick="openSurveyForm()" 
+            style="
+                background: linear-gradient(135deg, #28a745, #218838);
+                font-size: 14px;
+                padding: 10px 30px;
+                border-radius: 20px;
+                margin-bottom: 10px;
+            " 
+            id="btn-go-survey">
+            BẮT ĐẦU KHẢO SÁT 📝
+        </button>
+        <button 
+            onclick="document.getElementById('survey-modal').style.display='none'" 
+            style="background:none; border:none; color:#999; font-size:12px; cursor:pointer;">
+            Để sau
+        </button>
+    </div>
+</div>
+<div id="general-info-modal" class="modal-overlay">
+    <div class="center-modal"
+     style="
+        max-width: 700px;
+        width: 90%;
+        max-height: 90vh;
+        overflow-y: auto;
+        border-radius: 12px;
+     ">
+
+        <div class="center-modal-header" 
+     style="background: linear-gradient(135deg, #d9534f, #cc0033); text-align:center; justify-content:center; position:relative;">
+    
+    <!-- Nút đóng giữ nguyên vị trí bên phải -->
+   <span class="center-modal-close"
+      onclick="closeGeneralInfoModal()"
+      style="
+         position: absolute;
+         top: 10px;
+         right: 15px;
+         font-size: 26px;
+         cursor: pointer;
+         z-index: 999;
+      ">
+    ×
+</span>
+
+
+    <!-- Tiêu đề căn giữa -->
+    <span id="lbl-info-title" style="flex:1; text-align:center; font-size:18px;">
+        ⭐ Giới thiệu chung về Tuyên Quang ⭐
+    </span>
+</div>
+
+        <div style="padding: 20px; font-size: 14px; line-height: 1.6; color: #333;">
+            <p><strong>Tuyên Quang</strong>  nằm ở trung tâm vùng Đông Bắc Bộ, tiếp giáp với các tỉnh: Cao Bằng, Thái Nguyên, Phú Thọ, Lào Cai và có đường biên giới quốc gia dài gần 270 km tiếp giáp với tỉnh Vân Nam (Trung Quốc) </p>
+
+            <table style="width: 100%; border-collapse: collapse; margin-top: 15px;">
+                <tr>
+                    <td style="font-weight: 600; width: 30%; padding: 8px 0;">Là tinh sát nhập giữa: </td>
+                    <td style="padding: 8px 0;">Tỉnh Tuyên Quang (cũ) và Hà Giang (cũ) theo Nghị quyết số 1684/NQ-UBTVQH15 của UBTVQH về việc sắp xếp các đơn vị hành chính cấp xã của tỉnh Tuyên Quang năm 2025..</td>
+                </tr>
+                <tr>
+                    <td style="font-weight: 600; padding: 8px 0;">Diện tích tự nhiên:</td>
+                    <td style="padding: 8px 0;">13.795,6 km²</td>
+                </tr>
+                <tr>
+                    <td style="font-weight: 600; padding: 8px 0;">Dân số (2025):</td>
+                    <td style="padding: 8px 0;">1.865.270 người</td>
+                </tr>
+                <tr>
+                    <td style="font-weight: 600; padding: 8px 0;">Đơn vị hành chính:</td>
+                    <td style="padding: 8px 0;">117 xã và 7 phường.</td>
+                </tr>
+            </table>
+
+            <h3 style="color: #005a9c; margin-top: 20px;">Văn hóa & Du lịch nổi bật</h3>
+            <p>Tuyên Quang và Hà Giang – hai vùng đất có vị trí đặc biệt trong lịch sử dân tộc, khi hợp nhất đã kết nối hai không gian di sản. Một bên là vùng đất cách mạng tiêu biểu, nơi ghi dấu bước ngoặt quan trọng của cách mạng Việt Nam, một bên là vùng biên cương địa đầu, giàu bản sắc văn hóa và kiên trung giữ nước của Tổ quốc.</p>
+        </div>
+        <div class="info-actions" style="border-top: none;">
+             <button class="fly-btn" onclick="closeGeneralInfoModal()" style="width: 100%; background: #0078d4;">TRA CỨU TÌM HIỂU CHI TIẾT</button>
+        </div>
+    </div>
+</div>
+<div id="help-modal" class="modal-overlay">
+    <div class="detail-card" style="padding: 25px; text-align: center; max-width: 480px;">
+        <h2 style="color:#005a9c; margin-bottom: 20px;" id="lbl-help-title">❓ Hướng dẫn sử dụng Bản đồ số</h2>
+        
+        <div style="text-align: left; margin-bottom: 20px; padding: 0 10px;">
+
+    <p style="margin: 10px 0; line-height: 1.4;">
+        <span style="color: red; font-size: 14px;">🔍<b> Tìm kiếm & Tra cứu:</b></span>
+        <i style="font-size: 12px;"> Dùng bảng bên trái (Sidebar) để:</i>
+        <br>
+        <span style="font-size: 12px;">
+            &nbsp;&nbsp;<b>🌎 Tìm kiếm Toàn cầu:</b> <i>Sử dụng Mapbox Geocoder (hộp tìm kiếm đầu tiên).</i><br>
+            &nbsp;&nbsp;<b>📍 Tra cứu Địa phương:</b> <i>Tìm kiếm xã/phường sau sáp nhập 2025.</i><br>
+            &nbsp;&nbsp;<b>🎤 Tìm bằng giọng nói:</b> <i>Dùng biểu tượng micro để nhập tên địa điểm.</i>
+        </span>
+    </p>
+
+    <p style="margin: 10px 0; line-height: 1.4;">
+        <span style="color: red; font-size: 14px;">📍 <b>Xem Chi tiết Địa điểm:</b></span>
+        <br>
+        <span style="font-size: 12px;">
+            &nbsp;&nbsp;<i>Tìm trong dữ liệu bên trái hoặc nhấn vào <b>biểu tượng điểm</b> trên bản đồ.<i> Bảng <b>Thông tin (Info Panel)</b> sẽ mở ra ở bên phải, cung cấp Mô tả, Video và Hành trình.</i>
+        </span>
+    </p>
+
+    <p style="margin: 10px 0; line-height: 1.4;">
+        <span style="color: red; font-size: 14px;">⚙️ <b>Thanh Công cụ (Bên phải):</b></span>
+        <span style="font-size: 12px;"> Sử dụng các nút chức năng để:</span>
+        <br>
+        <span style="font-size: 12px;">
+            &nbsp;&nbsp;<b>🗺️ Đổi Bản đồ:</b> <i>Chuyển giữa chế độ Đường phố và Vệ tinh.</i><br>
+            &nbsp;&nbsp;<b>🏔️ Bật 3D:</b> <i>Xem địa hình Tuyên Quang ở chế độ 3 chiều.</i><br>
+            &nbsp;&nbsp;<b>🚗 Chỉ đường:</b> <i>Lập kế hoạch lộ trình (sử dụng Mapbox Directions).</i><br>
+            &nbsp;&nbsp;<b>📏 Đo đạc:</b> <i>Đo khoảng cách/chiều dài trên bản đồ.</i><br>
+            &nbsp;&nbsp;<b>🧩 Trò chơi:</b> <i>Truy cập các bài kiểm tra kiến thức về Tuyên Quang.</i><br>
+            &nbsp;&nbsp;<b>📖 Tài liệu:</b> <i>Xem các tài liệu giáo dục địa phương theo cấp học.</i></i>
+        </span>
+    </p>
+</div>
+
+        <button class="fly-btn" onclick="document.getElementById('help-modal').style.display='none'" style="margin-top:10px;" id="btn-understood">
+            ĐÃ HIỂU! BẮT ĐẦU KHÁM PHÁ
+        </button>
+      
+
+    </div>
+</div>
+
+<!-- Nút tìm kiếm nổi dành cho mobile -->
+<button id="mobile-search-btn"
+        onclick="toggleMobileSearch()"
+        style="
+            position: fixed;
+            bottom: 110px;   /* ĐẨY LÊN CAO để không bị che */
+            right: 20px;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: #0078d4;
+            color: #fff;
+            font-size: 26px;
+            border: none;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+            z-index: 9999;
+            display: none;
+        ">
+    🔍
+</button>
+
+<!-- Panel tìm kiếm dạng popup -->
+<div id="mobile-search-panel"
+     style="
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: #fff;
+        padding: 15px;
+        box-shadow: 0 -5px 20px rgba(0,0,0,0.2);
+        border-top-left-radius: 18px;
+        border-top-right-radius: 18px;
+        display: none;
+        z-index: 9999;
+     ">
+    <input id="mobile-search-input"
+           type="text"
+           placeholder="Nhập địa điểm cần tìm..."
+           oninput="syncMobileSearch()"
+           style="
+                width: 100%;
+                padding: 12px;
+                border-radius: 10px;
+                border: 1px solid #ccc;
+                font-size: 15px;
+           ">
+</div>
+
+
+
+<script>
+   // HÀM GỐC: function closeWelcome() { document.getElementById('welcome-overlay').style.display = 'none'; }
+// HÀM SỬA: Đóng modal chào mừng và mở modal thông tin chung
+function closeWelcome() {
+    document.getElementById('welcome-overlay').style.display = 'none';
+    // Đánh thức hệ thống âm thanh để cho phép autoplay sau này
+    const context = new (window.AudioContext || window.webkitAudioContext)();
+    context.resume();
+}
+
+ // Gọi hàm mở bảng thông tin chung
+function showGeneralInfoModal() {
+    document.getElementById('general-info-modal').style.display = 'flex';
+}
+
+function closeGeneralInfoModal() {
+    document.getElementById('general-info-modal').style.display = 'none';
+}
+
+    mapboxgl.accessToken = 'pk.eyJ1Ijoibmd1eWVuaG9uZ2RhbiIsImEiOiJjbWh5ejhrY3UwZG9iMm9zY3plMTNydHlsIn0.A5eVLil5mxI64PFbiZPLwg'; 
+    const googleSheetCsvUrl = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSA5u4y5nauiFvUuaf1JMxoimYJ021HNpHQXRSFAA8ABFB1F9il-np0zNF-LprHCnYrKCFXnCcZrDuB/pub?gid=0&single=true&output=csv';
+    // LINK CSV GAME CỦA BẠN (Thay link bên dưới)
+const googleSheetGameUrl = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRjGzbDGmNvswzcS3Tg57SG1eM4ecidI-FyuzN5SOgCfsVaDP9DLLmbTgRMJ6kFQMnVPheQgeSsuntH/pub?output=csv';
+    const lookupCsvUrl = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSbMweJo2LUHChb-CNq9pgPt30Ti8yHlh7bynt9a7qn_FXcBPbfXPZBvk6uuTzqtrfGpzC8FbPqPakb/pub?gid=1334072803&single=true&output=csv';
+    const map = new mapboxgl.Map({
+        container: 'map', style: 'mapbox://styles/mapbox/satellite-streets-v11', 
+        center: [105.2, 22.3], zoom: 9, pitch: 0, projection: 'globe' 
+    });
+    
+    map.addControl(new mapboxgl.NavigationControl({visualizePitch: true}), 'bottom-right');
+    const geolocateControl = new mapboxgl.GeolocateControl({ positionOptions: { enableHighAccuracy: true }, trackUserLocation: true, showAccuracyCircle: true });
+    map.addControl(geolocateControl, 'bottom-right');
+  
+// Khởi động GPS để sự kiện geolocate luôn hoạt động
+geolocateControl.on("trackuserlocationstart", () => {
+    console.log("🔥 GPS sẵn sàng nhận sự kiện");
+});
+
+
+    const geocoder = new MapboxGeocoder({ accessToken: mapboxgl.accessToken, mapboxgl: mapboxgl, language: 'vi', countries: 'vn', placeholder: 'Tìm địa điểm bất kỳ...', marker: { color: 'orange' } });
+    document.getElementById('geocoder-container').appendChild(geocoder.onAdd(map));
+
+    let directions = null;
+    try {
+        directions = new MapboxDirections({ accessToken: mapboxgl.accessToken, unit: 'metric', profile: 'mapbox/driving', controls: { inputs: true, instructions: true } });
+        document.getElementById('directions-content').appendChild(directions.onAdd(map));
+    } catch(e){}
+
+    const draw = new MapboxDraw({ displayControlsDefault: false, controls: { line_string: true, trash: true } });
+    map.addControl(draw);
+    map.on('draw.create', (e) => alert(`📏 ${currentLang === 'vi' ? 'Chiều dài' : 'Length'}: ${turf.length(e.features[0], {units: 'kilometers'}).toFixed(2)} km`));
+
+    let is3DEnabled = false;
+    let cachedGeoJSON = null; 
+    let boundaryData = null; 
+    let lookupData = [];
+    let myChart = null;
+    
+    
+   
+
+// Hàm để "đánh thức" hệ thống âm thanh (cần gọi sau tương tác đầu tiên)
+function initializeAudioContext() {
+    if (typeof AudioContext !== 'undefined' || typeof webkitAudioContext !== 'undefined') {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        const context = new AudioContext();
+        // Mở khóa bằng cách chạy lệnh resume (chỉ hoạt động sau khi có tương tác người dùng)
+        if (context.state === 'suspended') {
+            context.resume();
+        }
+    }
+}
+window.playMp3 = (url) => {
+    // Nếu có bản audio cũ → dừng
+    if (window.currentAudio) {
+        window.currentAudio.pause();
+        window.currentAudio.currentTime = 0;
+    }
+
+    window.speechSynthesis.cancel(); // dừng đọc AI
+
+    window.currentAudio = new Audio(new URL(url, 'https://noitruxinman.edu.vn/bandoso/').href);
+
+    window.currentAudio.play().catch(() => {
+        console.warn("Audio cần click mới phát được");
+    });
+};
+
+
+// Cập nhật hàm đóng bảng để dừng nhạc (Nếu bạn chưa sửa)
+function closeInfoPanel() { 
+    document.getElementById('info-panel').classList.remove('active');
+    if (currentAudio) {
+        currentAudio.pause();
+    }
+    window.speechSynthesis.cancel();
+    // [Cần đảm bảo hàm này được gọi]
+}
+
+// Cập nhật hàm xử lý Welcome Overlay (Nơi người dùng tương tác lần đầu)
+function closeWelcome() { 
+    document.getElementById('welcome-overlay').style.display = 'none';
+    initializeAudioContext(); 
+    
+    // MỞ MODAL GIỚI THIỆU CHUNG SAU KHI NHẤN BẮT ĐẦU
+    showGeneralInfoModal();
+}
+
+
+    // LANGUAGE DATA
+    let currentLang = 'vi';
+    const langData = {
+        vi: {
+            headerTitle: "BẢN ĐỒ SỐ TUYÊN QUANG", headerSub: "Văn hóa - Du lịch - Giáo dục", globalSearch: "🌎 Tìm kiếm toàn cầu",
+            communeSearch: "🔍 Tra cứu Sáp nhập 2025", dataSearch: "📍 Tìm trong dữ liệu", stats: "📊 Thống kê",
+            list: "📃 Danh sách", total: "Tổng:", points: "điểm",
+            searchGlobalPlaceholder: "Tìm địa điểm bất kỳ...", searchCommunePlaceholder: "Nhập tên xã cũ/mới...",
+            searchDataPlaceholder: "Nhập tên địa điểm...", optAll: "🏠 Tất cả loại hình", btnStart: "BẮT ĐẦU KHÁM PHÁ",
+            welcomeTitle: "BẢN ĐỒ SỐ GIÁO DỤC", welcomeDesc: "Phiên bản v8.8 - Show All Boundaries",
+            tabInfo: "Thông tin", tabVideo: "Video", tabItinerary: "Hành trình",
+            btnSpeak: "Đọc", btnShare: "Chia sẻ", btnReport: "Báo sai", btnClose: "Đóng",
+            detailTitle: "Thông tin Đơn vị Hành chính", newName: "Tên Mới", merged: "Sáp nhập từ", area: "Diện tích", pop: "Dân số",
+            flyBtn: "📍 DI CHUYỂN ĐẾN VỊ TRÍ", helpTitle: "Hướng dẫn",
+            help1: "1. <b>Tìm kiếm:</b> Dùng bảng bên trái để tìm xã sáp nhập hoặc địa điểm.",
+            help2: "2. <b>Xem chi tiết:</b> Bấm vào điểm trên bản đồ.",
+            help3: "3. <b>Công cụ:</b> Thanh bên phải: đo đạc, chỉ đường, 3D.",
+            btnUnderstood: "Đã hiểu", dirTitle: "🚗 Chỉ đường",
+            toolLang: "English", toolHelp: "Hướng dẫn", toolQuiz: "Trò chơi", toolMap: "Đổi bản đồ",
+            tool3D: "Bật 3D", tool3DOff: "Tắt 3D", toolDir: "Chỉ đường", toolNear: "Quanh tôi", toolMeasure: "Đo đạc", toolHeat: "Bản đồ nhiệt",
+            quizTitle: "Hỏi đáp & Trò chơi", quizHistory: "Lịch sử Tuyên Quang", quizTourism: "Thử tài Du lịch", quizCulture: "Văn hóa Dân tộc", quizGeo: "Địa lý Địa phương"
+            
+        },
+        en: {
+            headerTitle: "TUYEN QUANG DIGITAL MAP", headerSub: "Culture - Tourism - Education", globalSearch: "🌎 Global Search",
+            communeSearch: "🔍 Merger Lookup 2025", dataSearch: "📍 Search Data", stats: "📊 Statistics",
+            list: "📃 List", total: "Total:", points: "points",
+            searchGlobalPlaceholder: "Search any location...", searchCommunePlaceholder: "Enter old/new commune name...",
+            searchDataPlaceholder: "Enter location name...", optAll: "🏠 All Categories", btnStart: "START EXPLORING",
+            welcomeTitle: "DIGITAL EDUCATION MAP", welcomeDesc: "Version 8.8 - Show All Boundaries",
+            tabInfo: "Info", tabVideo: "Video", tabItinerary: "Itinerary",
+            btnSpeak: "Speak", btnShare: "Share", btnReport: "Report", btnClose: "Close",
+            detailTitle: "Administrative Unit Info", newName: "New Name", merged: "Merged From", area: "Area", pop: "Population",
+            flyBtn: "📍 FLY TO LOCATION", helpTitle: "Instructions",
+            help1: "1. <b>Search:</b> Use left panel to find communes or places.",
+            help2: "2. <b>Details:</b> Click a point on the map.",
+            help3: "3. <b>Tools:</b> Right bar: measure, directions, 3D.",
+            btnUnderstood: "Understood", dirTitle: "🚗 Directions",
+            toolLang: "Tiếng Việt", toolHelp: "Help", toolQuiz: "Quiz/Game", toolMap: "Map Style",
+            tool3D: "3D Mode", tool3DOff: "2D Mode", toolDir: "Directions", toolNear: "Nearby", toolMeasure: "Measure", toolHeat: "Heatmap",
+            quizTitle: "Quiz & Games", quizHistory: "Tuyen Quang History", quizTourism: "Tourism Challenge", quizCulture: "Ethnic Culture", quizGeo: "Local Geography"
+        }
+    };
+
+    function changeLanguage() {
+        currentLang = currentLang === 'vi' ? 'en' : 'vi';
+        const t = langData[currentLang];
+        const btnIcon = document.querySelector('#btn-lang .tool-icon');
+        if (currentLang === 'vi') { btnIcon.innerText = '🇬🇧'; } else { btnIcon.innerText = '🇻🇳'; }
+
+        document.getElementById('lbl-header-title').innerText = t.headerTitle; document.getElementById('lbl-header-sub').innerText = t.headerSub;
+        document.getElementById('lbl-global-search').innerText = t.globalSearch; document.getElementById('lbl-commune-search').innerText = t.communeSearch;
+        document.getElementById('lbl-data-search').innerText = t.dataSearch; document.getElementById('lbl-stats').innerText = t.stats;
+        document.getElementById('lbl-total').innerText = t.total; document.getElementById('lbl-points').innerText = t.points;
+        document.getElementById('opt-all').innerText = t.optAll; document.getElementById('btn-start').innerText = t.btnStart;
+        document.getElementById('welcome-title').innerText = t.welcomeTitle; document.getElementById('welcome-desc').innerText = t.welcomeDesc;
+        document.getElementById('tab-lbl-info').innerText = t.tabInfo; document.getElementById('tab-lbl-video').innerText = t.tabVideo;
+        document.getElementById('tab-lbl-itinerary').innerText = t.tabItinerary; document.getElementById('lbl-speak').innerText = t.btnSpeak;
+        document.getElementById('lbl-share').innerText = t.btnShare; document.getElementById('lbl-report').innerText = t.btnReport;
+        document.getElementById('lbl-close').innerText = t.btnClose;
+        document.getElementById('lbl-detail-title').innerText = t.detailTitle; document.getElementById('lbl-new-name').innerText = t.newName;
+        document.getElementById('lbl-merged').innerText = t.merged; document.getElementById('lbl-area').innerText = t.area;
+        document.getElementById('lbl-pop').innerText = t.pop; document.getElementById('modal-fly-btn').innerText = t.flyBtn;
+        document.getElementById('lbl-help-title').innerText = t.helpTitle; document.getElementById('lbl-help-1').innerHTML = t.help1;
+        document.getElementById('lbl-help-2').innerHTML = t.help2; document.getElementById('lbl-help-3').innerHTML = t.help3;
+        document.getElementById('btn-understood').innerText = t.btnUnderstood; document.getElementById('lbl-dir-title').innerText = t.dirTitle;
+        document.getElementById('lbl-tool-lang').innerText = t.toolLang; document.getElementById('lbl-tool-help').innerText = t.toolHelp;
+        document.getElementById('lbl-tool-quiz').innerText = t.toolQuiz; document.getElementById('lbl-tool-map').innerText = t.toolMap;
+        document.getElementById('lbl-tool-3d').innerText = is3DEnabled ? t.tool3DOff : t.tool3D;
+        document.getElementById('lbl-tool-dir').innerText = t.toolDir; document.getElementById('lbl-tool-near').innerText = t.toolNear;
+        document.getElementById('lbl-tool-measure').innerText = t.toolMeasure; document.getElementById('lbl-tool-heat').innerText = t.toolHeat;
+
+        document.getElementById('lbl-quiz-title').innerText = t.quizTitle;
+
+        document.getElementById('old-name-input').placeholder = t.searchCommunePlaceholder; document.getElementById('search-input').placeholder = t.searchDataPlaceholder;
+        document.querySelector('.mapboxgl-ctrl-geocoder--input').placeholder = t.searchGlobalPlaceholder;
+        if (cachedGeoJSON) performFilter(); 
+    }
+    
+    function openQuiz() { document.getElementById('quiz-modal').style.display = 'flex'; }
+
+    map.on('load', () => {
+        map.addSource('mapbox-dem', { 'type': 'raster-dem', 'url': 'mapbox://mapbox.mapbox-terrain-dem-v1', 'tileSize': 512, 'maxzoom': 14 });
+        map.addSource('boundary-highlight', { 'type': 'geojson', 'data': { 'type': 'FeatureCollection', 'features': [] } });
+        map.addLayer({ 'id': 'boundary-fill', 'type': 'fill', 'source': 'boundary-highlight', 'layout': {}, 'paint': { 'fill-color': '#ff00ff', 'fill-opacity': 0.1 } }); // Mờ hơn chút (0.2)
+        map.addLayer({ 'id': 'boundary-line', 'type': 'line', 'source': 'boundary-highlight', 'layout': {}, 'paint': { 'line-color': '#ffff00', 'line-width': 2 } }); // Viền vàng
+
+        fetch('https://gist.githubusercontent.com/nguyenhongdanxm/0c1a83b7bf28950244a9a58dee9b1b99/raw/1a1bbf3f6578e39ad8df6785a9090452a2d5a2c6/tqmap')
+            .then(r => r.json())
+            .then(d => {
+                boundaryData = d;
+                map.getSource('boundary-highlight').setData(d);
+                map.fitBounds(turf.bbox(d), { padding: 50 });
+            });
+
+        fetch('https://raw.githubusercontent.com/daohoangson/dvhcvn/master/data/08.json');
+        // DÒNG NÀY GỌI HÀM MỚI
+loadData(); loadLookup(); setupVoiceSearch(); loadAllData();
+        
+    });
+    
+
+    function toggleSidebar() {
+        const sb = document.getElementById('sidebar');
+        const btn = document.getElementById('sidebar-toggle-btn');
+        sb.classList.toggle('collapsed');
+        btn.innerText = sb.classList.contains('collapsed') ? '▶' : '◀';
+        if(window.innerWidth <= 768) sb.classList.toggle('active');
+    }
+    
+    function openHelp() { document.getElementById('help-modal').style.display = 'flex'; }
+    
+    function switchBaseMap() {
+        const isSat = map.getStyle().name.includes('Satellite');
+        map.setStyle(isSat ? 'mapbox://styles/mapbox/streets-v11' : 'mapbox://styles/mapbox/satellite-streets-v11');
+        map.once('style.load', () => { 
+            if(cachedGeoJSON) addLayers(cachedGeoJSON); 
+            if(boundaryData) map.getSource('boundary-highlight').setData(boundaryData); // Re-draw boundary after style switch
+            if(is3DEnabled) map.setTerrain({ 'source': 'mapbox-dem', 'exaggeration': 1.5 }); 
+        });
+    }
+
+    function toggle3D() {
+        is3DEnabled = !is3DEnabled;
+        const btn = document.getElementById('btn-3d');
+        const lbl = document.getElementById('lbl-tool-3d');
+        const t = langData[currentLang];
+        if (is3DEnabled) {
+            lbl.innerText = t.tool3DOff;
+            btn.style.color = "#005a9c"; map.setTerrain({ 'source': 'mapbox-dem', 'exaggeration': 1.5 }); map.easeTo({ pitch: 60 });
+        } else {
+            lbl.innerText = t.tool3D;
+            btn.style.color = "#444"; map.setTerrain(null); map.easeTo({ pitch: 0 });
+        }
+    }
+    
+    function toggleHeatmap() {
+        const v = map.getLayoutProperty('heatmap', 'visibility') === 'visible' ? 'none' : 'visible';
+        map.setLayoutProperty('heatmap', 'visibility', v);
+    }
+
+    function toggleDirections() {
+        const p = document.getElementById('directions-panel');
+        if (p.style.display === 'none') {
+            p.style.display = 'flex'; 
+        } else {
+            p.style.display = 'none'; 
+            if (directions) {
+                directions.removeRoutes();
+                directions.setOrigin([]);
+                directions.setDestination([]);
+                const inputs = document.querySelectorAll('.mapboxgl-ctrl-geocoder input');
+                inputs.forEach(i => i.value = '');
+            }
+        }
+    }
+
+    document.getElementById('btn-measure').onclick = () => { draw.changeMode('draw_line_string'); document.getElementById('btn-delete-measure').style.display='block'; };
+    function clearDraw() { draw.deleteAll(); document.getElementById('btn-delete-measure').style.display='none'; }
+
+    // --- INFO PANEL (FIXED SHOW) ---
+    
+    // ĐOẠN MÃ CẦN CẬP NHẬT TRONG showInfoPanel
+    
+function showInfoPanel(props, coords) {
+    if (window.parent !== window) window.parent.postMessage({type:'gddp-map-place',name:String(props.TenDiaDiem || '')},window.location.origin);
+    // Biến global để quản lý file MP3 đang phát
+      if (window.currentAudio) {
+        window.currentAudio.pause();
+        window.currentAudio.currentTime = 0;
+    }
+
+window.currentAudio = null;
+window.playMp3 = (url) => {
+    // Dừng nhạc cũ nếu có
+    if (currentAudio) {
+        currentAudio.pause();
+        currentAudio.currentTime = 0;
+    }
+    window.speechSynthesis.cancel(); // Dừng giọng đọc AI
+    
+    currentAudio = new Audio(new URL(url, 'https://noitruxinman.edu.vn/bandoso/').href);
+    currentAudio.play().catch(e => {
+        console.warn("Trình duyệt chặn tự động phát:", e);
+    });
+};
+    // 1. TỰ ĐỘNG PHÁT MP3 NGAY TẠI ĐÂY
+    if (props.LinkAudio) { // Dùng LinkAudio theo tên cột trong Sheet
+        window.playMp3(props.LinkAudio);
+    } else if (props.AudioLink) {
+        window.playMp3(props.AudioLink); // Dùng AudioLink (nếu bạn đặt tên cột là AudioLink)
+    }
+
+    // ... các dòng logic khác giữ nguyên ...
+
+    // Cần đảm bảo nút "Đọc" vẫn hoạt động như một nút phát lại/dự phòng
+    document.getElementById('btn-speak-panel').onclick = () => {
+        if (props.LinkAudio) window.playMp3(props.LinkAudio);
+        else window.readText(props.MoTa);
+    };
+
+    // ...
+
+
+    // 2. CẬP NHẬT THÔNG TIN VĂN BẢN
+    document.getElementById('info-title').innerText = props.TenDiaDiem;
+    document.getElementById('info-category').innerText = props.LoaiHinh;
+    document.getElementById('info-desc').innerText = props.MoTa || 'Đang cập nhật...';
+    document.getElementById('info-itinerary').innerText = props['Hành trình'] || props.HanhTrinh || 'Chưa có dữ liệu.';
+    
+    // 3. CẬP NHẬT ẢNH NỀN
+    const headerBg = document.getElementById('info-header-bg');
+    if(props.HinhAnh) headerBg.style.backgroundImage = `url('${props.HinhAnh}')`;
+    else headerBg.style.backgroundImage = 'linear-gradient(#ccc, #999)';
+
+    // 4. CẬP NHẬT VIDEO
+    const vidContainer = document.getElementById('info-video-container');
+    if(props.VideoLink) { vidContainer.replaceChildren(); try { const u=new URL(props.VideoLink); if(!['https:','http:'].includes(u.protocol)) throw Error('URL');const frame=document.createElement('iframe');frame.src=u.href;frame.allowFullscreen=true;frame.title='Video giới thiệu';vidContainer.append(frame); } catch { vidContainer.textContent='Liên kết video không hợp lệ.'; } }
+    else vidContainer.innerHTML = '<div style="padding:20px; text-align:center; color:#999">Không có video giới thiệu</div>';
+
+    // 5. GÁN SỰ KIỆN NÚT BẤM (Gồm cả nút Đọc dự phòng)
+    document.getElementById('btn-speak-panel').onclick = () => {
+        if (props.LinkAudio || props.AudioLink) window.playMp3(props.LinkAudio || props.AudioLink);
+        else window.readText(props.MoTa);
+    };
+    document.getElementById('btn-share-panel').onclick = () => window.shareLocation(coords[1], coords[0]);
+    document.getElementById('btn-report-panel').onclick = () => window.reportError(props.TenDiaDiem);
+
+    // 6. HIỂN THỊ PANEL
+    document.getElementById('info-panel').classList.add('active');
+    switchInfoTab('tab-info');
+    if(window.innerWidth <= 768) document.getElementById('sidebar').classList.remove('active');
+}
+
+ function closeInfoPanel() {
+    document.getElementById('info-panel').classList.remove('active');
+
+    if (window.currentAudio) {
+        window.currentAudio.pause();
+        window.currentAudio.currentTime = 0;
+    }
+
+    window.speechSynthesis.cancel();
+}
+
+    
+    function closeModal(id) {
+         document.getElementById(id).style.display = 'none';
+    }
+    
+    window.onbeforeunload = () => { window.speechSynthesis.cancel(); };
+
+    function switchInfoTab(tabId) {
+        const container = document.getElementById('info-panel');
+        container.querySelectorAll('.info-tab').forEach(t => t.classList.remove('active'));
+        container.querySelectorAll('.info-content').forEach(c => c.classList.remove('active'));
+        
+        if(tabId.includes('info')) {
+            container.querySelectorAll('.info-tab')[0].classList.add('active');
+            container.querySelectorAll('.info-content')[0].classList.add('active');
+        }
+        if(tabId.includes('video')) {
+            container.querySelectorAll('.info-tab')[1].classList.add('active');
+            container.querySelectorAll('.info-content')[1].classList.add('active');
+        }
+        if(tabId.includes('itinerary')) {
+            container.querySelectorAll('.info-tab')[2].classList.add('active');
+            container.querySelectorAll('.info-content')[2].classList.add('active');
+        }
+    }
+
+    // --- MAP INTERACTION (ĐÃ CẬP NHẬT ĐỂ TRÁNH XUNG ĐỘT VỚI GAME) ---
+    map.on('click', 'unclustered-point', (e) => {
+        if (typeof isGeoGameActive !== 'undefined' && isGeoGameActive) return; // Không hiện info panel nếu đang chơi game
+        const props = e.features[0].properties;
+        const coords = e.features[0].geometry.coordinates.slice();
+        showInfoPanel(props, coords);
+        map.flyTo({ center: coords, zoom: 16, pitch: 60, duration: 1500 });
+    });
+
+    // --- SMART MERGER SEARCH LOGIC ---
+    function drawCommuneBoundary(communeName) {
+        if (!boundaryData) return;
+        const cleanName = (str) => str ? str.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/xa|phuong|thi tran|huyen|tinh/g, '').replace(/[^a-zA-Z0-9]/g, '').trim() : "";
+        const searchInput = cleanName(communeName);
+        
+        let targetNewName = communeName; 
+        const entry = lookupData.find(i => cleanName(i.NewName) === searchInput || cleanName(i.OldName) === searchInput || (i.MergedFrom && cleanName(i.MergedFrom).includes(searchInput)));
+        
+        if (entry) {
+            targetNewName = entry.NewName; 
+        }
+
+        const related = [cleanName(targetNewName)]; 
+        lookupData.filter(i => cleanName(i.NewName) === cleanName(targetNewName)).forEach(g => {
+            related.push(cleanName(g.OldName));
+            if(g.MergedFrom) related.push(...g.MergedFrom.split(/,|và|va/).map(p=>cleanName(p)));
+        });
+
+        const targets = [...new Set(related)]; 
+
+        const matches = boundaryData.features.filter(f => {
+            const fName = cleanName(f.properties.NAME_3 || f.properties.Name || "");
+            return targets.some(t => fName === t || fName.includes(t));
+        });
+
+        if (matches.length > 0) {
+            const fc = { type: "FeatureCollection", features: matches };
+            map.getSource('boundary-highlight').setData(fc);
+            map.fitBounds(turf.bbox(fc), { padding: 100, animate: true });
+            if(is3DEnabled) map.easeTo({ pitch: 60 });
+        } else {
+            alert("Chưa có dữ liệu ranh giới cho xã này.");
+        }
+    }
+
+    function loadData() {
+        Papa.parse(googleSheetCsvUrl, { download: true, header: true, skipEmptyLines: true, complete: (res) => {
+            const features = res.data.filter(r => r.KinhDo && r.ViDo).map(r => ({ type: 'Feature', geometry: { type: 'Point', coordinates: [parseFloat(String(r.KinhDo).replace(',', '.')), parseFloat(String(r.ViDo).replace(',', '.'))] }, properties: r }));
+            cachedGeoJSON = { type: 'FeatureCollection', features: features };
+            addLayers(cachedGeoJSON); populateFilter(features); updateList(features); updateChart(features);
+        }});
+    }
+    function addLayers(data) {
+        if (map.getSource('places')) return;
+        map.addSource('places', { type: 'geojson', data: data, cluster: true, clusterRadius: 50 });
+        map.addLayer({ id: 'heatmap', type: 'heatmap', source: 'places', layout: { visibility: 'none' }, paint: { 'heatmap-intensity': 1, 'heatmap-color': ['interpolate', ['linear'], ['heatmap-density'], 0, 'rgba(0,0,255,0)', 1, 'red'] } });
+        map.addLayer({ id: 'clusters', type: 'circle', source: 'places', filter: ['has', 'point_count'], paint: { 'circle-color': '#51bbd6', 'circle-radius': 18 } });
+        map.addLayer({ id: 'cluster-count', type: 'symbol', source: 'places', filter: ['has', 'point_count'], layout: { 'text-field': '{point_count_abbreviated}', 'text-size': 12 } });
+        map.addLayer({ 
+            id: 'unclustered-point', type: 'symbol', source: 'places', filter: ['!', ['has', 'point_count']], 
+            layout: { 
+                'icon-image': [ 'match', ['get', 'LoaiHinh'],
+                    'Thắng cảnh', 'attraction-15', 'Di tích lịch sử', 'monument-15', 'Du lịch sinh thái', 'park-15', 'Làng nghề', 'art-gallery-15', 'Giáo dục', 'school-15', 'Di sản văn hoá tâm linh', 'place-of-worship-15', 'marker-15' ],
+                'icon-size': 1.5, 'text-field': ['get', 'TenDiaDiem'], 'text-offset': [0, 1.2], 'text-size': 11, 'text-anchor': 'top' 
+            }, 
+            paint: { 'text-color': '#333', 'text-halo-color': '#fff', 'text-halo-width': 2 } 
+        });
+    }
+    function loadLookup() { Papa.parse(lookupCsvUrl, { download: true, header: true, complete: (res) => { lookupData = res.data; } }); }
+
+    // UPDATED SEARCH LISTENER
+    document.getElementById('old-name-input').addEventListener('keyup', (e) => {
+        const val = e.target.value.toLowerCase().trim();
+        const resDiv = document.getElementById('lookup-result');
+        
+        if (val.length < 2) { resDiv.style.display = 'none'; return; }
+        
+        const match = lookupData.filter(i => {
+            const oldName = i.OldName ? i.OldName.toLowerCase() : '';
+            const newName = i.NewName ? i.NewName.toLowerCase() : '';
+            const merged = i.MergedFrom ? i.MergedFrom.toLowerCase() : '';
+            return oldName.includes(val) || newName.includes(val) || merged.includes(val);
+        });
+
+        if (match.length > 0) {
+            resDiv.innerHTML = match.slice(0,10).map(i => {
+                const siblings = lookupData.filter(x => x.NewName === i.NewName);
+                let oldNamesList = [];
+                siblings.forEach(s => {
+                    if (s.OldName) oldNamesList.push(s.OldName);
+                    if (s.MergedFrom) oldNamesList.push(s.MergedFrom);
+                });
+                const uniqueOldNames = [...new Set(oldNamesList)].filter(n => n);
+                const oldNamesStr = uniqueOldNames.length > 0 ? uniqueOldNames.join(', ') : 'Không có thay đổi';
+
+                return `<div class="lookup-item" onclick='showDetailLookup(${JSON.stringify(i)})'>
+                            <b>${i.NewName}</b> <br>
+                            <span style="font-size:11px; color:#666;">(Cũ: ${oldNamesStr})</span>
+                        </div>`;
+            }).join('');
+        } else {
+            resDiv.innerHTML = '<div style="padding:10px">Không tìm thấy</div>';
+        }
+        resDiv.style.display = 'block';
+    });
+
+    window.showDetailLookup = (item) => {
+        const siblings = lookupData.filter(x => x.NewName === item.NewName);
+        let oldNamesList = [];
+        siblings.forEach(s => {
+            if (s.OldName) oldNamesList.push(s.OldName);
+            if (s.MergedFrom) oldNamesList.push(s.MergedFrom);
+        });
+        const uniqueOldNames = [...new Set(oldNamesList)].filter(n => n);
+        const fullMergedFrom = uniqueOldNames.length > 0 ? uniqueOldNames.join(', ') : (item.MergedFrom || item.OldName);
+
+        document.getElementById('modal-new-name').innerText = item.NewName || '';
+        document.getElementById('modal-merged-from').innerText = fullMergedFrom; 
+        document.getElementById('modal-area').innerText = item.Area || 'Đang cập nhật';
+        document.getElementById('modal-population').innerText = item.Population || 'Đang cập nhật';
+        
+        drawCommuneBoundary(item.NewName);
+        
+        const btn = document.getElementById('modal-fly-btn');
+        if (item.Longitude && item.Latitude) {
+            btn.style.display = 'block';
+            btn.onclick = () => { 
+                map.flyTo({ center: [parseFloat(item.Longitude), parseFloat(item.Latitude)], zoom: 14 }); 
+                document.getElementById('detail-modal').style.display = 'none'; 
+            };
+        } else {
+             btn.style.display = 'none';
+        }
+        
+        document.getElementById('detail-modal').style.display = 'flex';
+        document.getElementById('lookup-result').style.display = 'none';
+    };
+
+    document.getElementById('search-input').addEventListener('input', performFilter);
+    function performFilter() {
+        if (!cachedGeoJSON) return;
+        const txt = document.getElementById('search-input').value.toLowerCase().trim();
+        const cat = document.getElementById('category-filter').value;
+        const filtered = cachedGeoJSON.features.filter(f => {
+            const name = (f.properties.TenDiaDiem||'').toLowerCase();
+            return name.includes(txt) && (cat === 'all' || f.properties.LoaiHinh === cat);
+        });
+        map.getSource('places').setData({ type: 'FeatureCollection', features: filtered });
+        updateList(filtered); updateChart(filtered);
+    }
+
+    function populateFilter(features) {
+        const s = document.getElementById('category-filter');
+        [...new Set(features.map(f=>f.properties.LoaiHinh))].forEach(t => {
+            const o = document.createElement('option'); o.value = t; o.innerText = t; s.appendChild(o);
+        });
+    }
+    function updateList(features, showDistance = false) {
+        document.getElementById('count-display').innerText = features.length;
+        document.getElementById('location-list').innerHTML = features.map(f => {
+            const idx = cachedGeoJSON.features.indexOf(f);
+            let distHtml = '';
+            if (showDistance && f.properties.distance) { distHtml = `<span class="location-distance">📍 Cách bạn ${f.properties.distance.toFixed(1)} km</span>`; }
+            return `<div class="location-item" onclick="openLocation(${idx})"><strong>${f.properties.TenDiaDiem}</strong><span>${f.properties.LoaiHinh}</span>${distHtml}</div>`;
+        }).join('');
+    }
+    window.openLocation = (idx) => {
+        const f = cachedGeoJSON.features[idx];
+        if(f) {
+            map.flyTo({ center: f.geometry.coordinates, zoom: 17, pitch: 60 });
+            showInfoPanel(f.properties, f.geometry.coordinates);
+        }
+    };
+
+    window.readText = (txt) => { window.speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(txt); u.lang='vi-VN'; window.speechSynthesis.speak(u); };
+
+    function findNearby() {
+
+    console.log("👉 findNearby() được gọi");
+
+    // Bước 1: yêu cầu định vị từ Mapbox
+    geolocateControl.trigger();
+
+    // Bước 2: Khi Mapbox lấy được tọa độ
+    geolocateControl.once("geolocate", (e) => {
+
+        console.log("📍 Đã nhận GPS từ Mapbox:", e);
+
+        const lng = e.coords.longitude;
+        const lat = e.coords.latitude;
+
+        const userPt = turf.point([lng, lat]);
+
+        if (!cachedGeoJSON) {
+            console.error("❌ cachedGeoJSON rỗng");
+            alert("Chưa tải xong dữ liệu!");
+            return;
+        }
+
+        // Tính khoảng cách đến tất cả điểm
+        const sorted = cachedGeoJSON.features.map(f => {
+            try {
+                f.properties.distance = turf.distance(
+                    userPt,
+                    turf.point(f.geometry.coordinates),
+                    { units: 'kilometers' }
+                );
+            } catch(err) {
+                console.error("Lỗi tính khoảng cách:", err, f);
+            }
+            return f;
+        }).sort((a, b) => a.properties.distance - b.properties.distance);
+
+        const top3 = sorted.slice(0, 3);
+
+        // Update layer
+        if (map.getSource("places")) {
+            map.getSource("places").setData({
+                type: "FeatureCollection",
+                features: top3
+            });
+        }
+
+        updateList(top3, true);
+
+        const points = [
+            userPt,
+            ...top3.map(f => turf.point(f.geometry.coordinates))
+        ];
+
+        const bounds = turf.bbox({
+            type: "FeatureCollection",
+            features: points
+        });
+
+        console.log("📦 fitBounds:", bounds);
+
+        map.fitBounds(bounds, {
+            padding: 100,
+            maxZoom: 16,
+            duration: 1200
+        });
+    });
+}
+
+
+    function updateChart(features) {
+        const ctx = document.getElementById('statsChart').getContext('2d');
+        const counts = {}; features.forEach(f => { const t = f.properties.LoaiHinh||'Khác'; counts[t] = (counts[t]||0)+1; });
+        document.getElementById('total-count-chart').innerText = features.length;
+        if(window.myChart) window.myChart.destroy();
+        window.myChart = new Chart(ctx, { type: 'doughnut', data: { labels: Object.keys(counts), datasets: [{ data: Object.values(counts), backgroundColor: ['#005a9c','#28a745','#dc3545','#ffc107','#17a2b8'] }] }, options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { position: 'right', labels: { boxWidth: 10 } } } } });
+    }
+    function setupVoiceSearch() { 
+        const btn = document.getElementById('btn-voice-record');
+        if ('webkitSpeechRecognition' in window) {
+            const rec = new webkitSpeechRecognition(); rec.lang = 'vi-VN';
+            btn.onclick = () => { rec.start(); btn.classList.add('listening'); };
+            rec.onresult = (e) => { document.getElementById('search-input').value = e.results[0][0].transcript; performFilter(); btn.classList.remove('listening'); };
+        } else btn.style.display = 'none';
+    }
+
+</script>
+<script>
+// =========================================
+// PHẦN LOGIC GAME (ĐÃ HỢP NHẤT VÀ SỬA LỖI CLICK)
+// =========================================
+
+// Khai báo các mảng rỗng để chứa dữ liệu từ sheet
+let historyData = [];
+let tourismData = [];
+let cultureGames = {}; // CHỨA DỮ LIỆU GHÉP ĐÔI THEO CHỦ ĐỀ
+let geoData = [];
+
+let currentGame = null;
+let currentQIndex = 0;
+let score = 0;
+let matchingSelected = null;
+let isGeoGameActive = false;
+let geoGameMarker = null;
+
+// Hàm hiển thị thông báo thay cho alert() (Không làm đơ màn hình)
+function showGeoGameNotification(message, isCorrect) {
+    const existing = document.getElementById('geo-game-notification');
+    if(existing) existing.remove();
+    
+    const div = document.createElement('div');
+    div.id = 'geo-game-notification';
+    div.style.cssText = `
+        position: absolute; top: 120px; left: 50%; transform: translateX(-50%); z-index: 200;
+        background: ${isCorrect ? '#d4edda' : '#f8d7da'}; 
+        color: ${isCorrect ? '#155724' : '#721c24'};
+        padding: 10px 20px; border-radius: 8px; font-weight: bold;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2); animation: fadeInOut 3s ease-out; text-align: center; min-width: 250px;
+    `;
+    div.innerHTML = message;
+    document.getElementById('map-container').appendChild(div);
+    
+    if (!document.getElementById('anim-style')) {
+        const style = document.createElement('style');
+        style.id = 'anim-style';
+        style.innerHTML = `@keyframes fadeInOut { 0% { opacity: 0; transform: translateX(-50%) translateY(20px); } 10% { opacity: 1; transform: translateX(-50%) translateY(0); } 90% { opacity: 1; transform: translateX(-50%) translateY(0); } 100% { opacity: 0; transform: translateX(-50%) translateY(-20px); } }`;
+        document.head.appendChild(style);
+    }
+
+    setTimeout(() => { if(div) div.remove(); }, 3000);
+}
+
+// *** HÀM QUAN TRỌNG: GÁN SỰ KIỆN CLICK (KHẮC PHỤC LỖI) ***
+function initGameEvents() {
+    const btnHist = document.getElementById('btn-game-history');
+    const btnTour = document.getElementById('btn-game-tourism');
+    const btnCult = document.getElementById('btn-game-culture');
+    const btnGeo = document.getElementById('btn-game-geo');
+
+    if(btnHist) btnHist.onclick = () => startQuizGame('history', historyData, '#d35400', '🏰 Lịch sử Tuyên Quang');
+    if(btnTour) btnTour.onclick = () => startQuizGame('tourism', tourismData, '#2980b9', '🏞️ Thử tài Du lịch');
+    
+    // ĐÂY LÀ DÒNG CHÍNH THỨC SỬ DỤNG LOGIC MỚI
+    if(btnCult) btnCult.onclick = () => openCultureThemeMenu(); 
+    
+    if(btnGeo) btnGeo.onclick = () => startGeoGame();
+}
+function loadAllData() { // Đổi tên hàm từ loadGameData thành loadAllData
+    if (typeof Papa === 'undefined') return; 
+    Papa.parse(googleSheetGameUrl, { 
+        download: true, 
+        header: true, 
+        skipEmptyLines: true, 
+        complete: (res) => {
+            const rawData = res.data;
+            
+            // Tải Dữ liệu Tài liệu (NEW LOGIC)
+            bookData = rawData.filter(r => r.Type === 'Textbook').map(r => ({
+                id: r.MatchID || r.Title, // Sử dụng MatchID hoặc Title làm ID
+                title: r.Title,
+                cat: r.Category,
+                cover: r.Cover || '📖',
+                desc: r.Description || '',
+                link: r.LinkURL // Thêm link tài liệu
+            }));
+
+            // Tải Dữ liệu Game (History, Tourism, Culture, Geo) - Giữ nguyên
+            historyData = rawData.filter(r => r.Type === 'History').map(r => ({
+                q: r.Question, options: [r.Option1, r.Option2, r.Option3], correct: parseInt(r.CorrectIndex), img: r.ImageLink
+            }));
+            tourismData = rawData.filter(r => r.Type === 'Tourism').map(r => ({
+                q: r.Question, options: [r.Option1, r.Option2, r.Option3], correct: parseInt(r.CorrectIndex), img: r.ImageLink
+            }));
+            // ... (Logic tải cultureGames và geoData giữ nguyên)
+            
+            const cultureRaw = rawData.filter(r => r.Type === 'Culture' && r.LeftText && r.Theme);
+            cultureGames = {};
+            cultureRaw.forEach(r => { 
+                //... (Logic gom nhóm cultureGames)
+                const theme = r.Theme.trim();
+                if (!cultureGames[theme]) {
+                    cultureGames[theme] = { left: [], right: [], totalPairs: 0 };
+                }
+                if (r.LeftText && r.MatchID) {
+                    cultureGames[theme].left.push({ id: r.MatchID, text: r.LeftText });
+                    cultureGames[theme].right.push({ id: r.RightItemID, img: r.RightImageLink, match: r.MatchID });
+                    cultureGames[theme].totalPairs++;
+                }
+            });
+
+            geoData = rawData.filter(r => r.Type === 'Geo' && r.Longitude && r.Latitude).map(r => ({
+                name: r.Name, coords: [parseFloat(r.Longitude), parseFloat(r.Latitude)], hint: r.Hint
+            }));
+
+            // Gán lại sự kiện click cho các nút menu game
+            initGameEvents();
+            filterBooks('all'); // Gọi lần đầu để hiển thị danh sách sách
+        }
+    });
+}
+
+// ----------------------------------------------------
+// LOGIC CHUNG VÀ TRẮC NGHIỆM (GIỮ NGUYÊN)
+// ----------------------------------------------------
+function openQuiz() { document.getElementById('quiz-modal').style.display = 'flex'; }
+function closeQuizModal() { document.getElementById('quiz-modal').style.display = 'none'; resetToGameMenu(); }
+function resetToGameMenu() { document.getElementById('quiz-menu-view').style.display = 'block'; document.getElementById('quiz-game-container').style.display = 'none'; if(isGeoGameActive) stopGeoGame(); }
+function switchToGameView() { document.getElementById('quiz-menu-view').style.display = 'none'; document.getElementById('quiz-game-container').style.display = 'block'; }
+function showEndScreen(total, themeColor) {
+    const container = document.getElementById('quiz-game-container');
+    let msg = score === total ? "Tuyệt vời! Bạn đã trả lời đúng tất cả." : `Bạn đã trả lời đúng ${score} trên ${total} câu.`;
+    container.innerHTML = `
+        <div class="detail-header" style="background: ${themeColor};"><span>🏁 Kết quả</span><span style="cursor:pointer" onclick="resetToGameMenu()">×</span></div>
+        <div style="padding: 30px; text-align: center;">
+            <h1 style="font-size: 4em; margin: 0; color: ${themeColor}">${score}/${total}</h1>
+            <p style="margin: 20px 0; color:#555;">${msg}</p>
+            <button class="fly-btn" style="background:${themeColor}" onclick="resetToGameMenu()">CHƠI TRÒ KHÁC</button>
+        </div>
+    `;
+}
+function startQuizGame(type, data, color, title) {
+    if (!data || data.length === 0) { showGeoGameNotification("Đang tải dữ liệu hoặc chưa có câu hỏi!", false); return; }
+    currentGame = type; currentQIndex = 0; score = 0;
+    renderQuizQuestion(data, color, title);
+    switchToGameView();
+}
+function renderQuizQuestion(data, color, title) {
+    const q = data[currentQIndex];
+    const container = document.getElementById('quiz-game-container');
+    
+    let questionContent = `<h3>${q.q}</h3>`;
+    if(q.img) questionContent = `<img src="${q.img}" style="width:100%; height:180px; object-fit:cover; border-radius:8px; margin-bottom:15px;">` + questionContent;
+
+    container.innerHTML = `
+        <div class="detail-header" style="background: ${color};"><span>${title} (${currentQIndex + 1}/${data.length})</span><span style="cursor:pointer" onclick="resetToGameMenu()">×</span></div>
+        <div style="padding: 20px;">
+            ${questionContent}
+            <div style="margin-top: 20px;">
+                ${q.options.map((opt, idx) => `<button class="quiz-option-btn" onclick="checkQuizAnswer(this, ${idx}, ${q.correct}, '${color}')">${opt}</button>`).join('')}
+            </div>
+        </div>
+    `;
+}
+function checkQuizAnswer(btn, selectedIdx, correctIdx, color) {
+    const btns = document.querySelectorAll('.quiz-option-btn');
+    btns.forEach(b => b.disabled = true); 
+
+    if (selectedIdx === correctIdx) {
+        btn.classList.add('correct'); score++;
+    } else {
+        btn.classList.add('wrong');
+        btns[correctIdx].classList.add('correct'); 
+    }
+
+    setTimeout(() => {
+        currentQIndex++;
+        const data = currentGame === 'history' ? historyData : tourismData;
+        if (currentQIndex < data.length) {
+            renderQuizQuestion(data, color, document.querySelector('.detail-header span').innerText.split(' (')[0]);
+        } else {
+            showEndScreen(data.length, color);
+        }
+    }, 1500);
+}
+
+// ----------------------------------------------------
+// LOGIC GHÉP ĐÔI (CHỦ ĐỀ)
+// ----------------------------------------------------
+function openCultureThemeMenu() {
+    const themes = Object.keys(cultureGames);
+    if (themes.length === 0) {
+        showGeoGameNotification("Chưa có chủ đề ghép đôi nào!", false);
+        return;
+    }
+    
+    const container = document.getElementById('quiz-game-container');
+    const title = langData[currentLang].quizCulture; 
+    
+    let htmlContent = `
+        <div class="detail-header" style="background: #8e44ad;">
+            <span>${title} - Chọn chủ đề</span>
+            <span style="cursor:pointer" onclick="resetToGameMenu()">×</span>
+        </div>
+        <div class="quiz-grid" style="grid-template-columns: 1fr;">
+    `;
+    
+    themes.forEach(theme => {
+        const gameSet = cultureGames[theme];
+        htmlContent += `
+            <div class="quiz-btn" style="text-align: left; background:#f0f8ff; border-color:#005a9c;" 
+                 onclick="startThemedMatchingGame('${theme}')">
+                 <span>👘</span> 
+                 <div><strong>${theme}</strong> (${gameSet.totalPairs} cặp)</div>
+            </div>
+        `;
+    });
+
+    htmlContent += `</div>`;
+    
+    container.innerHTML = htmlContent;
+    switchToGameView();
+}
+
+function startThemedMatchingGame(theme) {
+    const data = cultureGames[theme];
+    if (!data) return;
+    
+    const shuffledRight = [...data.right].sort(() => Math.random() - 0.5);
+    
+    currentGame = 'culture_' + theme; 
+    score = 0; 
+    matchingSelected = null;
+    
+    renderThemedMatchingGame(data.left, shuffledRight, theme, data.totalPairs);
+}
+function renderThemedMatchingGame(leftData, rightData, theme, total) {
+    const container = document.getElementById('quiz-game-container');
+
+    container.innerHTML = `
+        <div class="detail-header" style="background: #8e44ad; padding: 8px 15px;">
+            <span style="font-size: 14px;">👘 ${theme} (${total} cặp)</span>
+            <span style="cursor:pointer" onclick="openCultureThemeMenu()">×</span>
+        </div>
+        <div style="padding: 10px; max-height: 65vh; overflow-y: auto;">
+            <p style="text-align:center; color:Red; margin-bottom:10px; font-size: 14px;">Bạn hãy chọn cặp tương ứng ở hai cột (Nội dung ghép với ảnh).</p>
+            
+            <div class="matching-grid" style="display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 8px; align-items: stretch;">
+                
+                <div style="display:flex; flex-direction:column; gap:8px;">
+                    ${leftData.map(item => `
+                        <div class="match-item left" 
+                             data-id="${item.id}" 
+                             data-theme="${theme}" 
+                             style="flex: 1; min-height: 50px; display: flex; align-items: center; justify-content: center; padding: 5px; font-size: 14px; line-height: 1.2; border: 1px solid #ddd; border-radius: 6px; cursor: pointer; transition: 0.2s; text-align: center;" 
+                             onclick="selectMatchItem(this, 'left')">
+                             ${item.text}
+                        </div>`).join('')}
+                </div>
+
+                <div style="display:flex; flex-direction:column; gap:8px;">
+                    ${rightData.map(item => `
+                        <div class="match-item right" 
+                             data-id="${item.id}" 
+                             data-match="${item.match}" 
+                             data-theme="${theme}" 
+                             style="flex: 1; min-height: 50px; padding: 4px; text-align: center; border: 1px solid #ddd; border-radius: 6px; cursor: pointer; transition: 0.2s; display: flex; flex-direction: column; justify-content: center; align-items: center;" 
+                             onclick="selectMatchItem(this, 'right')">
+                             
+                             <div style="width: 70%; aspect-ratio: 16/9; overflow: hidden; border-radius: 3px; background: #f0f0f0;">
+                                <img src="${item.img || 'https://placehold.co/400x225'}" 
+                                     style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                             </div>
+                             <span style="font-size: 9px; margin-top: 2px; color: #888;">Hình ảnh tương ứng</span>
+                        </div>`).join('')}
+                </div>
+            </div>
+        </div>
+    `;
+}
+function selectMatchItem(el, side) {
+    if(el.classList.contains('matched')) return;
+    const currentTheme = el.getAttribute('data-theme');
+    
+    if(matchingSelected && matchingSelected.el === el) {
+        el.classList.remove('selected');
+        matchingSelected = null;
+        return;
+    }
+
+    if(matchingSelected && matchingSelected.side === side) {
+        matchingSelected.el.classList.remove('selected');
+        el.classList.add('selected');
+        matchingSelected = { el: el, side: side, id: el.getAttribute('data-id'), theme: currentTheme };
+        return;
+    }
+
+    el.classList.add('selected');
+
+    if (!matchingSelected) {
+        matchingSelected = { el: el, side: side, id: el.getAttribute('data-id'), theme: currentTheme };
+    } else {
+        if(matchingSelected.theme !== currentTheme) {
+             setTimeout(() => {
+                matchingSelected.el.classList.remove('selected');
+                el.classList.remove('selected');
+                matchingSelected = null;
+                showGeoGameNotification("Không thể ghép cặp giữa các chủ đề khác nhau!", false);
+            }, 500);
+            return;
+        }
+
+        const item1 = matchingSelected;
+        const item2 = { el: el, side: side, id: el.getAttribute('data-id'), match: el.getAttribute('data-match') };
+
+        let isCorrect = false;
+        if (item1.side === 'left') {
+             isCorrect = (item2.el.getAttribute('data-match') === item1.id);
+        } else {
+             isCorrect = (item1.el.getAttribute('data-match') === item2.id);
+        }
+
+        if (isCorrect) {
+            item1.el.classList.add('matched'); item1.el.classList.remove('selected');
+            item2.el.classList.add('matched'); item2.el.classList.remove('selected');
+            score++;
+            
+            const totalPairsInTheme = cultureGames[currentTheme].totalPairs;
+            const matchedCount = document.querySelectorAll(`.match-item.matched[data-theme="${currentTheme}"]`).length / 2;
+
+            if(matchedCount === totalPairsInTheme) {
+                 setTimeout(() => {
+                    showEndScreen(totalPairsInTheme, '#8e44ad');
+                 }, 1000);
+            }
+        } else {
+             setTimeout(() => {
+                 item1.el.classList.remove('selected');
+                 item2.el.classList.remove('selected');
+             }, 500);
+        }
+        matchingSelected = null; 
+    }
+}
+
+// ----------------------------------------------------
+// LOGIC GAME ĐỊA LÝ (GIỮ NGUYÊN)
+// ----------------------------------------------------
+function startGeoGame() {
+    if (!geoData || geoData.length === 0) { showGeoGameNotification("Đang tải dữ liệu bản đồ!", false); return; }
+    document.getElementById('quiz-modal').style.display = 'none'; 
+    isGeoGameActive = true;
+    currentGame = 'geo'; currentQIndex = 0; score = 0;
+    
+    const instrDiv = document.createElement('div');
+    instrDiv.id = 'geo-game-instruction';
+    instrDiv.innerHTML = `
+        <h3>🗺️ Thử thách Địa lý (Câu 1/${geoData.length})</h3>
+        <p id="geo-hint" style="font-weight:bold; font-size:15px; color:#333;">Hãy tìm trên bản đồ: ${geoData[0].name}</p>
+        <p style="font-style:italic;">(Gợi ý: ${geoData[0].hint})</p>
+        <button onclick="stopGeoGame()" style="margin-top:10px; padding:5px 10px; border:1px solid #ccc; background:white; cursor:pointer;">Thoát Game</button>
+    `;
+    document.getElementById('map-container').appendChild(instrDiv);
+    
+    map.flyTo({ center: [105.2, 22.3], zoom: 9 }); 
+}
+
+function stopGeoGame() {
+    isGeoGameActive = false;
+    if(geoGameMarker) geoGameMarker.remove();
+    document.getElementById('geo-game-instruction')?.remove();
+    document.getElementById('quiz-modal').style.display = 'flex'; 
+    resetToGameMenu();
+}
+//... (map.on('click') logic giữ nguyên)
+//... (các hàm khác giữ nguyên)
+
+</script>
+
+<script>
+   window.YGC_WIDGET_ID = "ab603f9f-8747-4b4e-9519-40bbcb02c461";
+   (function() {
+     var script = document.createElement('script');
+     script.src = "https://widget.yourgpt.ai/script.js";
+     script.id = 'yourgpt-chatbot';
+     document.body.appendChild(script);
+   })();
+   
+   // --- DỮ LIỆU SÁCH ---
+// Thay thế const bookData = [...] bằng khai báo biến rỗng
+let bookData = [];
+
+// --- HÀM MỞ BẢNG TÀI LIỆU ---
+function openTextbook() {
+    document.getElementById('textbook-modal').style.display = 'flex'; // Mở modal (dùng flex để căn giữa)
+    filterBooks('all'); // Mặc định hiện tất cả sách
+}
+
+
+// --- HÀM LỌC SÁCH THEO CẤP ---
+function filterBooks(cat) {
+    const list = document.getElementById('book-list');
+    // Đảm bảo bookData đã được tải xong
+    if (bookData.length === 0) { 
+        list.innerHTML = '<p style="text-align:center; width:100%; color:#999; padding:20px;">Đang tải dữ liệu hoặc chưa có tài liệu.</p>';
+        return;
+    }
+
+    const filtered = cat === 'all' ? bookData : bookData.filter(b => b.cat === cat);
+    
+    // Cập nhật trạng thái tab đang chọn (GIỮ NGUYÊN LOGIC CŨ)
+    const tabs = document.querySelectorAll('#textbook-modal .modal-tab');
+    tabs.forEach(t => t.classList.remove('active'));
+    const activeTab = Array.from(tabs).find(t => t.getAttribute('onclick').includes(cat));
+    if(activeTab) activeTab.classList.add('active');
+
+    // Tạo HTML cho danh sách sách (SỬ DỤNG LINK MỚI)
+    if (filtered.length === 0) {
+        list.innerHTML = '<p style="text-align:center; width:100%; color:#999; padding:20px;">Không tìm thấy tài liệu trong danh mục này.</p>';
+    } else {
+        list.innerHTML = filtered.map(b => `
+            <div class="book-card" onclick="openBookLink('${b.link}', '${b.title}')">
+                <div class="book-cover">${b.cover}</div>
+                <div class="book-title">${b.title}</div>
+            </div>
+        `).join('');
+    }
+}
+
+// HÀM MỚI để mở link tài liệu
+function openBookLink(link, title) {
+    if (link) {
+        window.open(link, '_blank');
+    } else {
+        showGeoGameNotification(`Tài liệu "${title}" chưa có đường dẫn.`, false);
+    }
+}
+
+function openSurveyModal() {
+    document.getElementById('survey-modal').style.display = 'flex';
+}
+function openSurveyForm() {
+    const surveyUrl = "https://forms.gle/nfg4vzTgay98ERcHA"; // <<< THAY THẾ LINK NÀY
+    window.open(surveyUrl, '_blank');
+    document.getElementById('survey-modal').style.display = 'none'; // Đóng Modal sau khi mở Form
+}
+window.playMp3 = (url) => {
+    if (window.currentAudio) {
+        window.currentAudio.pause();
+        window.currentAudio.currentTime = 0;
+    }
+
+    window.currentAudio = new Audio(new URL(url, 'https://noitruxinman.edu.vn/bandoso/').href);
+    
+    // Cố gắng phát và bắt lỗi nếu bị trình duyệt chặn
+    let playPromise = window.currentAudio.play();
+
+    if (playPromise !== undefined) {
+        playPromise.then(_ => {
+            console.log("Phát âm thanh thành công!");
+        }).catch(error => {
+            console.warn("Tự động phát bị chặn. Người dùng cần click vào bản đồ trước.");
+            // Có thể hiện một nút "Bật âm thanh" nhỏ nếu bị chặn
+        });
+    }
+};
+</script>
+
+<div id="textbook-modal" class="modal-overlay" style="display:none; z-index: 3000;">
+    <div class="center-modal" style="display:block; max-width:800px; width:95%;">
+        <div class="center-modal-header">
+            <span id="lbl-book-title">📚 Tài Liệu Giáo Dục</span>
+            <span class="center-modal-close" onclick="document.getElementById('textbook-modal').style.display='none'">×</span>
+        </div>
+        <div style="display:flex; background:#f8f9fa; border-bottom:1px solid #ddd;">
+            <div class="modal-tab active" onclick="filterBooks('all')">Tất cả</div>          
+            <div class="modal-tab" onclick="filterBooks('cap1')">Tiểu học</div>
+            <div class="modal-tab" onclick="filterBooks('cap2')">THCS</div>
+            <div class="modal-tab" onclick="filterBooks('cap3')">THPT</div>
+            <div class="modal-tab" onclick="filterBooks('cap0')">Chuyên đề</div>
+        </div>
+        <div class="modal-body" style="padding:0;">
+            <div class="book-grid" id="book-list">
+                            </div>
+        </div>
+    </div>
+
+</div>
+<div id="visit-box" style="
+    position: fixed;
+    bottom: 20px;
+    left:185px;
+   
+    padding: 10px 15px;
+    background: rgba(255,255,255,0.9);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    border-radius: 4px;
+    font-size:14px;
+    z-index: 999;">
+    👁️ Lượt truy cập: <span id="visit-count">Đang tải...</span>
+</div>
+
+<!-- Nút mở menu di động -->
+<button id="mobile-menu-toggle"
+        onclick="toggleRightMenu()"
+        style="
+            position: fixed;
+            top: 80px;
+            right: 15px;
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            background: #007aff;
+            color: white;
+            font-size: 24px;
+            border: none;
+            z-index: 9999;
+            display: none;
+        ">☰</button>
+
+
+<script>
+fetch('counter.php')
+.then(res => res.text())
+.then(data => {
+    document.getElementById("visit-count").innerText = data;
+});
+
+function toggleRightMenu() {
+    const menu = document.querySelector('.right-menu-container');
+    menu.classList.toggle('open');
+}
+
+</script>
+
+
+
+</body>
+</html>

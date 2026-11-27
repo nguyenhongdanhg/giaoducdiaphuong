@@ -1,0 +1,8 @@
+'use strict';
+(()=>{const $=id=>document.getElementById(id),links=JSON.parse($('mapLessonLinks').textContent),panel=$('relatedPanel');let currentName='';const norm=s=>s.trim().normalize('NFC').toLocaleLowerCase('vi');
+function show(open){panel.hidden=!open;$('toggleRelated').setAttribute('aria-expanded',String(open));}
+function render(name){const matches=name?links.filter(p=>norm(p.name)===norm(name)):links;const list=$('relatedLessons');list.replaceChildren();$('relatedContext').textContent=name?name:'Các địa điểm đã liên kết bài học';for(const p of matches){for(const l of p.lessons){const a=document.createElement('a');a.href='/bai-hoc.php?lesson='+encodeURIComponent(l.key);const small=document.createElement('small');small.textContent=p.name+' · Lớp '+l.grade;a.append(small,document.createTextNode(l.title));list.append(a);}}if(!list.children.length){const p=document.createElement('p');p.textContent='Địa điểm này chưa có bài học được liên kết. Toàn bộ thông tin vẫn xem trong bảng chi tiết của bản đồ.';list.append(p);}}
+$('toggleRelated').addEventListener('click',()=>{render(currentName);show(panel.hidden);});$('closeRelated').addEventListener('click',()=>show(false));
+window.addEventListener('message',e=>{if(e.origin!==location.origin||e.source!==$('fullMap').contentWindow||e.data?.type!=='gddp-map-place'||typeof e.data.name!=='string')return;currentName=e.data.name;render(currentName);if(!panel.hidden)show(true);});
+const lesson=new URLSearchParams(location.search).get('lesson');if(lesson){const match=links.find(p=>p.lessons.some(l=>l.key===lesson));currentName=match?.name||'';render(currentName);show(true);}
+})();

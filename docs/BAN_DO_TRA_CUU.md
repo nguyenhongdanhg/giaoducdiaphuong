@@ -27,3 +27,15 @@ Sau khi pull main, Deploy HEAD Commit để `.cpanel.yml` chép `public/`, `asse
 - Nền OSM tiêu chuẩn và nền HOT của OSM France, ghi nguồn luôn hiện. Sau 4 lỗi ảnh liên tiếp đầu phiên và chưa có ảnh thành công, chuyển một lần sang nền dự phòng; không lặp vô hạn. Có chọn nền và thử tải lại; sự kiện cũ không ghi đè trạng thái nền mới.
 - Đặt Referrer-Policy cho trang và ảnh bản đồ, giữ HTTP Referer phù hợp hướng dẫn OSM. Không proxy hoặc tải hàng loạt ảnh nền. OSM France dùng cho trang giáo dục công khai phi lợi nhuận, lưu lượng vừa phải: https://www.openstreetmap.fr/usage/ ; OSM: https://operations.osmfoundation.org/policies/tiles/ . Nếu mở rộng lưu lượng phải cấu hình nhà cung cấp phù hợp.
 - Tại thời điểm kiểm tra, nền OSM tải thành công trên trình duyệt kiểm thử, chưa tái hiện lỗi mạng của người dùng. Các kiểm tra mô phỏng đã bao gồm Canvas, chuyển nền, tải lại, hồi phục và bỏ qua sự kiện cũ. Cần Deploy để xác nhận thay đổi trên hosting; không sửa dữ liệu địa điểm/bài học trong đợt này.
+
+## Khôi phục bản đồ đầy đủ — 28/11/2026
+
+Đính chính phạm vi: bản tra cứu rút gọn không đáp ứng yêu cầu giữ nguyên tiện ích bản đồ hiện có. `/ban-do.php` nay là khung tích hợp bản đồ đầy đủ, iframe **cùng tên miền** `/bandoso/index.html`. Trang rút gọn được giữ tại `/ban-do-tra-cuu.php`, không còn thay thế bản đồ gốc.
+
+Nguồn đầy đủ lấy trực tiếp từ ZIP do người dùng cung cấp; giữ các thư viện Mapbox, Directions, Draw, Geocoder, Turf, Chart, PapaParse, ba CSV, nguồn ranh giới, bộ trò chơi, tài liệu, tra cứu sáp nhập, widget AI, thông tin/media và các công cụ gốc. Không đưa `.htaccess` PHP5.6 vào hosting. Cấu hình Mapbox `pk.` và ID widget là cấu hình công khai sẵn trong mã trình duyệt gốc, giữ để khôi phục hoạt động; không có khóa API AI bí mật. Cần quản trị cấu hình giới hạn tên miền token tại nhà cung cấp khi cần. Backend AI vẫn thuộc dịch vụ gốc, không tuyên bố là AI đã được kiểm duyệt theo giáo trình GDĐP.
+
+Audio tương đối được giải theo URL hosting gốc để tiếp tục dùng 9 MP3 chưa sao chép vào GitHub. Bộ đếm gọi endpoint công khai cố định trên hosting gốc qua PHP, có timeout và trạng thái thiếu dữ liệu an toàn. Sửa nút đọc để ưu tiên `LinkAudio` hoặc `AudioLink`; nhúng video bằng DOM thay vì nối HTML. Đổi dấu phẩy thập phân trước khi đọc số tọa độ, không suy đoán sửa địa điểm.
+
+Bản đồ gốc chặn nhúng khác miền bằng X-Frame-Options SAMEORIGIN, nên không nhúng trực tiếp noitruxinman.edu.vn. Bản sao trên cùng tên miền giúp khung hoạt động và truyền tên điểm đã chọn qua postMessage, kiểm tra origin + source. Bảng bài học mở từ nút header, cập nhật theo địa điểm đã chọn; quan hệ bài vẫn được khai báo rõ. Chưa có màn hình quản trị ánh xạ, chưa đồng bộ nội dung của ba Sheets vào MySQL và chưa xác minh địa danh/mô tả/tọa độ nguồn. Không thay đổi dữ liệu nguồn hoặc trạng thái duyệt bài học.
+
+Kiểm tra giữ toàn bộ hàm/cấu hình dữ liệu chính và cú pháp script đã đạt. Cần Pull + Deploy để thử Mapbox, ảnh, audio, Sheets và widget trên hosting thực. Bản đồ đầy đủ phụ thuộc các dịch vụ ngoài như bản gốc.
