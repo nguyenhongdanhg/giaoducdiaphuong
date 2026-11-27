@@ -1,5 +1,5 @@
 <?php
-require file_exists(__DIR__.'/config/config.php')?__DIR__.'/config/config.php':dirname(__DIR__).'/config/config.php';
+require_once file_exists(__DIR__.'/config/config.php')?__DIR__.'/config/config.php':dirname(__DIR__).'/config/config.php';
 require_once file_exists(__DIR__.'/inc/digital_lessons.php')?__DIR__.'/inc/digital_lessons.php':dirname(__DIR__).'/inc/digital_lessons.php';
 $grade=(int)($_GET['lop']??0);if($grade<0||$grade>12)$grade=0;
 $topicId=(string)($_GET['chu-de']??'');$selected=$topicId!==''?digital_topic($topicId):null;
