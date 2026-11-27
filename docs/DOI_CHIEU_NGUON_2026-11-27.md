@@ -1,6 +1,6 @@
 # Đối chiếu sách nguồn ngày 27/11/2026
 
-Đã tiếp nhận 24 PDF HG1–HG12, TQ1–TQ12 từ thư mục Drive do chủ dự án cung cấp. SOURCE_BOOKS.json ghi mã tài liệu, số trang PDF, SHA-256, liên kết nguồn. “Trang PDF” tính cả bìa/quyết định; không đồng nhất số trang in.
+Đã tiếp nhận 24 PDF HG1–HG12, TQ1–TQ12 từ thư mục Drive do chủ dự án cung cấp. SOURCE_BOOKS.json ghi mã tài liệu, số trang PDF và đường dẫn ảnh tham khảo trong hệ thống. “Trang PDF” tính cả bìa/quyết định; không đồng nhất số trang in.
 
 ## Đợt sửa hiện tại
 

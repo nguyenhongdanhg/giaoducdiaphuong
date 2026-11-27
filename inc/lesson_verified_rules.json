@@ -560,5 +560,80 @@
     ],
     "label": "Khôi phục ảnh kèn; tách chú thích khỏi văn bản cấu tạo",
     "source": "/assets/source-review/tq8-scan-14.jpg"
+  },
+  {
+    "grade": 8,
+    "before": [
+      "Trải qua hàng trăm năm tồn tại và phát triển, nghệ thuật trang trí hoa văn trên trang phục của đồng bào các dân tộc ở tỉnh Tuyên Quang luôn là một kho tàng nghệ thuật tạo hình, trang trí dân gian đặc sắc.",
+      "MỘT SỐ PHONG TỤC, TẬP QUÁN ỞTỈNH HÀ GIANG"
+    ],
+    "after": [
+      {
+        "type": "paragraph",
+        "text": "Trải qua hàng trăm năm tồn tại và phát triển, nghệ thuật trang trí hoa văn trên trang phục của đồng bào các dân tộc ở tỉnh Tuyên Quang luôn là một kho tàng nghệ thuật tạo hình, trang trí dân gian đặc sắc."
+      },
+      {
+        "type": "heading",
+        "text": "II. Tìm hiểu hoa văn trên trang phục truyền thống – phần nguồn còn thiếu"
+      },
+      {
+        "type": "callout",
+        "text": "BẢN ĐỐI CHIẾU ĐANG BIÊN TẬP. Khôi phục phần còn thiếu bằng trang scan TQ8, PDF 17–24 (trang in 14–21). Giữ nguyên để không làm mất hình, kiến thức và hoạt động. Địa danh, số liệu trong ảnh thuộc phạm vi nguồn trước sắp xếp; cần biên tập và kiểm chứng trước khi nghiệm thu."
+      },
+      {
+        "type": "image",
+        "url": "/assets/tham-khao/tq8/p-17.jpg",
+        "caption": "TQ8 · trang in 14 · trang PDF 17 · nguồn trước sắp xếp",
+        "source": "TQ8, chủ đề 2. Giữ đầy đủ phần hoa văn, luyện tập và vận dụng."
+      },
+      {
+        "type": "image",
+        "url": "/assets/tham-khao/tq8/p-18.jpg",
+        "caption": "TQ8 · trang in 15 · trang PDF 18 · nguồn trước sắp xếp",
+        "source": "TQ8, chủ đề 2. Giữ đầy đủ phần hoa văn, luyện tập và vận dụng."
+      },
+      {
+        "type": "image",
+        "url": "/assets/tham-khao/tq8/p-19.jpg",
+        "caption": "TQ8 · trang in 16 · trang PDF 19 · nguồn trước sắp xếp",
+        "source": "TQ8, chủ đề 2. Giữ đầy đủ phần hoa văn, luyện tập và vận dụng."
+      },
+      {
+        "type": "image",
+        "url": "/assets/tham-khao/tq8/p-20.jpg",
+        "caption": "TQ8 · trang in 17 · trang PDF 20 · nguồn trước sắp xếp",
+        "source": "TQ8, chủ đề 2. Giữ đầy đủ phần hoa văn, luyện tập và vận dụng."
+      },
+      {
+        "type": "image",
+        "url": "/assets/tham-khao/tq8/p-21.jpg",
+        "caption": "TQ8 · trang in 18 · trang PDF 21 · nguồn trước sắp xếp",
+        "source": "TQ8, chủ đề 2. Giữ đầy đủ phần hoa văn, luyện tập và vận dụng."
+      },
+      {
+        "type": "image",
+        "url": "/assets/tham-khao/tq8/p-22.jpg",
+        "caption": "TQ8 · trang in 19 · trang PDF 22 · nguồn trước sắp xếp",
+        "source": "TQ8, chủ đề 2. Giữ đầy đủ phần hoa văn, luyện tập và vận dụng."
+      },
+      {
+        "type": "image",
+        "url": "/assets/tham-khao/tq8/p-23.jpg",
+        "caption": "TQ8 · trang in 20 · trang PDF 23 · nguồn trước sắp xếp",
+        "source": "TQ8, chủ đề 2. Giữ đầy đủ phần hoa văn, luyện tập và vận dụng."
+      },
+      {
+        "type": "image",
+        "url": "/assets/tham-khao/tq8/p-24.jpg",
+        "caption": "TQ8 · trang in 21 · trang PDF 24 · nguồn trước sắp xếp",
+        "source": "TQ8, chủ đề 2. Giữ đầy đủ phần hoa văn, luyện tập và vận dụng."
+      },
+      {
+        "type": "heading",
+        "text": "Một số phong tục, tập quán (phạm vi Hà Giang trước sắp xếp)"
+      }
+    ],
+    "label": "Khôi phục phần hoa văn TQ8 bị bỏ thiếu bằng trang nguồn; giữ trạng thái đối chiếu",
+    "source": "/assets/tham-khao/tq8/p-17.jpg"
   }
 ]

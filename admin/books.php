@@ -1,5 +1,6 @@
 <?php
 require __DIR__.'/_bootstrap.php';
+require dirname(__DIR__).'/inc/reconciliation.php';
 require_role(['admin','bien_tap','kiem_duyet']);
 if ($_SERVER['REQUEST_METHOD']==='POST') admin_verify_csrf();
 
@@ -44,15 +45,20 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['book_id'], $_POST['ac
         if (in_array($act, ['duyet','xuat_ban'])) require_role(['admin','kiem_duyet']);
         [$from, $to] = $transitions[$act];
         $bid = (int)$_POST['book_id'];
-        // lưu phiên bản trước khi xuất bản
-        if ($act === 'xuat_ban') {
-            $g = db()->prepare("SELECT * FROM books WHERE id=?"); $g->execute([$bid]); $b = $g->fetch();
-            db()->prepare("INSERT INTO book_versions (book_id,snapshot,note,created_by) VALUES (?,?,?,?)")
-               ->execute([$bid, json_encode($b, JSON_UNESCAPED_UNICODE), 'xuat_ban', $_SESSION['uid']]);
-        }
-        db()->prepare("UPDATE books SET status=? WHERE id=? AND status=?")->execute([$to, $bid, $from]);
-        audit($act, 'book', $bid);
-        $msg = 'Đã chuyển trạng thái.';
+        try {
+            db()->beginTransaction();
+            $q=db()->prepare('SELECT * FROM books WHERE id=? FOR UPDATE');$q->execute([$bid]);$b=$q->fetch();
+            if(!$b||$b['status']!==$from)throw new RuntimeException('Trạng thái sách đã đổi. Tải lại trước khi thao tác.');
+            if(in_array($act,['duyet','xuat_ban'],true)){
+                $q=db()->prepare('SELECT p.*,b.grade_id FROM pages p JOIN books b ON b.id=p.book_id WHERE p.book_id=? ORDER BY p.page_no FOR UPDATE');$q->execute([$bid]);
+                $checks=reconciliation_gate($b,$q->fetchAll(),reconciliation_load($bid));
+                if($checks)throw new RuntimeException('Chưa đủ điều kiện nghiệm thu: '.implode(' ',$checks).' Mở Đối chiếu & hợp nhất để xử lý.');
+            }
+            if($act==='xuat_ban')db()->prepare('INSERT INTO book_versions (book_id,snapshot,note,created_by) VALUES (?,?,?,?)')->execute([$bid,json_encode($b,JSON_UNESCAPED_UNICODE),'xuat_ban',$_SESSION['uid']]);
+            db()->prepare('UPDATE books SET status=? WHERE id=? AND status=?')->execute([$to,$bid,$from]);
+            audit($act,'book',$bid);db()->commit();$msg='Đã chuyển trạng thái.';
+        } catch(Throwable $ex){if(db()->inTransaction())db()->rollBack();$err=$ex instanceof PDOException?'Không chuyển được trạng thái sách.':$ex->getMessage();}
+
     }
 }
 
@@ -156,3 +162,4 @@ flash($msg); flash($err, true);
 (()=>{const q=document.getElementById('librarySearch'),g=document.getElementById('libraryGrade'),st=document.getElementById('libraryStatus');function filter(){let n=0;document.querySelectorAll('[data-library-book]').forEach(row=>{row.hidden=!(row.textContent.toLowerCase().includes(q.value.toLowerCase())&&(!g.value||row.dataset.grade===g.value)&&(!st.value||row.dataset.state===st.value));if(!row.hidden)n++});document.getElementById('libraryCount').textContent=n+' sách phù hợp';}q.oninput=filter;g.onchange=filter;st.onchange=filter;filter()})();
 </script>
 <?php admin_footer();
+

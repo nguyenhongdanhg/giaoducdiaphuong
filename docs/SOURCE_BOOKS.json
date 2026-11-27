@@ -2,241 +2,121 @@
   {
     "key": "HG1",
     "pages": 25,
-    "native_pages": 25,
-    "ocr_pages": 0,
-    "size": 6463178,
-    "sha256": "5246fae7917817311bece51ae0304119b7e3657433b4dac53a9856c5415ffdcb",
-    "url": "https://drive.google.com/file/d/1S14tTRgSZx79xdNbgt204nl_tvk3svad/view",
-    "status": "inventoried; editorial comparison incomplete"
-  },
-  {
-    "key": "HG10",
-    "pages": 92,
-    "native_pages": 91,
-    "ocr_pages": 1,
-    "size": 3360442,
-    "sha256": "ac9c26508642db8434fc59d87e926f5eb18396d7437ea69f9185b3f95d3c8560",
-    "url": "https://drive.google.com/file/d/1K76L-3qyzgmQp_U13YXHxb7ZlZ9yGDnu/view",
-    "status": "inventoried; editorial comparison incomplete"
-  },
-  {
-    "key": "HG11",
-    "pages": 124,
-    "native_pages": 121,
-    "ocr_pages": 3,
-    "size": 11347414,
-    "sha256": "6802697dd4ab84e947084546cd59cf2c2ae265d9c9253e98cce33ad33d58b3d2",
-    "url": "https://drive.google.com/file/d/1kw9wAcmTVbNKq8LtLSRjAEP7FwMnfsSv/view",
-    "status": "inventoried; editorial comparison incomplete"
-  },
-  {
-    "key": "HG12",
-    "pages": 96,
-    "native_pages": 96,
-    "ocr_pages": 0,
-    "size": 12252428,
-    "sha256": "b3c1e1d2b67ba7ab22653b194024ab790f1104994b6db37a87f8bcbffeac2a20",
-    "url": "https://drive.google.com/file/d/142eVuKH3iBFG-8J4IjWUwDq31OsLSs2i/view",
-    "status": "inventoried; editorial comparison incomplete"
-  },
-  {
-    "key": "HG2",
-    "pages": 40,
-    "native_pages": 37,
-    "ocr_pages": 3,
-    "size": 30716051,
-    "sha256": "46dc73d835c68b70d03f0d5d251e89f419e1a31670831c7236c9f7966137f4c8",
-    "url": "https://drive.google.com/file/d/1BfcbcpWo_O4GbEiaJA5FmHy6CAXGOOSZ/view",
-    "status": "inventoried; editorial comparison incomplete"
-  },
-  {
-    "key": "HG3",
-    "pages": 44,
-    "native_pages": 44,
-    "ocr_pages": 0,
-    "size": 22868193,
-    "sha256": "3525ebede53adb37505f0662d2fd2253141dc3ac2759446b7b970131891312fc",
-    "url": "https://drive.google.com/file/d/1vAIeHRcVqqvDIbwZuWNGkCUlkadkJA42/view",
-    "status": "inventoried; editorial comparison incomplete"
-  },
-  {
-    "key": "HG4",
-    "pages": 66,
-    "native_pages": 66,
-    "ocr_pages": 0,
-    "size": 11000961,
-    "sha256": "d3df47076847fa8f9ee1f643ab9b4421b6ddd012b9f0b059d6cb0654e8a6a658",
-    "url": "https://drive.google.com/file/d/1i7ll-bu5zP-FMzviSipeiFYtM56C3qHT/view",
-    "status": "inventoried; editorial comparison incomplete"
-  },
-  {
-    "key": "HG5",
-    "pages": 55,
-    "native_pages": 55,
-    "ocr_pages": 0,
-    "size": 27676008,
-    "sha256": "c00e1d17d75b3e787a692465630c6fe33dec86fee6dd59ba07ef342c9d186251",
-    "url": "https://drive.google.com/file/d/1NrkKHKqTC8A45N2vHenTHe4Pjb5TbT21/view",
-    "status": "inventoried; editorial comparison incomplete"
-  },
-  {
-    "key": "HG6",
-    "pages": 76,
-    "native_pages": 73,
-    "ocr_pages": 3,
-    "size": 16011608,
-    "sha256": "4f7d145675066ad606d41be0bf957057244b4ba919438267da7ba305d8a3169f",
-    "url": "https://drive.google.com/file/d/1NeGvIct2iOJt_vjndzwKuPtnFN34BIK1/view",
-    "status": "inventoried; editorial comparison incomplete"
-  },
-  {
-    "key": "HG7",
-    "pages": 76,
-    "native_pages": 0,
-    "ocr_pages": 76,
-    "size": 55706768,
-    "sha256": "10635f2bb63ae59190eb2f8e07e1ceff7fc6bf421884369fa6d28b7c781d68c5",
-    "url": "https://drive.google.com/file/d/1iy3QaawTR_CMajRiA8mUlLOoPLiP43Td/view",
-    "status": "inventoried; editorial comparison incomplete"
-  },
-  {
-    "key": "HG8",
-    "pages": 76,
-    "native_pages": 0,
-    "ocr_pages": 76,
-    "size": 55727743,
-    "sha256": "b06c06124565f90734079193e3fcc14e2419f040f2ec8b8066af42a26e77efea",
-    "url": "https://drive.google.com/file/d/1lGdIfTINS7lFDuEKyqtzd2sC3hQNhtZr/view",
-    "status": "inventoried; editorial comparison incomplete"
-  },
-  {
-    "key": "HG9",
-    "pages": 84,
-    "native_pages": 0,
-    "ocr_pages": 84,
-    "size": 60360735,
-    "sha256": "b03beb29bd2d4ce116101ca00e7bc621e193edb481e8410e1d1bbdd2ccc7fa69",
-    "url": "https://drive.google.com/file/d/1ucuadzmnfMNlXEW496EAkuXFIdJaUDXx/view",
-    "status": "inventoried; editorial comparison incomplete"
+    "reference_path": "/assets/tham-khao/hg1/"
   },
   {
     "key": "TQ1",
     "pages": 40,
-    "native_pages": 36,
-    "ocr_pages": 4,
-    "size": 44495886,
-    "sha256": "c1161d82aa50c0739390f35789cee26aa26231308fc7bd0237b877f21e39c47c",
-    "url": "https://drive.google.com/file/d/12MwQWN8mGYxadfUGN2CtrGOK10B2TqjZ/view",
-    "status": "inventoried; editorial comparison incomplete"
+    "reference_path": "/assets/tham-khao/tq1/"
   },
   {
-    "key": "TQ10",
-    "pages": 89,
-    "native_pages": 87,
-    "ocr_pages": 2,
-    "size": 20975041,
-    "sha256": "7be6709ac5531ee46c895c8bbe494ab93597107ac813d4954e12ead64710254f",
-    "url": "https://drive.google.com/file/d/1uGOk-_Q67V9aSzutE-TKuP3YKMG7kLFZ/view",
-    "status": "inventoried; editorial comparison incomplete"
-  },
-  {
-    "key": "TQ11",
-    "pages": 85,
-    "native_pages": 0,
-    "ocr_pages": 85,
-    "size": 21335631,
-    "sha256": "02217e89bd8211ce50ca73a1ffcb0406c6a99f35be6de67438f83570ce3aab44",
-    "url": "https://drive.google.com/file/d/1ZG-rpREYfFx6WQ08cujUg4dpSj7WS61t/view",
-    "status": "inventoried; editorial comparison incomplete"
-  },
-  {
-    "key": "TQ12",
-    "pages": 83,
-    "native_pages": 82,
-    "ocr_pages": 1,
-    "size": 2414807,
-    "sha256": "12f8d91758dbf98dcf1e6705bb1aaaba0b5c91a0bf26613f800c9b4591871900",
-    "url": "https://drive.google.com/file/d/18qIsGnT1J5wNftHOj0D4MQVf0pAxMGa9/view",
-    "status": "inventoried; editorial comparison incomplete"
+    "key": "HG2",
+    "pages": 40,
+    "reference_path": "/assets/tham-khao/hg2/"
   },
   {
     "key": "TQ2",
     "pages": 43,
-    "native_pages": 35,
-    "ocr_pages": 8,
-    "size": 8855005,
-    "sha256": "e305212b9c0325b078bb43ddedb928b6c48e0f5c8a422dfe19d309908f760e8a",
-    "url": "https://drive.google.com/file/d/1gCAffXo7o2rxISBl5sGfISbRS4bB3Ti1/view",
-    "status": "inventoried; editorial comparison incomplete"
+    "reference_path": "/assets/tham-khao/tq2/"
+  },
+  {
+    "key": "HG3",
+    "pages": 44,
+    "reference_path": "/assets/tham-khao/hg3/"
   },
   {
     "key": "TQ3",
     "pages": 50,
-    "native_pages": 0,
-    "ocr_pages": 50,
-    "size": 10652182,
-    "sha256": "47b55c439cb5eabfb13927d99a2cfb5958083f0a0a8218c23042278e713a9c7f",
-    "url": "https://drive.google.com/file/d/1NoV39pnbf1geByhOadbx7UKRerynMATx/view",
-    "status": "inventoried; editorial comparison incomplete"
+    "reference_path": "/assets/tham-khao/tq3/"
+  },
+  {
+    "key": "HG4",
+    "pages": 66,
+    "reference_path": "/assets/tham-khao/hg4/"
   },
   {
     "key": "TQ4",
     "pages": 46,
-    "native_pages": 0,
-    "ocr_pages": 46,
-    "size": 11605914,
-    "sha256": "9be80197e07166700c8aca41c44ae3c1860733a58e26ace70e5afc52d08eeb5b",
-    "url": "https://drive.google.com/file/d/1lKOgn7k16l6lyjhnwI6v2VFX_F3nqT_1/view",
-    "status": "inventoried; editorial comparison incomplete"
+    "reference_path": "/assets/tham-khao/tq4/"
+  },
+  {
+    "key": "HG5",
+    "pages": 55,
+    "reference_path": "/assets/tham-khao/hg5/"
   },
   {
     "key": "TQ5",
     "pages": 46,
-    "native_pages": 0,
-    "ocr_pages": 46,
-    "size": 9140171,
-    "sha256": "bb79fda27f06b6c13d45592e632cf8411641de02f47d699a915d77ac815dbe26",
-    "url": "https://drive.google.com/file/d/18M3NcLGNQrxu2tjzbST7yrEkcTDcZl4s/view",
-    "status": "inventoried; editorial comparison incomplete"
+    "reference_path": "/assets/tham-khao/tq5/"
+  },
+  {
+    "key": "HG6",
+    "pages": 76,
+    "reference_path": "/assets/tham-khao/hg6/"
   },
   {
     "key": "TQ6",
     "pages": 88,
-    "native_pages": 86,
-    "ocr_pages": 2,
-    "size": 29245849,
-    "sha256": "00566970b13e8a279b8dadc76f3b39073af6b847ae0b071a80ca33980d379036",
-    "url": "https://drive.google.com/file/d/1mXFi3fW6378k4p0xyLgcYfwuPyCE9fI1/view",
-    "status": "inventoried; editorial comparison incomplete"
+    "reference_path": "/assets/tham-khao/tq6/"
+  },
+  {
+    "key": "HG7",
+    "pages": 76,
+    "reference_path": "/assets/tham-khao/hg7/"
   },
   {
     "key": "TQ7",
     "pages": 78,
-    "native_pages": 77,
-    "ocr_pages": 1,
-    "size": 17226745,
-    "sha256": "897347ef476d989661ee36854040604dba2f4686dd7a778f095ca5861001ced1",
-    "url": "https://drive.google.com/file/d/1xtKQKd0iggqS4Mvg9EF_LQ3ArAAuCKRc/view",
-    "status": "inventoried; editorial comparison incomplete"
+    "reference_path": "/assets/tham-khao/tq7/"
+  },
+  {
+    "key": "HG8",
+    "pages": 76,
+    "reference_path": "/assets/tham-khao/hg8/"
   },
   {
     "key": "TQ8",
     "pages": 101,
-    "native_pages": 0,
-    "ocr_pages": 101,
-    "size": 24648069,
-    "sha256": "7c121966bd0e4f727e8a7a07a943f7b9318fbb2e5cb519bee374dad4e6e94c88",
-    "url": "https://drive.google.com/file/d/1VByrEkTRQF4uWVAgzdYLuwxYcRV4PPQ5/view",
-    "status": "inventoried; editorial comparison incomplete"
+    "reference_path": "/assets/tham-khao/tq8/"
+  },
+  {
+    "key": "HG9",
+    "pages": 84,
+    "reference_path": "/assets/tham-khao/hg9/"
   },
   {
     "key": "TQ9",
     "pages": 91,
-    "native_pages": 88,
-    "ocr_pages": 3,
-    "size": 33886293,
-    "sha256": "a30da8dc3fb43906c73a682bb95011ff1d9e3c00d36ea65a47da02ee2d40a4a5",
-    "url": "https://drive.google.com/file/d/1IL5jiytjPgCAAh4jAMihSRqkV8Y8xEIn/view",
-    "status": "inventoried; editorial comparison incomplete"
+    "reference_path": "/assets/tham-khao/tq9/"
+  },
+  {
+    "key": "HG10",
+    "pages": 92,
+    "reference_path": "/assets/tham-khao/hg10/"
+  },
+  {
+    "key": "TQ10",
+    "pages": 89,
+    "reference_path": "/assets/tham-khao/tq10/"
+  },
+  {
+    "key": "HG11",
+    "pages": 124,
+    "reference_path": "/assets/tham-khao/hg11/"
+  },
+  {
+    "key": "TQ11",
+    "pages": 85,
+    "reference_path": "/assets/tham-khao/tq11/"
+  },
+  {
+    "key": "HG12",
+    "pages": 96,
+    "reference_path": "/assets/tham-khao/hg12/"
+  },
+  {
+    "key": "TQ12",
+    "pages": 83,
+    "reference_path": "/assets/tham-khao/tq12/"
   }
 ]

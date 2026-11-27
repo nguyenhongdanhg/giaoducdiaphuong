@@ -81,3 +81,9 @@ function lesson_editorial_plan(array $page): array {
     }
     return ['blocks'=>$new,'issues'=>$issues,'changes'=>$changes];
 }
+
+
+function lesson_known_source_mismatch(array $book,array $page): bool {
+    $content=(string)($page['content']??'');
+    return (int)($book['grade_id']??0)===9 && str_contains((string)($page['title']??''),'Đoàn kết') && str_contains($content,'TQ6') && str_contains($content,'HG6') && (str_contains($content,'nguyên thuỷ')||str_contains($content,'NGUYÊN TH'));
+}

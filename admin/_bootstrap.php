@@ -7,7 +7,7 @@ $U = ['name' => $_SESSION['name'], 'role' => $_SESSION['role']];
 function admin_header(string $title, string $active) {
     $U = $GLOBALS['U'];
     $groups = [
-        'Không gian làm việc'=>['dashboard'=>['◫','Tổng quan','dashboard.php'],'books'=>['📚','Sách & học liệu','books.php'],'pages'=>['✎','Soạn bài & trang sách','pages.php'],'text_review'=>['✓','Rà soát nội dung','text-review.php'],'media'=>['▦','Thư viện media','media.php']],
+        'Không gian làm việc'=>['dashboard'=>['◫','Tổng quan','dashboard.php'],'books'=>['📚','Sách & học liệu','books.php'],'pages'=>['✎','Soạn bài & trang sách','pages.php'],'text_review'=>['✓','Rà soát nội dung','text-review.php'],'reconciliation'=>['⇄','Đối chiếu & hợp nhất','reconciliation.php'],'media'=>['▦','Thư viện media','media.php']],
         'Học liệu bổ trợ'=>['places'=>['⌖','Địa điểm & bản đồ','places.php'],'questions'=>['?','Ngân hàng câu hỏi','questions.php']],
         'Quản lý hệ thống'=>['settings'=>['⚙','Cài đặt & công cụ','settings.php'],'home'=>['⌂','Nội dung trang chủ','home.php'],'brand'=>['◈','Bộ nhận diện','brand.php'],'ai'=>['✦','Công cụ AI','ai.php'],'users'=>['♙','Tài khoản & quyền','users.php'],'audit'=>['↺','Lịch sử thao tác','audit.php']],
     ];
@@ -15,7 +15,7 @@ function admin_header(string $title, string $active) {
 <title>'.e($title).' — Quản trị</title><link rel="stylesheet" href="/assets/css/style.css"><link rel="stylesheet" href="/assets/css/admin.css?v=2"></head>
 <body class="admin-body"><div class="admin-layout">
 <aside class="sidebar">
-  <div class="brand"><span class="mark">📖</span><span class="txt">Quản trị GDDP</span></div>';
+  <div class="brand"><span class="mark">📖</span><span class="txt">Quản trị GDĐP</span></div>';
     foreach ($groups as $label=>$items) {
         echo '<div class="nav-group-label">'.e($label).'</div>';
         foreach ($items as $key=>[$icon,$name,$href]) {
@@ -55,3 +55,4 @@ function admin_verify_csrf(): void {
         exit;
     }
 }
+

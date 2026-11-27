@@ -50,7 +50,7 @@ function block_sanitize($b): ?array {
         case 'image': case 'video': case 'audio':
             $url = trim((string)($b['url'] ?? ($b['text'] ?? '')));
             if ($url === '') return null;
-            return ['type' => $t, 'url' => $url, 'caption' => trim((string)($b['caption'] ?? ''))];
+            return ['type' => $t, 'url' => $url, 'caption' => trim((string)($b['caption'] ?? '')), 'source'=>trim((string)($b['source']??''))];
         case 'media_row':
             $items = [];
             foreach ((array)($b['items'] ?? []) as $it) {
@@ -396,6 +396,7 @@ function buildRow(block){
     body = `
       <input class="txt" data-field="url" placeholder="Dán URL ${hint} (https://…) hoặc chọn từ thư viện" value="${esc(block.url||'')}">
       <input class="txt" data-field="caption" placeholder="Chú thích dưới ${hint} (không bắt buộc)" value="${esc(block.caption||'')}">
+      <input class="txt" data-field="source" placeholder="Nguồn ảnh, trang sách hoặc tác giả" value="${esc(block.source||'')}">
       <div><button type="button" class="btn gray sm" data-act="pick">🗂 Chọn từ thư viện media</button></div>`;
   } else if (t === 'media_row') {
     body = mediaRowFields(block);
@@ -526,7 +527,7 @@ function collectBlock(row){
   const t = row.querySelector('select').value;
   const get = f => row.querySelector(`[data-field="${f}"]`)?.value ?? '';
   if (['title','heading','paragraph','quote','callout','list','table'].includes(t)) return {type:t, text:get('text')};
-  if (t === 'image' || t === 'video' || t === 'audio') return {type:t, url:get('url'), caption:get('caption')};
+  if (t === 'image' || t === 'video' || t === 'audio') return {type:t, url:get('url'), caption:get('caption'), source:get('source')};
   if (t === 'media_row') return collectMediaRow(row);
   if (t === 'gallery') {
     return {type:t, caption:get('caption'),
@@ -692,3 +693,4 @@ initWorkspace();
 </script>
 <?php endif; ?>
 <?php admin_footer(); ?>
+

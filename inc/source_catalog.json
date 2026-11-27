@@ -1,0 +1,4225 @@
+{
+  "version": "2026-11-27.1",
+  "sources": [
+    {
+      "key": "HG1",
+      "pages": 25,
+      "grade": 1,
+      "toc_pdf": 2,
+      "note": "Tên tài liệu và phạm vi nguồn trước sắp xếp được giữ để truy vết; không dùng số liệu cũ làm số liệu hiện tại. Mục lục ghi số trang không khớp nội dung; dùng vị trí trang PDF thực tế. Một số trang PDF chứa hai trang in thuộc hai chủ đề."
+    },
+    {
+      "key": "TQ1",
+      "pages": 40,
+      "grade": 1,
+      "toc_pdf": 2,
+      "note": "Tên tài liệu và phạm vi nguồn trước sắp xếp được giữ để truy vết; không dùng số liệu cũ làm số liệu hiện tại."
+    },
+    {
+      "key": "HG2",
+      "pages": 40,
+      "grade": 2,
+      "toc_pdf": 4,
+      "note": "Tên tài liệu và phạm vi nguồn trước sắp xếp được giữ để truy vết; không dùng số liệu cũ làm số liệu hiện tại."
+    },
+    {
+      "key": "TQ2",
+      "pages": 43,
+      "grade": 2,
+      "toc_pdf": 5,
+      "note": "Tên tài liệu và phạm vi nguồn trước sắp xếp được giữ để truy vết; không dùng số liệu cũ làm số liệu hiện tại."
+    },
+    {
+      "key": "HG3",
+      "pages": 44,
+      "grade": 3,
+      "toc_pdf": 2,
+      "note": "Tên tài liệu và phạm vi nguồn trước sắp xếp được giữ để truy vết; không dùng số liệu cũ làm số liệu hiện tại."
+    },
+    {
+      "key": "TQ3",
+      "pages": 50,
+      "grade": 3,
+      "toc_pdf": 5,
+      "note": "Tên tài liệu và phạm vi nguồn trước sắp xếp được giữ để truy vết; không dùng số liệu cũ làm số liệu hiện tại."
+    },
+    {
+      "key": "HG4",
+      "pages": 66,
+      "grade": 4,
+      "toc_pdf": 4,
+      "note": "Tên tài liệu và phạm vi nguồn trước sắp xếp được giữ để truy vết; không dùng số liệu cũ làm số liệu hiện tại."
+    },
+    {
+      "key": "TQ4",
+      "pages": 46,
+      "grade": 4,
+      "toc_pdf": 5,
+      "note": "Tên tài liệu và phạm vi nguồn trước sắp xếp được giữ để truy vết; không dùng số liệu cũ làm số liệu hiện tại."
+    },
+    {
+      "key": "HG5",
+      "pages": 55,
+      "grade": 5,
+      "toc_pdf": 2,
+      "note": "Tên tài liệu và phạm vi nguồn trước sắp xếp được giữ để truy vết; không dùng số liệu cũ làm số liệu hiện tại."
+    },
+    {
+      "key": "TQ5",
+      "pages": 46,
+      "grade": 5,
+      "toc_pdf": 5,
+      "note": "Tên tài liệu và phạm vi nguồn trước sắp xếp được giữ để truy vết; không dùng số liệu cũ làm số liệu hiện tại."
+    },
+    {
+      "key": "HG6",
+      "pages": 76,
+      "grade": 6,
+      "toc_pdf": 4,
+      "note": "Tên tài liệu và phạm vi nguồn trước sắp xếp được giữ để truy vết; không dùng số liệu cũ làm số liệu hiện tại."
+    },
+    {
+      "key": "TQ6",
+      "pages": 88,
+      "grade": 6,
+      "toc_pdf": 2,
+      "note": "Tên tài liệu và phạm vi nguồn trước sắp xếp được giữ để truy vết; không dùng số liệu cũ làm số liệu hiện tại."
+    },
+    {
+      "key": "HG7",
+      "pages": 76,
+      "grade": 7,
+      "toc_pdf": 4,
+      "note": "Tên tài liệu và phạm vi nguồn trước sắp xếp được giữ để truy vết; không dùng số liệu cũ làm số liệu hiện tại."
+    },
+    {
+      "key": "TQ7",
+      "pages": 78,
+      "grade": 7,
+      "toc_pdf": 4,
+      "note": "Tên tài liệu và phạm vi nguồn trước sắp xếp được giữ để truy vết; không dùng số liệu cũ làm số liệu hiện tại."
+    },
+    {
+      "key": "HG8",
+      "pages": 76,
+      "grade": 8,
+      "toc_pdf": 4,
+      "note": "Tên tài liệu và phạm vi nguồn trước sắp xếp được giữ để truy vết; không dùng số liệu cũ làm số liệu hiện tại."
+    },
+    {
+      "key": "TQ8",
+      "pages": 101,
+      "grade": 8,
+      "toc_pdf": 7,
+      "note": "Tên tài liệu và phạm vi nguồn trước sắp xếp được giữ để truy vết; không dùng số liệu cũ làm số liệu hiện tại."
+    },
+    {
+      "key": "HG9",
+      "pages": 84,
+      "grade": 9,
+      "toc_pdf": 4,
+      "note": "Tên tài liệu và phạm vi nguồn trước sắp xếp được giữ để truy vết; không dùng số liệu cũ làm số liệu hiện tại."
+    },
+    {
+      "key": "TQ9",
+      "pages": 91,
+      "grade": 9,
+      "toc_pdf": 5,
+      "note": "Tên tài liệu và phạm vi nguồn trước sắp xếp được giữ để truy vết; không dùng số liệu cũ làm số liệu hiện tại."
+    },
+    {
+      "key": "HG10",
+      "pages": 92,
+      "grade": 10,
+      "toc_pdf": 2,
+      "note": "Tên tài liệu và phạm vi nguồn trước sắp xếp được giữ để truy vết; không dùng số liệu cũ làm số liệu hiện tại."
+    },
+    {
+      "key": "TQ10",
+      "pages": 89,
+      "grade": 10,
+      "toc_pdf": 4,
+      "note": "Tên tài liệu và phạm vi nguồn trước sắp xếp được giữ để truy vết; không dùng số liệu cũ làm số liệu hiện tại."
+    },
+    {
+      "key": "HG11",
+      "pages": 124,
+      "grade": 11,
+      "toc_pdf": 4,
+      "note": "Tên tài liệu và phạm vi nguồn trước sắp xếp được giữ để truy vết; không dùng số liệu cũ làm số liệu hiện tại."
+    },
+    {
+      "key": "TQ11",
+      "pages": 85,
+      "grade": 11,
+      "toc_pdf": 7,
+      "note": "Tên tài liệu và phạm vi nguồn trước sắp xếp được giữ để truy vết; không dùng số liệu cũ làm số liệu hiện tại."
+    },
+    {
+      "key": "HG12",
+      "pages": 96,
+      "grade": 12,
+      "toc_pdf": 2,
+      "note": "Tên tài liệu và phạm vi nguồn trước sắp xếp được giữ để truy vết; không dùng số liệu cũ làm số liệu hiện tại."
+    },
+    {
+      "key": "TQ12",
+      "pages": 83,
+      "grade": 12,
+      "toc_pdf": 5,
+      "note": "Tên tài liệu và phạm vi nguồn trước sắp xếp được giữ để truy vết; không dùng số liệu cũ làm số liệu hiện tại."
+    }
+  ],
+  "units": [
+    {
+      "id": "HG1.1",
+      "source": "HG1",
+      "grade": 1,
+      "number": 1,
+      "title": "Bản làng, khu phố em ở",
+      "printed_toc_start": 5,
+      "pdf_start": 3,
+      "pdf_end": 5,
+      "range_status": "actual_spread",
+      "group": "L1-quehuong",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG1.2",
+      "source": "HG1",
+      "grade": 1,
+      "number": 2,
+      "title": "Cảnh đẹp quê em",
+      "printed_toc_start": 12,
+      "pdf_start": 6,
+      "pdf_end": 8,
+      "range_status": "actual_spread",
+      "group": "L1-canhdep",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG1.3",
+      "source": "HG1",
+      "grade": 1,
+      "number": 3,
+      "title": "Di tích lịch sử quê hương",
+      "printed_toc_start": 18,
+      "pdf_start": 9,
+      "pdf_end": 11,
+      "range_status": "actual_spread",
+      "group": "L1-ditich",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG1.4",
+      "source": "HG1",
+      "grade": 1,
+      "number": 4,
+      "title": "Các dân tộc ở Hà Giang",
+      "printed_toc_start": 24,
+      "pdf_start": 12,
+      "pdf_end": 14,
+      "range_status": "actual_spread",
+      "group": "L1-dantoc",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG1.5",
+      "source": "HG1",
+      "grade": 1,
+      "number": 5,
+      "title": "Nghệ thuật truyền thống của Hà Giang",
+      "printed_toc_start": 30,
+      "pdf_start": 14,
+      "pdf_end": 17,
+      "range_status": "actual_spread",
+      "group": "L1-nghethuat",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG1.6",
+      "source": "HG1",
+      "grade": 1,
+      "number": 6,
+      "title": "Nghề đan lát",
+      "printed_toc_start": 36,
+      "pdf_start": 17,
+      "pdf_end": 19,
+      "range_status": "actual_spread",
+      "group": "L1-danlat",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG1.7",
+      "source": "HG1",
+      "grade": 1,
+      "number": 7,
+      "title": "Lễ hội quê em",
+      "printed_toc_start": 45,
+      "pdf_start": 20,
+      "pdf_end": 22,
+      "range_status": "actual_spread",
+      "group": "L1-lehoi",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG1.8",
+      "source": "HG1",
+      "grade": 1,
+      "number": 8,
+      "title": "Tham quan cảnh đẹp quê em",
+      "printed_toc_start": 51,
+      "pdf_start": 22,
+      "pdf_end": 25,
+      "range_status": "actual_spread",
+      "group": "L1-trainghiem",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ1.1",
+      "source": "TQ1",
+      "grade": 1,
+      "number": 1,
+      "title": "Quê hương em – Bản, làng, khu phố nơi em ở",
+      "printed_toc_start": 5,
+      "pdf_start": 5,
+      "pdf_end": 9,
+      "range_status": "toc_based",
+      "group": "L1-quehuong",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ1.2",
+      "source": "TQ1",
+      "grade": 1,
+      "number": 2,
+      "title": "Danh lam thắng cảnh – Cảnh đẹp quê em",
+      "printed_toc_start": 10,
+      "pdf_start": 10,
+      "pdf_end": 15,
+      "range_status": "toc_based",
+      "group": "L1-canhdep",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ1.3",
+      "source": "TQ1",
+      "grade": 1,
+      "number": 3,
+      "title": "Phong tục tập quán – Các dân tộc ở Tuyên Quang",
+      "printed_toc_start": 16,
+      "pdf_start": 16,
+      "pdf_end": 21,
+      "range_status": "toc_based",
+      "group": "L1-dantoc",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ1.4",
+      "source": "TQ1",
+      "grade": 1,
+      "number": 4,
+      "title": "Các loại hình nghệ thuật truyền thống – Nghệ thuật truyền thống",
+      "printed_toc_start": 22,
+      "pdf_start": 22,
+      "pdf_end": 27,
+      "range_status": "toc_based",
+      "group": "L1-nghethuat",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ1.5",
+      "source": "TQ1",
+      "grade": 1,
+      "number": 5,
+      "title": "Làng nghề truyền thống – Nghề đan lát",
+      "printed_toc_start": 28,
+      "pdf_start": 28,
+      "pdf_end": 31,
+      "range_status": "toc_based",
+      "group": "L1-danlat",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ1.6",
+      "source": "TQ1",
+      "grade": 1,
+      "number": 6,
+      "title": "Lễ hội truyền thống – Lễ hội quê em",
+      "printed_toc_start": 32,
+      "pdf_start": 32,
+      "pdf_end": 35,
+      "range_status": "toc_based",
+      "group": "L1-lehoi",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ1.7",
+      "source": "TQ1",
+      "grade": 1,
+      "number": 7,
+      "title": "Tham quan cảnh đẹp quê em",
+      "printed_toc_start": 36,
+      "pdf_start": 36,
+      "pdf_end": 40,
+      "range_status": "toc_based",
+      "group": "L1-trainghiem",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG2.1",
+      "source": "HG2",
+      "grade": 2,
+      "number": 1,
+      "title": "Xã, phường, thị trấn nơi em ở",
+      "printed_toc_start": 5,
+      "pdf_start": 5,
+      "pdf_end": 9,
+      "range_status": "toc_based",
+      "group": "L2-quehuong",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG2.2",
+      "source": "HG2",
+      "grade": 2,
+      "number": 2,
+      "title": "Ruộng bậc thang Hoàng Su Phì",
+      "printed_toc_start": 10,
+      "pdf_start": 10,
+      "pdf_end": 12,
+      "range_status": "toc_based",
+      "group": "L2-canhdep",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG2.3",
+      "source": "HG2",
+      "grade": 2,
+      "number": 3,
+      "title": "Phố cổ Đồng Văn",
+      "printed_toc_start": 13,
+      "pdf_start": 13,
+      "pdf_end": 17,
+      "range_status": "toc_based",
+      "group": "L2-phoco",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG2.4",
+      "source": "HG2",
+      "grade": 2,
+      "number": 4,
+      "title": "Nhà ở truyền thống của một số dân tộc ở Hà Giang",
+      "printed_toc_start": 18,
+      "pdf_start": 18,
+      "pdf_end": 22,
+      "range_status": "toc_based",
+      "group": "L2-nhao",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG2.5",
+      "source": "HG2",
+      "grade": 2,
+      "number": 5,
+      "title": "Nghệ thuật khèn",
+      "printed_toc_start": 23,
+      "pdf_start": 23,
+      "pdf_end": 26,
+      "range_status": "toc_based",
+      "group": "L2-nghethuat",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG2.6",
+      "source": "HG2",
+      "grade": 2,
+      "number": 6,
+      "title": "Nghề chạm bạc, nghề làm giấy bản",
+      "printed_toc_start": 27,
+      "pdf_start": 27,
+      "pdf_end": 31,
+      "range_status": "toc_based",
+      "group": "L2-nghe",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG2.7",
+      "source": "HG2",
+      "grade": 2,
+      "number": 7,
+      "title": "Lễ hội Lồng tồng",
+      "printed_toc_start": 32,
+      "pdf_start": 32,
+      "pdf_end": 34,
+      "range_status": "toc_based",
+      "group": "L2-lehoi",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG2.8",
+      "source": "HG2",
+      "grade": 2,
+      "number": 8,
+      "title": "Trải nghiệm nghề (làng nghề) quê hương em",
+      "printed_toc_start": 35,
+      "pdf_start": 35,
+      "pdf_end": 40,
+      "range_status": "toc_based",
+      "group": "L2-trainghiemnghe",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ2.1",
+      "source": "TQ2",
+      "grade": 2,
+      "number": 1,
+      "title": "Xã, phường, thị trấn nơi em ở",
+      "printed_toc_start": 5,
+      "pdf_start": 6,
+      "pdf_end": 11,
+      "range_status": "toc_based",
+      "group": "L2-quehuong",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ2.2",
+      "source": "TQ2",
+      "grade": 2,
+      "number": 2,
+      "title": "Động Tiên",
+      "printed_toc_start": 11,
+      "pdf_start": 12,
+      "pdf_end": 16,
+      "range_status": "toc_based",
+      "group": "L2-canhdep",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ2.3",
+      "source": "TQ2",
+      "grade": 2,
+      "number": 3,
+      "title": "Nghệ thuật trang trí trang phục truyền thống của người Dao Đỏ",
+      "printed_toc_start": 16,
+      "pdf_start": 17,
+      "pdf_end": 21,
+      "range_status": "toc_based",
+      "group": "L2-trangphuc",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ2.4",
+      "source": "TQ2",
+      "grade": 2,
+      "number": 4,
+      "title": "Nghề dệt thổ cẩm",
+      "printed_toc_start": 21,
+      "pdf_start": 22,
+      "pdf_end": 26,
+      "range_status": "toc_based",
+      "group": "L2-nghe",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ2.5",
+      "source": "TQ2",
+      "grade": 2,
+      "number": 5,
+      "title": "Lễ hội Lồng tồng của dân tộc Tày",
+      "printed_toc_start": 26,
+      "pdf_start": 27,
+      "pdf_end": 31,
+      "range_status": "toc_based",
+      "group": "L2-lehoi",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ2.6",
+      "source": "TQ2",
+      "grade": 2,
+      "number": 6,
+      "title": "Nhà ở của một số dân tộc ở Tuyên Quang",
+      "printed_toc_start": 31,
+      "pdf_start": 32,
+      "pdf_end": 36,
+      "range_status": "toc_based",
+      "group": "L2-nhao",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ2.7",
+      "source": "TQ2",
+      "grade": 2,
+      "number": 7,
+      "title": "Trải nghiệm một loại hình nghệ thuật truyền thống quê hương em",
+      "printed_toc_start": 36,
+      "pdf_start": 37,
+      "pdf_end": 43,
+      "range_status": "toc_based",
+      "group": "L2-trainghiemnghethuat",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG3.1",
+      "source": "HG3",
+      "grade": 3,
+      "number": 1,
+      "title": "Huyện, thành phố nơi em sinh sống",
+      "printed_toc_start": 5,
+      "pdf_start": 5,
+      "pdf_end": 10,
+      "range_status": "toc_based",
+      "group": "L3-quehuong",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG3.2",
+      "source": "HG3",
+      "grade": 3,
+      "number": 2,
+      "title": "Danh lam thắng cảnh Mã Pì Lèng",
+      "printed_toc_start": 11,
+      "pdf_start": 11,
+      "pdf_end": 14,
+      "range_status": "toc_based",
+      "group": "L3-canhdep",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG3.3",
+      "source": "HG3",
+      "grade": 3,
+      "number": 3,
+      "title": "Di tích kiến trúc nghệ thuật Khu nhà Vương",
+      "printed_toc_start": 15,
+      "pdf_start": 15,
+      "pdf_end": 19,
+      "range_status": "toc_based",
+      "group": "L3-ditich",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG3.4",
+      "source": "HG3",
+      "grade": 3,
+      "number": 4,
+      "title": "Trang phục truyền thống của một số dân tộc ở Hà Giang",
+      "printed_toc_start": 20,
+      "pdf_start": 20,
+      "pdf_end": 26,
+      "range_status": "toc_based",
+      "group": "L3-trangphuc",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG3.5",
+      "source": "HG3",
+      "grade": 3,
+      "number": 5,
+      "title": "Hát then dân tộc Tày, Nùng",
+      "printed_toc_start": 27,
+      "pdf_start": 27,
+      "pdf_end": 30,
+      "range_status": "toc_based",
+      "group": "L3-hatthen",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG3.6",
+      "source": "HG3",
+      "grade": 3,
+      "number": 6,
+      "title": "Nghề dệt vải lanh của người Mông",
+      "printed_toc_start": 31,
+      "pdf_start": 31,
+      "pdf_end": 35,
+      "range_status": "toc_based",
+      "group": "L3-nghe",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG3.7",
+      "source": "HG3",
+      "grade": 3,
+      "number": 7,
+      "title": "Lễ hội năm mới của người Giáy",
+      "printed_toc_start": 36,
+      "pdf_start": 36,
+      "pdf_end": 39,
+      "range_status": "toc_based",
+      "group": "L3-lehoi",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG3.8",
+      "source": "HG3",
+      "grade": 3,
+      "number": 8,
+      "title": "Trải nghiệm lễ hội của các dân tộc ở tỉnh Hà Giang",
+      "printed_toc_start": 40,
+      "pdf_start": 40,
+      "pdf_end": 44,
+      "range_status": "toc_based",
+      "group": "L3-trainghiemlehoi",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ3.1",
+      "source": "TQ3",
+      "grade": 3,
+      "number": 1,
+      "title": "Huyện, thị xã, thành phố nơi em ở",
+      "printed_toc_start": 5,
+      "pdf_start": 6,
+      "pdf_end": 12,
+      "range_status": "toc_based",
+      "group": "L3-quehuong",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ3.2",
+      "source": "TQ3",
+      "grade": 3,
+      "number": 2,
+      "title": "Thắng cảnh thác Bản Ba",
+      "printed_toc_start": 12,
+      "pdf_start": 13,
+      "pdf_end": 17,
+      "range_status": "toc_based",
+      "group": "L3-canhdep",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ3.3",
+      "source": "TQ3",
+      "grade": 3,
+      "number": 3,
+      "title": "Nghệ thuật hát then, tính tẩu (then tính)",
+      "printed_toc_start": 17,
+      "pdf_start": 18,
+      "pdf_end": 22,
+      "range_status": "toc_based",
+      "group": "L3-hatthen",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ3.4",
+      "source": "TQ3",
+      "grade": 3,
+      "number": 4,
+      "title": "Nghề làm bún khô",
+      "printed_toc_start": 22,
+      "pdf_start": 23,
+      "pdf_end": 28,
+      "range_status": "toc_based",
+      "group": "L3-nghe",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ3.5",
+      "source": "TQ3",
+      "grade": 3,
+      "number": 5,
+      "title": "Lễ hội cầu mùa đình Tân Trào",
+      "printed_toc_start": 28,
+      "pdf_start": 29,
+      "pdf_end": 35,
+      "range_status": "toc_based",
+      "group": "L3-lehoi",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ3.6",
+      "source": "TQ3",
+      "grade": 3,
+      "number": 6,
+      "title": "Trang phục truyền thống của một số dân tộc ở Tuyên Quang",
+      "printed_toc_start": 35,
+      "pdf_start": 36,
+      "pdf_end": 42,
+      "range_status": "toc_based",
+      "group": "L3-trangphuc",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ3.7",
+      "source": "TQ3",
+      "grade": 3,
+      "number": 7,
+      "title": "Trải nghiệm lễ hội truyền thống quê hương",
+      "printed_toc_start": 42,
+      "pdf_start": 43,
+      "pdf_end": 50,
+      "range_status": "toc_based",
+      "group": "L3-trainghiemlehoi",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG4.1",
+      "source": "HG4",
+      "grade": 4,
+      "number": 1,
+      "title": "Vị trí địa lí, địa hình tỉnh Hà Giang",
+      "printed_toc_start": 6,
+      "pdf_start": 6,
+      "pdf_end": 13,
+      "range_status": "toc_based",
+      "group": "L4-thiennhien",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG4.2",
+      "source": "HG4",
+      "grade": 4,
+      "number": 2,
+      "title": "Khí hậu tỉnh Hà Giang",
+      "printed_toc_start": 14,
+      "pdf_start": 14,
+      "pdf_end": 20,
+      "range_status": "toc_based",
+      "group": "L4-khihau",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG4.3",
+      "source": "HG4",
+      "grade": 4,
+      "number": 3,
+      "title": "Tìm hiểu một số nhân vật lịch sử trên Cao nguyên đá",
+      "printed_toc_start": 21,
+      "pdf_start": 21,
+      "pdf_end": 28,
+      "range_status": "toc_based",
+      "group": "L4-nhanvat",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG4.4",
+      "source": "HG4",
+      "grade": 4,
+      "number": 4,
+      "title": "Tìm hiểu danh thắng Núi Đôi, hang Lùng Khuý",
+      "printed_toc_start": 29,
+      "pdf_start": 29,
+      "pdf_end": 35,
+      "range_status": "toc_based",
+      "group": "L4-canhdep",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG4.5",
+      "source": "HG4",
+      "grade": 4,
+      "number": 5,
+      "title": "Tìm hiểu truyện ngụ ngôn Sự tích trâu nhà",
+      "printed_toc_start": 36,
+      "pdf_start": 36,
+      "pdf_end": 40,
+      "range_status": "toc_based",
+      "group": "L4-vanhoc",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG4.6",
+      "source": "HG4",
+      "grade": 4,
+      "number": 6,
+      "title": "Nghề đúc lưỡi cày ở Hà Giang",
+      "printed_toc_start": 41,
+      "pdf_start": 41,
+      "pdf_end": 48,
+      "range_status": "toc_based",
+      "group": "L4-nghe",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG4.7",
+      "source": "HG4",
+      "grade": 4,
+      "number": 7,
+      "title": "Nghi lễ cấp sắc ở Hà Giang",
+      "printed_toc_start": 49,
+      "pdf_start": 49,
+      "pdf_end": 54,
+      "range_status": "toc_based",
+      "group": "L4-lehoi",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG4.8",
+      "source": "HG4",
+      "grade": 4,
+      "number": 8,
+      "title": "Phong tục tập quán của người Tày",
+      "printed_toc_start": 55,
+      "pdf_start": 55,
+      "pdf_end": 66,
+      "range_status": "toc_based",
+      "group": "L4-phongtuc",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ4.1",
+      "source": "TQ4",
+      "grade": 4,
+      "number": 1,
+      "title": "Thiên nhiên và con người tỉnh Tuyên Quang",
+      "printed_toc_start": 5,
+      "pdf_start": 6,
+      "pdf_end": 13,
+      "range_status": "toc_based",
+      "group": "L4-thiennhien",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ4.2",
+      "source": "TQ4",
+      "grade": 4,
+      "number": 2,
+      "title": "Hang Khuổi Pín",
+      "printed_toc_start": 13,
+      "pdf_start": 14,
+      "pdf_end": 17,
+      "range_status": "toc_based",
+      "group": "L4-canhdep",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ4.3",
+      "source": "TQ4",
+      "grade": 4,
+      "number": 3,
+      "title": "Hát Sọong cô",
+      "printed_toc_start": 17,
+      "pdf_start": 18,
+      "pdf_end": 22,
+      "range_status": "toc_based",
+      "group": "L4-nghethuat",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ4.4",
+      "source": "TQ4",
+      "grade": 4,
+      "number": 4,
+      "title": "Nghề trồng và chế biến chè",
+      "printed_toc_start": 22,
+      "pdf_start": 23,
+      "pdf_end": 28,
+      "range_status": "toc_based",
+      "group": "L4-nghe",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ4.5",
+      "source": "TQ4",
+      "grade": 4,
+      "number": 5,
+      "title": "Lễ hội Động Tiên",
+      "printed_toc_start": 28,
+      "pdf_start": 29,
+      "pdf_end": 33,
+      "range_status": "toc_based",
+      "group": "L4-lehoi",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ4.6",
+      "source": "TQ4",
+      "grade": 4,
+      "number": 6,
+      "title": "Ẩm thực truyền thống của một số dân tộc ở Tuyên Quang",
+      "printed_toc_start": 33,
+      "pdf_start": 34,
+      "pdf_end": 46,
+      "range_status": "toc_based",
+      "group": "L4-amthuc",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG5.1",
+      "source": "HG5",
+      "grade": 5,
+      "number": 1,
+      "title": "Tục ngữ ở Hà Giang",
+      "printed_toc_start": 5,
+      "pdf_start": 5,
+      "pdf_end": 11,
+      "range_status": "toc_based",
+      "group": "L5-vanhoc",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG5.2",
+      "source": "HG5",
+      "grade": 5,
+      "number": 2,
+      "title": "Tết cá của người Tày ở Hà Giang",
+      "printed_toc_start": 12,
+      "pdf_start": 12,
+      "pdf_end": 19,
+      "range_status": "toc_based",
+      "group": "L5-lehoi",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG5.3",
+      "source": "HG5",
+      "grade": 5,
+      "number": 3,
+      "title": "Di tích lịch sử Căng Bắc Mê",
+      "printed_toc_start": 20,
+      "pdf_start": 20,
+      "pdf_end": 25,
+      "range_status": "toc_based",
+      "group": "L5-ditich",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG5.4",
+      "source": "HG5",
+      "grade": 5,
+      "number": 4,
+      "title": "Công viên địa chất toàn cầu UNESCO Cao nguyên đá Đồng Văn",
+      "printed_toc_start": 26,
+      "pdf_start": 26,
+      "pdf_end": 31,
+      "range_status": "toc_based",
+      "group": "L5-canhdep",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG5.5",
+      "source": "HG5",
+      "grade": 5,
+      "number": 5,
+      "title": "Sản phẩm nông nghiệp của tỉnh Hà Giang",
+      "printed_toc_start": 32,
+      "pdf_start": 32,
+      "pdf_end": 38,
+      "range_status": "toc_based",
+      "group": "L5-nongnghiep",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG5.6",
+      "source": "HG5",
+      "grade": 5,
+      "number": 6,
+      "title": "Một số món ăn truyền thống ở Hà Giang",
+      "printed_toc_start": 39,
+      "pdf_start": 39,
+      "pdf_end": 44,
+      "range_status": "toc_based",
+      "group": "L5-amthuc",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG5.7",
+      "source": "HG5",
+      "grade": 5,
+      "number": 7,
+      "title": "Nghề làm khèn của người Mông ở Hà Giang",
+      "printed_toc_start": 45,
+      "pdf_start": 45,
+      "pdf_end": 49,
+      "range_status": "toc_based",
+      "group": "L5-nghe",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG5.8",
+      "source": "HG5",
+      "grade": 5,
+      "number": 8,
+      "title": "Khu bảo tồn thiên nhiên Tây Côn Lĩnh",
+      "printed_toc_start": 50,
+      "pdf_start": 50,
+      "pdf_end": 55,
+      "range_status": "toc_based",
+      "group": "L5-baoton",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ5.1",
+      "source": "TQ5",
+      "grade": 5,
+      "number": 1,
+      "title": "Tự hào Tuyên Quang quê hương em",
+      "printed_toc_start": 5,
+      "pdf_start": 6,
+      "pdf_end": 10,
+      "range_status": "toc_based",
+      "group": "L5-quehuong",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ5.2",
+      "source": "TQ5",
+      "grade": 5,
+      "number": 2,
+      "title": "Khu bảo tồn thiên nhiên Na Hang, Lâm Bình",
+      "printed_toc_start": 10,
+      "pdf_start": 11,
+      "pdf_end": 16,
+      "range_status": "toc_based",
+      "group": "L5-baoton",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ5.3",
+      "source": "TQ5",
+      "grade": 5,
+      "number": 3,
+      "title": "Hát Sình ca",
+      "printed_toc_start": 16,
+      "pdf_start": 17,
+      "pdf_end": 23,
+      "range_status": "toc_based",
+      "group": "L5-nghethuat",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ5.4",
+      "source": "TQ5",
+      "grade": 5,
+      "number": 4,
+      "title": "Nghề rèn",
+      "printed_toc_start": 23,
+      "pdf_start": 24,
+      "pdf_end": 30,
+      "range_status": "toc_based",
+      "group": "L5-nghe",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ5.5",
+      "source": "TQ5",
+      "grade": 5,
+      "number": 5,
+      "title": "Lễ hội đền Hạ, đền Thượng, đền Ỷ La",
+      "printed_toc_start": 30,
+      "pdf_start": 31,
+      "pdf_end": 36,
+      "range_status": "toc_based",
+      "group": "L5-lehoi",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ5.6",
+      "source": "TQ5",
+      "grade": 5,
+      "number": 6,
+      "title": "Khu di tích quốc gia đặc biệt Tân Trào",
+      "printed_toc_start": 36,
+      "pdf_start": 37,
+      "pdf_end": 46,
+      "range_status": "toc_based",
+      "group": "L5-ditich",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG6.1",
+      "source": "HG6",
+      "grade": 6,
+      "number": 1,
+      "title": "Vùng đất Hà Giang từ thời nguyên thuỷ đến thế kỉ X",
+      "printed_toc_start": 6,
+      "pdf_start": 6,
+      "pdf_end": 15,
+      "range_status": "toc_based",
+      "group": "L6-lichsu",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG6.2",
+      "source": "HG6",
+      "grade": 6,
+      "number": 2,
+      "title": "Âm nhạc truyền thống tỉnh Hà Giang",
+      "printed_toc_start": 16,
+      "pdf_start": 16,
+      "pdf_end": 24,
+      "range_status": "toc_based",
+      "group": "L6-amnhac",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG6.3",
+      "source": "HG6",
+      "grade": 6,
+      "number": 3,
+      "title": "Truyền thuyết tỉnh Hà Giang",
+      "printed_toc_start": 25,
+      "pdf_start": 25,
+      "pdf_end": 33,
+      "range_status": "toc_based",
+      "group": "L6-truyencodan",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG6.4",
+      "source": "HG6",
+      "grade": 6,
+      "number": 4,
+      "title": "Truyện cổ tích tỉnh Hà Giang",
+      "printed_toc_start": 34,
+      "pdf_start": 34,
+      "pdf_end": 39,
+      "range_status": "toc_based",
+      "group": "L6-truyencodan",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG6.5",
+      "source": "HG6",
+      "grade": 6,
+      "number": 5,
+      "title": "Văn hoá ẩm thực tỉnh Hà Giang",
+      "printed_toc_start": 40,
+      "pdf_start": 40,
+      "pdf_end": 46,
+      "range_status": "toc_based",
+      "group": "L6-amthuc",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG6.6",
+      "source": "HG6",
+      "grade": 6,
+      "number": 6,
+      "title": "Trang phục người dân tộc thiểu số ở Hà Giang",
+      "printed_toc_start": 47,
+      "pdf_start": 47,
+      "pdf_end": 53,
+      "range_status": "toc_based",
+      "group": "L6-trangphuc",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG6.7",
+      "source": "HG6",
+      "grade": 6,
+      "number": 7,
+      "title": "Phạm vi lãnh thổ, sự phân chia hành chính và vị trí địa lí tỉnh Hà Giang",
+      "printed_toc_start": 54,
+      "pdf_start": 54,
+      "pdf_end": 59,
+      "range_status": "toc_based",
+      "group": "L6-dialy",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG6.8",
+      "source": "HG6",
+      "grade": 6,
+      "number": 8,
+      "title": "Các nghề truyền thống ở Hà Giang",
+      "printed_toc_start": 60,
+      "pdf_start": 60,
+      "pdf_end": 69,
+      "range_status": "toc_based",
+      "group": "L6-nghe",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG6.9",
+      "source": "HG6",
+      "grade": 6,
+      "number": 9,
+      "title": "Nghĩa vụ tôn trọng, bảo vệ tài sản nhà nước và lợi ích công cộng ở Hà Giang",
+      "printed_toc_start": 70,
+      "pdf_start": 70,
+      "pdf_end": 76,
+      "range_status": "toc_based",
+      "group": "L6-taisan",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ6.1",
+      "source": "TQ6",
+      "grade": 6,
+      "number": 1,
+      "title": "Một số lễ hội ở Tuyên Quang",
+      "printed_toc_start": 6,
+      "pdf_start": 6,
+      "pdf_end": 11,
+      "range_status": "toc_based",
+      "group": "L6-lehoi",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ6.2",
+      "source": "TQ6",
+      "grade": 6,
+      "number": 2,
+      "title": "Truyện cổ dân gian của các dân tộc ở Tuyên Quang",
+      "printed_toc_start": 12,
+      "pdf_start": 12,
+      "pdf_end": 17,
+      "range_status": "toc_based",
+      "group": "L6-truyencodan",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ6.3",
+      "source": "TQ6",
+      "grade": 6,
+      "number": 3,
+      "title": "Trò chơi dân gian ở Tuyên Quang",
+      "printed_toc_start": 18,
+      "pdf_start": 18,
+      "pdf_end": 23,
+      "range_status": "toc_based",
+      "group": "L6-trochoi",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ6.4",
+      "source": "TQ6",
+      "grade": 6,
+      "number": 4,
+      "title": "Tuyên Quang từ thời nguyên thuỷ đến thế kỉ X",
+      "printed_toc_start": 24,
+      "pdf_start": 24,
+      "pdf_end": 35,
+      "range_status": "toc_based",
+      "group": "L6-lichsu",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ6.5",
+      "source": "TQ6",
+      "grade": 6,
+      "number": 5,
+      "title": "Vị trí địa lí và giới hạn hành chính tỉnh Tuyên Quang",
+      "printed_toc_start": 36,
+      "pdf_start": 36,
+      "pdf_end": 39,
+      "range_status": "toc_based",
+      "group": "L6-dialy",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ6.6",
+      "source": "TQ6",
+      "grade": 6,
+      "number": 6,
+      "title": "Điều kiện tự nhiên và tài nguyên thiên nhiên tỉnh Tuyên Quang",
+      "printed_toc_start": 40,
+      "pdf_start": 40,
+      "pdf_end": 46,
+      "range_status": "toc_based",
+      "group": "L6-thiennhien",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ6.7",
+      "source": "TQ6",
+      "grade": 6,
+      "number": 7,
+      "title": "Nghề, làng nghề truyền thống ở tỉnh Tuyên Quang",
+      "printed_toc_start": 47,
+      "pdf_start": 47,
+      "pdf_end": 62,
+      "range_status": "toc_based",
+      "group": "L6-nghe",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ6.8",
+      "source": "TQ6",
+      "grade": 6,
+      "number": 8,
+      "title": "Tổ chức bộ máy nhà nước cấp xã, phường, thị trấn tỉnh Tuyên Quang",
+      "printed_toc_start": 63,
+      "pdf_start": 63,
+      "pdf_end": 70,
+      "range_status": "toc_based",
+      "group": "L6-chinhquyen",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ6.9",
+      "source": "TQ6",
+      "grade": 6,
+      "number": 9,
+      "title": "Đa dạng sinh học ở Tuyên Quang",
+      "printed_toc_start": 71,
+      "pdf_start": 71,
+      "pdf_end": 76,
+      "range_status": "toc_based",
+      "group": "L6-sinhhoc",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ6.10",
+      "source": "TQ6",
+      "grade": 6,
+      "number": 10,
+      "title": "Bảo vệ động vật hoang dã ở Tuyên Quang",
+      "printed_toc_start": 77,
+      "pdf_start": 77,
+      "pdf_end": 88,
+      "range_status": "toc_based",
+      "group": "L6-dongvat",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG7.1",
+      "source": "HG7",
+      "grade": 7,
+      "number": 1,
+      "title": "Hà Giang từ thế kỉ X đến đầu thế kỉ XVI",
+      "printed_toc_start": 5,
+      "pdf_start": 5,
+      "pdf_end": 10,
+      "range_status": "toc_based",
+      "group": "L7-lichsu",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG7.2",
+      "source": "HG7",
+      "grade": 7,
+      "number": 2,
+      "title": "Tục ngữ, ca dao Hà Giang",
+      "printed_toc_start": 11,
+      "pdf_start": 11,
+      "pdf_end": 20,
+      "range_status": "toc_based",
+      "group": "L7-vanhoc",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG7.3",
+      "source": "HG7",
+      "grade": 7,
+      "number": 3,
+      "title": "Nhà ở truyền thống của một số dân tộc tại tỉnh Hà Giang",
+      "printed_toc_start": 21,
+      "pdf_start": 21,
+      "pdf_end": 27,
+      "range_status": "toc_based",
+      "group": "L7-nhao",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG7.4",
+      "source": "HG7",
+      "grade": 7,
+      "number": 4,
+      "title": "Một số lễ hội của các dân tộc tỉnh Hà Giang",
+      "printed_toc_start": 28,
+      "pdf_start": 28,
+      "pdf_end": 34,
+      "range_status": "toc_based",
+      "group": "L7-lehoi",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG7.5",
+      "source": "HG7",
+      "grade": 7,
+      "number": 5,
+      "title": "Di tích lịch sử – văn hoá, danh lam thắng cảnh tiêu biểu của tỉnh Hà Giang",
+      "printed_toc_start": 35,
+      "pdf_start": 35,
+      "pdf_end": 42,
+      "range_status": "toc_based",
+      "group": "L7-ditich",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG7.6",
+      "source": "HG7",
+      "grade": 7,
+      "number": 6,
+      "title": "Các nghề hiện có ở Hà Giang",
+      "printed_toc_start": 43,
+      "pdf_start": 43,
+      "pdf_end": 49,
+      "range_status": "toc_based",
+      "group": "L7-huongnghiep",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG7.7",
+      "source": "HG7",
+      "grade": 7,
+      "number": 7,
+      "title": "Phòng, chống bạo lực học đường ở Hà Giang",
+      "printed_toc_start": 50,
+      "pdf_start": 50,
+      "pdf_end": 54,
+      "range_status": "toc_based",
+      "group": "L7-baoluc",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG7.8",
+      "source": "HG7",
+      "grade": 7,
+      "number": 8,
+      "title": "Đảm bảo an toàn khi tham gia giao thông ở Hà Giang",
+      "printed_toc_start": 55,
+      "pdf_start": 55,
+      "pdf_end": 61,
+      "range_status": "toc_based",
+      "group": "L7-giaothong",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG7.9",
+      "source": "HG7",
+      "grade": 7,
+      "number": 9,
+      "title": "Truyền thống tốt đẹp của gia đình và dòng họ ở Hà Giang",
+      "printed_toc_start": 62,
+      "pdf_start": 62,
+      "pdf_end": 65,
+      "range_status": "toc_based",
+      "group": "L7-truyenthong",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG7.10",
+      "source": "HG7",
+      "grade": 7,
+      "number": 10,
+      "title": "Đa dạng sinh học ở tỉnh Hà Giang",
+      "printed_toc_start": 66,
+      "pdf_start": 66,
+      "pdf_end": 76,
+      "range_status": "toc_based",
+      "group": "L7-sinhhoc",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ7.1",
+      "source": "TQ7",
+      "grade": 7,
+      "number": 1,
+      "title": "Tục ngữ, ca dao ở Tuyên Quang",
+      "printed_toc_start": 5,
+      "pdf_start": 5,
+      "pdf_end": 10,
+      "range_status": "toc_based",
+      "group": "L7-vanhoc",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ7.2",
+      "source": "TQ7",
+      "grade": 7,
+      "number": 2,
+      "title": "Múa dân gian của một số dân tộc ở tỉnh Tuyên Quang",
+      "printed_toc_start": 11,
+      "pdf_start": 11,
+      "pdf_end": 18,
+      "range_status": "toc_based",
+      "group": "L7-nghethuat",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ7.3",
+      "source": "TQ7",
+      "grade": 7,
+      "number": 3,
+      "title": "Vùng đất Tuyên Quang từ thế kỉ X đến thế kỉ XVI",
+      "printed_toc_start": 19,
+      "pdf_start": 19,
+      "pdf_end": 25,
+      "range_status": "toc_based",
+      "group": "L7-lichsu",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ7.4",
+      "source": "TQ7",
+      "grade": 7,
+      "number": 4,
+      "title": "Di tích lịch sử – văn hóa Tuyên Quang (từ thế kỉ X đến thế kỉ XVI)",
+      "printed_toc_start": 26,
+      "pdf_start": 26,
+      "pdf_end": 32,
+      "range_status": "toc_based",
+      "group": "L7-ditich",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ7.5",
+      "source": "TQ7",
+      "grade": 7,
+      "number": 5,
+      "title": "Địa lí dân cư",
+      "printed_toc_start": 33,
+      "pdf_start": 33,
+      "pdf_end": 46,
+      "range_status": "toc_based",
+      "group": "L7-dancu",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ7.6",
+      "source": "TQ7",
+      "grade": 7,
+      "number": 6,
+      "title": "Khái quát nền kinh tế tỉnh Tuyên Quang",
+      "printed_toc_start": 47,
+      "pdf_start": 47,
+      "pdf_end": 53,
+      "range_status": "toc_based",
+      "group": "L7-kinhte",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ7.7",
+      "source": "TQ7",
+      "grade": 7,
+      "number": 7,
+      "title": "Lựa chọn nghề nghiệp phù hợp với ngành nghề ở địa phương",
+      "printed_toc_start": 54,
+      "pdf_start": 54,
+      "pdf_end": 60,
+      "range_status": "toc_based",
+      "group": "L7-huongnghiep",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ7.8",
+      "source": "TQ7",
+      "grade": 7,
+      "number": 8,
+      "title": "Giữ gìn và phát huy truyền thống “Uống nước nhớ nguồn” ở tỉnh Tuyên Quang",
+      "printed_toc_start": 61,
+      "pdf_start": 61,
+      "pdf_end": 66,
+      "range_status": "toc_based",
+      "group": "L7-truyenthong",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ7.9",
+      "source": "TQ7",
+      "grade": 7,
+      "number": 9,
+      "title": "Bảo vệ và sử dụng bền vững tài nguyên rừng ở tỉnh Tuyên Quang",
+      "printed_toc_start": 67,
+      "pdf_start": 67,
+      "pdf_end": 78,
+      "range_status": "toc_based",
+      "group": "L7-rung",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG8.1",
+      "source": "HG8",
+      "grade": 8,
+      "number": 1,
+      "title": "Hà Giang từ thế kỉ XVI đến đầu thế kỉ XX",
+      "printed_toc_start": 5,
+      "pdf_start": 5,
+      "pdf_end": 11,
+      "range_status": "toc_based",
+      "group": "L8-lichsu",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG8.2",
+      "source": "HG8",
+      "grade": 8,
+      "number": 2,
+      "title": "Một số phong tục, tập quán ở tỉnh Hà Giang",
+      "printed_toc_start": 12,
+      "pdf_start": 12,
+      "pdf_end": 17,
+      "range_status": "toc_based",
+      "group": "L8-phongtuc",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG8.3",
+      "source": "HG8",
+      "grade": 8,
+      "number": 3,
+      "title": "Một số ca khúc viết về quê hương Hà Giang",
+      "printed_toc_start": 18,
+      "pdf_start": 18,
+      "pdf_end": 24,
+      "range_status": "toc_based",
+      "group": "L8-amnhac",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG8.4",
+      "source": "HG8",
+      "grade": 8,
+      "number": 4,
+      "title": "Điều kiện tự nhiên và tài nguyên thiên nhiên tỉnh Hà Giang",
+      "printed_toc_start": 25,
+      "pdf_start": 25,
+      "pdf_end": 35,
+      "range_status": "toc_based",
+      "group": "L8-thiennhien",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG8.5",
+      "source": "HG8",
+      "grade": 8,
+      "number": 5,
+      "title": "Thực hành truyền thông quảng bá du lịch ở Hà Giang",
+      "printed_toc_start": 36,
+      "pdf_start": 36,
+      "pdf_end": 41,
+      "range_status": "toc_based",
+      "group": "L8-dulich",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG8.6",
+      "source": "HG8",
+      "grade": 8,
+      "number": 6,
+      "title": "Tìm hiểu nghề trồng cây ăn quả ở Hà Giang",
+      "printed_toc_start": 42,
+      "pdf_start": 42,
+      "pdf_end": 48,
+      "range_status": "toc_based",
+      "group": "L8-trongcay",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG8.7",
+      "source": "HG8",
+      "grade": 8,
+      "number": 7,
+      "title": "Phòng, chống tệ nạn xã hội ở Hà Giang",
+      "printed_toc_start": 49,
+      "pdf_start": 49,
+      "pdf_end": 54,
+      "range_status": "toc_based",
+      "group": "L8-tenan",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG8.8",
+      "source": "HG8",
+      "grade": 8,
+      "number": 8,
+      "title": "Kế thừa và phát huy truyền thống tốt đẹp của quê hương Hà Giang",
+      "printed_toc_start": 55,
+      "pdf_start": 55,
+      "pdf_end": 62,
+      "range_status": "toc_based",
+      "group": "L8-truyenthong",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG8.9",
+      "source": "HG8",
+      "grade": 8,
+      "number": 9,
+      "title": "Biến đổi khí hậu và phòng chống thiên tai ở tỉnh Hà Giang",
+      "printed_toc_start": 63,
+      "pdf_start": 63,
+      "pdf_end": 70,
+      "range_status": "toc_based",
+      "group": "L8-biendoikhihau",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG8.10",
+      "source": "HG8",
+      "grade": 8,
+      "number": 10,
+      "title": "Bảo vệ môi trường ở tỉnh Hà Giang",
+      "printed_toc_start": 71,
+      "pdf_start": 71,
+      "pdf_end": 76,
+      "range_status": "toc_based",
+      "group": "L8-moitruong",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ8.1",
+      "source": "TQ8",
+      "grade": 8,
+      "number": 1,
+      "title": "Nhạc cụ truyền thống của một số dân tộc ở tỉnh Tuyên Quang",
+      "printed_toc_start": 5,
+      "pdf_start": 8,
+      "pdf_end": 15,
+      "range_status": "toc_based",
+      "group": "L8-nhaccu",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ8.2",
+      "source": "TQ8",
+      "grade": 8,
+      "number": 2,
+      "title": "Hoa văn trên trang phục truyền thống của một số dân tộc ở tỉnh Tuyên Quang",
+      "printed_toc_start": 13,
+      "pdf_start": 16,
+      "pdf_end": 24,
+      "range_status": "toc_based",
+      "group": "L8-trangphuc",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ8.3",
+      "source": "TQ8",
+      "grade": 8,
+      "number": 3,
+      "title": "Tình hình chính trị, kinh tế, văn hoá, xã hội ở tỉnh Tuyên Quang từ đầu thế kỉ XIX đến năm 1918",
+      "printed_toc_start": 22,
+      "pdf_start": 25,
+      "pdf_end": 34,
+      "range_status": "toc_based",
+      "group": "L8-lichsu",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ8.4",
+      "source": "TQ8",
+      "grade": 8,
+      "number": 4,
+      "title": "Nhân vật lịch sử tiêu biểu ở tỉnh Tuyên Quang",
+      "printed_toc_start": 32,
+      "pdf_start": 35,
+      "pdf_end": 43,
+      "range_status": "toc_based",
+      "group": "L8-nhanvat",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ8.5",
+      "source": "TQ8",
+      "grade": 8,
+      "number": 5,
+      "title": "Ngành nông, lâm nghiệp, thuỷ sản ở tỉnh Tuyên Quang",
+      "printed_toc_start": 41,
+      "pdf_start": 44,
+      "pdf_end": 55,
+      "range_status": "toc_based",
+      "group": "L8-nonglam",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ8.6",
+      "source": "TQ8",
+      "grade": 8,
+      "number": 6,
+      "title": "Ngành công nghiệp ở tỉnh Tuyên Quang",
+      "printed_toc_start": 53,
+      "pdf_start": 56,
+      "pdf_end": 62,
+      "range_status": "toc_based",
+      "group": "L8-congnghiep",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ8.7",
+      "source": "TQ8",
+      "grade": 8,
+      "number": 7,
+      "title": "Ngành trồng cây lâu năm ở tỉnh Tuyên Quang",
+      "printed_toc_start": 60,
+      "pdf_start": 63,
+      "pdf_end": 70,
+      "range_status": "toc_based",
+      "group": "L8-trongcay",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ8.8",
+      "source": "TQ8",
+      "grade": 8,
+      "number": 8,
+      "title": "Nhu cầu sử dụng và đào tạo lao động ở một số ngành nghề của tỉnh Tuyên Quang",
+      "printed_toc_start": 68,
+      "pdf_start": 71,
+      "pdf_end": 77,
+      "range_status": "toc_based",
+      "group": "L8-laodong",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ8.9",
+      "source": "TQ8",
+      "grade": 8,
+      "number": 9,
+      "title": "Đoàn kết các dân tộc trên địa bàn tỉnh Tuyên Quang",
+      "printed_toc_start": 75,
+      "pdf_start": 78,
+      "pdf_end": 85,
+      "range_status": "toc_based",
+      "group": "L8-doanket",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ8.10",
+      "source": "TQ8",
+      "grade": 8,
+      "number": 10,
+      "title": "Biến đổi khí hậu và phòng chống thiên tai ở tỉnh Tuyên Quang",
+      "printed_toc_start": 83,
+      "pdf_start": 86,
+      "pdf_end": 101,
+      "range_status": "toc_based",
+      "group": "L8-biendoikhihau",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG9.1",
+      "source": "HG9",
+      "grade": 9,
+      "number": 1,
+      "title": "Hà Giang từ sau Chiến tranh thế giới thứ nhất đến năm 1975",
+      "printed_toc_start": 5,
+      "pdf_start": 5,
+      "pdf_end": 16,
+      "range_status": "toc_based",
+      "group": "L9-lichsu1",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG9.2",
+      "source": "HG9",
+      "grade": 9,
+      "number": 2,
+      "title": "Hà Giang trong công cuộc xây dựng và bảo vệ Tổ quốc (từ năm 1975 đến nay)",
+      "printed_toc_start": 17,
+      "pdf_start": 17,
+      "pdf_end": 23,
+      "range_status": "toc_based",
+      "group": "L9-lichsu2",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG9.3",
+      "source": "HG9",
+      "grade": 9,
+      "number": 3,
+      "title": "Văn học hiện đại Hà Giang",
+      "printed_toc_start": 24,
+      "pdf_start": 24,
+      "pdf_end": 40,
+      "range_status": "toc_based",
+      "group": "L9-vanhoc",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG9.4",
+      "source": "HG9",
+      "grade": 9,
+      "number": 4,
+      "title": "Dân cư và lao động, đô thị hoá ở Hà Giang",
+      "printed_toc_start": 41,
+      "pdf_start": 41,
+      "pdf_end": 51,
+      "range_status": "toc_based",
+      "group": "L9-dancu",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG9.5",
+      "source": "HG9",
+      "grade": 9,
+      "number": 5,
+      "title": "Địa lí kinh tế tỉnh Hà Giang",
+      "printed_toc_start": 52,
+      "pdf_start": 52,
+      "pdf_end": 65,
+      "range_status": "toc_based",
+      "group": "L9-kinhte",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG9.6",
+      "source": "HG9",
+      "grade": 9,
+      "number": 6,
+      "title": "Các cơ sở giáo dục nghề nghiệp tại Hà Giang",
+      "printed_toc_start": 66,
+      "pdf_start": 66,
+      "pdf_end": 72,
+      "range_status": "toc_based",
+      "group": "L9-huongnghiep",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG9.7",
+      "source": "HG9",
+      "grade": 9,
+      "number": 7,
+      "title": "Phong trào toàn dân đoàn kết xây dựng đời sống văn hoá ở Hà Giang",
+      "printed_toc_start": 73,
+      "pdf_start": 73,
+      "pdf_end": 78,
+      "range_status": "toc_based",
+      "group": "L9-doanket",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG9.8",
+      "source": "HG9",
+      "grade": 9,
+      "number": 8,
+      "title": "Phòng, chống mua bán phụ nữ, trẻ em trên địa bàn tỉnh Hà Giang",
+      "printed_toc_start": 79,
+      "pdf_start": 79,
+      "pdf_end": 84,
+      "range_status": "toc_based",
+      "group": "L9-muabannguoi",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ9.1",
+      "source": "TQ9",
+      "grade": 9,
+      "number": 1,
+      "title": "Ngôn ngữ các dân tộc ở Tuyên Quang",
+      "printed_toc_start": 5,
+      "pdf_start": 6,
+      "pdf_end": 14,
+      "range_status": "toc_based",
+      "group": "L9-ngonngu",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ9.2",
+      "source": "TQ9",
+      "grade": 9,
+      "number": 2,
+      "title": "Một số di sản văn hoá phi vật thể của tỉnh Tuyên Quang",
+      "printed_toc_start": 14,
+      "pdf_start": 15,
+      "pdf_end": 21,
+      "range_status": "toc_based",
+      "group": "L9-disan",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ9.3",
+      "source": "TQ9",
+      "grade": 9,
+      "number": 3,
+      "title": "Lịch sử tỉnh Tuyên Quang giai đoạn 1919–1954",
+      "printed_toc_start": 21,
+      "pdf_start": 22,
+      "pdf_end": 32,
+      "range_status": "toc_based",
+      "group": "L9-lichsu1",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ9.4",
+      "source": "TQ9",
+      "grade": 9,
+      "number": 4,
+      "title": "Lịch sử tỉnh Tuyên Quang từ năm 1954 đến nay",
+      "printed_toc_start": 32,
+      "pdf_start": 33,
+      "pdf_end": 43,
+      "range_status": "toc_based",
+      "group": "L9-lichsu2",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ9.5",
+      "source": "TQ9",
+      "grade": 9,
+      "number": 5,
+      "title": "Một số ngành dịch vụ tỉnh Tuyên Quang",
+      "printed_toc_start": 43,
+      "pdf_start": 44,
+      "pdf_end": 56,
+      "range_status": "toc_based",
+      "group": "L9-dichvu",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ9.6",
+      "source": "TQ9",
+      "grade": 9,
+      "number": 6,
+      "title": "Ngành công nghiệp chế biến gỗ của tỉnh Tuyên Quang",
+      "printed_toc_start": 56,
+      "pdf_start": 57,
+      "pdf_end": 64,
+      "range_status": "toc_based",
+      "group": "L9-chebiengo",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ9.7",
+      "source": "TQ9",
+      "grade": 9,
+      "number": 7,
+      "title": "Định hướng nghề nghiệp học sinh sau tốt nghiệp trung học cơ sở ở tỉnh Tuyên Quang",
+      "printed_toc_start": 64,
+      "pdf_start": 65,
+      "pdf_end": 71,
+      "range_status": "toc_based",
+      "group": "L9-huongnghiep",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ9.8",
+      "source": "TQ9",
+      "grade": 9,
+      "number": 8,
+      "title": "Chính sách đối với gia đình có công với cách mạng trên địa bàn tỉnh Tuyên Quang",
+      "printed_toc_start": 71,
+      "pdf_start": 72,
+      "pdf_end": 76,
+      "range_status": "toc_based",
+      "group": "L9-giadinhcocong",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ9.9",
+      "source": "TQ9",
+      "grade": 9,
+      "number": 9,
+      "title": "Bảo vệ môi trường ở tỉnh Tuyên Quang",
+      "printed_toc_start": 76,
+      "pdf_start": 77,
+      "pdf_end": 91,
+      "range_status": "toc_based",
+      "group": "L9-moitruong",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG10.1",
+      "source": "HG10",
+      "grade": 10,
+      "number": 1,
+      "title": "Di tích lịch sử – văn hoá, danh lam thắng cảnh của tỉnh Hà Giang",
+      "printed_toc_start": 5,
+      "pdf_start": 5,
+      "pdf_end": 20,
+      "range_status": "toc_based",
+      "group": "L10-ditich",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG10.2",
+      "source": "HG10",
+      "grade": 10,
+      "number": 2,
+      "title": "Văn học dân gian tỉnh Hà Giang",
+      "printed_toc_start": 21,
+      "pdf_start": 21,
+      "pdf_end": 35,
+      "range_status": "toc_based",
+      "group": "L10-vanhoc",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG10.3",
+      "source": "HG10",
+      "grade": 10,
+      "number": 3,
+      "title": "Nguồn lực phát triển kinh tế – xã hội tỉnh Hà Giang",
+      "printed_toc_start": 36,
+      "pdf_start": 36,
+      "pdf_end": 44,
+      "range_status": "toc_based",
+      "group": "L10-nguonluc",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG10.4",
+      "source": "HG10",
+      "grade": 10,
+      "number": 4,
+      "title": "Nguồn lao động và vấn đề việc làm tỉnh Hà Giang",
+      "printed_toc_start": 45,
+      "pdf_start": 45,
+      "pdf_end": 49,
+      "range_status": "toc_based",
+      "group": "L10-laodong",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG10.5",
+      "source": "HG10",
+      "grade": 10,
+      "number": 5,
+      "title": "Tìm hiểu nghề nghiệp ở tỉnh Hà Giang",
+      "printed_toc_start": 50,
+      "pdf_start": 50,
+      "pdf_end": 66,
+      "range_status": "toc_based",
+      "group": "L10-huongnghiep",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG10.6",
+      "source": "HG10",
+      "grade": 10,
+      "number": 6,
+      "title": "Công tác giáo dục pháp luật tỉnh Hà Giang",
+      "printed_toc_start": 67,
+      "pdf_start": 67,
+      "pdf_end": 75,
+      "range_status": "toc_based",
+      "group": "L10-phapluat",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG10.7",
+      "source": "HG10",
+      "grade": 10,
+      "number": 7,
+      "title": "Bảo tồn và phát triển cảnh quan thiên nhiên tỉnh Hà Giang",
+      "printed_toc_start": 76,
+      "pdf_start": 76,
+      "pdf_end": 92,
+      "range_status": "toc_based",
+      "group": "L10-canhquan",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ10.1",
+      "source": "TQ10",
+      "grade": 10,
+      "number": 1,
+      "title": "Kiến trúc truyền thống ở Tuyên Quang",
+      "printed_toc_start": 5,
+      "pdf_start": 5,
+      "pdf_end": 11,
+      "range_status": "toc_based",
+      "group": "L10-kientruc",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ10.2",
+      "source": "TQ10",
+      "grade": 10,
+      "number": 2,
+      "title": "Văn học dân gian tỉnh Tuyên Quang",
+      "printed_toc_start": 12,
+      "pdf_start": 12,
+      "pdf_end": 21,
+      "range_status": "toc_based",
+      "group": "L10-vanhoc",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ10.3",
+      "source": "TQ10",
+      "grade": 10,
+      "number": 3,
+      "title": "Di tích lịch sử – văn hoá ở Tuyên Quang",
+      "printed_toc_start": 22,
+      "pdf_start": 22,
+      "pdf_end": 32,
+      "range_status": "toc_based",
+      "group": "L10-ditich",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ10.4",
+      "source": "TQ10",
+      "grade": 10,
+      "number": 4,
+      "title": "Nguồn lực phát triển kinh tế của tỉnh Tuyên Quang",
+      "printed_toc_start": 33,
+      "pdf_start": 33,
+      "pdf_end": 48,
+      "range_status": "toc_based",
+      "group": "L10-nguonluc",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ10.5",
+      "source": "TQ10",
+      "grade": 10,
+      "number": 5,
+      "title": "Một số tiêu chí đánh giá sự phát triển kinh tế của tỉnh Tuyên Quang",
+      "printed_toc_start": 49,
+      "pdf_start": 49,
+      "pdf_end": 52,
+      "range_status": "toc_based",
+      "group": "L10-tieuchikinhte",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ10.6",
+      "source": "TQ10",
+      "grade": 10,
+      "number": 6,
+      "title": "Tìm hiểu nghề nghiệp ở tỉnh Tuyên Quang",
+      "printed_toc_start": 53,
+      "pdf_start": 53,
+      "pdf_end": 66,
+      "range_status": "toc_based",
+      "group": "L10-huongnghiep",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ10.7",
+      "source": "TQ10",
+      "grade": 10,
+      "number": 7,
+      "title": "Công tác giáo dục pháp luật ở tỉnh Tuyên Quang",
+      "printed_toc_start": 67,
+      "pdf_start": 67,
+      "pdf_end": 76,
+      "range_status": "toc_based",
+      "group": "L10-phapluat",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ10.8",
+      "source": "TQ10",
+      "grade": 10,
+      "number": 8,
+      "title": "Bảo tồn và phát triển cảnh quan thiên nhiên ở tỉnh Tuyên Quang",
+      "printed_toc_start": 77,
+      "pdf_start": 77,
+      "pdf_end": 89,
+      "range_status": "toc_based",
+      "group": "L10-canhquan",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG11.1",
+      "source": "HG11",
+      "grade": 11,
+      "number": 1,
+      "title": "Làng, xã ở Hà Giang",
+      "printed_toc_start": 7,
+      "pdf_start": 7,
+      "pdf_end": 16,
+      "range_status": "toc_based",
+      "group": "L11-langxa",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG11.2",
+      "source": "HG11",
+      "grade": 11,
+      "number": 2,
+      "title": "Nghi lễ truyền thống trong đời sống văn hóa của một số dân tộc ở Hà Giang",
+      "printed_toc_start": 17,
+      "pdf_start": 17,
+      "pdf_end": 31,
+      "range_status": "toc_based",
+      "group": "L11-nghile",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG11.3",
+      "source": "HG11",
+      "grade": 11,
+      "number": 3,
+      "title": "Kinh tế Hà Giang hội nhập và phát triển",
+      "printed_toc_start": 32,
+      "pdf_start": 32,
+      "pdf_end": 47,
+      "range_status": "toc_based",
+      "group": "L11-kinhte",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG11.4",
+      "source": "HG11",
+      "grade": 11,
+      "number": 4,
+      "title": "Một số vấn đề về phát triển du lịch ở Hà Giang",
+      "printed_toc_start": 48,
+      "pdf_start": 48,
+      "pdf_end": 69,
+      "range_status": "toc_based",
+      "group": "L11-dulich",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG11.5",
+      "source": "HG11",
+      "grade": 11,
+      "number": 5,
+      "title": "Xu hướng và sự lựa chọn ngành, nghề ở Hà Giang",
+      "printed_toc_start": 70,
+      "pdf_start": 70,
+      "pdf_end": 82,
+      "range_status": "toc_based",
+      "group": "L11-huongnghiep",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG11.6",
+      "source": "HG11",
+      "grade": 11,
+      "number": 6,
+      "title": "Một số vấn đề bình đẳng giới ở Hà Giang",
+      "printed_toc_start": 83,
+      "pdf_start": 83,
+      "pdf_end": 102,
+      "range_status": "toc_based",
+      "group": "L11-binhdanggioi",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG11.7",
+      "source": "HG11",
+      "grade": 11,
+      "number": 7,
+      "title": "Phát triển nông nghiệp xanh ở Hà Giang",
+      "printed_toc_start": 103,
+      "pdf_start": 103,
+      "pdf_end": 124,
+      "range_status": "toc_based",
+      "group": "L11-nongnghiepxanh",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ11.1",
+      "source": "TQ11",
+      "grade": 11,
+      "number": 1,
+      "title": "Văn học trung đại Tuyên Quang",
+      "printed_toc_start": 5,
+      "pdf_start": 8,
+      "pdf_end": 19,
+      "range_status": "toc_based",
+      "group": "L11-vanhoc",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ11.2",
+      "source": "TQ11",
+      "grade": 11,
+      "number": 2,
+      "title": "Bác Hồ với Tuyên Quang trong Cách mạng tháng 8 năm 1945 và cuộc kháng chiến toàn quốc chống thực dân Pháp (1946–1954)",
+      "printed_toc_start": 17,
+      "pdf_start": 20,
+      "pdf_end": 36,
+      "range_status": "toc_based",
+      "group": "L11-bacHo",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ11.3",
+      "source": "TQ11",
+      "grade": 11,
+      "number": 3,
+      "title": "Kinh tế Tuyên Quang – hội nhập và phát triển",
+      "printed_toc_start": 34,
+      "pdf_start": 37,
+      "pdf_end": 45,
+      "range_status": "toc_based",
+      "group": "L11-kinhte",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ11.4",
+      "source": "TQ11",
+      "grade": 11,
+      "number": 4,
+      "title": "Các yêu cầu của nghề nghiệp ở tỉnh Tuyên Quang",
+      "printed_toc_start": 43,
+      "pdf_start": 46,
+      "pdf_end": 60,
+      "range_status": "toc_based",
+      "group": "L11-huongnghiep",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ11.5",
+      "source": "TQ11",
+      "grade": 11,
+      "number": 5,
+      "title": "Bình đẳng giới trong một số lĩnh vực ở tỉnh Tuyên Quang",
+      "printed_toc_start": 58,
+      "pdf_start": 61,
+      "pdf_end": 69,
+      "range_status": "toc_based",
+      "group": "L11-binhdanggioi",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ11.6",
+      "source": "TQ11",
+      "grade": 11,
+      "number": 6,
+      "title": "Phát triển nông nghiệp xanh ở tỉnh Tuyên Quang",
+      "printed_toc_start": 67,
+      "pdf_start": 70,
+      "pdf_end": 85,
+      "range_status": "toc_based",
+      "group": "L11-nongnghiepxanh",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG12.1",
+      "source": "HG12",
+      "grade": 12,
+      "number": 1,
+      "title": "Bác Hồ với Hà Giang",
+      "printed_toc_start": 5,
+      "pdf_start": 5,
+      "pdf_end": 13,
+      "range_status": "toc_based",
+      "group": "L12-bacHo",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG12.2",
+      "source": "HG12",
+      "grade": 12,
+      "number": 2,
+      "title": "Tỉnh Hà Giang trong công cuộc đổi mới đất nước và hội nhập quốc tế (từ 1986 đến nay)",
+      "printed_toc_start": 14,
+      "pdf_start": 14,
+      "pdf_end": 21,
+      "range_status": "toc_based",
+      "group": "L12-doimoi",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG12.3",
+      "source": "HG12",
+      "grade": 12,
+      "number": 3,
+      "title": "Văn học hiện đại Hà Giang",
+      "printed_toc_start": 22,
+      "pdf_start": 22,
+      "pdf_end": 38,
+      "range_status": "toc_based",
+      "group": "L12-vanhoc",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG12.4",
+      "source": "HG12",
+      "grade": 12,
+      "number": 4,
+      "title": "Các ngành dịch vụ chính của tỉnh Hà Giang",
+      "printed_toc_start": 39,
+      "pdf_start": 39,
+      "pdf_end": 51,
+      "range_status": "toc_based",
+      "group": "L12-dichvu",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG12.5",
+      "source": "HG12",
+      "grade": 12,
+      "number": 5,
+      "title": "Định hướng phát triển kinh tế Hà Giang đến năm 2030",
+      "printed_toc_start": 52,
+      "pdf_start": 52,
+      "pdf_end": 58,
+      "range_status": "toc_based",
+      "group": "L12-dinhhuongkinhte",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG12.6",
+      "source": "HG12",
+      "grade": 12,
+      "number": 6,
+      "title": "Lựa chọn nghề nghiệp sau khi tốt nghiệp trung học phổ thông ở tỉnh Hà Giang",
+      "printed_toc_start": 59,
+      "pdf_start": 59,
+      "pdf_end": 74,
+      "range_status": "toc_based",
+      "group": "L12-huongnghiep",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG12.7",
+      "source": "HG12",
+      "grade": 12,
+      "number": 7,
+      "title": "Bảo hiểm và an sinh xã hội ở tỉnh Hà Giang",
+      "printed_toc_start": 75,
+      "pdf_start": 75,
+      "pdf_end": 84,
+      "range_status": "toc_based",
+      "group": "L12-ansinh",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "HG12.8",
+      "source": "HG12",
+      "grade": 12,
+      "number": 8,
+      "title": "Ứng phó với biến đổi khí hậu ở Hà Giang",
+      "printed_toc_start": 85,
+      "pdf_start": 85,
+      "pdf_end": 96,
+      "range_status": "toc_based",
+      "group": "L12-biendoikhihau",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ12.1",
+      "source": "TQ12",
+      "grade": 12,
+      "number": 1,
+      "title": "Văn học hiện đại tỉnh Tuyên Quang",
+      "printed_toc_start": 5,
+      "pdf_start": 6,
+      "pdf_end": 24,
+      "range_status": "toc_based",
+      "group": "L12-vanhoc",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ12.2",
+      "source": "TQ12",
+      "grade": 12,
+      "number": 2,
+      "title": "Những truyền thống tốt đẹp của nhân dân tỉnh Tuyên Quang",
+      "printed_toc_start": 24,
+      "pdf_start": 25,
+      "pdf_end": 39,
+      "range_status": "toc_based",
+      "group": "L12-truyenthong",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ12.3",
+      "source": "TQ12",
+      "grade": 12,
+      "number": 3,
+      "title": "Một số hình thức tổ chức lãnh thổ nông nghiệp và công nghiệp ở tỉnh Tuyên Quang",
+      "printed_toc_start": 39,
+      "pdf_start": 40,
+      "pdf_end": 52,
+      "range_status": "toc_based",
+      "group": "L12-lanhthokinhte",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ12.4",
+      "source": "TQ12",
+      "grade": 12,
+      "number": 4,
+      "title": "Chuẩn bị cho nghề nghiệp tương lai",
+      "printed_toc_start": 52,
+      "pdf_start": 53,
+      "pdf_end": 60,
+      "range_status": "toc_based",
+      "group": "L12-huongnghiep",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ12.5",
+      "source": "TQ12",
+      "grade": 12,
+      "number": 5,
+      "title": "Bảo hiểm và chính sách an sinh xã hội ở tỉnh Tuyên Quang",
+      "printed_toc_start": 60,
+      "pdf_start": 61,
+      "pdf_end": 69,
+      "range_status": "toc_based",
+      "group": "L12-ansinh",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    },
+    {
+      "id": "TQ12.6",
+      "source": "TQ12",
+      "grade": 12,
+      "number": 6,
+      "title": "Ứng phó với biến đổi khí hậu ở tỉnh Tuyên Quang",
+      "printed_toc_start": 69,
+      "pdf_start": 70,
+      "pdf_end": 83,
+      "range_status": "toc_based",
+      "group": "L12-biendoikhihau",
+      "editorial_status": "pending",
+      "note": "Phạm vi theo mục lục; cần đối chiếu cuối chủ đề và phụ lục khi nghiệm thu."
+    }
+  ],
+  "groups": [
+    {
+      "id": "L1-quehuong",
+      "grade": 1,
+      "title": "Quê hương và nơi em sống",
+      "units": [
+        "HG1.1",
+        "TQ1.1"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L1-canhdep",
+      "grade": 1,
+      "title": "Khám phá cảnh đẹp quê hương",
+      "units": [
+        "HG1.2",
+        "TQ1.2"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L1-ditich",
+      "grade": 1,
+      "title": "Di tích lịch sử, văn hoá và danh thắng",
+      "units": [
+        "HG1.3"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L1-dantoc",
+      "grade": 1,
+      "title": "Các dân tộc và nét văn hoá",
+      "units": [
+        "HG1.4",
+        "TQ1.3"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L1-nghethuat",
+      "grade": 1,
+      "title": "Nghệ thuật truyền thống",
+      "units": [
+        "HG1.5",
+        "TQ1.4"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L1-danlat",
+      "grade": 1,
+      "title": "Nghề đan lát",
+      "units": [
+        "HG1.6",
+        "TQ1.5"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L1-lehoi",
+      "grade": 1,
+      "title": "Lễ hội và nghi lễ truyền thống",
+      "units": [
+        "HG1.7",
+        "TQ1.6"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L1-trainghiem",
+      "grade": 1,
+      "title": "Trải nghiệm cảnh đẹp quê hương",
+      "units": [
+        "HG1.8",
+        "TQ1.7"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L2-quehuong",
+      "grade": 2,
+      "title": "Quê hương và nơi em sống",
+      "units": [
+        "HG2.1",
+        "TQ2.1"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L2-canhdep",
+      "grade": 2,
+      "title": "Khám phá cảnh đẹp quê hương",
+      "units": [
+        "HG2.2",
+        "TQ2.2"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L2-phoco",
+      "grade": 2,
+      "title": "Phố cổ Đồng Văn",
+      "units": [
+        "HG2.3"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L2-nhao",
+      "grade": 2,
+      "title": "Nhà ở truyền thống",
+      "units": [
+        "HG2.4",
+        "TQ2.6"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L2-nghethuat",
+      "grade": 2,
+      "title": "Nghệ thuật truyền thống",
+      "units": [
+        "HG2.5"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L2-nghe",
+      "grade": 2,
+      "title": "Nghề và làng nghề truyền thống",
+      "units": [
+        "HG2.6",
+        "TQ2.4"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L2-lehoi",
+      "grade": 2,
+      "title": "Lễ hội và nghi lễ truyền thống",
+      "units": [
+        "HG2.7",
+        "TQ2.5"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L2-trainghiemnghe",
+      "grade": 2,
+      "title": "Trải nghiệm nghề truyền thống",
+      "units": [
+        "HG2.8"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L2-trangphuc",
+      "grade": 2,
+      "title": "Trang phục và hoa văn truyền thống",
+      "units": [
+        "TQ2.3"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L2-trainghiemnghethuat",
+      "grade": 2,
+      "title": "Trải nghiệm nghệ thuật truyền thống",
+      "units": [
+        "TQ2.7"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L3-quehuong",
+      "grade": 3,
+      "title": "Quê hương và nơi em sống",
+      "units": [
+        "HG3.1",
+        "TQ3.1"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L3-canhdep",
+      "grade": 3,
+      "title": "Khám phá cảnh đẹp quê hương",
+      "units": [
+        "HG3.2",
+        "TQ3.2"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L3-ditich",
+      "grade": 3,
+      "title": "Di tích lịch sử, văn hoá và danh thắng",
+      "units": [
+        "HG3.3"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L3-trangphuc",
+      "grade": 3,
+      "title": "Trang phục và hoa văn truyền thống",
+      "units": [
+        "HG3.4",
+        "TQ3.6"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L3-hatthen",
+      "grade": 3,
+      "title": "Hát then và đàn tính",
+      "units": [
+        "HG3.5",
+        "TQ3.3"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L3-nghe",
+      "grade": 3,
+      "title": "Nghề và làng nghề truyền thống",
+      "units": [
+        "HG3.6",
+        "TQ3.4"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L3-lehoi",
+      "grade": 3,
+      "title": "Lễ hội và nghi lễ truyền thống",
+      "units": [
+        "HG3.7",
+        "TQ3.5"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L3-trainghiemlehoi",
+      "grade": 3,
+      "title": "Trải nghiệm lễ hội",
+      "units": [
+        "HG3.8",
+        "TQ3.7"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L4-thiennhien",
+      "grade": 4,
+      "title": "Thiên nhiên, tài nguyên và con người",
+      "units": [
+        "HG4.1",
+        "TQ4.1"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L4-khihau",
+      "grade": 4,
+      "title": "Khí hậu quê hương",
+      "units": [
+        "HG4.2"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L4-nhanvat",
+      "grade": 4,
+      "title": "Nhân vật lịch sử",
+      "units": [
+        "HG4.3"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L4-canhdep",
+      "grade": 4,
+      "title": "Khám phá cảnh đẹp quê hương",
+      "units": [
+        "HG4.4",
+        "TQ4.2"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L4-vanhoc",
+      "grade": 4,
+      "title": "Văn học địa phương",
+      "units": [
+        "HG4.5"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L4-nghe",
+      "grade": 4,
+      "title": "Nghề và làng nghề truyền thống",
+      "units": [
+        "HG4.6",
+        "TQ4.4"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L4-lehoi",
+      "grade": 4,
+      "title": "Lễ hội và nghi lễ truyền thống",
+      "units": [
+        "HG4.7",
+        "TQ4.5"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L4-phongtuc",
+      "grade": 4,
+      "title": "Phong tục, tập quán",
+      "units": [
+        "HG4.8"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L4-nghethuat",
+      "grade": 4,
+      "title": "Nghệ thuật truyền thống",
+      "units": [
+        "TQ4.3"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L4-amthuc",
+      "grade": 4,
+      "title": "Ẩm thực truyền thống",
+      "units": [
+        "TQ4.6"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L5-vanhoc",
+      "grade": 5,
+      "title": "Văn học địa phương",
+      "units": [
+        "HG5.1"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L5-lehoi",
+      "grade": 5,
+      "title": "Lễ hội và nghi lễ truyền thống",
+      "units": [
+        "HG5.2",
+        "TQ5.5"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L5-ditich",
+      "grade": 5,
+      "title": "Di tích lịch sử, văn hoá và danh thắng",
+      "units": [
+        "HG5.3",
+        "TQ5.6"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L5-canhdep",
+      "grade": 5,
+      "title": "Khám phá cảnh đẹp quê hương",
+      "units": [
+        "HG5.4"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L5-nongnghiep",
+      "grade": 5,
+      "title": "Sản phẩm nông nghiệp",
+      "units": [
+        "HG5.5"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L5-amthuc",
+      "grade": 5,
+      "title": "Ẩm thực truyền thống",
+      "units": [
+        "HG5.6"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L5-nghe",
+      "grade": 5,
+      "title": "Nghề và làng nghề truyền thống",
+      "units": [
+        "HG5.7",
+        "TQ5.4"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L5-baoton",
+      "grade": 5,
+      "title": "Khu bảo tồn thiên nhiên",
+      "units": [
+        "HG5.8",
+        "TQ5.2"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L5-quehuong",
+      "grade": 5,
+      "title": "Quê hương và nơi em sống",
+      "units": [
+        "TQ5.1"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L5-nghethuat",
+      "grade": 5,
+      "title": "Nghệ thuật truyền thống",
+      "units": [
+        "TQ5.3"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L6-lichsu",
+      "grade": 6,
+      "title": "Lịch sử địa phương theo giai đoạn",
+      "units": [
+        "HG6.1",
+        "TQ6.4"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L6-amnhac",
+      "grade": 6,
+      "title": "Âm nhạc quê hương",
+      "units": [
+        "HG6.2"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L6-truyencodan",
+      "grade": 6,
+      "title": "Truyện cổ dân gian",
+      "units": [
+        "HG6.3",
+        "HG6.4",
+        "TQ6.2"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L6-amthuc",
+      "grade": 6,
+      "title": "Ẩm thực truyền thống",
+      "units": [
+        "HG6.5"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L6-trangphuc",
+      "grade": 6,
+      "title": "Trang phục và hoa văn truyền thống",
+      "units": [
+        "HG6.6"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L6-dialy",
+      "grade": 6,
+      "title": "Vị trí địa lí và phạm vi lãnh thổ",
+      "units": [
+        "HG6.7",
+        "TQ6.5"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L6-nghe",
+      "grade": 6,
+      "title": "Nghề và làng nghề truyền thống",
+      "units": [
+        "HG6.8",
+        "TQ6.7"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L6-taisan",
+      "grade": 6,
+      "title": "Bảo vệ tài sản nhà nước và lợi ích công cộng",
+      "units": [
+        "HG6.9"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L6-lehoi",
+      "grade": 6,
+      "title": "Lễ hội và nghi lễ truyền thống",
+      "units": [
+        "TQ6.1"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L6-trochoi",
+      "grade": 6,
+      "title": "Trò chơi dân gian",
+      "units": [
+        "TQ6.3"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L6-thiennhien",
+      "grade": 6,
+      "title": "Thiên nhiên, tài nguyên và con người",
+      "units": [
+        "TQ6.6"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L6-chinhquyen",
+      "grade": 6,
+      "title": "Tổ chức chính quyền địa phương",
+      "units": [
+        "TQ6.8"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L6-sinhhoc",
+      "grade": 6,
+      "title": "Đa dạng sinh học",
+      "units": [
+        "TQ6.9"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L6-dongvat",
+      "grade": 6,
+      "title": "Bảo vệ động vật hoang dã",
+      "units": [
+        "TQ6.10"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L7-lichsu",
+      "grade": 7,
+      "title": "Lịch sử địa phương theo giai đoạn",
+      "units": [
+        "HG7.1",
+        "TQ7.3"
+      ],
+      "status": "proposed",
+      "note": "Không đồng nhất mốc thời gian: trình bày từng vùng và từng giai đoạn riêng, không đổi nhãn thời kì lịch sử."
+    },
+    {
+      "id": "L7-vanhoc",
+      "grade": 7,
+      "title": "Văn học địa phương",
+      "units": [
+        "HG7.2",
+        "TQ7.1"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L7-nhao",
+      "grade": 7,
+      "title": "Nhà ở truyền thống",
+      "units": [
+        "HG7.3"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L7-lehoi",
+      "grade": 7,
+      "title": "Lễ hội và nghi lễ truyền thống",
+      "units": [
+        "HG7.4"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L7-ditich",
+      "grade": 7,
+      "title": "Di tích lịch sử, văn hoá và danh thắng",
+      "units": [
+        "HG7.5",
+        "TQ7.4"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L7-huongnghiep",
+      "grade": 7,
+      "title": "Nghề nghiệp và định hướng tương lai",
+      "units": [
+        "HG7.6",
+        "TQ7.7"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L7-baoluc",
+      "grade": 7,
+      "title": "Phòng, chống bạo lực học đường",
+      "units": [
+        "HG7.7"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L7-giaothong",
+      "grade": 7,
+      "title": "An toàn giao thông",
+      "units": [
+        "HG7.8"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L7-truyenthong",
+      "grade": 7,
+      "title": "Giữ gìn và phát huy truyền thống tốt đẹp",
+      "units": [
+        "HG7.9",
+        "TQ7.8"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L7-sinhhoc",
+      "grade": 7,
+      "title": "Đa dạng sinh học",
+      "units": [
+        "HG7.10"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L7-nghethuat",
+      "grade": 7,
+      "title": "Nghệ thuật truyền thống",
+      "units": [
+        "TQ7.2"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L7-dancu",
+      "grade": 7,
+      "title": "Dân cư, lao động và đô thị hoá",
+      "units": [
+        "TQ7.5"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L7-kinhte",
+      "grade": 7,
+      "title": "Kinh tế địa phương",
+      "units": [
+        "TQ7.6"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L7-rung",
+      "grade": 7,
+      "title": "Bảo vệ và sử dụng bền vững tài nguyên rừng",
+      "units": [
+        "TQ7.9"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L8-lichsu",
+      "grade": 8,
+      "title": "Lịch sử địa phương theo giai đoạn",
+      "units": [
+        "HG8.1",
+        "TQ8.3"
+      ],
+      "status": "proposed",
+      "note": "Không đồng nhất mốc thời gian: trình bày từng vùng và từng giai đoạn riêng, không đổi nhãn thời kì lịch sử."
+    },
+    {
+      "id": "L8-phongtuc",
+      "grade": 8,
+      "title": "Phong tục, tập quán",
+      "units": [
+        "HG8.2"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L8-amnhac",
+      "grade": 8,
+      "title": "Âm nhạc quê hương",
+      "units": [
+        "HG8.3"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L8-thiennhien",
+      "grade": 8,
+      "title": "Thiên nhiên, tài nguyên và con người",
+      "units": [
+        "HG8.4"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L8-dulich",
+      "grade": 8,
+      "title": "Du lịch và truyền thông du lịch",
+      "units": [
+        "HG8.5"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L8-trongcay",
+      "grade": 8,
+      "title": "Trồng cây ăn quả và cây lâu năm",
+      "units": [
+        "HG8.6",
+        "TQ8.7"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L8-tenan",
+      "grade": 8,
+      "title": "Phòng, chống tệ nạn xã hội",
+      "units": [
+        "HG8.7"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L8-truyenthong",
+      "grade": 8,
+      "title": "Giữ gìn và phát huy truyền thống tốt đẹp",
+      "units": [
+        "HG8.8"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L8-biendoikhihau",
+      "grade": 8,
+      "title": "Biến đổi khí hậu và phòng, chống thiên tai",
+      "units": [
+        "HG8.9",
+        "TQ8.10"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L8-moitruong",
+      "grade": 8,
+      "title": "Bảo vệ môi trường",
+      "units": [
+        "HG8.10"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L8-nhaccu",
+      "grade": 8,
+      "title": "Nhạc cụ truyền thống",
+      "units": [
+        "TQ8.1"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L8-trangphuc",
+      "grade": 8,
+      "title": "Trang phục và hoa văn truyền thống",
+      "units": [
+        "TQ8.2"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L8-nhanvat",
+      "grade": 8,
+      "title": "Nhân vật lịch sử",
+      "units": [
+        "TQ8.4"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L8-nonglam",
+      "grade": 8,
+      "title": "Nông, lâm nghiệp và thuỷ sản",
+      "units": [
+        "TQ8.5"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L8-congnghiep",
+      "grade": 8,
+      "title": "Công nghiệp địa phương",
+      "units": [
+        "TQ8.6"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L8-laodong",
+      "grade": 8,
+      "title": "Lao động và việc làm",
+      "units": [
+        "TQ8.8"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L8-doanket",
+      "grade": 8,
+      "title": "Đoàn kết và xây dựng đời sống văn hoá",
+      "units": [
+        "TQ8.9"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L9-lichsu1",
+      "grade": 9,
+      "title": "Lịch sử địa phương từ sau Chiến tranh thế giới thứ nhất",
+      "units": [
+        "HG9.1",
+        "TQ9.3"
+      ],
+      "status": "proposed",
+      "note": "Không đồng nhất mốc thời gian: trình bày từng vùng và từng giai đoạn riêng, không đổi nhãn thời kì lịch sử."
+    },
+    {
+      "id": "L9-lichsu2",
+      "grade": 9,
+      "title": "Xây dựng và bảo vệ quê hương qua các giai đoạn",
+      "units": [
+        "HG9.2",
+        "TQ9.4"
+      ],
+      "status": "proposed",
+      "note": "Không đồng nhất mốc thời gian: trình bày từng vùng và từng giai đoạn riêng, không đổi nhãn thời kì lịch sử."
+    },
+    {
+      "id": "L9-vanhoc",
+      "grade": 9,
+      "title": "Văn học địa phương",
+      "units": [
+        "HG9.3"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L9-dancu",
+      "grade": 9,
+      "title": "Dân cư, lao động và đô thị hoá",
+      "units": [
+        "HG9.4"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L9-kinhte",
+      "grade": 9,
+      "title": "Kinh tế địa phương",
+      "units": [
+        "HG9.5"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L9-huongnghiep",
+      "grade": 9,
+      "title": "Nghề nghiệp và định hướng tương lai",
+      "units": [
+        "HG9.6",
+        "TQ9.7"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L9-doanket",
+      "grade": 9,
+      "title": "Đoàn kết và xây dựng đời sống văn hoá",
+      "units": [
+        "HG9.7"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L9-muabannguoi",
+      "grade": 9,
+      "title": "Phòng, chống mua bán người",
+      "units": [
+        "HG9.8"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L9-ngonngu",
+      "grade": 9,
+      "title": "Ngôn ngữ các dân tộc",
+      "units": [
+        "TQ9.1"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L9-disan",
+      "grade": 9,
+      "title": "Di sản văn hoá phi vật thể",
+      "units": [
+        "TQ9.2"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L9-dichvu",
+      "grade": 9,
+      "title": "Các ngành dịch vụ",
+      "units": [
+        "TQ9.5"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L9-chebiengo",
+      "grade": 9,
+      "title": "Công nghiệp chế biến gỗ",
+      "units": [
+        "TQ9.6"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L9-giadinhcocong",
+      "grade": 9,
+      "title": "Chính sách đối với gia đình có công",
+      "units": [
+        "TQ9.8"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L9-moitruong",
+      "grade": 9,
+      "title": "Bảo vệ môi trường",
+      "units": [
+        "TQ9.9"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L10-ditich",
+      "grade": 10,
+      "title": "Di tích lịch sử, văn hoá và danh thắng",
+      "units": [
+        "HG10.1",
+        "TQ10.3"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L10-vanhoc",
+      "grade": 10,
+      "title": "Văn học địa phương",
+      "units": [
+        "HG10.2",
+        "TQ10.2"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L10-nguonluc",
+      "grade": 10,
+      "title": "Nguồn lực phát triển kinh tế",
+      "units": [
+        "HG10.3",
+        "TQ10.4"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L10-laodong",
+      "grade": 10,
+      "title": "Lao động và việc làm",
+      "units": [
+        "HG10.4"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L10-huongnghiep",
+      "grade": 10,
+      "title": "Nghề nghiệp và định hướng tương lai",
+      "units": [
+        "HG10.5",
+        "TQ10.6"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L10-phapluat",
+      "grade": 10,
+      "title": "Giáo dục pháp luật",
+      "units": [
+        "HG10.6",
+        "TQ10.7"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L10-canhquan",
+      "grade": 10,
+      "title": "Bảo tồn và phát triển cảnh quan thiên nhiên",
+      "units": [
+        "HG10.7",
+        "TQ10.8"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L10-kientruc",
+      "grade": 10,
+      "title": "Kiến trúc truyền thống",
+      "units": [
+        "TQ10.1"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L10-tieuchikinhte",
+      "grade": 10,
+      "title": "Tiêu chí đánh giá phát triển kinh tế",
+      "units": [
+        "TQ10.5"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L11-langxa",
+      "grade": 11,
+      "title": "Làng, xã trong lịch sử và văn hoá",
+      "units": [
+        "HG11.1"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L11-nghile",
+      "grade": 11,
+      "title": "Nghi lễ truyền thống",
+      "units": [
+        "HG11.2"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L11-kinhte",
+      "grade": 11,
+      "title": "Kinh tế địa phương",
+      "units": [
+        "HG11.3",
+        "TQ11.3"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L11-dulich",
+      "grade": 11,
+      "title": "Du lịch và truyền thông du lịch",
+      "units": [
+        "HG11.4"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L11-huongnghiep",
+      "grade": 11,
+      "title": "Nghề nghiệp và định hướng tương lai",
+      "units": [
+        "HG11.5",
+        "TQ11.4"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L11-binhdanggioi",
+      "grade": 11,
+      "title": "Bình đẳng giới",
+      "units": [
+        "HG11.6",
+        "TQ11.5"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L11-nongnghiepxanh",
+      "grade": 11,
+      "title": "Nông nghiệp xanh",
+      "units": [
+        "HG11.7",
+        "TQ11.6"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L11-vanhoc",
+      "grade": 11,
+      "title": "Văn học địa phương",
+      "units": [
+        "TQ11.1"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L11-bacHo",
+      "grade": 11,
+      "title": "Bác Hồ với quê hương",
+      "units": [
+        "TQ11.2"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L12-bacHo",
+      "grade": 12,
+      "title": "Bác Hồ với quê hương",
+      "units": [
+        "HG12.1"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L12-doimoi",
+      "grade": 12,
+      "title": "Đổi mới và hội nhập quốc tế",
+      "units": [
+        "HG12.2"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L12-vanhoc",
+      "grade": 12,
+      "title": "Văn học địa phương",
+      "units": [
+        "HG12.3",
+        "TQ12.1"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L12-dichvu",
+      "grade": 12,
+      "title": "Các ngành dịch vụ",
+      "units": [
+        "HG12.4"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L12-dinhhuongkinhte",
+      "grade": 12,
+      "title": "Định hướng phát triển kinh tế",
+      "units": [
+        "HG12.5"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L12-huongnghiep",
+      "grade": 12,
+      "title": "Nghề nghiệp và định hướng tương lai",
+      "units": [
+        "HG12.6",
+        "TQ12.4"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L12-ansinh",
+      "grade": 12,
+      "title": "Bảo hiểm và an sinh xã hội",
+      "units": [
+        "HG12.7",
+        "TQ12.5"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L12-biendoikhihau",
+      "grade": 12,
+      "title": "Biến đổi khí hậu và phòng, chống thiên tai",
+      "units": [
+        "HG12.8",
+        "TQ12.6"
+      ],
+      "status": "proposed",
+      "note": "Gộp cùng mảng; giữ riêng dữ kiện, tác phẩm, ví dụ và yêu cầu học tập của từng nguồn."
+    },
+    {
+      "id": "L12-truyenthong",
+      "grade": 12,
+      "title": "Giữ gìn và phát huy truyền thống tốt đẹp",
+      "units": [
+        "TQ12.2"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    },
+    {
+      "id": "L12-lanhthokinhte",
+      "grade": 12,
+      "title": "Tổ chức lãnh thổ nông nghiệp và công nghiệp",
+      "units": [
+        "TQ12.3"
+      ],
+      "status": "proposed",
+      "note": "Chủ đề chỉ có trong một nguồn ở lớp này; giữ thành mục độc lập, không bỏ và không lấy bài lớp khác để ghép."
+    }
+  ],
+  "status": "Mục lục đã kiểm kê; việc đối chiếu toàn văn từng chủ đề chưa hoàn tất."
+}

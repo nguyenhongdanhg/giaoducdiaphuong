@@ -39,6 +39,8 @@ $st = db()->prepare("SELECT * FROM questions WHERE (page_id=? OR book_id=?) AND 
 $st->execute([$page['id'], $bookId]); $quiz = $st->fetchAll();
 
 require_once file_exists(__DIR__.'/inc/lesson_editorial.php')?__DIR__.'/inc/lesson_editorial.php':dirname(__DIR__).'/inc/lesson_editorial.php';
+require_once file_exists(__DIR__.'/inc/reconciliation.php')?__DIR__.'/inc/reconciliation.php':dirname(__DIR__).'/inc/reconciliation.php';
+$sourceReviewPending=($book['source_type']??'')==='hop_nhat' && (bool)reconciliation_gate($book,array_map(fn($p)=>$p+['grade_id'=>(int)$book['grade_id']],$pages),reconciliation_load($bookId));
 function render_paragraph_smart(string $text): string { return lesson_paragraph_html($text); }
 
 function render_blocks(string $json): string {
@@ -48,6 +50,7 @@ function render_blocks(string $json): string {
     foreach ($blocks as $b) {
         if(!is_array($b)) continue;
         $isImage=($b['type']??'')==='image';
+        $sourcePage=$isImage&&preg_match('~^/assets/tham-khao/(?:hg|tq)(?:1[0-2]|[1-9])/p-[0-9]+\.jpg$~',(string)($b['url']??$b['text']??''));
         if($isImage&&!$imageRun){$html.='<div class="lesson-illustrations">';$imageRun=true;}
         elseif(!$isImage&&$imageRun){$html.='</div>';$imageRun=false;}
         // Ảnh/video bản cũ lưu URL trong 'text', bản mới tách riêng 'url'
@@ -61,7 +64,7 @@ function render_blocks(string $json): string {
                 if (trim((string)$url) === '') break;
                 $decorative=in_array($url,['/assets/img/gddp/lop6/img-tq6-024-078.jpg','/assets/img/gddp/lop6/img-tq6-024-079.jpg','/assets/img/gddp/lop6/img-tq6-024-080.jpg'],true);
                 if($decorative)$html.='<details class="source-decoration"><summary>Chi tiết trang trí từ trang sách gốc</summary>';
-                $html .= '<figure class="media-figure"><img class="media-zoom" src="'.e($url).'" alt="'.e($b['caption'] ?? '').'" loading="lazy" data-caption="'.e($b['caption'] ?? '').'" data-full="'.e($url).'">'
+                $html .= '<figure class="media-figure'.($sourcePage?' source-facsimile':'').'"><img class="media-zoom" src="'.e($url).'" alt="'.e($b['caption'] ?? '').'" loading="lazy" data-caption="'.e($b['caption'] ?? '').'" data-full="'.e($url).'">'
                        . (!empty($b['caption'])||!empty($b['source']) ? '<figcaption>'.e($b['caption']??'').(!empty($b['source'])?'<small style="display:block">Nguồn: '.e($b['source']).'</small>':'').'</figcaption>' : '').'</figure>';
                 if($decorative)$html.='</details>';
                 break;
@@ -231,7 +234,7 @@ function render_quiz(array $b): string {
 .page-content .lesson-illustrations>figure{margin:0;min-width:0}.lesson-illustrations>figure:only-child{grid-column:1/-1}
 .page-content .lesson-illustrations img{height:auto;max-height:340px;width:100%;object-fit:contain;border-radius:8px;background:#f5f7f9}
 .page-content figcaption{font-family:system-ui,sans-serif;font-size:.8rem;font-weight:400;line-height:1.65;text-align:center;margin-top:10px}
-.source-decoration{font:12px/1.6 system-ui;color:#61798b;border:1px dashed #d5e0e6;border-radius:9px;padding:9px;grid-column:1/-1}.source-decoration summary{cursor:pointer}.page-content .source-decoration img{max-height:130px}
+.source-facsimile{grid-column:1/-1}.source-facsimile img{max-height:none!important;width:100%;object-fit:contain!important}.source-decoration{font:12px/1.6 system-ui;color:#61798b;border:1px dashed #d5e0e6;border-radius:9px;padding:9px;grid-column:1/-1}.source-decoration summary{cursor:pointer}.page-content .source-decoration img{max-height:130px}
 .page-content .media-gallery{margin:26px 0}.page-content table{font-family:system-ui,sans-serif;line-height:1.7}.page-content hr{margin:32px 0}
 @media(max-width:760px){.reader-page{padding:24px 18px}.page-content,.page-content p{font-size:17px;line-height:1.85}.lesson-illustrations{grid-template-columns:1fr;gap:18px}.lesson-title{margin-bottom:24px}.page-content h2{padding:10px 12px;font-size:1.18rem}}
 @media print{.toc,.reader-header,.pager,.site-footer,.back{display:none!important}.reader-page{border:0;padding:0;box-shadow:none}.page-content{max-width:none}.page-content figure,.page-content h2,.page-content h3{break-inside:avoid}.page-content h2,.page-content h3{break-after:avoid}}
@@ -274,7 +277,7 @@ function render_quiz(array $b): string {
     </nav>
 
     <div id="muc-luc" style="margin-top:18px;display:grid;gap:12px">
-      <?php foreach ($pages as $i => $pg): $hasContent = mb_strlen(trim(strip_tags(render_blocks($pg['content'] ?? '')))) > 0; ?>
+      <?php foreach ($pages as $i => $pg): $hasContent = !lesson_known_source_mismatch($book,$pg) && mb_strlen(trim(strip_tags(render_blocks($pg['content'] ?? '')))) > 0; ?>
       <details <?= $i===0?'open':'' ?> style="background:#fff;border:1px solid #e6eaf2;border-radius:14px;overflow:hidden;box-shadow:0 1px 4px rgba(16,24,40,.05)">
         <summary style="display:flex;align-items:center;gap:12px;padding:16px 18px;cursor:pointer;font-weight:700;color:#1d2433;list-style:none;font-size:1.02rem">
           <span style="flex:none;width:32px;height:32px;border-radius:9px;background:#e8edfb;color:#0f3dba;display:grid;place-items:center;font-size:.9rem"><?= $i+1 ?></span>
@@ -284,7 +287,7 @@ function render_quiz(array $b): string {
         </summary>
         <div style="border-top:1px solid #eef1f6;padding:14px 18px;background:#f8faff">
           <?php if ($hasContent): ?>
-            <?php foreach (preg_split('/\n/', trim(strip_tags(render_blocks($pg['content'] ?? '')))) as $line): if (trim($line)==='') continue; ?>
+            <?php foreach (preg_split('/\n/', lesson_known_source_mismatch($book,$pg)?'Bài đang sửa do gộp nhầm nguồn lớp.':trim(strip_tags(render_blocks($pg['content'] ?? '')))) as $line): if (trim($line)==='') continue; ?>
               <div style="padding:4px 0;color:#475467;font-size:.94rem;overflow-wrap:anywhere">· <?= e(mb_substr(trim($line),0,90)) ?></div>
             <?php endforeach; ?>
           <?php else: ?>
@@ -329,11 +332,16 @@ document.querySelectorAll('#bookHead nav[aria-label] a').forEach(a=>{
 
   <main class="reader-page">
     <a href="?book=<?= $bookId ?>" style="display:inline-block;margin-bottom:14px;font-size:.9rem;color:var(--blue);text-decoration:none">← Về trang chủ đề sách</a>
+    <?php if($sourceReviewPending): ?><div class="callout"><strong>Bản hợp nhất đang đối chiếu, chưa nghiệm thu toàn bộ nguồn.</strong> Địa danh và số liệu trong tài liệu gốc thuộc phạm vi, thời điểm trước sắp xếp; phần chưa kiểm chứng không được hiểu là thông tin hiện tại của toàn tỉnh Tuyên Quang. <a href="/sach-tham-khao.php?lop=<?= (int)$book['grade_id'] ?>&amp;seri=hg">Nguồn Hà Giang</a> · <a href="/sach-tham-khao.php?lop=<?= (int)$book['grade_id'] ?>&amp;seri=tq">Nguồn Tuyên Quang</a>.</div><?php endif; ?>
     <?php if ($page['needs_review']): ?>
       <div class="callout">🔍 Bài này <strong>đang chờ đối chiếu bản gốc</strong>. Giáo viên cần kiểm tra trước khi sử dụng để dạy học.</div>
     <?php endif; ?>
     <h1 class="lesson-title">Bài <?= $page['page_no'] ?>: <?= e(preg_replace('/^\s*\d+\s*[.:–-]\s*/u', '', $page['title'])) ?></h1>
-    <?php $pageHtml = render_blocks($page['content'] ?? ''); // Map buttons remain in the explicit related-places section. ?>
+    <?php $wrongSource=lesson_known_source_mismatch($book,$page);
+    if($wrongSource){
+        $pageHtml='<div class="callout"><strong>Bài đang được sửa do gộp nhầm nguồn lớp 6 vào lớp 9.</strong><p>Nội dung này chưa đủ điều kiện dùng để dạy học. Nguồn cần đối chiếu: TQ9 chủ đề 8 (chính sách gia đình có công), HG9 chủ đề 7 (đoàn kết) và HG9 chủ đề 8 (phòng, chống mua bán người).</p><p><a href="/sach-tham-khao.php?lop=9&amp;seri=tq">Mở nguồn TQ9</a> · <a href="/sach-tham-khao.php?lop=9&amp;seri=hg">Mở nguồn HG9</a></p></div>';
+    }else{$pageHtml=render_blocks($page['content']??'');} // Do not display a known wrong-grade source as the target lesson.
+ ?>
     <?php if (str_contains($pageHtml, 'place-pin')): ?>
       <p class="place-hint">📍 Bấm vào địa danh có <span class="place-demo">gạch chấm</span> để xem vị trí trên bản đồ.</p>
     <?php endif; ?>
@@ -428,3 +436,4 @@ document.querySelectorAll('.quiz-block').forEach(function(block){
 });
 </script>
 </body></html>
+
