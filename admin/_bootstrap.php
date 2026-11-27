@@ -7,7 +7,7 @@ $U = ['name' => $_SESSION['name'], 'role' => $_SESSION['role']];
 function admin_header(string $title, string $active) {
     $U = $GLOBALS['U'];
     $groups = [
-        'Không gian làm việc'=>['dashboard'=>['◫','Tổng quan','dashboard.php'],'books'=>['📚','Sách & học liệu','books.php'],'pages'=>['✎','Soạn bài & trang sách','pages.php'],'media'=>['▦','Thư viện media','media.php']],
+        'Không gian làm việc'=>['dashboard'=>['◫','Tổng quan','dashboard.php'],'books'=>['📚','Sách & học liệu','books.php'],'pages'=>['✎','Soạn bài & trang sách','pages.php'],'text_review'=>['✓','Rà soát nội dung','text-review.php'],'media'=>['▦','Thư viện media','media.php']],
         'Học liệu bổ trợ'=>['places'=>['⌖','Địa điểm & bản đồ','places.php'],'questions'=>['?','Ngân hàng câu hỏi','questions.php']],
         'Quản lý hệ thống'=>['settings'=>['⚙','Cài đặt & công cụ','settings.php'],'home'=>['⌂','Nội dung trang chủ','home.php'],'brand'=>['◈','Bộ nhận diện','brand.php'],'ai'=>['✦','Công cụ AI','ai.php'],'users'=>['♙','Tài khoản & quyền','users.php'],'audit'=>['↺','Lịch sử thao tác','audit.php']],
     ];

@@ -38,48 +38,18 @@ try {
 $st = db()->prepare("SELECT * FROM questions WHERE (page_id=? OR book_id=?) AND status='da_duyet' ORDER BY id");
 $st->execute([$page['id'], $bookId]); $quiz = $st->fetchAll();
 
-// Nhận dạng dòng đặc biệt trong nội dung gốc: bullet lỗi, chú ảnh, đề mục IN HOA
-function render_paragraph_smart(string $text): string {
-    $t = trim($text);
-    if ($t === '') return '';
-    // Tách các ý bị dính chung 1 đoạn: dấu ➢, ●, a) b) c), số "1." "2." đầu câu giữa đoạn
-    $parts = preg_split('/\s+(?=[➢●▪])/u', $t);
-    $out = '';
-    foreach ($parts as $k => $part) {
-        $part = trim($part);
-        if ($part === '') continue;
-        if ($k > 0 && !preg_match('/^[➢●▪]/u', $part)) $part = '➢ '.$part; // giữ lại dấu đầu dòng nếu đoạn gốc chưa có
-        $h = render_paragraph_one($part);
-        if ($h === '') continue;
-        $out .= ($out !== '' ? "\n" : '') . $h;
-    }
-    return $out;
-}
-
-function render_paragraph_one(string $t): string {
-    if ($t === '') return '';
-    // Bullet hỏng từ PDF (¾¾, •, o, - đầu dòng) → danh sách
-    if (preg_match('/^[¾•o◦\-–]+\s*/u', $t) && mb_strlen($t) > 10) {
-        return '<ul class="plain-li"><li>'.e(preg_replace('/^[¾•o◦\-–]+\s*/u', '', $t)).'</li></ul>';
-    }
-    // Chú thích hình: "Hình 4.1. ..." hoặc "Hình 7. ..."
-    if (preg_match('/^Hình\s+[0-9IVX]+[\.:]/u', $t)) {
-        return '<div class="fig-ref">🖼 '.e($t).'</div>';
-    }
-    // Đề mục IN HOA ngắn (MỞ ĐẦU, KIẾN THỨC MỚI, CHỦ ĐỀ 2...) → đề mục phụ
-    $letters = preg_replace('/[^A-ZÀ-Ỹ0-9]/u', '', $t);
-    $noSpace = mb_strlen(preg_replace('/\s/u', '', $t));
-    if (mb_strlen($t) <= 60 && $letters !== '' && $noSpace > 0 && mb_strlen($letters) / $noSpace > 0.8) {
-        return '<h3 class="sub-cap">'.e($t).'</h3>';
-    }
-    return '<p>'.e($t).'</p>';
-}
+require_once file_exists(__DIR__.'/inc/lesson_editorial.php')?__DIR__.'/inc/lesson_editorial.php':dirname(__DIR__).'/inc/lesson_editorial.php';
+function render_paragraph_smart(string $text): string { return lesson_paragraph_html($text); }
 
 function render_blocks(string $json): string {
     $blocks = json_decode($json, true);
     if (!is_array($blocks)) return '<div class="callout">⚠ Nội dung trang ở dạng chưa rõ cấu trúc — cần kiểm tra.</div>';
-    $html = '';
+    $html = ''; $imageRun=false;
     foreach ($blocks as $b) {
+        if(!is_array($b)) continue;
+        $isImage=($b['type']??'')==='image';
+        if($isImage&&!$imageRun){$html.='<div class="lesson-illustrations">';$imageRun=true;}
+        elseif(!$isImage&&$imageRun){$html.='</div>';$imageRun=false;}
         // Ảnh/video bản cũ lưu URL trong 'text', bản mới tách riêng 'url'
         $url = $b['url'] ?? $b['text'] ?? '';
         switch ($b['type'] ?? '') {
@@ -89,8 +59,11 @@ function render_blocks(string $json): string {
             case 'callout':   $html .= '<div class="callout">🔍 <strong>Điểm cần kiểm tra:</strong> '.e($b['text'] ?? '').'</div>'; break;
             case 'image':
                 if (trim((string)$url) === '') break;
+                $decorative=in_array($url,['/assets/img/gddp/lop6/img-tq6-024-078.jpg','/assets/img/gddp/lop6/img-tq6-024-079.jpg','/assets/img/gddp/lop6/img-tq6-024-080.jpg'],true);
+                if($decorative)$html.='<details class="source-decoration"><summary>Chi tiết trang trí từ trang sách gốc</summary>';
                 $html .= '<figure class="media-figure"><img class="media-zoom" src="'.e($url).'" alt="'.e($b['caption'] ?? '').'" loading="lazy" data-caption="'.e($b['caption'] ?? '').'" data-full="'.e($url).'">'
                        . (!empty($b['caption']) ? '<figcaption>'.e($b['caption']).'</figcaption>' : '').'</figure>';
+                if($decorative)$html.='</details>';
                 break;
             case 'audio':
                 if (trim((string)$url) === '') break;
@@ -157,7 +130,8 @@ function render_blocks(string $json): string {
             default:          $html .= '<div class="callout">⚠ Khối chưa hỗ trợ: '.e($b['type'] ?? '?').'</div>';
         }
     }
-    return $html;
+    if($imageRun)$html.='</div>';
+    return preg_replace('~</ul>\s*<ul class="lesson-list">~','',$html);
 }
 
 // Chuyển link YouTube thường thành link nhúng
@@ -241,6 +215,26 @@ function render_quiz(array $b): string {
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title><?= e($book['title']) ?> — Trình đọc</title><link rel="stylesheet" href="/assets/css/style.css"><style>
 .lesson-media-row{display:grid;gap:16px;margin:24px 0;align-items:start}.lesson-media-row.media-cols-1{grid-template-columns:minmax(0,1fr)}.lesson-media-row.media-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.lesson-media-row.media-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.lesson-media-row.media-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.lesson-media-row.media-cols-2.media-ratio-wide_left{grid-template-columns:2fr 1fr}.lesson-media-row.media-cols-2.media-ratio-wide_right{grid-template-columns:1fr 2fr}.page-content .lesson-media-row figure{margin:0;min-width:0}.page-content .lesson-media-row img{height:220px;width:100%;object-fit:var(--media-fit,contain);background:#f3f6fa}.lesson-media-row iframe,.lesson-media-row video{width:100%;aspect-ratio:16/9;border:0;border-radius:12px}.lesson-media-row audio{width:100%}.lesson-media-row figcaption small{display:block;font-size:.8em;font-weight:400;color:#566576}@media(max-width:600px){.lesson-media-row[class*="media-cols-"]{grid-template-columns:1fr!important}.page-content .lesson-media-row img{height:auto;max-height:420px}}
+</style><style>
+.reader-body{background:linear-gradient(120deg,#eef3f8,#f5f6f2)}
+.reader-page{padding:36px 42px;border:1px solid #e0e6eb}
+.lesson-title{font-family:system-ui,sans-serif;font-size:clamp(1.45rem,2.7vw,2rem);line-height:1.45;letter-spacing:-.02em;color:#173b61;margin:0 0 30px;padding:0 0 20px;border-bottom:2px solid #dce8f2;overflow-wrap:anywhere}
+.page-content{font-family:Georgia,'Times New Roman',serif;font-size:18px;line-height:1.9;color:#263442;max-width:82ch;margin:auto}
+.page-content p{font-size:18px;line-height:1.9;letter-spacing:0;text-align:left;hyphens:none;margin:0 0 19px;overflow-wrap:break-word}
+.page-content h2,.page-content h3{font-family:system-ui,sans-serif;text-wrap:pretty;letter-spacing:0;line-height:1.55;overflow-wrap:break-word}
+.page-content h2{font-size:1.3rem;padding:12px 16px;margin:34px 0 20px}
+.page-content h3,.page-content .lesson-subheading{font-size:1.1rem;margin:30px 0 14px;color:#234d71}
+.page-content .lesson-list{margin:12px 0 24px;padding-left:25px;list-style:disc}
+.page-content .lesson-list li{padding:0;margin:10px 0;line-height:1.85}.page-content .lesson-list li:before{content:none}
+.page-content .fig-ref{font-family:system-ui,sans-serif;font-size:.87rem;line-height:1.65;font-style:italic;margin:15px 0 24px;background:#f3f6f8;padding:10px 13px;border-left:3px solid #9ab9c7;color:#4e6576}
+.lesson-illustrations{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start;margin:22px 0 30px}
+.page-content .lesson-illustrations>figure{margin:0;min-width:0}.lesson-illustrations>figure:only-child{grid-column:1/-1}
+.page-content .lesson-illustrations img{height:auto;max-height:340px;width:100%;object-fit:contain;border-radius:8px;background:#f5f7f9}
+.page-content figcaption{font-family:system-ui,sans-serif;font-size:.8rem;font-weight:400;line-height:1.65;text-align:center;margin-top:10px}
+.source-decoration{font:12px/1.6 system-ui;color:#61798b;border:1px dashed #d5e0e6;border-radius:9px;padding:9px;grid-column:1/-1}.source-decoration summary{cursor:pointer}.page-content .source-decoration img{max-height:130px}
+.page-content .media-gallery{margin:26px 0}.page-content table{font-family:system-ui,sans-serif;line-height:1.7}.page-content hr{margin:32px 0}
+@media(max-width:760px){.reader-page{padding:24px 18px}.page-content,.page-content p{font-size:17px;line-height:1.85}.lesson-illustrations{grid-template-columns:1fr;gap:18px}.lesson-title{margin-bottom:24px}.page-content h2{padding:10px 12px;font-size:1.18rem}}
+@media print{.toc,.reader-header,.pager,.site-footer,.back{display:none!important}.reader-page{border:0;padding:0;box-shadow:none}.page-content{max-width:none}.page-content figure,.page-content h2,.page-content h3{break-inside:avoid}.page-content h2,.page-content h3{break-after:avoid}}
 </style></head>
 <body class="reader-body">
 <?php if($editorPreview): ?><div class="callout" style="margin:12px">Bản xem trước dành cho biên tập · nội dung chưa nhất thiết đã xuất bản. <a href="/admin/pages.php?book=<?= $bookId ?>&edit=<?= (int)$page['id'] ?>">Quay lại soạn bài</a></div><?php endif; ?>
@@ -338,7 +332,7 @@ document.querySelectorAll('#bookHead nav[aria-label] a').forEach(a=>{
     <?php if ($page['needs_review']): ?>
       <div class="callout">🔍 Bài này <strong>đang chờ đối chiếu bản gốc</strong>. Giáo viên cần kiểm tra trước khi sử dụng để dạy học.</div>
     <?php endif; ?>
-    <h2 style="color:var(--blue);margin-bottom:16px">Bài <?= $page['page_no'] ?>: <?= e(preg_replace('/^\s*\d+\s*[.:–-]\s*/u', '', $page['title'])) ?></h2>
+    <h1 class="lesson-title">Bài <?= $page['page_no'] ?>: <?= e(preg_replace('/^\s*\d+\s*[.:–-]\s*/u', '', $page['title'])) ?></h1>
     <?php $pageHtml = render_blocks($page['content'] ?? ''); // Map buttons remain in the explicit related-places section. ?>
     <?php if (str_contains($pageHtml, 'place-pin')): ?>
       <p class="place-hint">📍 Bấm vào địa danh có <span class="place-demo">gạch chấm</span> để xem vị trí trên bản đồ.</p>
