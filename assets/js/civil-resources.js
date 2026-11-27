@@ -1,0 +1,3 @@
+'use strict';
+const share=document.getElementById('shareResource');if(share)share.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);document.getElementById('shareStatus').textContent='Đã sao chép liên kết tài liệu.';}catch{document.getElementById('shareStatus').textContent='Hãy sao chép địa chỉ trên thanh trình duyệt để chia sẻ.';}});
+let printState=[];window.addEventListener('beforeprint',()=>{printState=[...document.querySelectorAll('.civil-content details')].map(e=>[e,e.open]);for(const [e] of printState)e.open=true;});window.addEventListener('afterprint',()=>{for(const [e,open] of printState)e.open=open;printState=[];});
