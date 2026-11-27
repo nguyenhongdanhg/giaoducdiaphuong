@@ -1,0 +1,1059 @@
+{
+  "schema": 2,
+  "key": "l1-dan-lat",
+  "grade": 1,
+  "title": "Nghề đan lát quê em",
+  "subtitle": "Nhận biết nguyên liệu, sản phẩm và trân trọng nghề truyền thống.",
+  "hero": {
+    "path": "assets/tq1-28-2.jpg",
+    "source": "TQ1",
+    "pdf": 28,
+    "bbox": [
+      111.2,
+      366.04,
+      443.15,
+      586.23
+    ],
+    "caption": "Các sản phẩm mây tre đan (Chiêm Hoá)"
+  },
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG1",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 1",
+      "pages": "33–37",
+      "pdf": [
+        17,
+        18,
+        19
+      ],
+      "unit": "HG1.6",
+      "original_attribution": "Đoạn đọc trong HG1, tr. 33 ghi nguồn: Cổng thông tin điện tử tỉnh Hà Giang."
+    },
+    {
+      "id": "TQ1",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 1",
+      "pages": "28–31",
+      "pdf": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "unit": "TQ1.5"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "Cùng quan sát",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "anh-mo-dau",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-17-0.jpg",
+              "source": "HG1",
+              "pdf": 17,
+              "bbox": [
+                633.83,
+                367.42,
+                985.32,
+                603.58
+              ],
+              "caption": "Thực hành nghề đan lát"
+            },
+            {
+              "path": "assets/tq1-28-2.jpg",
+              "source": "TQ1",
+              "pdf": 28,
+              "bbox": [
+                111.2,
+                366.04,
+                443.15,
+                586.23
+              ],
+              "caption": "Các sản phẩm mây tre đan (Chiêm Hoá)"
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "quan-sat",
+          "type": "question",
+          "text": "Em đã nhìn thấy những đồ dùng đan lát nào ở nhà hoặc ở nơi em sống?",
+          "source": "HG1, hoạt động 8; TQ1, hoạt động 5"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "kien-thuc",
+      "title": "Khám phá nghề đan lát",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "dac-diem",
+          "type": "p",
+          "text": "Nghề đan lát mang những nét riêng của từng dân tộc. Người làm nghề tạo ra nhiều sản phẩm với mẫu mã đa dạng.",
+          "source": "HG1, tr. 33"
+        },
+        {
+          "id": "nguyen-lieu",
+          "type": "p",
+          "text": "Những nguyên liệu được hai tài liệu nêu gồm nứa, giang, vầu, tre, trúc, mây và guột.",
+          "source": "HG1, tr. 33; TQ1, tr. 28"
+        },
+        {
+          "id": "anh-nguyen-lieu",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-18-0.jpg",
+              "source": "HG1",
+              "pdf": 18,
+              "bbox": [
+                81.5,
+                151.1,
+                251.01,
+                259.59
+              ],
+              "caption": "Cây vầu"
+            },
+            {
+              "path": "assets/hg1-18-1.jpg",
+              "source": "HG1",
+              "pdf": 18,
+              "bbox": [
+                81.02,
+                308.3,
+                250.54,
+                416.28
+              ],
+              "caption": "Cây trúc"
+            },
+            {
+              "path": "assets/hg1-18-2.jpg",
+              "source": "HG1",
+              "pdf": 18,
+              "bbox": [
+                79.13,
+                476.14,
+                248.65,
+                584.73
+              ],
+              "caption": "Cây mây"
+            },
+            {
+              "path": "assets/hg1-18-3.jpg",
+              "source": "HG1",
+              "pdf": 18,
+              "bbox": [
+                286.3,
+                149.31,
+                455.81,
+                257.79
+              ],
+              "caption": "Cây nứa"
+            },
+            {
+              "path": "assets/hg1-18-5.jpg",
+              "source": "HG1",
+              "pdf": 18,
+              "bbox": [
+                283.94,
+                474.39,
+                453.45,
+                582.88
+              ],
+              "caption": "Cây giang"
+            },
+            {
+              "path": "assets/tq1-29-2.jpg",
+              "source": "TQ1",
+              "pdf": 29,
+              "bbox": [
+                58.11,
+                339.35,
+                267.02,
+                482.88
+              ],
+              "caption": "Cây tre"
+            },
+            {
+              "path": "assets/tq1-29-4.jpg",
+              "source": "TQ1",
+              "pdf": 29,
+              "bbox": [
+                289.11,
+                154.14,
+                497.25,
+                297.09
+              ],
+              "caption": "Cây nứa"
+            },
+            {
+              "path": "assets/tq1-29-6.jpg",
+              "source": "TQ1",
+              "pdf": 29,
+              "bbox": [
+                287.17,
+                519.41,
+                496.08,
+                675.66
+              ],
+              "caption": "Cây guột"
+            },
+            {
+              "path": "assets/tq1-29-may.jpg",
+              "source": "TQ1",
+              "pdf": 29,
+              "bbox": [
+                59,
+                526,
+                267,
+                670
+              ],
+              "caption": "Cây mây"
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "quy-trinh",
+          "type": "p",
+          "text": "Các bước làm sản phẩm đan lát được giới thiệu: chẻ nan → vót nan → đan → lát → hun khói.",
+          "source": "HG1, tr. 33, 36"
+        },
+        {
+          "id": "san-pham",
+          "type": "p",
+          "text": "Sản phẩm đan lát rất phong phú: gùi, quẩy tấu, dậu gánh thóc, hòm đựng quần áo, bồ đựng lúa, thúng, nong phơi, làn, giỏ ủ ấm, quạt, nia, rá, rổ, túi xách tay.",
+          "source": "HG1, tr. 33; TQ1, tr. 28"
+        },
+        {
+          "id": "anh-san-pham",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-18-8.jpg",
+              "source": "HG1",
+              "pdf": 18,
+              "bbox": [
+                825.59,
+                280.12,
+                983.88,
+                400.17
+              ],
+              "caption": "Hòm đựng quần áo"
+            },
+            {
+              "path": "assets/hg1-18-10.jpg",
+              "source": "HG1",
+              "pdf": 18,
+              "bbox": [
+                632.41,
+                115.92,
+                781.23,
+                234.04
+              ],
+              "caption": "Quẩy tấu"
+            },
+            {
+              "path": "assets/hg1-18-11.jpg",
+              "source": "HG1",
+              "pdf": 18,
+              "bbox": [
+                632.57,
+                280.87,
+                783.96,
+                397.28
+              ],
+              "caption": "Cái nong"
+            },
+            {
+              "path": "assets/hg1-18-12.jpg",
+              "source": "HG1",
+              "pdf": 18,
+              "bbox": [
+                634.78,
+                450.0,
+                785.7,
+                565.94
+              ],
+              "caption": "Cái thúng"
+            },
+            {
+              "path": "assets/tq1-30-0.jpg",
+              "source": "TQ1",
+              "pdf": 30,
+              "bbox": [
+                39.76,
+                103.61,
+                182.66,
+                225.14
+              ],
+              "caption": "Cái rá"
+            },
+            {
+              "path": "assets/tq1-30-1.jpg",
+              "source": "TQ1",
+              "pdf": 30,
+              "bbox": [
+                344,
+                111,
+                495,
+                225
+              ],
+              "caption": "Cái nong"
+            },
+            {
+              "path": "assets/tq1-30-2.jpg",
+              "source": "TQ1",
+              "pdf": 30,
+              "bbox": [
+                191.09,
+                265.42,
+                342.68,
+                371.01
+              ],
+              "caption": "Cái thúng"
+            },
+            {
+              "path": "assets/tq1-30-4.jpg",
+              "source": "TQ1",
+              "pdf": 30,
+              "bbox": [
+                51.35,
+                270.04,
+                170.46,
+                373.89
+              ],
+              "caption": "Giỏ mây"
+            },
+            {
+              "path": "assets/tq1-30-5.jpg",
+              "source": "TQ1",
+              "pdf": 30,
+              "bbox": [
+                356.26,
+                267.87,
+                497.6,
+                373.88
+              ],
+              "caption": "Giỏ ủ ấm / giành tích"
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "dia-ban-nguon",
+          "type": "source_note",
+          "text": "Tài liệu TQ1 ghi các làng nghề đan lát tập trung chủ yếu ở huyện Chiêm Hoá và huyện Lâm Bình. Đây là phạm vi hành chính tại thời điểm biên soạn; không dùng hai tên huyện này làm địa chỉ hành chính hiện tại.",
+          "source": "TQ1, tr. 28"
+        },
+        {
+          "id": "h1",
+          "type": "question",
+          "text": "Nghề đan lát mang đặc điểm riêng gì? Em hãy kể tên một sản phẩm được nhắc đến trong phần đọc.",
+          "source": "HG1, hoạt động 1–2; TQ1, hoạt động 2"
+        },
+        {
+          "id": "t1",
+          "type": "question",
+          "text": "Trong tài liệu TQ1, các làng nghề đan lát được giới thiệu tập trung ở những huyện nào tại thời điểm biên soạn?",
+          "source": "TQ1, hoạt động 1; xem hộp tư liệu nguồn phía trên"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "Thực hành nhận biết",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "cach-lam",
+          "type": "p",
+          "text": "Quan sát kĩ hình và đọc tên. Chọn những nguyên liệu, sản phẩm phù hợp rồi kiểm tra ở phần Luyện tập.",
+          "source": "HG1, hoạt động 4–6; TQ1, hoạt động 3–4"
+        },
+        {
+          "id": "phan-biet-cay",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-18-0.jpg",
+              "source": "HG1",
+              "pdf": 18,
+              "bbox": [
+                81.5,
+                151.1,
+                251.01,
+                259.59
+              ],
+              "caption": "Cây vầu"
+            },
+            {
+              "path": "assets/hg1-18-1.jpg",
+              "source": "HG1",
+              "pdf": 18,
+              "bbox": [
+                81.02,
+                308.3,
+                250.54,
+                416.28
+              ],
+              "caption": "Cây trúc"
+            },
+            {
+              "path": "assets/hg1-18-2.jpg",
+              "source": "HG1",
+              "pdf": 18,
+              "bbox": [
+                79.13,
+                476.14,
+                248.65,
+                584.73
+              ],
+              "caption": "Cây mây"
+            },
+            {
+              "path": "assets/hg1-18-3.jpg",
+              "source": "HG1",
+              "pdf": 18,
+              "bbox": [
+                286.3,
+                149.31,
+                455.81,
+                257.79
+              ],
+              "caption": "Cây nứa"
+            },
+            {
+              "path": "assets/hg1-18-4.jpg",
+              "source": "HG1",
+              "pdf": 18,
+              "bbox": [
+                285.83,
+                306.4,
+                455.34,
+                414.6
+              ],
+              "caption": "Cây mận"
+            },
+            {
+              "path": "assets/hg1-18-5.jpg",
+              "source": "HG1",
+              "pdf": 18,
+              "bbox": [
+                283.94,
+                474.39,
+                453.45,
+                582.88
+              ],
+              "caption": "Cây giang"
+            },
+            {
+              "path": "assets/tq1-29-1.jpg",
+              "source": "TQ1",
+              "pdf": 29,
+              "bbox": [
+                55.29,
+                154.14,
+                269.84,
+                298.15
+              ],
+              "caption": "Cây đào"
+            },
+            {
+              "path": "assets/tq1-29-2.jpg",
+              "source": "TQ1",
+              "pdf": 29,
+              "bbox": [
+                58.11,
+                339.35,
+                267.02,
+                482.88
+              ],
+              "caption": "Cây tre"
+            },
+            {
+              "path": "assets/tq1-29-4.jpg",
+              "source": "TQ1",
+              "pdf": 29,
+              "bbox": [
+                289.11,
+                154.14,
+                497.25,
+                297.09
+              ],
+              "caption": "Cây nứa"
+            },
+            {
+              "path": "assets/tq1-29-5.jpg",
+              "source": "TQ1",
+              "pdf": 29,
+              "bbox": [
+                285.91,
+                337.16,
+                500.45,
+                481.12
+              ],
+              "caption": "Cây mận"
+            },
+            {
+              "path": "assets/tq1-29-6.jpg",
+              "source": "TQ1",
+              "pdf": 29,
+              "bbox": [
+                287.17,
+                519.41,
+                496.08,
+                675.66
+              ],
+              "caption": "Cây guột"
+            },
+            {
+              "path": "assets/tq1-29-may.jpg",
+              "source": "TQ1",
+              "pdf": 29,
+              "bbox": [
+                59,
+                526,
+                267,
+                670
+              ],
+              "caption": "Cây mây"
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "phan-biet-do-dung",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-18-7.jpg",
+              "source": "HG1",
+              "pdf": 18,
+              "bbox": [
+                826.41,
+                116.4,
+                981.07,
+                234.18
+              ],
+              "caption": "Cái thớt"
+            },
+            {
+              "path": "assets/hg1-18-8.jpg",
+              "source": "HG1",
+              "pdf": 18,
+              "bbox": [
+                825.59,
+                280.12,
+                983.88,
+                400.17
+              ],
+              "caption": "Hòm đựng quần áo"
+            },
+            {
+              "path": "assets/hg1-18-9.jpg",
+              "source": "HG1",
+              "pdf": 18,
+              "bbox": [
+                829.81,
+                449.34,
+                984.47,
+                567.42
+              ],
+              "caption": "Đũa tre"
+            },
+            {
+              "path": "assets/hg1-18-10.jpg",
+              "source": "HG1",
+              "pdf": 18,
+              "bbox": [
+                632.41,
+                115.92,
+                781.23,
+                234.04
+              ],
+              "caption": "Quẩy tấu"
+            },
+            {
+              "path": "assets/hg1-18-11.jpg",
+              "source": "HG1",
+              "pdf": 18,
+              "bbox": [
+                632.57,
+                280.87,
+                783.96,
+                397.28
+              ],
+              "caption": "Cái nong"
+            },
+            {
+              "path": "assets/hg1-18-12.jpg",
+              "source": "HG1",
+              "pdf": 18,
+              "bbox": [
+                634.78,
+                450.0,
+                785.7,
+                565.94
+              ],
+              "caption": "Cái thúng"
+            },
+            {
+              "path": "assets/tq1-30-0.jpg",
+              "source": "TQ1",
+              "pdf": 30,
+              "bbox": [
+                39.76,
+                103.61,
+                182.66,
+                225.14
+              ],
+              "caption": "Cái rá"
+            },
+            {
+              "path": "assets/tq1-30-1.jpg",
+              "source": "TQ1",
+              "pdf": 30,
+              "bbox": [
+                344,
+                111,
+                495,
+                225
+              ],
+              "caption": "Cái nong"
+            },
+            {
+              "path": "assets/tq1-30-2.jpg",
+              "source": "TQ1",
+              "pdf": 30,
+              "bbox": [
+                191.09,
+                265.42,
+                342.68,
+                371.01
+              ],
+              "caption": "Cái thúng"
+            },
+            {
+              "path": "assets/tq1-30-3.jpg",
+              "source": "TQ1",
+              "pdf": 30,
+              "bbox": [
+                192.02,
+                101.15,
+                329.15,
+                232.88
+              ],
+              "caption": "Rá inox"
+            },
+            {
+              "path": "assets/tq1-30-4.jpg",
+              "source": "TQ1",
+              "pdf": 30,
+              "bbox": [
+                51.35,
+                270.04,
+                170.46,
+                373.89
+              ],
+              "caption": "Giỏ mây"
+            },
+            {
+              "path": "assets/tq1-30-5.jpg",
+              "source": "TQ1",
+              "pdf": 30,
+              "bbox": [
+                356.26,
+                267.87,
+                497.6,
+                373.88
+              ],
+              "caption": "Giỏ ủ ấm / giành tích"
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "bao-quan",
+          "type": "question",
+          "text": "Nêu những việc nên làm khi sử dụng các sản phẩm đan lát như rổ, rá.",
+          "source": "HG1, hoạt động 7"
+        },
+        {
+          "id": "tranh-bao-quan",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-19-0.jpg",
+              "source": "HG1",
+              "pdf": 19,
+              "bbox": [
+                66.57,
+                237.69,
+                472.87,
+                505.61
+              ],
+              "caption": "Tranh gợi ý sử dụng sản phẩm đan lát"
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "cong-dung",
+          "type": "question",
+          "text": "Kể tên và công dụng của các sản phẩm đan lát có trong gia đình em. Mẫu: Cái rá – dùng để đãi gạo; cái rổ – dùng để rửa rau.",
+          "source": "HG1, hoạt động 8; TQ1, hoạt động 5"
+        },
+        {
+          "id": "bang-cong-dung",
+          "type": "table",
+          "head": [
+            "Sản phẩm",
+            "Công dụng"
+          ],
+          "rows": [
+            [
+              "Cái rá",
+              "Đãi gạo"
+            ],
+            [
+              "Cái rổ",
+              "Rửa rau"
+            ]
+          ],
+          "source": "HG1, tr. 37; TQ1, tr. 30"
+        },
+        {
+          "id": "chia-se-gia-dinh",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/hg1-19-1.jpg",
+              "source": "HG1",
+              "pdf": 19,
+              "bbox": [
+                603.89,
+                171.85,
+                1011.46,
+                505.19
+              ],
+              "caption": "Chia sẻ sản phẩm đan lát trong gia đình"
+            }
+          ],
+          "layout": "slides"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "id": "van-dung",
+      "title": "Tìm hiểu và chia sẻ",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "tim-hieu",
+          "type": "question",
+          "text": "Hỏi người thân về một nghề hoặc làng nghề nơi em sống: Đó là nghề gì? Có những sản phẩm nào? Gia đình em có ai làm nghề đó không?",
+          "source": "HG1, hoạt động 9"
+        },
+        {
+          "id": "gioi-thieu",
+          "type": "question",
+          "text": "Chia sẻ về nghề hoặc làng nghề em đã tìm hiểu. Giới thiệu một sản phẩm đan lát: tên sản phẩm và công dụng.",
+          "source": "HG1, hoạt động 10; TQ1, hoạt động 6"
+        },
+        {
+          "id": "gioi-thieu-anh",
+          "type": "gallery",
+          "items": [
+            {
+              "path": "assets/tq1-31-0.jpg",
+              "source": "TQ1",
+              "pdf": 31,
+              "bbox": [
+                94.63,
+                159.5,
+                442.99,
+                396.67
+              ],
+              "caption": "Giới thiệu sản phẩm"
+            },
+            {
+              "path": "assets/tq1-31-1.jpg",
+              "source": "TQ1",
+              "pdf": 31,
+              "bbox": [
+                93.45,
+                465.04,
+                443.07,
+                694.39
+              ],
+              "caption": "Tìm hiểu nghề truyền thống cùng người thân"
+            }
+          ],
+          "layout": "slides"
+        },
+        {
+          "id": "giu-gin",
+          "type": "question",
+          "text": "Kể những việc em nên làm để góp phần giữ gìn nghề truyền thống nơi em ở.",
+          "source": "TQ1, hoạt động 7"
+        }
+      ],
+      "collapsible": true
+    }
+  ],
+  "assignment": {
+    "title": "Giới thiệu một sản phẩm hoặc một nghề nơi em sống",
+    "prompt": "Em chọn một sản phẩm đan lát để giới thiệu tên và công dụng. Kể lại điều em đã hỏi người thân về nghề hoặc làng nghề nơi em sống và nêu một việc em có thể làm để giữ gìn nghề truyền thống. Em có thể nói cho người lớn hỗ trợ ghi lại.",
+    "source": "HG1, hoạt động 8–10; TQ1, hoạt động 5–7",
+    "rubric": "Gọi đúng tên sản phẩm; nêu công dụng phù hợp; chia sẻ điều đã tìm hiểu; đề xuất việc làm phù hợp lứa tuổi. Giáo viên nhận xét và đánh giá."
+  },
+  "practice": [
+    {
+      "id": "cay",
+      "type": "multiple",
+      "q": "Chọn tất cả các loại cây được giới thiệu làm nguyên liệu đan lát.",
+      "options": [
+        "Vầu",
+        "Nứa",
+        "Đào",
+        "Tre",
+        "Mận",
+        "Trúc",
+        "Mây",
+        "Giang",
+        "Guột"
+      ],
+      "answer": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "explain": "Hai sách nêu vầu, nứa, tre, trúc, mây, giang và guột; đào và mận là phương án phân biệt trong hình.",
+      "source": "HG1, tr. 33–34; TQ1, tr. 28–29"
+    },
+    {
+      "id": "do-dung",
+      "type": "multiple",
+      "q": "Chọn tất cả các sản phẩm của nghề đan lát trong các phương án sau.",
+      "options": [
+        "Quẩy tấu",
+        "Cái thớt gỗ",
+        "Nong",
+        "Hòm đựng quần áo bằng nan đan",
+        "Thúng",
+        "Đũa tre",
+        "Rá đan",
+        "Rá inox",
+        "Giỏ mây",
+        "Giỏ ủ ấm đan"
+      ],
+      "answer": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        8,
+        9
+      ],
+      "explain": "Cần nhận ra cách đan, lát: thớt và đũa không phải sản phẩm đan lát; rá inox là phương án phân biệt với rá đan trong sách.",
+      "source": "HG1, tr. 35; TQ1, tr. 30"
+    },
+    {
+      "id": "thu-tu",
+      "type": "order",
+      "q": "Xếp các bước đúng thứ tự tài liệu giới thiệu.",
+      "items": [
+        "Hun khói",
+        "Vót nan",
+        "Lát",
+        "Chẻ nan",
+        "Đan"
+      ],
+      "answer": [
+        "3",
+        "1",
+        "4",
+        "2",
+        "0"
+      ],
+      "explain": "Thứ tự trong HG1: chẻ nan, vót nan, đan, lát, hun khói.",
+      "source": "HG1, tr. 33, 36"
+    },
+    {
+      "id": "nhan-anh",
+      "type": "image",
+      "q": "Sản phẩm trong ảnh là gì?",
+      "image": "assets/tq1-30-4.jpg",
+      "alt": "Ảnh sản phẩm dùng trong câu nhận diện.",
+      "options": [
+        "Giỏ mây",
+        "Rá inox",
+        "Đũa tre"
+      ],
+      "answer": 0,
+      "explain": "Chú thích dưới ảnh trong TQ1 là “Giỏ mây”.",
+      "source": "TQ1, tr. 30"
+    },
+    {
+      "id": "dung-sai",
+      "type": "tf",
+      "q": "Chọn đúng hoặc sai cho từng ý.",
+      "items": [
+        "Mây là một nguyên liệu đan lát.",
+        "Rá inox trong hình là sản phẩm đan từ nan tre.",
+        "Sản phẩm đan lát có nhiều mẫu mã."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "true"
+      ],
+      "explain": "Mây là nguyên liệu được nêu; rá inox là phương án phân biệt; sản phẩm có mẫu mã đa dạng.",
+      "source": "HG1, tr. 33; TQ1, tr. 28–30"
+    },
+    {
+      "id": "ghep",
+      "type": "match",
+      "q": "Ghép đồ dùng với công dụng theo ví dụ trong hai sách.",
+      "items": [
+        "Cái rá",
+        "Cái rổ"
+      ],
+      "choices": [
+        "Rửa rau",
+        "Đãi gạo"
+      ],
+      "answer": [
+        "1",
+        "0"
+      ],
+      "explain": "TQ1 nêu cái rá dùng đãi gạo; HG1 nêu cái rổ dùng rửa rau.",
+      "source": "HG1, tr. 37; TQ1, tr. 30"
+    }
+  ],
+  "coverage": [
+    {
+      "unit": "HG1.6",
+      "source_activity": "1",
+      "target": "h1",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.6",
+      "source_activity": "2",
+      "target": "h1",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.6",
+      "source_activity": "4",
+      "target": "cay",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.6",
+      "source_activity": "5",
+      "target": "do-dung",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.6",
+      "source_activity": "6",
+      "target": "thu-tu",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.6",
+      "source_activity": "7",
+      "target": "bao-quan",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.6",
+      "source_activity": "8",
+      "target": "cong-dung",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.6",
+      "source_activity": "9",
+      "target": "tim-hieu",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG1.6",
+      "source_activity": "10",
+      "target": "gioi-thieu",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.5",
+      "source_activity": "1",
+      "target": "t1",
+      "treatment": "annotated"
+    },
+    {
+      "unit": "TQ1.5",
+      "source_activity": "2",
+      "target": "h1",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.5",
+      "source_activity": "3",
+      "target": "cay",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.5",
+      "source_activity": "4",
+      "target": "do-dung",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.5",
+      "source_activity": "5",
+      "target": "cong-dung",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.5",
+      "source_activity": "6",
+      "target": "gioi-thieu",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ1.5",
+      "source_activity": "7",
+      "target": "giu-gin",
+      "treatment": "integrated"
+    }
+  ],
+  "editorial_notes": [
+    "HG1 đánh số hoạt động 1, 2 rồi 4; trang nguồn không có hoạt động số 3. Không tự tạo nội dung để lấp số.",
+    "Mục lục HG1 ghi trang bắt đầu khác trang in thực tế của bản PDF. Đối chiếu theo tr. 33–37, PDF 17–19, chỉ nửa phải của PDF 17.",
+    "Địa bàn huyện trong TQ1 được giữ trong hộp tư liệu lịch sử; chưa quy đổi sang xã hiện tại khi không đủ căn cứ vị trí làng nghề.",
+    "Các câu hỏi tự kiểm tra là chuyển thể số từ hoạt động nguồn; câu mở do giáo viên đánh giá.",
+    "Đoạn đọc HG1, tr. 33 có ghi nguồn Cổng thông tin điện tử tỉnh Hà Giang; giữ thông tin này trong hồ sơ nguồn, không coi là đã kiểm chứng một bài web cụ thể."
+  ]
+}

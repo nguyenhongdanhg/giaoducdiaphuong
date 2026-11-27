@@ -1,0 +1,129 @@
+[
+  {
+    "id": "cay",
+    "type": "multiple",
+    "q": "Chọn tất cả các loại cây được giới thiệu làm nguyên liệu đan lát.",
+    "options": [
+      "Vầu",
+      "Nứa",
+      "Đào",
+      "Tre",
+      "Mận",
+      "Trúc",
+      "Mây",
+      "Giang",
+      "Guột"
+    ],
+    "answer": [
+      0,
+      1,
+      3,
+      5,
+      6,
+      7,
+      8
+    ],
+    "explain": "Hai sách nêu vầu, nứa, tre, trúc, mây, giang và guột; đào và mận là phương án phân biệt trong hình.",
+    "source": "HG1, tr. 33–34; TQ1, tr. 28–29"
+  },
+  {
+    "id": "do-dung",
+    "type": "multiple",
+    "q": "Chọn tất cả các sản phẩm của nghề đan lát trong các phương án sau.",
+    "options": [
+      "Quẩy tấu",
+      "Cái thớt gỗ",
+      "Nong",
+      "Hòm đựng quần áo bằng nan đan",
+      "Thúng",
+      "Đũa tre",
+      "Rá đan",
+      "Rá inox",
+      "Giỏ mây",
+      "Giỏ ủ ấm đan"
+    ],
+    "answer": [
+      0,
+      2,
+      3,
+      4,
+      6,
+      8,
+      9
+    ],
+    "explain": "Cần nhận ra cách đan, lát: thớt và đũa không phải sản phẩm đan lát; rá inox là phương án phân biệt với rá đan trong sách.",
+    "source": "HG1, tr. 35; TQ1, tr. 30"
+  },
+  {
+    "id": "thu-tu",
+    "type": "order",
+    "q": "Xếp các bước đúng thứ tự tài liệu giới thiệu.",
+    "items": [
+      "Hun khói",
+      "Vót nan",
+      "Lát",
+      "Chẻ nan",
+      "Đan"
+    ],
+    "answer": [
+      "3",
+      "1",
+      "4",
+      "2",
+      "0"
+    ],
+    "explain": "Thứ tự trong HG1: chẻ nan, vót nan, đan, lát, hun khói.",
+    "source": "HG1, tr. 33, 36"
+  },
+  {
+    "id": "nhan-anh",
+    "type": "image",
+    "q": "Sản phẩm trong ảnh là gì?",
+    "image": "assets/tq1-30-4.jpg",
+    "alt": "Ảnh sản phẩm dùng trong câu nhận diện.",
+    "options": [
+      "Giỏ mây",
+      "Rá inox",
+      "Đũa tre"
+    ],
+    "answer": 0,
+    "explain": "Chú thích dưới ảnh trong TQ1 là “Giỏ mây”.",
+    "source": "TQ1, tr. 30"
+  },
+  {
+    "id": "dung-sai",
+    "type": "tf",
+    "q": "Chọn đúng hoặc sai cho từng ý.",
+    "items": [
+      "Mây là một nguyên liệu đan lát.",
+      "Rá inox trong hình là sản phẩm đan từ nan tre.",
+      "Sản phẩm đan lát có nhiều mẫu mã."
+    ],
+    "answer": [
+      "true",
+      "false",
+      "true"
+    ],
+    "explain": "Mây là nguyên liệu được nêu; rá inox là phương án phân biệt; sản phẩm có mẫu mã đa dạng.",
+    "source": "HG1, tr. 33; TQ1, tr. 28–30"
+  },
+  {
+    "id": "ghep",
+    "type": "match",
+    "q": "Ghép đồ dùng với công dụng theo ví dụ trong hai sách.",
+    "items": [
+      "Cái rá",
+      "Cái rổ"
+    ],
+    "choices": [
+      "Rửa rau",
+      "Đãi gạo"
+    ],
+    "answer": [
+      "1",
+      "0"
+    ],
+    "explain": "TQ1 nêu cái rá dùng đãi gạo; HG1 nêu cái rổ dùng rửa rau.",
+    "source": "HG1, tr. 37; TQ1, tr. 30"
+  }
+]

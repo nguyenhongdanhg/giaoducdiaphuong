@@ -91,6 +91,7 @@ function pub_year(?string $s): string { return $s ? (int)substr($s, 0, 4) . '' :
 </div>
 
 <main class="ht-wrap">
+  <aside style="margin:22px 0;padding:18px;border:1px solid #c7dfdc;background:linear-gradient(110deg,#e7f3ec,#eef2ff);border-radius:16px"><strong>Bài học số đã biên tập để kiểm thử</strong><p style="margin:8px 0"><a href="/bai-hoc-so.php">Mở các bài mới: Nghề đan lát lớp 1 · Ứng phó với biến đổi khí hậu lớp 12 ↗</a></p></aside>
   <form method="get" class="ht-search" role="search">
     <input type="search" name="q" placeholder="🔎 Tìm sách theo tên…" value="<?= e($q) ?>">
     <?php if ($grade): ?><input type="hidden" name="lop" value="<?= $grade ?>"><?php endif; ?>

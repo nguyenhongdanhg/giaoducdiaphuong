@@ -4,3 +4,9 @@ sachgddp-xuly/ocr/
 sachgddp-xuly/*.py
 sachgddp-xuly/*.sh
 config/config.local.php
+# Private source evidence is kept outside the public repository.
+private-editorial-corpus/
+source-books/
+editorial-work/ocr/
+inc/editorial/HG*.json
+inc/editorial/TQ*.json
