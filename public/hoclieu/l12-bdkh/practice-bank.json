@@ -1,0 +1,139 @@
+[
+  {
+    "id": "q1",
+    "q": "Chế độ mưa thay đổi có thể gây ra cặp tác động nào đối với tài nguyên nước?",
+    "options": [
+      "Lũ lụt vào mùa mưa và hạn hán vào mùa khô",
+      "Chỉ làm tăng nguồn nước quanh năm",
+      "Làm biến mất mọi hiện tượng thời tiết cực đoan",
+      "Không ảnh hưởng tới việc cấp nước"
+    ],
+    "correct": 0,
+    "source": "TQ12, tr. 71; HG12, tr. 88–89",
+    "explain": "Sách nêu chế độ mưa thay đổi gây khó khăn cho cấp nước: lũ lụt trong mùa mưa, khô hạn trong mùa khô.",
+    "kind": "Câu hỏi bổ trợ do bản mẫu biên tập, cần duyệt",
+    "type": "single",
+    "answer": 0
+  },
+  {
+    "id": "q2",
+    "q": "Mô hình IPM trong bài thuộc nhóm giải pháp nào?",
+    "options": [
+      "Chỉ điều chỉnh khoảng cách giữa các toà nhà",
+      "Quản lí dịch hại tổng hợp trong sản xuất nông nghiệp",
+      "Tăng khai thác tài nguyên không hạn chế",
+      "Thay thế hoàn toàn việc bảo vệ rừng"
+    ],
+    "correct": 1,
+    "source": "TQ12, tr. 73–74",
+    "explain": "IPM được tài liệu nêu trong các mô hình sản xuất nông nghiệp thích ứng.",
+    "kind": "Câu hỏi bổ trợ do bản mẫu biên tập, cần duyệt",
+    "type": "single",
+    "answer": 1
+  },
+  {
+    "id": "q3",
+    "q": "Tại sao không dùng ngay số liệu của địa bàn Hà Giang năm 2015 làm số liệu toàn tỉnh Tuyên Quang hiện tại?",
+    "options": [
+      "Vì chỉ cần thay tên tỉnh là đủ",
+      "Vì có thể tự cộng với một con số bất kì",
+      "Vì khác phạm vi địa giới và thời điểm thống kê",
+      "Vì mọi số liệu cũ đều không có giá trị"
+    ],
+    "correct": 2,
+    "source": "HG12, tr. 87–88; chú thích phạm vi của bản biên tập",
+    "explain": "Số liệu vẫn có giá trị đối chiếu trong phạm vi và thời điểm nguồn. Muốn mô tả toàn tỉnh hiện tại phải có dữ liệu và căn cứ phù hợp.",
+    "kind": "Câu hỏi bổ trợ do bản mẫu biên tập, cần duyệt",
+    "type": "single",
+    "answer": 2
+  },
+  {
+    "id": "q4",
+    "q": "Biện pháp nào trong sách gắn với bảo vệ tài nguyên nước?",
+    "options": [
+      "Đổ chất thải xuống kênh mương",
+      "Bỏ qua kiểm tra hồ đập",
+      "Chỉ tăng lượng điện tiêu thụ",
+      "Quản lí tổng hợp nguồn nước và sử dụng hợp lí tài nguyên nước"
+    ],
+    "correct": 3,
+    "source": "TQ12, tr. 74; HG12, tr. 93",
+    "explain": "Hai nguồn đề cập sử dụng hợp lí nguồn nước, bảo vệ hệ thống thuỷ lợi và đánh giá an toàn hồ đập.",
+    "kind": "Câu hỏi bổ trợ do bản mẫu biên tập, cần duyệt",
+    "type": "single",
+    "answer": 3
+  },
+  {
+    "id": "mix-tf",
+    "type": "tf",
+    "q": "Xác định đúng hoặc sai cho từng nhận định.",
+    "items": [
+      "Chế độ mưa thay đổi có thể gây lũ vào mùa mưa và hạn vào mùa khô.",
+      "Các số liệu thiên tai của hai tỉnh cũ có thể cộng lại để mô tả hiện trạng tỉnh mới.",
+      "Bảo vệ rừng là một biện pháp ứng phó được trình bày trong bài."
+    ],
+    "answer": [
+      "true",
+      "false",
+      "true"
+    ],
+    "explain": "Giữ đúng thời gian và phạm vi số liệu; bài học nêu tác động tới nguồn nước và biện pháp bảo vệ rừng.",
+    "source": "TQ12, tr. 71, 74; HG12, tr. 88–89, 92–93; ghi chú phạm vi biên tập."
+  },
+  {
+    "id": "mix-multi",
+    "type": "multiple",
+    "q": "Chọn tất cả biện pháp phù hợp để chủ động ứng phó với thiên tai.",
+    "options": [
+      "Giữ gìn, bảo vệ rừng.",
+      "Phớt lờ cảnh báo ở khu vực nguy hiểm.",
+      "Phát quang, nạo vét kênh mương và dòng chảy.",
+      "Chuẩn bị phương án sơ tán khi có nguy cơ lũ quét, sạt lở."
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explain": "Bảo vệ rừng, khơi thông dòng chảy và chuẩn bị sơ tán đều được nêu trong nguồn; phải chấp hành cảnh báo nguy hiểm.",
+    "source": "TQ12, tr. 74; HG12, tr. 92–93."
+  },
+  {
+    "id": "mix-match",
+    "type": "match",
+    "q": "Ghép mỗi nhóm biện pháp với hoạt động phù hợp.",
+    "items": [
+      "Nông nghiệp thích ứng",
+      "Bảo vệ nguồn nước",
+      "Sử dụng năng lượng"
+    ],
+    "choices": [
+      "Dùng năng lượng tiết kiệm, hiệu quả.",
+      "Sử dụng giống cây trồng chịu lạnh, chịu hạn.",
+      "Quản lí tổng hợp tài nguyên nước trên lưu vực sông."
+    ],
+    "answer": [
+      "1",
+      "2",
+      "0"
+    ],
+    "explain": "Các nhóm tương ứng: giống thích nghi trong nông nghiệp; quản lí lưu vực cho nguồn nước; tiết kiệm trong sử dụng năng lượng.",
+    "source": "TQ12, tr. 73–75."
+  },
+  {
+    "id": "mix-image",
+    "type": "image",
+    "q": "Ảnh tư liệu dưới đây minh hoạ tác động nào tới sản xuất nông nghiệp?",
+    "image": "assets/corn.jpg",
+    "alt": "Ngô khô héo vì hạn hán, tư liệu HG12, hình 8.5, trang 90.",
+    "options": [
+      "Ngô bị khô héo do hạn hán.",
+      "Diện tích rừng được phục hồi.",
+      "Hệ thống thuỷ lợi được xây mới.",
+      "Cây trồng phát triển tốt trong mùa mưa."
+    ],
+    "answer": 0,
+    "explain": "Chú thích hình 8.5 trong HG12 mô tả diện tích ngô khô héo vì hạn hán ở khu vực Niêm Sơn.",
+    "source": "HG12, hình 8.5, tr. 90."
+  }
+]

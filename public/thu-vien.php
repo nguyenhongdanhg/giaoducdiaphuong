@@ -5,7 +5,7 @@ $q = trim($_GET['q'] ?? '');
 
 $sql = "SELECT b.*, CONCAT('Lớp ', g.id) AS grade_name, t.title AS topic_title
         FROM books b LEFT JOIN grades g ON g.id=b.grade_id LEFT JOIN topics t ON t.id=b.topic_id
-        WHERE b.status IN ('da_duyet','da_xuat_ban')";
+        WHERE b.status IN ('da_duyet','da_xuat_ban') AND b.source_type='hop_nhat'";
 $params = [];
 if ($grade) { $sql .= " AND b.grade_id=?"; $params[] = $grade; }
 if ($q !== '') { $sql .= " AND b.title LIKE ?"; $params[] = "%$q%"; }
@@ -128,7 +128,7 @@ function pub_year(?string $s): string { return $s ? (int)substr($s, 0, 4) . '' :
   </div>
   <?php endif; ?>
 
-  <?php if (!($books || $hasTk) || !$hasTk || $books): ?><h2 id="tham-khao" style="margin:34px 0 4px">Sách tham khảo — bản scan nguyên bản</h2>
+  <?php if (!($books || $hasTk) || !$hasTk || $books): ?><p><a href="/tham-khao-html.php">Sách HTML gốc — tham khảo và đối chiếu</a></p><h2 id="tham-khao" style="margin:34px 0 4px">Sách tham khảo — bản scan nguyên bản</h2>
   <p style="color:#56657a;margin:4px 0 14px">Bản scan sách Giáo dục địa phương cũ của Hà Giang (HG) và Tuyên Quang (TQ), xem dạng lật trang.</p>
   <div class="bookshelf" style="margin-top:10px">
     <?php if ($grade >= 1 && $grade <= 12):
@@ -183,3 +183,4 @@ function pub_year(?string $s): string { return $s ? (int)substr($s, 0, 4) . '' :
   <div class="bottom">© <?= date('Y') ?> Giaoducdiaphuong.com · Mọi học liệu đều ghi nguồn đối chiếu</div>
 </div></footer>
 </body></html>
+

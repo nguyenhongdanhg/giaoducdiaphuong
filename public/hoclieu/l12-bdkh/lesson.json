@@ -1,0 +1,1379 @@
+{
+  "version": "0.1",
+  "title": "Ứng phó với biến đổi khí hậu ở Tuyên Quang",
+  "grade": 12,
+  "status": "Bản mẫu chờ duyệt",
+  "sections": [
+    {
+      "id": "muctieu",
+      "title": "Mục tiêu bài học",
+      "blocks": [
+        {
+          "id": "b-7140d034e11a",
+          "type": "B",
+          "text": "Trình bày được khái niệm và các biểu hiện của biến đổi khí hậu qua dẫn chứng ở hai địa bàn.",
+          "source": "Tổng hợp yêu cầu cần đạt từ [1], trang 69 và [2], trang 84. Không bổ sung yêu cầu chương trình mới."
+        },
+        {
+          "id": "b-f8253f88a3fa",
+          "type": "B",
+          "text": "Giải thích được những nguyên nhân gây biến đổi khí hậu được trình bày trong tài liệu.",
+          "source": "Tổng hợp yêu cầu cần đạt từ [1], trang 69 và [2], trang 84. Không bổ sung yêu cầu chương trình mới."
+        },
+        {
+          "id": "b-a3a778873bbf",
+          "type": "B",
+          "text": "Phân tích được tác động của biến đổi khí hậu đến tự nhiên, kinh tế và đời sống người dân.",
+          "source": "Tổng hợp yêu cầu cần đạt từ [1], trang 69 và [2], trang 84. Không bổ sung yêu cầu chương trình mới."
+        },
+        {
+          "id": "b-5c31ab2819b0",
+          "type": "B",
+          "text": "Giải thích được tầm quan trọng và sự cấp bách của các biện pháp ứng phó với biến đổi khí hậu.",
+          "source": "Tổng hợp yêu cầu cần đạt từ [1], trang 69 và [2], trang 84. Không bổ sung yêu cầu chương trình mới."
+        },
+        {
+          "id": "b-ecf875309d44",
+          "type": "B",
+          "text": "Thực hiện được hoạt động hoặc dự án tìm hiểu, đề xuất giải pháp ứng phó với biến đổi khí hậu ở địa phương.",
+          "source": "Tổng hợp yêu cầu cần đạt từ [1], trang 69 và [2], trang 84. Không bổ sung yêu cầu chương trình mới."
+        }
+      ]
+    },
+    {
+      "id": "khoidong",
+      "title": "A Mở đầu",
+      "blocks": [
+        {
+          "id": "b-c8537c67185e",
+          "type": "P",
+          "text": "Mưa lớn và lũ lụt có thể làm ngập cánh đồng, ảnh hưởng đến năng suất cây trồng và cuộc sống của người dân. Hình ảnh cánh đồng ngô ở Chiêm Hoá mở ra một tình huống để tìm hiểu mối liên hệ giữa thời tiết cực đoan và vấn đề ứng phó với biến đổi khí hậu.",
+          "source": "Câu hỏi mở đầu được giữ từ [1], trang 69 và [2], trang 84. “Hà Giang” ở câu 2 chỉ địa bàn của tài liệu nguồn."
+        },
+        {
+          "id": "opening-photo",
+          "type": "IMG",
+          "text": "Cánh đồng ngô ở khu vực huyện Chiêm Hoá (theo địa danh cũ trước sáp nhập) bị ngập nặng do mưa lũ.",
+          "asset": "cover",
+          "caption": "Cánh đồng ngô ở khu vực huyện Chiêm Hoá (theo địa danh cũ trước sáp nhập) bị ngập nặng do mưa lũ. Hình 6.1, trang 69; địa danh theo tài liệu nguồn trước sắp xếp.",
+          "file": "assets/cover.jpg",
+          "source": "[1], trang 69. Cánh đồng ngô ở khu vực huyện Chiêm Hoá (theo địa danh cũ trước sáp nhập) bị ngập nặng do mưa lũ. Theo sách GDĐP Tuyên Quang cũ, hình 6.1, trang 69; địa danh theo tài liệu nguồn trước sắp xếp."
+        },
+        {
+          "id": "b-e32d5c793e69",
+          "type": "Q",
+          "text": "1. Hãy kể tên một số hiện tượng thời tiết cực đoan liên quan với biến đổi khí hậu ảnh hưởng đến cuộc sống của người dân ở địa phương em.",
+          "source": "Câu hỏi mở đầu được giữ từ [1], trang 69 và [2], trang 84. “Hà Giang” ở câu 2 chỉ địa bàn của tài liệu nguồn."
+        },
+        {
+          "id": "b-b85702656a38",
+          "type": "Q",
+          "text": "2. Theo em, ở Hà Giang có xảy ra hiện tượng biến đổi khí hậu không? Nếu có, em nêu một ví dụ chứng minh.",
+          "source": "Câu hỏi mở đầu được giữ từ [1], trang 69 và [2], trang 84. “Hà Giang” ở câu 2 chỉ địa bàn của tài liệu nguồn."
+        }
+      ]
+    },
+    {
+      "id": "kienthuc",
+      "title": "B Kiến thức mới",
+      "blocks": [
+        {
+          "id": "b-04c9357922c0",
+          "type": "H2",
+          "text": "1. Khái niệm và biểu hiện của biến đổi khí hậu",
+          "source": "[2], trang 84."
+        },
+        {
+          "id": "b-9cb36a6e6599",
+          "type": "H3",
+          "text": "1.1. Khái niệm",
+          "source": "[2], trang 84."
+        },
+        {
+          "id": "b-88abd869ec50",
+          "type": "P",
+          "text": "Biến đổi khí hậu là sự thay đổi của hệ thống khí hậu do các nguyên nhân tự nhiên và nhân tạo trong một khoảng thời gian nhất định. Hiện tượng này có thể là sự thay đổi của thời tiết so với trung bình trong nhiều năm, hay thay đổi sự phân bố các sự kiện thời tiết quanh một mức trung bình.",
+          "source": "[2], trang 84."
+        },
+        {
+          "id": "b-07f294dd19e3",
+          "type": "P",
+          "text": "Khái niệm theo Công ước Khung Liên Hợp Quốc về biến đổi khí hậu: “Biến đổi khí hậu là sự thay đổi trong khí hậu do tác động của con người trực tiếp hoặc gián tiếp gây ra làm thay đổi cấu tạo của khí quyển toàn cầu và là một trong các nhân tố gây ra những biến động khí hậu tự nhiên trong các giai đoạn nhất định”.",
+          "source": "Giữ cách diễn đạt của sách TQ12, trang 70. Đây là câu dẫn trong sách; chưa đối chiếu trực tiếp câu chữ với văn kiện Công ước."
+        },
+        {
+          "id": "b-7bb2fa648588",
+          "type": "H3",
+          "text": "1.2. Biểu hiện chung",
+          "source": "[1], trang 70; [2], trang 84."
+        },
+        {
+          "id": "b-c42eeb562802",
+          "type": "P",
+          "text": "Biểu hiện của biến đổi khí hậu được thể hiện thông qua sự gia tăng của nhiệt độ trung bình; băng tan, nước biển dâng; sự gia tăng thiên tai và các hiện tượng thời tiết cực đoan như bão, lũ lụt, hạn hán.",
+          "source": "[1], trang 70; [2], trang 84."
+        },
+        {
+          "id": "b-57b7c9f36bde",
+          "type": "P",
+          "text": "Ở Việt Nam, trong khoảng 50 năm được đề cập trong tài liệu, nhiệt độ trung bình năm tăng khoảng 0,5 đến 0,7°C, mực nước biển dâng khoảng 20 cm. Biến đổi khí hậu làm cho thiên tai, đặc biệt là bão, lũ, hạn hán ngày càng nghiêm trọng. Mốc “khoảng 50 năm” này được giữ theo sách, không được hiểu là khoảng thời gian tính lùi từ ngày phát hành bản biên tập hiện tại.",
+          "source": "[1], trang 70; [2], trang 84."
+        },
+        {
+          "id": "b-30a5d0c98788",
+          "type": "H3",
+          "text": "1.3. Biểu hiện tại địa bàn Tuyên Quang trước sắp xếp",
+          "source": "[1], trang 70–71. Phạm vi là tỉnh Tuyên Quang trước sắp xếp."
+        },
+        {
+          "id": "b-23f1c484893b",
+          "type": "P",
+          "text": "Tuyên Quang thuộc vùng Trung du và miền núi Bắc Bộ. Tài liệu nguồn cho biết, tuy biến đổi khí hậu chưa tác động mạnh mẽ như ở các địa phương ven biển, trên địa bàn vẫn xuất hiện những biến đổi bất thường về thời tiết: nhiệt độ có xu hướng tăng; các hiện tượng mưa đá, bão, lốc xoáy, lũ lụt diễn biến phức tạp, khó dự đoán, ảnh hưởng đến sinh hoạt và sản xuất của nhân dân.",
+          "source": "[1], trang 70–71. Phạm vi là tỉnh Tuyên Quang trước sắp xếp."
+        },
+        {
+          "id": "b-8e56661781ca",
+          "type": "P",
+          "text": "Năm 2021, trên địa bàn tỉnh đã xảy ra 9 đợt mưa vừa, mưa to trên diện rộng; chịu ảnh hưởng của hoàn lưu 3 cơn bão, áp thấp nhiệt đới; xảy ra 7 đợt sạt lở đất. Dẫn chứng này được sách trích theo Kế hoạch phòng, chống thiên tai trên địa bàn tỉnh Tuyên Quang năm 2022.",
+          "source": "[1], trang 70–71. Phạm vi là tỉnh Tuyên Quang trước sắp xếp."
+        },
+        {
+          "id": "b-f0d958ae3745",
+          "type": "P",
+          "text": "Hai bảng số giờ nắng và lượng mưa năm 2020, 2021 được giữ ở Phụ lục 1. Các dãy số trong hai bảng trùng nhau dù đơn vị khác nhau, nên cần đối chiếu bản chính thức trước khi thực hiện bài tập phân tích số liệu.",
+          "source": "[1], trang 70–71. Phạm vi là tỉnh Tuyên Quang trước sắp xếp."
+        },
+        {
+          "id": "b-40cd913ad3cc",
+          "type": "H3",
+          "text": "1.4. Biểu hiện tại địa bàn Hà Giang trước sắp xếp",
+          "source": "[2], trang 85, chú thích theo kịch bản RCP4.5."
+        },
+        {
+          "id": "b-04964e270127",
+          "type": "P",
+          "text": "Hà Giang có địa hình nhiều đồi núi, sông suối và chịu ảnh hưởng của những yếu tố thời tiết bất thường như nhiệt độ tăng, dông lốc, mưa đá. Theo tài liệu nguồn, biến đổi khí hậu làm thiên tai gia tăng, ảnh hưởng đến phát triển kinh tế, xã hội và công cuộc xoá đói giảm nghèo.",
+          "source": "[2], trang 85, chú thích theo kịch bản RCP4.5."
+        },
+        {
+          "id": "b-1a3e63b36b54",
+          "type": "P",
+          "text": "Theo kịch bản biến đổi khí hậu RCP4.5 được sách dẫn, nhiệt độ trung bình năm và các mùa có xu hướng tăng so với thời kì cơ sở 1986–2005. Sách nêu mức tăng mạnh nhất vào cuối thế kỉ có thể đạt trung bình khoảng 4,2°C; lượng mưa năm có thể tăng trung bình khoảng 5,8% ở đầu thế kỉ, 7,8% ở giữa thế kỉ và 11,8% ở cuối thế kỉ.",
+          "source": "[2], trang 85, chú thích theo kịch bản RCP4.5."
+        },
+        {
+          "id": "b-9cb81ad244c2",
+          "type": "NOTE",
+          "text": "Các con số trên là nội dung kịch bản được dẫn trong sách, không phải kết quả quan trắc hiện tại hoặc dự báo mới cho tỉnh sau sắp xếp. Cần kiểm tra nguồn kịch bản trước khi sử dụng để lập kết luận định lượng.",
+          "attention": true,
+          "source": "[2], trang 85, chú thích theo kịch bản RCP4.5."
+        },
+        {
+          "id": "b-5e759e9990e7",
+          "type": "Q",
+          "text": "Em hãy nêu các biểu hiện của biến đổi khí hậu ở tỉnh Hà Giang.",
+          "source": "[2], trang 85, chú thích theo kịch bản RCP4.5."
+        },
+        {
+          "id": "b-421d04c32772",
+          "type": "H2",
+          "text": "2. Một số nguyên nhân gây biến đổi khí hậu",
+          "source": "[1], trang 71 và câu hỏi trang 73. Không suy rộng thành một cuộc điều tra nguyên nhân trên toàn tỉnh mới."
+        },
+        {
+          "id": "b-d85d53532623",
+          "type": "P",
+          "text": "Biến đổi khí hậu phản ánh sự thay đổi dài hạn về nhiệt độ và các hiện tượng thời tiết. Những thay đổi này có thể là tự nhiên; trong những năm gần đây, tác động của con người là nguyên nhân chính.",
+          "source": "[1], trang 71 và câu hỏi trang 73. Không suy rộng thành một cuộc điều tra nguyên nhân trên toàn tỉnh mới."
+        },
+        {
+          "id": "b-3816d4c87009",
+          "type": "P",
+          "text": "Lượng khí thải gây hiệu ứng nhà kính bao trùm Trái Đất và giữ lại nhiệt của Mặt Trời, dẫn đến nóng lên toàn cầu và biến đổi khí hậu. Ở địa bàn Tuyên Quang, mở rộng diện tích đô thị và khu công nghiệp, hoạt động sản xuất, chất thải, cháy rừng làm gia tăng các khí nhà kính như CO₂, CH₄, N₂O; có thể dẫn đến nhiệt độ không khí tăng và góp phần gây biến đổi khí hậu.",
+          "source": "[1], trang 71 và câu hỏi trang 73. Không suy rộng thành một cuộc điều tra nguyên nhân trên toàn tỉnh mới."
+        },
+        {
+          "id": "b-0c229418a873",
+          "type": "Q",
+          "text": "Nêu một số nguyên nhân của biến đổi khí hậu ở tỉnh Tuyên Quang.",
+          "source": "[1], trang 71 và câu hỏi trang 73. Không suy rộng thành một cuộc điều tra nguyên nhân trên toàn tỉnh mới."
+        },
+        {
+          "id": "b-f743185d7cd7",
+          "type": "H2",
+          "text": "3. Tác động đến tự nhiên và tài nguyên thiên nhiên",
+          "source": "[2], trang 85–88. Nguồn chú thích: Sở Tài nguyên và Môi trường tỉnh Hà Giang, báo cáo điều tra, đánh giá thực trạng suy thoái đất năm 2015. Các số liệu được giữ theo địa bàn và thời kì nguồn, không chuyển thành thống kê tỉnh mới."
+        },
+        {
+          "id": "b-10b5d76bcfc2",
+          "type": "H3",
+          "text": "3.1. Tài nguyên đất",
+          "source": "[2], trang 85–88. Nguồn chú thích: Sở Tài nguyên và Môi trường tỉnh Hà Giang, báo cáo điều tra, đánh giá thực trạng suy thoái đất năm 2015. Các số liệu được giữ theo địa bàn và thời kì nguồn, không chuyển thành thống kê tỉnh mới."
+        },
+        {
+          "id": "b-e5380f6f8346",
+          "type": "P",
+          "text": "Ở địa bàn Hà Giang, gia tăng cường độ mưa vào mùa mưa làm tăng nguy cơ trượt, sạt lở đất, lũ ống, lũ quét, xói mòn và rửa trôi, góp phần làm suy thoái đất. Nhiệt độ cao vào mùa hè gây khô hạn tại những khu vực như Đồng Văn, Mèo Vạc, Yên Minh. Mưa lớn kéo dài có thể gây lũ quét ở vùng đồi núi và ngập úng ở vùng thấp; khô hạn, nóng kéo dài làm tăng tình trạng hoang mạc hoá, đất trống, đồi núi trọc.",
+          "source": "[2], trang 85–88. Nguồn chú thích: Sở Tài nguyên và Môi trường tỉnh Hà Giang, báo cáo điều tra, đánh giá thực trạng suy thoái đất năm 2015. Các số liệu được giữ theo địa bàn và thời kì nguồn, không chuyển thành thống kê tỉnh mới."
+        },
+        {
+          "id": "b-ba4153ef4299",
+          "type": "IMG",
+          "text": "Hình 1. Ruộng bậc thang trong mùa khô hạn kéo dài tại khu vực huyện Đồng Văn (theo địa danh cũ trước sáp nhập). Hình 8.1, trang 86.",
+          "asset": "dry",
+          "caption": "Hình 1. Ruộng bậc thang trong mùa khô hạn kéo dài tại khu vực huyện Đồng Văn (theo địa danh cũ trước sáp nhập). Hình 8.1, trang 86.",
+          "file": "assets/dry.jpg",
+          "source": "[2], trang 85–88. Nguồn chú thích: Sở Tài nguyên và Môi trường tỉnh Hà Giang, báo cáo điều tra, đánh giá thực trạng suy thoái đất năm 2015. Các số liệu được giữ theo địa bàn và thời kì nguồn, không chuyển thành thống kê tỉnh mới. Hình 1. Ruộng bậc thang trong mùa khô hạn kéo dài tại khu vực huyện Đồng Văn (theo địa danh cũ trước sáp nhập). Theo sách GDĐP Hà Giang cũ, hình 8.1, trang 86."
+        },
+        {
+          "id": "b-e375337d7c0f",
+          "type": "IMG",
+          "text": "Sơ đồ 1. Các biểu hiện suy thoái đất ở Hà Giang. Giữ nguyên nội dung hình 8.2 của [2], trang 86.",
+          "asset": "soildiagram",
+          "caption": "Sơ đồ 1. Các biểu hiện suy thoái đất ở Hà Giang. Giữ nguyên nội dung hình 8.2 của [2], trang 86.",
+          "file": "assets/soildiagram.png",
+          "source": "[2], trang 85–88. Nguồn chú thích: Sở Tài nguyên và Môi trường tỉnh Hà Giang, báo cáo điều tra, đánh giá thực trạng suy thoái đất năm 2015. Các số liệu được giữ theo địa bàn và thời kì nguồn, không chuyển thành thống kê tỉnh mới. Sơ đồ 1. Các biểu hiện suy thoái đất ở Hà Giang. Giữ nguyên nội dung hình 8.2 của [2], trang 86."
+        },
+        {
+          "id": "b-a69bb39cd654",
+          "type": "P",
+          "text": "Khô hạn và hoang mạc hoá: tài liệu nguồn cho biết mực nước sông, suối giảm so với trung bình nhiều năm, nhiều hồ chứa ở mức thấp hoặc cạn kiệt, làm thiếu nước ngày càng gay gắt. Sách phân biệt rằng chưa thấy xuất hiện hiện tượng sa mạc hoá trên địa bàn Hà Giang, nhưng hoang mạc hoá thuộc loại hoang mạc đá đã xuất hiện tại Công viên địa chất toàn cầu UNESCO Cao nguyên đá Đồng Văn.",
+          "source": "[2], trang 85–88. Nguồn chú thích: Sở Tài nguyên và Môi trường tỉnh Hà Giang, báo cáo điều tra, đánh giá thực trạng suy thoái đất năm 2015. Các số liệu được giữ theo địa bàn và thời kì nguồn, không chuyển thành thống kê tỉnh mới."
+        },
+        {
+          "id": "b-ce0ddbbb21df",
+          "type": "P",
+          "text": "Xói mòn đất: địa hình dốc và nhiều diện tích đất trống, đồi núi trọc tạo điều kiện cho rửa trôi, xói mòn. Tài liệu nêu các địa bàn Vị Xuyên, Yên Minh, Hoàng Su Phì, Xín Mần. Trong số liệu được dẫn, Hoàng Su Phì có tỉ lệ diện tích bị xói mòn nặng chiếm 39,56% diện tích tự nhiên; Xín Mần là 36,96%. Đây là các khu vực vùng cao phía tây, thuộc một phần cao nguyên Bắc Hà, độ cao từ 1 000 m đến trên 2 000 m, địa hình dốc và bị phân cắt mạnh.",
+          "source": "[2], trang 85–88. Nguồn chú thích: Sở Tài nguyên và Môi trường tỉnh Hà Giang, báo cáo điều tra, đánh giá thực trạng suy thoái đất năm 2015. Các số liệu được giữ theo địa bàn và thời kì nguồn, không chuyển thành thống kê tỉnh mới. Phạm vi địa bàn và số liệu theo thời điểm tài liệu nguồn; không phải thống kê của các xã hiện hành cùng tên."
+        },
+        {
+          "id": "b-073686f6b09c",
+          "type": "P",
+          "text": "Suy giảm độ phì: tài liệu ghi diện tích không bị suy giảm độ phì là 1 251,88 km², chiếm 16%; suy giảm nhẹ là 5 885,32 km², chiếm 74%; suy giảm trung bình là 777,74 km², chiếm 10%. Khu vực suy giảm mạnh có diện tích nhỏ, chủ yếu tại vùng núi cao như Đồng Văn, Yên Minh, Mèo Vạc, nơi xói mòn mạnh.",
+          "source": "[2], trang 85–88. Nguồn chú thích: Sở Tài nguyên và Môi trường tỉnh Hà Giang, báo cáo điều tra, đánh giá thực trạng suy thoái đất năm 2015. Các số liệu được giữ theo địa bàn và thời kì nguồn, không chuyển thành thống kê tỉnh mới. Phạm vi địa bàn và số liệu theo thời điểm tài liệu nguồn; không phải thống kê của các xã hiện hành cùng tên."
+        },
+        {
+          "id": "b-d40ae52a59de",
+          "type": "P",
+          "text": "Sạt lở đất: mưa lũ lớn hằng năm làm nhiều diện tích đất bị sạt lở. Theo nguồn dẫn trong sách, sạt lở xảy ra tại nhiều nơi, đặc biệt ở khu vực có độ dốc từ 10° trở lên, tập trung chủ yếu ở độ dốc 15–35°; từ 35° trở lên số điểm sạt lở có xu hướng giảm.",
+          "source": "[2], trang 85–88. Nguồn chú thích: Sở Tài nguyên và Môi trường tỉnh Hà Giang, báo cáo điều tra, đánh giá thực trạng suy thoái đất năm 2015. Các số liệu được giữ theo địa bàn và thời kì nguồn, không chuyển thành thống kê tỉnh mới."
+        },
+        {
+          "id": "b-e23637288009",
+          "type": "H3",
+          "text": "3.2. Tài nguyên nước",
+          "source": "[1], trang 71–72; [2], trang 88–89."
+        },
+        {
+          "id": "b-82612037589f",
+          "type": "P",
+          "text": "Chế độ mưa thay đổi có thể gây lũ lụt nghiêm trọng vào mùa mưa và hạn hán vào mùa khô, gây khó khăn cho cấp nước. Những thay đổi về chế độ thuỷ văn và lượng mưa theo mùa làm nguồn nước sinh hoạt, nước phục vụ sản xuất thiếu hụt tại một số khu vực.",
+          "source": "[1], trang 71–72; [2], trang 88–89."
+        },
+        {
+          "id": "b-2a504c657822",
+          "type": "P",
+          "text": "Tại địa bàn Hà Giang, sách nêu tình trạng hồ treo khô cạn trong đợt nắng nóng năm 2023 và thiếu nước tại một số xã thuộc Đồng Văn, Mèo Vạc, Yên Minh, Quản Bạ. Những hộ không có điều kiện phải đi xa tới khe nước nguồn, xếp hàng để lấy nước trong khi lưu lượng ít và nhu cầu lớn. Các trường có học sinh ăn bán trú cũng gặp khó khăn khi nước tự chảy, hồ treo và bể chứa cạn kiệt.",
+          "source": "[1], trang 71–72; [2], trang 88–89."
+        },
+        {
+          "id": "b-39979402f440",
+          "type": "IMG",
+          "text": "Hình 2. Tư liệu về hồ treo và thiếu nước năm 2023. Nguồn ghi: a) xã Vần Chải (nay thuộc xã Yên Minh); b) xã Sủng Là (nay thuộc xã Sà Phìn), tỉnh Tuyên Quang. Hình 8.3–8.4, trang 88; đối chiếu các khoản 57, 46 Nghị quyết 1684/NQ-UBTVQH15 năm 2025. Không mô tả hiện trạng năm 2026.",
+          "asset": "water_pair",
+          "caption": "Hình 2. Tư liệu về hồ treo và thiếu nước năm 2023. Nguồn ghi: a) xã Vần Chải (nay thuộc xã Yên Minh); b) xã Sủng Là (nay thuộc xã Sà Phìn), tỉnh Tuyên Quang. Hình 8.3–8.4, trang 88; đối chiếu các khoản 57, 46 Nghị quyết 1684/NQ-UBTVQH15 năm 2025. Không mô tả hiện trạng năm 2026.",
+          "file": "assets/water_pair.jpg",
+          "source": "[1], trang 71–72; [2], trang 88–89. Hình 2. Tư liệu về hồ treo và thiếu nước năm 2023. Nguồn ghi: a) xã Vần Chải (nay thuộc xã Yên Minh); b) xã Sủng Là (nay thuộc xã Sà Phìn), tỉnh Tuyên Quang. Theo sách GDĐP Hà Giang cũ, hình 8.3–8.4, trang 88; đối chiếu các khoản 57, 46 Nghị quyết 1684/NQ-UBTVQH15 năm 2025. Không mô tả hiện trạng năm 2026."
+        },
+        {
+          "id": "b-cf1e4cda2794",
+          "type": "P",
+          "text": "Tại địa bàn Tuyên Quang, vào mùa khô, nguồn nước tưới phục vụ cây trồng khó khăn hơn khi mực nước ngầm hạ thấp bởi nhiều nguyên nhân. Sự thiếu hụt nguồn nước tác động đến ngành trồng trọt và quá trình chăm sóc cây ăn quả.",
+          "source": "[1], trang 71–72; [2], trang 88–89."
+        },
+        {
+          "id": "b-9ef6456a90c8",
+          "type": "H3",
+          "text": "3.3. Tài nguyên rừng và đa dạng sinh học",
+          "source": "[1], trang 72; [2], trang 89. Nguồn số liệu rừng được sách ghi theo thống kê của Bộ Nông nghiệp và Phát triển nông thôn; thông tin cháy rừng theo Đài Phát thanh và Truyền hình Hà Giang."
+        },
+        {
+          "id": "b-1c7409c8c75c",
+          "type": "P",
+          "text": "Nhiệt độ và mức độ khô hạn gia tăng làm tăng nguy cơ cháy rừng, sâu bệnh và dịch bệnh. Các diễn biến bất thường của thời tiết có thể gây thiệt hại kinh tế, ảnh hưởng an toàn của người dân và môi trường.",
+          "source": "[1], trang 72; [2], trang 89. Nguồn số liệu rừng được sách ghi theo thống kê của Bộ Nông nghiệp và Phát triển nông thôn; thông tin cháy rừng theo Đài Phát thanh và Truyền hình Hà Giang."
+        },
+        {
+          "id": "b-8f849e9b1198",
+          "type": "P",
+          "text": "Đến hết năm 2023, tổng diện tích rừng và đất lâm nghiệp đạt trên 576 348 ha, cao nhất vùng Đông Bắc, đứng thứ 12 trong 63 tỉnh, thành phố theo cách phân chia tại thời điểm nguồn. Kinh tế lâm nghiệp giữ vai trò quan trọng trong tạo sinh kế và nâng cao thu nhập; khoanh nuôi, chăm sóc và bảo vệ rừng là nhiệm vụ được chú trọng.",
+          "source": "[1], trang 72; [2], trang 89. Nguồn số liệu rừng được sách ghi theo thống kê của Bộ Nông nghiệp và Phát triển nông thôn; thông tin cháy rừng theo Đài Phát thanh và Truyền hình Hà Giang."
+        },
+        {
+          "id": "b-b4ca3fdea575",
+          "type": "P",
+          "text": "Trong thông tin “Em có biết”, sách nêu vụ cháy rừng ngày 26/4/2024 tại khu vực giáp ranh Phương Tiến, Lao Chải, Xín Chải, khu vực huyện Vị Xuyên (theo địa danh cũ trước sáp nhập); đồng thời ghi nhận 11 vụ cháy rừng, diện tích 21,8 ha trong 5 tháng đầu năm 2024 trên địa bàn tỉnh Hà Giang.",
+          "source": "[1], trang 72; [2], trang 89. Nguồn số liệu rừng được sách ghi theo thống kê của Bộ Nông nghiệp và Phát triển nông thôn; thông tin cháy rừng theo Đài Phát thanh và Truyền hình Hà Giang."
+        },
+        {
+          "id": "b-2c8f95a91c4e",
+          "type": "P",
+          "text": "Đối với đa dạng sinh học, thay đổi nhiệt độ và lượng mưa cực đoan có thể thúc đẩy suy thoái các hệ sinh thái và sinh cảnh. Những loài di cư, loài nguy cấp có phân bố hẹp, loài đặc hữu và cá thể mang nguồn gene quý có thể chịu tác động khi không thích nghi được với môi trường biến đổi.",
+          "source": "[1], trang 72; [2], trang 89. Nguồn số liệu rừng được sách ghi theo thống kê của Bộ Nông nghiệp và Phát triển nông thôn; thông tin cháy rừng theo Đài Phát thanh và Truyền hình Hà Giang."
+        },
+        {
+          "id": "b-bf4555991f17",
+          "type": "H2",
+          "text": "4. Tác động đến kinh tế và đời sống",
+          "source": "[1], trang 71–72; [2], trang 89–90."
+        },
+        {
+          "id": "b-f10c332eb029",
+          "type": "H3",
+          "text": "4.1. Nông nghiệp và các hoạt động sản xuất",
+          "source": "[1], trang 71–72; [2], trang 89–90."
+        },
+        {
+          "id": "b-e724cb4bbe05",
+          "type": "P",
+          "text": "Nắng nóng kéo dài, mưa trái mùa và mưa cường độ cao ảnh hưởng tới sinh trưởng, phát triển của cây trồng. Mưa quá nhiều trong thời gian ngắn tạo điều kiện phát sinh dịch bệnh. Với cây ăn quả như cam, bưởi, nhiệt độ cực đoan trong mùa khô ảnh hưởng đến thụ phấn, thụ tinh và đậu quả, gây thiệt hại kinh tế và khó khăn trong chăm sóc.",
+          "source": "[1], trang 71–72; [2], trang 89–90."
+        },
+        {
+          "id": "b-2b38c3228237",
+          "type": "P",
+          "text": "Khô hạn kéo dài gây thiếu nước cho người, gia súc; lúa, ngô, lạc và rau màu có thể khô héo, chết hoặc giảm năng suất. Người dân ở Yên Minh, Quản Bạ, Đồng Văn, Mèo Vạc phải lấy nước cách nơi ở 3–5 km, có trường hợp tới 10 km. Bão lũ ảnh hưởng diện tích nuôi trồng thuỷ sản, làm chết gia súc và gia cầm.",
+          "source": "[1], trang 71–72; [2], trang 89–90. Phạm vi địa bàn và số liệu theo thời điểm tài liệu nguồn; không phải thống kê của các xã hiện hành cùng tên."
+        },
+        {
+          "id": "b-5e55dc1a3439",
+          "type": "IMG",
+          "text": "Hình 3. Diện tích ngô khô héo vì hạn hán tại khu vực xã Niêm Sơn, tỉnh Tuyên Quang. Hình 8.5, trang 90; địa danh đối chiếu khoản 53 Nghị quyết 1684/NQ-UBTVQH15 năm 2025.",
+          "asset": "corn",
+          "caption": "Hình 3. Diện tích ngô khô héo vì hạn hán tại khu vực xã Niêm Sơn, tỉnh Tuyên Quang. Hình 8.5, trang 90; địa danh đối chiếu khoản 53 Nghị quyết 1684/NQ-UBTVQH15 năm 2025.",
+          "file": "assets/corn.jpg",
+          "source": "[1], trang 71–72; [2], trang 89–90. Hình 3. Diện tích ngô khô héo vì hạn hán tại khu vực xã Niêm Sơn, tỉnh Tuyên Quang. Sách ghi: xã Niêm Sơn, khu vực huyện Mèo Vạc (theo địa danh cũ trước sáp nhập), Hà Giang trước sắp xếp. Theo sách GDĐP Hà Giang cũ, hình 8.5, trang 90; đối chiếu địa danh theo khoản 53 Nghị quyết 1684/NQ-UBTVQH15 năm 2025."
+        },
+        {
+          "id": "b-cc6a44d2e647",
+          "type": "P",
+          "text": "Biến đổi khí hậu còn ảnh hưởng tới lâm nghiệp, du lịch và những hoạt động kinh tế khác. Đối với công nghiệp và xây dựng, nhiệt độ cao tác động đến chất lượng, độ bền của bê tông và gây khó khăn cho bảo quản máy móc, thiết bị.",
+          "source": "[1], trang 71–72; [2], trang 89–90."
+        },
+        {
+          "id": "b-8c339f54e726",
+          "type": "H3",
+          "text": "4.2. Giao thông và cơ sở hạ tầng",
+          "source": "[1], trang 72; [2], trang 90–91. Địa danh và đơn vị hành chính giữ theo bối cảnh nguồn."
+        },
+        {
+          "id": "b-23290f5bb12a",
+          "type": "P",
+          "text": "Sụt lún, ngập lụt, sạt trượt và xói lở mặt, nền đường có thể làm giao thông gián đoạn; đường xuống cấp, nhất là đường nông thôn; nguy cơ ách tắc và tai nạn tăng. Kênh mương, công trình thuỷ lợi, trường học, công trình phúc lợi và hệ thống điện cũng có thể bị hư hỏng.",
+          "source": "[1], trang 72; [2], trang 90–91. Địa danh và đơn vị hành chính giữ theo bối cảnh nguồn."
+        },
+        {
+          "id": "b-0d432f585f23",
+          "type": "P",
+          "text": "Bão lũ có thể làm nhà ở bị vùi lấp, cuốn trôi hoặc ngập úng. Dẫn chứng gồm cầu qua suối ở khu vực xã Tân An bị lũ cuốn và sạt lở đường đê ở khu vực xã Bình Ca (địa danh cũ: xã Cấp Tiến, huyện Sơn Dương trước sáp nhập). Dẫn chứng gồm sạt lở tại khu vực xã Yên Thành (nguồn ghi thôn Đồng Tâm, xã Yên Thành, huyện Quang Bình theo địa danh cũ trước sáp nhập) và nước sông Lô gây ngập các hộ ven sông ở khu vực thành phố Hà Giang (theo địa danh cũ trước sáp nhập).",
+          "source": "[1], trang 72; [2], trang 90–91. Địa danh và đơn vị hành chính giữ theo bối cảnh nguồn."
+        },
+        {
+          "id": "b-009bc8c7801f",
+          "type": "IMG",
+          "text": "Hình 4. Thiệt hại hạ tầng: a) lũ làm trôi cầu ở khu vực xã Tân An; b) sạt lở đường đê ở xã Cấp Tiến (nay thuộc xã Bình Ca), tỉnh Tuyên Quang. Hình 6.2–6.3, trang 72; địa danh đối chiếu các khoản 12, 37 Nghị quyết 1684/NQ-UBTVQH15 năm 2025.",
+          "asset": "damage_pair",
+          "caption": "Hình 4. Thiệt hại hạ tầng: a) lũ làm trôi cầu ở khu vực xã Tân An; b) sạt lở đường đê ở xã Cấp Tiến (nay thuộc xã Bình Ca), tỉnh Tuyên Quang. Hình 6.2–6.3, trang 72; địa danh đối chiếu các khoản 12, 37 Nghị quyết 1684/NQ-UBTVQH15 năm 2025.",
+          "file": "assets/damage_pair.jpg",
+          "source": "[1], trang 72; [2], trang 90–91. Địa danh và đơn vị hành chính giữ theo bối cảnh nguồn. Hình 4. Thiệt hại hạ tầng: a) lũ làm trôi cầu ở khu vực xã Tân An; b) sạt lở đường đê tại khu vực xã Bình Ca (nguồn ghi xã Cấp Tiến, khu vực huyện Sơn Dương (theo địa danh cũ trước sáp nhập)). Địa danh hiện tại theo các khoản 12, 37 Nghị quyết 1684/NQ-UBTVQH15 năm 2025. Theo sách GDĐP Tuyên Quang cũ, hình 6.2–6.3, trang 72."
+        },
+        {
+          "id": "b-7cc601601170",
+          "type": "IMG",
+          "text": "Hình 5. a) Sạt lở tại khu vực xã Yên Thành, tỉnh Tuyên Quang; b) nước sông Lô gây ngập ở khu vực thành phố Hà Giang (theo địa danh cũ trước sáp nhập). Hình 8.6–8.7, trang 91; xã Yên Thành đối chiếu khoản 89 Nghị quyết 1684/NQ-UBTVQH15 năm 2025.",
+          "asset": "hg_damage_pair",
+          "caption": "Hình 5. a) Sạt lở tại khu vực xã Yên Thành, tỉnh Tuyên Quang; b) nước sông Lô gây ngập ở khu vực thành phố Hà Giang (theo địa danh cũ trước sáp nhập). Hình 8.6–8.7, trang 91; xã Yên Thành đối chiếu khoản 89 Nghị quyết 1684/NQ-UBTVQH15 năm 2025.",
+          "file": "assets/hg_damage_pair.jpg",
+          "source": "[1], trang 72; [2], trang 90–91. Địa danh và đơn vị hành chính giữ theo bối cảnh nguồn. Hình 5. a) Sạt lở tại khu vực xã Yên Thành, tỉnh Tuyên Quang (nguồn ghi thôn Đồng Tâm, xã Yên Thành, khu vực huyện Quang Bình (theo địa danh cũ trước sáp nhập), Hà Giang); b) nước sông Lô gây ngập ở khu vực thành phố Hà Giang (theo địa danh cũ trước sáp nhập). Theo sách GDĐP Hà Giang cũ, hình 8.6–8.7, trang 91. Địa danh xã Yên Thành đối chiếu khoản 89 Nghị quyết 1684/NQ-UBTVQH15 năm 2025."
+        },
+        {
+          "id": "b-2f74fd634a41",
+          "type": "H3",
+          "text": "4.3. Sức khoẻ và đời sống dân cư",
+          "source": "[1], trang 72–73; [2], trang 90–91. Thiệt hại năm 2024 được sách dẫn theo Báo điện tử Đảng Cộng sản Việt Nam; chưa kiểm chứng lại từ báo cáo gốc."
+        },
+        {
+          "id": "b-12cb9c910201",
+          "type": "P",
+          "text": "Nhiệt độ tăng và rét đậm kéo dài tác động tiêu cực đến sức khoẻ, làm tăng nguy cơ một số bệnh như sốt rét, sốt xuất huyết và bệnh nhiễm khuẩn dễ lây lan. Biến đổi khí hậu còn làm giảm thu nhập, thiệt hại tài sản, ảnh hưởng đến dịch chuyển và phân bố dân cư.",
+          "source": "[1], trang 72–73; [2], trang 90–91. Thiệt hại năm 2024 được sách dẫn theo Báo điện tử Đảng Cộng sản Việt Nam; chưa kiểm chứng lại từ báo cáo gốc."
+        },
+        {
+          "id": "b-3f531f881c46",
+          "type": "P",
+          "text": "Trong thông tin về 9 tháng đầu năm 2024, ghi nhận 21 đợt thiên tai có ảnh hưởng lớn. Hoàn lưu bão số 3 gây mưa lớn, lũ quét, sạt lở, thiệt hại nghiêm trọng tại xã Việt Vinh, khu vực huyện Bắc Quang (theo địa danh cũ trước sáp nhập). Tổng giá trị thiệt hại được tài liệu dẫn là khoảng 1 519 tỉ đồng.",
+          "source": "[1], trang 72–73; [2], trang 90–91. Thiệt hại năm 2024 được sách dẫn theo Báo điện tử Đảng Cộng sản Việt Nam; chưa kiểm chứng lại từ báo cáo gốc."
+        },
+        {
+          "id": "b-771d5a236bdd",
+          "type": "Q",
+          "text": "1. Đọc thông tin mục 1 của tài liệu nguồn và quan sát hình 6.2, 6.3, hãy nêu một số biểu hiện và tác động của biến đổi khí hậu ở tỉnh Tuyên Quang.",
+          "source": "[1], trang 72–73; [2], trang 90–91. Thiệt hại năm 2024 được sách dẫn theo Báo điện tử Đảng Cộng sản Việt Nam; chưa kiểm chứng lại từ báo cáo gốc."
+        },
+        {
+          "id": "b-05127e03fded",
+          "type": "Q",
+          "text": "2. Em hãy nêu các tác động của biến đổi khí hậu trên địa bàn tỉnh Hà Giang.",
+          "source": "[1], trang 72–73; [2], trang 90–91. Thiệt hại năm 2024 được sách dẫn theo Báo điện tử Đảng Cộng sản Việt Nam; chưa kiểm chứng lại từ báo cáo gốc."
+        },
+        {
+          "id": "b-e930944a0fb0",
+          "type": "Q",
+          "text": "3. Lấy ví dụ về ảnh hưởng của biến đổi khí hậu đến không gian sống hoặc sức khoẻ của người dân nơi em sống.",
+          "source": "[1], trang 72–73; [2], trang 90–91. Thiệt hại năm 2024 được sách dẫn theo Báo điện tử Đảng Cộng sản Việt Nam; chưa kiểm chứng lại từ báo cáo gốc."
+        },
+        {
+          "id": "capnhat-thientai-2026",
+          "type": "UPDATE",
+          "text": "Theo Thống kê tỉnh Tuyên Quang, trong 9 tháng đầu năm 2026, thiên tai gây thiệt hại 4.031,26 ha hoa màu; 68 trường học bị thiệt hại; 22 công trình thuỷ lợi bị hư hỏng. Đây là số liệu toàn tỉnh theo phạm vi báo cáo năm 2026, dùng làm dẫn chứng bổ sung về rủi ro thiên tai; không thay thế số liệu lịch sử trong sách và không đủ để quy mọi thiệt hại cho biến đổi khí hậu.",
+          "source": "Thống kê tỉnh Tuyên Quang, Tình hình kinh tế – xã hội tháng 9 và 9 tháng đầu năm 2026, mục 7.3.1; truy cập ngày 27/11/2026.",
+          "url": "https://thongketuyenquang.nso.gov.vn/tin-tuc/69"
+        },
+        {
+          "id": "b-6c626a034e7f",
+          "type": "H2",
+          "text": "5. Tầm quan trọng và sự cấp bách của ứng phó",
+          "source": "[1], trang 73–75; [2], trang 91–92."
+        },
+        {
+          "id": "b-75f59b36d14a",
+          "type": "P",
+          "text": "Biến đổi khí hậu đặt ra thách thức cho phát triển kinh tế, xã hội và cuộc sống của nhân dân. Chủ động phòng, chống thiên tai, chuẩn bị phương án sát thực tế và nâng cao ý thức của người dân góp phần hạn chế thiệt hại về con người, tài sản và vật nuôi.",
+          "source": "[1], trang 73–75; [2], trang 91–92."
+        },
+        {
+          "id": "b-2be0afd39ebc",
+          "type": "P",
+          "text": "Hai tài liệu đều đề cập kế hoạch hành động ứng phó với biến đổi khí hậu giai đoạn 2021–2030, tầm nhìn đến năm 2050 của tỉnh tương ứng. Mục tiêu là tăng cường khả năng ứng phó, phòng tránh và giảm thiểu hiểm hoạ, bảo vệ cuộc sống của người dân và hướng tới phát triển bền vững.",
+          "source": "[1], trang 73–75; [2], trang 91–92."
+        },
+        {
+          "id": "b-4f685125f0be",
+          "type": "NOTE",
+          "text": "Các kế hoạch được trình bày theo bối cảnh hai sách. Bản biên tập chưa xác nhận tính áp dụng hiện hành của chúng đối với đơn vị hành chính sau sắp xếp.",
+          "source": "[1], trang 73–75; [2], trang 91–92."
+        },
+        {
+          "id": "b-32d8ccf96679",
+          "type": "H3",
+          "text": "5.1. Mục tiêu kế hoạch tại địa bàn Hà Giang trước sắp xếp",
+          "source": "[2], trang 92. Đây là mục tiêu của kế hoạch được sách dẫn theo địa bàn, thời điểm cũ; không phải xác nhận kế hoạch hiện hành của tỉnh sau sắp xếp."
+        },
+        {
+          "id": "b-40f220d3ed93",
+          "type": "P",
+          "text": "Kế hoạch giai đoạn 2021–2030, tầm nhìn đến năm 2050 được sách HG12 dẫn có ba mục tiêu cụ thể:",
+          "source": "[2], trang 92. Đây là mục tiêu của kế hoạch được sách dẫn theo địa bàn, thời điểm cũ; không phải xác nhận kế hoạch hiện hành của tỉnh sau sắp xếp."
+        },
+        {
+          "id": "b-e719886b450e",
+          "type": "B",
+          "text": "Xác định được thách thức và cơ hội của biến đổi khí hậu đối với quá trình phát triển kinh tế – xã hội của tỉnh Hà Giang.",
+          "source": "[2], trang 92. Đây là mục tiêu của kế hoạch được sách dẫn theo địa bàn, thời điểm cũ; không phải xác nhận kế hoạch hiện hành của tỉnh sau sắp xếp."
+        },
+        {
+          "id": "b-aef8a28fcf87",
+          "type": "B",
+          "text": "Xác định được các nhiệm vụ, giải pháp ưu tiên nhằm thích ứng với biến đổi khí hậu, giảm nhẹ phát thải khí nhà kính và phát triển bền vững kinh tế – xã hội; lộ trình triển khai và nguồn lực thực hiện cho từng giai đoạn 2021–2030, tầm nhìn đến năm 2050.",
+          "source": "[2], trang 92. Đây là mục tiêu của kế hoạch được sách dẫn theo địa bàn, thời điểm cũ; không phải xác nhận kế hoạch hiện hành của tỉnh sau sắp xếp."
+        },
+        {
+          "id": "b-eb5755b7cd9d",
+          "type": "B",
+          "text": "Rà soát, điều chỉnh, bổ sung, lồng ghép các chương trình về biến đổi khí hậu trong các chương trình, kế hoạch phát triển kinh tế – xã hội của tỉnh Hà Giang.",
+          "source": "[2], trang 92. Đây là mục tiêu của kế hoạch được sách dẫn theo địa bàn, thời điểm cũ; không phải xác nhận kế hoạch hiện hành của tỉnh sau sắp xếp."
+        },
+        {
+          "id": "b-12dda119795e",
+          "type": "H2",
+          "text": "6. Các nhóm biện pháp ứng phó",
+          "source": "[1], trang 73–74. Tên mô hình được giữ theo tài liệu, không khẳng định đã nhân rộng trên toàn tỉnh mới."
+        },
+        {
+          "id": "b-01664e01bd1f",
+          "type": "H3",
+          "text": "6.1. Nông nghiệp thích ứng với biến đổi khí hậu",
+          "source": "[1], trang 73–74. Tên mô hình được giữ theo tài liệu, không khẳng định đã nhân rộng trên toàn tỉnh mới."
+        },
+        {
+          "id": "b-42d7b4fe3c4e",
+          "type": "P",
+          "text": "Chuyển đổi cơ cấu cây trồng trên đất lúa không chủ động nước tưới sang rau màu, cây ăn quả hoặc kết hợp trồng lúa với nuôi trồng thuỷ sản. Sử dụng giống cây trồng, vật nuôi thích nghi với điều kiện biến đổi khí hậu, như giống chịu lạnh và chịu hạn.",
+          "source": "[1], trang 73–74. Tên mô hình được giữ theo tài liệu, không khẳng định đã nhân rộng trên toàn tỉnh mới."
+        },
+        {
+          "id": "b-b582615a02d2",
+          "type": "P",
+          "text": "Các mô hình được nêu gồm canh tác lúa cải tiến SRI; sản xuất theo tiêu chuẩn VietGAP, hữu cơ; quản lí dịch hại tổng hợp IPM; trang trại chăn nuôi tập trung. Ứng dụng khoa học, công nghệ trong sản xuất gồm “3 giảm, 3 tăng”, mô hình cộng đồng quản lí, sử dụng an toàn và hiệu quả thuốc bảo vệ thực vật, phân viên nén dúi sâu cho cây lúa và tưới tiên tiến, tiết kiệm nước cho cây trồng như cam, chè, bưởi, mía.",
+          "source": "[1], trang 73–74. Tên mô hình được giữ theo tài liệu, không khẳng định đã nhân rộng trên toàn tỉnh mới."
+        },
+        {
+          "id": "b-9558b3a16269",
+          "type": "IMG",
+          "text": "Hình 6. Mô hình quản lí dịch hại IPM trong sản xuất lúa ở khu vực huyện Yên Sơn (theo địa danh cũ trước sáp nhập). Hình 6.4, trang 74.",
+          "asset": "ipm",
+          "caption": "Hình 6. Mô hình quản lí dịch hại IPM trong sản xuất lúa ở khu vực huyện Yên Sơn (theo địa danh cũ trước sáp nhập). Hình 6.4, trang 74.",
+          "file": "assets/ipm.jpg",
+          "source": "[1], trang 73–74. Tên mô hình được giữ theo tài liệu, không khẳng định đã nhân rộng trên toàn tỉnh mới. Hình 6. Mô hình quản lí dịch hại IPM trong sản xuất lúa ở khu vực huyện Yên Sơn (theo địa danh cũ trước sáp nhập). Theo sách GDĐP Tuyên Quang cũ, hình 6.4, trang 74."
+        },
+        {
+          "id": "b-d2c640cb6a99",
+          "type": "H3",
+          "text": "6.2. Bảo vệ nước và hệ thống thuỷ lợi",
+          "source": "[1], trang 74; [2], trang 93."
+        },
+        {
+          "id": "b-f11f9e0a6018",
+          "type": "P",
+          "text": "Quản lí tổng hợp tài nguyên nước trên lưu vực sông Lô, sông Gâm; nâng cao nhận thức cộng đồng và sử dụng hợp lí nguồn nước là những biện pháp ứng phó. Vận hành hồ thuỷ điện Tuyên Quang góp phần điều tiết nguồn nước và giảm khả năng ngập lụt cho khu vực thành phố Tuyên Quang (theo địa danh cũ trước sáp nhập) theo phạm vi nguồn.",
+          "source": "[1], trang 74; [2], trang 93."
+        },
+        {
+          "id": "b-85337170c556",
+          "type": "P",
+          "text": "Quản lí khoáng sản, tài nguyên nước và đất; khoanh định khu vực dự trữ, khu vực cấm hoặc hạn chế khai thác; đánh giá mức độ an toàn của hồ đập trọng điểm, xung yếu. Cộng đồng được vận động phát quang, nạo vét dòng chảy, kênh mương và vật cản gây ách tắc.",
+          "source": "[1], trang 74; [2], trang 93."
+        },
+        {
+          "id": "b-97b626bcc321",
+          "type": "IMG",
+          "text": "Hình 7. Vận hành hồ thuỷ điện Tuyên Quang điều tiết nguồn nước. Hình 6.5, trang 74.",
+          "asset": "dam",
+          "caption": "Hình 7. Vận hành hồ thuỷ điện Tuyên Quang điều tiết nguồn nước. Hình 6.5, trang 74.",
+          "file": "assets/dam.jpg",
+          "source": "[1], trang 74; [2], trang 93. Hình 7. Vận hành hồ thuỷ điện Tuyên Quang điều tiết nguồn nước. Theo sách GDĐP Tuyên Quang cũ, hình 6.5, trang 74."
+        },
+        {
+          "id": "b-d32e5f297569",
+          "type": "H3",
+          "text": "6.3. Bảo vệ rừng và đa dạng sinh học",
+          "source": "[1], trang 74; [2], trang 92–93."
+        },
+        {
+          "id": "b-4fe9e9fa410b",
+          "type": "P",
+          "text": "Tái sinh, phục hồi rừng; phòng chống cháy rừng; sử dụng phần mềm theo dõi, cảnh báo sớm; quản lí sâu bệnh hại rừng; hạn chế sa mạc hoá và bảo tồn đa dạng sinh học là các biện pháp ứng phó. Những dự án hỗ trợ gồm giao khoán bảo vệ rừng, trồng rừng sản xuất, trợ cấp gạo để bảo vệ và phát triển rừng.",
+          "source": "[1], trang 74; [2], trang 92–93."
+        },
+        {
+          "id": "b-e9d4e54d51f3",
+          "type": "P",
+          "text": "Hoạt động tuyên truyền, cảnh báo thời tiết và chủ động phòng chống cháy rừng được thực hiện cùng với các biện pháp phòng, chống thiên tai khác.",
+          "source": "[1], trang 74; [2], trang 92–93."
+        },
+        {
+          "id": "b-048580f4932e",
+          "type": "IMG",
+          "text": "Hình 8. Bảo vệ rừng gắn với phát triển du lịch ở khu vực huyện Lâm Bình (theo địa danh cũ trước sáp nhập). Hình 6.6, trang 74.",
+          "asset": "forest",
+          "caption": "Hình 8. Bảo vệ rừng gắn với phát triển du lịch ở khu vực huyện Lâm Bình (theo địa danh cũ trước sáp nhập). Hình 6.6, trang 74.",
+          "file": "assets/forest.jpg",
+          "source": "[1], trang 74; [2], trang 92–93. Hình 8. Bảo vệ rừng gắn với phát triển du lịch ở khu vực huyện Lâm Bình (theo địa danh cũ trước sáp nhập). Theo sách GDĐP Tuyên Quang cũ, hình 6.6, trang 74."
+        },
+        {
+          "id": "b-251b914fdf7c",
+          "type": "H3",
+          "text": "6.4. Hạ tầng đô thị và sử dụng năng lượng",
+          "source": "[1], trang 73, 75; [2], trang 92–93."
+        },
+        {
+          "id": "b-3a2ed8c78c04",
+          "type": "P",
+          "text": "Triển khai Đề án “Phát triển các đô thị Việt Nam ứng phó với biến đổi khí hậu giai đoạn 2021–2030”, hướng tới đô thị hoá bền vững và hạn chế tác động đến môi trường.",
+          "source": "[1], trang 73, 75; [2], trang 92–93."
+        },
+        {
+          "id": "b-5a734413a7ea",
+          "type": "P",
+          "text": "Trong xây dựng, giao thông, công nghiệp và năng lượng, sử dụng năng lượng tiết kiệm, hiệu quả và ứng dụng công nghệ xử lí sụt trượt, bảo đảm ổn định địa chất công trình góp phần tăng khả năng chống chịu trước thời tiết cực đoan và lũ quét. Quy hoạch đô thị cần bố trí khoảng cách công trình phù hợp để hạn chế hiệu ứng “đảo nhiệt”.",
+          "source": "[1], trang 73, 75; [2], trang 92–93."
+        },
+        {
+          "id": "b-c1cd338dc969",
+          "type": "P",
+          "text": "Kiểm tra, đánh giá, quản lí hạ tầng, đường giao thông, thông tin, điện lực, thuỷ lợi, thoát nước và khu dân cư ven sông, suối. Các tuyến đường liên xã, thôn, bản và công trình tưới tiêu có nguy cơ chịu ảnh hưởng của mưa bão được kiểm tra thường xuyên.",
+          "source": "[1], trang 73, 75; [2], trang 92–93."
+        },
+        {
+          "id": "b-2d721435ac19",
+          "type": "IMG",
+          "text": "Hình 9. Người dân khu vực thành phố Tuyên Quang (theo địa danh cũ trước sáp nhập) sử dụng năng lượng tái tạo, tiết kiệm điện. Hình 6.7, trang 75.",
+          "asset": "energy",
+          "caption": "Hình 9. Người dân khu vực thành phố Tuyên Quang (theo địa danh cũ trước sáp nhập) sử dụng năng lượng tái tạo, tiết kiệm điện. Hình 6.7, trang 75.",
+          "file": "assets/energy.jpg",
+          "source": "[1], trang 73, 75; [2], trang 92–93. Hình 9. Người dân khu vực thành phố Tuyên Quang (theo địa danh cũ trước sáp nhập) sử dụng năng lượng tái tạo, tiết kiệm điện. Theo sách GDĐP Tuyên Quang cũ, hình 6.7, trang 75."
+        },
+        {
+          "id": "b-673d20022cf9",
+          "type": "H3",
+          "text": "6.5. Chủ động phòng chống thiên tai và bảo vệ cộng đồng",
+          "source": "[1], trang 75; [2], trang 92–93. Cơ cấu tổ chức được giữ theo sách, chưa mô tả bộ máy hiện hành sau sắp xếp."
+        },
+        {
+          "id": "b-cca1661008b5",
+          "type": "P",
+          "text": "Thành lập, kiện toàn Ban Chỉ huy phòng, chống thiên tai và tìm kiếm cứu nạn từ tỉnh đến cơ sở; xây dựng phương án theo cấp độ rủi ro; bố trí lực lượng xung kích trực 24/24 giờ ở điểm nguy hiểm; chuẩn bị ca nô, thuyền máy, nhà bạt, áo phao, máy phát điện và đồ ăn để ứng phó, khắc phục hậu quả.",
+          "source": "[1], trang 75; [2], trang 92–93. Cơ cấu tổ chức được giữ theo sách, chưa mô tả bộ máy hiện hành sau sắp xếp."
+        },
+        {
+          "id": "b-5bbabaa1d837",
+          "type": "P",
+          "text": "Cảnh báo thời tiết kịp thời giúp người dân gia cố nhà ở, dự trữ lương thực, nước uống và phòng chống cháy rừng. Biển báo được đặt ở khu vực có nguy cơ sạt lở đất, đá; xây dựng phương án sơ tán người dân khỏi nơi có nguy cơ lũ quét, sạt lở cao.",
+          "source": "[1], trang 75; [2], trang 92–93. Cơ cấu tổ chức được giữ theo sách, chưa mô tả bộ máy hiện hành sau sắp xếp."
+        },
+        {
+          "id": "b-de9dc88eccce",
+          "type": "P",
+          "text": "Với các điểm du lịch và phương tiện đường thuỷ, sách yêu cầu có thiết bị cứu hộ, cứu nạn và chấp hành quy định. Khi mưa bão, gió mạnh hoặc nước dâng bất thường, không vận chuyển hành khách, đánh bắt tôm, cá để bảo đảm an toàn về người và tài sản.",
+          "source": "[1], trang 75; [2], trang 92–93. Cơ cấu tổ chức được giữ theo sách, chưa mô tả bộ máy hiện hành sau sắp xếp."
+        },
+        {
+          "id": "b-bfe7cdcc35c5",
+          "type": "P",
+          "text": "Tập huấn về biến đổi khí hậu và phòng chống thiên tai; tuyên truyền hạn chế đồ nhựa; nâng cao ý thức bảo vệ cảnh quan, môi trường; chuẩn bị theo phương châm “4 tại chỗ” là những hoạt động được tài liệu nêu. Các mô hình bổ sung gồm nước sạch, vệ sinh môi trường, vệ sinh cá nhân và chăm sóc sức khoẻ ban đầu tại vùng bị ảnh hưởng.",
+          "source": "[1], trang 75; [2], trang 92–93. Cơ cấu tổ chức được giữ theo sách, chưa mô tả bộ máy hiện hành sau sắp xếp."
+        },
+        {
+          "id": "b-6e0e6c3ae068",
+          "type": "H2",
+          "text": "7. Củng cố kiến thức",
+          "source": "Câu hỏi tổng hợp từ [1], trang 75 và [2], trang 93. Khi tìm thông tin ngoài sách, phải ghi nguồn và thời điểm; chưa coi đó là nội dung nguyên bản."
+        },
+        {
+          "id": "b-7dfcb21877a5",
+          "type": "Q",
+          "text": "1. Giải thích tầm quan trọng và sự cấp bách của các biện pháp ứng phó với biến đổi khí hậu ở tỉnh Tuyên Quang theo các cột gợi ý trong Bảng 1.",
+          "source": "Câu hỏi tổng hợp từ [1], trang 75 và [2], trang 93. Khi tìm thông tin ngoài sách, phải ghi nguồn và thời điểm; chưa coi đó là nội dung nguyên bản."
+        },
+        {
+          "id": "b-97fa8d0a57a6",
+          "type": "TABLE",
+          "text": "importance",
+          "source": "Câu hỏi tổng hợp từ [1], trang 75 và [2], trang 93. Khi tìm thông tin ngoài sách, phải ghi nguồn và thời điểm; chưa coi đó là nội dung nguyên bản."
+        },
+        {
+          "id": "b-b28aa298c3c6",
+          "type": "Q",
+          "text": "2. Nêu một số mục tiêu cụ thể trong Kế hoạch hành động ứng phó với biến đổi khí hậu tỉnh Hà Giang giai đoạn 2021–2030, tầm nhìn đến năm 2050.",
+          "source": "Câu hỏi tổng hợp từ [1], trang 75 và [2], trang 93. Khi tìm thông tin ngoài sách, phải ghi nguồn và thời điểm; chưa coi đó là nội dung nguyên bản."
+        },
+        {
+          "id": "b-709a376e4d2d",
+          "type": "Q",
+          "text": "3. Tìm hiểu thêm thông tin và cho biết một số biện pháp ứng phó với biến đổi khí hậu của tỉnh Hà Giang đã triển khai.",
+          "source": "Câu hỏi tổng hợp từ [1], trang 75 và [2], trang 93. Khi tìm thông tin ngoài sách, phải ghi nguồn và thời điểm; chưa coi đó là nội dung nguyên bản."
+        }
+      ]
+    },
+    {
+      "id": "luyentap",
+      "title": "C Luyện tập",
+      "blocks": [
+        {
+          "id": "b-a115c1222d9b",
+          "type": "H2",
+          "text": "1. Dự án tìm hiểu ứng phó với biến đổi khí hậu ở địa phương",
+          "source": "[1], trang 76–77. Các gợi ý và trình tự dự án được giữ theo nguồn."
+        },
+        {
+          "id": "b-542af9a63026",
+          "type": "H3",
+          "text": "a) Lựa chọn hoạt động",
+          "source": "[1], trang 76–77. Các gợi ý và trình tự dự án được giữ theo nguồn."
+        },
+        {
+          "id": "b-e1cb6ec6780a",
+          "type": "P",
+          "text": "Đề xuất và lựa chọn hoạt động để xây dựng kế hoạch tìm hiểu về ứng phó với biến đổi khí hậu ở địa phương. Các gợi ý trong sách gồm:",
+          "source": "[1], trang 76–77. Các gợi ý và trình tự dự án được giữ theo nguồn."
+        },
+        {
+          "id": "b-11277332b4b6",
+          "type": "B",
+          "text": "Thiết kế tờ rơi, báo tường, diễn kịch hoặc thi biểu diễn thời trang về ứng phó với biến đổi khí hậu.",
+          "source": "[1], trang 76–77. Các gợi ý và trình tự dự án được giữ theo nguồn."
+        },
+        {
+          "id": "b-72daeceb4436",
+          "type": "B",
+          "text": "Điều tra, phỏng vấn về mô hình ứng phó với biến đổi khí hậu trong nông nghiệp, khu đô thị và các khu vực khác ở địa phương.",
+          "source": "[1], trang 76–77. Các gợi ý và trình tự dự án được giữ theo nguồn."
+        },
+        {
+          "id": "b-b48afe03ba1e",
+          "type": "B",
+          "text": "Thực hiện hoạt động tạo sản phẩm: trồng, chăm sóc cây xanh; làm đồ dùng học tập từ vật liệu tái chế; sử dụng sản phẩm thân thiện với môi trường; thiết kế mô hình lọc nước.",
+          "source": "[1], trang 76–77. Các gợi ý và trình tự dự án được giữ theo nguồn."
+        },
+        {
+          "id": "b-d0ad678f9a78",
+          "type": "H3",
+          "text": "b) Xây dựng kế hoạch",
+          "source": "[1], trang 76–77. Các gợi ý và trình tự dự án được giữ theo nguồn."
+        },
+        {
+          "id": "b-654a95df6022",
+          "type": "P",
+          "text": "Nhóm: ………………………………………  Tên hoạt động: ………………………………………",
+          "source": "[1], trang 76–77. Các gợi ý và trình tự dự án được giữ theo nguồn."
+        },
+        {
+          "id": "b-bd75bfa94d25",
+          "type": "P",
+          "text": "Mục tiêu cần đạt được: ………………………………………………………………………………",
+          "source": "[1], trang 76–77. Các gợi ý và trình tự dự án được giữ theo nguồn."
+        },
+        {
+          "id": "b-4c0b44e47832",
+          "type": "P",
+          "text": "Thời gian và địa điểm thực hiện: ………………………………………………………………",
+          "source": "[1], trang 76–77. Các gợi ý và trình tự dự án được giữ theo nguồn."
+        },
+        {
+          "id": "b-9ca01f2385e4",
+          "type": "P",
+          "text": "Dự kiến công việc theo trình tự: …………………………………………………………………",
+          "source": "[1], trang 76–77. Các gợi ý và trình tự dự án được giữ theo nguồn."
+        },
+        {
+          "id": "b-30abda2ead5a",
+          "type": "P",
+          "text": "Những điểm cần lưu ý: ………………………………………………………………………………",
+          "source": "[1], trang 76–77. Các gợi ý và trình tự dự án được giữ theo nguồn."
+        },
+        {
+          "id": "b-bc3d4c5452d2",
+          "type": "P",
+          "text": "Chuẩn bị cho hoạt động: ……………………………………………………………………………",
+          "source": "[1], trang 76–77. Các gợi ý và trình tự dự án được giữ theo nguồn."
+        },
+        {
+          "id": "b-de76303d8b42",
+          "type": "TABLE",
+          "text": "project",
+          "source": "[1], trang 76–77. Các gợi ý và trình tự dự án được giữ theo nguồn."
+        },
+        {
+          "id": "b-00e99932685d",
+          "type": "H3",
+          "text": "c) Chia sẻ, chỉnh sửa và hoàn thiện kế hoạch",
+          "source": "[1], trang 76–77. Các gợi ý và trình tự dự án được giữ theo nguồn."
+        },
+        {
+          "id": "b-a6491cf1ad3c",
+          "type": "P",
+          "text": "Các nhóm trình bày kế hoạch, nhận góp ý và chỉnh sửa cho phù hợp với thực tế ở địa phương.",
+          "source": "[1], trang 76–77. Các gợi ý và trình tự dự án được giữ theo nguồn."
+        },
+        {
+          "id": "b-96910927b219",
+          "type": "H3",
+          "text": "d) Thực hiện kế hoạch",
+          "source": "[1], trang 76–77. Các gợi ý và trình tự dự án được giữ theo nguồn."
+        },
+        {
+          "id": "b-f86e5d2d0757",
+          "type": "P",
+          "text": "Các nhóm thực hiện theo kế hoạch đã được chỉnh sửa và hoàn thiện.",
+          "source": "[1], trang 76–77. Các gợi ý và trình tự dự án được giữ theo nguồn."
+        },
+        {
+          "id": "b-5e9d15b941e5",
+          "type": "H3",
+          "text": "e) Báo cáo kết quả",
+          "source": "[1], trang 76–77. Các gợi ý và trình tự dự án được giữ theo nguồn."
+        },
+        {
+          "id": "b-4c047668afbf",
+          "type": "P",
+          "text": "Chia sẻ với các bạn trong lớp kết quả hoạt động của nhóm; nêu suy nghĩ, cảm nhận của bản thân khi tham gia các hoạt động.",
+          "source": "[1], trang 76–77. Các gợi ý và trình tự dự án được giữ theo nguồn."
+        },
+        {
+          "id": "b-e2dc34e630ff",
+          "type": "H2",
+          "text": "2. Hoạt động nên làm và không nên làm",
+          "source": "[1], trang 77."
+        },
+        {
+          "id": "b-7d835cd0394a",
+          "type": "Q",
+          "text": "Tìm hiểu những hoạt động nên làm và không nên làm của người dân để góp phần giảm thiểu tác động của biến đổi khí hậu ở địa phương em.",
+          "source": "[1], trang 77."
+        },
+        {
+          "id": "b-029827fadd85",
+          "type": "H2",
+          "text": "3. Đề xuất biện pháp và lập sơ đồ tư duy",
+          "source": "[2], trang 93. Tên chủ đề và phạm vi của yêu cầu được giữ theo nguồn."
+        },
+        {
+          "id": "b-d48f831529f8",
+          "type": "Q",
+          "text": "Từ một số biện pháp ứng phó với biến đổi khí hậu của tỉnh Hà Giang, em hãy xây dựng một số biện pháp ứng phó biến đổi khí hậu cho học sinh lớp 12 trên địa bàn tỉnh.",
+          "source": "[2], trang 93. Tên chủ đề và phạm vi của yêu cầu được giữ theo nguồn."
+        },
+        {
+          "id": "b-d47f5fb1cfc6",
+          "type": "Q",
+          "text": "Vẽ sơ đồ tư duy theo chủ đề “Biến đổi khí hậu ở tỉnh Hà Giang”. Gợi ý: biểu hiện, tác động, biện pháp ứng phó.",
+          "source": "[2], trang 93. Tên chủ đề và phạm vi của yêu cầu được giữ theo nguồn."
+        }
+      ]
+    },
+    {
+      "id": "vandung",
+      "title": "D Vận dụng",
+      "blocks": [
+        {
+          "id": "b-6b082e0dc033",
+          "type": "Q",
+          "text": "1. Tìm thông tin và chia sẻ về một biện pháp ứng phó với biến đổi khí hậu ở địa phương em.",
+          "source": "[1], trang 77; [2], trang 93."
+        },
+        {
+          "id": "b-6776d06c63b2",
+          "type": "Q",
+          "text": "2. Xây dựng áp phích tuyên truyền về những biện pháp ứng phó với biến đổi khí hậu ở nơi mình sinh sống.",
+          "source": "[1], trang 77; [2], trang 93."
+        },
+        {
+          "id": "b-f1315df8d0ce",
+          "type": "P",
+          "text": "Các sản phẩm học tập được trình bày và trao đổi theo hướng dẫn của giáo viên. Bản biên tập không điền sẵn kết quả khảo sát hoặc tạo đáp án thay cho hoạt động thực tế."
+        }
+      ]
+    },
+    {
+      "id": "dulieu",
+      "title": "Phụ lục 1 Bảng số liệu trong tài liệu nguồn",
+      "blocks": [
+        {
+          "id": "b-5685a7613378",
+          "type": "NOTE",
+          "text": "Hai bảng dưới đây được giữ nguyên từ tài liệu nguồn. Tên bảng và đơn vị khác nhau nhưng dãy số giống nhau trong tệp được cung cấp. Chưa xác định bảng nào đúng hoặc sai; cần đối chiếu bản chính thức trước khi sử dụng để tính toán hoặc rút ra kết luận.",
+          "attention": true,
+          "attribution": "Theo sách GDĐP Tuyên Quang cũ"
+        },
+        {
+          "id": "b-0480cef9dfd7",
+          "type": "IMG",
+          "text": "Bảng 3. Số giờ nắng tại trạm quan trắc tỉnh Tuyên Quang. Bản chụp Bảng 6.1 của [1], trang 70; nguồn sách ghi Niên giám thống kê tỉnh Tuyên Quang năm 2021.",
+          "asset": "table_sun",
+          "caption": "Bảng 3. Số giờ nắng tại trạm quan trắc tỉnh Tuyên Quang. Bản chụp Bảng 6.1 của [1], trang 70; nguồn sách ghi Niên giám thống kê tỉnh Tuyên Quang năm 2021.",
+          "file": "assets/table_sun.jpg",
+          "source": " Bảng 3. Số giờ nắng tại trạm quan trắc tỉnh Tuyên Quang. Bản chụp Bảng 6.1 của [1], trang 70; nguồn sách ghi Niên giám thống kê tỉnh Tuyên Quang năm 2021."
+        },
+        {
+          "id": "b-d9b44fa7a784",
+          "type": "IMG",
+          "text": "Bảng 4. Lượng mưa tại trạm quan trắc tỉnh Tuyên Quang. Bản chụp Bảng 6.2 của [1], trang 71; nguồn sách ghi Niên giám thống kê tỉnh Tuyên Quang năm 2021.",
+          "asset": "table_rain",
+          "caption": "Bảng 4. Lượng mưa tại trạm quan trắc tỉnh Tuyên Quang. Bản chụp Bảng 6.2 của [1], trang 71; nguồn sách ghi Niên giám thống kê tỉnh Tuyên Quang năm 2021.",
+          "file": "assets/table_rain.jpg",
+          "source": " Bảng 4. Lượng mưa tại trạm quan trắc tỉnh Tuyên Quang. Bản chụp Bảng 6.2 của [1], trang 71; nguồn sách ghi Niên giám thống kê tỉnh Tuyên Quang năm 2021."
+        },
+        {
+          "id": "b-dd783799a2aa",
+          "type": "Q",
+          "text": "Câu hỏi nguyên bản để bảo toàn nội dung: Quan sát Bảng 6.1, 6.2, em có nhận xét gì về mối liên hệ giữa số giờ nắng và lượng mưa từ tháng 4 đến tháng 9 năm 2020, năm 2021 ở tỉnh Tuyên Quang?"
+        },
+        {
+          "id": "b-f7c7d0796ed8",
+          "type": "NOTE",
+          "text": "Chưa thực hiện hoặc chấm câu hỏi này khi dữ liệu hai bảng chưa được xác minh."
+        }
+      ]
+    },
+    {
+      "id": "nguon",
+      "title": "Phụ lục 2 Thuật ngữ và nguồn tư liệu",
+      "blocks": [
+        {
+          "id": "b-f3a40b4b4f94",
+          "type": "H2",
+          "text": "1. Thuật ngữ",
+          "source": "[1], trang 79; [2], trang 94. Đây là cách giải thích của nguồn, chưa hiệu đính theo một bộ thuật ngữ ngoài sách."
+        },
+        {
+          "id": "b-420eb82ab8ff",
+          "type": "P",
+          "text": "Ứng phó với biến đổi khí hậu: hoạt động của con người nhằm thích ứng với biến đổi khí hậu và giảm nhẹ phát thải khí nhà kính.",
+          "source": "[1], trang 79; [2], trang 94. Đây là cách giải thích của nguồn, chưa hiệu đính theo một bộ thuật ngữ ngoài sách."
+        },
+        {
+          "id": "b-8d8146dc64bc",
+          "type": "P",
+          "text": "Thời tiết cực đoan: là các hiện tượng thời tiết xảy ra trái mùa, gây nguy hiểm tới sức khoẻ con người, bất ổn về đời sống xã hội nghiêm trọng.",
+          "source": "[1], trang 79; [2], trang 94. Đây là cách giải thích của nguồn, chưa hiệu đính theo một bộ thuật ngữ ngoài sách."
+        },
+        {
+          "id": "b-33d7ea013492",
+          "type": "P",
+          "text": "Biến đổi khí hậu: là sự thay đổi khí hậu trong thời gian dài do điều kiện tự nhiên và hoạt động của con người, biểu hiện bởi nóng lên toàn cầu, nước biển dâng và gia tăng hiện tượng khí tượng thuỷ văn cực đoan.",
+          "source": "[1], trang 79; [2], trang 94. Đây là cách giải thích của nguồn, chưa hiệu đính theo một bộ thuật ngữ ngoài sách."
+        },
+        {
+          "id": "b-7f08438b8ccb",
+          "type": "P",
+          "text": "Sinh kế bền vững: sinh kế có thể đối phó và phục hồi trước sức ép, cú sốc; duy trì hoặc nâng cao năng lực, tài sản và cơ hội kiếm sống bền vững cho thế hệ tiếp theo; đóng góp vào sinh kế của người khác tại địa phương và trên toàn cầu trong ngắn và dài hạn.",
+          "source": "[2], trang 95."
+        },
+        {
+          "id": "b-ad9f48728fca",
+          "type": "H2",
+          "text": "2. Tài liệu sử dụng"
+        },
+        {
+          "id": "b-044b1984de55",
+          "type": "P",
+          "text": "[1] Tài liệu giáo dục địa phương tỉnh Tuyên Quang – lớp 12. Tệp người dùng cung cấp có 83 trang PDF. Nội dung sử dụng: Chủ đề 6, trang in 69–77 (PDF 70–78); bảng thuật ngữ và nguồn ảnh, trang in 78–80 (PDF 79–81)."
+        },
+        {
+          "id": "b-9413711795b9",
+          "type": "P",
+          "text": "[2] Tài liệu giáo dục địa phương tỉnh Hà Giang lớp 12. Tệp người dùng cung cấp có 96 trang PDF. Nội dung sử dụng: Chủ đề 8, trang in/PDF 84–93; bảng thuật ngữ và nguồn ảnh, trang 94–96. Trang mở đầu thực tế là 84, trong khi mục lục nguồn ghi 85."
+        },
+        {
+          "id": "b-90f16090fc9e",
+          "type": "H2",
+          "text": "3. Nguồn hình ảnh theo sách"
+        },
+        {
+          "id": "b-0c1aca04ce7c",
+          "type": "P",
+          "text": "Ảnh mở đầu (cánh đồng ngô) và Hình 4 tương ứng hình 6.1–6.3 trong [1], nguồn sách ghi tnmttuyenquang.gov.vn. Hình 6 tương ứng hình 6.4, nguồn sách ghi snntuyenquang.gov.vn. Hình 7 tương ứng hình 6.5, nguồn sách ghi tuyenquanghpc.com.vn. Hình 8 tương ứng hình 6.6, nguồn sách ghi tnmttuyenquang.gov.vn. Hình 9 tương ứng hình 6.7, nguồn sách ghi baotuyenquang.com.vn."
+        },
+        {
+          "id": "b-3e4c78471625",
+          "type": "P",
+          "text": "Hình 1, 2, 3 và phần b của Hình 5 tương ứng hình 8.1, 8.3–8.5 và 8.7 trong [2]; nguồn ảnh trong sách ghi Báo Hà Giang điện tử. Bảng nguồn ảnh của [2] không nêu riêng nguồn cho hình 8.2 và 8.6, được dùng tương ứng ở Sơ đồ 1 và phần a của Hình 5; cần làm rõ trước khi phát hành. Không suy đoán tác giả hoặc giấy phép ảnh."
+        },
+        {
+          "id": "b-86a62609398a",
+          "type": "P",
+          "text": "Các nguồn hình trên được chép lại từ bảng nguồn ảnh của hai sách; chưa xác minh lại giấy phép sử dụng hoặc địa chỉ truy cập hiện hành."
+        },
+        {
+          "id": "b-beb4b08ad9ea",
+          "type": "H2",
+          "text": "4. Phạm vi biên tập và các điểm cần duyệt"
+        },
+        {
+          "id": "b-958e061ba31e",
+          "type": "P",
+          "text": "Bản biên tập hợp nhất mạch bài và những ý tương đồng, giữ các dẫn chứng riêng theo địa bàn, ghi nguồn ở cuối từng mục. Một số câu hỏi được bổ sung tên địa bàn để làm rõ phạm vi khi đặt trong tài liệu chung. Tiêu đề, thứ tự hình và bảng được đánh lại cho thống nhất. Những chi tiết chưa xác minh không được sửa bằng suy đoán."
+        },
+        {
+          "id": "b-b40cfec040d1",
+          "type": "P",
+          "text": "Giữ nguyên phạm vi thời gian của số liệu 2015, 2020–2021, 2023, 2024 và kịch bản khí hậu. Không cộng gộp các số liệu để tạo chỉ số tỉnh mới. Tên địa danh, đơn vị hành chính và cơ quan trong nội dung là tên theo tài liệu nguồn; bảng chuyển đổi các địa danh xác định được được trình bày riêng; các địa bàn huyện cũ chưa được quy đổi thành một xã cụ thể."
+        },
+        {
+          "id": "b-2fe58a530e42",
+          "type": "P",
+          "text": "Cần duyệt trước khi dùng dạy học: hai bảng số liệu Tuyên Quang; số liệu kịch bản RCP4.5 trong tài liệu nguồn; tính hiện hành của các kế hoạch, cơ quan; quyền sử dụng hình ảnh; tính đầy đủ, chính xác khi đối chiếu với bản sách chính thức. Các trang sách gốc có liên kết đối chiếu trong hồ sơ biên tập để kiểm tra chi tiết và cách trình bày nguyên bản.",
+          "attribution": "Theo sách GDĐP Hà Giang cũ"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "q": "Chế độ mưa thay đổi có thể gây ra cặp tác động nào đối với tài nguyên nước?",
+      "options": [
+        "Lũ lụt vào mùa mưa và hạn hán vào mùa khô",
+        "Chỉ làm tăng nguồn nước quanh năm",
+        "Làm biến mất mọi hiện tượng thời tiết cực đoan",
+        "Không ảnh hưởng tới việc cấp nước"
+      ],
+      "correct": 0,
+      "source": "TQ12, tr. 71; HG12, tr. 88–89",
+      "explain": "Sách nêu chế độ mưa thay đổi gây khó khăn cho cấp nước: lũ lụt trong mùa mưa, khô hạn trong mùa khô.",
+      "kind": "Câu hỏi bổ trợ do bản mẫu biên tập, cần duyệt"
+    },
+    {
+      "id": "q2",
+      "q": "Mô hình IPM trong bài thuộc nhóm giải pháp nào?",
+      "options": [
+        "Chỉ điều chỉnh khoảng cách giữa các toà nhà",
+        "Quản lí dịch hại tổng hợp trong sản xuất nông nghiệp",
+        "Tăng khai thác tài nguyên không hạn chế",
+        "Thay thế hoàn toàn việc bảo vệ rừng"
+      ],
+      "correct": 1,
+      "source": "TQ12, tr. 73–74",
+      "explain": "IPM được tài liệu nêu trong các mô hình sản xuất nông nghiệp thích ứng.",
+      "kind": "Câu hỏi bổ trợ do bản mẫu biên tập, cần duyệt"
+    },
+    {
+      "id": "q3",
+      "q": "Tại sao không dùng ngay số liệu của địa bàn Hà Giang năm 2015 làm số liệu toàn tỉnh Tuyên Quang hiện tại?",
+      "options": [
+        "Vì chỉ cần thay tên tỉnh là đủ",
+        "Vì có thể tự cộng với một con số bất kì",
+        "Vì khác phạm vi địa giới và thời điểm thống kê",
+        "Vì mọi số liệu cũ đều không có giá trị"
+      ],
+      "correct": 2,
+      "source": "HG12, tr. 87–88; chú thích phạm vi của bản biên tập",
+      "explain": "Số liệu vẫn có giá trị đối chiếu trong phạm vi và thời điểm nguồn. Muốn mô tả toàn tỉnh hiện tại phải có dữ liệu và căn cứ phù hợp.",
+      "kind": "Câu hỏi bổ trợ do bản mẫu biên tập, cần duyệt"
+    },
+    {
+      "id": "q4",
+      "q": "Biện pháp nào trong sách gắn với bảo vệ tài nguyên nước?",
+      "options": [
+        "Đổ chất thải xuống kênh mương",
+        "Bỏ qua kiểm tra hồ đập",
+        "Chỉ tăng lượng điện tiêu thụ",
+        "Quản lí tổng hợp nguồn nước và sử dụng hợp lí tài nguyên nước"
+      ],
+      "correct": 3,
+      "source": "TQ12, tr. 74; HG12, tr. 93",
+      "explain": "Hai nguồn đề cập sử dụng hợp lí nguồn nước, bảo vệ hệ thống thuỷ lợi và đánh giá an toàn hồ đập.",
+      "kind": "Câu hỏi bổ trợ do bản mẫu biên tập, cần duyệt"
+    },
+    {
+      "id": "q5",
+      "q": "Nhiệt độ và mức độ khô hạn gia tăng làm tăng nguy cơ nào đối với rừng?",
+      "options": [
+        "Cháy rừng, sâu bệnh và dịch bệnh",
+        "Mọi cây rừng đều tăng trưởng như nhau",
+        "Mọi loài đều thích nghi ngay lập tức",
+        "Không tạo thêm nguy cơ"
+      ],
+      "correct": 0,
+      "source": "TQ12, tr. 72; HG12, tr. 89",
+      "explain": "Đây là các tác động được nêu trực tiếp trong phần lâm nghiệp và tài nguyên rừng.",
+      "kind": "Câu hỏi bổ trợ do bản mẫu biên tập, cần duyệt"
+    },
+    {
+      "id": "q6",
+      "q": "Hai bảng số giờ nắng và lượng mưa trong tệp TQ12 có dãy số trùng nhau. Cách xử lí phù hợp là gì?",
+      "options": [
+        "Dùng ngay để khẳng định quan hệ nhân quả",
+        "Đối chiếu nguồn chính thức trước khi phân tích định lượng",
+        "Tự đổi vài giá trị cho khác nhau",
+        "Bỏ đơn vị để coi là cùng một bảng"
+      ],
+      "correct": 1,
+      "source": "TQ12, bảng 6.1–6.2, tr. 70–71; mục Dữ liệu cần xác minh",
+      "explain": "Bản mẫu bảo toàn cả hai bảng nhưng chưa dùng chúng để chấm bài phân tích hoặc kết luận định lượng.",
+      "kind": "Câu hỏi bổ trợ do bản mẫu biên tập, cần duyệt"
+    },
+    {
+      "id": "q7",
+      "q": "Mức tăng nhiệt độ theo kịch bản khí hậu được dẫn trong sách cần được hiểu như thế nào?",
+      "options": [
+        "Là nhiệt độ tuyệt đối của một ngày cụ thể",
+        "Là đáp án đúng cho mọi địa phương",
+        "Là nội dung kịch bản gắn với thời kì cơ sở và mốc tương lai của nguồn",
+        "Là số quan trắc mới nhất của toàn tỉnh"
+      ],
+      "correct": 2,
+      "source": "HG12, tr. 85",
+      "explain": "Kịch bản, số liệu quan trắc và dữ liệu hiện hành có ý nghĩa khác nhau; không được đồng nhất.",
+      "kind": "Câu hỏi bổ trợ do bản mẫu biên tập, cần duyệt"
+    },
+    {
+      "id": "q8",
+      "q": "Khi thực hiện dự án tìm hiểu ở địa phương, công việc nào được sách yêu cầu sau khi xây dựng kế hoạch?",
+      "options": [
+        "Tự điền kết quả khảo sát trước",
+        "Chỉ chọn ảnh đẹp và bỏ toàn bộ thông tin nguồn",
+        "Bỏ bước phân công và báo cáo",
+        "Chia sẻ, nhận góp ý, chỉnh sửa rồi thực hiện và báo cáo kết quả"
+      ],
+      "correct": 3,
+      "source": "TQ12, tr. 76–77",
+      "explain": "Dự án có các bước lựa chọn hoạt động; xây dựng kế hoạch; chia sẻ và chỉnh sửa; thực hiện; báo cáo kết quả.",
+      "kind": "Câu hỏi bổ trợ do bản mẫu biên tập, cần duyệt"
+    }
+  ],
+  "places": [
+    {
+      "id": "niemson",
+      "name": "Xã Niêm Sơn",
+      "query": "xã Niêm Sơn, Tuyên Quang, Việt Nam",
+      "old": "Xã Niêm Sơn, khu vực huyện Mèo Vạc (theo địa danh cũ trước sáp nhập), Hà Giang trong HG12, hình 8.5.",
+      "note": "Theo khoản 53, xã Niêm Tòng và xã Niêm Sơn hợp thành xã Niêm Sơn.",
+      "clause": 53
+    },
+    {
+      "id": "binhca",
+      "name": "Xã Bình Ca",
+      "query": "xã Bình Ca, Tuyên Quang, Việt Nam",
+      "old": "Xã Cấp Tiến, khu vực huyện Sơn Dương (theo địa danh cũ trước sáp nhập) trong TQ12, hình 6.3.",
+      "note": "Theo khoản 37, các xã Thượng Ấm, Cấp Tiến, Vĩnh Lợi hợp thành xã Bình Ca.",
+      "clause": 37
+    },
+    {
+      "id": "yenthanh",
+      "name": "Xã Yên Thành",
+      "query": "xã Yên Thành, Tuyên Quang, Việt Nam",
+      "old": "Xã Yên Thành, khu vực huyện Quang Bình (theo địa danh cũ trước sáp nhập), Hà Giang trong HG12, hình 8.6.",
+      "note": "Theo khoản 89, xã Bản Rịa và xã Yên Thành hợp thành xã Yên Thành.",
+      "clause": 89
+    }
+  ],
+  "coverage": [
+    {
+      "book": "TQ12",
+      "printed": 69,
+      "pdf": 70,
+      "items": "Mục tiêu; tình huống mở đầu; hình 6.1",
+      "targets": [
+        "muctieu",
+        "khoidong"
+      ],
+      "status": "Đã đọc và đưa vào bản mẫu; chờ duyệt chuyên môn"
+    },
+    {
+      "book": "TQ12",
+      "printed": 70,
+      "pdf": 71,
+      "items": "Khái niệm; biểu hiện; dẫn chứng 2021; bảng 6.1",
+      "targets": [
+        "kienthuc",
+        "dulieu"
+      ],
+      "status": "Đã đọc và đưa vào bản mẫu; chờ duyệt chuyên môn"
+    },
+    {
+      "book": "TQ12",
+      "printed": 71,
+      "pdf": 72,
+      "items": "Nguyên nhân; tác động nước/nông nghiệp; bảng 6.2",
+      "targets": [
+        "kienthuc",
+        "dulieu"
+      ],
+      "status": "Đã đọc và đưa vào bản mẫu; chờ duyệt chuyên môn"
+    },
+    {
+      "book": "TQ12",
+      "printed": 72,
+      "pdf": 73,
+      "items": "Tác động theo lĩnh vực; hình 6.2–6.3",
+      "targets": [
+        "kienthuc"
+      ],
+      "status": "Đã đọc và đưa vào bản mẫu; chờ duyệt chuyên môn"
+    },
+    {
+      "book": "TQ12",
+      "printed": 73,
+      "pdf": 74,
+      "items": "Câu hỏi; tầm quan trọng; mô hình nông nghiệp",
+      "targets": [
+        "kienthuc"
+      ],
+      "status": "Đã đọc và đưa vào bản mẫu; chờ duyệt chuyên môn"
+    },
+    {
+      "book": "TQ12",
+      "printed": 74,
+      "pdf": 75,
+      "items": "Nước; rừng; hình 6.4–6.6",
+      "targets": [
+        "kienthuc"
+      ],
+      "status": "Đã đọc và đưa vào bản mẫu; chờ duyệt chuyên môn"
+    },
+    {
+      "book": "TQ12",
+      "printed": 75,
+      "pdf": 76,
+      "items": "Hạ tầng; năng lượng; cộng đồng; hình 6.7; bảng gợi ý",
+      "targets": [
+        "kienthuc"
+      ],
+      "status": "Đã đọc và đưa vào bản mẫu; chờ duyệt chuyên môn"
+    },
+    {
+      "book": "TQ12",
+      "printed": 76,
+      "pdf": 77,
+      "items": "Dự án: lựa chọn; kế hoạch; phân công; góp ý",
+      "targets": [
+        "luyentap"
+      ],
+      "status": "Đã đọc và đưa vào bản mẫu; chờ duyệt chuyên môn"
+    },
+    {
+      "book": "TQ12",
+      "printed": 77,
+      "pdf": 78,
+      "items": "Thực hiện; báo cáo; nên/không nên làm; vận dụng",
+      "targets": [
+        "luyentap",
+        "vandung"
+      ],
+      "status": "Đã đọc và đưa vào bản mẫu; chờ duyệt chuyên môn"
+    },
+    {
+      "book": "HG12",
+      "printed": 84,
+      "pdf": 84,
+      "items": "Mục tiêu; mở đầu; khái niệm; biểu hiện chung",
+      "targets": [
+        "muctieu",
+        "khoidong",
+        "kienthuc"
+      ],
+      "status": "Đã đọc và đưa vào bản mẫu; chờ duyệt chuyên môn"
+    },
+    {
+      "book": "HG12",
+      "printed": 85,
+      "pdf": 85,
+      "items": "Biểu hiện; kịch bản RCP4.5; tác động đất",
+      "targets": [
+        "kienthuc"
+      ],
+      "status": "Đã đọc và đưa vào bản mẫu; chờ duyệt chuyên môn"
+    },
+    {
+      "book": "HG12",
+      "printed": 86,
+      "pdf": 86,
+      "items": "Hình 8.1 và sơ đồ 8.2",
+      "targets": [
+        "kienthuc"
+      ],
+      "status": "Đã đọc và đưa vào bản mẫu; chờ duyệt chuyên môn"
+    },
+    {
+      "book": "HG12",
+      "printed": 87,
+      "pdf": 87,
+      "items": "Bốn dạng suy thoái đất; số liệu phạm vi cũ",
+      "targets": [
+        "kienthuc"
+      ],
+      "status": "Đã đọc và đưa vào bản mẫu; chờ duyệt chuyên môn"
+    },
+    {
+      "book": "HG12",
+      "printed": 88,
+      "pdf": 88,
+      "items": "Sạt lở; tài nguyên nước; hình 8.3–8.4",
+      "targets": [
+        "kienthuc"
+      ],
+      "status": "Đã đọc và đưa vào bản mẫu; chờ duyệt chuyên môn"
+    },
+    {
+      "book": "HG12",
+      "printed": 89,
+      "pdf": 89,
+      "items": "Thiếu nước; rừng; thông tin cháy rừng",
+      "targets": [
+        "kienthuc"
+      ],
+      "status": "Đã đọc và đưa vào bản mẫu; chờ duyệt chuyên môn"
+    },
+    {
+      "book": "HG12",
+      "printed": 90,
+      "pdf": 90,
+      "items": "Nông nghiệp; thiệt hại 2024; hình 8.5",
+      "targets": [
+        "kienthuc"
+      ],
+      "status": "Đã đọc và đưa vào bản mẫu; chờ duyệt chuyên môn"
+    },
+    {
+      "book": "HG12",
+      "printed": 91,
+      "pdf": 91,
+      "items": "Hình 8.6–8.7; câu hỏi; tầm quan trọng",
+      "targets": [
+        "kienthuc"
+      ],
+      "status": "Đã đọc và đưa vào bản mẫu; chờ duyệt chuyên môn"
+    },
+    {
+      "book": "HG12",
+      "printed": 92,
+      "pdf": 92,
+      "items": "Đủ ba mục tiêu kế hoạch; nhóm biện pháp",
+      "targets": [
+        "kienthuc"
+      ],
+      "status": "Đã đọc và đưa vào bản mẫu; chờ duyệt chuyên môn"
+    },
+    {
+      "book": "HG12",
+      "printed": 93,
+      "pdf": 93,
+      "items": "Biện pháp tiếp; câu hỏi; luyện tập; vận dụng",
+      "targets": [
+        "kienthuc",
+        "luyentap",
+        "vandung"
+      ],
+      "status": "Đã đọc và đưa vào bản mẫu; chờ duyệt chuyên môn"
+    },
+    {
+      "book": "HG12",
+      "printed": 94,
+      "pdf": 94,
+      "items": "Thuật ngữ biến đổi khí hậu",
+      "targets": [
+        "nguon"
+      ],
+      "status": "Đã đọc và đưa vào bản mẫu; chờ duyệt chuyên môn"
+    },
+    {
+      "book": "HG12",
+      "printed": 95,
+      "pdf": 95,
+      "items": "Thuật ngữ sinh kế bền vững",
+      "targets": [
+        "nguon"
+      ],
+      "status": "Đã đọc và đưa vào bản mẫu; chờ duyệt chuyên môn"
+    },
+    {
+      "book": "TQ12",
+      "printed": 79,
+      "pdf": 80,
+      "items": "Thuật ngữ ứng phó và thời tiết cực đoan",
+      "targets": [
+        "nguon"
+      ],
+      "status": "Đã đọc và đưa vào bản mẫu; chờ duyệt chuyên môn"
+    }
+  ],
+  "reviewIssues": [
+    {
+      "id": "tables",
+      "title": "Hai bảng số liệu TQ12 trùng dãy số",
+      "detail": "Giữ cả hai bảng gốc, chưa chấm bài tập quan hệ nắng–mưa; không tự sửa số liệu."
+    },
+    {
+      "id": "scenario",
+      "title": "Kịch bản khí hậu HG12 cần kiểm chứng nguồn dẫn",
+      "detail": "Các mức 4,2°C; 5,8%; 7,8%; 11,8% được ghi theo sách và thời kì cơ sở 1986–2005; không trình bày như quan trắc hiện tại."
+    },
+    {
+      "id": "scope",
+      "title": "Dữ kiện và kế hoạch thuộc phạm vi nguồn trước sắp xếp",
+      "detail": "Không cộng thành số liệu tỉnh mới; các địa bàn huyện cũ không tự chuyển thành một xã. Địa danh đủ căn cứ được đối chiếu riêng."
+    }
+  ],
+  "adminSource": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm"
+}

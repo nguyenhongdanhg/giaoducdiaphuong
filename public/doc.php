@@ -17,6 +17,9 @@ if (!$cur) $cur = $pages[0]['page_no'];
 $page = null;
 foreach ($pages as $pg) if ((int)$pg['page_no'] === $cur) $page = $pg;
 if (!$page) $page = $pages[0];
+require_once file_exists(__DIR__.'/inc/digital_lessons.php')?__DIR__.'/inc/digital_lessons.php':dirname(__DIR__).'/inc/digital_lessons.php';
+$digitalKey=digital_page_key($book,$page);
+if (!$overview && $digitalKey) { $_GET['lesson']=$digitalKey; require __DIR__.'/bai-hoc.php'; exit; }
 $idx = array_search($page, $pages, true);
 $prev = $pages[$idx-1]['page_no'] ?? null;
 $next = $pages[$idx+1]['page_no'] ?? null;
@@ -436,4 +439,5 @@ document.querySelectorAll('.quiz-block').forEach(function(block){
 });
 </script>
 </body></html>
+
 

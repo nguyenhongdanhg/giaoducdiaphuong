@@ -9,7 +9,7 @@ function admin_header(string $title, string $active) {
     $groups = [
         'Không gian làm việc'=>['dashboard'=>['◫','Tổng quan','dashboard.php'],'books'=>['📚','Sách & học liệu','books.php'],'pages'=>['✎','Soạn bài & trang sách','pages.php'],'text_review'=>['✓','Rà soát nội dung','text-review.php'],'reconciliation'=>['⇄','Đối chiếu & hợp nhất','reconciliation.php'],'media'=>['▦','Thư viện media','media.php']],
         'Học liệu bổ trợ'=>['places'=>['⌖','Địa điểm & bản đồ','places.php'],'questions'=>['?','Ngân hàng câu hỏi','questions.php']],
-        'Quản lý hệ thống'=>['settings'=>['⚙','Cài đặt & công cụ','settings.php'],'home'=>['⌂','Nội dung trang chủ','home.php'],'brand'=>['◈','Bộ nhận diện','brand.php'],'ai'=>['✦','Công cụ AI','ai.php'],'users'=>['♙','Tài khoản & quyền','users.php'],'audit'=>['↺','Lịch sử thao tác','audit.php']],
+        'Quản lý hệ thống'=>['learning'=>['🎓','Lớp học & bài nộp','learning.php'],'settings'=>['⚙','Cài đặt & công cụ','settings.php'],'home'=>['⌂','Nội dung trang chủ','home.php'],'brand'=>['◈','Bộ nhận diện','brand.php'],'ai'=>['✦','Công cụ AI','ai.php'],'users'=>['♙','Tài khoản & quyền','users.php'],'audit'=>['↺','Lịch sử thao tác','audit.php']],
     ];
     echo '<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>'.e($title).' — Quản trị</title><link rel="stylesheet" href="/assets/css/style.css"><link rel="stylesheet" href="/assets/css/admin.css?v=2"></head>
@@ -19,7 +19,7 @@ function admin_header(string $title, string $active) {
     foreach ($groups as $label=>$items) {
         echo '<div class="nav-group-label">'.e($label).'</div>';
         foreach ($items as $key=>[$icon,$name,$href]) {
-            if (in_array($key,['settings','brand','users','audit'],true) && $U['role']!=='admin') continue;
+            if (in_array($key,['learning','settings','brand','users','audit'],true) && $U['role']!=='admin') continue;
             if ($key==='ai' && $U['role']==='kiem_duyet') continue;
             $class=$key===$active?'item active':'item';
             echo '<a class="'.e($class).'" href="/admin/'.e($href).'"'.($key===$active?' aria-current="page"':'').'><span aria-hidden="true">'.$icon.'</span><span class="txt">'.e($name).'</span></a>';
@@ -55,4 +55,5 @@ function admin_verify_csrf(): void {
         exit;
     }
 }
+
 
