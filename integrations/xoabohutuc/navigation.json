@@ -1,0 +1,292 @@
+{
+  "items": [
+    {
+      "id": "25",
+      "title": "",
+      "order": 32,
+      "target_id": "21",
+      "parent_menu_id": "0",
+      "url": "",
+      "target_type": "page"
+    },
+    {
+      "id": "27",
+      "title": "",
+      "order": 24,
+      "target_id": "17",
+      "parent_menu_id": "0",
+      "url": "",
+      "target_type": "page"
+    },
+    {
+      "id": "28",
+      "title": "",
+      "order": 3,
+      "target_id": "15",
+      "parent_menu_id": "0",
+      "url": "",
+      "target_type": "page"
+    },
+    {
+      "id": "29",
+      "title": "",
+      "order": 2,
+      "target_id": "13",
+      "parent_menu_id": "0",
+      "url": "",
+      "target_type": "page"
+    },
+    {
+      "id": "109",
+      "title": "Trang chủ",
+      "order": 1,
+      "target_id": "109",
+      "parent_menu_id": "0",
+      "url": "https://noitruxinman.edu.vn/xoabohutuc",
+      "target_type": "custom"
+    },
+    {
+      "id": "552",
+      "title": "",
+      "order": 31,
+      "target_id": "4",
+      "parent_menu_id": "0",
+      "url": "",
+      "target_type": "category"
+    },
+    {
+      "id": "595",
+      "title": "",
+      "order": 4,
+      "target_id": "578",
+      "parent_menu_id": "28",
+      "url": "",
+      "target_type": "page"
+    },
+    {
+      "id": "596",
+      "title": "",
+      "order": 5,
+      "target_id": "588",
+      "parent_menu_id": "595",
+      "url": "",
+      "target_type": "page"
+    },
+    {
+      "id": "597",
+      "title": "Lễ hội nhảy lửa dân tộc Pà Thẻn",
+      "order": 6,
+      "target_id": "591",
+      "parent_menu_id": "595",
+      "url": "",
+      "target_type": "page"
+    },
+    {
+      "id": "598",
+      "title": "",
+      "order": 7,
+      "target_id": "585",
+      "parent_menu_id": "595",
+      "url": "",
+      "target_type": "page"
+    },
+    {
+      "id": "787",
+      "title": "",
+      "order": 8,
+      "target_id": "777",
+      "parent_menu_id": "595",
+      "url": "",
+      "target_type": "page"
+    },
+    {
+      "id": "792",
+      "title": "",
+      "order": 9,
+      "target_id": "789",
+      "parent_menu_id": "595",
+      "url": "",
+      "target_type": "page"
+    },
+    {
+      "id": "815",
+      "title": "Tết Khu Cù Tê của ngừoi La Chí",
+      "order": 12,
+      "target_id": "802",
+      "parent_menu_id": "595",
+      "url": "",
+      "target_type": "page"
+    },
+    {
+      "id": "816",
+      "title": "Tết của người Lô Lô",
+      "order": 10,
+      "target_id": "793",
+      "parent_menu_id": "595",
+      "url": "",
+      "target_type": "page"
+    },
+    {
+      "id": "817",
+      "title": "Lễ ra đồng -  “Pặt Oong\" ngừoi Pu Péo",
+      "order": 13,
+      "target_id": "796",
+      "parent_menu_id": "595",
+      "url": "",
+      "target_type": "page"
+    },
+    {
+      "id": "818",
+      "title": "",
+      "order": 14,
+      "target_id": "806",
+      "parent_menu_id": "595",
+      "url": "",
+      "target_type": "page"
+    },
+    {
+      "id": "819",
+      "title": "",
+      "order": 11,
+      "target_id": "773",
+      "parent_menu_id": "595",
+      "url": "",
+      "target_type": "page"
+    },
+    {
+      "id": "820",
+      "title": "",
+      "order": 15,
+      "target_id": "799",
+      "parent_menu_id": "595",
+      "url": "",
+      "target_type": "page"
+    },
+    {
+      "id": "821",
+      "title": "Nét đẹp trong truyền hống hôn nhân và nghi lễ cưới hỏi",
+      "order": 16,
+      "target_id": "810",
+      "parent_menu_id": "595",
+      "url": "",
+      "target_type": "page"
+    },
+    {
+      "id": "918",
+      "title": "",
+      "order": 17,
+      "target_id": "263",
+      "parent_menu_id": "28",
+      "url": "",
+      "target_type": "page"
+    },
+    {
+      "id": "921",
+      "title": "",
+      "order": 18,
+      "target_id": "493",
+      "parent_menu_id": "918",
+      "url": "",
+      "target_type": "page"
+    },
+    {
+      "id": "928",
+      "title": "",
+      "order": 19,
+      "target_id": "922",
+      "parent_menu_id": "918",
+      "url": "",
+      "target_type": "page"
+    },
+    {
+      "id": "942",
+      "title": "",
+      "order": 20,
+      "target_id": "932",
+      "parent_menu_id": "918",
+      "url": "",
+      "target_type": "page"
+    },
+    {
+      "id": "943",
+      "title": "",
+      "order": 21,
+      "target_id": "936",
+      "parent_menu_id": "918",
+      "url": "",
+      "target_type": "page"
+    },
+    {
+      "id": "961",
+      "title": "Một số tình huống và gợi ý cách giải quyết",
+      "order": 23,
+      "target_id": "945",
+      "parent_menu_id": "918",
+      "url": "",
+      "target_type": "page"
+    },
+    {
+      "id": "989",
+      "title": "",
+      "order": 22,
+      "target_id": "987",
+      "parent_menu_id": "918",
+      "url": "",
+      "target_type": "page"
+    },
+    {
+      "id": "998",
+      "title": "",
+      "order": 26,
+      "target_id": "969",
+      "parent_menu_id": "27",
+      "url": "",
+      "target_type": "page"
+    },
+    {
+      "id": "999",
+      "title": "",
+      "order": 25,
+      "target_id": "967",
+      "parent_menu_id": "27",
+      "url": "",
+      "target_type": "page"
+    },
+    {
+      "id": "1000",
+      "title": "Khảo sát – Trắc nghiệm",
+      "order": 30,
+      "target_id": "975",
+      "parent_menu_id": "27",
+      "url": "",
+      "target_type": "page"
+    },
+    {
+      "id": "1001",
+      "title": "",
+      "order": 29,
+      "target_id": "977",
+      "parent_menu_id": "27",
+      "url": "",
+      "target_type": "page"
+    },
+    {
+      "id": "1002",
+      "title": "",
+      "order": 27,
+      "target_id": "972",
+      "parent_menu_id": "27",
+      "url": "",
+      "target_type": "page"
+    },
+    {
+      "id": "1212",
+      "title": "",
+      "order": 28,
+      "target_id": "1208",
+      "parent_menu_id": "27",
+      "url": "",
+      "target_type": "page"
+    }
+  ]
+}

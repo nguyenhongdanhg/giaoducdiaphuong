@@ -1,0 +1,30 @@
+{
+  "archive_bytes": 265099091,
+  "archive_sha256": "65cc5d98d8997ff0e42cffd5494c9399913392399f17ae263f61840525c68def",
+  "zip_files": 13098,
+  "expanded_bytes": 420973272,
+  "published_pages": 38,
+  "published_posts": 8,
+  "attachments_in_database": 180,
+  "media_and_auxiliary_upload_files": 742,
+  "mp3_files": 20,
+  "navigation_items": 32,
+  "xml_parse_nul_bytes_ignored_in_memory": 38,
+  "excluded": [
+    "WordPress account rows and password hashes",
+    "wp_usermeta",
+    "wp_options except active theme identifiers",
+    "comments and private submissions",
+    "session tables",
+    "wp-config.php and salts",
+    "server logs",
+    "revisions and draft content",
+    "WordPress core and vendor plugins/themes",
+    "media binary files"
+  ],
+  "active_theme": {
+    "parent": "flatsome",
+    "child": "edu"
+  },
+  "original_files_unchanged": true
+}
