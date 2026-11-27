@@ -48,3 +48,10 @@ Duyệt tự động đã từ chối tải toàn văn nguồn chưa nghiệm th
 - Khi đủ tám bài và khớp toàn bộ đơn vị nguồn, trình đọc sách hợp nhất lớp 1 chuyển sang danh mục/bài mới. Giữ nguyên dữ liệu cũ để đối chiếu, HTML sách nguồn và chế độ xem trước của biên tập viên.
 - Các khối lớp khác chưa được chuyển hàng loạt. Không đưa kho toàn văn vào commit này.
 
+
+
+## Điều chỉnh trình bày theo cấp học
+- Tách hồ sơ lớp 1–2, lớp 3–5, lớp 6–12; không áp bố cục bài lớp 12 cho tiểu học. Tám bài lớp 1 dùng mẫu tranh/hoạt động, bước ngang và tự luyện từng thẻ.
+- Hồ sơ nguồn thu gọn nhưng giữ đủ; nguồn ảnh không bị bỏ. Cỡ chữ và khoảng dòng tiếp tục theo hồ sơ chung; icon/màu nằm trong cấu hình dùng chung. Bản gốc và nội dung lesson.json không bị sửa trong đợt này.
+- Kiểm tra PHP: tám bài render không lỗi, ID duy nhất, đích đối chiếu còn đủ, thứ tự luyện tập/vận dụng đúng. Kiểm tra DOM: chuyển câu, chấm đáp án, lưu ghi chú, thu/mở khối, đổi cỡ chữ và chuyển lưới ảnh đều đạt trên tám bài.
+- Chưa kiểm tra hình thức trực quan trên thiết bị thật; chưa tuyên bố đã triển khai cPanel. Công cụ hỏi đáp AI, media thu sẵn và giao diện quản trị sửa presentation.json không được bổ sung trong đợt này.

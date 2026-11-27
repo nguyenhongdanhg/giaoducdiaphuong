@@ -64,3 +64,12 @@
 
 - Câu hỏi nhận biết chỉ dựa trên đoạn đọc phải nói rõ phạm vi; không biến phương án không xuất hiện trong đoạn đọc thành kết luận rằng một dân tộc/lễ hội không tồn tại tại địa phương.
 - Nhận xét chung về mùa lễ hội không dùng để chấm lịch của từng lễ hội riêng. Thông tin đối chiếu bên ngoài có khối riêng, tên cơ quan, link và ngày kiểm tra.
+
+## Hồ sơ hiển thị theo độ tuổi
+- Chuẩn nội dung, căn cứ địa danh, nguồn, phân quyền và đánh giá áp dụng chung. Không bắt các khối lớp dùng một bố cục cứng.
+- Lớp 1–2: tranh là trọng tâm; các bước Cùng quan sát → Cùng khám phá → Cùng thực hành → Vui luyện tập → Em vận dụng. Thanh chọn bước ngang, tranh dạng lưới mặc định; câu hỏi nói/trao đổi giữ nguyên, ô ghi câu trả lời mở khi cần; tự luyện từng thẻ có nút trước/tiếp. Không tự cắt câu nguồn cho ngắn.
+- Lớp 3–5: thanh bước ngang, ảnh dạng lưới; giữ đầy đủ câu hỏi, thực hành và vận dụng. Không áp mục lục cột trái dày đặc của cấp trên.
+- Lớp 6–12: hỗ trợ mục lục cột trái trên máy tính, thanh ngang trên điện thoại; thể hiện đề mục, chứng cứ và bảng theo cấu trúc nội dung. Bản mẫu lớp 12 cũ còn dùng trình dựng riêng, chưa được tự chuyển sang schema structured.
+- Icon chức năng và màu cố định, tên gọi diễn đạt phù hợp tuổi; tiêu đề nội dung nguồn nằm dưới nhãn chức năng. Mẫu nằm ở inc/lessons/presentation.json; chưa có giao diện quản trị sửa cấu hình này.
+- Khối lịch sử/địa danh nguồn thu gọn, không bỏ nội dung; nguồn ảnh vẫn gắn đúng ảnh. Không thêm mục tiêu, video, âm thanh thu sẵn hoặc AI giả để lấp khối.
+- Thay đổi cách xem/thu gọn/chuyển câu không xoá đáp án, ghi chú hoặc thay tiêu chí chấm. Bài nộp tách riêng tự luyện; không tự chấm câu mở.

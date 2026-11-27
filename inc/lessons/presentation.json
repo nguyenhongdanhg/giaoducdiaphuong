@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "stages": {
+    "mo-dau": {
+      "label": "Mở đầu",
+      "icon": "spark",
+      "color": "orange"
+    },
+    "kien-thuc": {
+      "label": "Kiến thức mới",
+      "icon": "book",
+      "color": "teal"
+    },
+    "thuc-hanh": {
+      "label": "Thực hành",
+      "icon": "pencil",
+      "color": "violet"
+    },
+    "luyen-tap": {
+      "label": "Luyện tập",
+      "icon": "quiz",
+      "color": "violet"
+    },
+    "van-dung": {
+      "label": "Vận dụng",
+      "icon": "leaf",
+      "color": "rose"
+    },
+    "submissionPanel": {
+      "label": "Bài nộp",
+      "icon": "pencil",
+      "color": "rose"
+    },
+    "nguon": {
+      "label": "Nguồn đối chiếu",
+      "icon": "source",
+      "color": "teal"
+    }
+  },
+  "profiles": {
+    "early_primary": {
+      "grades": [
+        1,
+        2
+      ],
+      "stage_labels": {
+        "mo-dau": "Cùng quan sát",
+        "kien-thuc": "Cùng khám phá",
+        "thuc-hanh": "Cùng thực hành",
+        "luyen-tap": "Vui luyện tập",
+        "van-dung": "Em vận dụng"
+      },
+      "gallery": "grid",
+      "practice": "cards"
+    },
+    "primary": {
+      "grades": [
+        3,
+        4,
+        5
+      ],
+      "stage_labels": {
+        "mo-dau": "Khởi động",
+        "kien-thuc": "Khám phá",
+        "thuc-hanh": "Thực hành",
+        "luyen-tap": "Luyện tập",
+        "van-dung": "Vận dụng"
+      },
+      "gallery": "grid",
+      "practice": "all"
+    },
+    "secondary": {
+      "grades": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "stage_labels": {},
+      "gallery": "slides",
+      "practice": "all"
+    }
+  }
+}
