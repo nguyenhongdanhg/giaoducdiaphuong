@@ -1,0 +1,102 @@
+{
+  "archive": "chat.zip",
+  "files": [
+    {
+      "path": "chat/index.html",
+      "bytes": 3514,
+      "sha256": "71eb70d431e433c33d74c36768176b178ab6c63b212cc2eae7c7d792650597c4",
+      "disposition": "source/config-separated"
+    },
+    {
+      "path": "counter.php",
+      "bytes": 196,
+      "sha256": "1f312aded00fc64b99e1dccdc043d810b26118351941b1404dca670d63810156",
+      "disposition": "source/original-review-required"
+    },
+    {
+      "path": "data/ thacbanba.MP3",
+      "bytes": 2059334,
+      "sha256": "109deb8c1a685ed341182b5a592ec044e3df2c0a90aea8f522f38756c376d03b",
+      "disposition": "audio/on-existing-host-not-imported"
+    },
+    {
+      "path": "data/denha.MP3",
+      "bytes": 6046247,
+      "sha256": "5ed899ef2493df74fd0a8a1c53940d7e70c3611751c3ba37e49dfbf13a459672",
+      "disposition": "audio/on-existing-host-not-imported"
+    },
+    {
+      "path": "data/nahang.MP3",
+      "bytes": 2655762,
+      "sha256": "03a39b143ad0f98796b5a54af553e1d01b33584a874241b1a16635faa80782b6",
+      "disposition": "audio/on-existing-host-not-imported"
+    },
+    {
+      "path": "data/nanua.MP3",
+      "bytes": 1672304,
+      "sha256": "c65aeccfaf02be7609fce0900ee53b5635fe937d94b527c473d532862c271c46",
+      "disposition": "audio/on-existing-host-not-imported"
+    },
+    {
+      "path": "data/chuaanvinh.MP3",
+      "bytes": 2006672,
+      "sha256": "5592b8a3e701f34e2734d119a8641423ea5fbd19f01c96cb633ed9e4972ccb9f",
+      "disposition": "audio/on-existing-host-not-imported"
+    },
+    {
+      "path": "data/diticnhavuong.MP3",
+      "bytes": 3882054,
+      "sha256": "e1600747e067c60288ad2f2668c3aaf9399e96153353c0b6434638e82a0c6c64",
+      "disposition": "audio/on-existing-host-not-imported"
+    },
+    {
+      "path": "data/nhoque.MP3",
+      "bytes": 4284549,
+      "sha256": "db4ec2e0fff8a6b6e48eb9b679998d6798ff5e71c224ebf35683fe9a596630d3",
+      "disposition": "audio/on-existing-host-not-imported"
+    },
+    {
+      "path": "data/lungcu.MP3",
+      "bytes": 2593486,
+      "sha256": "6f5860608790861cafc8612f258c3b67b050039eb73cdf262ba9d3bc9df2644f",
+      "disposition": "audio/on-existing-host-not-imported"
+    },
+    {
+      "path": "data/mylam.MP3",
+      "bytes": 1867073,
+      "sha256": "e14da768704ebd7e3aec09863815219388dcaae66ea639ae35c3500b1447dc06",
+      "disposition": "audio/on-existing-host-not-imported"
+    },
+    {
+      "path": "maccy-search-regex-guide-EN.html",
+      "bytes": 10965,
+      "sha256": "eaf327caeccbaa98df4beffc1704b0b1c1a3998f98a3141e4fa9d3eed23ddc58",
+      "disposition": "excluded"
+    },
+    {
+      "path": "index.html",
+      "bytes": 101695,
+      "sha256": "a7514e53d667e7e6c8c11cd8225310ebd745d532851fe18c0da5f6d5d0e2bbd9",
+      "disposition": "source/config-separated"
+    },
+    {
+      "path": ".htaccess",
+      "bytes": 5460,
+      "sha256": "4a73f549e561cc0a3caafb1f07ce2c2ef465d0f394693c019c6dc058224e52c9",
+      "disposition": "excluded"
+    },
+    {
+      "path": "counter.txt",
+      "bytes": 4,
+      "sha256": "a73531f89e6bcbc2a72a8b08ac33122114e19ffbf89d9dc7d3ef0e85f5dc2287",
+      "disposition": "excluded"
+    },
+    {
+      "path": "maccy-search-regex-guide-VI.html",
+      "bytes": 8756,
+      "sha256": "9f428f7ead5e269019a0d31c1fabdc6598462c13b6ba56614307905741f82416",
+      "disposition": "excluded"
+    }
+  ],
+  "audio_content_reviewed": false
+}

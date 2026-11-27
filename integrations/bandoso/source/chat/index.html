@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chatbot Tuyên Quang</title>
+    <meta charset="UTF-8"> 
+    
+    <style>
+        #chat-container { width: 400px; max-width: 90%; margin: 20px auto; border: 1px solid #ccc; padding: 10px; border-radius: 8px; font-family: 'Arial', sans-serif; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        #messages { height: 300px; overflow-y: scroll; border: 1px solid #eee; padding: 10px; margin-bottom: 10px; background-color: #fff; }
+        .message { margin-bottom: 8px; padding: 8px; border-radius: 15px; max-width: 80%; }
+        .user { margin-left: auto; background-color: #007bff; color: white; text-align: right; }
+        .bot { margin-right: auto; background-color: #f1f1f1; color: #333; text-align: left; }
+        .loading { font-style: italic; color: #6c757d; }
+    </style>
+<script src="../config.local.js"></script>
+</head>
+<body>
+
+<div id="chat-container">
+    <h2>Chatbot Tuyên Quang</h2>
+    <div id="messages">
+        <div class="bot message">Chào bạn, tôi là Chatbot Tuyên Quang. Hãy hỏi tôi về văn hóa, du lịch, giáo dục địa phương!</div>
+    </div>
+    <input type="text" id="chat-input" placeholder="Hỏi về Tuyên Quang..." style="width: 75%; padding: 8px;">
+    <button onclick="sendMessage()" style="width: 20%; padding: 8px; cursor: pointer;">Gửi</button>
+</div>
+
+<script>
+    // URL TRIỂN KHAI APPS SCRIPT (ĐÃ THAY THẾ CHÍNH XÁC)
+    const APPS_SCRIPT_URL = (window.BANDOSO_CONFIG || {}).appsScriptUrl || ''; 
+
+    // Hàm gửi tin nhắn
+    async function sendMessage() {
+  if (!APPS_SCRIPT_URL) { alert('Chưa cấu hình dịch vụ hỏi đáp.'); return; }
+        const inputElement = document.getElementById('chat-input');
+        const userQuestion = inputElement.value.trim();
+
+        if (!userQuestion) return; 
+
+        appendMessage(userQuestion, 'user');
+        inputElement.value = '';
+
+        const loadingMessage = appendMessage('Chatbot đang nghĩ...', 'bot loading');
+
+        try {
+            const response = await fetch(APPS_SCRIPT_URL, {
+                method: 'POST', 
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({ question: userQuestion })
+            });
+
+            const data = await response.json();
+
+            loadingMessage.remove(); 
+            if (data.answer) {
+                appendMessage(data.answer, 'bot');
+            } else if (data.error) {
+                // Hiển thị lỗi chi tiết từ backend
+                appendMessage("Lỗi hệ thống: " + data.error, 'bot bot error');
+            } else {
+                appendMessage("Lỗi không xác định. Vui lòng kiểm tra console.", 'bot bot error');
+            }
+        } catch (error) {
+            loadingMessage.remove();
+            // Lỗi này GẦN NHƯ CHẮC CHẮN là lỗi CORS do cài đặt quyền sai
+            appendMessage("Lỗi kết nối mạng. (Vui lòng kiểm tra lại Quyền truy cập Apps Script).", 'bot bot error');
+            console.error('Fetch error:', error);
+        }
+    }
+
+    // Hàm thêm tin nhắn vào giao diện
+    function appendMessage(text, sender) {
+        const messagesDiv = document.getElementById('messages');
+        const msgDiv = document.createElement('div');
+        msgDiv.className = 'message ' + sender;
+        msgDiv.textContent = text;
+        messagesDiv.appendChild(msgDiv);
+        messagesDiv.scrollTop = messagesDiv.scrollHeight; 
+        return msgDiv;
+    }
+</script>
+</body>
+</html>
