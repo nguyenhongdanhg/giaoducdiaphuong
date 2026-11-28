@@ -1,0 +1,5 @@
+<?php
+require dirname(__DIR__).'/inc/site_ui.php';
+function check($ok,$message){if(!$ok)throw new RuntimeException($message);}
+for($g=1;$g<=12;$g++){$original=['id'=>100+$g,'title'=>'Tên hợp nhất cũ','source_type'=>'hop_nhat','grade_id'=>$g,'cover_image'=>'old.jpg'];$new=gddp_present_book($original);check($new['id']===$original['id'],'Book ID changed');check($new['title']==='Nội dung tổng hợp giáo dục địa phương lớp '.$g,'Wrong title');check(is_file(dirname(__DIR__).'/assets/img/compilation-covers/lop-'.$g.'.svg'),'Missing cover');$source=$original;$source['source_type']='nguon';check(gddp_present_book($source)===$source,'Original source metadata changed');}
+ob_start();gddp_header('library');$h=ob_get_clean();check(str_contains($h,'/assets/img/brand-gddp-transparent.webp?v=4'),'Wrong logo');check(str_contains($h,'animated-flag'),'Homepage flag missing');check(str_contains($h,'aria-current="page"'),'Active navigation missing');echo "PASS: twelve compilation titles/covers, stable IDs, source metadata preserved, homepage logo/flag and shared navigation\n";

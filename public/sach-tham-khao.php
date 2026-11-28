@@ -1,4 +1,6 @@
 <?php
+require_once is_file(__DIR__.'/inc/site_ui.php')?__DIR__.'/inc/site_ui.php':dirname(__DIR__).'/inc/site_ui.php';
+
 require file_exists(__DIR__.'/config/config.php') ? __DIR__.'/config/config.php' : dirname(__DIR__).'/config/config.php';
 
 // Sách tham khảo gốc (bản scan PDF cũ): HG / TQ theo từng lớp
@@ -19,7 +21,7 @@ if (is_dir($dir)) {
 }
 if (!$pages) { http_response_code(404); exit('Không tìm thấy bản scan sách tham khảo này.'); }
 
-$names = ['hg' => 'Hà Giang', 'tq' => 'Tuyên Quang'];
+$names = ['hg' => 'Hà Giang cũ', 'tq' => 'Tuyên Quang cũ'];
 $total = count($pages);
 ?>
 <!DOCTYPE html>
@@ -64,8 +66,8 @@ $total = count($pages);
   .tk-spine{display:none}
 }
 </style>
-</head>
-<body class="tk-body">
+<link rel="stylesheet" href="/assets/css/site-ui.css?v=20261128-1"></head>
+<body class="tk-body"><?php gddp_header("library"); ?>
 <div class="tk-bar"><div class="row">
   <a href="/thu-vien.php?lop=<?= $grade ?>">← Thư viện lớp <?= $grade ?></a>
   <span class="title">Sách tham khảo: <?= e($names[$seri]) ?> — Lớp <?= $grade ?></span>
@@ -149,3 +151,4 @@ document.addEventListener('keydown', e => { if (e.key === 'ArrowRight') next(); 
 render();
 </script>
 </body></html>
+

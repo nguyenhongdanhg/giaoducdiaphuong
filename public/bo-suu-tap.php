@@ -1,11 +1,13 @@
 <?php
+require_once is_file(__DIR__.'/inc/site_ui.php')?__DIR__.'/inc/site_ui.php':dirname(__DIR__).'/inc/site_ui.php';
+
 require file_exists(__DIR__.'/config/config.php') ? __DIR__.'/config/config.php' : dirname(__DIR__).'/config/config.php';
 
 $grade = isset($_GET['lop']) ? (int)$_GET['lop'] : 0;
 $bookId = isset($_GET['book']) ? (int)$_GET['book'] : 0;
 
 // Gom toàn bộ ảnh nằm trong nội dung các bài (khối image + gallery) và ảnh tải lên ở thư viện media
-$sql = "SELECT p.id, p.book_id, p.page_no, p.content, b.title AS book_title, b.grade_id, g.name AS grade_name
+$sql = "SELECT p.id, p.book_id, p.page_no, p.content, b.title AS book_title, b.source_type, b.grade_id, g.name AS grade_name
         FROM pages p
         JOIN books b ON b.id = p.book_id
         LEFT JOIN grades g ON g.id = b.grade_id
@@ -18,6 +20,7 @@ $st = db()->prepare($sql); $st->execute($params); $rows = $st->fetchAll();
 
 $items = [];
 foreach ($rows as $r) {
+    if(($r['source_type']??'')==='hop_nhat')$r['book_title']=gddp_compilation_title((int)$r['grade_id']);
     $blocks = json_decode((string)$r['content'], true);
     if (!is_array($blocks)) continue;
     foreach ($blocks as $b) {
@@ -38,7 +41,8 @@ try {
     $uploaded = db()->query("SELECT url, caption FROM media WHERE type='image' ORDER BY id DESC LIMIT 200")->fetchAll();
 } catch (PDOException $ex) {}
 
-$books = db()->query("SELECT id, title FROM books WHERE status IN ('da_duyet','da_xuat_ban') ORDER BY grade_id, title")->fetchAll();
+$books = db()->query("SELECT id, title, source_type, grade_id FROM books WHERE status IN ('da_duyet','da_xuat_ban') ORDER BY grade_id, title")->fetchAll();
+$books=array_map('gddp_present_book',$books);
 $grades = db()->query("SELECT id, name FROM grades ORDER BY id")->fetchAll();
 ?>
 <!DOCTYPE html>
@@ -66,12 +70,9 @@ $grades = db()->query("SELECT id, name FROM grades ORDER BY id")->fetchAll();
 .gal-meta a{color:var(--blue);text-decoration:none;font-weight:700}
 .gal-empty{padding:40px;text-align:center;color:var(--muted)}
 </style>
-</head>
+<link rel="stylesheet" href="/assets/css/site-ui.css?v=20261128-1"></head>
 <body class="ht-body">
-<header class="site-header"><div class="wrap nav">
-  <a class="brand" href="/"><?php if (function_exists('brand_asset') && ($logo = brand_asset('logo.svg'))): ?><img src="<?= e($logo) ?>" alt="" style="height:38px;vertical-align:middle"><?php else: ?>Giaoducdiaphuong<span>.com</span><?php endif; ?></a>
-  <a class="btn small" href="/thu-vien.php" style="text-decoration:none">📚 Thư viện sách</a>
-</div></header>
+<?php gddp_header(""); ?>
 
 <section class="gal-hero"><div class="wrap">
   <h1>Bộ sưu tập hình ảnh</h1>
@@ -123,3 +124,4 @@ $grades = db()->query("SELECT id, name FROM grades ORDER BY id")->fetchAll();
 <script src="/assets/js/site.js" defer></script>
 </body>
 </html>
+

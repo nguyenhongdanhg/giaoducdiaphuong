@@ -1,8 +1,10 @@
 <?php
+require_once is_file(__DIR__.'/inc/site_ui.php')?__DIR__.'/inc/site_ui.php':dirname(__DIR__).'/inc/site_ui.php';
+
 require file_exists(__DIR__.'/config/config.php') ? __DIR__.'/config/config.php' : dirname(__DIR__).'/config/config.php';
 $bookId = (int)($_GET['book'] ?? 0);
 $st = db()->prepare("SELECT b.*, CONCAT('Lớp ', g.id) AS grade_name FROM books b LEFT JOIN grades g ON g.id=b.grade_id WHERE b.id=?");
-$st->execute([$bookId]); $book = $st->fetch();
+$st->execute([$bookId]); $book = $st->fetch();if($book)$book=gddp_present_book($book);
 $editorPreview=($_GET['preview']??'')==='1' && isset($_SESSION['uid']) && in_array($_SESSION['role']??'', ['admin','bien_tap','kiem_duyet'],true);
 if (!$book || (!$editorPreview && !in_array($book['status'], ['da_duyet','da_xuat_ban']))) { http_response_code(404); exit('Không tìm thấy sách hoặc sách chưa được duyệt.'); }
 if ($editorPreview) header('Cache-Control: private, no-store');
@@ -244,16 +246,10 @@ function render_quiz(array $b): string {
 .page-content .media-gallery{margin:26px 0}.page-content table{font-family:system-ui,sans-serif;line-height:1.7}.page-content hr{margin:32px 0}
 @media(max-width:760px){.reader-page{padding:24px 18px}.page-content,.page-content p{font-size:17px;line-height:1.85}.lesson-illustrations{grid-template-columns:1fr;gap:18px}.lesson-title{margin-bottom:24px}.page-content h2{padding:10px 12px;font-size:1.18rem}}
 @media print{.toc,.reader-header,.pager,.site-footer,.back{display:none!important}.reader-page{border:0;padding:0;box-shadow:none}.page-content{max-width:none}.page-content figure,.page-content h2,.page-content h3{break-inside:avoid}.page-content h2,.page-content h3{break-after:avoid}}
-</style><?php if(($book['source_type']??'')==='hop_nhat'): ?><link rel="stylesheet" href="/assets/css/lesson-typography.css"><?php endif; ?></head>
+</style><?php if(($book['source_type']??'')==='hop_nhat'): ?><link rel="stylesheet" href="/assets/css/lesson-typography.css"><?php endif; ?><link rel="stylesheet" href="/assets/css/site-ui.css?v=20261128-1"></head>
 <body class="reader-body" data-grade="<?= (int)$book['grade_id'] ?>">
 <?php if($editorPreview): ?><div class="callout" style="margin:12px">Bản xem trước dành cho biên tập · nội dung chưa nhất thiết đã xuất bản. <a href="/admin/pages.php?book=<?= $bookId ?>&edit=<?= (int)$page['id'] ?>">Quay lại soạn bài</a></div><?php endif; ?>
-<header class="reader-header">
-  <a class="back" href="/thu-vien.php">← Thư viện</a>
-  <?php if (function_exists('brand_asset') && ($mark = brand_asset('logo-mark.svg'))): ?><img src="<?= e($mark) ?>" alt="" style="height:30px;width:30px;border-radius:8px"><?php endif; ?>
-  <strong><?= e($book['title']) ?></strong>
-  <a href="/bo-suu-tap.php?book=<?= $bookId ?>" style="font-size:.85rem;color:var(--blue);text-decoration:none">🖼 Bộ sưu tập ảnh</a>
-  <?php if ($book['source_ref']): ?><span class="sourceref">📄 Nguồn: <?= e($book['source_ref']) ?></span><?php endif; ?>
-</header>
+<?php gddp_header("library"); ?><div class="gddp-book-caption"><?= e($book["title"]) ?> · <a href="/bo-suu-tap.php?book=<?= (int)$bookId ?>">Ảnh trong tài liệu</a></div>
 
 <?php if ($overview): ?>
 <nav class="ht-crumb" style="max-width:1080px;margin:0 auto;padding:14px 18px 0;font-size:.88rem;color:#667085">
@@ -273,7 +269,7 @@ function render_quiz(array $b): string {
     <p style="margin:0 0 12px;color:#475467">Năm cập nhật: <?= (int)substr($book['updated_at'],0,4) ?><?= $book['grade_name'] ? ' · '.e($book['grade_name']) : '' ?></p>
     <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:6px">
       <span style="background:#e8edfb;color:#0f3dba;border-radius:999px;padding:6px 18px;font-weight:700;font-size:.88rem">Đọc trực tuyến</span>
-      <span style="background:#eef1f6;color:#475467;border-radius:999px;padding:6px 18px;font-size:.88rem"><?= $book['source_type']==='nguon' ? 'Tài liệu nguồn' : 'Nội dung hợp nhất' ?></span>
+      <span style="background:#eef1f6;color:#475467;border-radius:999px;padding:6px 18px;font-size:.88rem"><?= $book['source_type']==='nguon' ? 'Tài liệu nguồn' : 'Nội dung tổng hợp' ?></span>
     </div>
     <p style="margin:10px 0 0;color:#475467"><?= e($book['description'] ?: 'Thư viện học liệu số — nội dung bám sát chương trình Giáo dục địa phương.') ?></p>
 
@@ -341,7 +337,7 @@ document.querySelectorAll('#bookHead nav[aria-label] a').forEach(a=>{
 
   <main class="reader-page">
     <a href="?book=<?= $bookId ?>" style="display:inline-block;margin-bottom:14px;font-size:.9rem;color:var(--blue);text-decoration:none">← Về trang chủ đề sách</a>
-    <?php if($sourceReviewPending): ?><div class="callout"><strong>Bản hợp nhất đang đối chiếu, chưa nghiệm thu toàn bộ nguồn.</strong> Địa danh và số liệu trong tài liệu gốc thuộc phạm vi, thời điểm trước sắp xếp; phần chưa kiểm chứng không được hiểu là thông tin hiện tại của toàn tỉnh Tuyên Quang. <a href="/sach-tham-khao.php?lop=<?= (int)$book['grade_id'] ?>&amp;seri=hg">Nguồn Hà Giang</a> · <a href="/sach-tham-khao.php?lop=<?= (int)$book['grade_id'] ?>&amp;seri=tq">Nguồn Tuyên Quang</a>.</div><?php endif; ?>
+    <?php if($sourceReviewPending): ?><div class="callout"><strong>Bản tổng hợp đang đối chiếu, chưa nghiệm thu toàn bộ nguồn.</strong> Địa danh và số liệu trong tài liệu gốc thuộc phạm vi, thời điểm trước sắp xếp; phần chưa kiểm chứng không được hiểu là thông tin hiện tại của toàn tỉnh Tuyên Quang. <a href="/sach-tham-khao.php?lop=<?= (int)$book['grade_id'] ?>&amp;seri=hg">Nguồn Hà Giang cũ</a> · <a href="/sach-tham-khao.php?lop=<?= (int)$book['grade_id'] ?>&amp;seri=tq">Nguồn Tuyên Quang cũ</a>.</div><?php endif; ?>
     <?php if ($page['needs_review']): ?>
       <div class="callout">🔍 Bài này <strong>đang chờ đối chiếu bản gốc</strong>. Giáo viên cần kiểm tra trước khi sử dụng để dạy học.</div>
     <?php endif; ?>
@@ -445,5 +441,6 @@ document.querySelectorAll('.quiz-block').forEach(function(block){
 });
 </script>
 </body></html>
+
 
 

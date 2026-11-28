@@ -1,0 +1,317 @@
+{
+  "covers": [
+    {
+      "grade": 1,
+      "title": "Nội dung tổng hợp giáo dục địa phương lớp 1",
+      "cover": "/assets/img/compilation-covers/lop-1.svg",
+      "images": [
+        {
+          "path": "/hoclieu/l1-canh-dep/assets/hg1-6-3.jpg",
+          "caption": "Ruộng bậc thang Hoàng Su Phì",
+          "source": "HG1",
+          "pdf": 6
+        },
+        {
+          "path": "/hoclieu/l1-le-hoi/assets/tq1-32-2.jpg",
+          "caption": "Lễ hội Thành Tuyên",
+          "source": "TQ1",
+          "pdf": 32
+        },
+        {
+          "path": "/hoclieu/l1-cac-dan-toc/assets/tq1-18-0.jpg",
+          "caption": "Trang phục dân tộc Tày",
+          "source": "TQ1",
+          "pdf": 18
+        }
+      ],
+      "type": "repo-native SVG cover with embedded source photographs; not official textbook cover"
+    },
+    {
+      "grade": 2,
+      "title": "Nội dung tổng hợp giáo dục địa phương lớp 2",
+      "cover": "/assets/img/compilation-covers/lop-2.svg",
+      "images": [
+        {
+          "path": "/hoclieu/l1-canh-dep/assets/tq1-10-2.jpg",
+          "caption": "Danh thắng Cọc Vài",
+          "source": "TQ1",
+          "pdf": 10
+        },
+        {
+          "path": "/hoclieu/l1-le-hoi/assets/hg1-20-2.jpg",
+          "caption": "Lễ hội Gầu Tào",
+          "source": "HG1",
+          "pdf": 20
+        },
+        {
+          "path": "/hoclieu/l1-cac-dan-toc/assets/hg1-12-0.jpg",
+          "caption": "Trang phục nữ dân tộc Pu Péo",
+          "source": "HG1",
+          "pdf": 12
+        }
+      ],
+      "type": "repo-native SVG cover with embedded source photographs; not official textbook cover"
+    },
+    {
+      "grade": 3,
+      "title": "Nội dung tổng hợp giáo dục địa phương lớp 3",
+      "cover": "/assets/img/compilation-covers/lop-3.svg",
+      "images": [
+        {
+          "path": "/hoclieu/l2-pho-co/assets/hg2-14-4.jpg",
+          "caption": "Phố cổ Đồng Văn",
+          "source": "HG2",
+          "pdf": 14
+        },
+        {
+          "path": "/hoclieu/l1-canh-dep/assets/tq1-12-1.jpg",
+          "caption": "Núi Pắc Tạ",
+          "source": "TQ1",
+          "pdf": 12
+        },
+        {
+          "path": "/hoclieu/l1-cac-dan-toc/assets/tq1-18-0.jpg",
+          "caption": "Trang phục dân tộc Tày",
+          "source": "TQ1",
+          "pdf": 18
+        }
+      ],
+      "type": "repo-native SVG cover with embedded source photographs; not official textbook cover"
+    },
+    {
+      "grade": 4,
+      "title": "Nội dung tổng hợp giáo dục địa phương lớp 4",
+      "cover": "/assets/img/compilation-covers/lop-4.svg",
+      "images": [
+        {
+          "path": "/hoclieu/l1-canh-dep/assets/tq1-12-2.jpg",
+          "caption": "Thác Bản Ba",
+          "source": "TQ1",
+          "pdf": 12
+        },
+        {
+          "path": "/hoclieu/l1-canh-dep/assets/hg1-6-6.jpg",
+          "caption": "Đèo Mã Pì Lèng",
+          "source": "HG1",
+          "pdf": 6
+        },
+        {
+          "path": "/hoclieu/l1-cac-dan-toc/assets/hg1-13-0.jpg",
+          "caption": "Trang phục dân tộc Mông",
+          "source": "HG1",
+          "pdf": 13
+        }
+      ],
+      "type": "repo-native SVG cover with embedded source photographs; not official textbook cover"
+    },
+    {
+      "grade": 5,
+      "title": "Nội dung tổng hợp giáo dục địa phương lớp 5",
+      "cover": "/assets/img/compilation-covers/lop-5.svg",
+      "images": [
+        {
+          "path": "/hoclieu/l1-canh-dep/assets/hg1-6-2.jpg",
+          "caption": "Núi đôi Quản Bạ",
+          "source": "HG1",
+          "pdf": 6
+        },
+        {
+          "path": "/hoclieu/l1-le-hoi/assets/tq1-32-2.jpg",
+          "caption": "Lễ hội Thành Tuyên",
+          "source": "TQ1",
+          "pdf": 32
+        },
+        {
+          "path": "/hoclieu/l1-cac-dan-toc/assets/tq1-16-4.jpg",
+          "caption": "Trang phục trong ảnh giới thiệu dân tộc Dao",
+          "source": "TQ1",
+          "pdf": 16
+        }
+      ],
+      "type": "repo-native SVG cover with embedded source photographs; not official textbook cover"
+    },
+    {
+      "grade": 6,
+      "title": "Nội dung tổng hợp giáo dục địa phương lớp 6",
+      "cover": "/assets/img/compilation-covers/lop-6.svg",
+      "images": [
+        {
+          "path": "/hoclieu/l1-canh-dep/assets/tq1-11-1.jpg",
+          "caption": "Cây đa Tân Trào – hình lựa chọn",
+          "source": "TQ1",
+          "pdf": 11
+        },
+        {
+          "path": "/hoclieu/l2-pho-co/assets/hg2-14-4.jpg",
+          "caption": "Phố cổ Đồng Văn",
+          "source": "HG2",
+          "pdf": 14
+        },
+        {
+          "path": "/hoclieu/l1-le-hoi/assets/hg1-20-3.jpg",
+          "caption": "Lễ Cấp sắc",
+          "source": "HG1",
+          "pdf": 20
+        }
+      ],
+      "type": "repo-native SVG cover with embedded source photographs; not official textbook cover"
+    },
+    {
+      "grade": 7,
+      "title": "Nội dung tổng hợp giáo dục địa phương lớp 7",
+      "cover": "/assets/img/compilation-covers/lop-7.svg",
+      "images": [
+        {
+          "path": "/hoclieu/l1-di-tich/assets/hg1-9-4.jpg",
+          "caption": "Dinh thự họ Vương",
+          "source": "HG1",
+          "pdf": 9
+        },
+        {
+          "path": "/hoclieu/l1-canh-dep/assets/tq1-12-0.jpg",
+          "caption": "Ruộng bậc thang Hồng Thái",
+          "source": "TQ1",
+          "pdf": 12
+        },
+        {
+          "path": "/hoclieu/l1-cac-dan-toc/assets/tq1-20-1.jpg",
+          "caption": "Trang phục dân tộc Pà Thẻn",
+          "source": "TQ1",
+          "pdf": 20
+        }
+      ],
+      "type": "repo-native SVG cover with embedded source photographs; not official textbook cover"
+    },
+    {
+      "grade": 8,
+      "title": "Nội dung tổng hợp giáo dục địa phương lớp 8",
+      "cover": "/assets/img/compilation-covers/lop-8.svg",
+      "images": [
+        {
+          "path": "/hoclieu/l1-canh-dep/assets/tq1-12-1.jpg",
+          "caption": "Núi Pắc Tạ",
+          "source": "TQ1",
+          "pdf": 12
+        },
+        {
+          "path": "/hoclieu/l1-le-hoi/assets/hg1-20-5.jpg",
+          "caption": "Lễ hội Lồng tồng",
+          "source": "HG1",
+          "pdf": 20
+        },
+        {
+          "path": "/hoclieu/l1-cac-dan-toc/assets/hg1-12-0.jpg",
+          "caption": "Trang phục nữ dân tộc Pu Péo",
+          "source": "HG1",
+          "pdf": 12
+        }
+      ],
+      "type": "repo-native SVG cover with embedded source photographs; not official textbook cover"
+    },
+    {
+      "grade": 9,
+      "title": "Nội dung tổng hợp giáo dục địa phương lớp 9",
+      "cover": "/assets/img/compilation-covers/lop-9.svg",
+      "images": [
+        {
+          "path": "/hoclieu/l1-canh-dep/assets/hg1-6-6.jpg",
+          "caption": "Đèo Mã Pì Lèng",
+          "source": "HG1",
+          "pdf": 6
+        },
+        {
+          "path": "/hoclieu/l1-canh-dep/assets/tq1-10-3.jpg",
+          "caption": "Thác Khuổi Nhi",
+          "source": "TQ1",
+          "pdf": 10
+        },
+        {
+          "path": "/hoclieu/l1-cac-dan-toc/assets/tq1-18-0.jpg",
+          "caption": "Trang phục dân tộc Tày",
+          "source": "TQ1",
+          "pdf": 18
+        }
+      ],
+      "type": "repo-native SVG cover with embedded source photographs; not official textbook cover"
+    },
+    {
+      "grade": 10,
+      "title": "Nội dung tổng hợp giáo dục địa phương lớp 10",
+      "cover": "/assets/img/compilation-covers/lop-10.svg",
+      "images": [
+        {
+          "path": "/hoclieu/l1-canh-dep/assets/tq1-11-2.jpg",
+          "caption": "Động Tiên",
+          "source": "TQ1",
+          "pdf": 11
+        },
+        {
+          "path": "/hoclieu/l1-le-hoi/assets/hg1-20-2.jpg",
+          "caption": "Lễ hội Gầu Tào",
+          "source": "HG1",
+          "pdf": 20
+        },
+        {
+          "path": "/hoclieu/l1-cac-dan-toc/assets/hg1-13-4.jpg",
+          "caption": "Trang phục dân tộc Dao",
+          "source": "HG1",
+          "pdf": 13
+        }
+      ],
+      "type": "repo-native SVG cover with embedded source photographs; not official textbook cover"
+    },
+    {
+      "grade": 11,
+      "title": "Nội dung tổng hợp giáo dục địa phương lớp 11",
+      "cover": "/assets/img/compilation-covers/lop-11.svg",
+      "images": [
+        {
+          "path": "/hoclieu/l2-pho-co/assets/hg2-13-2.jpg",
+          "caption": "Cột cờ Lũng Cú",
+          "source": "HG2",
+          "pdf": 13
+        },
+        {
+          "path": "/hoclieu/l1-le-hoi/assets/tq1-32-2.jpg",
+          "caption": "Lễ hội Thành Tuyên",
+          "source": "TQ1",
+          "pdf": 32
+        },
+        {
+          "path": "/hoclieu/l1-cac-dan-toc/assets/tq1-20-0.jpg",
+          "caption": "Trang phục dân tộc Mông",
+          "source": "TQ1",
+          "pdf": 20
+        }
+      ],
+      "type": "repo-native SVG cover with embedded source photographs; not official textbook cover"
+    },
+    {
+      "grade": 12,
+      "title": "Nội dung tổng hợp giáo dục địa phương lớp 12",
+      "cover": "/assets/img/compilation-covers/lop-12.svg",
+      "images": [
+        {
+          "path": "/hoclieu/l1-canh-dep/assets/tq1-12-0.jpg",
+          "caption": "Ruộng bậc thang Hồng Thái",
+          "source": "TQ1",
+          "pdf": 12
+        },
+        {
+          "path": "/hoclieu/l1-le-hoi/assets/hg1-20-6.jpg",
+          "caption": "Lễ hội Nhảy lửa",
+          "source": "HG1",
+          "pdf": 20
+        },
+        {
+          "path": "/hoclieu/l2-pho-co/assets/hg2-14-4.jpg",
+          "caption": "Phố cổ Đồng Văn",
+          "source": "HG2",
+          "pdf": 14
+        }
+      ],
+      "type": "repo-native SVG cover with embedded source photographs; not official textbook cover"
+    }
+  ],
+  "note": "Ảnh tư liệu crop từ nguồn sách đã có trong hệ thống; không sử dụng những ảnh stock có nhãn địa điểm chưa khớp nội dung."
+}
