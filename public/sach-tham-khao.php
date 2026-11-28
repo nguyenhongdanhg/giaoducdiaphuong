@@ -21,6 +21,9 @@ if (is_dir($dir)) {
 }
 if (!$pages) { http_response_code(404); exit('Không tìm thấy bản scan sách tham khảo này.'); }
 
+// Keep original files and source page numbering; hide the approval sheet in normal reading.
+$decisionPage=null;
+if(in_array($slug,['tq8','tq11'],true)&&count($pages)>1){$decisionPage=$pages[0];if(($_GET['phuluc']??'')!=='1')array_shift($pages);}
 $names = ['hg' => 'Hà Giang cũ', 'tq' => 'Tuyên Quang cũ'];
 $total = count($pages);
 ?>
@@ -79,6 +82,7 @@ $total = count($pages);
 </div></div>
 
 <?php if ($total): ?>
+<?php if($decisionPage): ?><p class="tk-note"><a style="color:#b5d2ff" href="<?= e($decisionPage) ?>" target="_blank" rel="noopener">Xem trang quyết định của tài liệu gốc</a> · <a style="color:#b5d2ff" href="?lop=<?= $grade ?>&amp;seri=<?= e($seri) ?>&amp;phuluc=1">Xem đủ trang gốc</a></p><?php endif; ?>
 <div class="flip-stage">
   <div class="flip-frame" id="frame"><div class="tk-spine"></div></div>
 </div>
