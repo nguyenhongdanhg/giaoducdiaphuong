@@ -73,3 +73,20 @@
 - Icon chức năng và màu cố định, tên gọi diễn đạt phù hợp tuổi; tiêu đề nội dung nguồn nằm dưới nhãn chức năng. Mẫu nằm ở inc/lessons/presentation.json; chưa có giao diện quản trị sửa cấu hình này.
 - Khối lịch sử/địa danh nguồn thu gọn, không bỏ nội dung; nguồn ảnh vẫn gắn đúng ảnh. Không thêm mục tiêu, video, âm thanh thu sẵn hoặc AI giả để lấp khối.
 - Thay đổi cách xem/thu gọn/chuyển câu không xoá đáp án, ghi chú hoặc thay tiêu chí chấm. Bài nộp tách riêng tự luyện; không tự chấm câu mở.
+
+
+## Bố cục chuẩn theo bài l12-bdkh — 28/11/2026
+
+Mẫu được chọn: `/bai-hoc.php?lesson=l12-bdkh#media`.
+
+- Phần giới thiệu hai cột: tiêu đề, mô tả và thao tác bên trái; ảnh crop và nguồn bên phải; vệt sáng có hỗ trợ giảm chuyển động.
+- Dải bốn hoạt động: Khám phá, Luyện tập, Vận dụng, Đối chiếu.
+- Máy tính: mục lục trái và vị trí đọc; nội dung phải có thanh công cụ, cỡ chữ, đổi dạng ảnh, thu gọn từng phần.
+- Điện thoại: mục lục ngang và nội dung một cột; không tạo tràn ngang toàn trang.
+- Giữ thứ tự đề mục của bài đã biên tập; không sắp xếp lại bằng thứ tự tên stage. Tên phần và nội dung khác nhau theo bài.
+- Media đặt tại nội dung liên quan; mục Hình ảnh và học liệu dẫn về từng bộ ảnh. Không tự thêm video, bản đồ hoặc AI khi chưa có dữ liệu/chức năng tương ứng.
+- Luyện tập và bài nộp tách rõ. Khối nguồn đối chiếu thu gọn, có đường dẫn ngay trên thanh công cụ.
+- Lớp 1–5 giữ cỡ chữ và tương tác phù hợp tuổi; dùng cùng cấu trúc trang với mẫu lớp 12.
+- Áp dụng qua trình dựng chung `inc/structured_lesson.php`, dùng cho 20 bài số có cấu trúc hiện có và các bài sau dùng trình dựng này. Bài mẫu lớp 12 vẫn giữ giao diện gốc. Sách HTML nguồn không chuyển bố cục.
+
+Kiểm tra: render từng bài, giữ tất cả đích đối chiếu nguồn và ID tương tác, kiểm tra mục lục không dẫn đến phần không tồn tại. Chưa xác nhận giao diện trên host sau triển khai.

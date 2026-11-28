@@ -83,5 +83,10 @@
       "gallery": "slides",
       "practice": "all"
     }
+  },
+  "layout": {
+    "template": "l12-bdkh",
+    "version": 1,
+    "description": "Bố cục theo bài mẫu lớp 12: giới thiệu hai cột, dải tiến trình, mục lục trái, nội dung phải; giữ thứ tự và đề mục đã biên tập."
   }
 }
