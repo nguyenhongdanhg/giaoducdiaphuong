@@ -29,3 +29,12 @@ Chuyển đủ shortcode nội dung được chọn: 18 trình phát audio, 15 v
 Đã kiểm tra nội dung/nguồn đủ 35 tệp, các liên kết bài nội bộ, chuyển đổi media, không còn shortcode thô/thẻ thực thi, cú pháp PHP/JS và render danh mục/bài không cần truy vấn DB. Chưa kiểm tra trực tiếp giao diện trên trình duyệt/cPanel sau Deploy.
 
 Pull main rồi Deploy HEAD Commit theo `.cpanel.yml` hiện có. Vào `/nep-song-van-minh.php`, kiểm tra năm nhóm, tìm kiếm, bài Lồng tồng, bài tình huống, audio/video, in/chia sẻ và chú thích nguồn. Dịch vụ ngoài có thể chặn nhúng hoặc thay đổi; dùng liên kết trang nguồn để đối chiếu, không coi mọi liên kết ngoài đã được bảo đảm hoạt động.
+
+## Bố cục sidebar và đối chiếu địa danh — 28/11/2026
+
+- Danh mục 5 nhóm chuyển sang sidebar trái cố định khi cuộn, có bài con và trạng thái đang đọc; điện thoại dùng nút mở/đóng. Bên phải là danh mục thẻ 2 cột, phân trang 10 bài, hoặc nội dung bài; bỏ các khối nhóm dàn trải.
+- 23/35 tài liệu có ảnh đại diện lấy đúng ảnh đính kèm được gắn với bài trong WordPress hoặc ảnh đầu tiên trong chính nội dung. Không lấy ảnh của bài khác; 12 tài liệu không có ảnh phù hợp hiển thị biểu tượng nhóm. Nếu ảnh ngoài tải lỗi, thẻ trả về biểu tượng.
+- Thêm 10 đối chiếu xã/thị trấn đổi tên xuất hiện trong các bài, chú thích in nghiêng ở ngữ cảnh địa lý đầu tiên; tên cơ quan lịch sử không sửa trong câu chính. Các mục không thể chú thích nội tuyến trong tên cơ quan được giải thích trong khối “Đối chiếu địa danh sau sắp xếp” ở cuối bài.
+- Xã cùng tên còn tồn tại không thêm “nay là” thừa. Huyện cũ/thành phố cũ được ghi rõ là địa bàn lịch sử, không đồng nhất với xã/phường cùng tên. Tỉnh Hà Giang được đặt trong bối cảnh trước sáp nhập; không chuyển số liệu hay văn bản cũ thành số liệu của Tuyên Quang mới.
+- Căn cứ: Điều 1 Nghị quyết 1684/NQ-UBTVQH15 và bảng đối chiếu của Cục Thống kê; kiểm tra ngày 28/11/2026. Nguồn pháp lý/ghi khoản được gắn trong từng bài và nhật ký `NEP_SONG_DIA_DANH.json`. Nghị quyết: https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm ; bảng đối chiếu: https://danhmuchanhchinh.nso.gov.vn/Doi_Chieu_Moi.aspx .
+- Bảo toàn 35 tài liệu, 18 audio, 15 video và 29 khối nội dung mở rộng. Kiểm tra dữ liệu, chuyển đổi, nguồn, an toàn HTML, JS và phân tích cú pháp PHP đã đạt; chưa thực thi PHP hoặc kiểm thử giao diện cPanel trong môi trường lần này.
