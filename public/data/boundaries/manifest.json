@@ -1,1 +1,14 @@
-{"schema":1,"layers":[],"note":"Chưa có lớp ranh giới hành chính hiện hành được xác minh. Không dùng đường bao trên nền bản đồ để thay thế dữ liệu ranh giới chính thức."}
+{
+  "schema": 1,
+  "layers": [
+    {
+      "title": "Ranh giới tham khảo từ bản đồ gốc",
+      "status": "reference",
+      "url": "/data/boundaries/original-reference.geojson",
+      "source_url": "https://gist.github.com/nguyenhongdanxm/0c1a83b7bf28950244a9a58dee9b1b99",
+      "checked_at": "2026-11-28",
+      "note": "336 vùng theo địa danh nguồn cũ; chưa xác minh ranh giới hành chính hiện hành."
+    }
+  ],
+  "note": "Chưa có lớp ranh giới hành chính hiện hành được xác minh. Không dùng đường bao trên nền bản đồ để thay thế dữ liệu ranh giới chính thức."
+}

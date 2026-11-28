@@ -19,3 +19,13 @@ Ngày cập nhật: 28/11/2026.
 - Node: phục hồi DEM và boundary sau đổi style, tỷ lệ độ cao 1, loại lớp chưa xác minh, giữ trạng thái ẩn/hiện.
 - PHP: syntax và render 20 bài, mục lục và đích đối chiếu.
 - Chưa kiểm chứng khả dụng tile/token hay hình ảnh 3D trên hosting; cần Pull/Deploy và thử trên máy tính, điện thoại có WebGL. Khi dịch vụ lỗi vẫn tra cứu danh sách được.
+
+
+## Khôi phục đường bao tham khảo — 28/11/2026
+
+- Sao lưu nguyên geometry 336 vùng từ Gist mà bản đồ gốc đang sử dụng vào `public/data/boundaries/original-reference.geojson`. Nguồn chính xác gắn trong manifest; không khẳng định hiện hành.
+- `status: reference` chỉ hiển thị dưới nhãn “Ranh giới tham khảo từ bản đồ gốc”, điều khiển riêng với lớp `verified`. Nhãn ranh giới hành chính hiện hành chỉ xuất hiện khi có lớp verified.
+- Hai trạng thái và vùng chọn được dựng lại sau mỗi style.load. Dữ liệu địa hình giữ tỷ lệ độ cao 1.
+- Ba địa danh bài lớp 12 gắn với các xã thành phần cũ theo nội dung đối chiếu đã có. Matching theo cả NAME_3 và NAME_2 (chuẩn hóa dấu/khoảng trắng); chỉ nhận tên duy nhất. Yên Thành làm nổi Bản Rịa và Yên Thành thuộc Quang Bình; Bình Ca làm nổi Thượng Ấm, Cấp Tiến, Vĩnh Lợi thuộc Sơn Dương; Niêm Sơn làm nổi Niêm Sơn, Niêm Tòng thuộc Mèo Vạc. Giao diện ghi rõ đây là phạm vi nguồn cũ, không suy diễn polygon hiện hành.
+- Khi thiếu geometry: thông báo thiếu; không tạo đường bao từ bounding box của geocoder. Giới hạn việc dùng bbox quá rộng khi chuyển sang kết quả tìm kiếm.
+- Kiểm thử với dữ liệu thật: 336 feature; chọn đúng hai vùng Yên Thành/Bản Rịa; không khớp sai huyện; giữ geometry và visibility sau đổi style. Chưa xác nhận bản sửa này đã deploy trên host.
