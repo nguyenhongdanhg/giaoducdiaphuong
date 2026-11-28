@@ -20,11 +20,18 @@ $page = null;
 foreach ($pages as $pg) if ((int)$pg['page_no'] === $cur) $page = $pg;
 if (!$page) $page = $pages[0];
 require_once file_exists(__DIR__.'/inc/digital_lessons.php')?__DIR__.'/inc/digital_lessons.php':dirname(__DIR__).'/inc/digital_lessons.php';
-$digitalTopic=digital_page_topic($book,$page);
-if(!$overview && !$editorPreview && $digitalTopic){$_GET['lop']=(int)$book['grade_id'];$_GET['chu-de']=$digitalTopic;require __DIR__.'/bai-hoc-so.php';exit;}
-$digitalKey=digital_page_key($book,$page);
-if (!$overview && $digitalKey && !$editorPreview) { $_GET['lesson']=$digitalKey; require __DIR__.'/bai-hoc.php'; exit; }
-if(!$editorPreview && ($book['source_type']??'')==='hop_nhat' && digital_grade_release((int)$book['grade_id'])) { $_GET['lop']=(int)$book['grade_id']; unset($_GET['chu-de']); require __DIR__.'/bai-hoc-so.php'; exit; }
+// Open the actual lesson, not an intermediate topic catalog.
+if(!$editorPreview && ($book['source_type']??'')==='hop_nhat'){
+ $digitalKey=!$overview?digital_page_key($book,$page):null;
+ $digitalTopic=!$overview?digital_page_topic($book,$page):null;
+ if(!$digitalKey && $digitalTopic){$candidates=digital_topic_lessons($digitalTopic);$digitalKey=$candidates[0]['key']??null;}
+ if(!$digitalKey && digital_grade_release((int)$book['grade_id'])){
+  foreach(digital_topics() as $topic)if($topic['grade']===(int)$book['grade_id']){
+   $candidates=digital_topic_lessons($topic['id']);if($candidates){$digitalKey=$candidates[0]['key'];break;}
+  }
+ }
+ if($digitalKey){$_GET['lesson']=$digitalKey;require __DIR__.'/bai-hoc.php';exit;}
+}
 $idx = array_search($page, $pages, true);
 $prev = $pages[$idx-1]['page_no'] ?? null;
 $next = $pages[$idx+1]['page_no'] ?? null;

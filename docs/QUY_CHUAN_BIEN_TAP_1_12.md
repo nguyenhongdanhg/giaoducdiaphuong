@@ -90,3 +90,8 @@ Mẫu được chọn: `/bai-hoc.php?lesson=l12-bdkh#media`.
 - Áp dụng qua trình dựng chung `inc/structured_lesson.php`, dùng cho 20 bài số có cấu trúc hiện có và các bài sau dùng trình dựng này. Bài mẫu lớp 12 vẫn giữ giao diện gốc. Sách HTML nguồn không chuyển bố cục.
 
 Kiểm tra: render từng bài, giữ tất cả đích đối chiếu nguồn và ID tương tác, kiểm tra mục lục không dẫn đến phần không tồn tại. Chưa xác nhận giao diện trên host sau triển khai.
+
+
+### Sửa đường vào từ sách hợp nhất
+
+`doc.php?book=17` và các lớp đủ điều kiện phát hành thử mở thẳng bài số đầu tiên theo thứ tự chủ đề. Trang cũ khớp chủ đề mở bài đầu của chủ đề; trang khớp bài cụ thể giữ đúng bài. Xem trước biên tập và sách gốc không đổi. Không mở bài chưa đủ điều kiện. Danh sách các bài cùng lớp có trong cột mục lục; ảnh đầu bài có chú thích phủ ảnh theo mẫu lớp 12. Kiểm thử fixture xác nhận cả đường vào sách và trang chủ đề cũ mở bài thực, không mở danh mục.
