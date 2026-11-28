@@ -269,7 +269,7 @@ function render_quiz(array $b): string {
     <p style="margin:0 0 12px;color:#475467">Năm cập nhật: <?= (int)substr($book['updated_at'],0,4) ?><?= $book['grade_name'] ? ' · '.e($book['grade_name']) : '' ?></p>
     <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:6px">
       <span style="background:#e8edfb;color:#0f3dba;border-radius:999px;padding:6px 18px;font-weight:700;font-size:.88rem">Đọc trực tuyến</span>
-      <span style="background:#eef1f6;color:#475467;border-radius:999px;padding:6px 18px;font-size:.88rem"><?= $book['source_type']==='nguon' ? 'Tài liệu nguồn' : 'Nội dung tổng hợp' ?></span>
+      <span style="background:#eef1f6;color:#475467;border-radius:999px;padding:6px 18px;font-size:.88rem"><?= $book['source_type']==='nguon' ? 'Tài liệu nguồn' : 'Nội dung tổng hợp (Tham khảo)' ?></span>
     </div>
     <p style="margin:10px 0 0;color:#475467"><?= e($book['description'] ?: 'Thư viện học liệu số — nội dung bám sát chương trình Giáo dục địa phương.') ?></p>
 

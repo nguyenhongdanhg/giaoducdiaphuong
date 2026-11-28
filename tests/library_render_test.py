@@ -5,7 +5,10 @@ base=Path(__file__).resolve().parents[1];stage=Path(tempfile.mkdtemp(prefix='lib
 env=dict(os.environ);php=os.environ.get('PHP_BIN') or shutil.which('php');ext=os.environ.get('PHP_MBSTRING');assert php,'Set PHP_BIN to a PHP CLI with mbstring';cli=[php]+(['-n','-d','extension='+ext] if ext else [])
 for params,count in [({},12),({'lop':1},1),({'lop':2},1),({'lop':3},1),({'q':'không tìm thấy'},0)]:
  code='$_GET=json_decode('+json.dumps(json.dumps(params,ensure_ascii=False))+',true);include '+json.dumps(str(stage/'public/thu-vien.php'))+';'
- r=subprocess.run(cli+['-r',code],capture_output=True,text=True,env=env);assert r.returncode==0 and not r.stderr,r.stderr;assert r.stdout.count('class="library-book"')==count,(params,r.stdout[:200]);assert 'Tên hợp nhất cũ' not in r.stdout
- if params.get('lop')==1:assert '/doc.php?book=17' in r.stdout
+ r=subprocess.run(cli+['-r',code],capture_output=True,text=True,env=env);assert r.returncode==0 and not r.stderr,r.stderr;assert len(__import__('lxml.html',fromlist=['html']).fromstring(r.stdout).xpath('//*[contains(concat(" ",normalize-space(@class)," ")," library-book ")]'))==count,(params,r.stdout[:200]);assert 'Tên hợp nhất cũ' not in r.stdout
+ if params.get('lop')==1:
+  assert '/doc.php?book=17' in r.stdout;assert 'library-inline-toc' in r.stdout;assert '/bai-hoc.php?lesson=l1-le-hoi' in r.stdout
+ if params.get('lop')==2:
+  assert '/bai-hoc.php?lesson=l2-le-hoi' in r.stdout;assert 'Nội dung tổng hợp (Tham khảo)' in r.stdout;assert '/assets/tham-khao/hg2/p-01.jpg' in r.stdout
  if params.get('lop')==3:assert 'Chưa có nội dung sẵn sàng để đọc' in r.stdout
 print('PASS: library rendered with 12 covers, grade/search filters, stable book link, published-data scope, honest unavailable states')

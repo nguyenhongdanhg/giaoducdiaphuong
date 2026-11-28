@@ -21,3 +21,11 @@ Dùng ảnh crop đã có trong học liệu, không tạo lại hình địa da
 - `tests/site_ui_test.php`: 12 tiêu đề/bìa, không đổi ID, không đổi metadata sách gốc, đúng logo/cờ và điều hướng chung.
 - `tests/library_render_test.py`: render thư viện bằng fixture, kiểm tra 12 bìa, chọn lớp, tìm tên, link đúng ID và trạng thái lớp chưa có nội dung. Không giả định database production đã được kiểm thử.
 - Chưa truy cập được MySQL/cPanel để xác nhận dữ liệu thực hoặc triển khai. Sau Pull + Deploy cần thử thư viện lớp 1, lớp 12, trình đọc sách gốc, ảnh bìa, menu trên điện thoại và các nút đặc thù.
+
+## Nhãn tham khảo, danh sách bài và thumbnail sách gốc
+
+- Sau cụm “Nội dung tổng hợp” thêm đúng `(Tham khảo)` trong tên hiển thị, tiêu đề, các nhãn trang chủ/thư viện/trình đọc/danh mục bài và cả 12 bìa. Bìa cập nhật URL version để trình duyệt không giữ mẫu cũ.
+- Khi chọn lớp, bìa và thông tin nằm bên trái; danh sách bài hiện ngay bên phải. Bài đã biên tập lấy theo registry/nhóm chủ đề hợp lệ. Lớp chỉ có tài liệu tổng hợp trong DB dùng mục lục trang cũ, giữ nhãn đang đối chiếu và link qua trình đọc hiện có; không vượt qua cổng kiểm tra nội dung.
+- Sách gốc dùng ảnh scan đầu tiên thực có trong repo (24 bộ), có lớp dùng `p-01.jpg`, có lớp dùng `p-001.jpg`. Bảng URL chính xác ở `inc/source_covers.json`.
+- Danh mục sách HTML nguồn có thẻ thumbnail, giữ nguyên tên nguồn và ID sách. Ảnh xác định từ tên/source_ref Hà Giang hoặc Tuyên Quang; trường hợp không xác định được dùng cover riêng nếu có, không tự gán bìa sai tỉnh.
+- Đã kiểm tra render danh sách bài số lớp 1/2, mục lục DB cũ, cờ kiểm tra, thumbnail 2 nguồn, nhãn trên 12 bìa, bộ lọc và ID. Chưa kiểm thử cPanel thực sau Deploy.
