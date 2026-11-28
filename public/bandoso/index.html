@@ -30,7 +30,7 @@
         /* === 2. MAP CONTAINER === */
         #map-container { flex-grow: 1; position: relative; height: 100%; width: 100%; }
         #map { position: absolute; top: 0; bottom: 0; width: 100%; }
-        .mapboxgl-ctrl-logo, .mapboxgl-ctrl-attrib { opacity: 0.0; transition: 0.3s; }
+        .mapboxgl-ctrl-logo, .mapboxgl-ctrl-attrib { opacity: 1; }
         .mapboxgl-ctrl-logo:hover, .mapboxgl-ctrl-attrib:hover { opacity: 1; }
         
         /* FIX LỖI CHỈ ĐƯỜNG */
@@ -1059,7 +1059,7 @@ function closeWelcome() {
     function openQuiz() { document.getElementById('quiz-modal').style.display = 'flex'; }
 
     map.on('load', () => {
-        map.addSource('mapbox-dem', { 'type': 'raster-dem', 'url': 'mapbox://mapbox.mapbox-terrain-dem-v1', 'tileSize': 512, 'maxzoom': 14 });
+        if(!map.getSource('mapbox-dem'))map.addSource('mapbox-dem', { 'type': 'raster-dem', 'url': 'mapbox://mapbox.mapbox-terrain-dem-v1', 'tileSize': 512, 'maxzoom': 14 });
         map.addSource('boundary-highlight', { 'type': 'geojson', 'data': { 'type': 'FeatureCollection', 'features': [] } });
         map.addLayer({ 'id': 'boundary-fill', 'type': 'fill', 'source': 'boundary-highlight', 'layout': {}, 'paint': { 'fill-color': '#ff00ff', 'fill-opacity': 0.1 } }); // Mờ hơn chút (0.2)
         map.addLayer({ 'id': 'boundary-line', 'type': 'line', 'source': 'boundary-highlight', 'layout': {}, 'paint': { 'line-color': '#ffff00', 'line-width': 2 } }); // Viền vàng
@@ -1070,6 +1070,7 @@ function closeWelcome() {
                 boundaryData = d;
                 map.getSource('boundary-highlight').setData(d);
                 map.fitBounds(turf.bbox(d), { padding: 50 });
+                console.info('Đường bao từ kho bản đồ gốc: chưa xác minh ranh giới hành chính hiện hành.');
             });
 
         fetch('https://raw.githubusercontent.com/daohoangson/dvhcvn/master/data/08.json');
@@ -1092,10 +1093,13 @@ loadData(); loadLookup(); setupVoiceSearch(); loadAllData();
     function switchBaseMap() {
         const isSat = map.getStyle().name.includes('Satellite');
         map.setStyle(isSat ? 'mapbox://styles/mapbox/streets-v11' : 'mapbox://styles/mapbox/satellite-streets-v11');
-        map.once('style.load', () => { 
-            if(cachedGeoJSON) addLayers(cachedGeoJSON); 
-            if(boundaryData) map.getSource('boundary-highlight').setData(boundaryData); // Re-draw boundary after style switch
-            if(is3DEnabled) map.setTerrain({ 'source': 'mapbox-dem', 'exaggeration': 1.5 }); 
+        map.once('style.load', () => {
+            if(!map.getSource('mapbox-dem'))map.addSource('mapbox-dem',{type:'raster-dem',url:'mapbox://mapbox.mapbox-terrain-dem-v1',tileSize:512,maxzoom:14});
+            if(!map.getSource('boundary-highlight'))map.addSource('boundary-highlight',{type:'geojson',data:boundaryData||{type:'FeatureCollection',features:[]}});
+            if(!map.getLayer('boundary-fill'))map.addLayer({id:'boundary-fill',type:'fill',source:'boundary-highlight',paint:{'fill-color':'#ffcc66','fill-opacity':.08}});
+            if(!map.getLayer('boundary-line'))map.addLayer({id:'boundary-line',type:'line',source:'boundary-highlight',paint:{'line-color':'#ffcc66','line-width':2}});
+            if(cachedGeoJSON) addLayers(cachedGeoJSON);
+            if(is3DEnabled) map.setTerrain({source:'mapbox-dem',exaggeration:1});
         });
     }
 
@@ -1106,7 +1110,7 @@ loadData(); loadLookup(); setupVoiceSearch(); loadAllData();
         const t = langData[currentLang];
         if (is3DEnabled) {
             lbl.innerText = t.tool3DOff;
-            btn.style.color = "#005a9c"; map.setTerrain({ 'source': 'mapbox-dem', 'exaggeration': 1.5 }); map.easeTo({ pitch: 60 });
+            btn.style.color = "#005a9c"; map.setTerrain({ 'source': 'mapbox-dem', 'exaggeration': 1 }); map.easeTo({ pitch: 60 });
         } else {
             lbl.innerText = t.tool3D;
             btn.style.color = "#444"; map.setTerrain(null); map.easeTo({ pitch: 0 });
@@ -2040,5 +2044,5 @@ function toggleRightMenu() {
 
 
 
-</body>
+<div style="position:fixed;bottom:8px;left:50%;transform:translateX(-50%);z-index:3;max-width:70vw;padding:5px 9px;background:#fffE;border-radius:6px;font:11px system-ui;pointer-events:none">Đường bao từ kho bản đồ gốc · chưa xác minh ranh giới hành chính hiện hành.</div></body>
 </html>
