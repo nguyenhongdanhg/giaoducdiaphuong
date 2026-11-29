@@ -1,6 +1,7 @@
 <?php
 require __DIR__.'/_bootstrap.php';
-admin_header('Địa điểm trên bản đồ', 'places');
+admin_header('Địa danh trong bài đọc', 'places');
+echo '<p class="help">Kho địa danh gắn liên kết trong bài đọc; không phải dữ liệu ranh giới 124 xã, phường hoặc kho bản đồ kiến thức.</p>';
 
 $msg = null; $err = null;
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['save_place'])) {
