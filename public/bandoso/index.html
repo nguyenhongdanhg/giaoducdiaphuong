@@ -418,7 +418,7 @@
 
 
     </style>
-<link rel="stylesheet" href="/assets/css/map-full.css?v=20261128-2"></head>
+<link rel="stylesheet" href="/assets/css/map-full.css?v=20261128-2"><style>#welcome-overlay,#chat-label,#yourgpt-chatbot-container,#quiz-modal,#textbook-modal,#survey-modal,.tool-btn[onclick="openQuiz()"],.tool-btn[onclick="openTextbook()"],.tool-btn[onclick="openSurveyModal()"],.sidebar-section:has(#old-name-input),.sidebar-section:has(#statsChart),.info-tab#tab-lbl-video{display:none!important}</style></head>
 <body>
 
 <div id="welcome-overlay" class="modal-overlay" style="display:flex; z-index: 3000; background: rgba(0,0,0,0.7);">
@@ -803,8 +803,8 @@
             &nbsp;&nbsp;<b>🏔️ Bật 3D:</b> <i>Xem địa hình Tuyên Quang ở chế độ 3 chiều.</i><br>
             &nbsp;&nbsp;<b>🚗 Chỉ đường:</b> <i>Lập kế hoạch lộ trình (sử dụng Mapbox Directions).</i><br>
             &nbsp;&nbsp;<b>📏 Đo đạc:</b> <i>Đo khoảng cách/chiều dài trên bản đồ.</i><br>
-            &nbsp;&nbsp;<b>🧩 Trò chơi:</b> <i>Truy cập các bài kiểm tra kiến thức về Tuyên Quang.</i><br>
-            &nbsp;&nbsp;<b>📖 Tài liệu:</b> <i>Xem các tài liệu giáo dục địa phương theo cấp học.</i></i>
+            &nbsp;&nbsp;
+            &nbsp;&nbsp;</i>
         </span>
     </p>
 </div>
@@ -1075,7 +1075,7 @@ function closeWelcome() {
 
         fetch('https://raw.githubusercontent.com/daohoangson/dvhcvn/master/data/08.json');
         // DÒNG NÀY GỌI HÀM MỚI
-loadData(); loadLookup(); setupVoiceSearch(); loadAllData();
+loadData(); setupVoiceSearch();
         
     });
     
@@ -1887,13 +1887,7 @@ function stopGeoGame() {
 </script>
 
 <script>
-   window.YGC_WIDGET_ID = "ab603f9f-8747-4b4e-9519-40bbcb02c461";
-   (function() {
-     var script = document.createElement('script');
-     script.src = "https://widget.yourgpt.ai/script.js";
-     script.id = 'yourgpt-chatbot';
-     document.body.appendChild(script);
-   })();
+   
    
    // --- DỮ LIỆU SÁCH ---
 // Thay thế const bookData = [...] bằng khai báo biến rỗng
