@@ -57,7 +57,7 @@ $markUrl = brand_asset('logo-mark.svg');
 flash($msg); flash($err, true);
 ?>
 <div class="panel">
-  <h2>🎨 Tạo bộ nhận diện</h2>
+  <h2>Bộ nhận diện SVG cũ</h2><p class="help">Không thay đổi banner chung hiện tại. <a href="site-sync.php?view=brand">Xem banner đang sử dụng</a>.</p>
   <p style="color:var(--muted);font-size:.88rem;margin:0 0 12px">
     Logo được sinh tự động dưới dạng SVG (sắc nét mọi kích thước, không cần phần mềm thiết kế). Bộ gồm:
     <code>logo.svg</code> (ngang), <code>logo-mark.svg</code> (biểu tượng), <code>favicon.svg</code> và <code>brand.json</code> (bảng màu).
@@ -103,7 +103,7 @@ flash($msg); flash($err, true);
     </div>
   </div>
   <p style="color:var(--muted);font-size:.85rem;margin-top:12px">
-    Logo tự hiện ở đầu trang đọc, thư viện và trang bộ sưu tập ảnh. Muốn đổi lại chỉ cần sửa thông tin ở trên và bấm tạo lại.
+    Các tệp SVG này chỉ có tác dụng ở những trang còn sử dụng bộ nhận diện cũ.
   </p>
 </div>
 <?php admin_footer();
