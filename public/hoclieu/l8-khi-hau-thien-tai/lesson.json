@@ -1,0 +1,978 @@
+{
+  "schema": 2,
+  "key": "l8-khi-hau-thien-tai",
+  "grade": 8,
+  "title": "Biến đổi khí hậu và phòng tránh thiên tai",
+  "topic_id": "L8-moi-truong",
+  "category": "",
+  "subtitle": "Đọc bằng chứng khí hậu và rèn cách phòng tránh thiên tai phù hợp.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG8",
+      "unit": "HG8.9",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 8",
+      "pages": "63–70",
+      "pdf": [
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ]
+    },
+    {
+      "id": "TQ8",
+      "unit": "TQ8.10",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 8",
+      "pages": "83–92",
+      "pdf": [
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Trình bày biểu hiện, nguyên nhân, tác động của biến đổi khí hậu và một số thiên tai; phân biệt giảm phát thải với thích ứng; đề xuất giải pháp, làm truyền thông và thực hành kỹ năng phù hợp, có hướng dẫn.",
+          "source": "HG8, tr.63;TQ8, tr.83 (PDF86)"
+        },
+        {
+          "id": "hoi-thoai",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-63-1.svg",
+              "caption": "Hội thoại mở đầu trong sách; nhận xét thời tiết cần được đối chiếu chuỗi khí hậu dài hạn.",
+              "source": "HG8",
+              "pdf": 63,
+              "bbox": [
+                69.0,
+                440.0,
+                476.0,
+                689.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Hai bạn trong hình nhận xét mùa hè nóng hơn, mùa đông lạnh hơn rồi quy cho biến đổi khí hậu. Em cần dữ liệu nào để kiểm tra? Kể hiện tượng em biết, phân biệt một ngày thời tiết với biến động khí hậu nhiều năm; quan sát ảnh mưa lũ và nêu điều cần tìm hiểu.",
+          "source": "HG8, tr.63;TQ8, tr.83 (PDF86)"
+        },
+        {
+          "id": "anh-lu-mo-dau",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-86-1.svg",
+              "caption": "Hình 10.1. Mưa lũ tại khu vực huyện Lâm Bình trước sáp nhập; nguồn tuyenquangtv.vn theo bảng nguồn ảnh.",
+              "source": "TQ8",
+              "pdf": 86,
+              "bbox": [
+                129.0,
+                479.0,
+                483.0,
+                667.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "khai-niem",
+          "type": "p",
+          "text": "1. Khí hậu thay đổi và cách đọc bằng chứng. Biến đổi khí hậu là thay đổi lâu dài của trạng thái khí hậu, thể hiện qua các đặc trưng và biến động nhiều năm. Cần phân biệt chuỗi quan trắc với một đợt thời tiết và với kịch bản tương lai; không quy một trận thiên tai cụ thể hoàn toàn cho biến đổi khí hậu khi chưa có phân tích.",
+          "source": "HG8, tr.64;TQ8, tr.84–85 (PDF87–88); biên tập khái niệm"
+        },
+        {
+          "id": "bang-chung-ipcc",
+          "type": "updated_evidence",
+          "title": "🌡️ Bằng chứng khoa học bổ sung",
+          "text": "Báo cáo tổng hợp 2023 của IPCC kết luận hoạt động con người, chủ yếu qua phát thải khí nhà kính, đã gây nóng lên toàn cầu. Mức nhiệt bề mặt toàn cầu 2011–2020 cao hơn khoảng 1,1°C so với 1850–1900. Đây là chỉ tiêu toàn cầu với mốc so sánh xác định, không phải mức tăng riêng của Tuyên Quang.",
+          "source_name": "IPCC, AR 6 Synthesis Report 2023, Headline Statements A.1",
+          "source_url": "https://www.ipcc.ch/report/ar6/syr/resources/spm-headline-statements/",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "bieu-hien-hg",
+          "type": "p",
+          "text": "1.1. Tư liệu quan trắc. HG 8 mô tả giai đoạn 1961–2020, nhiệt độ trung bình năm tăng 0,8–1,2°C tuỳ khu vực; mùa đông tăng nhiều hơn mùa hạ. Lượng mưa biến động, có xu hướng phân hoá mùa khô–mưa rõ hơn; nguồn còn nêu nắng nóng, rét, sương muối, mưa lớn và sạt lở diễn ra bất thường. Các nhận xét là nội dung nguồn, không dự báo thời tiết hiện tại.",
+          "source": "HG8, tr.64"
+        },
+        {
+          "id": "bang-khi-hau-hg",
+          "type": "table",
+          "head": [
+            "Giai đoạn in ở bảng",
+            "Nhiệt độ trung bình (°C)",
+            "Lượng mưa trung bình năm (mm)"
+          ],
+          "rows": [
+            [
+              "1961–1970",
+              "22,5",
+              "2.461,0"
+            ],
+            [
+              "1971–1980",
+              "22,6",
+              "2.513,1"
+            ],
+            [
+              "1981–1990",
+              "22,8",
+              "2.612,1"
+            ],
+            [
+              "1991–2000",
+              "23,0",
+              "2.379,3"
+            ],
+            [
+              "2001–2010",
+              "23,2",
+              "2.457,8"
+            ],
+            [
+              "2011–2022 (như bản in)",
+              "23,5",
+              "2.316,9"
+            ]
+          ],
+          "source": "HG8, tr.64; trạm khí tượng Hà Giang"
+        },
+        {
+          "id": "moc-bang-hg",
+          "type": "source_note",
+          "text": "Tiêu đề ghi theo giai đoạn 10 năm 1961–2020, nhưng cột cuối bản in ghi 2011–2022. Giữ nguyên nhãn cột và đánh dấu chờ đối chiếu dữ liệu trạm; không tự sửa thành 2020, tính xu thế hay dùng đáp án số ở cột này. Số trạm không tự đại diện toàn tỉnh.",
+          "source": "HG8, tr.64"
+        },
+        {
+          "id": "hoi-bieu-hien",
+          "type": "question",
+          "text": "Trình bày biểu hiện được tư liệu nêu. Muốn kiểm tra ví dụ nơi ở, em cần chuỗi đo ở đâu, trong thời gian nào? Tách nhận xét cá nhân khỏi dữ liệu quan trắc.",
+          "source": "HG8, tr.64"
+        },
+        {
+          "id": "nguyen-nhan",
+          "type": "p",
+          "text": "1.2. Nguyên nhân. Phát thải khí nhà kính từ sinh hoạt, sản xuất, năng lượng và thay đổi sử dụng đất góp phần nóng lên; mất rừng làm giảm khả năng hấp thụ carbon và có thể tăng xói mòn, dòng chảy mặt. Hai nguồn nêu cháy rừng, khai thác gỗ trái phép, khai khoáng, mở rộng đô thị/công nghiệp, chất thải. Tác động phụ thuộc cách tổ chức hoạt động và kiểm soát phát thải, không phải mọi đô thị hoá đều có mức tác động như nhau. Không quy lỗi cho một dân tộc hoặc người sống vùng cao.",
+          "source": "HG8, tr.64–65;TQ8, tr.84 (PDF87)"
+        },
+        {
+          "id": "anh-nguyen-nhan",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-65-1.svg",
+              "caption": "Hình 1. Cháy rừng tại khu vực thành phố Hà Giang trước sáp nhập; nguồn Đài PT–TH Hà Giang.",
+              "source": "HG8",
+              "pdf": 65,
+              "bbox": [
+                45.4,
+                199.3,
+                265.8,
+                352.9
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg8-65-2.svg",
+              "caption": "Hình 2. Khai thác gỗ trái phép tại thôn Nà Bó, xã Đức Xuân, huyện Bắc Quang trong nguồn (địa danh trước sáp nhập); nguồn baohagiang.vn.",
+              "source": "HG8",
+              "pdf": 65,
+              "bbox": [
+                281.6,
+                199.8,
+                501.3,
+                352.9
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-87-1.svg",
+              "caption": "Hình 10.2. Cháy rừng tại khu vực huyện Sơn Dương trước sáp nhập; nguồn snntuyenquang.gov.vn theo bảng nguồn ảnh.",
+              "source": "TQ8",
+              "pdf": 87,
+              "bbox": [
+                99.0,
+                437.0,
+                482.0,
+                643.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-nguyen-nhan",
+          "type": "question",
+          "text": "Dựa thông tin và ảnh, phân biệt nguồn phát thải với yếu tố làm tăng tính dễ bị tổn thương. Đô thị hoá và công nghiệp hoá có thể góp phát thải qua những hoạt động nào?",
+          "source": "HG8, tr.65;TQ8, tr.86 (PDF89)"
+        },
+        {
+          "id": "kich-ban",
+          "type": "p",
+          "text": "1.3. Kịch bản và tác động. TQ 8 dẫn Kế hoạch hành động do UBND tỉnh ban hành năm 2020, giai đoạn 2021–2030, tầm nhìn 2050; đoạn nói cuối thế kỉXXI mức tăng nhiệt có thể tới 4°C, lượng mưa tăng khoảng 30% và có thể tới 60%. Đoạn thiếu kịch bản phát thải, thời kì nền và trường hợp mưa cụ thể; giữ để đối chiếu văn bản gốc, không coi là số đã xảy ra, mưa mọi tháng hay dự báo chắc chắn của tỉnh mới.",
+          "source": "TQ8, tr.85 (PDF88)"
+        },
+        {
+          "id": "tac-dong",
+          "type": "table",
+          "head": [
+            "Mảng chịu tác động",
+            "Chuỗi nguy cơ nguồn mô tả"
+          ],
+          "rows": [
+            [
+              "Đất và hạ tầng",
+              "Mưa lớn, dòng chảy và mất lớp phủ tăng xói mòn, trượt lở; ngập, sụt lún, nhiệt/mưa cực đoan ảnh hưởng công trình"
+            ],
+            [
+              "Nước",
+              "Mùa khô giảm trữ lượng, thiếu nước tưới/sinh hoạt; mưa lũ kéo chất ô nhiễm, tăng rủi ro hồ đập và kè; công trình cũ có thể thiếu phù hợp"
+            ],
+            [
+              "Nông, lâm nghiệp",
+              "Thay đổi thời vụ, sinh trưởng, sâu bệnh và năng suất; rét/hạn/mưa cực đoan gây thiệt hại, tăng nguy cơ cháy rừng"
+            ],
+            [
+              "Hệ sinh thái",
+              "Sinh cảnh bị thay đổi, loài dễ bị tổn thương, nguy cơ suy giảm đa dạng sinh học"
+            ],
+            [
+              "Du lịch, di tích và đời sống",
+              "Mưa, lốc, sét, ngập gây gián đoạn, nguy hiểm, hư hại công trình; sức khoẻ và sinh kế bị ảnh hưởng"
+            ]
+          ],
+          "source": "HG8, tr.65–66;TQ8, tr.85 (PDF88)"
+        },
+        {
+          "id": "anh-han-sat",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-88-1.svg",
+              "caption": "Hình 10.3. Hạn hán ảnh hưởng cây trồng; nguồn tuyenquang.gov.vn theo bảng nguồn ảnh.",
+              "source": "TQ8",
+              "pdf": 88,
+              "bbox": [
+                95.0,
+                194.0,
+                298.0,
+                325.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-88-2.svg",
+              "caption": "Hình 10.4. Sạt lở đường tại khu vực huyện Sơn Dương trước sáp nhập; nguồn tamttuyenquang.gov.vn theo bảng nguồn ảnh.",
+              "source": "TQ8",
+              "pdf": 88,
+              "bbox": [
+                312.0,
+                194.0,
+                515.0,
+                325.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-tac-dong",
+          "type": "question",
+          "text": "Lập hai cột biểu hiện–hậu quả từ nguồn và ảnh. Nêu ví dụ tác động tới nông nghiệp, sức khoẻ, cuộc sống, kèm thời gian và căn cứ; không chẩn đoán bệnh hoặc quy nguyên nhân một vụ chỉ từ ảnh.",
+          "source": "HG8, tr.66;TQ8, tr.86 (PDF89)"
+        },
+        {
+          "id": "thien-tai",
+          "type": "p",
+          "text": "2. Thiên tai và phạm vi địa phương. Thiên tai là hiện tượng tự nhiên bất thường có thể gây thiệt hại về người, tài sản, môi trường và đời sống. Danh mục nhiều loại trong đoạn dẫn Luật 2013 là bối cảnh nguồn, không chứng minh các loại như sóng thần, xâm nhập mặn thường xảy ra ở địa bàn miền núi này. Không biến bài thành bản cập nhật toàn bộ luật hiện hành.",
+          "source": "TQ8, tr.86 (PDF89)"
+        },
+        {
+          "id": "bang-thien-tai",
+          "type": "table",
+          "head": [
+            "Loại",
+            "Thời gian/địa bàn trong tư liệu",
+            "Tác động và biện pháp định hướng"
+          ],
+          "rows": [
+            [
+              "Mưa lớn, lũ, lũ quét, sạt lở",
+              "HG: mưa tập trung 5–9;TQ: lũ sông Lô/Gâm thường 5–10, có lũ sớm 4, muộn 11",
+              "Thiệt hại người, nhà, đất và hạ tầng; theo dõi cảnh báo, quy hoạch nơi ở tránh vùng nguy cơ, bảo vệ rừng"
+            ],
+            [
+              "Sương muối, rét hại",
+              "HG: thường 12–1 ở vùng cao; số ngày sương muối 1,7 tại Hoàng Su Phì,0,3–0,4 nơi thấp, chưa rõ kì trung bình",
+              "Hại cây, vật nuôi, sinh hoạt; chuẩn bị giữ ấm và phương án sản xuất theo hướng dẫn"
+            ],
+            [
+              "Nắng nóng, hạn hán",
+              "TQ: nguồn nêu 9 năm trước–3 năm sau;HG: thiếu nước mùa khô tại vùng cao nguyên đá",
+              "Thiếu nước, giảm năng suất, tăng nguy cơ cháy; bảo vệ rừng, dùng nước hợp lí, công trình trữ/tưới phù hợp"
+            ],
+            [
+              "Mưa đá, lốc",
+              "HG: thường 2–5, hay 4;0,2–0,3 ngày mưa đá/năm nhưng thiếu kì đo;TQ: thường 3–5",
+              "Hại cây trồng, nhà cửa; theo dõi dự báo, tránh nơi nguy cơ, kế hoạch bảo vệ người và tài sản"
+            ]
+          ],
+          "source": "HG8, tr.67–70;TQ8, tr.86–88 (PDF89–91)"
+        },
+        {
+          "id": "dia-ban-cu",
+          "type": "p",
+          "text": "Các địa bàn được HG 8 nêu gồm Đồng Văn, Xín Mần, Mèo Vạc, Yên Minh, Quản Bạ, Hoàng Su Phì; TQ 8 nêu Na Hang, Lâm Bình, Chiêm Hoá, Hàm Yên, Sơn Dương và Yên Sơn. Đó là phạm vi huyện trước sáp nhập trong tư liệu, không phải các xã cùng tên hiện nay và không thay bản đồ cảnh báo rủi ro đã xác minh.",
+          "source": "HG8, tr.67–69;TQ8, tr.87–88 (PDF90–91)"
+        },
+        {
+          "id": "anh-thien-tai",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-68-1.svg",
+              "caption": "Hình 5. Sau lũ quét ngày 28/6/2023 tại khu vực huyện Bắc Quang trước sáp nhập; nguồn Đài PT–TH Hà Giang.",
+              "source": "HG8",
+              "pdf": 68,
+              "bbox": [
+                45.7,
+                53.1,
+                269.0,
+                201.9
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg8-68-2.svg",
+              "caption": "Hình 6. Sạt lở quốc lộ 4 qua khu vực huyện Vị Xuyên trước sáp nhập; nguồn baohagiang.vn.",
+              "source": "HG8",
+              "pdf": 68,
+              "bbox": [
+                281.2,
+                53.9,
+                501.7,
+                201.4
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-91-1.svg",
+              "caption": "Hình 10.5. Ngập tại khu vực thành phố Tuyên Quang trước sáp nhập; nguồn tamttuyenquang.gov.vn theo bảng nguồn ảnh.",
+              "source": "TQ8",
+              "pdf": 91,
+              "bbox": [
+                77.0,
+                57.0,
+                280.0,
+                187.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-91-2.svg",
+              "caption": "Hình 10.6. Mưa đá tại khu vực huyện Yên Sơn trước sáp nhập; nguồn baotuyenquang.com.vn theo bảng nguồn ảnh.",
+              "source": "TQ8",
+              "pdf": 91,
+              "bbox": [
+                296.0,
+                57.0,
+                499.0,
+                185.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "su-kien",
+          "type": "table",
+          "head": [
+            "Thời gian, phạm vi nguồn",
+            "Dữ kiện được ghi"
+          ],
+          "rows": [
+            [
+              "Lũ tại Tuyên Quang 1971",
+              "Mức đỉnh 31,35 m; đoạn chưa xác định hệ cao độ/trạm đủ để áp nơi khác"
+            ],
+            [
+              "Mưa đá tại khu vực huyện Chiêm Hoá 2016",
+              "Đường kính hạt 4–8 cm theo ví dụ"
+            ],
+            [
+              "Lũ sông Phó Đáy tháng 7/2001",
+              "Thị trấn Sơn Dương trong nguồn ngập 1–4 m; hàng nghìn ha lúa, hoa màu và dân cư bị ảnh hưởng, thông tin gián đoạn"
+            ],
+            [
+              "Tuyên Quang trước sáp nhập 2021",
+              "9 đợt mưa vừa/to;7 đợt sạt lở, chủ yếu nhỏ; nguồn nêu thiệt hại người tại Na Hang tháng 8"
+            ],
+            [
+              "Rét năm 2011 tại Tuyên Quang trước sáp nhập",
+              "31 ngày rét đậm;4.641 trâu bò,348.186 kg mạ gieo và 7.240 ha lúa cấy bị thiệt hại theo nguồn"
+            ],
+            [
+              "Bắc Quang trong hình nguồn 28/6/2023",
+              "Ảnh quang cảnh sau lũ quét; không đủ kết luận vị trí chụp chính xác"
+            ]
+          ],
+          "source": "HG8, tr.68;TQ8, tr.87–88 (PDF90–91); Phương án ứng phó thiên tai2022 được sách dẫn"
+        },
+        {
+          "id": "khong-du-bao",
+          "type": "source_note",
+          "text": "Mô tả 12–14 trận lũ mỗi năm và các mùa thiên tai là khái quát nguồn chưa chỉ rõ chuỗi năm, không phải số sự kiện chắc chắn của năm hiện tại. Rủi ro cụ thể phải theo bản tin và hướng dẫn có thời gian.",
+          "source": "TQ8, tr.87 (PDF90)"
+        },
+        {
+          "id": "bang-nang-mua",
+          "type": "table",
+          "head": [
+            "Tháng",
+            "Nắng 2020 (giờ)",
+            "Nắng 2021 (giờ)",
+            "Mưa 2020 (mm)",
+            "Mưa 2021 (mm)"
+          ],
+          "rows": [
+            [
+              "Tổng",
+              "1.459,5",
+              "1.594,0",
+              "1.505,0",
+              "1.889,5"
+            ],
+            [
+              "1",
+              "41,1",
+              "75,2",
+              "22,2",
+              "6,2"
+            ],
+            [
+              "2",
+              "53,7",
+              "56,6",
+              "23,7",
+              "55,3"
+            ],
+            [
+              "3",
+              "36,3",
+              "38,4",
+              "84,8",
+              "23,1"
+            ],
+            [
+              "4",
+              "51,5",
+              "75,2",
+              "225,6",
+              "126,5"
+            ],
+            [
+              "5",
+              "195,8",
+              "231,6",
+              "260,7",
+              "266,6"
+            ],
+            [
+              "6",
+              "224,7",
+              "184,1",
+              "61,4",
+              "230,8"
+            ],
+            [
+              "7",
+              "183,6",
+              "221,1",
+              "257,9",
+              "203,6"
+            ],
+            [
+              "8",
+              "172,3",
+              "215,4",
+              "203,5",
+              "329,5"
+            ],
+            [
+              "9",
+              "144,2",
+              "194,5",
+              "263,4",
+              "236"
+            ],
+            [
+              "10",
+              "140,6",
+              "102,6",
+              "76,7",
+              "315,5"
+            ],
+            [
+              "11",
+              "148,9",
+              "79,8",
+              "24,4",
+              "88,8"
+            ],
+            [
+              "12",
+              "66,8",
+              "119,5",
+              "0,7",
+              "7,6"
+            ]
+          ],
+          "source": "TQ8, tr.87 (PDF90), bảng10.1–10.2; Niên giám thống kê tỉnh Tuyên Quang2021"
+        },
+        {
+          "id": "hoi-thien-tai",
+          "type": "question",
+          "text": "Kể loại hình, nguyên nhân điều kiện địa hình/mưa, thời gian, hậu quả và cách giảm rủi ro từ nguồn; liên hệ nơi ở bằng thông tin chính thức. So sánh nắng và mưa các tháng 10–12 trong từng năm ở bảng: có phải mọi tháng nhiều nắng đều ít mưa hơn không? Hai năm của một trạm chưa đủ kết luận xu thế khí hậu toàn tỉnh.",
+          "source": "HG8, tr.68,70;TQ8, tr.88 (PDF91)"
+        },
+        {
+          "id": "ung-pho",
+          "type": "p",
+          "text": "3. Giảm phát thải, thích ứng và giảm rủi ro. Giảm phát thải nhằm hạn chế nguyên nhân nóng lên; thích ứng giúp giảm thiệt hại trong điều kiện đã và sẽ thay đổi. Bảo vệ rừng có thể đóng góp cả hai nhưng không thay dự báo, quy hoạch và cảnh báo.",
+          "source": "HG8, tr.66–67;TQ8, tr.89–90 (PDF92–93)"
+        },
+        {
+          "id": "giai-phap",
+          "type": "table",
+          "head": [
+            "Mảng",
+            "Giải pháp nguồn"
+          ],
+          "rows": [
+            [
+              "Rừng, đất, hệ sinh thái",
+              "Bảo vệ rừng đầu nguồn/tự nhiên, phòng cháy, trồng và chăm sóc đúng nơi; canh tác bảo vệ đất; bảo tồn loài quý hiếm và sinh cảnh"
+            ],
+            [
+              "Sản xuất và nước",
+              "Giống phù hợp rét/hạn/sâu bệnh; điều chỉnh cơ cấu, thời vụ, tưới hiệu quả; quản lí lưu vực Lô/Gâm, nâng cấp công trình theo chuyên môn"
+            ],
+            [
+              "Năng lượng, nơi sống",
+              "Tiết kiệm điện/năng lượng, cân nhắc nguồn năng lượng phù hợp; khu dân cư xanh sạch, nước sạch và vệ sinh"
+            ],
+            [
+              "Dự báo, sinh kế và hợp tác",
+              "Nâng chất lượng dự báo; hỗ trợ vốn, bảo hiểm, giống, kỹ thuật theo chương trình; đào tạo nghề, sinh kế bền vững; giáo dục và truyền thông"
+            ]
+          ],
+          "source": "HG8, tr.66–69;TQ8, tr.89 (PDF92)"
+        },
+        {
+          "id": "thuy-dien",
+          "type": "source_note",
+          "text": "Nguồn coi thuỷ điện là lợi thế năng lượng; không hiểu khai thác tối đa là bỏ qua tác động môi trường, vận hành hồ và an toàn. Các chương trình hỗ trợ phải kiểm tra văn bản, đối tượng, thời hạn hiện hành.",
+          "source": "TQ8, tr.89 (PDF92)"
+        },
+        {
+          "id": "anh-giai-phap",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-67-1.svg",
+              "caption": "Hình 3. Trồng rừng tại địa bàn xã Bạch Ngọc, huyện Vị Xuyên trước sáp nhập; nguồn baohagiang.vn.",
+              "source": "HG8",
+              "pdf": 67,
+              "bbox": [
+                45.4,
+                254.4,
+                263.5,
+                387.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg8-67-2.svg",
+              "caption": "Hình 4. Thuỷ lợi tại địa bàn xã Vĩ Thượng, huyện Quang Bình trước sáp nhập; nguồn baohagiang.vn.",
+              "source": "HG8",
+              "pdf": 67,
+              "bbox": [
+                284.2,
+                254.3,
+                500.3,
+                388.8
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg8-69-1.svg",
+              "caption": "Hình 7. Chuyển diện tích lúa sang ngô tại khu vực huyện Hoàng Su Phì trước sáp nhập; nguồn baohagiang.vn.",
+              "source": "HG8",
+              "pdf": 69,
+              "bbox": [
+                44.2,
+                367.4,
+                268.1,
+                555.8
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg8-69-2.svg",
+              "caption": "Hình 8. Hồ chứa Pải Lủng tại khu vực huyện Mèo Vạc trước sáp nhập; ảnh Nguyễn Quang Chung.",
+              "source": "HG8",
+              "pdf": 69,
+              "bbox": [
+                288.0,
+                366.4,
+                501.3,
+                554.8
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-93-1.svg",
+              "caption": "Hình 10.7. Trồng rừng; nguồn snntuyenquang.gov.vn theo bảng nguồn ảnh.",
+              "source": "TQ8",
+              "pdf": 93,
+              "bbox": [
+                74.0,
+                61.0,
+                280.0,
+                191.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-93-2.svg",
+              "caption": "Hình 10.8. Tưới nhỏ giọt tại địa bàn phường Ỷ La, thành phố Tuyên Quang trong nguồn (địa danh trước sáp nhập); nguồn baotuyenquang.com.vn theo bảng nguồn ảnh.",
+              "source": "TQ8",
+              "pdf": 93,
+              "bbox": [
+                299.0,
+                61.0,
+                504.0,
+                191.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-giai-phap",
+          "type": "question",
+          "text": "Nêu việc bảo vệ rừng, phủ xanh phù hợp địa phương; đề xuất ứng phó rét cho gia đình bằng hướng dẫn đã kiểm chứng. Lập sơ đồ các biện pháp, giải thích giảm phát thải/thích ứng; không tự chọn giống, hoá chất hoặc thiết kế hồ đập từ bài học.",
+          "source": "HG8, tr.67;TQ8, tr.90 (PDF93)"
+        },
+        {
+          "id": "truoc-trong-sau",
+          "type": "table",
+          "head": [
+            "Giai đoạn",
+            "Việc học sinh có thể tập trong mô phỏng",
+            "Phần người lớn/chuyên môn thực hiện"
+          ],
+          "rows": [
+            [
+              "Trước mùa mưa bão",
+              "Theo dõi thông báo; cùng chuẩn bị giấy tờ, sách trong túi kín, vật dụng, nước và thực phẩm theo kế hoạch gia đình",
+              "Chằng chống nhà, kiểm tra điện, phương án sơ tán; không giao học sinh leo mái, sửa điện hay tự dùng thuốc"
+            ],
+            [
+              "Khi bão/mưa nguy hiểm",
+              "Ở nơi trú an toàn đã được hướng dẫn, nghe người phụ trách và thông báo; tránh cây, cột điện và nơi có nguy cơ đổ/sạt",
+              "Tổ chức di chuyển theo phương án; không để học sinh tự về qua vùng nguy hiểm"
+            ],
+            [
+              "Sau bão",
+              "Chỉ trở lại và làm việc nhẹ khi được xác nhận an toàn; tránh dây, ổ điện và cột đổ; dùng nước, thực phẩm an toàn, giữ vệ sinh theo hướng dẫn",
+              "Kiểm tra điện/công trình và xử lí hư hỏng nguy hiểm; hỗ trợ vệ sinh, phòng bệnh theo chuyên môn"
+            ]
+          ],
+          "source": "TQ8, tr.91–92 (PDF94–95); biên tập hoạt động vừa sức"
+        },
+        {
+          "id": "an-toan-set",
+          "type": "updated_evidence",
+          "title": "⚡ Hướng dẫn đối chiếu trước khi thực hành",
+          "text": "Tài liệu trên cổng phòng chống thiên tai nhấn mạnh chuẩn bị nơi trú trước dông, tìm công trình phù hợp; tránh trú dưới cây đơn độc, khu vực cao trống, đồ kim loại và đường dây điện. Trong nhà, tránh cửa sổ, thiết bị có dây và nơi ẩm; việc ngắt thiết bị phải làm trước dông và do người có trách nhiệm. Bài chỉ dùng trao đổi tình huống trong lớp; không ra ngoài thử tư thế giữa dông, không tự cấp cứu nếu chưa được huấn luyện.",
+          "source_name": "Cổng thông tin phòng chống thiên tai, Quy tắc chống sét bảo vệ con người; trang không xác định ngày ban hành",
+          "source_url": "https://phongchongthientai.mard.gov.vn/Pages/quy-tac-chong-set-bao-ve-con-nguoi.aspx",
+          "checked_at": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "so-do",
+          "type": "question",
+          "text": "Vẽ sơ đồ biểu hiện–nguyên nhân–tác động–ứng phó, giữ nhãn quan trắc/kịch bản và phạm vi hai nguồn.",
+          "source": "HG8, tr.70"
+        },
+        {
+          "id": "bang-tong-hop",
+          "type": "question",
+          "text": "Lập bảng thiên tai – thời gian – đặc điểm/tác động – biện pháp; chỉ ghi nơi có căn cứ, đánh dấu chỗ cần xác minh.",
+          "source": "HG8, tr.70"
+        },
+        {
+          "id": "ke-hoach-truyen-thong",
+          "type": "question",
+          "text": "Chọn hình thức: tờ rơi, báo tường, kịch, trình diễn trang phục; hoặc trồng/chăm cây, đồ dùng từ vật liệu tái chế, sản phẩm thân thiện môi trường. Kế hoạch ghi nhóm, tên, mục tiêu, thời gian/địa điểm, trình tự, lưu ý an toàn, chuẩn bị và bảng phân công nhiệm vụ–thời gian–thành viên. Trình bày, góp ý, chỉnh sửa, thực hiện phù hợp và báo cáo kết quả/cảm nhận. Không coi dự kiến là việc đã hoàn thành.",
+          "source": "TQ8, tr.90–91 (PDF93–94)"
+        },
+        {
+          "id": "mo-phong",
+          "type": "question",
+          "text": "Chọn và mô phỏng bước trước–trong–sau bão trong lớp theo kế hoạch giáo viên. Với sét, sạt lở, chỉ diễn tập ở nơi an toàn với hướng dẫn đã xác minh; không tạo tình huống nguy hiểm thật hoặc ra vùng có cảnh báo.",
+          "source": "TQ8, tr.91–92 (PDF94–95)"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "du-an-nuoc",
+          "type": "question",
+          "text": "Chọn một nhiệm vụ: đề xuất ý tưởng sử dụng, trữ nước mùa khô có căn cứ hoặc thiết kế áp phích khí hậu/thiên tai. Ghi mục tiêu, điều kiện, giới hạn; không thử uống nước chưa xử lí hay tự xây công trình từ ý tưởng.",
+          "source": "HG8, tr.70"
+        },
+        {
+          "id": "luyen-ky-nang",
+          "type": "question",
+          "text": "Tìm hiểu kỹ năng tự bảo vệ khi dông sét, sạt lở từ nguồn cơ quan chuyên môn; báo giáo viên kiểm tra trước khi mô phỏng. Nêu nơi nhận thông báo, người hỗ trợ và cách làm theo phương án của trường/gia đình.",
+          "source": "TQ8, tr.92 (PDF95)"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-quan-trac",
+      "type": "single",
+      "q": "Bằng chứng nào phù hợp để xem xét xu hướng khí hậu?",
+      "options": [
+        "Một buổi trưa nóng",
+        "Chuỗi đo nhiều năm có địa điểm, phương pháp, thời kì rõ",
+        "Một bức ảnh lũ chưa ghi ngày"
+      ],
+      "answer": 1,
+      "source": "HG8, tr.64;TQ8, tr.84–85 (PDF87–88)",
+      "explain": "Không kết luận xu hướng từ một sự kiện."
+    },
+    {
+      "id": "quiz-kich-ban",
+      "type": "tf",
+      "q": "Phân biệt loại thông tin.",
+      "items": [
+        "Mức tăng 4°C trong đoạn kịch bản là nhiệt độ đã đo hiện nay tại tỉnh mới.",
+        "Bảng giờ nắng 2020–2021 là dữ liệu trạm, cần giữ đơn vị và thời gian."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "TQ8, tr.85,87 (PDF88,90)",
+      "explain": "Kịch bản thiếu điều kiện không phải dự báo chắc chắn; dữ liệu trạm không tự đại diện toàn tỉnh."
+    },
+    {
+      "id": "quiz-ung-pho",
+      "type": "multiple",
+      "q": "Việc phù hợp với bài học.",
+      "options": [
+        "Dùng điện, nước tiết kiệm",
+        "Tự ra suối xem lũ để quay video",
+        "Theo dõi cảnh báo và phương án của nhà trường",
+        "Tự sửa điện sau ngập"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "source": "HG8, tr.66–69;TQ8, tr.89–92 (PDF92–95)",
+      "explain": "Thực hành vừa sức, không tiếp cận vùng nguy hiểm."
+    },
+    {
+      "id": "quiz-truyen-thong",
+      "type": "order",
+      "q": "Sắp xếp các bước truyền thông.",
+      "items": [
+        "Chọn mục tiêu, hình thức và lập kế hoạch",
+        "Trình bày, góp ý, hoàn thiện kế hoạch",
+        "Thực hiện theo phương án được hướng dẫn",
+        "Báo cáo kết quả thực tế và cảm nhận"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "source": "TQ8, tr.90–91 (PDF93–94)",
+      "explain": "Báo cáo phân biệt dự kiến với kết quả."
+    },
+    {
+      "id": "quiz-bang-mua",
+      "type": "single",
+      "q": "Trong bảng trạm, lượng mưa tháng 10 năm 2021 là bao nhiêu?",
+      "options": [
+        "315,5 mm",
+        "102,6 mm",
+        "7,6 mm"
+      ],
+      "answer": 0,
+      "source": "TQ8, tr.87 (PDF90), bảng10.2",
+      "explain": "315,5 mm là mưa;102,6 là số giờ nắng cùng tháng, không đổi đơn vị."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ khí hậu và kế hoạch truyền thông",
+    "prompt": "Nộp sơ đồ, bảng thiên tai và kế hoạch/sản phẩm nhóm có nguồn, thời gian, phân công, giới hạn dữ liệu. Ghi rõ phần đã thực hiện. Giáo viên đánh giá căn cứ, an toàn, phân biệt quan trắc–kịch bản và hợp tác; không tự chấm nhận định mở.",
+    "source": "HG8, tr. 63–70; TQ8, tr. 83–92",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq8-86-1.svg",
+    "caption": "Hình 10.1. Mưa lũ tại khu vực huyện Lâm Bình trước sáp nhập; nguồn tuyenquangtv.vn theo bảng nguồn ảnh.",
+    "source": "TQ8",
+    "pdf": 86,
+    "bbox": [
+      129.0,
+      479.0,
+      483.0,
+      667.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG8.9",
+      "source_activity": "HG 8, tr.63;TQ 8, tr.83 (PDF 86) · Hai bạn trong hình nhận xét mùa hè nóng hơn, mùa đông lạnh hơn rồi quy cho biến ",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.9",
+      "source_activity": "HG 8, tr.64 · Trình bày biểu hiện được tư liệu nêu. Muốn kiểm tra ví dụ nơi ở, em cần chuỗi đo",
+      "target": "hoi-bieu-hien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.9",
+      "source_activity": "HG 8, tr.65;TQ 8, tr.86 (PDF 89) · Dựa thông tin và ảnh, phân biệt nguồn phát thải với yếu tố làm tăng tính dễ bị t",
+      "target": "hoi-nguyen-nhan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.9",
+      "source_activity": "HG 8, tr.66;TQ 8, tr.86 (PDF 89) · Lập hai cột biểu hiện–hậu quả từ nguồn và ảnh. Nêu ví dụ tác động tới nông nghiệ",
+      "target": "hoi-tac-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.9",
+      "source_activity": "HG 8, tr.68,70;TQ 8, tr.88 (PDF 91) · Kể loại hình, nguyên nhân điều kiện địa hình/mưa, thời gian, hậu quả và cách giả",
+      "target": "hoi-thien-tai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.9",
+      "source_activity": "HG 8, tr.67;TQ 8, tr.90 (PDF 93) · Nêu việc bảo vệ rừng, phủ xanh phù hợp địa phương; đề xuất ứng phó rét cho gia đ",
+      "target": "hoi-giai-phap",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.9",
+      "source_activity": "HG 8, tr.70 · Vẽ sơ đồ biểu hiện–nguyên nhân–tác động–ứng phó, giữ nhãn quan trắc/kịch bản và ",
+      "target": "so-do",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.9",
+      "source_activity": "HG 8, tr.70 · Lập bảng thiên tai – thời gian – đặc điểm/tác động – biện pháp; chỉ ghi nơi có c",
+      "target": "bang-tong-hop",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.10",
+      "source_activity": "TQ 8, tr.90–91 (PDF 93–94) · Chọn hình thức: tờ rơi, báo tường, kịch, trình diễn trang phục; hoặc trồng/chăm ",
+      "target": "ke-hoach-truyen-thong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.10",
+      "source_activity": "TQ 8, tr.91–92 (PDF 94–95) · Chọn và mô phỏng bước trước–trong–sau bão trong lớp theo kế hoạch giáo viên. Với",
+      "target": "mo-phong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.9",
+      "source_activity": "HG 8, tr.70 · Chọn một nhiệm vụ: đề xuất ý tưởng sử dụng, trữ nước mùa khô có căn cứ hoặc thiế",
+      "target": "du-an-nuoc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.10",
+      "source_activity": "TQ 8, tr.92 (PDF95) · Tìm hiểu kỹ năng tự bảo vệ khi dông sét, sạt lở từ nguồn cơ quan chuyên môn; báo",
+      "target": "luyen-ky-nang",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "TQ 8.10 kết thúcPDF95/số in 92. PDF96 thuật ngữ,97–98 nguồn ảnh,99 xuất bản,100–101 cuối sách không phải nội dung chương.",
+    "HG 8 bảng tiêu đề 1961–2020 nhưng cột cuối 2011–2022; giữ chờ đối chiếu. BảngTQ 10.1–10.2 đọc trực tiếpscan, không dùng OCR sai số.",
+    "Bổ sung IPCC và hướng dẫn phòng chống thiên tai từ nguồn chính thức đã đọc qua truy xuất; không tạo bản đồ điểm chụp, video, bản tin thời tiết hoặc huấn luyện cấp cứu giả."
+  ]
+}

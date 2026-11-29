@@ -1,0 +1,518 @@
+{
+  "schema": 2,
+  "key": "l8-bao-ve-moi-truong",
+  "grade": 8,
+  "title": "Bảo vệ môi trường và hành động của học sinh",
+  "topic_id": "L8-moi-truong",
+  "category": "",
+  "subtitle": "Quan sát có căn cứ, hiểu số đo và hành động vừa sức để giữ môi trường sống.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG8",
+      "unit": "HG8.10",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 8",
+      "pages": "71–75",
+      "pdf": [
+        71,
+        72,
+        73,
+        74,
+        75
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nêu biểu hiện, nguyên nhân và tác động của ô nhiễm đất, nước, không khí trong tư liệu; giải thích ý nghĩa bảo vệ môi trường; đề xuất, thực hiện việc phù hợp và truyền thông có căn cứ.",
+          "source": "HG8, tr.71"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Nêu biểu hiện môi trường bị ảnh hưởng và hậu quả em biết. Phân biệt quan sát rác, mùi, bụi với kết quả đo chất ô nhiễm; không thử ngửi sát, nếm hoặc tiếp xúc mẫu nguy hiểm.",
+          "source": "HG8, tr.71"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "khai-quat",
+          "type": "p",
+          "text": "1. Đọc tư liệu môi trường. Sách dẫn Báo cáo tổng hợp quy hoạch Hà Giang giai đoạn 2021–2030, tầm nhìn 2050: môi trường nhìn chung được mô tả còn tốt, nhưng một số vùng khai khoáng, sản xuất, làng nghề, đô thị có nguy cơ ô nhiễm. Đây là nhận định theo thời điểm nguồn và phạm vi tỉnh trước sáp nhập; không phải chứng nhận chất lượng hiện tại.",
+          "source": "HG8, tr.71"
+        },
+        {
+          "id": "dat",
+          "type": "p",
+          "text": "1.1. Đất. Xói mòn, khô hạn, kết vón, đá ong hoá được nêu là quá trình làm suy thoái: kết cấu bị ảnh hưởng, mất dinh dưỡng, bạc màu, hoang hoá, giảm hiệu quả sản xuất. Đất suy thoái và đất ô nhiễm là các khái niệm liên quan nhưng không đồng nhất. Nguy cơ nguồn thải còn từ khai/chế biến khoáng sản, chôn lấp rác, chuyên canh nông nghiệp và làng nghề.",
+          "source": "HG8, tr.71–72"
+        },
+        {
+          "id": "bang-dat",
+          "type": "table",
+          "head": [
+            "Dữ kiện nguồn",
+            "Giá trị",
+            "Giới hạn"
+          ],
+          "rows": [
+            [
+              "Đất suy thoái nặng",
+              "26,27% diện tích tự nhiên",
+              "Đoạn chưa nêu năm đo, tiêu chí đầy đủ"
+            ],
+            [
+              "Đất suy thoái nhẹ",
+              "17,7% diện tích tự nhiên",
+              "Không suy ra phần còn lại đều an toàn"
+            ],
+            [
+              "Các địa bàn được nêu",
+              "Hoàng Su Phì, Vị Xuyên, Xín Mần, Yên Minh, Bắc Mê",
+              "Phạm vi huyện trước sáp nhập, không chuyển thành xã cùng tên"
+            ]
+          ],
+          "source": "HG8, tr.71"
+        },
+        {
+          "id": "nuoc",
+          "type": "p",
+          "text": "1.2. Nước. Nguồn đánh giá nhiều sông suối có thể phục vụ tưới, nhưng một số điểm chịu áp lực sản xuất, khoáng sản, chăn nuôi và sinh hoạt. Phù hợp tưới không đồng nghĩa an toàn để uống. Quan trắc tại điểm cụ thể không thay kết luận mọi đoạn sông, mọi thời điểm.",
+          "source": "HG8, tr.72–73"
+        },
+        {
+          "id": "quan-trac-nuoc",
+          "type": "table",
+          "head": [
+            "Điểm/phạm vi được nguồn nêu",
+            "Thời gian",
+            "Nội dung ghi trong nguồn"
+          ],
+          "rows": [
+            [
+              "Khu vực xã Ngọc Linh, mỏ manganese",
+              "2020",
+              "BOD5, COD vượt giới hạn theo báo cáo được sách dẫn"
+            ],
+            [
+              "Cầu 3/2 sông Miện",
+              "2019–2020",
+              "BOD5, COD và một số thông số TSS, NH₄⁺, NO₂⁻ được nêu vượt giới hạn"
+            ],
+            [
+              "Sông Chảy và phụ lưu",
+              "2010–2020",
+              "Nhìn chung nhiều điểm dưới giới hạn; có ngoại lệ"
+            ],
+            [
+              "Cầu Suối Đỏ và Cốc Pài, khu vực huyện Xín Mần trước sáp nhập",
+              "2010–2013; đợt 1/2011 được nêu riêng",
+              "Nguồn ghi TSS, COD, BOD5 tới 10,9 lần giới hạn tại Suối Đỏ và kim loại nặng 1,1–3,4 lần ở một số thời điểm"
+            ],
+            [
+              "Khảo sát 168 trang trại",
+              "2018",
+              "20.877,8 kg chất thải rắn/ngày trong nhóm khảo sát"
+            ]
+          ],
+          "source": "HG8, tr.72–73"
+        },
+        {
+          "id": "can-tham-so",
+          "type": "source_note",
+          "text": "Đoạn không kèm đủ quy chuẩn, mục đích sử dụng nước, kim loại cụ thể và kết quả từng mẫu; không dùng tỉ số 10,9 hoặc 1,1–3,4 để đánh giá nước hiện tại. Không ngoại suy lượng thải 168 trang trại thành toàn tỉnh mới. Địa chỉ trong bảng giữ bối cảnh quan trắc trước sáp nhập.",
+          "source": "HG8, tr.72–73"
+        },
+        {
+          "id": "anh-rac",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-72-1.svg",
+              "caption": "Hình 1. Rác bên suối tại địa bàn xã Đồng Yên, huyện Bắc Quang trong nguồn (địa danh trước sáp nhập); nguồn baohagiang.vn.",
+              "source": "HG8",
+              "pdf": 72,
+              "bbox": [
+                105.24,
+                326.35,
+                443.26,
+                527.11
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "thuat-ngu",
+          "type": "table",
+          "head": [
+            "Kí hiệu",
+            "Cách hiểu khi đọc dữ liệu"
+          ],
+          "rows": [
+            [
+              "BOD5",
+              "Nhu cầu oxygen sinh hoá trong phép thử 5 ngày; không phải lượng mọi phân tử oxygen trong mẫu"
+            ],
+            [
+              "COD",
+              "Nhu cầu oxygen hoá học, thể hiện khả năng tiêu thụ oxygen qua oxi hoá hoá học"
+            ],
+            [
+              "TSS",
+              "Tổng chất rắn lơ lửng; không đồng nhất số đo độ đục"
+            ],
+            [
+              "NH₄⁺ và NH₃",
+              "Ion ammonium và ammonia là hai dạng khác nhau, có cân bằng trong nước"
+            ],
+            [
+              "NO₂⁻",
+              "Ion nitrite, khác nitrate NO₃⁻"
+            ],
+            [
+              "TSP",
+              "Bụi lơ lửng tổng số trong không khí; khác chỉ số chất rắn lơ lửng trong nước"
+            ]
+          ],
+          "source": "HG8, tr.72–73; các chú giải sai được đối chiếu ở hộp nguồn bổ sung"
+        },
+        {
+          "id": "doi-chieu-oxygen",
+          "type": "updated_evidence",
+          "title": "🔬 Đối chiếu thuật ngữ oxygen",
+          "text": "EPA phân biệt oxygen hoà tan với BOD, COD: hai chỉ tiêu sau mô tả khả năng tiêu thụ oxygen qua quá trình sinh học và oxi hoá hoá học. Không gọi BOD là một đơn vị; phải đọc kết quả cùng đơn vị, phương pháp và điều kiện thử.",
+          "source_name": "Cơ quan Bảo vệ Môi trường Hoa Kỳ (EPA), Dissolved Oxygen",
+          "source_url": "https://www.epa.gov/caddis/dissolved-oxygen",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "doi-chieu-amoni",
+          "type": "updated_evidence",
+          "title": "🧪 Sửa chú giải dễ nhầm",
+          "text": "USGS mô tả ammonia NH₃ và ammonium NH₄⁺ cùng tồn tại trong nước, tỉ lệ phụ thuộc pH, nhiệt độ. Vì vậy không chép NH₄⁺ là chất khí có mùi khai. Chú giải này dùng để đọc dữ liệu, không hướng dẫn học sinh tự thử hoá chất.",
+          "source_name": "USGS, Ammonia or Ammonium,7/3/2025",
+          "source_url": "https://www.usgs.gov/media/images/ammonia-or-ammonium",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "doi-chieu-do-duc",
+          "type": "updated_evidence",
+          "title": "💧 Phân biệt chất rắn với độ đục",
+          "text": "Tài liệu USGS giải thích độ đục là đặc trưng quang học; chất rắn lơ lửng có thể góp vào độ đục nhưng không quy trực tiếp số đo độ đục thành khối lượng chất rắn trong mọi mẫu. Không dùng cảm giác nước trong để xác nhận an toàn.",
+          "source_name": "USGS, National Field Manual, Turbidity,1998",
+          "source_url": "https://pubs.usgs.gov/twri/twri9a6/twri9a67/twri9a_Section6.7.pdf",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "khong-khi",
+          "type": "p",
+          "text": "1.3. Không khí. Sách nêu bụi cục bộ tăng tại giao thông, cơ sở sản xuất, khai mỏ. Ví dụ điểm đường vào mỏ đá tổ 5 phường Ngọc Hà năm 2016 có 0,378 mg/m³; đợt 1 năm 2020 nêu trạm nghiền xi măng Bắc Quang, cụm công nghiệp Nam Quang, Quảng trường 26/3 và Cầu Mè. Đó là tên, phạm vi tại thời điểm quan trắc; chưa đủ xác nhận nồng độ, giới hạn áp dụng hiện nay.",
+          "source": "HG8, tr.73"
+        },
+        {
+          "id": "anh-cong-truong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-73-1.svg",
+              "caption": "Hình 2. Tư liệu công trường xây dựng phản ánh việc kiểm soát tác động môi trường chưa tốt; nguồn baohagiang.vn.",
+              "source": "HG8",
+              "pdf": 73,
+              "bbox": [
+                71.47,
+                376.85,
+                474.19,
+                599.81
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "suc-khoe",
+          "type": "updated_evidence",
+          "title": "🫁 Bằng chứng sức khoẻ có nguồn",
+          "text": "WHO nêu phơi nhiễm ô nhiễm không khí ngoài trời có thể gây bệnh tim mạch, hô hấp và ung thư, trong đó có ung thư phổi. Đây là kết luận sức khoẻ cộng đồng, không đủ để chẩn đoán một người hoặc quy một bệnh tại địa phương cho một điểm ô nhiễm chỉ từ ảnh.",
+          "source_name": "WHO, Ambient (outdoor) air pollution,24/10/2024",
+          "source_url": "https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "khong-quy-ket-benh",
+          "type": "source_note",
+          "text": "Nguồn gốc còn liệt kê nhiều bệnh ở đoạn chất thải chăn nuôi và không khí nhưng thiếu bằng chứng liên kết từng tác nhân, mức phơi nhiễm, bệnh cụ thể. Không dùng danh sách ấy làm khẳng định mọi ô nhiễm đều gây mọi bệnh hoặc câu hỏi chẩn đoán.",
+          "source": "HG8, tr.73"
+        },
+        {
+          "id": "hoi-thuc-trang",
+          "type": "question",
+          "text": "Nêu biểu hiện ô nhiễm/suy thoái ở từng thành phần, nguyên nhân và tác động tới sản xuất, đời sống; minh hoạ bằng điểm, thời gian trong bảng. Điều gì cần kiểm chứng trước khi nói về nơi ở hiện nay?",
+          "source": "HG8, tr.74"
+        },
+        {
+          "id": "y-nghia",
+          "type": "p",
+          "text": "2. Ý nghĩa và hành động. Tư liệu Nặm Đăm kể sau tuyên truyền, người dân thu gom rác, bố trí chuồng trại hợp lí, không thả rông, có nhà vệ sinh; điều kiện sống được cải thiện. Tư liệu trồng rừng nêu chăm sóc, bảo vệ rừng hỗ trợ không khí, đất, dòng chảy, sinh kế. Đoạn “hàng trăm hecta” thiếu kì và phạm vi để làm thống kê mới.",
+          "source": "HG8, tr.74"
+        },
+        {
+          "id": "lop-may",
+          "type": "p",
+          "text": "Tình huống lớp Mẩy nêu làm vệ sinh và phát tờ rơi, nhưng việc tự nhặt bao bì, chai lọ chứa hoá chất độc hại cần thay trong hoạt động thực hành: học sinh chỉ làm việc nhẹ với rác thông thường do giáo viên kiểm tra, báo người có trách nhiệm về bao gói hoá chất; không chạm, mở, đốt, chôn hay tái dùng. Mục tiêu học tập bảo vệ môi trường được giữ.",
+          "source": "HG8, tr.74; biên tập điều kiện an toàn"
+        },
+        {
+          "id": "bao-goi",
+          "type": "updated_evidence",
+          "title": "♻️ Học liệu đối chiếu về bao gói thuốc bảo vệ thực vật",
+          "text": "Văn bản hợp nhất hướng dẫn bao gói sau sử dụng cần để riêng, chuyển vào hệ thống thu gom và đơn vị xử lí phù hợp; người thu gom có yêu cầu an toàn, bảo hộ. Vì vậy hoạt động lớp không giao học sinh xử lí bao gói nguy hại; khi phát hiện cần báo giáo viên, người phụ trách.",
+          "source_name": "Bộ Nông nghiệp và Môi trường,40/VBHN-BNNMT 2025, Điều 3–6; bản trên cổng Cục Trồng trọt và BVTV",
+          "source_url": "https://www.ppd.gov.vn/FileUpload/Documents/250813_tt_gom_bao_bi.pdf",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "hoi-y-nghia",
+          "type": "question",
+          "text": "Những việc trong ba thông tin đem lại lợi ích gì? Nếu tham gia hoạt động lớp Mẩy, em sẽ điều chỉnh phần nhặt chai lọ hoá chất ra sao để phù hợp?",
+          "source": "HG8, tr.74"
+        },
+        {
+          "id": "trach-nhiem",
+          "type": "p",
+          "text": "3. Trách nhiệm học sinh. Giữ trường xanh sạch đẹp, bỏ rác đúng nơi, giảm rác, chăm cây; không xả nước thải ra đường và nơi công cộng, giữ nhà tiêu hợp vệ sinh, nhắc người thân cùng làm. Thu gom, xử lí nước thải cần đúng hệ thống phù hợp, không mặc định đổ vào cống là đã xử lí. Công việc xây/sửa bể và chất thải nguy hại thuộc người lớn, đơn vị có trách nhiệm.",
+          "source": "HG8, tr.74–75"
+        },
+        {
+          "id": "hoi-trach-nhiem",
+          "type": "question",
+          "text": "Liệt kê việc em có thể làm, người phối hợp và điều kiện an toàn. Nêu việc không nên tự làm dù nhằm bảo vệ môi trường.",
+          "source": "HG8, tr.75"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "y-kien",
+          "type": "question",
+          "text": "Giải thích các ý: bảo vệ môi trường là trách nhiệm chung; ô nhiễm vùng cao không thể khắc phục; phá rừng lấy đất không ảnh hưởng môi trường. Phân tích hành vi và giải pháp cụ thể, tránh đổ lỗi cho phong tục hoặc toàn cộng đồng.",
+          "source": "HG8, tr.75"
+        },
+        {
+          "id": "hanh-vi",
+          "type": "question",
+          "text": "Nhận xét: nhà A. vứt rác từ đồi ra rừng; bà H. đốt rừng làm nương; bác G. quét đường mỗi ngày. Nêu tác động, cách thay đổi và công việc vừa sức, không trực tiếp tiếp cận đám cháy.",
+          "source": "HG8, tr.75"
+        },
+        {
+          "id": "hut-thuoc",
+          "type": "question",
+          "text": "Trên xe đông người, ông B. hút thuốc, N. muốn nhắc nhưng ngại. Đề xuất lời nhắc lịch sự, nhờ người lớn/phụ xe hỗ trợ; không tranh cãi hoặc tự gây xung đột.",
+          "source": "HG8, tr.75"
+        },
+        {
+          "id": "vat-nuoi",
+          "type": "question",
+          "text": "X. biết người hàng xóm định ném xác lợn ốm chết xuống sông. X. nên trao đổi, báo người lớn và người phụ trách thú y/địa phương để xử lí; không tự mang, mổ hoặc chôn xác theo suy đoán. Phân biệt điều biết trực tiếp với lời đồn.",
+          "source": "HG8, tr.75"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "du-an",
+          "type": "question",
+          "text": "Nhóm xây dựng dự án nhỏ: chọn vấn đề có thể quan sát an toàn, mục tiêu, việc làm, phân công, thời gian, cách thu gom đúng nơi và minh chứng trước/sau không gây xâm phạm riêng tư. Giáo viên kiểm tra trước khi thực hiện; báo cáo phần thực tế, phần chưa làm và điều chỉnh.",
+          "source": "HG8, tr.75"
+        },
+        {
+          "id": "poster",
+          "type": "question",
+          "text": "Sưu tầm ảnh có phép và nguồn, thiết kế poster bảo vệ môi trường: thông điệp rõ, hành động cụ thể, căn cứ, người hỗ trợ. Không dùng ảnh để quy kết cơ sở hoặc cá nhân đang vi phạm khi chưa có xác minh.",
+          "source": "HG8, tr.75"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-quan-trac",
+      "type": "tf",
+      "q": "Đọc dữ liệu môi trường.",
+      "items": [
+        "Số 20.877,8 kg/ngày thuộc khảo sát 168 trang trại năm 2018 trong nguồn.",
+        "Ảnh suối có rác đủ chứng minh mọi nguồn nước hiện nay không thể dùng."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "HG8, tr.72–73",
+      "explain": "Giữ mẫu khảo sát, thời kì; kết luận nước cần phép đo, mục đích sử dụng."
+    },
+    {
+      "id": "quiz-hanh-dong",
+      "type": "multiple",
+      "q": "Việc phù hợp với học sinh.",
+      "options": [
+        "Chăm cây và nhặt rác thông thường theo hướng dẫn",
+        "Tự nhặt chai thuốc độc hại để làm đồ tái chế",
+        "Báo giáo viên khi phát hiện bao gói hoá chất",
+        "Tự xử lí xác vật nuôi chết"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "source": "HG8, tr.74–75;40/VBHN-BNNMT2025, Điều3–6",
+      "explain": "Giữ mục tiêu bảo vệ môi trường, tránh tiếp xúc chất nguy hại."
+    },
+    {
+      "id": "quiz-amoni",
+      "type": "single",
+      "q": "Kí hiệuNH₄⁺ trong bảng được hiểu thế nào?",
+      "options": [
+        "Ion ammonium, khác ammonia NH₃",
+        "Tên chung của mọi chất khí mùi khai",
+        "Số đo bụi trong không khí"
+      ],
+      "answer": 0,
+      "source": "HG8, tr.72;USGS,7/3/2025",
+      "explain": "Không chép nhầm NH₄⁺ thành chất khí."
+    },
+    {
+      "id": "quiz-du-an",
+      "type": "order",
+      "q": "Sắp xếp dự án lớp.",
+      "items": [
+        "Chọn vấn đề, căn cứ và điều kiện an toàn",
+        "Lập kế hoạch, phân công, được giáo viên hướng dẫn",
+        "Thực hiện phần vừa sức và ghi nhận thực tế",
+        "Báo cáo, nhận xét và điều chỉnh"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "source": "HG8, tr.75; hoạt động dự án được biên tập",
+      "explain": "Không ghi kế hoạch dự kiến thành kết quả đã làm."
+    }
+  ],
+  "assignment": {
+    "title": "Dự án nhỏ và poster môi trường",
+    "prompt": "Nộp kế hoạch, sản phẩm hoặc báo cáo phần đã thực hiện; có nguồn, thời gian, phân công và cách bảo đảm an toàn. Giáo viên đánh giá căn cứ, giải pháp, hợp tác và trình bày, không tự chấm nhận định mở bằng từ khoá.",
+    "source": "HG8, tr. 71–75",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg8-72-1.svg",
+    "caption": "Hình 1. Rác bên suối tại địa bàn xã Đồng Yên, huyện Bắc Quang trong nguồn (địa danh trước sáp nhập); nguồn baohagiang.vn.",
+    "source": "HG8",
+    "pdf": 72,
+    "bbox": [
+      105.24,
+      326.35,
+      443.26,
+      527.11
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG8.10",
+      "source_activity": "HG 8, tr.71 · Nêu biểu hiện môi trường bị ảnh hưởng và hậu quả em biết. Phân biệt quan sát rác",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.10",
+      "source_activity": "HG 8, tr.74 · Nêu biểu hiện ô nhiễm/suy thoái ở từng thành phần, nguyên nhân và tác động tới s",
+      "target": "hoi-thuc-trang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.10",
+      "source_activity": "HG 8, tr.74 · Những việc trong ba thông tin đem lại lợi ích gì? Nếu tham gia hoạt động lớp Mẩy",
+      "target": "hoi-y-nghia",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.10",
+      "source_activity": "HG 8, tr.75 · Liệt kê việc em có thể làm, người phối hợp và điều kiện an toàn. Nêu việc không ",
+      "target": "hoi-trach-nhiem",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.10",
+      "source_activity": "HG 8, tr.75 · Giải thích các ý: bảo vệ môi trường là trách nhiệm chung; ô nhiễm vùng cao không",
+      "target": "y-kien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.10",
+      "source_activity": "HG 8, tr.75 · Nhận xét: nhà A. vứt rác từ đồi ra rừng; bà H. đốt rừng làm nương; bác G. quét đ",
+      "target": "hanh-vi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.10",
+      "source_activity": "HG 8, tr.75 · Trên xe đông người, ông B. hút thuốc, N. muốn nhắc nhưng ngại. Đề xuất lời nhắc ",
+      "target": "hut-thuoc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.10",
+      "source_activity": "HG 8, tr.75 · X. biết người hàng xóm định ném xác lợn ốm chết xuống sông. X. nên trao đổi, báo",
+      "target": "vat-nuoi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.10",
+      "source_activity": "HG 8, tr.75 · Nhóm xây dựng dự án nhỏ: chọn vấn đề có thể quan sát an toàn, mục tiêu, việc làm",
+      "target": "du-an",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.10",
+      "source_activity": "HG 8, tr.75 · Sưu tầm ảnh có phép và nguồn, thiết kế poster bảo vệ môi trường: thông điệp rõ, ",
+      "target": "poster",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "HG 8.10 chỉ tr.71–75;tr.76 là thông tin xuất bản, không phải đơn vị kiến thức.",
+    "Đã đối chiếu scan công thứcNH₄⁺,NO₂⁻; không chép chú giải NH₄⁺ là khí hoặc đồng nhất độ đục vớiTSS.",
+    "Giữ hoạt động nguồn nhưng điều chỉnh phần học sinh nhặt chai độc hại, xử lí xác vật nuôi theo tuổi và hỗ trợ chuyên môn. Không nêu chẩn đoán từ phơi nhiễm chưa đo."
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "questions": [
+    {
+      "id": "quiz-quan-trac",
+      "type": "tf",
+      "q": "Đọc dữ liệu môi trường.",
+      "items": [
+        "Số 20.877,8 kg/ngày thuộc khảo sát 168 trang trại năm 2018 trong nguồn.",
+        "Ảnh suối có rác đủ chứng minh mọi nguồn nước hiện nay không thể dùng."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "HG8, tr.72–73",
+      "explain": "Giữ mẫu khảo sát, thời kì; kết luận nước cần phép đo, mục đích sử dụng."
+    },
+    {
+      "id": "quiz-hanh-dong",
+      "type": "multiple",
+      "q": "Việc phù hợp với học sinh.",
+      "options": [
+        "Chăm cây và nhặt rác thông thường theo hướng dẫn",
+        "Tự nhặt chai thuốc độc hại để làm đồ tái chế",
+        "Báo giáo viên khi phát hiện bao gói hoá chất",
+        "Tự xử lí xác vật nuôi chết"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "source": "HG8, tr.74–75;40/VBHN-BNNMT2025, Điều3–6",
+      "explain": "Giữ mục tiêu bảo vệ môi trường, tránh tiếp xúc chất nguy hại."
+    },
+    {
+      "id": "quiz-amoni",
+      "type": "single",
+      "q": "Kí hiệuNH₄⁺ trong bảng được hiểu thế nào?",
+      "options": [
+        "Ion ammonium, khác ammonia NH₃",
+        "Tên chung của mọi chất khí mùi khai",
+        "Số đo bụi trong không khí"
+      ],
+      "answer": 0,
+      "source": "HG8, tr.72;USGS,7/3/2025",
+      "explain": "Không chép nhầm NH₄⁺ thành chất khí."
+    },
+    {
+      "id": "quiz-du-an",
+      "type": "order",
+      "q": "Sắp xếp dự án lớp.",
+      "items": [
+        "Chọn vấn đề, căn cứ và điều kiện an toàn",
+        "Lập kế hoạch, phân công, được giáo viên hướng dẫn",
+        "Thực hiện phần vừa sức và ghi nhận thực tế",
+        "Báo cáo, nhận xét và điều chỉnh"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "source": "HG8, tr.75; hoạt động dự án được biên tập",
+      "explain": "Không ghi kế hoạch dự kiến thành kết quả đã làm."
+    }
+  ]
+}

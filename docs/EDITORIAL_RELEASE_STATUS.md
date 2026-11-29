@@ -13,7 +13,7 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 5 | 14 | 14 | 14 | Đủ phạm vi kiểm thử |
 | 6 | 16 | 19 | 19 | Đủ phạm vi kiểm thử |
 | 7 | 15 | 19 | 19 | Đủ phạm vi kiểm thử |
-| 8 | 13 | 15 | 20 | Đang biên tập kiểm thử |
+| 8 | 16 | 20 | 20 | Đủ phạm vi kiểm thử |
 | 9 | 0 | 0 | 17 | Chưa hoàn thành biên tập |
 | 10 | 0 | 0 | 15 | Chưa hoàn thành biên tập |
 | 11 | 0 | 0 | 13 | Chưa hoàn thành biên tập |
@@ -98,3 +98,12 @@ Hiện11 bài,13/20 đơn vị,106 hình,38 câu luyện tập. Kiểm thử kĩ
 TQ8.8 PDF71–77:13 ảnh, bảng số liệu2021, ngành đào tạo, hồ sơ nghề, hội chợ mô phỏng và kế hoạch cá nhân. HG8.7 PDF49–54:4 ảnh, dữ liệu lịch sử, hoạt động trường học, bốn tình huống và truyền thông; bổ sung hướng dẫn Công an tỉnh Tuyên Quang29/5/2025 có nguồn. Bỏ diễn đạt kỳ thị, không suy kết người từ ảnh, không biến câu mở thành đáp án pháp lí/y khoa. Sai khác776/417 và kì số liệu không bị tự sửa.
 
 Hiện13 bài,15/20 đơn vị,123 hình,46 câu luyện tập; kiểm thử kĩ thuật đạt, chưa mở toàn lớp hoặc nghiệm thu chuyên môn, chưa xác nhận hosting. Tiếp HG8.8 PDF55–62 vàTQ8.9 PDF78–85.
+
+
+### Lớp 8: đủ đơn vị nguồn cho bản kiểm thử kĩ thuật
+
+Hợp nhất truyền thống và đoàn kết (HG8.8/TQ8.9), giữ phần yêu nước, nhân ái, chính sách, dẫn chứng, câu chuyện và hoạt động riêng;9 hình. Hợp nhất khí hậu/thiên tai (HG8.9/TQ8.10), giữ hai phạm vi, bảng quan trắc, kịch bản có điều kiện, kế hoạch truyền thông và mô phỏng;17 hình. Bảo vệ môi trường (HG8.10) giữ2 hình, dữ kiện, thảo luận và dự án; đối chiếu chú giải khoa học và điều chỉnh thực hành chất thải nguy hại.
+
+Đã kiểm tra boundary: TQ8.10 kết thúc PDF95, HG8.10 kết thúc PDF75; thuật ngữ/nguồn ảnh/thông tin xuất bản cuối sách không tính là bài còn thiếu. Sai khác dân số, hộ nghèo, mốc bảng khí hậu, kịch bản không bị tự điền hoặc chấm tự động.
+
+Lớp8 đạt đủ20/20 đơn vị nguồn,16 bài,151 hình crop,59 câu luyện tập; chỉ mở phát hành thử sau kiểm thử nguồn/ảnh/đáp án/routing/bố cục. Chưa nghiệm thu chuyên môn và chưa kiểm chứng triển khai hosting. Bài mẫu12, người dùng, MySQL, lịch sử bài nộp và sách gốc giữ nguyên. Tiếp theo lớp9, rồi10–11 và phần12 còn lại; lịch tự động vẫn tắt.

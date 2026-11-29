@@ -1,0 +1,75 @@
+{
+  "questions": [
+    {
+      "id": "quiz-ghep-truyen-thong",
+      "type": "match",
+      "q": "Ghép ví dụ với giá trị được thể hiện nổi bật.",
+      "items": [
+        "Tìm hiểu người có công và đóng góp bảo vệ đất nước",
+        "Chăm sóc người neo đơn",
+        "Cùng góp sức làm đường"
+      ],
+      "choices": [
+        "Đoàn kết",
+        "Yêu nước, biết ơn",
+        "Nhân ái"
+      ],
+      "answer": [
+        "1",
+        "2",
+        "0"
+      ],
+      "source": "HG8, tr.55–62;TQ8, tr.77–79 (PDF80–82)",
+      "explain": "Một hành động có thể thể hiện nhiều giá trị; câu chỉ hỏi nét nổi bật."
+    },
+    {
+      "id": "quiz-phoi-hop",
+      "type": "multiple",
+      "q": "Việc phù hợp với đoàn kết và tôn trọng.",
+      "options": [
+        "Lắng nghe bạn khác ý",
+        "Ép mọi bạn đóng cùng số tiền",
+        "Phân việc theo khả năng và hỗ trợ nhau",
+        "Công khai hoàn cảnh bạn khi chưa xin phép"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "source": "HG8, tr.62;TQ8, tr.80–82 (PDF83–85)",
+      "explain": "Hợp tác không đồng nghĩa ép buộc hoặc nói xấu người khác."
+    },
+    {
+      "id": "quiz-pham-vi",
+      "type": "tf",
+      "q": "Đọc dẫn chứng chính xác.",
+      "items": [
+        "Số gia đình văn hoá năm 2022 thuộc Tuyên Quang trước sáp nhập.",
+        "Cộng 19 và 22 thành số dân tộc tỉnh hiện nay là hợp lí."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "HG8, tr.55;TQ8, tr.76–77 (PDF79–80)",
+      "explain": "Không cộng số nhóm dân tộc trùng giữa hai địa bàn; dữ liệu nguồn chưa chỉ rõ cùng kì."
+    },
+    {
+      "id": "quiz-san-pham",
+      "type": "order",
+      "q": "Sắp xếp làm sản phẩm truyền thông.",
+      "items": [
+        "Sưu tầm, kiểm tra nguồn và xin phép tư liệu",
+        "Thiết kế báo tường hoặc dựng video",
+        "Trình bày, giải thích và nhận góp ý"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2"
+      ],
+      "source": "TQ8, tr.80–81 (PDF83–84)",
+      "explain": "Giữ đủ chuẩn bị, thực hiện và trưng bày sản phẩm."
+    }
+  ]
+}

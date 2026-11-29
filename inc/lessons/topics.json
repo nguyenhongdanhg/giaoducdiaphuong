@@ -996,14 +996,16 @@
     {
       "id": "L8-truyenthong",
       "grade": 8,
-      "title": "Giữ gìn và phát huy truyền thống tốt đẹp",
+      "title": "Truyền thống quê hương và đoàn kết cộng đồng",
       "color": "teal",
       "icon": "📖",
       "groups": [
         "L8-truyenthong"
       ],
       "legacy_aliases": [
-        "Giữ gìn và phát huy truyền thống tốt đẹp"
+        "Giữ gìn và phát huy truyền thống tốt đẹp",
+        "Đoàn kết và xây dựng đời sống văn hoá",
+        "Đoàn kết các dân tộc trên địa bàn tỉnh Tuyên Quang"
       ]
     },
     {
@@ -1095,19 +1097,6 @@
       ],
       "legacy_aliases": [
         "Lao động và việc làm"
-      ]
-    },
-    {
-      "id": "L8-doanket",
-      "grade": 8,
-      "title": "Đoàn kết và xây dựng đời sống văn hoá",
-      "color": "teal",
-      "icon": "📖",
-      "groups": [
-        "L8-doanket"
-      ],
-      "legacy_aliases": [
-        "Đoàn kết và xây dựng đời sống văn hoá"
       ]
     },
     {
@@ -2496,12 +2485,17 @@
     {
       "group": "L8-truyenthong",
       "topic_id": "L8-truyenthong",
-      "proposed_lesson_title": "Giữ gìn và phát huy truyền thống tốt đẹp",
+      "proposed_lesson_title": "Truyền thống quê hương, đoàn kết và trách nhiệm cộng đồng",
       "source_units": [
-        "HG8.8"
+        "HG8.8",
+        "TQ8.9"
       ],
       "status": "awaiting_editorial_review",
-      "allow_additional_lessons": true
+      "allow_additional_lessons": true,
+      "merged_groups": [
+        "L8-truyenthong",
+        "L8-doanket"
+      ]
     },
     {
       "group": "L8-biendoikhihau",
@@ -2580,16 +2574,6 @@
       "proposed_lesson_title": "Lao động và việc làm",
       "source_units": [
         "TQ8.8"
-      ],
-      "status": "awaiting_editorial_review",
-      "allow_additional_lessons": true
-    },
-    {
-      "group": "L8-doanket",
-      "topic_id": "L8-doanket",
-      "proposed_lesson_title": "Đoàn kết và xây dựng đời sống văn hoá",
-      "source_units": [
-        "TQ8.9"
       ],
       "status": "awaiting_editorial_review",
       "allow_additional_lessons": true

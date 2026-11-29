@@ -1,6 +1,6 @@
 {
   "grade": 8,
-  "status": "partial_pilot_test",
+  "status": "pilot_test",
   "checked_at": "2026-11-29",
   "completed_lessons": [
     "l8-nhac-cu-truyen-thong",
@@ -15,7 +15,10 @@
     "l8-cong-nghiep",
     "l8-cay-lau-nam-trai-nghiem",
     "l8-lao-dong-dao-tao",
-    "l8-phong-tranh-te-nan"
+    "l8-phong-tranh-te-nan",
+    "l8-truyen-thong-doan-ket",
+    "l8-khi-hau-thien-tai",
+    "l8-bao-ve-moi-truong"
   ],
   "completed_source_units": [
     "TQ8.1",
@@ -32,7 +35,12 @@
     "HG8.6",
     "TQ8.7",
     "TQ8.8",
-    "HG8.7"
+    "HG8.7",
+    "HG8.8",
+    "TQ8.9",
+    "HG8.9",
+    "TQ8.10",
+    "HG8.10"
   ],
   "total_source_units": 20,
   "sources": [
@@ -71,7 +79,12 @@
     "Tea and citrus tables fully retained; pomelo2019 area=1.9 per scan, not OCR1.8. Source activity wrong reference6.1 corrected to7.1. Harvest-calendar example not converted into planting-calendar guidance. Medicinal plant text does not claim treatment or automatic purity.",
     "TQ8.8 PDF71–77 fully read; complete contact and individual71–76 inspected. All13 photos8.1–8.13 cropped and visually reviewed, including small welding image. All source activities retained as career exploration and simulated fair, no actual dangerous machine work or real recruitment.",
     "HG8.7 PDF49–54 fully read and contact checked; four original figure bounds retained and crops inspected. Historical statistics kept with period;776 vs417 categories and ketamine grouping marked unresolved, not graded. Avoided ethnic/geographical causal stigma and deterministic personality labels.",
-    "Official Công an tỉnh Tuyên Quang article29/5/2025 read via full primary-domain search retrieval; supplementary guidance paraphrased with link,date,agency. No current prevalence or legal punishment invented."
+    "Official Công an tỉnh Tuyên Quang article29/5/2025 read via full primary-domain search retrieval; supplementary guidance paraphrased with link,date,agency. No current prevalence or legal punishment invented.",
+    "HG8.8 PDF55–62 andTQ8.9 PDF78–85 fully read, whole contacts and individualHG60/TQ78,81 inspected. Nine figure crops checked. Merged shared solidarity while retaining patriotism, compassion, both source stories, policies, four community examples, all situations and activities. Registry plan merged without duplicate source units.",
+    "Climate HG8.9 PDF63–70 andTQ8.10 PDF86–95 read; whole contacts and individualHG63,64,66,70 andTQ86–88,90–91,93–95 inspected;17 crops checked. Full monthly sunshine/rainfall tables reconstructed from scan. HG heading1961–2020 conflicts with final-column2011–2022: preserved as unresolved, not scored.",
+    "HG8.10 PDF71–75 read, contact and individual72 inspected;two crops checked. SourceNH4+ gas explanation and directTSS/turbidity conflation corrected with USGS/EPA sources. Harmful chemical-container collection adapted to adult professional handling; source activities preserved.",
+    "Boundary verified: TQ8chapter10 endsPDF95;96 glossary,97–98 image credits,99 publication,100–101 final material. HG8chapter10 ends75;76 publication credits. Neither credits nor glossary count as missing lesson knowledge.",
+    "Official primary supplementary sources read: IPCC2023 headlineA.1 and disaster-prevention lightning guidance via full search retrieval; EPA Dissolved Oxygen,USGS ammonium,USGS turbidity manual,WHO24/10/2024 and40/VBHN-BNNMT2025 text. No current local prevalence, fake media or event attribution invented."
   ],
   "page_mapping": {
     "TQ8.1": "PDF8–15 correspond printed5–12, offset3; OCR footers unreliable.",
@@ -87,13 +100,18 @@
     "HG8.6": "PDF42–48 = printed42–48; chapter7 beginsPDF49.",
     "TQ8.7": "PDF63–70 = printed60–67; chapter8 beginsPDF71.",
     "TQ8.8": "PDF71–77 = printed68–74; chapter9 beginsPDF78.",
-    "HG8.7": "PDF49–54 = printed49–54; chapter8 beginsPDF55."
+    "HG8.7": "PDF49–54 = printed49–54; chapter8 beginsPDF55.",
+    "HG8.8": "PDF55–62 = printed55–62.",
+    "TQ8.9": "PDF78–85 = printed75–82.",
+    "HG8.9": "PDF63–70 = printed63–70.",
+    "TQ8.10": "PDF86–95 = printed83–92. PDF96–101 excluded as glossary/credits/publication/end material.",
+    "HG8.10": "PDF71–75 = printed71–75. PDF76 publication excluded."
   },
   "limitations": [
     "No audio files fabricated; listening requires teacher-selected verified recordings.",
     "Source ritual statements and dimension examples not universal prescriptions. No automatic scoring of open responses.",
     "No full-grade release, no professional acceptance, no hosting deployment verified."
   ],
-  "next_step": "Read HG8.8 PDF55–62 and TQ8.9 PDF78–85; then HG8.9,HG8.10,TQ8.10. Five grade8 source units remain; grades9–11 and remaining12 pending.",
+  "next_step": "Grade8 exact20/20 source-unit technical pilot complete,16lessons151figures59questions. Not professional acceptance. Next grade9: read two original books and inventory verified chapter boundaries; grades9–11 and remaining12 pending.",
   "legal_source": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-52-2014-qh13-6127-7343?format=pdf"
 }

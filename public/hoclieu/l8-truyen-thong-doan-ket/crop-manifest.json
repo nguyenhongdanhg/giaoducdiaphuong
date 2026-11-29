@@ -1,0 +1,122 @@
+{
+  "lesson": "l8-truyen-thong-doan-ket",
+  "images": [
+    {
+      "path": "assets/tq8-78-1.svg",
+      "caption": "Hình 9.1. Sinh hoạt văn hoá cộng đồng trong nguồn; tìm dấu hiệu để trao đổi về ý nghĩa.",
+      "source": "TQ8",
+      "pdf": 78,
+      "bbox": [
+        201.0,
+        391.0,
+        433.0,
+        489.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-78-2.svg",
+      "caption": "Hình 9.2. Hoạt động cộng đồng trong nguồn; không suy đoán tên sự kiện chỉ từ ảnh.",
+      "source": "TQ8",
+      "pdf": 78,
+      "bbox": [
+        201.0,
+        520.0,
+        433.0,
+        642.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-56-1.svg",
+      "caption": "Hình 1. Cảnh đô thị Hà Giang tại thời điểm tư liệu, không phải ảnh cập nhật; nguồn hagiangtv.vn.",
+      "source": "HG8",
+      "pdf": 56,
+      "bbox": [
+        46.8,
+        368.4,
+        501.7,
+        588.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-58-1.svg",
+      "caption": "Hình 2. Tặng quà dịp Tết Quý Mão tại địa bàn xã Pả Vi, huyện Mèo Vạc trong nguồn (địa danh trước sáp nhập); nguồn hagiangtv.vn.",
+      "source": "HG8",
+      "pdf": 58,
+      "bbox": [
+        46.3,
+        52.8,
+        275.0,
+        197.3
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-58-2.svg",
+      "caption": "Hình 3. Bàn giao nhà, tặng quà tại thôn Bản Chuối, xã Xín Cái trong nguồn (địa danh trước sáp nhập); nguồn hagiangtv.vn.",
+      "source": "HG8",
+      "pdf": 58,
+      "bbox": [
+        283.5,
+        53.9,
+        501.7,
+        196.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-58-3.svg",
+      "caption": "Hình 4. Ngày hội hiến máu “Giọt hồng trên miền đá”; nguồn Sở Y tế Hà Giang trong sách.",
+      "source": "HG8",
+      "pdf": 58,
+      "bbox": [
+        118.3,
+        419.7,
+        430.3,
+        616.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-60-1.svg",
+      "caption": "Hình 5. Người dân làm đường thôn Đoàn Kết, xã Bản Ngò, huyện Xín Mần trong nguồn (địa danh trước sáp nhập); nguồn baohagiang.vn.",
+      "source": "HG8",
+      "pdf": 60,
+      "bbox": [
+        287.6,
+        244.6,
+        491.7,
+        387.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-81-1.svg",
+      "caption": "Hình 9.3. Đường vào Bản Bung trong tư liệu; địa chỉ xã Thanh Tương, huyện Na Hang là địa danh trước sáp nhập.",
+      "source": "TQ8",
+      "pdf": 81,
+      "bbox": [
+        144.0,
+        255.0,
+        428.0,
+        435.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-61-1.svg",
+      "caption": "Hình 6. Học sinh tìm hiểu chiến thắng Điện Biên Phủ qua triển lãm tại trường; nguồn baohagiang.vn.",
+      "source": "HG8",
+      "pdf": 61,
+      "bbox": [
+        281.7,
+        148.3,
+        500.3,
+        302.4
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

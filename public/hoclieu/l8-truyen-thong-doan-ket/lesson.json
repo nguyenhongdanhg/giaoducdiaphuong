@@ -1,0 +1,869 @@
+{
+  "schema": 2,
+  "key": "l8-truyen-thong-doan-ket",
+  "grade": 8,
+  "title": "Truyền thống quê hương, đoàn kết và trách nhiệm cộng đồng",
+  "topic_id": "L8-truyenthong",
+  "category": "",
+  "subtitle": "Từ yêu nước, nhân ái đến hợp tác trong học tập và đời sống.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG8",
+      "unit": "HG8.8",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 8",
+      "pages": "55–62",
+      "pdf": [
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "id": "TQ8",
+      "unit": "TQ8.9",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 8",
+      "pages": "75–82",
+      "pdf": [
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận biết truyền thống tốt đẹp; nêu chủ trương, hoạt động và ý nghĩa đoàn kết các dân tộc trong tư liệu; đề xuất, thực hiện việc làm phù hợp và phê phán hành vi gây tổn hại truyền thống bằng lí lẽ, thái độ tôn trọng.",
+          "source": "HG8, tr. 55; TQ8, tr. 75 (PDF78)"
+        },
+        {
+          "id": "khoi-dong-nghe",
+          "type": "question",
+          "text": "Chơi “Ai nhanh hơn?”: kể nghề thủ công truyền thống, kèm sản phẩm hoặc dẫn chứng. Nhóm giải thích nghề ấy lưu giữ tri thức và gắn kết cộng đồng thế nào.",
+          "source": "HG8, tr. 55"
+        },
+        {
+          "id": "anh-mo-dau",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-78-1.svg",
+              "caption": "Hình 9.1. Sinh hoạt văn hoá cộng đồng trong nguồn; tìm dấu hiệu để trao đổi về ý nghĩa.",
+              "source": "TQ8",
+              "pdf": 78,
+              "bbox": [
+                201.0,
+                391.0,
+                433.0,
+                489.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-78-2.svg",
+              "caption": "Hình 9.2. Hoạt động cộng đồng trong nguồn; không suy đoán tên sự kiện chỉ từ ảnh.",
+              "source": "TQ8",
+              "pdf": 78,
+              "bbox": [
+                201.0,
+                520.0,
+                433.0,
+                642.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khoi-dong-anh",
+          "type": "question",
+          "text": "Quan sát hai ảnh: mô tả hoạt động nhìn thấy, nêu ý nghĩa giao lưu, đoàn kết. Chỉ gọi tên lễ hội hoặc sự kiện khi có chú thích, tài liệu xác nhận.",
+          "source": "TQ8, tr. 75 (PDF78)"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "gia-tri",
+          "type": "p",
+          "text": "1. Những giá trị cần giữ gìn. Yêu nước, nhân ái, đoàn kết, biết ơn và các nghề, ẩm thực, trang phục truyền thống được thể hiện bằng hành động cụ thể. Dẫn chứng từ hai tỉnh trước sáp nhập giúp tìm hiểu các cộng đồng trong tỉnh hiện nay; không lấy số dân tộc của hai nguồn cộng thành một kiểm kê mới.",
+          "source": "HG8, tr. 55; TQ8, tr. 76 (PDF79)"
+        },
+        {
+          "id": "yeu-nuoc",
+          "type": "p",
+          "text": "1.1. Yêu nước qua các thời kì. Nguồn khái quát việc chống áp bức, giữ tiếng nói, phong tục, bản sắc; đấu tranh chống thực dân, đóng góp trong kháng chiến chống Mỹ và bảo vệ biên giới phía Bắc. Thời bình, yêu nước thể hiện ở học tập, lao động, sáng tạo, bảo vệ chủ quyền và chăm lo cuộc sống cộng đồng.",
+          "source": "HG8, tr. 55–57"
+        },
+        {
+          "id": "moc-lich-su",
+          "type": "table",
+          "head": [
+            "Mốc hoặc dẫn chứng trong nguồn",
+            "Nội dung",
+            "Cách đọc"
+          ],
+          "rows": [
+            [
+              "20/8/1891",
+              "Thành lập đơn vị hành chính tỉnh Hà Giang trong thời thuộc Pháp",
+              "Tên gọi, phạm vi lịch sử"
+            ],
+            [
+              "8/12/1945",
+              "Nguồn nêu thắng lợi khởi nghĩa chống thực dân Pháp tại Hà Giang",
+              "Giữ mốc nguồn, không đánh đồng ngày tổng khởi nghĩa cả nước"
+            ],
+            [
+              "Kháng chiến chống Mỹ",
+              "Trên 11.000 thanh niên Hà Giang lên đường theo nguồn",
+              "Không chuyển thành số tuyển quân hiện nay"
+            ],
+            [
+              "1991",
+              "Hà Giang chia tách từ Hà Tuyên; phát triển trong thời kì sau đó",
+              "Không mô tả tỉnh Hà Giang là đơn vị cấp tỉnh hiện hành"
+            ]
+          ],
+          "source": "HG8, tr. 55–56"
+        },
+        {
+          "id": "canh-do-thi",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-56-1.svg",
+              "caption": "Hình 1. Cảnh đô thị Hà Giang tại thời điểm tư liệu, không phải ảnh cập nhật; nguồn hagiangtv.vn.",
+              "source": "HG8",
+              "pdf": 56,
+              "bbox": [
+                46.8,
+                368.4,
+                501.7,
+                588.8
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "tan-binh",
+          "type": "p",
+          "text": "Tư liệu Minh Đức đăng trên hagiangtv.vn ngày 17/2/2022 kể thanh niên tại khu vực huyện Mèo Vạc trước sáp nhập tình nguyện nhập ngũ; nguồn nêu 100% người lên đường đợt đó viết đơn. Hai câu chuyện S.M.S. và V.V.C. thể hiện mong muốn rèn luyện, tiếp nối người đi trước, góp sức bảo vệ Tổ quốc. Học xong lớp 9 hoặc lớp 12 trong lời kể là trình độ học vấn, không phải quy định tuổi nhập ngũ.",
+          "source": "HG8, tr. 56–57; nguồn bài17/2/2022 được sách dẫn"
+        },
+        {
+          "id": "cau-hoi-yeu-nuoc",
+          "type": "question",
+          "text": "Chỉ ra biểu hiện yêu nước từ thông tin, so sánh thời bình với thời chiến; nêu hành vi trái ngược cần phê phán và lí do. Phân biệt bất đồng ý kiến hợp lí với hành vi gây hại, không suy kết người khác từ quan điểm riêng.",
+          "source": "HG8, tr. 57"
+        },
+        {
+          "id": "nhan-ai",
+          "type": "p",
+          "text": "1.2. Nhân ái và biết ơn. Quan tâm người thân, hàng xóm, người khó khăn; chăm sóc người có công, Mẹ Việt Nam anh hùng, thân nhân liệt sĩ, thương binh, bệnh binh; tham gia giúp đỡ tự nguyện là những biểu hiện được nguồn nêu. Hỗ trợ cần tôn trọng mong muốn, phẩm giá và sự riêng tư của người nhận.",
+          "source": "HG8, tr. 57–59"
+        },
+        {
+          "id": "ho-tro-nha",
+          "type": "table",
+          "head": [
+            "Chương trình, thời gian được ghi",
+            "Dữ kiện nguồn",
+            "Điều cần kiểm tra"
+          ],
+          "rows": [
+            [
+              "Quỹ Vì người nghèo, giai đoạn 2015–2020",
+              "Trên 15 tỉ đồng; trên 7.700 nhà đại đoàn kết",
+              "Cần hồ sơ chương trình để đối chiếu quan hệ tiền quỹ và tổng nhà"
+            ],
+            [
+              "Hỗ trợ nhà ở theo Quyết định 1953 của Tỉnh uỷ",
+              "Trên 349 tỉ đồng; trên 300 nghìn ngày công;5.815 căn nhà",
+              "Đoạn không xác định đầy đủ kì thống kê; không cộng với dòng trên"
+            ],
+            [
+              "Đối tượng được chương trình nhấn mạnh",
+              "Gia đình chính sách, cựu chiến binh nghèo, hộ nghèo; đặc biệt 34 xã biên giới khó khăn về nhà ở",
+              "Theo phạm vi chương trình tại thời điểm nguồn"
+            ]
+          ],
+          "source": "HG8, tr. 57"
+        },
+        {
+          "id": "anh-nhan-ai",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-58-1.svg",
+              "caption": "Hình 2. Tặng quà dịp Tết Quý Mão tại địa bàn xã Pả Vi, huyện Mèo Vạc trong nguồn (địa danh trước sáp nhập); nguồn hagiangtv.vn.",
+              "source": "HG8",
+              "pdf": 58,
+              "bbox": [
+                46.3,
+                52.8,
+                275.0,
+                197.3
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg8-58-2.svg",
+              "caption": "Hình 3. Bàn giao nhà, tặng quà tại thôn Bản Chuối, xã Xín Cái trong nguồn (địa danh trước sáp nhập); nguồn hagiangtv.vn.",
+              "source": "HG8",
+              "pdf": 58,
+              "bbox": [
+                283.5,
+                53.9,
+                501.7,
+                196.9
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg8-58-3.svg",
+              "caption": "Hình 4. Ngày hội hiến máu “Giọt hồng trên miền đá”; nguồn Sở Y tế Hà Giang trong sách.",
+              "source": "HG8",
+              "pdf": 58,
+              "bbox": [
+                118.3,
+                419.7,
+                430.3,
+                616.6
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hien-mau",
+          "type": "p",
+          "text": "Tư liệu Sở Y tế kể ngày hội hiến máu tình nguyện, hưởng ứng ngày 7/4, có cán bộ, viên chức, lực lượng vũ trang và người ngành y tham gia; hình ảnh thể hiện chia sẻ, hỗ trợ người bệnh. Hoạt động học sinh trong bài là tìm hiểu, truyền thông phù hợp; không yêu cầu học sinh lớp 8 hiến máu hoặc hướng dẫn y khoa.",
+          "source": "HG8, tr. 58"
+        },
+        {
+          "id": "ba-sang",
+          "type": "p",
+          "text": "Bài được sách dẫn từ nhandaovtv.vn ngày 20/4/2017 kể bà Giàng Thị Sáng, sinh 1940, dù gia đình khó khăn vẫn đón và nuôi em Sùng Mí Lử từ năm 2006 sau khi em mất chỗ dựa gia đình. Bà lao động, chăm sóc và động viên em tiếp tục học; em biết ơn và cố gắng học tập. Địa chỉ thôn Lùng Vi, xã Nà Khương, huyện Quang Bình và xã Pha Long, huyện Mường Khương là địa chỉ trong câu chuyện lịch sử. Chi tiết “gần 80 tuổi” thuộc thời điểm bài 2017, không phải tuổi hiện nay.",
+          "source": "HG8, tr. 59; bài nguồn20/4/2017"
+        },
+        {
+          "id": "cau-hoi-nhan-ai",
+          "type": "question",
+          "text": "Từ hỗ trợ nhà, hiến máu và câu chuyện bà Sáng, nêu biểu hiện nhân ái. Sự chăm sóc đem lại gì cho Lử? Hãy chỉ rõ chi tiết căn cứ, không kể lại hoàn cảnh riêng tư người khác trong lớp.",
+          "source": "HG8, tr. 59"
+        },
+        {
+          "id": "doan-ket",
+          "type": "p",
+          "text": "1.3. Đoàn kết tạo sức mạnh. Nguồn nhắc chuyến Bác Hồ thăm Hà Giang tháng 3/1961, căn dặn các dân tộc yêu thương, hỗ trợ như người một nhà. Tinh thần ấy được liên hệ với cùng bảo vệ đất nước, sản xuất, xây dựng đời sống; không khẳng định một yếu tố duy nhất giải thích mọi kết quả kinh tế.",
+          "source": "HG8, tr. 59–60"
+        },
+        {
+          "id": "chi-tieu-cu",
+          "type": "table",
+          "head": [
+            "Chỉ tiêu nguồn gắn năm 2020",
+            "Giá trị",
+            "Lưu ý"
+          ],
+          "rows": [
+            [
+              "Tăng tổng sản phẩm được đoạn gọi là “bình quân”",
+              "6,8%",
+              "Chưa rõ bình quân giai đoạn nào; không tự gọi là tăng trưởng riêng năm 2020"
+            ],
+            [
+              "Sản phẩm bình quân đầu người",
+              "30 triệu đồng",
+              "Tỉnh Hà Giang trước sáp nhập"
+            ],
+            [
+              "Hộ nghèo trong đoạn thứ nhất",
+              "26,73% năm 2016 xuống 22,53%",
+              "Chưa làm rõ khác biệt mốc với đoạn nông thôn"
+            ],
+            [
+              "Thu ngân sách trên địa bàn",
+              "2.500 tỉ đồng",
+              "Theo kì nguồn"
+            ],
+            [
+              "Khách du lịch",
+              "1,5 triệu lượt",
+              "Lượt, không phải số người riêng biệt"
+            ],
+            [
+              "Cư dân nông thôn dùng nước hợp vệ sinh",
+              "86%",
+              "Không đổi thành nước đạt mọi tiêu chuẩn uống trực tiếp"
+            ],
+            [
+              "Huy động trẻ 6–14 tuổi đến trường",
+              "99%",
+              "Phạm vi chỉ tiêu trong nguồn"
+            ],
+            [
+              "Xã đạt Bộ tiêu chí Quốc gia về y tế",
+              "100%",
+              "Theo bộ tiêu chí và thời điểm nguồn"
+            ]
+          ],
+          "source": "HG8, tr. 59–60"
+        },
+        {
+          "id": "nong-thon",
+          "type": "table",
+          "head": [
+            "Giai đoạn hoặc mốc",
+            "Đóng góp và kết quả nguồn"
+          ],
+          "rows": [
+            [
+              "2010–2020",
+              "Hơn 3 triệu m² đất hiến; gần 2,9 triệu ngày công; hơn 5.900 km đường nâng cấp/làm mới"
+            ],
+            [
+              "Đến hết 2020",
+              "43 xã nông thôn mới; nguồn nêu 100% xã có đường ô tô,100% thôn bản có đường dân sinh đến trung tâm"
+            ],
+            [
+              "Đoạn giảm nghèo",
+              "43,65% năm 2015 xuống 22,53% năm 2020; nguồn nêu bình quân 4,22%/năm"
+            ]
+          ],
+          "source": "HG8, tr. 60"
+        },
+        {
+          "id": "can-doi-chieu",
+          "type": "source_note",
+          "text": "Hai mốc hộ nghèo 26,73%/2016 và 43,65%/2015, định nghĩa “bình quân”, phương pháp tính mức giảm cần đối chiếu báo cáo gốc. Giữ dữ kiện từng đoạn, không nội suy, cộng hay làm đáp án tăng/giảm.",
+          "source": "HG8, tr. 59–60"
+        },
+        {
+          "id": "anh-lam-duong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-60-1.svg",
+              "caption": "Hình 5. Người dân làm đường thôn Đoàn Kết, xã Bản Ngò, huyện Xín Mần trong nguồn (địa danh trước sáp nhập); nguồn baohagiang.vn.",
+              "source": "HG8",
+              "pdf": 60,
+              "bbox": [
+                287.6,
+                244.6,
+                491.7,
+                387.9
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "cau-hoi-doan-ket",
+          "type": "question",
+          "text": "Nêu biểu hiện và ý nghĩa đoàn kết từ làm đường, đóng góp công sức, giúp nhau phát triển; bổ sung ví dụ có căn cứ.",
+          "source": "HG8, tr. 60"
+        },
+        {
+          "id": "chinh-sach",
+          "type": "p",
+          "text": "2. Chính sách và hoạt động đoàn kết các dân tộc. Nguồn Tuyên Quang mô tả hỗ trợ sản xuất, vay vốn, nước sinh hoạt, giống cây, định canh định cư, trường nội trú, trạm y tế; phong trào xây dựng đời sống văn hoá gắn môi trường, giảm nghèo, nông thôn mới, an ninh và tập huấn cán bộ cơ sở. Chương trình 135 được ghi triển khai tại 63 xã,123 thôn đặc biệt khó khăn ở khu vựcI,II. Đây là mô tả chương trình lúc biên soạn, không phải danh sách hưởng chính sách hiện hành.",
+          "source": "TQ8, tr. 76 (PDF79)"
+        },
+        {
+          "id": "dan-toc-nguon",
+          "type": "table",
+          "head": [
+            "Dữ kiện Tuyên Quang trước sáp nhập",
+            "Giá trị được sách ghi"
+          ],
+          "rows": [
+            [
+              "Số dân tộc; tỉ lệ dân tộc thiểu số",
+              "22; trên 52%"
+            ],
+            [
+              "Tày",
+              "25,45%"
+            ],
+            [
+              "Dao",
+              "11,38%"
+            ],
+            [
+              "Sán Chay",
+              "8,0%"
+            ],
+            [
+              "Mông",
+              "2,16%"
+            ],
+            [
+              "Nùng",
+              "1,90%"
+            ],
+            [
+              "Sán Dìu",
+              "1,62%"
+            ],
+            [
+              "Các dân tộc thiểu số khác",
+              "1,28%"
+            ]
+          ],
+          "source": "TQ8, tr. 76 (PDF79)"
+        },
+        {
+          "id": "pham-vi-dan-toc",
+          "type": "source_note",
+          "text": "Đoạn chưa chỉ rõ năm thống kê; các tỉ lệ thành phần cộng 51,79%, khác cách diễn đạt trên 52%. HG 8 nêu 19 dân tộc ở phạm vi Hà Giang cũ, cũng không phải kiểm kê tỉnh hiện nay. Giữ chờ đối chiếu, không cộng số dân tộc hai nguồn hoặc chấm tính cơ cấu.",
+          "source": "HG8, tr. 55; TQ8, tr. 76 (PDF79)"
+        },
+        {
+          "id": "hoi-chinh-sach",
+          "type": "question",
+          "text": "Nêu các nhóm chính sách nguồn giới thiệu và mục tiêu. Trước khi liên hệ chính sách đang áp dụng tại trường hoặc nơi ở, cần biết văn bản nào, thời hạn nào và đối tượng nào?",
+          "source": "TQ8, tr. 76 (PDF79)"
+        },
+        {
+          "id": "van-hoa",
+          "type": "p",
+          "text": "2.1. Giao lưu văn hoá. Nguồn kể Lồng tông của người Tày, lễ hội Động Tiên–Hàm Yên, Nhảy lửa Pà Thẻn, đình Giếng Tanh, Cầu may và Cầu mùa tại đình Tân Trào; hội thi hát, múa, nhạc cụ, trang phục tạo cơ hội kết nối và bảo tồn. Tên lễ hội không có nghĩa mọi cộng đồng cùng thực hành một nghi lễ; học sinh không tự tham gia nhảy lửa.",
+          "source": "TQ8, tr. 77 (PDF80)"
+        },
+        {
+          "id": "van-hoa-2022",
+          "type": "table",
+          "head": [
+            "Chỉ tiêu năm 2022, Tuyên Quang trước sáp nhập",
+            "Dữ kiện nguồn"
+          ],
+          "rows": [
+            [
+              "Gia đình văn hoá",
+              "195.374 hộ,93%"
+            ],
+            [
+              "Thôn, bản, tổ dân phố văn hoá",
+              "1.676 đơn vị,96,7%"
+            ],
+            [
+              "Cơ quan, đơn vị, doanh nghiệp đạt chuẩn văn hoá",
+              "92%"
+            ]
+          ],
+          "source": "TQ8, tr. 77 (PDF80)"
+        },
+        {
+          "id": "tiep-suc",
+          "type": "p",
+          "text": "2.2. Cùng hỗ trợ học tập. Tư liệu nêu các nhóm tình nguyện phối hợp nhà trường, gia đình tìm hiểu nguy cơ bỏ học sau Tết, vận động trở lại lớp, kèm kiến thức, hỗ trợ đưa đón ở nơi xa trường. Hoàn cảnh mưu sinh, khó khăn học tập hoặc hôn nhân sớm phải được xem xét cụ thể; không quy thành đặc tính dân tộc hay lỗi của mọi gia đình vùng xa.",
+          "source": "TQ8, tr. 77 (PDF80)"
+        },
+        {
+          "id": "ban-bung",
+          "type": "p",
+          "text": "2.3. Cùng xây dựng nơi sống. Bản Bung được nguồn ghi có 48 hộ, chủ yếu Tày, Dao; địa chỉ xã Thanh Tương, huyện Na Hang thuộc trước sáp nhập. Từ hỗ trợ xi măng giữa 2018, cộng đồng góp sức làm tuyến 7 km từ Yên Thượng đến Bản Bung trong 3 năm; điện lưới đến đầu 2021. Câu chuyện nêu sức hợp tác vượt khó, không dùng sức lao động trẻ em làm mẫu huy động.",
+          "source": "TQ8, tr. 77–78 (PDF80–81); baotuyenquang.com.vn/phong-su/ban-bung-doan-ket được sách dẫn"
+        },
+        {
+          "id": "anh-ban-bung",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-81-1.svg",
+              "caption": "Hình 9.3. Đường vào Bản Bung trong tư liệu; địa chỉ xã Thanh Tương, huyện Na Hang là địa danh trước sáp nhập.",
+              "source": "TQ8",
+              "pdf": 81,
+              "bbox": [
+                144.0,
+                255.0,
+                428.0,
+                435.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "lang-han",
+          "type": "p",
+          "text": "Ngày 23/7/2023, tư liệu thôn Làng Hản, xã Kim Quan kể hơn 150 đoàn viên, thanh niên và người dân cùng làm tuyến đường mẫu:26 cây hoa giấy,154 tường vi,25 bằng lăng và 55 cột đèn. Địa chỉ giữ theo bản ghi nguồn, chưa đối chiếu đơn vị mới; đây là kết quả một hoạt động, không là chỉ tiêu mọi thôn phải đạt.",
+          "source": "TQ8, tr. 78 (PDF81)"
+        },
+        {
+          "id": "doc-hoat-dong",
+          "type": "question",
+          "text": "Từ bốn thông tin văn hoá, tiếp sức học tập, Bản Bung và Làng Hản, nêu hoạt động thể hiện đoàn kết; kể thêm phong trào ở nơi em có căn cứ.",
+          "source": "TQ8, tr. 79 (PDF82)"
+        },
+        {
+          "id": "y-nghia",
+          "type": "p",
+          "text": "Đoàn kết giúp phối hợp thực hiện mục tiêu kinh tế–xã hội, cải thiện cuộc sống, củng cố quan hệ cộng đồng và tiếp nối truyền thống. Mỗi người đóng góp theo khả năng, hợp tác và tôn trọng khác biệt; không ép quyên góp hoặc đồng nhất đoàn kết với luôn đồng ý.",
+          "source": "TQ8, tr. 79 (PDF82)"
+        },
+        {
+          "id": "xa-x",
+          "type": "question",
+          "text": "Xã X tại khu vực huyện Lâm Bình trong tình huống nguồn cùng góp tiền, ngày công làm đường và vệ sinh sau cuộc vận động ngày 1/8. Nhận xét việc làm, thành quả, niềm vui cộng đồng. X là tên giả định, nguồn không ghi năm; không định vị trên bản đồ như địa danh thật.",
+          "source": "TQ8, tr. 79 (PDF82)"
+        },
+        {
+          "id": "trach-nhiem",
+          "type": "p",
+          "text": "3. Việc học sinh có thể làm. Học tập, tìm hiểu lịch sử, kính trọng người có công, tham gia đền ơn đáp nghĩa, bảo tồn văn hoá, hỗ trợ bạn và người khó khăn. Phê phán hành vi làm tổn hại truyền thống bằng chứng cứ, ứng xử có trách nhiệm.",
+          "source": "HG8, tr. 60–61"
+        },
+        {
+          "id": "anh-trien-lam",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-61-1.svg",
+              "caption": "Hình 6. Học sinh tìm hiểu chiến thắng Điện Biên Phủ qua triển lãm tại trường; nguồn baohagiang.vn.",
+              "source": "HG8",
+              "pdf": 61,
+              "bbox": [
+                281.7,
+                148.3,
+                500.3,
+                302.4
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hai-truong",
+          "type": "p",
+          "text": "Hai ví dụ trường học trong nguồn: THCS Minh Khai trưng bày gần 100 tài liệu, ảnh về Điện Biên Phủ và đóng góp của người Hà Giang; nguồn báo ngày 6/5/2022 nhắc chiến dịch kết thúc ngày 7/5/1954, sự chuyển phương châm tác chiến và công sức chiến sĩ, dân công. THCS thị trấn Yên Minh mời nghệ nhân dạy khèn, hát cọi, múa, giúp học sinh hiểu và gìn giữ văn hoá. Tên trường, địa chỉ giữ theo tư liệu lịch sử.",
+          "source": "HG8, tr. 61"
+        },
+        {
+          "id": "dong-ho",
+          "type": "p",
+          "text": "Đọc thêm: câu chuyện Chiếc đồng hồ được sách dẫn từ Bác Hồ kính yêu, NXB Kim Đồng. Qua việc mỗi bộ phận của đồng hồ cần phối hợp, câu chuyện khuyên coi trọng từng nhiệm vụ, phát huy năng lực, hỗ trợ nhau và tránh so bì việc nặng–nhẹ. Bối cảnh mùa thu 1954, địa danh Hà Bắc là cách nguồn kể; chưa đối chiếu niên đại tên gọi nên không dùng làm đáp án lịch sử. Bản đầy đủ mở trong sách gốc.",
+          "source": "TQ8, tr. 81–82 (PDF84–85)"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "hanh-vi",
+          "type": "question",
+          "text": "Giải thích đồng tình hoặc không với: giới thiệu gương yêu nước; chia sẻ khó khăn; báo hành vi vi phạm qua kênh có trách nhiệm; nói xấu bạn vì khác ý kiến. Khi báo sự việc, nêu điều biết có căn cứ, nhờ người lớn, không kết tội từ bất đồng.",
+          "source": "HG8, tr. 62"
+        },
+        {
+          "id": "ha-my",
+          "type": "question",
+          "text": "Hà có hoàn cảnh khó khăn, vừa học vừa phụ giúp gia đình; Mỷ vận động bạn và người trong bản hỗ trợ. Nêu giá trị nhân ái và cách hỗ trợ để Hà tiếp tục học, tôn trọng quyền riêng tư; không đề nghị học sinh tự vào rừng hái rau kiếm tiền.",
+          "source": "HG8, tr. 62"
+        },
+        {
+          "id": "bang-trach-nhiem",
+          "type": "question",
+          "text": "Lập bảng ba truyền thống: yêu quê hương, đất nước – nhân ái – đoàn kết; mỗi truyền thống ghi việc cụ thể, thời gian, cách phối hợp.",
+          "source": "HG8, tr. 62"
+        },
+        {
+          "id": "lien-he-chinh-sach",
+          "type": "question",
+          "text": "Trường, lớp, địa phương đã thực hiện chủ trương nào về đoàn kết? Ghi văn bản hoặc hoạt động có thời gian, không dùng chính sách trong nguồn như xác nhận hiện còn hiệu lực.",
+          "source": "TQ8, tr. 80 (PDF83)"
+        },
+        {
+          "id": "viec-em-biet",
+          "type": "question",
+          "text": "Kể một việc giúp bạn gặp khó khăn: ai làm việc gì, khi nào, ý nghĩa với người nhận và cảm xúc. Xin phép khi chia sẻ câu chuyện, không nêu danh tính nếu người đó không muốn.",
+          "source": "TQ8, tr. 80 (PDF83)"
+        },
+        {
+          "id": "k-ban",
+          "type": "question",
+          "text": "K. phụ giúp bố mẹ ốm và hai em nhỏ; T. cùng lớp vận động sách vở, đồ dùng, luân phiên giúp việc nhà để K. có thời gian học. Nhận xét sự cố gắng, tinh thần hỗ trợ và cách giữ hoạt động vừa sức, an toàn.",
+          "source": "TQ8, tr. 80 (PDF83)"
+        },
+        {
+          "id": "dich-benh",
+          "type": "question",
+          "text": "Tình huống lịch sử: lúc địa phương yêu cầu phòng dịch COVID-19, gia đình ông M. vẫn mở liên hoan đông người. Phân tích trách nhiệm cộng đồng và cách khách mời từ chối, trao đổi lịch sự. Khẩu hiệu 5 K trong nguồn thuộc bối cảnh dịch; không dùng làm hướng dẫn y tế hiện hành hay kết luận mức xử phạt.",
+          "source": "TQ8, tr. 80 (PDF83)"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "guong-yeu-nuoc",
+          "type": "question",
+          "text": "Sưu tầm và chia sẻ một gương yêu nước có nguồn; viết về hành động đoàn kết tại trường hoặc nơi sống và điều học được.",
+          "source": "HG8, tr. 62"
+        },
+        {
+          "id": "nhan-dao",
+          "type": "question",
+          "text": "Chọn hoạt động vừa sức: thăm hỏi người neo đơn, giúp người khó khăn, hỗ trợ học tập; bàn cùng giáo viên, xin phép người được thăm và tự nguyện tham gia. Không thu thập hồ sơ riêng tư để làm minh chứng.",
+          "source": "HG8, tr. 62"
+        },
+        {
+          "id": "bao-tuong-video",
+          "type": "question",
+          "text": "Nhóm sưu tầm ảnh, bài viết hoặc tự ghi hình có phép về đoàn kết: chuẩn bị tư liệu có nguồn → thiết kế báo tường hoặc dựng phóng sự → trưng bày, thuyết trình và nhận xét. Chưa có video thì ghi sản phẩm dự kiến, không giả một tệp đã hoàn thành.",
+          "source": "TQ8, tr. 80–81 (PDF83–84)"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-ghep-truyen-thong",
+      "type": "match",
+      "q": "Ghép ví dụ với giá trị được thể hiện nổi bật.",
+      "items": [
+        "Tìm hiểu người có công và đóng góp bảo vệ đất nước",
+        "Chăm sóc người neo đơn",
+        "Cùng góp sức làm đường"
+      ],
+      "choices": [
+        "Đoàn kết",
+        "Yêu nước, biết ơn",
+        "Nhân ái"
+      ],
+      "answer": [
+        "1",
+        "2",
+        "0"
+      ],
+      "source": "HG8, tr.55–62;TQ8, tr.77–79 (PDF80–82)",
+      "explain": "Một hành động có thể thể hiện nhiều giá trị; câu chỉ hỏi nét nổi bật."
+    },
+    {
+      "id": "quiz-phoi-hop",
+      "type": "multiple",
+      "q": "Việc phù hợp với đoàn kết và tôn trọng.",
+      "options": [
+        "Lắng nghe bạn khác ý",
+        "Ép mọi bạn đóng cùng số tiền",
+        "Phân việc theo khả năng và hỗ trợ nhau",
+        "Công khai hoàn cảnh bạn khi chưa xin phép"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "source": "HG8, tr.62;TQ8, tr.80–82 (PDF83–85)",
+      "explain": "Hợp tác không đồng nghĩa ép buộc hoặc nói xấu người khác."
+    },
+    {
+      "id": "quiz-pham-vi",
+      "type": "tf",
+      "q": "Đọc dẫn chứng chính xác.",
+      "items": [
+        "Số gia đình văn hoá năm 2022 thuộc Tuyên Quang trước sáp nhập.",
+        "Cộng 19 và 22 thành số dân tộc tỉnh hiện nay là hợp lí."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "HG8, tr.55;TQ8, tr.76–77 (PDF79–80)",
+      "explain": "Không cộng số nhóm dân tộc trùng giữa hai địa bàn; dữ liệu nguồn chưa chỉ rõ cùng kì."
+    },
+    {
+      "id": "quiz-san-pham",
+      "type": "order",
+      "q": "Sắp xếp làm sản phẩm truyền thông.",
+      "items": [
+        "Sưu tầm, kiểm tra nguồn và xin phép tư liệu",
+        "Thiết kế báo tường hoặc dựng video",
+        "Trình bày, giải thích và nhận góp ý"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2"
+      ],
+      "source": "TQ8, tr.80–81 (PDF83–84)",
+      "explain": "Giữ đủ chuẩn bị, thực hiện và trưng bày sản phẩm."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ truyền thống và kế hoạch đóng góp",
+    "prompt": "Nộp bảng ba truyền thống, một câu chuyện có nguồn và sản phẩm nhóm hoặc kế hoạch hoạt động vừa sức. Phân biệt dữ liệu hai tỉnh cũ, tư liệu lịch sử với liên hệ hiện tại. Giáo viên đánh giá căn cứ, sự tôn trọng, tính phù hợp và hợp tác.",
+    "source": "HG8, tr. 55–62; TQ8, tr. 75–82",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg8-60-1.svg",
+    "caption": "Hình 5. Người dân làm đường thôn Đoàn Kết, xã Bản Ngò, huyện Xín Mần trong nguồn (địa danh trước sáp nhập); nguồn baohagiang.vn.",
+    "source": "HG8",
+    "pdf": 60,
+    "bbox": [
+      287.6,
+      244.6,
+      491.7,
+      387.9
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG8.8",
+      "source_activity": "HG 8, tr. 55 · Chơi “Ai nhanh hơn?”: kể nghề thủ công truyền thống, kèm sản phẩm hoặc dẫn chứng",
+      "target": "khoi-dong-nghe",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.9",
+      "source_activity": "TQ 8, tr. 75 (PDF 78) · Quan sát hai ảnh: mô tả hoạt động nhìn thấy, nêu ý nghĩa giao lưu, đoàn kết. Chỉ",
+      "target": "khoi-dong-anh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.8",
+      "source_activity": "HG 8, tr. 57 · Chỉ ra biểu hiện yêu nước từ thông tin, so sánh thời bình với thời chiến; nêu hà",
+      "target": "cau-hoi-yeu-nuoc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.8",
+      "source_activity": "HG 8, tr. 59 · Từ hỗ trợ nhà, hiến máu và câu chuyện bà Sáng, nêu biểu hiện nhân ái. Sự chăm só",
+      "target": "cau-hoi-nhan-ai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.8",
+      "source_activity": "HG 8, tr. 60 · Nêu biểu hiện và ý nghĩa đoàn kết từ làm đường, đóng góp công sức, giúp nhau phá",
+      "target": "cau-hoi-doan-ket",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.9",
+      "source_activity": "TQ 8, tr. 76 (PDF 79) · Nêu các nhóm chính sách nguồn giới thiệu và mục tiêu. Trước khi liên hệ chính sá",
+      "target": "hoi-chinh-sach",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.9",
+      "source_activity": "TQ 8, tr. 79 (PDF 82) · Từ bốn thông tin văn hoá, tiếp sức học tập, Bản Bung và Làng Hản, nêu hoạt động ",
+      "target": "doc-hoat-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.9",
+      "source_activity": "TQ 8, tr. 79 (PDF 82) · Xã X tại khu vực huyện Lâm Bình trong tình huống nguồn cùng góp tiền, ngày công ",
+      "target": "xa-x",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.8",
+      "source_activity": "HG 8, tr. 62 · Giải thích đồng tình hoặc không với: giới thiệu gương yêu nước; chia sẻ khó khăn",
+      "target": "hanh-vi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.8",
+      "source_activity": "HG 8, tr. 62 · Hà có hoàn cảnh khó khăn, vừa học vừa phụ giúp gia đình; Mỷ vận động bạn và ngườ",
+      "target": "ha-my",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.8",
+      "source_activity": "HG 8, tr. 62 · Lập bảng ba truyền thống: yêu quê hương, đất nước – nhân ái – đoàn kết; mỗi truy",
+      "target": "bang-trach-nhiem",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.9",
+      "source_activity": "TQ 8, tr. 80 (PDF 83) · Trường, lớp, địa phương đã thực hiện chủ trương nào về đoàn kết? Ghi văn bản hoặ",
+      "target": "lien-he-chinh-sach",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.9",
+      "source_activity": "TQ 8, tr. 80 (PDF 83) · Kể một việc giúp bạn gặp khó khăn: ai làm việc gì, khi nào, ý nghĩa với người nh",
+      "target": "viec-em-biet",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.9",
+      "source_activity": "TQ 8, tr. 80 (PDF 83) · K. phụ giúp bố mẹ ốm và hai em nhỏ; T. cùng lớp vận động sách vở, đồ dùng, luân ",
+      "target": "k-ban",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.9",
+      "source_activity": "TQ 8, tr. 80 (PDF 83) · Tình huống lịch sử: lúc địa phương yêu cầu phòng dịch COVID-19, gia đình ông M. ",
+      "target": "dich-benh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.8",
+      "source_activity": "HG 8, tr. 62 · Sưu tầm và chia sẻ một gương yêu nước có nguồn; viết về hành động đoàn kết tại t",
+      "target": "guong-yeu-nuoc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.8",
+      "source_activity": "HG 8, tr. 62 · Chọn hoạt động vừa sức: thăm hỏi người neo đơn, giúp người khó khăn, hỗ trợ học ",
+      "target": "nhan-dao",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.9",
+      "source_activity": "TQ 8, tr. 80–81 (PDF 83–84) · Nhóm sưu tầm ảnh, bài viết hoặc tự ghi hình có phép về đoàn kết: chuẩn bị tư liệ",
+      "target": "bao-tuong-video",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "HG 8.8 tr.55–62 vàTQ 8.9 PDF 78–85 đã đọc, xem contact và scan ảnh/hoạt động.",
+    "Hợp nhất mảng đoàn kết, giữ yêu nước và nhân ái củaHG; chính sách, bốn thông tin, hai tình huống và đọc thêm củaTQ. Chuyện có tác giả được tóm tắt biên tập; đầy đủ ở sách đối chiếu.",
+    "Mâu thuẫn chỉ tiêu, thời kì, cách đếm dân tộc và tên Hà Bắc 1954 giữ chờ đối chiếu, không làm đáp án tự động."
+  ]
+}

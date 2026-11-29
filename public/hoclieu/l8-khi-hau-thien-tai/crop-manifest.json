@@ -1,0 +1,226 @@
+{
+  "lesson": "l8-khi-hau-thien-tai",
+  "images": [
+    {
+      "path": "assets/hg8-63-1.svg",
+      "caption": "Hội thoại mở đầu trong sách; nhận xét thời tiết cần được đối chiếu chuỗi khí hậu dài hạn.",
+      "source": "HG8",
+      "pdf": 63,
+      "bbox": [
+        69.0,
+        440.0,
+        476.0,
+        689.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-86-1.svg",
+      "caption": "Hình 10.1. Mưa lũ tại khu vực huyện Lâm Bình trước sáp nhập; nguồn tuyenquangtv.vn theo bảng nguồn ảnh.",
+      "source": "TQ8",
+      "pdf": 86,
+      "bbox": [
+        129.0,
+        479.0,
+        483.0,
+        667.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-65-1.svg",
+      "caption": "Hình 1. Cháy rừng tại khu vực thành phố Hà Giang trước sáp nhập; nguồn Đài PT–TH Hà Giang.",
+      "source": "HG8",
+      "pdf": 65,
+      "bbox": [
+        45.4,
+        199.3,
+        265.8,
+        352.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-65-2.svg",
+      "caption": "Hình 2. Khai thác gỗ trái phép tại thôn Nà Bó, xã Đức Xuân, huyện Bắc Quang trong nguồn (địa danh trước sáp nhập); nguồn baohagiang.vn.",
+      "source": "HG8",
+      "pdf": 65,
+      "bbox": [
+        281.6,
+        199.8,
+        501.3,
+        352.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-87-1.svg",
+      "caption": "Hình 10.2. Cháy rừng tại khu vực huyện Sơn Dương trước sáp nhập; nguồn snntuyenquang.gov.vn theo bảng nguồn ảnh.",
+      "source": "TQ8",
+      "pdf": 87,
+      "bbox": [
+        99.0,
+        437.0,
+        482.0,
+        643.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-88-1.svg",
+      "caption": "Hình 10.3. Hạn hán ảnh hưởng cây trồng; nguồn tuyenquang.gov.vn theo bảng nguồn ảnh.",
+      "source": "TQ8",
+      "pdf": 88,
+      "bbox": [
+        95.0,
+        194.0,
+        298.0,
+        325.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-88-2.svg",
+      "caption": "Hình 10.4. Sạt lở đường tại khu vực huyện Sơn Dương trước sáp nhập; nguồn tamttuyenquang.gov.vn theo bảng nguồn ảnh.",
+      "source": "TQ8",
+      "pdf": 88,
+      "bbox": [
+        312.0,
+        194.0,
+        515.0,
+        325.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-68-1.svg",
+      "caption": "Hình 5. Sau lũ quét ngày28/6/2023 tại khu vực huyện Bắc Quang trước sáp nhập; nguồn Đài PT–TH Hà Giang.",
+      "source": "HG8",
+      "pdf": 68,
+      "bbox": [
+        45.7,
+        53.1,
+        269.0,
+        201.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-68-2.svg",
+      "caption": "Hình 6. Sạt lở quốc lộ4 qua khu vực huyện Vị Xuyên trước sáp nhập; nguồn baohagiang.vn.",
+      "source": "HG8",
+      "pdf": 68,
+      "bbox": [
+        281.2,
+        53.9,
+        501.7,
+        201.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-91-1.svg",
+      "caption": "Hình 10.5. Ngập tại khu vực thành phố Tuyên Quang trước sáp nhập; nguồn tamttuyenquang.gov.vn theo bảng nguồn ảnh.",
+      "source": "TQ8",
+      "pdf": 91,
+      "bbox": [
+        77.0,
+        57.0,
+        280.0,
+        187.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-91-2.svg",
+      "caption": "Hình 10.6. Mưa đá tại khu vực huyện Yên Sơn trước sáp nhập; nguồn baotuyenquang.com.vn theo bảng nguồn ảnh.",
+      "source": "TQ8",
+      "pdf": 91,
+      "bbox": [
+        296.0,
+        57.0,
+        499.0,
+        185.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-67-1.svg",
+      "caption": "Hình 3. Trồng rừng tại địa bàn xã Bạch Ngọc, huyện Vị Xuyên trước sáp nhập; nguồn baohagiang.vn.",
+      "source": "HG8",
+      "pdf": 67,
+      "bbox": [
+        45.4,
+        254.4,
+        263.5,
+        387.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-67-2.svg",
+      "caption": "Hình 4. Thuỷ lợi tại địa bàn xã Vĩ Thượng, huyện Quang Bình trước sáp nhập; nguồn baohagiang.vn.",
+      "source": "HG8",
+      "pdf": 67,
+      "bbox": [
+        284.2,
+        254.3,
+        500.3,
+        388.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-69-1.svg",
+      "caption": "Hình 7. Chuyển diện tích lúa sang ngô tại khu vực huyện Hoàng Su Phì trước sáp nhập; nguồn baohagiang.vn.",
+      "source": "HG8",
+      "pdf": 69,
+      "bbox": [
+        44.2,
+        367.4,
+        268.1,
+        555.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-69-2.svg",
+      "caption": "Hình 8. Hồ chứa Pải Lủng tại khu vực huyện Mèo Vạc trước sáp nhập; ảnh Nguyễn Quang Chung.",
+      "source": "HG8",
+      "pdf": 69,
+      "bbox": [
+        288.0,
+        366.4,
+        501.3,
+        554.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-93-1.svg",
+      "caption": "Hình 10.7. Trồng rừng; nguồn snntuyenquang.gov.vn theo bảng nguồn ảnh.",
+      "source": "TQ8",
+      "pdf": 93,
+      "bbox": [
+        74.0,
+        61.0,
+        280.0,
+        191.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-93-2.svg",
+      "caption": "Hình 10.8. Tưới nhỏ giọt tại địa bàn phường Ỷ La, thành phố Tuyên Quang trong nguồn (địa danh trước sáp nhập); nguồn baotuyenquang.com.vn theo bảng nguồn ảnh.",
+      "source": "TQ8",
+      "pdf": 93,
+      "bbox": [
+        299.0,
+        61.0,
+        504.0,
+        191.0
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

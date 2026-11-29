@@ -1,0 +1,31 @@
+{
+  "lesson": "l8-bao-ve-moi-truong",
+  "images": [
+    {
+      "path": "assets/hg8-72-1.svg",
+      "caption": "Hình 1. Rác bên suối tại địa bàn xã Đồng Yên, huyện Bắc Quang trong nguồn (địa danh trước sáp nhập); nguồn baohagiang.vn.",
+      "source": "HG8",
+      "pdf": 72,
+      "bbox": [
+        105.24,
+        326.35,
+        443.26,
+        527.11
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-73-1.svg",
+      "caption": "Hình 2. Tư liệu công trường xây dựng phản ánh việc kiểm soát tác động môi trường chưa tốt; nguồn baohagiang.vn.",
+      "source": "HG8",
+      "pdf": 73,
+      "bbox": [
+        71.47,
+        376.85,
+        474.19,
+        599.81
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 <?php
 require __DIR__.'/../inc/learning.php';
 function g8check($ok,$m){if(!$ok)throw new RuntimeException($m);}
-$keys=['l8-nhac-cu-truyen-thong','l8-phong-tuc-tap-quan','l8-hoa-van-trang-phuc','l8-lich-su-the-ki-xvi-1918','l8-nhan-vat-lich-su','l8-ca-khuc-que-huong','l8-tu-nhien-tai-nguyen','l8-truyen-thong-du-lich','l8-nong-lam-thuy-san','l8-cong-nghiep','l8-cay-lau-nam-trai-nghiem','l8-lao-dong-dao-tao','l8-phong-tranh-te-nan'];$units=[];$photos=0;$questions=0;
+$keys=['l8-nhac-cu-truyen-thong','l8-phong-tuc-tap-quan','l8-hoa-van-trang-phuc','l8-lich-su-the-ki-xvi-1918','l8-nhan-vat-lich-su','l8-ca-khuc-que-huong','l8-tu-nhien-tai-nguyen','l8-truyen-thong-du-lich','l8-nong-lam-thuy-san','l8-cong-nghiep','l8-cay-lau-nam-trai-nghiem','l8-lao-dong-dao-tao','l8-phong-tranh-te-nan','l8-truyen-thong-doan-ket','l8-khi-hau-thien-tai','l8-bao-ve-moi-truong'];$units=[];$photos=0;$questions=0;
 foreach($keys as $key){
  $e=digital_lesson($key);$l=learning_data($key);g8check($e['grade']===8,'Registry');$units=array_merge($units,$e['source_units']);$ids=[];$images=[];
  foreach($l['sections']as $s)foreach($s['blocks']as $b){g8check(!isset($ids[$b['id']]),'Unique block');$ids[$b['id']]=true;foreach($b['items']??[]as $i)if(isset($i['path']))$images[$i['path']]=$i;}
@@ -39,6 +39,15 @@ if($key==='l8-hoa-van-trang-phuc')g8check(count($l['coverage'])===7,'Dress activ
   $all=json_encode($l,JSON_UNESCAPED_UNICODE);g8check(str_contains($all,'417')&&str_contains($all,'776'),'Unresolved source discrepancy visible');
  }
 
+ if($key==='l8-khi-hau-thien-tai'){
+  $bs=[];foreach($l['sections']as $sec)foreach($sec['blocks']as $b)$bs[$b['id']]=$b;
+  g8check($l['sources'][1]['pdf']===range(86,95),'TQ final chapter excludes glossary and credits');
+  g8check($bs['bang-nang-mua']['rows'][10][4]==='315,5','October2021 rainfall scan');
+  g8check(str_contains($bs['bang-khi-hau-hg']['rows'][5][0],'2022'),'Conflicting final period preserved');
+ }
+ if($key==='l8-bao-ve-moi-truong')g8check($l['sources'][0]['pdf']===range(71,75),'HG final chapter excludes publication page');
+
 }
-g8check($photos===123&&$questions===46,'Exact selected media and question inventory');
-sort($units);g8check($units===['HG8.1','HG8.2','HG8.3','HG8.4','HG8.5','HG8.6','HG8.7','TQ8.1','TQ8.2','TQ8.3','TQ8.4','TQ8.5','TQ8.6','TQ8.7','TQ8.8'],'Partial source coverage');g8check(!digital_grade_release(8),'Incomplete grade remains gated');echo "PASS grade8 partial:15 units,$photos crops,$questions questions;full grade remains gated\n";
+g8check($photos===151&&$questions===59,'Exact selected media and question inventory');
+
+$expected=array_merge(array_map(fn($i)=>'HG8.'.$i,range(1,10)),array_map(fn($i)=>'TQ8.'.$i,range(1,10)));sort($units);sort($expected);g8check($units===$expected,'Exact20 source units once');g8check(digital_grade_release(8)&&!digital_grade_release(9),'Release completeness');echo "PASS grade8 technical pilot:20 units,$photos crops,$questions questions;grade9 remains gated\n";

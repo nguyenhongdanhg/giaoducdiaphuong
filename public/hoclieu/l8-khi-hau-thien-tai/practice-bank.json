@@ -1,0 +1,81 @@
+{
+  "questions": [
+    {
+      "id": "quiz-quan-trac",
+      "type": "single",
+      "q": "Bằng chứng nào phù hợp để xem xét xu hướng khí hậu?",
+      "options": [
+        "Một buổi trưa nóng",
+        "Chuỗi đo nhiều năm có địa điểm, phương pháp, thời kì rõ",
+        "Một bức ảnh lũ chưa ghi ngày"
+      ],
+      "answer": 1,
+      "source": "HG8, tr.64;TQ8, tr.84–85 (PDF87–88)",
+      "explain": "Không kết luận xu hướng từ một sự kiện."
+    },
+    {
+      "id": "quiz-kich-ban",
+      "type": "tf",
+      "q": "Phân biệt loại thông tin.",
+      "items": [
+        "Mức tăng 4°C trong đoạn kịch bản là nhiệt độ đã đo hiện nay tại tỉnh mới.",
+        "Bảng giờ nắng 2020–2021 là dữ liệu trạm, cần giữ đơn vị và thời gian."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "TQ8, tr.85,87 (PDF88,90)",
+      "explain": "Kịch bản thiếu điều kiện không phải dự báo chắc chắn; dữ liệu trạm không tự đại diện toàn tỉnh."
+    },
+    {
+      "id": "quiz-ung-pho",
+      "type": "multiple",
+      "q": "Việc phù hợp với bài học.",
+      "options": [
+        "Dùng điện, nước tiết kiệm",
+        "Tự ra suối xem lũ để quay video",
+        "Theo dõi cảnh báo và phương án của nhà trường",
+        "Tự sửa điện sau ngập"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "source": "HG8, tr.66–69;TQ8, tr.89–92 (PDF92–95)",
+      "explain": "Thực hành vừa sức, không tiếp cận vùng nguy hiểm."
+    },
+    {
+      "id": "quiz-truyen-thong",
+      "type": "order",
+      "q": "Sắp xếp các bước truyền thông.",
+      "items": [
+        "Chọn mục tiêu, hình thức và lập kế hoạch",
+        "Trình bày, góp ý, hoàn thiện kế hoạch",
+        "Thực hiện theo phương án được hướng dẫn",
+        "Báo cáo kết quả thực tế và cảm nhận"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "source": "TQ8, tr.90–91 (PDF93–94)",
+      "explain": "Báo cáo phân biệt dự kiến với kết quả."
+    },
+    {
+      "id": "quiz-bang-mua",
+      "type": "single",
+      "q": "Trong bảng trạm, lượng mưa tháng 10 năm 2021 là bao nhiêu?",
+      "options": [
+        "315,5 mm",
+        "102,6 mm",
+        "7,6 mm"
+      ],
+      "answer": 0,
+      "source": "TQ8, tr.87 (PDF90), bảng10.2",
+      "explain": "315,5 mm là mưa;102,6 là số giờ nắng cùng tháng, không đổi đơn vị."
+    }
+  ]
+}

@@ -1657,6 +1657,56 @@
       "enabled": true,
       "topic_id": "L8-tenan",
       "order": 13
+    },
+    {
+      "key": "l8-truyen-thong-doan-ket",
+      "grade": 8,
+      "group": "L8-truyenthong",
+      "title": "Truyền thống quê hương, đoàn kết và trách nhiệm cộng đồng",
+      "asset_path": "/hoclieu/l8-truyen-thong-doan-ket/",
+      "renderer": "structured",
+      "replace_title_pattern": "Truyền thống quê hương, đoàn kết và trách nhiệm cộng đồng",
+      "source_units": [
+        "HG8.8",
+        "TQ8.9"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L8-truyenthong",
+      "order": 14
+    },
+    {
+      "key": "l8-khi-hau-thien-tai",
+      "grade": 8,
+      "group": "L8-biendoikhihau",
+      "title": "Biến đổi khí hậu và phòng tránh thiên tai",
+      "asset_path": "/hoclieu/l8-khi-hau-thien-tai/",
+      "renderer": "structured",
+      "replace_title_pattern": "Biến đổi khí hậu và phòng tránh thiên tai",
+      "source_units": [
+        "HG8.9",
+        "TQ8.10"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L8-moi-truong",
+      "order": 15
+    },
+    {
+      "key": "l8-bao-ve-moi-truong",
+      "grade": 8,
+      "group": "L8-moitruong",
+      "title": "Bảo vệ môi trường và hành động của học sinh",
+      "asset_path": "/hoclieu/l8-bao-ve-moi-truong/",
+      "renderer": "structured",
+      "replace_title_pattern": "Bảo vệ môi trường và hành động của học sinh",
+      "source_units": [
+        "HG8.10"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L8-moi-truong",
+      "order": 16
     }
   ]
 }
