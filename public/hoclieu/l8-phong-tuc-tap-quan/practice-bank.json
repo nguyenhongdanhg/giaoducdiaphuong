@@ -1,0 +1,48 @@
+{
+  "questions": [
+    {
+      "id": "quiz-cach-doc",
+      "type": "single",
+      "q": "Cách tìm hiểu phong tục nào phù hợp?",
+      "options": [
+        "Hỏi người thực hành, ghi phạm vi và biến thể",
+        "Coi mọi người cùng dân tộc phải thực hiện như nhau",
+        "Tự suy niên đại khi nguồn không nói"
+      ],
+      "answer": 0,
+      "source": "HG8, tr. 12–17",
+      "explain": "Mô tả nguồn không phải quy định cho mọi gia đình."
+    },
+    {
+      "id": "quiz-bao-ton",
+      "type": "multiple",
+      "q": "Việc nào phù hợp?",
+      "options": [
+        "Giữ giá trị tưởng nhớ, đoàn kết",
+        "Tôn trọng tự nguyện và thông tin riêng",
+        "Buộc bạn tái hiện nghi lễ để được điểm"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG8, tr. 15–17",
+      "explain": "Học văn hoá không đòi hỏi tham gia tín ngưỡng."
+    },
+    {
+      "id": "quiz-nguon",
+      "type": "tf",
+      "q": "Đánh giá cách dùng nguồn.",
+      "items": [
+        "Lịch tập quán trong sách tự động là lịch tổ chức năm nay.",
+        "Thông tin kết quả giảm vi phạm cần mốc và chứng cứ."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "HG8, tr. 13–17",
+      "explain": "Không biến dữ kiện cũ thành hiện trạng."
+    }
+  ]
+}

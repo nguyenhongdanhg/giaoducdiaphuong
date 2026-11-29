@@ -11,13 +11,17 @@
   ],
   "grade8": {
     "completed_source_units": [
-      "TQ8.1"
+      "TQ8.1",
+      "HG8.2"
     ],
     "expected_units": 20,
     "lessons": [
-      "l8-nhac-cu-truyen-thong"
+      "l8-nhac-cu-truyen-thong",
+      "l8-phong-tuc-tap-quan"
     ],
-    "status": "partial_pilot_test"
+    "status": "partial_pilot_test",
+    "figures": 17,
+    "questions": 7
   },
   "pending_grades": [
     8,
@@ -26,7 +30,8 @@
     11
   ],
   "remaining_grade12": true,
-  "next_step": "HG8.2 PDF12–17 text/contact read, not authored; verify legal-sensitive marriage activity before publication. Other grade8 units unprocessed.",
+  "next_step": "TQ8.2 PDF16–24 dress patterns, then continue remaining units. Source offset TQ8 PDF-3, HG8 PDF same verified only for reviewed chapters. Do not assume later boundaries without checking.",
   "production_deployment_verified": false,
-  "source_access": "Source books and local work are currently in /workspace/scratch/c87f1cab3502; if unavailable, recover authorized Drive sources, not raw OCR in GitHub."
+  "source_access": "Source books and local work are currently in /workspace/scratch/c87f1cab3502; if unavailable, recover authorized Drive sources, not raw OCR in GitHub.",
+  "base_commit": "09bb12548477a1c1b1c877ab389219c95b068097"
 }

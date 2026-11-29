@@ -1463,6 +1463,22 @@
       "enabled": true,
       "topic_id": "L8-nghe-thuat",
       "order": 1
+    },
+    {
+      "key": "l8-phong-tuc-tap-quan",
+      "grade": 8,
+      "group": "L8-phongtuc",
+      "title": "Phong tục, tập quán và nếp sống văn minh",
+      "asset_path": "/hoclieu/l8-phong-tuc-tap-quan/",
+      "renderer": "structured",
+      "replace_title_pattern": "Phong tục, tập quán và nếp sống văn minh",
+      "source_units": [
+        "HG8.2"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L8-phongtuc",
+      "order": 2
     }
   ]
 }

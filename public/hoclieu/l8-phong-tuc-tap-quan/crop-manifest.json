@@ -1,0 +1,96 @@
+{
+  "lesson": "l8-phong-tuc-tap-quan",
+  "images": [
+    {
+      "path": "assets/hg8-13-1.svg",
+      "caption": "Lễ hội Gầu tào – ảnh Bùi Đức Tân",
+      "source": "HG8",
+      "pdf": 13,
+      "bbox": [
+        110.0,
+        265.0,
+        436.0,
+        450.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-14-1.svg",
+      "caption": "Lễ Cúng thần rừng của người Pu Péo – ảnh Nguyễn Quang Chung",
+      "source": "HG8",
+      "pdf": 14,
+      "bbox": [
+        112.0,
+        354.0,
+        437.0,
+        569.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-15-1.svg",
+      "caption": "Lễ Cấp sắc người Dao Đỏ – ảnh Trần Trung Quan",
+      "source": "HG8",
+      "pdf": 15,
+      "bbox": [
+        93.0,
+        322.0,
+        453.0,
+        561.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-16-1.svg",
+      "caption": "Cảnh quan thôn Tha trong tư liệu – ảnh Nguyễn Quang Chung",
+      "source": "HG8",
+      "pdf": 16,
+      "bbox": [
+        47.0,
+        113.0,
+        273.0,
+        260.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-16-2.svg",
+      "caption": "Hoạt động văn hoá, văn nghệ – ảnh Nguyễn Quang Chung",
+      "source": "HG8",
+      "pdf": 16,
+      "bbox": [
+        290.0,
+        113.0,
+        502.0,
+        260.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-16-3.svg",
+      "caption": "Tuyên truyền xây dựng nếp sống văn minh – ảnh Nguyễn Quang Chung",
+      "source": "HG8",
+      "pdf": 16,
+      "bbox": [
+        47.0,
+        321.0,
+        274.0,
+        465.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-16-4.svg",
+      "caption": "Pa nô tuyên truyền trong tư liệu – nguồn Báo Hà Giang",
+      "source": "HG8",
+      "pdf": 16,
+      "bbox": [
+        290.0,
+        321.0,
+        502.0,
+        465.0
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

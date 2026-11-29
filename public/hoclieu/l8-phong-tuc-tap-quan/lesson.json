@@ -1,0 +1,412 @@
+{
+  "schema": 2,
+  "key": "l8-phong-tuc-tap-quan",
+  "grade": 8,
+  "title": "Phong tục, tập quán và nếp sống văn minh",
+  "topic_id": "L8-phongtuc",
+  "category": "",
+  "subtitle": "Tìm hiểu đa dạng văn hoá, giữ giá trị tốt đẹp bằng ứng xử có trách nhiệm.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG8",
+      "unit": "HG8.2",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 8",
+      "pages": "12–17",
+      "pdf": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nêu tên, ý nghĩa một số phong tục trong nguồn; hiểu trách nhiệm giữ giá trị tốt đẹp, thay đổi hành vi gây hại bằng việc phù hợp, tôn trọng cộng đồng và pháp luật.",
+          "source": "HG8, tr. 12"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Kể phong tục, tập quán nơi em sống, cách em biết và điều muốn tìm hiểu. Có thể giới thiệu điều quan sát công khai, không cần kể tín ngưỡng, việc riêng của gia đình.",
+          "source": "HG8, tr. 12"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "khai-niem",
+          "type": "p",
+          "text": "Phong tục, tập quán là nếp thực hành, cách ứng xử, sinh hoạt được hình thành, truyền qua nhiều thế hệ trong cộng đồng. Các ví dụ của sách không đại diện bắt buộc cho mọi người cùng dân tộc; tập quán có biến đổi theo nơi, thời gian, gia đình. Hiểu nguồn gốc qua tư liệu, lời kể, không tự đặt niên đại khi nguồn chưa có.",
+          "source": "HG8, tr. 12"
+        },
+        {
+          "id": "mong-to-tien",
+          "type": "p",
+          "text": "Nguồn kể thờ tổ tiên ở một số gia đình Mông hướng về ba thế hệ đã khuất, gắn vị trí gian giữa và người chủ lễ. Kích thước giấy thờ, cách mời tổ tiên là mô tả trong sách, không phải điều học sinh phải làm hoặc tiêu chí đánh giá lòng biết ơn.",
+          "source": "HG8, tr. 12–13"
+        },
+        {
+          "id": "mong-le-tet",
+          "type": "p",
+          "text": "Lễ Tết gắn cảm tạ tổ tiên, đón năm mới; giữ lửa được sách gắn quan niệm bình an. Tìm hiểu ở góc độ văn hoá, không yêu cầu đốt lửa liên tục hoặc coi lửa xua được nguy cơ thực tế. Gầu tào diễn ra mùa xuân theo tập quán nguồn, thể hiện cầu sức khoẻ, mùa màng, cuộc sống tốt đẹp.",
+          "source": "HG8, tr. 13"
+        },
+        {
+          "id": "gau-tao",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-13-1.svg",
+              "caption": "Lễ hội Gầu tào – ảnh Bùi Đức Tân",
+              "source": "HG8",
+              "pdf": 13,
+              "bbox": [
+                110.0,
+                265.0,
+                436.0,
+                450.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "nao-song",
+          "type": "p",
+          "text": "Nào sồng được nguồn mô tả dịp đầu năm, gắn thần rừng và việc cộng đồng thống nhất quy ước bảo vệ mùa màng, vật nuôi, rừng. Thành phần tham dự trong mô tả không phải giới hạn quyền góp ý của người dân hiện nay. Quy ước cộng đồng không thay pháp luật.",
+          "source": "HG8, tr. 13"
+        },
+        {
+          "id": "pu-peo-nha",
+          "type": "p",
+          "text": "Với người Pu Péo trong nguồn, việc chọn nơi dựng và về nhà mới mang ý nghĩa quan trọng. Các quan niệm về nhà ở được tìm hiểu như tín ngưỡng, không dùng để kết luận thành bại gia đình do vị trí đất. Nơi cư trú được sách nêu thuộc phạm vi xã, huyện trước sắp xếp, chưa tự gán sang xã mới khi chưa đối chiếu vị trí.",
+          "source": "HG8, tr. 13"
+        },
+        {
+          "id": "pu-peo-to-tien",
+          "type": "p",
+          "text": "Nguồn kể ba hũ thờ gắn ba thế hệ, một bếp thiêng và một bếp nấu ăn, cách bố trí có ý nghĩa trong đời sống gia đình. Tên gọi phiên âm cần người am hiểu xác nhận trước khi hướng dẫn phát âm; không lấy OCR làm chuẩn.",
+          "source": "HG8, tr. 14"
+        },
+        {
+          "id": "pu-peo-tet",
+          "type": "p",
+          "text": "Bánh chưng đen, trắng được sách gắn tiễn năm cũ, đón năm mới; tục lấy nước đầu năm thể hiện cầu may. Lễ Cúng thần rừng được nguồn nêu ngày 6 tháng 6 âm lịch nhằm cảm tạ, thể hiện quan hệ với rừng thiêng. Đây là mô tả tập quán, không phải lịch tổ chức năm hiện tại; không khuyến khích học sinh tự vào rừng hoặc lấy nước ở nơi nguy hiểm.",
+          "source": "HG8, tr. 14"
+        },
+        {
+          "id": "cung-rung",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-14-1.svg",
+              "caption": "Lễ Cúng thần rừng của người Pu Péo – ảnh Nguyễn Quang Chung",
+              "source": "HG8",
+              "pdf": 14,
+              "bbox": [
+                112.0,
+                354.0,
+                437.0,
+                569.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "pu-peo-tang",
+          "type": "p",
+          "text": "Nguồn mô tả khi có tang thay đổi cách đặt hũ thờ, bếp; nghi thức tiễn người đã mất và biểu tượng tre trước cửa mang ý nghĩa theo quan niệm cộng đồng. Bài chỉ tìm hiểu giá trị tưởng nhớ, cách diễn đạt tín ngưỡng; không yêu cầu tái hiện, quay tang lễ hoặc dùng quan niệm này làm giải thích khoa học.",
+          "source": "HG8, tr. 14"
+        },
+        {
+          "id": "dao",
+          "type": "p",
+          "text": "Nguồn giới thiệu tín ngưỡng người Dao, đặc biệt ví dụ Dao áo dài, có ảnh hưởng từ nhiều truyền thống tư tưởng và tôn giáo; Bàn Vương được coi là thuỷ tổ trong quan niệm nguồn kể. Lễ Cấp sắc gắn ghi nhận trưởng thành, tổ tiên, gia phả; hình minh hoạ là Dao Đỏ. Cần phân biệt phạm vi văn bản và ảnh, không coi tất cả nhóm Dao cùng số thầy, số hồi tù và hoặc cùng nghi thức.",
+          "source": "HG8, tr. 15"
+        },
+        {
+          "id": "cap-sac",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-15-1.svg",
+              "caption": "Lễ Cấp sắc người Dao Đỏ – ảnh Trần Trung Quan",
+              "source": "HG8",
+              "pdf": 15,
+              "bbox": [
+                93.0,
+                322.0,
+                453.0,
+                561.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-tap-quan",
+          "type": "question",
+          "text": "Lập bảng cộng đồng – tên phong tục – thông tin nguồn gốc có căn cứ – ý nghĩa – nguồn. Nếu nguồn không có niên đại, ghi chưa rõ; so sánh các ví dụ Mông, Pu Péo, Dao. Chia sẻ tập quán nơi em sống khi được phép, tôn trọng người không thực hành.",
+          "source": "HG8, tr. 15"
+        },
+        {
+          "id": "giu-gin",
+          "type": "p",
+          "text": "Các hoạt động trong nguồn gồm phát triển làng văn hoá, nghề truyền thống, lễ hội, nghệ thuật, truyền thông pháp luật, vận động cưới tang gọn, giảm ép buộc và lãng phí. Đây là ghi nhận giai đoạn biên soạn; các nhận định “cơ bản loại bỏ”, “giảm đáng kể” thiếu chuỗi số liệu trong đoạn nên không dùng xác nhận kết quả hôm nay.",
+          "source": "HG8, tr. 16–17"
+        },
+        {
+          "id": "nep-song",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-16-1.svg",
+              "caption": "Cảnh quan thôn Tha trong tư liệu – ảnh Nguyễn Quang Chung",
+              "source": "HG8",
+              "pdf": 16,
+              "bbox": [
+                47.0,
+                113.0,
+                273.0,
+                260.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg8-16-2.svg",
+              "caption": "Hoạt động văn hoá, văn nghệ – ảnh Nguyễn Quang Chung",
+              "source": "HG8",
+              "pdf": 16,
+              "bbox": [
+                290.0,
+                113.0,
+                502.0,
+                260.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg8-16-3.svg",
+              "caption": "Tuyên truyền xây dựng nếp sống văn minh – ảnh Nguyễn Quang Chung",
+              "source": "HG8",
+              "pdf": 16,
+              "bbox": [
+                47.0,
+                321.0,
+                274.0,
+                465.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg8-16-4.svg",
+              "caption": "Pa nô tuyên truyền trong tư liệu – nguồn Báo Hà Giang",
+              "source": "HG8",
+              "pdf": 16,
+              "bbox": [
+                290.0,
+                321.0,
+                502.0,
+                465.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-hoat-dong",
+          "type": "question",
+          "text": "Ảnh và thông tin cho thấy cách giữ gìn, phát huy nào? Nêu một hoạt động có căn cứ tại nơi sống, việc em có thể tham gia và điều cần tôn trọng. Không tự đánh giá một tín ngưỡng là có hại chỉ vì khác nếp sống của mình.",
+          "source": "HG8, tr. 16–17"
+        },
+        {
+          "id": "doi-chieu-hon-nhan",
+          "type": "updated_evidence",
+          "title": "⚖ Đối chiếu nội dung hôn nhân",
+          "text": "Luật 52/2014/QH13, Điều 5,8,9 quy định điều kiện tuổi (nam đủ 20, nữ đủ 18), tự nguyện và đăng kí đúng thẩm quyền; cấm tảo hôn, ép buộc, kết hôn giữa người cùng dòng máu trực hệ hoặc có họ trong phạm vi ba đời. Không biến phương án “từ bốn đời trở lên” trong sách thành kết luận đều bị cấm; quan hệ cụ thể còn cần đối chiếu đủ điều kiện và các trường hợp cấm khác.",
+          "source_url": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-52-2014-qh13-6127-7343?format=pdf",
+          "source_name": "Công báo Chính phủ, Luật Hôn nhân và gia đình 52/2014/QH13, Điều5,8,9",
+          "checked_at": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "net-dep",
+          "type": "question",
+          "text": "Giới thiệu một nét đẹp, giải thích giá trị với gia đình, cộng đồng và căn cứ. Nêu hành vi gây hại cần thay đổi dựa tác động cụ thể, không gắn nhãn xấu cho cả dân tộc.",
+          "source": "HG8, tr. 17"
+        },
+        {
+          "id": "thao-luan-tao-hon",
+          "type": "question",
+          "text": "Thảo luận hai ý nguồn về tác động tảo hôn tới việc học, cuộc sống, trách nhiệm gia đình và tiếp cận chăm sóc. Không lặp kết luận “thoái hoá” hoặc chắc chắn suy kiệt mọi cha mẹ, trẻ em như chẩn đoán; không yêu cầu chia sẻ chuyện sức khoẻ riêng hay trách người đã bị ép buộc. Khi có nguy cơ, tìm giáo viên, người lớn tin cậy và cơ quan bảo vệ trẻ em.",
+          "source": "HG8, tr. 17"
+        },
+        {
+          "id": "phan-tich-phuong-an",
+          "type": "question",
+          "text": "Xem bốn trường hợp trong sách: kết hôn chưa đủ tuổi, đăng kí không đúng cơ quan, cưỡng ép/cản trở vì khác dân tộc hay tôn giáo, quan hệ họ hàng từ bốn đời. Đối chiếu khối luật trước khi nhận xét; không mặc nhiên chọn tất cả hoặc dùng một chi tiết để chốt tính hợp pháp toàn bộ quan hệ.",
+          "source": "HG8, tr. 17"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "phong-vien",
+          "type": "question",
+          "text": "Đóng vai phóng viên, tìm hiểu một phong tục hoặc lễ hội từ người am hiểu, tư liệu có tác giả. Xin phép trước ghi âm, ảnh; ghi nơi ở mức cần thiết, thời điểm, biến thể, ý nghĩa và điều chưa xác minh. Viết bài giới thiệu tôn trọng, không dựng sự kiện, không công khai đời tư.",
+          "source": "HG8, tr. 17"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-cach-doc",
+      "type": "single",
+      "q": "Cách tìm hiểu phong tục nào phù hợp?",
+      "options": [
+        "Hỏi người thực hành, ghi phạm vi và biến thể",
+        "Coi mọi người cùng dân tộc phải thực hiện như nhau",
+        "Tự suy niên đại khi nguồn không nói"
+      ],
+      "answer": 0,
+      "source": "HG8, tr. 12–17",
+      "explain": "Mô tả nguồn không phải quy định cho mọi gia đình."
+    },
+    {
+      "id": "quiz-bao-ton",
+      "type": "multiple",
+      "q": "Việc nào phù hợp?",
+      "options": [
+        "Giữ giá trị tưởng nhớ, đoàn kết",
+        "Tôn trọng tự nguyện và thông tin riêng",
+        "Buộc bạn tái hiện nghi lễ để được điểm"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG8, tr. 15–17",
+      "explain": "Học văn hoá không đòi hỏi tham gia tín ngưỡng."
+    },
+    {
+      "id": "quiz-nguon",
+      "type": "tf",
+      "q": "Đánh giá cách dùng nguồn.",
+      "items": [
+        "Lịch tập quán trong sách tự động là lịch tổ chức năm nay.",
+        "Thông tin kết quả giảm vi phạm cần mốc và chứng cứ."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "HG8, tr. 13–17",
+      "explain": "Không biến dữ kiện cũ thành hiện trạng."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ phong tục và bài giới thiệu",
+    "prompt": "Nộp bảng đối chiếu và bài giới thiệu có nguồn, thời điểm, biến thể, sự đồng ý khi dùng ảnh; đề xuất một việc phù hợp. Không yêu cầu công khai tín ngưỡng hoặc chuyện riêng gia đình.",
+    "source": "HG8, tr. 12–17",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg8-13-1.svg",
+    "caption": "Lễ hội Gầu tào – ảnh Bùi Đức Tân",
+    "source": "HG8",
+    "pdf": 13,
+    "bbox": [
+      110.0,
+      265.0,
+      436.0,
+      450.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG8.2",
+      "source_activity": "HG8, tr. 12 · Kể phong tục, tập quán nơi em sống, cách em biết và điều muốn tìm hiểu. Có thể g",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.2",
+      "source_activity": "HG8, tr. 15 · Lập bảng cộng đồng – tên phong tục – thông tin nguồn gốc có căn cứ – ý nghĩa – n",
+      "target": "doc-tap-quan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.2",
+      "source_activity": "HG8, tr. 16–17 · Ảnh và thông tin cho thấy cách giữ gìn, phát huy nào? Nêu một hoạt động có căn c",
+      "target": "doc-hoat-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.2",
+      "source_activity": "HG8, tr. 17 · Giới thiệu một nét đẹp, giải thích giá trị với gia đình, cộng đồng và căn cứ. Nê",
+      "target": "net-dep",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.2",
+      "source_activity": "HG8, tr. 17 · Thảo luận hai ý nguồn về tác động tảo hôn tới việc học, cuộc sống, trách nhiệm g",
+      "target": "thao-luan-tao-hon",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.2",
+      "source_activity": "HG8, tr. 17 · Xem bốn trường hợp trong sách: kết hôn chưa đủ tuổi, đăng kí không đúng cơ quan,",
+      "target": "phan-tich-phuong-an",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.2",
+      "source_activity": "HG8, tr. 17 · Đóng vai phóng viên, tìm hiểu một phong tục hoặc lễ hội từ người am hiểu, tư liệ",
+      "target": "phong-vien",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Không dùng số người hành lễ hoặc tín ngưỡng làm nghĩa vụ bắt buộc.",
+    "Phương án quan hệ từ bốn đời không tự động bị cấm như cách đọc máy móc; chưa dùng tình huống hôn nhân để tự động kết luận pháp lí cá nhân."
+  ]
+}

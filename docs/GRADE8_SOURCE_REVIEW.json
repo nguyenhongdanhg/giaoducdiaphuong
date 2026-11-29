@@ -3,10 +3,12 @@
   "status": "partial_pilot_test",
   "checked_at": "2026-11-29",
   "completed_lessons": [
-    "l8-nhac-cu-truyen-thong"
+    "l8-nhac-cu-truyen-thong",
+    "l8-phong-tuc-tap-quan"
   ],
   "completed_source_units": [
-    "TQ8.1"
+    "TQ8.1",
+    "HG8.2"
   ],
   "total_source_units": 20,
   "sources": [
@@ -22,7 +24,10 @@
   "review": [
     "TQ8 PDF8–15 OCR read; all eight pages inspected in contact sheet. Individual PDF9,10,12,13 figures and printed page numbers viewed.",
     "10 illustration crops, source PDF coordinates and captions preserved.",
-    "Source activities: identification, four reading questions, comparison table, listening conditional on sourced audio, guide roleplay, supervised practice, collection, preservation."
+    "Source activities: identification, four reading questions, comparison table, listening conditional on sourced audio, guide roleplay, supervised practice, collection, preservation.",
+    "HG8 PDF12–17 OCR read and compared with contact; individual pages13–16 and all7 selected crops visually checked.",
+    "Marriage activity compared with official Gazette Law52/2014 Article5,8,9; four-or-more generations not blanket prohibited. No personal legal conclusions auto-graded.",
+    "Rituals treated as contextual descriptions, no mandatory participation or medical claims copied."
   ],
   "page_mapping": {
     "TQ8.1": "PDF8–15 correspond printed5–12, offset3; OCR footers unreliable."
@@ -32,5 +37,6 @@
     "Source ritual statements and dimension examples not universal prescriptions. No automatic scoring of open responses.",
     "No full-grade release, no professional acceptance, no hosting deployment verified."
   ],
-  "next_step": "HG8.2 PDF12–17 text and contact sheet read, not authored yet. Continue with source/legal cross-check before publishing customs activities. Other grade8 units and grades9–12 remain."
+  "next_step": "Continue TQ8.2 PDF16–24 dress patterns; no content read in this run. Remaining18 grade8 units, grades9–11 and grade12 remaining still pending.",
+  "legal_source": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-52-2014-qh13-6127-7343?format=pdf"
 }

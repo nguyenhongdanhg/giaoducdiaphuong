@@ -46,4 +46,6 @@ Không đưa toàn bộ PDF, OCR hoặc kho sách nguồn vào thay đổi này.
 
 ## Lớp 8 – đang biên tập
 
-Đã có bài Nhạc cụ truyền thống và đời sống văn hoá, đối chiếu TQ8.1 (PDF8–15, số in5–12): 10 ảnh crop, 4 câu hỏi tương tác, các hoạt động mở và bài nộp. Đã đọc HG8.2 nhưng chưa biên tập. Chưa kích hoạt thay thế cả lớp 8 (mới 1/20 đơn vị nguồn). Các lớp 9–11 và phần còn lại lớp 12 vẫn chưa hoàn tất. Chưa xác nhận hosting. Xem GRADE8_SOURCE_REVIEW.json.
+Đã biên tập kiểm thử hai bài: Nhạc cụ truyền thống và đời sống văn hoá (TQ8.1, PDF8–15, số in5–12) và Phong tục, tập quán và nếp sống văn minh (HG8.2, PDF12–17). Tổng17 ảnh crop,7 câu tương tác; giữ hoạt động đọc, bảng so sánh, thực hành, vận dụng và bài nộp. Chưa kích hoạt thay thế cả lớp8 (2/20 đơn vị nguồn). Hoạt động hôn nhân có đối chiếu Công báo, không chấm suy đoán hay yêu cầu tiết lộ đời tư.
+
+Tiếp theo: TQ8.2 PDF16–24 về hoa văn trang phục, chưa đọc/biên tập. Các lớp9–11 và phần lớp12 còn thiếu vẫn chưa hoàn tất. Chưa xác nhận hosting. Xem GRADE8_SOURCE_REVIEW.json và EDITORIAL_CHECKPOINT.json.
