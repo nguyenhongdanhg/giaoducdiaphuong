@@ -1,0 +1,65 @@
+{
+  "questions": [
+    {
+      "id": "quiz-canh-giac",
+      "type": "multiple",
+      "q": "Những điểm nào cần cảnh giác trong lời mời việc làm?",
+      "options": [
+        "Lời hứa thu nhập mà cơ sở/điều kiện chưa xác minh",
+        "Bị yêu cầu đi ngay, không báo người tin cậy",
+        "Chỉ vì người giới thiệu là họ hàng nên khỏi kiểm tra",
+        "Bị ngăn liên lạc với gia đình"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "source": "HG9, tr.79–82",
+      "explain": "Quen biết không thay xác minh; dấu hiệu cần báo người tin cậy, không tự điều tra."
+    },
+    {
+      "id": "quiz-bao-ve",
+      "type": "tf",
+      "q": "Nhận xét cách phòng ngừa.",
+      "items": [
+        "Phòng, chống chỉ làm vào 30/7.",
+        "Ảnh bản làng chứng minh mọi cư dân liên quan tội phạm.",
+        "Cần bảo vệ riêng tư, không trách nạn nhân."
+      ],
+      "answer": [
+        "false",
+        "false",
+        "true"
+      ],
+      "source": "HG9, tr.79–82; Bộ Công an29/6/2026",
+      "explain": "Phòng ngừa thường xuyên, dựa hành vi và tôn trọng người bị hại."
+    },
+    {
+      "id": "quiz-tro-giup",
+      "type": "single",
+      "q": "Đầu số quốc gia được Điều 4 NĐ 162/2025 quy định cho tin báo mua bán người?",
+      "options": [
+        "111",
+        "Một số bất kì trong tin tuyển dụng",
+        "Không có đầu mối"
+      ],
+      "answer": 0,
+      "source": "NĐ162/2025/NĐ-CP,Điều4; Công báo13/7/2025",
+      "explain": "111 hoạt động 24 giờ, miễn cước theo văn bản được đối chiếu."
+    },
+    {
+      "id": "quiz-ung-xu",
+      "type": "single",
+      "q": "Khi thấy dấu hiệu đáng ngờ, học sinh nên làm gì?",
+      "options": [
+        "Tìm người lớn tin cậy và cơ quan hỗ trợ, không tự đối đầu",
+        "Tự đi theo để điều tra",
+        "Đăng hồ sơ cá nhân nạn nhân lên mạng"
+      ],
+      "answer": 0,
+      "source": "HG9, tr.81–82; Bộ Công an29/6/2026",
+      "explain": "Để cơ quan chức năng xử lí; giữ an toàn và bí mật cá nhân."
+    }
+  ]
+}

@@ -62,10 +62,10 @@
     11
   ],
   "remaining_grade12": true,
-  "next_step": "Grade9 8/17 units,9 remaining. Read HG9.8 anti-trafficking and TQ9.9 environment, checking final boundaries before credits; then history/literature/demography/economy. Grades10–11 and remaining12 pending.",
+  "next_step": "Grade9 10/17 units,7remain: HG9.1/HG9.2+TQ9.3/TQ9.4history,HG9.3literature,HG9.4demography,HG9.5economy. Read source chapters and exact tables/maps before authoring. Grades10–11 and remaining12 pending.",
   "production_deployment_verified": false,
   "source_access": "Source books and local work are currently in /workspace/scratch/c87f1cab3502; if unavailable, recover authorized Drive sources, not raw OCR in GitHub.",
-  "base_commit": "3a824f9d8e8c07789f2c605542e6f5f982084b14",
+  "base_commit": "10a23e20be8aceaecccb41998a78b151fdf06245",
   "grade9": {
     "status": "partial_pilot_test",
     "completed_source_units": [
@@ -76,7 +76,9 @@
       "HG9.6",
       "TQ9.7",
       "HG9.7",
-      "TQ9.8"
+      "TQ9.8",
+      "HG9.8",
+      "TQ9.9"
     ],
     "lessons": [
       "l9-ngon-ngu-dan-toc",
@@ -85,9 +87,11 @@
       "l9-cong-nghiep-che-bien-go",
       "l9-co-so-dao-tao-huong-nghiep",
       "l9-doan-ket-doi-song-van-hoa",
-      "l9-tri-an-nguoi-co-cong"
+      "l9-tri-an-nguoi-co-cong",
+      "l9-phong-chong-mua-ban-nguoi",
+      "l9-bao-ve-moi-truong"
     ],
-    "figures": 56,
-    "questions": 28
+    "figures": 75,
+    "questions": 36
   }
 }

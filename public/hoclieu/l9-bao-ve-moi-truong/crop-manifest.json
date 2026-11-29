@@ -1,0 +1,213 @@
+{
+  "lesson": "l9-bao-ve-moi-truong",
+  "images": [
+    {
+      "path": "assets/tq9-77-1.svg",
+      "caption": "Hình9.1a. Rác trong tư liệu môi trường.",
+      "source": "TQ9",
+      "pdf": 77,
+      "bbox": [
+        51.1,
+        476.5,
+        265.0,
+        613.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-77-2.svg",
+      "caption": "Hình9.1b. Các hình nhỏ minh hoạ môi trường; ảnh không thay kết quả đo chất lượng.",
+      "source": "TQ9",
+      "pdf": 77,
+      "bbox": [
+        275.0,
+        479.5,
+        498.8,
+        632.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-78-1.svg",
+      "caption": "Hình9.2. Kênh mương có chất thải trong tư liệu.",
+      "source": "TQ9",
+      "pdf": 78,
+      "bbox": [
+        60.1,
+        245.4,
+        263.0,
+        394.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-78-2.svg",
+      "caption": "Hình9.3. Bao bì thuốc bảo vệ thực vật trong tư liệu; không dùng làm vật liệu tái chế học sinh.",
+      "source": "TQ9",
+      "pdf": 78,
+      "bbox": [
+        281.0,
+        245.6,
+        497.7,
+        396.2
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-78-3.svg",
+      "caption": "Hình9.4. Bụi do giao thông trong tư liệu.",
+      "source": "TQ9",
+      "pdf": 78,
+      "bbox": [
+        57.7,
+        432.5,
+        263.0,
+        581.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-78-4.svg",
+      "caption": "Hình9.5. Karaoke công suất lớn được nguồn dùng minh hoạ tiếng ồn.",
+      "source": "TQ9",
+      "pdf": 78,
+      "bbox": [
+        281.0,
+        432.5,
+        497.0,
+        582.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-80-1.svg",
+      "caption": "Hình9.6. Trồng cây trong tư liệu.",
+      "source": "TQ9",
+      "pdf": 80,
+      "bbox": [
+        54.0,
+        477.0,
+        258.0,
+        619.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-80-2.svg",
+      "caption": "Hình9.7. Tuyến đường hoa thôn Khun Mạ, xã Kiên Đài trong tư liệu.",
+      "source": "TQ9",
+      "pdf": 80,
+      "bbox": [
+        272.0,
+        477.0,
+        475.0,
+        619.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-81-1.svg",
+      "caption": "Hình9.8. Hoạt động thả cá giống tại hồ thuỷ điện trong nguồn; không là yêu cầu học sinh tự thả loài vào tự nhiên.",
+      "source": "TQ9",
+      "pdf": 81,
+      "bbox": [
+        69.4,
+        58.3,
+        273.5,
+        203.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-81-2.svg",
+      "caption": "Hình9.9. Thu gom bao gói thuốc tại Kim Bình trong tư liệu.",
+      "source": "TQ9",
+      "pdf": 81,
+      "bbox": [
+        287.0,
+        57.7,
+        490.0,
+        204.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-81-3.svg",
+      "caption": "Hình9.10. Phân loại rác, địa bàn thành phố Tuyên Quang trước sáp nhập.",
+      "source": "TQ9",
+      "pdf": 81,
+      "bbox": [
+        65.1,
+        239.9,
+        273.0,
+        383.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-81-4.svg",
+      "caption": "Hình9.11. Bể chứa bao gói thuốc tại khu vực huyện Sơn Dương trước sáp nhập.",
+      "source": "TQ9",
+      "pdf": 81,
+      "bbox": [
+        287.1,
+        238.9,
+        490.1,
+        383.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-81-5.svg",
+      "caption": "Hình9.12. Học sinh Trường THCS Hoàng Khai đổi nhựa lấy cây; địa bàn Hoàng Khai nay thuộc phường An Tường. Tên trường theo nguồn.",
+      "source": "TQ9",
+      "pdf": 81,
+      "bbox": [
+        65.0,
+        432.3,
+        268.0,
+        574.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-81-6.svg",
+      "caption": "Hình9.13. Bể ủ rác tại địa bàn An Tường trong nguồn.",
+      "source": "TQ9",
+      "pdf": 81,
+      "bbox": [
+        287.0,
+        432.0,
+        490.0,
+        574.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-82-1.svg",
+      "caption": "Hình9.14. Vệ sinh đường ngõ, khu vực huyện Lâm Bình trước sáp nhập.",
+      "source": "TQ9",
+      "pdf": 82,
+      "bbox": [
+        61.7,
+        420.6,
+        292.7,
+        558.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-84-1.svg",
+      "caption": "Các mẫu chậu cây từ vỏ chai trong nguồn; dùng vật liệu sạch, không từng chứa hoá chất nguy hại.",
+      "source": "TQ9",
+      "pdf": 84,
+      "bbox": [
+        132.0,
+        245.4,
+        406.9,
+        432.1
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

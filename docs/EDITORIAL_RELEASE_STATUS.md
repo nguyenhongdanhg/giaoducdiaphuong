@@ -14,7 +14,7 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 6 | 16 | 19 | 19 | Đủ phạm vi kiểm thử |
 | 7 | 15 | 19 | 19 | Đủ phạm vi kiểm thử |
 | 8 | 16 | 20 | 20 | Đủ phạm vi kiểm thử |
-| 9 | 7 | 8 | 17 | Đang biên tập kiểm thử |
+| 9 | 9 | 10 | 17 | Đang biên tập kiểm thử |
 | 10 | 0 | 0 | 15 | Chưa hoàn thành biên tập |
 | 11 | 0 | 0 | 13 | Chưa hoàn thành biên tập |
 | 12 | 1 bài mẫu | 2 | 14 | Giữ mẫu bố cục; chưa đủ toàn khối |
@@ -135,3 +135,10 @@ Tên cơ sở, danh mục tuyển sinh, hạng lái xe, thu nhập/việc làm v
 HG9.7 PDF74–78 giữ năm nội dung, bảy phong trào, hai thông tin, hai tình huống và vận dụng;4 ảnh. TQ9.8 PDF72–76 giữ nhóm hoạt động, số liệu có kì/phạm vi, ý nghĩa, sơ đồ nhà trường, tình huống A–B và kế hoạch hỗ trợ tự nguyện;4 ảnh.8 câu luyện tập mới, câu mở do giáo viên nhận xét. Giữ “tăng28,16 triệu”, không biến thành mức thu nhập; không cộng người/gia đình/suất quà hoặc khẳng định mức hưởng hiện nay.
 
 Đối chiếu NQ1684: Kim Quan→Tân Trào, Hoàng Khai→An Tường, Sủng Cháng→Thắng Mố; Khâu Vai/Quản Bạ còn tên nhưng phạm vi mới không thay thống kê cũ. Lớp9 hiện7 bài,8/17 đơn vị,56 ảnh,28 câu; chưa mở cả lớp, chưa nghiệm thu chuyên môn hoặc kiểm chứng hosting. Tiếp phòng chống mua bán người và môi trường, rồi các phần lịch sử/văn học/dân cư/kinh tế còn lại.
+
+
+### Lớp 9: phòng chống mua bán người và môi trường
+
+HG9.8 PDF79–82:3 ảnh, đủ trường hợp/quan điểm/tình huống; giữ dữ liệu2016–2020 và biện pháp trong nguồn, sửa diễn đạt quy lỗi/kỳ thị. Đối chiếu Công báo NĐ162/2025 và Bộ Công an29/6/2026 về111, bẫy tuyển dụng trên mạng, bảo vệ riêng tư; không dùng đầu số địa phương cũ chưa xác minh làm mặc định.
+
+TQ9.9 PDF77–84:16 hình, đủ vấn đề/biện pháp/hoạt động, dự án từ đề xuất tới báo cáo và áp phích. Phân biệt quan sát và đo, giữ kì báo cáo2016–2020; không dùng chai thuốc/hoá chất cho dự án.8 câu luyện tập mới. Đã xác định giới hạn chương trước thuật ngữ/credits. Lớp9 hiện9 bài,10/17 đơn vị,75 ảnh,36 câu; chưa phát hành cả khối, chưa nghiệm thu chuyên môn hoặc kiểm chứng hosting. Còn lịch sử, văn học, dân cư, kinh tế.

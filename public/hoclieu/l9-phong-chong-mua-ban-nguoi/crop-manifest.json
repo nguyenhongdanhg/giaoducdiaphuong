@@ -1,0 +1,44 @@
+{
+  "lesson": "l9-phong-chong-mua-ban-nguoi",
+  "images": [
+    {
+      "path": "assets/hg9-80-1.svg",
+      "caption": "Hình 1. Cảnh bản làng khu vực giáp biên trong tư liệu. Ảnh: Nguyễn Công Dũng. Ảnh không chứng minh cư dân hay địa điểm cụ thể liên quan tội phạm.",
+      "source": "HG9",
+      "pdf": 80,
+      "bbox": [
+        87.2,
+        52.8,
+        461.3,
+        299.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-81-1.svg",
+      "caption": "Hình 2. Truyền thông phòng, chống mua bán người tại khu vực huyện Mèo Vạc trước sáp nhập. Nguồn: Ban PCMBN xã Giàng Chu Phìn được sách dẫn.",
+      "source": "HG9",
+      "pdf": 81,
+      "bbox": [
+        44.3,
+        126.4,
+        260.0,
+        303.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-81-2.svg",
+      "caption": "Hình 3. Truyền thông phòng, chống mua bán người tại khu vực huyện Xín Mần trước sáp nhập. Ảnh: Nguyễn Thị Hạnh.",
+      "source": "HG9",
+      "pdf": 81,
+      "bbox": [
+        281.0,
+        126.4,
+        501.3,
+        304.2
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

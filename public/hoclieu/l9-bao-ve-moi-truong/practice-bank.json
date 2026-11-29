@@ -1,0 +1,70 @@
+{
+  "questions": [
+    {
+      "id": "quiz-vat-lieu",
+      "type": "multiple",
+      "q": "Vật liệu nào phù hợp dự án khi đã kiểm tra sạch và an toàn?",
+      "options": [
+        "Chai nước uống đã dùng, làm sạch",
+        "Chai thuốc bảo vệ thực vật",
+        "Túi vải cũ còn dùng được",
+        "Chai hoá chất không rõ nhãn"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "source": "TQ9, tr.82–83; Cổng TTĐT Tứ Kỳ14/4/2026",
+      "explain": "Không dùng bao bì thuốc/hoá chất; chỉ chọn vật liệu sạch."
+    },
+    {
+      "id": "quiz-anh-va-do",
+      "type": "tf",
+      "q": "Đọc thông tin môi trường.",
+      "items": [
+        "Báo cáo 2016–2020 tự chứng minh hiện trạng 2026.",
+        "Ảnh có thể gợi dấu hiệu nhưng không đủ xác định nồng độ.",
+        "Phân loại rác cần gắn cách thu gom/xử lí phù hợp."
+      ],
+      "answer": [
+        "false",
+        "true",
+        "true"
+      ],
+      "source": "TQ9, tr.77–81 (PDF78–82)",
+      "explain": "Giữ kì và phân biệt chứng cứ ảnh với đo đạc."
+    },
+    {
+      "id": "quiz-du-an",
+      "type": "order",
+      "q": "Trình tự dự án.",
+      "items": [
+        "Đề xuất, chọn sản phẩm và mục tiêu",
+        "Lập, chia sẻ và sửa kế hoạch",
+        "Thực hiện, kiểm tra và chỉnh sản phẩm",
+        "Trưng bày, báo cáo, rút kinh nghiệm"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "source": "TQ9, tr.82–83 (PDF83–84)",
+      "explain": "Kế hoạch và phản hồi giúp sản phẩm phù hợp điều kiện."
+    },
+    {
+      "id": "quiz-khai-niem",
+      "type": "single",
+      "q": "Theo bài điền từ nguồn, ý nào phù hợp khái niệm ô nhiễm?",
+      "options": [
+        "Biến đổi không phù hợp với chuẩn, gây ảnh hưởng xấu",
+        "Mọi thay đổi đều là ô nhiễm",
+        "Chỉ cần nhìn ảnh là biết chính xác nồng độ"
+      ],
+      "answer": 0,
+      "source": "TQ9, tr.78 (PDF79); khoản12Điều3Luật72/2020",
+      "explain": "Khái niệm không đồng nhất với mọi thay đổi hay một dấu hiệu đơn lẻ."
+    }
+  ]
+}

@@ -1,0 +1,636 @@
+{
+  "schema": 2,
+  "key": "l9-bao-ve-moi-truong",
+  "grade": 9,
+  "title": "Bảo vệ môi trường: từ quan sát đến sản phẩm tái sử dụng",
+  "topic_id": "L9-moi-truong",
+  "category": "",
+  "subtitle": "Quan sát có căn cứ, phân loại tác động và cùng thực hiện sản phẩm phù hợp.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ9",
+      "unit": "TQ9.9",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 9",
+      "pages": "76–83",
+      "pdf": [
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Trình bày vấn đề môi trường và biện pháp địa phương trong tư liệu; quan sát có căn cứ, đề xuất và thực hiện sản phẩm tái sử dụng phù hợp như chậu cây, đồ dùng hoặc mô hình từ vật liệu sạch.",
+          "source": "TQ9, tr.76 (PDF77)"
+        },
+        {
+          "id": "anh-mo-dau",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-77-1.svg",
+              "caption": "Hình 9.1 a. Rác trong tư liệu môi trường.",
+              "source": "TQ9",
+              "pdf": 77,
+              "bbox": [
+                51.1,
+                476.5,
+                265.0,
+                613.5
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-77-2.svg",
+              "caption": "Hình 9.1 b. Các hình nhỏ minh hoạ môi trường; ảnh không thay kết quả đo chất lượng.",
+              "source": "TQ9",
+              "pdf": 77,
+              "bbox": [
+                275.0,
+                479.5,
+                498.8,
+                632.5
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "quan-sat",
+          "type": "question",
+          "text": "Nhận xét môi trường trong hình; kể điều quan sát trên đường đi học. Phân biệt dấu hiệu nhìn thấy với kết luận cần quan trắc; không đi vào điểm rác/nước bẩn để lấy mẫu.",
+          "source": "TQ9, tr.76 (PDF77)"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "van-de",
+          "type": "p",
+          "text": "1. Vấn đề môi trường trong tư liệu. Nguồn liên hệ tăng dân số, đô thị hoá, sản xuất và khai thác tài nguyên với áp lực chất thải rắn, nước thải, khí thải trong thu gom, vận chuyển, xử lí, tiêu huỷ, tái chế. Báo cáo 2016–2020 được sách dẫn nhận định chất lượng nhìn chung tương đối tốt nhưng có ô nhiễm cục bộ tại một số nơi/thời điểm. Đây là phạm vi tỉnh Tuyên Quang trước sáp nhập, không phải kết luận hiện trạng 2026.",
+          "source": "TQ9, tr.77–78 (PDF78–79); Báo cáo hiện trạng môi trường5năm2016–2020 của UBND tỉnh được sách dẫn"
+        },
+        {
+          "id": "anh-tac-dong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-78-1.svg",
+              "caption": "Hình 9.2. Kênh mương có chất thải trong tư liệu.",
+              "source": "TQ9",
+              "pdf": 78,
+              "bbox": [
+                60.1,
+                245.4,
+                263.0,
+                394.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-78-2.svg",
+              "caption": "Hình 9.3. Bao bì thuốc bảo vệ thực vật trong tư liệu; không dùng làm vật liệu tái chế học sinh.",
+              "source": "TQ9",
+              "pdf": 78,
+              "bbox": [
+                281.0,
+                245.6,
+                497.7,
+                396.2
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-78-3.svg",
+              "caption": "Hình 9.4. Bụi do giao thông trong tư liệu.",
+              "source": "TQ9",
+              "pdf": 78,
+              "bbox": [
+                57.7,
+                432.5,
+                263.0,
+                581.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-78-4.svg",
+              "caption": "Hình 9.5. Karaoke công suất lớn được nguồn dùng minh hoạ tiếng ồn.",
+              "source": "TQ9",
+              "pdf": 78,
+              "bbox": [
+                281.0,
+                432.5,
+                497.0,
+                582.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "nguon-tac-dong",
+          "type": "table",
+          "head": [
+            "Thành phần",
+            "Các nguồn tác động được sách nêu"
+          ],
+          "rows": [
+            [
+              "Nước",
+              "Dầu mỡ từ cơ sở xăng dầu, sửa/rửa xe, hoạt động thuỷ điện; kim loại và hoá chất từ khai khoáng, xây dựng; thuốc bảo vệ thực vật; thải từ sản xuất, y tế, sinh hoạt, chăn nuôi. Đây là nguồn nguy cơ, không khẳng định mọi cơ sở đều vi phạm."
+            ],
+            [
+              "Không khí",
+              "Bụi/khí từ chế biến lâm sản, giao thông dùng nhiên liệu, khai khoáng, xây dựng; phân huỷ yếm khí chất hữu cơ trong chất thải/nước thải; quá trình xử lí chất thải."
+            ],
+            [
+              "Đất",
+              "Dư lượng thuốc và phân hoá học; rác/nước thải chưa xử lí; hoạt động công nghiệp và dịch vụ."
+            ]
+          ],
+          "source": "TQ9, tr.78 (PDF79)"
+        },
+        {
+          "id": "khai-niem",
+          "type": "p",
+          "text": "Ô nhiễm liên quan sự thay đổi các đặc tính vật lí, hoá học, sinh học của môi trường vượt hoặc không đáp ứng chuẩn, gây tác động bất lợi tới con người, sinh vật và tự nhiên. Không phải mọi thay đổi màu/mùi trong ảnh đều đủ để xác định chất ô nhiễm, nồng độ hoặc nguyên nhân.",
+          "source": "TQ9, tr.78 (PDF79); đối chiếu khoản12Điều3Luật72/2020/QH14"
+        },
+        {
+          "id": "doc-van-de",
+          "type": "question",
+          "text": "Liệt kê vấn đề, chỉ ra hoạt động có thể gây tác động theo bảng Nước–Đất–Không khí. Bài điền từ nguồn dùng ba ý theo thứ tự: (1) biến đổi; (2) không phù hợp; (3) ảnh hưởng xấu; “ảnh hưởng tốt” không phù hợp khái niệm ở đây. Giải thích bằng lời của em, không chỉ ghép từ.",
+          "source": "TQ9, tr.78 (PDF79)"
+        },
+        {
+          "id": "doi-chieu-khai-niem",
+          "type": "updated_evidence",
+          "title": "📘 Khái niệm đã đối chiếu",
+          "text": "Đã đọc khoản 12 Điều 3 Luật 72/2020/QH 14 tại Công báo để đối chiếu bài điền từ. Khái niệm có cả thay đổi đặc tính, quan hệ với chuẩn và tác động xấu; quan sát ảnh không tự thay phép đo hoặc quy trình đánh giá chuyên môn.",
+          "source_url": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-72-2020-qh14-32703-33751?format=pdf",
+          "source_name": "Quốc hội – Luật 72/2020/QH 14,17/11/2020,Điều 3; Công báo 25/12/2020",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "giai-phap",
+          "type": "p",
+          "text": "2. Hoạt động bảo vệ. Tư liệu nêu công nghệ xử lí/tái chế/tái sử dụng, thiết bị và sản xuất sạch; dùng thuốc phù hợp, thu gom bao bì đúng nơi, phân vi sinh; biogas và chế phẩm sinh học; sản xuất gắn bảo vệ môi trường; phân loại tại nguồn, giảm túi ni lông, vệ sinh nông thôn, xử lí hữu cơ và tái tạo thuỷ sản. Biogas, hoá chất, chất thải nguy hại và thả giống là hoạt động có chuyên môn, không giao học sinh tự thực hiện.",
+          "source": "TQ9, tr.79 (PDF80)"
+        },
+        {
+          "id": "mo-hinh",
+          "type": "p",
+          "text": "Các mô hình nguồn kể: Tuyên Quang chung tay xử lí rác thải và chống rác thải nhựa; tuyến đường hoa; bể thu vỏ thuốc; điểm rác xanh ở nhà văn hoá/trường/nơi công cộng; đổi chai nhựa lấy cây; Đường, ngõ sạch–Đồng ruộng sạch; Gia đình 5 không,3 sạch; gạch sinh thái từ chai nhựa. Tên mô hình không chứng minh mọi sản phẩm chứa nhựa có lợi về toàn vòng đời; tránh nén chất thải bẩn hoặc dùng chai chứa hoá chất.",
+          "source": "TQ9, tr.79 (PDF80)"
+        },
+        {
+          "id": "anh-hoat-dong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-80-1.svg",
+              "caption": "Hình 9.6. Trồng cây trong tư liệu.",
+              "source": "TQ9",
+              "pdf": 80,
+              "bbox": [
+                54.0,
+                477.0,
+                258.0,
+                619.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-80-2.svg",
+              "caption": "Hình 9.7. Tuyến đường hoa thôn Khun Mạ, xã Kiên Đài trong tư liệu.",
+              "source": "TQ9",
+              "pdf": 80,
+              "bbox": [
+                272.0,
+                477.0,
+                475.0,
+                619.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-81-1.svg",
+              "caption": "Hình 9.8. Hoạt động thả cá giống tại hồ thuỷ điện trong nguồn; không là yêu cầu học sinh tự thả loài vào tự nhiên.",
+              "source": "TQ9",
+              "pdf": 81,
+              "bbox": [
+                69.4,
+                58.3,
+                273.5,
+                203.5
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-81-2.svg",
+              "caption": "Hình 9.9. Thu gom bao gói thuốc tại Kim Bình trong tư liệu.",
+              "source": "TQ9",
+              "pdf": 81,
+              "bbox": [
+                287.0,
+                57.7,
+                490.0,
+                204.1
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-81-3.svg",
+              "caption": "Hình 9.10. Phân loại rác, địa bàn thành phố Tuyên Quang trước sáp nhập.",
+              "source": "TQ9",
+              "pdf": 81,
+              "bbox": [
+                65.1,
+                239.9,
+                273.0,
+                383.9
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-81-4.svg",
+              "caption": "Hình 9.11. Bể chứa bao gói thuốc tại khu vực huyện Sơn Dương trước sáp nhập.",
+              "source": "TQ9",
+              "pdf": 81,
+              "bbox": [
+                287.1,
+                238.9,
+                490.1,
+                383.9
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-81-5.svg",
+              "caption": "Hình 9.12. Học sinh Trường THCS Hoàng Khai đổi nhựa lấy cây; địa bàn Hoàng Khai nay thuộc phường An Tường. Tên trường theo nguồn.",
+              "source": "TQ9",
+              "pdf": 81,
+              "bbox": [
+                65.0,
+                432.3,
+                268.0,
+                574.5
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-81-6.svg",
+              "caption": "Hình 9.13. Bể ủ rác tại địa bàn An Tường trong nguồn.",
+              "source": "TQ9",
+              "pdf": 81,
+              "bbox": [
+                287.0,
+                432.0,
+                490.0,
+                574.5
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "dia-danh",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Kiên Đài và Kim Bình giữ tên xã sau sắp xếp nhưng phạm vi rộng hơn; Hoàng Khai nay thuộc phường An Tường. Tên trường và cơ quan trong ảnh là tên tại thời điểm nguồn; không tự đổi tên pháp lí của trường.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH 15, khoản 15,17,108",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "bao-goi-thuoc",
+          "type": "updated_evidence",
+          "title": "♻ Phân biệt vật liệu sạch và bao bì thuốc",
+          "text": "Cổng TTĐT xã Tứ Kỳ ngày 14/4/2026 hướng dẫn không dùng lại bao bì thuốc bảo vệ thực vật cho sinh hoạt, đưa về điểm thu gom quy định. Đây là tham khảo về xử lí bao gói, không phải số liệu môi trường Tuyên Quang. Trong dự án học sinh chỉ dùng vật liệu sạch; gặp vỏ thuốc cần báo người phụ trách, không tự nhặt, rửa hoặc làm chậu.",
+          "source_url": "https://tuky.haiphong.gov.vn/van-hoa-xa-hoi/thu-gom-bao-goi-thuoc-bao-ve-thuc-vat-dung-noi-quy-dinh-886909",
+          "source_name": "Cổng TTĐT xã Tứ Kỳ,14/4/2026",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "hoi-tich-cuc",
+          "type": "question",
+          "text": "Từ hình 9.6–9.13, nêu tác động tích cực và điều kiện thực hiện đúng; kể thêm việc em biết, ghi nguồn/ngày. Không chỉ nhìn thùng rác hoặc bể chứa để kết luận toàn nơi đó đã đạt chuẩn.",
+          "source": "TQ9, tr.80 (PDF81)"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "anh-ve-sinh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-82-1.svg",
+              "caption": "Hình 9.14. Vệ sinh đường ngõ, khu vực huyện Lâm Bình trước sáp nhập.",
+              "source": "TQ9",
+              "pdf": 82,
+              "bbox": [
+                61.7,
+                420.6,
+                292.7,
+                558.9
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "thu-thap",
+          "type": "question",
+          "text": "Tìm, chia sẻ thông tin về hoạt động tích cực/tiêu cực ở địa phương: ảnh, clip, bài viết tự thực hiện tại nơi an toàn hoặc sưu tầm có nguồn. Ghi địa bàn, thời gian, mô tả điều quan sát; không quay người không đồng ý hoặc đi vào khu xử lí, dòng thải, công trường.",
+          "source": "TQ9, tr.81 (PDF82)"
+        },
+        {
+          "id": "bang-phan-tich",
+          "type": "table",
+          "head": [
+            "Hoạt động",
+            "Mô tả quan sát",
+            "Ảnh hưởng có căn cứ/điều cần xác minh"
+          ],
+          "rows": [
+            [
+              "Vệ sinh đường ngõ trong hình 9.14",
+              "Người dân quét dọn",
+              "Góp phần sạch cảnh quan; chưa có số liệu đo chất lượng môi trường."
+            ],
+            [
+              "Ví dụ em tìm hiểu",
+              "Ghi điều thực sự thấy, nguồn và ngày",
+              "Phân biệt tích cực/tiêu cực; không tự kết luận chất/đơn vị vi phạm."
+            ]
+          ],
+          "source": "TQ9, tr.81 (PDF82)"
+        },
+        {
+          "id": "nen-khong-nen",
+          "type": "table",
+          "head": [
+            "Phạm vi",
+            "Nên làm",
+            "Không nên làm"
+          ],
+          "rows": [
+            [
+              "Trường/lớp",
+              "Đề xuất việc và lí do",
+              "Nêu hành động cần tránh, cách thay thế"
+            ],
+            [
+              "Gia đình",
+              "Đề xuất việc phù hợp",
+              "Nêu hành động cần tránh, cách thay thế"
+            ],
+            [
+              "Cộng đồng",
+              "Đề xuất việc theo tổ chức",
+              "Nêu hành động cần tránh, cách thay thế"
+            ]
+          ],
+          "source": "TQ9, tr.82 (PDF83)"
+        },
+        {
+          "id": "chon-san-pham",
+          "type": "p",
+          "text": "3. Dự án sản phẩm. Chọn chậu/giá trồng cây treo tường, trồng rau từ chai sạch hoặc túi vải; đồ dùng học tập/trang trí từ chai, ống hút sạch đã có; mô hình đồ chơi từ vật liệu tái sử dụng. Tái sử dụng tại lớp khác quy trình tái chế công nghiệp; không mua thêm đồ nhựa dùng một lần chỉ để làm dự án.",
+          "source": "TQ9, tr.82–83 (PDF83–84)"
+        },
+        {
+          "id": "mau-san-pham",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-84-1.svg",
+              "caption": "Các mẫu chậu cây từ vỏ chai trong nguồn; dùng vật liệu sạch, không từng chứa hoá chất nguy hại.",
+              "source": "TQ9",
+              "pdf": 84,
+              "bbox": [
+                132.0,
+                245.4,
+                406.9,
+                432.1
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "ke-hoach",
+          "type": "table",
+          "head": [
+            "Thành phần",
+            "Nội dung nhóm cần hoàn thành"
+          ],
+          "rows": [
+            [
+              "Nhóm, tên sản phẩm, mục tiêu",
+              "Công dụng, người dùng, tiêu chí sản phẩm; chưa làm thì không ghi đã đạt."
+            ],
+            [
+              "Thời gian, địa điểm",
+              "Nơi đủ điều kiện, kế hoạch hoàn thành."
+            ],
+            [
+              "Vật liệu, dụng cụ",
+              "Chai/túi sạch, kéo phù hợp, dây treo, đất/cây tuỳ sản phẩm; tránh vật sắc, dây treo không chắc; người lớn hỗ trợ thao tác khó."
+            ],
+            [
+              "Công việc theo trình tự",
+              "Thiết kế → chuẩn bị → làm → kiểm tra độ bền/an toàn/công dụng → chỉnh sửa."
+            ],
+            [
+              "Phân công",
+              "Bảng nhiệm vụ–thời gian–thành viên, mỗi người có phần việc."
+            ],
+            [
+              "Chia sẻ và chỉnh sửa",
+              "Trình bày kế hoạch, nhận góp ý, sửa cho phù hợp điều kiện."
+            ],
+            [
+              "Thực hiện và báo cáo",
+              "Làm theo kế hoạch đã sửa; trưng bày, giới thiệu kết quả thực; nêu cảm nghĩ và điểm cần cải thiện."
+            ]
+          ],
+          "source": "TQ9, tr.82–83 (PDF83–84)"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "ap-phich",
+          "type": "question",
+          "text": "Thiết kế áp phích/vẽ tranh Bảo vệ môi trường ở địa phương em: nhóm đề xuất chủ đề, ý tưởng và vật liệu; thiết kế/vẽ; chia sẻ. Có thông điệp, nguồnảnh và hành động khả thi; không dùng ảnh để bêu tên người/cơ sở hoặc khẳng định mức ô nhiễm chưa đo.",
+          "source": "TQ9, tr.83 (PDF84)"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-vat-lieu",
+      "type": "multiple",
+      "q": "Vật liệu nào phù hợp dự án khi đã kiểm tra sạch và an toàn?",
+      "options": [
+        "Chai nước uống đã dùng, làm sạch",
+        "Chai thuốc bảo vệ thực vật",
+        "Túi vải cũ còn dùng được",
+        "Chai hoá chất không rõ nhãn"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "source": "TQ9, tr.82–83; Cổng TTĐT Tứ Kỳ14/4/2026",
+      "explain": "Không dùng bao bì thuốc/hoá chất; chỉ chọn vật liệu sạch."
+    },
+    {
+      "id": "quiz-anh-va-do",
+      "type": "tf",
+      "q": "Đọc thông tin môi trường.",
+      "items": [
+        "Báo cáo 2016–2020 tự chứng minh hiện trạng 2026.",
+        "Ảnh có thể gợi dấu hiệu nhưng không đủ xác định nồng độ.",
+        "Phân loại rác cần gắn cách thu gom/xử lí phù hợp."
+      ],
+      "answer": [
+        "false",
+        "true",
+        "true"
+      ],
+      "source": "TQ9, tr.77–81 (PDF78–82)",
+      "explain": "Giữ kì và phân biệt chứng cứ ảnh với đo đạc."
+    },
+    {
+      "id": "quiz-du-an",
+      "type": "order",
+      "q": "Trình tự dự án.",
+      "items": [
+        "Đề xuất, chọn sản phẩm và mục tiêu",
+        "Lập, chia sẻ và sửa kế hoạch",
+        "Thực hiện, kiểm tra và chỉnh sản phẩm",
+        "Trưng bày, báo cáo, rút kinh nghiệm"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "source": "TQ9, tr.82–83 (PDF83–84)",
+      "explain": "Kế hoạch và phản hồi giúp sản phẩm phù hợp điều kiện."
+    },
+    {
+      "id": "quiz-khai-niem",
+      "type": "single",
+      "q": "Theo bài điền từ nguồn, ý nào phù hợp khái niệm ô nhiễm?",
+      "options": [
+        "Biến đổi không phù hợp với chuẩn, gây ảnh hưởng xấu",
+        "Mọi thay đổi đều là ô nhiễm",
+        "Chỉ cần nhìn ảnh là biết chính xác nồng độ"
+      ],
+      "answer": 0,
+      "source": "TQ9, tr.78 (PDF79); khoản12Điều3Luật72/2020",
+      "explain": "Khái niệm không đồng nhất với mọi thay đổi hay một dấu hiệu đơn lẻ."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ môi trường và sản phẩm tái sử dụng",
+    "prompt": "Nộp bảng hoạt động/ảnh hưởng, bảng nên–không nên, kế hoạch phân công và kết quả sản phẩm nếu đã thực hiện; kèm áp phích hoặc tranh. Có nguồn/ngày, ghi rõ giới hạn quan sát, giáo viên nhận xét cả quá trình và sự an toàn.",
+    "source": "TQ9, tr. 76–83",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq9-80-1.svg",
+    "caption": "Hình 9.6. Trồng cây trong tư liệu.",
+    "source": "TQ9",
+    "pdf": 80,
+    "bbox": [
+      54.0,
+      477.0,
+      258.0,
+      619.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ9.9",
+      "source_activity": "TQ 9, tr.76 (PDF 77) · Nhận xét môi trường trong hình; kể điều quan sát trên đường đi học. Phân biệt dấ",
+      "target": "quan-sat",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.9",
+      "source_activity": "TQ 9, tr.78 (PDF 79) · Liệt kê vấn đề, chỉ ra hoạt động có thể gây tác động theo bảng Nước–Đất–Không kh",
+      "target": "doc-van-de",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.9",
+      "source_activity": "TQ 9, tr.80 (PDF 81) · Từ hình 9.6–9.13, nêu tác động tích cực và điều kiện thực hiện đúng; kể thêm việc",
+      "target": "hoi-tich-cuc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.9",
+      "source_activity": "TQ 9, tr.81 (PDF 82) · Tìm, chia sẻ thông tin về hoạt động tích cực/tiêu cực ở địa phương: ảnh, clip, b",
+      "target": "thu-thap",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.9",
+      "source_activity": "TQ 9, tr.83 (PDF 84) · Thiết kế áp phích/vẽ tranh Bảo vệ môi trường ở địa phương em: nhóm đề xuất chủ đ",
+      "target": "ap-phich",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "TQ 9.9 PDF 77–84=printed 76–83;PDF 85–86 glossary,87–89 credits,90–91 end excluded.",
+    "Đọc trọn 8 trang, xem contact và individual 78/80/81; giữ 14 figure numbers,9.1 collage 2 crops và mẫu sản phẩm=16 crops.",
+    "Sơ đồ nguồn chuyển thành bảng chữ; dự án giữ chọn sản phẩm,kếhoạch,phâncông,phảnhồi,thựchiện,báocáo; không dùng bao bì thuốc hay giao tự xử lí hoá chất."
+  ]
+}

@@ -1,0 +1,412 @@
+{
+  "schema": 2,
+  "key": "l9-phong-chong-mua-ban-nguoi",
+  "grade": 9,
+  "title": "Phòng, chống mua bán người: nhận diện và tìm trợ giúp",
+  "topic_id": "L9-muabannguoi",
+  "category": "",
+  "subtitle": "Từ tư liệu lịch sử và tình huống đến cách phòng ngừa, báo tin có trách nhiệm.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG9",
+      "unit": "HG9.8",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 9",
+      "pages": "79–82",
+      "pdf": [
+        79,
+        80,
+        81,
+        82
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận diện thủ đoạn, hậu quả và biện pháp phòng, chống mua bán người từ tư liệu; thực hiện cách tìm trợ giúp phù hợp lứa tuổi, tôn trọng người bị hại. Phụ nữ và trẻ em là trọng tâm chương nguồn nhưng không phải những người duy nhất có thể bị mua bán.",
+          "source": "HG9, tr.79"
+        },
+        {
+          "id": "khoi-dong-trao-doi",
+          "type": "question",
+          "text": "Chia sẻ điều em đã tìm hiểu về phòng, chống mua bán người ở địa phương qua nguồn đáng tin cậy. Không kể tên hoặc hồ sơ riêng của nạn nhân; được chọn phân tích tình huống giả định thay cho trải nghiệm cá nhân.",
+          "source": "HG9, tr.79"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "pham-vi",
+          "type": "p",
+          "text": "1. Nhận diện vấn đề và thủ đoạn. Tư liệu phản ánh địa bàn Hà Giang trước sáp nhập, nhất là vùng giáp biên; số liệu giai đoạn 2016–2020 và bài báo/báo cáo 2021–2022. Không coi đây là thống kê hiện tại của tỉnh mới. Bài học tập trung hành vi lừa dối, ép buộc và bóc lột của thủ phạm; không quy lỗi cho nạn nhân hay gắn nguy cơ với bản chất của dân tộc, giới hoặc nơi ở.",
+          "source": "HG9, tr.79–81"
+        },
+        {
+          "id": "anh-khu-vuc",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-80-1.svg",
+              "caption": "Hình 1. Cảnh bản làng khu vực giáp biên trong tư liệu. Ảnh: Nguyễn Công Dũng. Ảnh không chứng minh cư dân hay địa điểm cụ thể liên quan tội phạm.",
+              "source": "HG9",
+              "pdf": 80,
+              "bbox": [
+                87.2,
+                52.8,
+                461.3,
+                299.4
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "thu-doan",
+          "type": "table",
+          "head": [
+            "Thủ đoạn được nguồn nêu",
+            "Điều cần nhận biết"
+          ],
+          "rows": [
+            [
+              "Hứa tìm việc thu nhập cao cho người đang khó khăn",
+              "Lời hứa chưa xác minh không là hợp đồng/điều kiện an toàn; tìm người lớn tin cậy hỗ trợ kiểm tra."
+            ],
+            [
+              "Lợi dụng quan hệ yêu đương, quen biết hoặc người thân",
+              "Sự quen biết không bảo đảm lời rủ đi xa là an toàn."
+            ],
+            [
+              "Lợi dụng việc kết hôn, cho/nhận con nuôi có yếu tố nước ngoài",
+              "Nguồn nêu hành vi lợi dụng để lừa bán, không có nghĩa mọi quan hệ có yếu tố nước ngoài là mua bán người."
+            ],
+            [
+              "Dụ dỗ học sinh, đưa qua biên giới",
+              "Không đi theo người rủ khi chưa được gia đình/người phụ trách xác minh và tổ chức phù hợp."
+            ]
+          ],
+          "source": "HG9, tr.79–81"
+        },
+        {
+          "id": "hau-qua-khai-quat",
+          "type": "p",
+          "text": "Nguồn nêu bóc lột lao động, cưỡng ép hôn nhân, ép phục vụ hoặc bóc lột tình dục; người bị hại bị tước liên lạc, tự do, bị bạo lực. Hậu quả tác động sức khoẻ thể chất/tinh thần, gia đình và cộng đồng. Không suy từ công việc, dân tộc hay tình trạng hôn nhân để kết luận ai là nạn nhân hoặc tội phạm.",
+          "source": "HG9, tr.79–81"
+        },
+        {
+          "id": "thong-ke",
+          "type": "table",
+          "head": [
+            "Phạm vi/kì thống kê trong nguồn",
+            "Kết quả được ghi"
+          ],
+          "rows": [
+            [
+              "Bộ đội Biên phòng Hà Giang, 2016–2020",
+              "Hơn 50 kế hoạch điều tra/xác minh; đấu tranh thành công 10 chuyên án; bắt gần 20 đối tượng; giải cứu nhiều phụ nữ."
+            ]
+          ],
+          "source": "HG9, tr.80; bài Thu Thuỷ, Báo Quân đội nhân dân 16/7/2022 và báo cáo tỉnh2021 được sách dẫn"
+        },
+        {
+          "id": "bien-phap-nguon",
+          "type": "p",
+          "text": "2. Biện pháp trong tư liệu: điều tra, đấu tranh và giải cứu; tiếp nhận, bảo vệ, hỗ trợ tái hoà nhập; phối hợp Tổ chức Trẻ em Rồng Xanh (BDCF); truyền thông pháp luật; tự quản thôn bản; hợp tác lực lượng công an, biên phòng hai bên biên giới; hỗ trợ kinh tế, giảm nghèo tại vùng khó khăn. Tên tổ chức, cơ chế và kết quả giữ theo giai đoạn nguồn, không xác nhận mọi dự án còn hoạt động.",
+          "source": "HG9, tr.80–81"
+        },
+        {
+          "id": "so-cu",
+          "type": "source_note",
+          "text": "Sách từng nêu đường dây 18001282 của Trung tâm công tác xã hội và kết nối 111. Chưa xác minh đầu số địa phương còn vận hành sau sắp xếp; không dùng nó làm số trợ giúp mặc định. Đầu số quốc gia đã đối chiếu riêng dưới đây.",
+          "source": "HG9, tr.80"
+        },
+        {
+          "id": "anh-truyen-thong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-81-1.svg",
+              "caption": "Hình 2. Truyền thông phòng, chống mua bán người tại khu vực huyện Mèo Vạc trước sáp nhập. Nguồn: Ban PCMBN xã Giàng Chu Phìn được sách dẫn.",
+              "source": "HG9",
+              "pdf": 81,
+              "bbox": [
+                44.3,
+                126.4,
+                260.0,
+                303.7
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg9-81-2.svg",
+              "caption": "Hình 3. Truyền thông phòng, chống mua bán người tại khu vực huyện Xín Mần trước sáp nhập. Ảnh: Nguyễn Thị Hạnh.",
+              "source": "HG9",
+              "pdf": 81,
+              "bbox": [
+                281.0,
+                126.4,
+                501.3,
+                304.2
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "tong-dai",
+          "type": "updated_evidence",
+          "title": "☎ Trợ giúp đã đối chiếu",
+          "text": "Nghị định 162/2025/NĐ-CP, Điều 4 quy định số 111 tiếp nhận tin báo về mua bán người, hoạt động 24 giờ mỗi ngày, miễn cước cuộc gọi. Khi cần trợ giúp, liên hệ 111 hoặc cơ quan Công an, Bộ đội Biên phòng gần nhất; chia sẻ thông tin qua kênh hỗ trợ, không đăng công khai.",
+          "source_url": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-162-2025-nd-cp-45339-57267?format=pdf",
+          "source_name": "Chính phủ – Nghị định 162/2025/NĐ-CP ngày 29/6/2025, Điều 4–6; Công báo 13/7/2025",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "canh-bao-so",
+          "type": "updated_evidence",
+          "title": "🛡 Cảnh báo cập nhật",
+          "text": "Bộ Công an ngày 29/6/2026 lưu ý bẫy tuyển dụng giả trên mạng, bóc lột trong nước và qua biên giới; giới thiệu 111 và số khẩn cấp 113. Bài nhấn mạnh bảo vệ bí mật, không kỳ thị người bị hại. Không tự gặp người tuyển dụng đáng ngờ, đối đầu hay đi giải cứu; nhờ người lớn tin cậy và cơ quan chức năng.",
+          "source_url": "https://mps.gov.vn/bai-viet/xu-ly-nghiem-cac-duong-day-toi-pham-loi-dung-cong-nghe-cao-de-lua-dao-mua-ban-nguoi-1782696133",
+          "source_name": "Cổng TTĐT Bộ Công an,29/6/2026; kế hoạch hưởng ứng 30/7/2026",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "doc-thuc-trang",
+          "type": "question",
+          "text": "Nhận xét tình hình trong giai đoạn tư liệu, nêu thủ đoạn và các biện pháp. Học sinh có trách nhiệm gì? Dựa dấu hiệu hành vi, không đánh giá người từ ảnh hoặc quy cho nhóm dân tộc.",
+          "source": "HG9, tr.81"
+        },
+        {
+          "id": "truong-hop-d",
+          "type": "p",
+          "text": "3. Hai trường hợp để phân tích hậu quả. D quen X trên xe khách, sau đó bị X rủ sang thăm người thân ở Trung Quốc, đưa uống thứ được giới thiệu là thuốc chống say rồi lừa bán, cưỡng ép làm vợ. D không biết tiếng địa phương, bị cắt liên lạc, phải chịu khó khăn; gia đình lo lắng tìm kiếm. Nguồn kể hơn hai năm sau D được giải cứu. Trọng tâm là sự lừa dối, ép buộc của thủ phạm, không phải trách nạn nhân đã tin người.",
+          "source": "HG9, tr.81"
+        },
+        {
+          "id": "truong-hop-c",
+          "type": "p",
+          "text": "C,14 tuổi muốn tìm việc giúp gia đình, được anh họ hứa việc tại quán phô tô nhưng bị đưa sang Trung Quốc bán. C phải lao động cực nhọc, bị ngăn liên lạc và đánh đập; sau đó được giải cứu theo nguồn. Quan hệ họ hàng không loại trừ nguy cơ bị lợi dụng.",
+          "source": "HG9, tr.81"
+        },
+        {
+          "id": "hoi-hau-qua",
+          "type": "question",
+          "text": "Nhận xét hành vi thủ phạm, hậu quả với D, C và gia đình; nêu hệ luỵ với xã hội. Không yêu cầu mô tả bạo lực chi tiết hoặc kể lại trải nghiệm riêng.",
+          "source": "HG9, tr.82; câu hỏi tiếp hai trường hợp"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "quan-diem",
+          "type": "question",
+          "text": "Phân tích hai quan điểm nguồn: phụ nữ/trẻ em vùng biên dễ bị lừa bán; phòng chống chỉ tập trung ngày 30/7. Quan điểm thứ nhất cần hiểu là cảnh báo nguy cơ theo bối cảnh, không kết luận mọi cư dân vùng biên yếu kém hoặc chỉ vùng biên mới có mua bán người. Quan điểm thứ hai cần xem lại: phòng ngừa và hỗ trợ là việc thường xuyên.",
+          "source": "HG9, tr.82"
+        },
+        {
+          "id": "nhan-xet-tinh-huong",
+          "type": "table",
+          "head": [
+            "Tình huống trong nguồn",
+            "Nhiệm vụ trao đổi, không tự kết luận pháp lí"
+          ],
+          "rows": [
+            [
+              "Người phụ nữ khoảng 40 tự xưng chủ nhà hàng tuyển phụ nữ/trẻ em; V 14 tuổi nhận lời vì khó khăn.",
+              "Nhận diện thông tin chưa xác minh; đề xuất người hỗ trợ kiểm tra và phương án từ chối đi theo. Không quy lỗi cho V."
+            ],
+            [
+              "M có hôn nhân không hạnh phúc, được bạn rủ sang Trung Quốc làm và tìm hạnh phúc.",
+              "Sự khó khăn hoặc nhu cầu thay đổi không là lỗi; phân tích lời mời, điều kiện chưa rõ và cách tìm hỗ trợ an toàn."
+            ],
+            [
+              "N hứa La và Thu việc quán cơm lương 4 triệu/tháng, đưa nghỉ khách sạn rồi thuê xe tới cửa khẩu Thanh Thuỷ; nguồn kể bị biên phòng bắt giữ.",
+              "Mức lương là chi tiết tình huống lịch sử, không tiêu chuẩn nhận diện duy nhất; xem dấu hiệu lừa dối/di chuyển và cách báo tin, không định tội từ tên hay nghề."
+            ]
+          ],
+          "source": "HG9, tr.82"
+        },
+        {
+          "id": "tam-lan",
+          "type": "question",
+          "text": "Tâm được rủ đi chơi xa sát biên giới cuối tuần: em quyết định và trao đổi với ai? Lan được anh chị rủ xuống Hà Nội tìm việc dịp hè, bạn khuyên không đi: Lan nên kiểm tra thông tin, điều kiện, tham vấn và quyết định thế nào? Không kết luận mọi chuyến đi hay việc xa nhà đều nguy hiểm; không đi khi chưa được xác minh, tổ chức phù hợp.",
+          "source": "HG9, tr.82"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "bai-viet",
+          "type": "question",
+          "text": "Viết bài về hệ luỵ từ một trường hợp đã được công bố tin cậy, hoặc dùng tình huống nguồn đã ẩn danh. Ghi nguồn, chỉ trình bày điều cần cho bài học; không tự truy tìm, phỏng vấn nạn nhân hoặc công khai đời tư.",
+          "source": "HG9, tr.82"
+        },
+        {
+          "id": "tranh-co-dong",
+          "type": "question",
+          "text": "Vẽ tranh/ngắn gọn thông điệp cho ngày Toàn dân phòng, chống mua bán người 30/7: nhận diện bẫy, tôn trọng nạn nhân, đầu mối trợ giúp đã kiểm tra. Không dùng ảnh người thật như người phạm tội/người bị hại khi không có căn cứ và đồng ý.",
+          "source": "HG9, tr.82"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-canh-giac",
+      "type": "multiple",
+      "q": "Những điểm nào cần cảnh giác trong lời mời việc làm?",
+      "options": [
+        "Lời hứa thu nhập mà cơ sở/điều kiện chưa xác minh",
+        "Bị yêu cầu đi ngay, không báo người tin cậy",
+        "Chỉ vì người giới thiệu là họ hàng nên khỏi kiểm tra",
+        "Bị ngăn liên lạc với gia đình"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "source": "HG9, tr.79–82",
+      "explain": "Quen biết không thay xác minh; dấu hiệu cần báo người tin cậy, không tự điều tra."
+    },
+    {
+      "id": "quiz-bao-ve",
+      "type": "tf",
+      "q": "Nhận xét cách phòng ngừa.",
+      "items": [
+        "Phòng, chống chỉ làm vào 30/7.",
+        "Ảnh bản làng chứng minh mọi cư dân liên quan tội phạm.",
+        "Cần bảo vệ riêng tư, không trách nạn nhân."
+      ],
+      "answer": [
+        "false",
+        "false",
+        "true"
+      ],
+      "source": "HG9, tr.79–82; Bộ Công an29/6/2026",
+      "explain": "Phòng ngừa thường xuyên, dựa hành vi và tôn trọng người bị hại."
+    },
+    {
+      "id": "quiz-tro-giup",
+      "type": "single",
+      "q": "Đầu số quốc gia được Điều 4 NĐ 162/2025 quy định cho tin báo mua bán người?",
+      "options": [
+        "111",
+        "Một số bất kì trong tin tuyển dụng",
+        "Không có đầu mối"
+      ],
+      "answer": 0,
+      "source": "NĐ162/2025/NĐ-CP,Điều4; Công báo13/7/2025",
+      "explain": "111 hoạt động 24 giờ, miễn cước theo văn bản được đối chiếu."
+    },
+    {
+      "id": "quiz-ung-xu",
+      "type": "single",
+      "q": "Khi thấy dấu hiệu đáng ngờ, học sinh nên làm gì?",
+      "options": [
+        "Tìm người lớn tin cậy và cơ quan hỗ trợ, không tự đối đầu",
+        "Tự đi theo để điều tra",
+        "Đăng hồ sơ cá nhân nạn nhân lên mạng"
+      ],
+      "answer": 0,
+      "source": "HG9, tr.81–82; Bộ Công an29/6/2026",
+      "explain": "Để cơ quan chức năng xử lí; giữ an toàn và bí mật cá nhân."
+    }
+  ],
+  "assignment": {
+    "title": "Bài phân tích và thông điệp phòng ngừa",
+    "prompt": "Nộp phân tích hai trường hợp, lựa chọn xử lí tình huống và bài viết/tranh cổ động có nguồn. Không nộp dữ liệu thật của người bị hại. Giáo viên nhận xét lập luận, hành động phù hợp và sự tôn trọng; không chấm tự động câu mở.",
+    "source": "HG9, tr. 79–82",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg9-81-1.svg",
+    "caption": "Hình 2. Truyền thông phòng, chống mua bán người tại khu vực huyện Mèo Vạc trước sáp nhập. Nguồn: Ban PCMBN xã Giàng Chu Phìn được sách dẫn.",
+    "source": "HG9",
+    "pdf": 81,
+    "bbox": [
+      44.3,
+      126.4,
+      260.0,
+      303.7
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG9.8",
+      "source_activity": "HG 9, tr.79 · Chia sẻ điều em đã tìm hiểu về phòng, chống mua bán người ở địa phương qua nguồn",
+      "target": "khoi-dong-trao-doi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.8",
+      "source_activity": "HG 9, tr.81 · Nhận xét tình hình trong giai đoạn tư liệu, nêu thủ đoạn và các biện pháp. Học s",
+      "target": "doc-thuc-trang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.8",
+      "source_activity": "HG 9, tr.82; câu hỏi tiếp hai trường hợp · Nhận xét hành vi thủ phạm, hậu quả với D, C và gia đình; nêu hệ luỵ với xã hội. ",
+      "target": "hoi-hau-qua",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.8",
+      "source_activity": "HG 9, tr.82 · Phân tích hai quan điểm nguồn: phụ nữ/trẻ em vùng biên dễ bị lừa bán; phòng chốn",
+      "target": "quan-diem",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.8",
+      "source_activity": "HG 9, tr.82 · Tâm được rủ đi chơi xa sát biên giới cuối tuần: em quyết định và trao đổi với ai",
+      "target": "tam-lan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.8",
+      "source_activity": "HG 9, tr.82 · Viết bài về hệ luỵ từ một trường hợp đã được công bố tin cậy, hoặc dùng tình huố",
+      "target": "bai-viet",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.8",
+      "source_activity": "HG 9, tr.82 · Vẽ tranh/ngắn gọn thông điệp cho ngày Toàn dân phòng, chống mua bán người 30/7: n",
+      "target": "tranh-co-dong",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "HG 9.8 PDF 79–82; PDF 83 thamkhảo,84 xuấtbản, không tính nội dung bài.",
+    "Giữ hai trường hợp, hai quan điểm, ba nhận xét và hai xử lí tình huống; điều chỉnh diễn đạt quy lỗi/kỳ thị nhưng không bỏ dấu hiệu và hậu quả.",
+    "Đầu số địa phương trong nguồn chưa xác minh sau sắp xếp;111 đối chiếu Công báo, không thực hiện cuộc gọi thử."
+  ]
+}
