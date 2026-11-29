@@ -1,0 +1,459 @@
+{
+  "schema": 2,
+  "key": "l10-kien-truc-truyen-thong",
+  "grade": 10,
+  "title": "Kiến trúc truyền thống: nhà ở, đình, đền, chùa",
+  "topic_id": "L10-kientruc",
+  "category": "",
+  "subtitle": "Đọc công trình qua vật liệu, không gian và cảnh quan.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ10",
+      "unit": "TQ10.1",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 10",
+      "pages": "5–11",
+      "pdf": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Trình bày đặc điểm nhà ở truyền thống Tày, Cao Lan, Kinh và kiến trúc đình, đền, chùa trong tư liệu; so sánh, trân trọng giá trị; đề xuất bảo tồn và thực hiện sản phẩm giới thiệu có căn cứ.",
+          "source": "TQ10, tr.5"
+        },
+        {
+          "id": "anh-khoi-dong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-5-1.svg",
+              "caption": "Hình 1.1. Nhà sàn truyền thống tại xã Tân Trào, tỉnh Tuyên Quang.",
+              "source": "TQ10",
+              "pdf": 5,
+              "bbox": [
+                223.74,
+                484.96,
+                482.96,
+                664.9
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "quan-sat-nha",
+          "type": "question",
+          "text": "Quan sát hình 1.1: ngôi nhà có hình dáng, vật liệu và cảnh quan xung quanh như thế nào? Phân biệt điều nhìn thấy với điều cần tìm hiểu thêm.",
+          "source": "TQ10, tr.5"
+        },
+        {
+          "id": "pham-vi",
+          "type": "source_note",
+          "text": "Các mô tả sau khái quát kiểu kiến trúc trong nguồn, không đại diện cho mọi ngôi nhà hay mọi gia đình hiện nay. Việc bố trí chỗ ở theo giới, lứa tuổi và quan niệm bậc thang là tư liệu văn hoá, không phải quy tắc bắt buộc đối với học sinh.",
+          "source": "TQ10, tr.6–10; Địa chí Tuyên Quang 2014 được sách dẫn"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "nha-tay-khung",
+          "type": "p",
+          "text": "1. Nhà ở truyền thống của người Tày. Nhà sàn kiểu ngang, thường ba hoặc năm gian; gỗ, tre, nứa, mây là vật liệu chính. Nguồn mô tả sáu hàng chân, gồm hai cột cái, hai cột lội, hai cột hiên; hoặc bốn hàng, gồm hai hàng cột cái, hai hàng cột lội, giữa có cột nóc. Cột thường tròn. Bốn mái gồm hai mái chính trước–sau và hai mái phụ thấp hơn ở đầu hồi; mái dốc giúp thoát mưa. Khung gỗ, sàn tre mai, vách ván hay liếp nứa, mái lá cọ.",
+          "source": "TQ10, tr.6"
+        },
+        {
+          "id": "nha-tay-khong-gian",
+          "type": "p",
+          "text": "Vì kèo có ba đến bốn xà ngang đỡ; trên xà đặt trụ hoặc cột chống đẽo hình quả bí, bên dưới là giá vuông hoặc hình đĩa, chạm hoa sen. Nhà có hai cửa ra vào, nhiều cửa sổ, thường hai cầu thang chính–phụ. Thang gỗ thường 7, 9 hoặc 11 bậc, gắn quan niệm số lẻ may mắn trong nguồn. Gian giữa đặt bàn thờ; phía đối diện là chỗ khách và chủ nhà nam giới nghỉ; phía sau là chỗ ngủ ngăn bằng ván/phên. Một bếp giữa nhà để tiếp khách, một bếp ở gian phụ để nấu.",
+          "source": "TQ10, tr.6–7"
+        },
+        {
+          "id": "anh-nha-tay",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-6-1.svg",
+              "caption": "Hình 1.2. Nhà sàn Tày tại xã Phù Lưu, tỉnh Tuyên Quang.",
+              "source": "TQ10",
+              "pdf": 6,
+              "bbox": [
+                193.7,
+                204.38,
+                481.89,
+                396.02
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "nha-cao-lan-khung",
+          "type": "p",
+          "text": "2. Nhà ở truyền thống của người Cao Lan (Sán Chay). Nhà sàn ba gian hai chái, tám cột cái; hai cột dài hơn, dùng lõi gỗ bền để chôn đất, các cột còn lại kê đá chống mối mọt. Khung giằng néo, dầm dưới xà trên; câu đầu và kèo dài dốc tới gần sàn. Dầm gỗ vừa níu cột vừa đỡ sàn có khung vuông. Từ dầm sàn tới quá giang cao 2,5–3,5 m; cột cái, câu đầu và hai kèo tạo tam giác cân. Đòn tay, dui mè tham gia kết cấu đỡ mái. Bốn mái, hai mái phụ nhỏ hơn nhưng độ dốc như mái chính; lá cọ hoặc cỏ gianh phủ thấp để hạn chế mưa hắt. Vách gỗ hay phên nứa.",
+          "source": "TQ10, tr.7"
+        },
+        {
+          "id": "nha-cao-lan-khong-gian",
+          "type": "p",
+          "text": "Cầu thang làm từ một cây gỗ xẻ đôi, đặt phía sau; nguồn ghi kiêng dùng hai cây và chọn số bậc lẻ với ý nghĩa phát triển. Qua thang là khoang phụ thấp hơn sàn chính, để đồ dùng bếp; bước lên sàn chính có bếp chữ nhật, cạnh đó là chỗ ngủ con gái hoặc con dâu. Gian chính thứ ba phía đầu nhà đặt bàn thờ gia tiên, tiếp khách và chỗ ngủ đàn ông. Gian chái đầu nhà hẹp, sàn nhô cao hơn, thờ Phật; có cụ ông thì dành chỗ nghỉ cho cụ, nếu không có thì cho con trai chưa vợ theo mô tả nguồn. Trước nhà có sân phơi; cạnh nhà có vườn rau, ao cá, cây ăn quả.",
+          "source": "TQ10, tr.7–8"
+        },
+        {
+          "id": "anh-cao-lan",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-7-1.svg",
+              "caption": "Hình 1.3. Nhà Cao Lan tại địa bàn xã Kim Phú trong ảnh nguồn. Kim Phú được chia vào Mỹ Lâm và Minh Xuân; chưa đủ vị trí để gán riêng ngôi nhà.",
+              "source": "TQ10",
+              "pdf": 7,
+              "bbox": [
+                219.88,
+                185.5,
+                482.89,
+                333.88
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "nha-kinh-khung",
+          "type": "p",
+          "text": "3. Nhà ở truyền thống của người Kinh. Nhà trệt ba hoặc năm gian, ba hoặc bốn vì kèo, các thanh suốt chạy dọc liên kết bộ phận. Đòn tay, dui mè cố định trên mái. Vách tre/nứa ken rồi trát đất trộn rơm; cửa xếp cài then, cửa phản ghép nhiều cánh. Mái ngói hoặc lá cọ, nứa. Gian giữa trang trọng, đặt bàn thờ, tiếp khách và giải quyết việc quan trọng, được sắp xếp gọn gàng.",
+          "source": "TQ10, tr.8; Địa chí Tuyên Quang 2014"
+        },
+        {
+          "id": "nha-kinh-khong-gian",
+          "type": "p",
+          "text": "Hai gian bên kê giường, tủ cho thành viên nam; hai gian chái ngăn bằng đố hoặc tường với ba gian giữa. Có gian cho thành viên nữ, đồng thời cất lương thực và đồ dùng theo mô tả truyền thống. Nhà phụ là bếp và nơi để nông cụ, cối xay, cối giã; phía trước thường có sân. Đây là cách bố trí trong tư liệu, không dùng để áp đặt phân công sinh hoạt hiện nay.",
+          "source": "TQ10, tr.8"
+        },
+        {
+          "id": "anh-nha-kinh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-8-1.svg",
+              "caption": "Hình 1.4. Nhà người Kinh tại địa bàn Mỹ Bằng, nay thuộc phường Mỹ Lâm.",
+              "source": "TQ10",
+              "pdf": 8,
+              "bbox": [
+                221.15,
+                182.42,
+                481.87,
+                340.92
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "trinh-bay-nha",
+          "type": "question",
+          "text": "Trình bày kiến trúc nhà ở truyền thống Tày, Cao Lan, Kinh; so sánh điểm giống và khác; nhận xét kiểu dáng và cấu tạo, có chi tiết minh chứng. Có thể lập bảng về vật liệu, kết cấu, mái, cầu thang, không gian và cảnh quan.",
+          "source": "TQ10, tr.8"
+        },
+        {
+          "id": "dinh-hong-thai",
+          "type": "p",
+          "text": "4. Đình Hồng Thái. Tại thôn Cả, xã Tân Trào; nguồn ghi dựng năm 1919 với tên Kim Trận, năm 1945 đổi theo tên liệt sĩ Phạm Hồng Thái. Đình quay nam, tựa núi Thia, nhìn sông Phó Đáy. Kiểu nhà sàn miền núi, ba gian hai chái, kết cấu gỗ, mái cọ, bốn phía để trống. Hai gian bên dành hội họp, ăn uống; ba gian chính giữa cúng tế. Sàn lửng sát mái chia phần trong vọng cung để tế khí và ngoài thượng cung để đồ thờ.",
+          "source": "TQ10, tr.9"
+        },
+        {
+          "id": "ho-so-dinh",
+          "type": "source_note",
+          "text": "Sách dẫn Quyết định 09/VH-QĐ ngày 21/02/1975 xếp hạng quốc gia và Quyết định 548/QĐ-TTg ngày 10/5/2012 về Khu di tích lịch sử quốc gia đặc biệt Tân Trào. Đây là hồ sơ lịch sử được nguồn dẫn; chưa đối chiếu bản quyết định gốc trong đợt này, không coi năm xếp hạng là năm dựng đình.",
+          "source": "TQ10, tr.9"
+        },
+        {
+          "id": "anh-dinh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-9-1.svg",
+              "caption": "Hình 1.5. Đình Hồng Thái, xã Tân Trào, tỉnh Tuyên Quang.",
+              "source": "TQ10",
+              "pdf": 9,
+              "bbox": [
+                209.67,
+                136.41,
+                484.07,
+                293.21
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "chua-an-vinh",
+          "type": "p",
+          "text": "5. Chùa An Vinh. Ở địa bàn Hưng Thành, nay thuộc phường An Tường, trên thế đất cao, rộng, thoáng. Nguồn ghi khởi dựng khoảng năm 1720, kiến trúc chữ đinh gồm toà thiêu hương và thượng điện. Tam quan có ba cổng, bốn trụ với kì lân; trang trí tùng, cúc, trúc, mai. Hai bia cổ có giá trị nghiên cứu lịch sử, mĩ thuật thời Lê: “Tạo tác hưng công bi kí”, Vĩnh Thịnh 16 (1720), và “Trùng tu Bảo Phúc tự bi kí”, Bảo Thái 8. Còn hai chuông đồng, một khánh đồng, hoành phi, câu đối theo nguồn.",
+          "source": "TQ10, tr.9–10; Địa chí Tuyên Quang 2014"
+        },
+        {
+          "id": "anh-chua",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-10-1.svg",
+              "caption": "Hình 1.6. Chùa An Vinh tại địa bàn Hưng Thành, nay thuộc phường An Tường.",
+              "source": "TQ10",
+              "pdf": 10,
+              "bbox": [
+                215.06,
+                85.04,
+                483.03,
+                246.25
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "den-ha",
+          "type": "p",
+          "text": "6. Đền Hạ. Ở địa bàn Tân Quang, nay thuộc phường Minh Xuân; nguồn ghi xây năm 1738. Bố cục nội công ngoại quốc, gồm tiền cung, trung cung, hậu cung; hướng đông ra sông Lô. Cổng phụ trước sân chầu có bốn trụ, đỉnh đắp phượng. Hai mái với tám đầu đao cong, ngói vảy và hình rồng phượng nổi. Cột, kèo, cửa võng, cửa xếp chạm gỗ tinh xảo, đề tài tứ linh (long, li, quy, phượng), tứ quý (tùng, cúc, trúc, mai); cây hoa trên cửa võng mềm mại. Sách dẫn Quyết định 1009/QĐ-BT ngày 26/7/1994 xếp hạng di tích kiến trúc nghệ thuật quốc gia; chưa kiểm tra văn bản quyết định gốc trong đợt này.",
+          "source": "TQ10, tr.10; Địa chí Tuyên Quang 2014"
+        },
+        {
+          "id": "anh-den",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-10-2.svg",
+              "caption": "Hình 1.7. Đền Hạ tại địa bàn Tân Quang, nay thuộc phường Minh Xuân.",
+              "source": "TQ10",
+              "pdf": 10,
+              "bbox": [
+                213.75,
+                304.53,
+                482.94,
+                455.22
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doi-chieu-dia-danh",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Mỹ Bằng nay thuộc phường Mỹ Lâm; Hưng Thành thuộc phường An Tường; Tân Quang thuộc phường Minh Xuân. Tân Trào và Phù Lưu giữ tên xã, phạm vi mở rộng. Kim Phú chia vào Mỹ Lâm và Minh Xuân; ảnh không đủ vị trí nên chưa gán ngôi nhà Cao Lan vào một phường.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, khoản 21, 34, 105, 106, 108",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "nhan-xet-cong-trinh",
+          "type": "question",
+          "text": "Mô tả và nhận xét kiến trúc đình, đền, chùa trong bài; chỉ ra chi tiết kết cấu, trang trí, tổ chức không gian và mối liên hệ cảnh quan, không đồng nhất niên đại dựng với niên đại xếp hạng.",
+          "source": "TQ10, tr.11"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "so-do-tu-duy",
+          "type": "question",
+          "text": "Tóm tắt kiến trúc nhà ở và đình, đền, chùa bằng sơ đồ tư duy; có nhánh vật liệu, kết cấu, công năng, trang trí và giá trị.",
+          "source": "TQ10, tr.11"
+        },
+        {
+          "id": "tim-hieu-them",
+          "type": "question",
+          "text": "Tìm hiểu công trình truyền thống khác tại địa phương. Ghi tên, vị trí đã kiểm tra, tư liệu và điều còn chưa rõ; không suy loại hình từ một ảnh mặt ngoài.",
+          "source": "TQ10, tr.11"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "gioi-thieu-cong-trinh",
+          "type": "question",
+          "text": "Giới thiệu một công trình bằng bài viết, ảnh có thuyết minh, video quay hoặc dựng từ ảnh khi có điều kiện. Nêu tên, vị trí, đặc điểm, giá trị và nguồn từng tư liệu; nếu chưa có video thì nộp kịch bản, không ghi đã quay. Tôn trọng quy định tham quan và sinh hoạt của chủ nhà.",
+          "source": "TQ10, tr.11"
+        },
+        {
+          "id": "de-xuat-bao-ton",
+          "type": "question",
+          "text": "Đề xuất biện pháp bảo tồn nhà ở truyền thống và đình, đền, chùa. Giải thích giá trị cần giữ, chủ thể phối hợp, việc học sinh thực hiện được và cách theo dõi; không tự sửa hay tháo chi tiết công trình.",
+          "source": "TQ10, tr.11"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-phan-biet-nha",
+      "type": "single",
+      "q": "Theo bài, mô tả nào phù hợp nhà Kinh truyền thống?",
+      "options": [
+        "Nhà trệt, thường ba hoặc năm gian",
+        "Mọi nhà đều tám cột cái",
+        "Tất cả đều có hai cầu thang"
+      ],
+      "answer": 0,
+      "source": "TQ10, tr.8",
+      "explain": "Phân biệt mô tả từng kiểu nhà; không khẳng định mọi nhà hiện nay đều như nhau."
+    },
+    {
+      "id": "quiz-quan-sat",
+      "type": "multiple",
+      "q": "Có thể quan sát những yếu tố nào khi tìm hiểu nhà truyền thống?",
+      "options": [
+        "Vật liệu và kết cấu",
+        "Tổ chức không gian",
+        "Cảnh quan quanh nhà",
+        "Suy ngay mọi quan niệm của chủ nhà từ mái nhà"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "TQ10, tr.5–8",
+      "explain": "Cần phỏng vấn hoặc tư liệu cho điều không thể nhìn thấy."
+    },
+    {
+      "id": "quiz-doc-ho-so",
+      "type": "tf",
+      "q": "Phân biệt tư liệu kiến trúc.",
+      "items": [
+        "Ngày xếp hạng luôn là ngày xây dựng.",
+        "Bố trí chỗ ở theo giới trong sách là quy tắc bắt buộc cho gia đình hôm nay.",
+        "Ảnh công trình cần chú thích đúng địa điểm."
+      ],
+      "answer": [
+        "false",
+        "false",
+        "true"
+      ],
+      "source": "TQ10, tr.6–11",
+      "explain": "Giữ bối cảnh truyền thống và phân biệt các mốc hồ sơ."
+    },
+    {
+      "id": "quiz-nhan-dien",
+      "type": "single",
+      "q": "Ảnh này minh hoạ công trình nào trong nguồn?",
+      "options": [
+        "Đình Hồng Thái",
+        "Chùa An Vinh",
+        "Đền Hạ"
+      ],
+      "answer": 0,
+      "source": "TQ10, tr.9, hình1.5",
+      "explain": "Nhận diện đúng ảnh đã đối chiếu; không suy niên đại từ hình thức mái.",
+      "image": "assets/tq10-9-1.svg"
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ giới thiệu và đề xuất bảo tồn",
+    "prompt": "Nộp sản phẩm giới thiệu công trình và biện pháp bảo tồn, kèm sơ đồ so sánh, nguồn ảnh/thông tin và điểm cần xác minh. Giáo viên đánh giá căn cứ, đủ yêu cầu và cách liên hệ; không tự chấm câu mở.",
+    "source": "TQ10, tr. 5–11",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq10-9-1.svg",
+    "caption": "Hình 1.5. Đình Hồng Thái, xã Tân Trào, tỉnh Tuyên Quang.",
+    "source": "TQ10",
+    "pdf": 9,
+    "bbox": [
+      209.67,
+      136.41,
+      484.07,
+      293.21
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ10.1",
+      "source_activity": "TQ10, tr.5 · Quan sát hình 1.1: ngôi nhà có hình dáng, vật liệu và cảnh quan xung quanh như t",
+      "target": "quan-sat-nha",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.1",
+      "source_activity": "TQ10, tr.8 · Trình bày kiến trúc nhà ở truyền thống Tày, Cao Lan, Kinh; so sánh điểm giống và",
+      "target": "trinh-bay-nha",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.1",
+      "source_activity": "TQ10, tr.11 · Mô tả và nhận xét kiến trúc đình, đền, chùa trong bài; chỉ ra chi tiết kết cấu, ",
+      "target": "nhan-xet-cong-trinh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.1",
+      "source_activity": "TQ10, tr.11 · Tóm tắt kiến trúc nhà ở và đình, đền, chùa bằng sơ đồ tư duy; có nhánh vật liệu,",
+      "target": "so-do-tu-duy",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.1",
+      "source_activity": "TQ10, tr.11 · Tìm hiểu công trình truyền thống khác tại địa phương. Ghi tên, vị trí đã kiểm tr",
+      "target": "tim-hieu-them",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.1",
+      "source_activity": "TQ10, tr.11 · Giới thiệu một công trình bằng bài viết, ảnh có thuyết minh, video quay hoặc dựn",
+      "target": "gioi-thieu-cong-trinh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.1",
+      "source_activity": "TQ10, tr.11 · Đề xuất biện pháp bảo tồn nhà ở truyền thống và đình, đền, chùa. Giải thích giá ",
+      "target": "de-xuat-bao-ton",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "TQ10.1 là phần riêng độc lập cùng khối; không ghép cưỡng ép vào chủ đề di tích. Đã đọc PDF5–11 và đối chiếu scan/crop.",
+    "Mô tả phong tục, giới và tín ngưỡng đặt trong bối cảnh, không áp đặt cho mọi cá nhân/gia đình.",
+    "Nguồn mục tiêu nói cả đình Cao Lan/Tày nhưng đoạn đọc chỉ nêu Hồng Thái; không tự tạo thêm công trình chưa có tư liệu."
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "questions": [
+    {
+      "id": "quiz-phan-biet-nha",
+      "type": "single",
+      "q": "Theo bài, mô tả nào phù hợp nhà Kinh truyền thống?",
+      "options": [
+        "Nhà trệt, thường ba hoặc năm gian",
+        "Mọi nhà đều tám cột cái",
+        "Tất cả đều có hai cầu thang"
+      ],
+      "answer": 0,
+      "source": "TQ10, tr.8",
+      "explain": "Phân biệt mô tả từng kiểu nhà; không khẳng định mọi nhà hiện nay đều như nhau."
+    },
+    {
+      "id": "quiz-quan-sat",
+      "type": "multiple",
+      "q": "Có thể quan sát những yếu tố nào khi tìm hiểu nhà truyền thống?",
+      "options": [
+        "Vật liệu và kết cấu",
+        "Tổ chức không gian",
+        "Cảnh quan quanh nhà",
+        "Suy ngay mọi quan niệm của chủ nhà từ mái nhà"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "TQ10, tr.5–8",
+      "explain": "Cần phỏng vấn hoặc tư liệu cho điều không thể nhìn thấy."
+    },
+    {
+      "id": "quiz-doc-ho-so",
+      "type": "tf",
+      "q": "Phân biệt tư liệu kiến trúc.",
+      "items": [
+        "Ngày xếp hạng luôn là ngày xây dựng.",
+        "Bố trí chỗ ở theo giới trong sách là quy tắc bắt buộc cho gia đình hôm nay.",
+        "Ảnh công trình cần chú thích đúng địa điểm."
+      ],
+      "answer": [
+        "false",
+        "false",
+        "true"
+      ],
+      "source": "TQ10, tr.6–11",
+      "explain": "Giữ bối cảnh truyền thống và phân biệt các mốc hồ sơ."
+    },
+    {
+      "id": "quiz-nhan-dien",
+      "type": "single",
+      "q": "Ảnh này minh hoạ công trình nào trong nguồn?",
+      "options": [
+        "Đình Hồng Thái",
+        "Chùa An Vinh",
+        "Đền Hạ"
+      ],
+      "answer": 0,
+      "source": "TQ10, tr.9, hình1.5",
+      "explain": "Nhận diện đúng ảnh đã đối chiếu; không suy niên đại từ hình thức mái.",
+      "image": "assets/tq10-9-1.svg"
+    }
+  ]
+}

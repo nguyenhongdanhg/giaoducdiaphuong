@@ -1,0 +1,526 @@
+{
+  "schema": 2,
+  "key": "l10-tieu-chi-phat-trien-kinh-te",
+  "grade": 10,
+  "title": "Đọc các tiêu chí phát triển kinh tế",
+  "topic_id": "L10-tieuchikinhte",
+  "category": "",
+  "subtitle": "Đọc đúng chỉ tiêu, năm, đơn vị và phạm vi trước khi so sánh.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ10",
+      "unit": "TQ10.5",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 10",
+      "pages": "49–52",
+      "pdf": [
+        49,
+        50,
+        51,
+        52
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nêu đặc điểm các tiêu chí phát triển kinh tế; so sánh với cả nước và một số tỉnh trong tư liệu; dùng bảng, biểu đồ để nhận xét có năm, đơn vị và phạm vi.",
+          "source": "TQ10, tr.49"
+        },
+        {
+          "id": "khoi-dong-kinh-te",
+          "type": "question",
+          "text": "Kể tên các tiêu chí đánh giá phát triển một nền kinh tế. Chia sẻ điều em biết về địa phương và đặt câu hỏi về vị thế, ghi rõ thông tin nào đã có nguồn.",
+          "source": "TQ10, tr.49"
+        },
+        {
+          "id": "doc-pham-vi",
+          "type": "source_note",
+          "text": "Các bảng sau thuộc 2015–2020 và địa giới tỉnh lúc đó; tên các tỉnh trong bảng so sánh giữ theo thời kì thống kê. Không cộng hai tỉnh cũ hoặc dùng số này làm hiện trạng tỉnh mới. Nhận định nguồn về tăng trưởng, chuyển dịch lao động và năng suất là bối cảnh của kì nghiên cứu, không thay số liệu mới.",
+          "source": "TQ10, tr.49–52"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "co-cau-nganh",
+          "type": "p",
+          "text": "1. Cơ cấu ngành kinh tế cho biết tỉ trọng từng bộ phận trong tổng sản phẩm. Nguồn nhận xét quá trình chuyển dịch gắn công nghiệp hoá, hiện đại hoá; cần xem từng mốc, không kết luận mọi năm đều chuyển cùng hướng. Bảng 5.1 giữ cả thuế sản phẩm trừ trợ cấp sản phẩm, không cộng mục này vào dịch vụ.",
+          "source": "TQ10, tr.50"
+        },
+        {
+          "id": "bang-co-cau",
+          "type": "table",
+          "head": [
+            "Năm",
+            "Nông, lâm, thuỷ sản (%)",
+            "Công nghiệp, xây dựng (%)",
+            "Dịch vụ (%)",
+            "Thuế sản phẩm trừ trợ cấp (%)"
+          ],
+          "rows": [
+            [
+              "2015",
+              "29,7",
+              "25,9",
+              "40,4",
+              "4,0"
+            ],
+            [
+              "2017",
+              "27,9",
+              "25,4",
+              "42,7",
+              "4,0"
+            ],
+            [
+              "2018",
+              "27,4",
+              "25,8",
+              "42,7",
+              "4,1"
+            ],
+            [
+              "2019",
+              "25,9",
+              "28,6",
+              "41,6",
+              "3,9"
+            ],
+            [
+              "2020",
+              "28,2",
+              "28,8",
+              "39,3",
+              "3,7"
+            ]
+          ],
+          "source": "TQ10, tr.50, bảng5.1; Niên giám Thống kê Tuyên Quang 2020"
+        },
+        {
+          "id": "nhan-xet-co-cau",
+          "type": "question",
+          "text": "Dựa mục 1 và bảng 5.1, nhận xét chuyển dịch cơ cấu 2015–2020. Chỉ ra chiều hướng chung và biến động 2019–2020; dùng điểm phần trăm khi so hai tỉ trọng.",
+          "source": "TQ10, tr.50"
+        },
+        {
+          "id": "quy-mo-toc-do",
+          "type": "p",
+          "text": "2. Tốc độ tăng trưởng và quy mô. Nguồn ghi tăng trưởng bình quân 2016–2020 của Tuyên Quang 6,76%, cả nước 5,99%; quy mô tăng theo chuỗi số. Không lấy trung bình năm mốc chọn dưới đây để thay bình quân cả giai đoạn, vì bảng thiếu 2016. Cột cả nước phản ánh quy mô kinh tế cả nước; không gọi đó là GRDP của một tỉnh. Bảng nguồn chưa ghi rõ loại giá ở nhãn quy mô, nên không dùng chênh lệch quy mô để tự suy tốc độ tăng thực.",
+          "source": "TQ10, tr.50–51"
+        },
+        {
+          "id": "bang-quy-mo",
+          "type": "table",
+          "head": [
+            "Năm",
+            "Tăng trưởng Tuyên Quang (%)",
+            "Tăng trưởng cả nước (%)",
+            "Quy mô Tuyên Quang (tỉ đồng)",
+            "Quy mô cả nước (tỉ đồng)"
+          ],
+          "rows": [
+            [
+              "2015",
+              "8,51",
+              "6,68",
+              "21.572,5",
+              "4.192.862"
+            ],
+            [
+              "2017",
+              "6,42",
+              "6,81",
+              "25.437,4",
+              "5.005.975"
+            ],
+            [
+              "2018",
+              "7,07",
+              "7,08",
+              "28.169,6",
+              "5.542.332"
+            ],
+            [
+              "2019",
+              "6,43",
+              "7,02",
+              "31.999,9",
+              "6.037.348"
+            ],
+            [
+              "2020",
+              "5,36",
+              "2,91",
+              "35.400,6",
+              "6.293.145"
+            ]
+          ],
+          "source": "TQ10, tr.50–51, bảng5.2; Niên giám Tuyên Quang và Việt Nam 2020"
+        },
+        {
+          "id": "nhan-xet-tang-truong",
+          "type": "question",
+          "text": "Nhận xét tốc độ tăng trưởng và quy mô Tuyên Quang trong bảng 5.2, so với cả nước. Giữ phân biệt mức quy mô, tốc độ một năm và bình quân giai đoạn.",
+          "source": "TQ10, tr.51"
+        },
+        {
+          "id": "binh-quan",
+          "type": "p",
+          "text": "3. Tổng sản phẩm bình quân đầu người. Biểu đồ 5.1 mang tên tổng sản phẩm bình quân đầu người, trong khi đề mục và câu hỏi sách dùng “thu nhập bình quân đầu người”. Hai chỉ tiêu không đồng nhất; giữ dữ liệu dưới tên biểu đồ, không diễn giải thành tiền thực nhận của từng người.",
+          "source": "TQ10, tr.51"
+        },
+        {
+          "id": "bieu-do-binh-quan",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-51-1.svg",
+              "caption": "Hình 5.1. Tổng sản phẩm bình quân đầu người, 2015–2020; cột xanh Tuyên Quang trong địa giới nguồn, cột cam cả nước; triệu đồng/người. Nguồn: hai Niên giám Thống kê 2020 được sách dẫn.",
+              "source": "TQ10",
+              "pdf": 51,
+              "bbox": [
+                102.21,
+                350.42,
+                436.37,
+                560.69
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "bang-doc-bieu-do",
+          "type": "table",
+          "head": [
+            "Năm",
+            "Tuyên Quang (triệu đồng/người)",
+            "Cả nước (triệu đồng/người)"
+          ],
+          "rows": [
+            [
+              "2015",
+              "28,5",
+              "45,5"
+            ],
+            [
+              "2017",
+              "33",
+              "53,1"
+            ],
+            [
+              "2018",
+              "36,2",
+              "58,1"
+            ],
+            [
+              "2019",
+              "40,7",
+              "62,6"
+            ],
+            [
+              "2020",
+              "44,7",
+              "64,5"
+            ]
+          ],
+          "source": "TQ10, tr.51, hình5.1; nhãn cột đã đọc từ scan"
+        },
+        {
+          "id": "doi-chieu-khai-niem",
+          "type": "updated_evidence",
+          "title": "📊 Đối chiếu khái niệm thống kê",
+          "text": "Cục Thống kê giải thích GRDP bình quân đầu người từ tổng sản phẩm của địa bàn và dân số trung bình cùng năm. Chỉ tiêu thu nhập bình quân tháng dùng thu nhập hộ dân cư và thời gian 12 tháng. Vì khác đại lượng, không đổi tên số trong biểu đồ thành thu nhập hộ.",
+          "source_url": "https://www.nso.gov.vn/du-lieu-dac-ta/2019/12/htcttk-cap-tinh-tong-san-pham-tren-dia-ban-binh-quan-dau-nguoi-tinh-bang-vnd-usd/",
+          "source_name": "Cục Thống kê, dữ liệu đặc tả GRDP bình quân, trang ghi ngày15/4/2023; đối chiếu dữ liệu đặc tả thu nhập bình quân tháng.",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "nguon-thu-nhap",
+          "type": "p",
+          "text": "Nguồn định nghĩa thứ hai: dữ liệu đặc tả “Thu nhập bình quân đầu người 01 tháng”, dùng thu nhập của hộ sau chi phí sản xuất; không đồng nghĩa tổng giá trị sản xuất trên địa bàn chia dân số.",
+          "source": "https://www.nso.gov.vn/du-lieu-dac-ta/2024/05/htcttkqg-thu-thap-binh-quan-dau-nguoi-01-thang-2/"
+        },
+        {
+          "id": "nhan-xet-binh-quan",
+          "type": "question",
+          "text": "Đọc mục 3 và hình 5.1, nhận xét diễn biến bình quân và chênh lệch với cả nước. Trong báo cáo ghi đúng tên chỉ tiêu tổng sản phẩm bình quân đầu người; giải thích vì sao không coi là thu nhập mỗi cá nhân.",
+          "source": "TQ10, tr.51"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "bang-so-sanh",
+          "type": "table",
+          "head": [
+            "Địa bàn theo năm nguồn",
+            "Tăng bình quân2016–2020 (%)",
+            "Quy mô2020 (tỉ đồng)",
+            "Bình quân2020 (triệu/người/năm)",
+            "Nông, lâm, thuỷ sản (%)",
+            "Công nghiệp, xây dựng (%)",
+            "Dịch vụ (%)",
+            "Thuế trừ trợ cấp (%)"
+          ],
+          "rows": [
+            [
+              "Điện Biên",
+              "6,83",
+              "19.468,1",
+              "33,5",
+              "18,7",
+              "19,1",
+              "57,7",
+              "4,5"
+            ],
+            [
+              "Hoà Bình",
+              "7,1",
+              "51.962,4",
+              "64,5",
+              "23,1",
+              "41,4",
+              "30,2",
+              "5,3"
+            ],
+            [
+              "Sơn La",
+              "8,4",
+              "56.033,5",
+              "44,1",
+              "23,6",
+              "30,4",
+              "39,1",
+              "6,9"
+            ],
+            [
+              "Phú Thọ",
+              "7,6",
+              "75.278",
+              "50,8",
+              "21,6",
+              "34,1",
+              "37,8",
+              "6,5"
+            ],
+            [
+              "Yên Bái",
+              "5,41",
+              "33.246",
+              "40",
+              "24,4",
+              "29",
+              "42",
+              "4,6"
+            ],
+            [
+              "Thái Nguyên",
+              "10,6",
+              "116.006,2",
+              "88,7",
+              "11,5",
+              "58",
+              "26,5",
+              "4"
+            ],
+            [
+              "Lào Cai",
+              "9,5",
+              "58.027,8",
+              "77,8",
+              "14,3",
+              "42,4",
+              "34,2",
+              "9,1"
+            ],
+            [
+              "Cả nước",
+              "6,0",
+              "6.293.145",
+              "64,5",
+              "14,9",
+              "33,7",
+              "41,6",
+              "9,8"
+            ]
+          ],
+          "source": "TQ10, tr.52, bảng5.3; Niên giám Tuyên Quang2020 và báo cáo kinh tế các tỉnh2016–2020"
+        },
+        {
+          "id": "so-sanh-vung",
+          "type": "question",
+          "text": "So sánh một số chỉ tiêu Tuyên Quang với các địa bàn trong bảng 5.3 và cả nước; dùng số Tuyên Quang từ các bảng trước, ghi kì/đơn vị. Nêu mặt cao/thấp và giới hạn, không suy xếp hạng mọi tỉnh hoặc nguyên nhân chỉ từ bảng.",
+          "source": "TQ10, tr.52"
+        },
+        {
+          "id": "lam-tron",
+          "type": "source_note",
+          "text": "Bình quân cả nước ở đoạn tr.50 là 5,99%, bảng5.3 làm tròn 6,0%. Giữ rõ mức làm tròn khi so sánh. Tên vùng và tỉnh là theo tư liệu; bảng không phải danh mục hành chính hiện nay.",
+          "source": "TQ10, tr.50,52"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "tim-hieu-dia-ban",
+          "type": "question",
+          "text": "Tìm hiểu, chia sẻ tiêu chí phát triển kinh tế nơi em sống. Có thể đọc chuỗi huyện/thành phố trong tài liệu cũ hoặc tìm số của đơn vị hiện hành từ cơ quan thống kê; ghi rõ năm và ranh giới tương ứng, không đổi số huyện thành số xã cùng tên. Nếu chưa có số cùng phạm vi, ghi chưa đủ dữ liệu thay vì ước đoán.",
+          "source": "TQ10, tr.52"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-ten-chi-tieu",
+      "type": "single",
+      "q": "Hình5.1 biểu diễn chỉ tiêu nào?",
+      "options": [
+        "Tổng sản phẩm bình quân đầu người",
+        "Tiền lương mỗi học sinh nhận",
+        "Thu nhập thực nhận của mọi hộ"
+      ],
+      "answer": 0,
+      "source": "TQ10, tr.51 và dữ liệu đặc tả Cục Thống kê",
+      "explain": "Đọc tên biểu đồ; không đồng nhất GRDP bình quân với thu nhập hộ."
+    },
+    {
+      "id": "quiz-gioi-han",
+      "type": "tf",
+      "q": "Đọc giới hạn bảng.",
+      "items": [
+        "Có thể lấy trung bình năm mốc chọn để thay bình quân2016–2020.",
+        "Tỉ trọng hai năm nên so bằng điểm phần trăm.",
+        "Số2020 địa giới cũ tự động là số tỉnh mới2026."
+      ],
+      "answer": [
+        "false",
+        "true",
+        "false"
+      ],
+      "source": "TQ10, tr.50–52",
+      "explain": "Thiếu2016 trong bảng chọn; phải giữ đại lượng và phạm vi."
+    },
+    {
+      "id": "quiz-thanh-phan",
+      "type": "multiple",
+      "q": "Bảng5.1 giữ những thành phần nào?",
+      "options": [
+        "Nông, lâm nghiệp, thuỷ sản",
+        "Công nghiệp, xây dựng",
+        "Dịch vụ",
+        "Thuế sản phẩm trừ trợ cấp"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "source": "TQ10, tr.50",
+      "explain": "Bốn thành phần được trình bày riêng, không bỏ phần thuế."
+    },
+    {
+      "id": "quiz-doc-cot",
+      "type": "single",
+      "q": "Theo hình5.1, tổng sản phẩm bình quân Tuyên Quang2020 là bao nhiêu?",
+      "options": [
+        "44,7 triệu đồng/người",
+        "64,5 triệu đồng/người",
+        "28,5 triệu đồng/người"
+      ],
+      "answer": 0,
+      "source": "TQ10, tr.51, hình5.1",
+      "explain": "44,7 thuộc cột Tuyên Quang2020;64,5 là cả nước,28,5 là Tuyên Quang2015."
+    }
+  ],
+  "assignment": {
+    "title": "Báo cáo đọc bảng và đối chiếu chỉ tiêu",
+    "prompt": "Nộp bảng nhận xét cơ cấu, tăng trưởng, quy mô, bình quân và so sánh vùng, kèm hồ sơ một dữ liệu địa phương nếu tìm được. Giải thích khác biệt khái niệm và giới hạn nguồn; giáo viên đánh giá lập luận, không tự chấm câu mở.",
+    "source": "TQ10, tr. 49–52",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq10-51-1.svg",
+    "caption": "Hình 5.1. Tổng sản phẩm bình quân đầu người, 2015–2020; cột xanh Tuyên Quang trong địa giới nguồn, cột cam cả nước; triệu đồng/người. Nguồn: hai Niên giám Thống kê 2020 được sách dẫn.",
+    "source": "TQ10",
+    "pdf": 51,
+    "bbox": [
+      102.21,
+      350.42,
+      436.37,
+      560.69
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ10.5",
+      "source_activity": "TQ10, tr.49 · Kể tên các tiêu chí đánh giá phát triển một nền kinh tế. Chia sẻ điều em biết về",
+      "target": "khoi-dong-kinh-te",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.5",
+      "source_activity": "TQ10, tr.50 · Dựa mục 1 và bảng 5.1, nhận xét chuyển dịch cơ cấu 2015–2020. Chỉ ra chiều hướng",
+      "target": "nhan-xet-co-cau",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.5",
+      "source_activity": "TQ10, tr.51 · Nhận xét tốc độ tăng trưởng và quy mô Tuyên Quang trong bảng 5.2, so với cả nước",
+      "target": "nhan-xet-tang-truong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.5",
+      "source_activity": "TQ10, tr.51 · Đọc mục 3 và hình 5.1, nhận xét diễn biến bình quân và chênh lệch với cả nước. T",
+      "target": "nhan-xet-binh-quan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.5",
+      "source_activity": "TQ10, tr.52 · So sánh một số chỉ tiêu Tuyên Quang với các địa bàn trong bảng 5.3 và cả nước; d",
+      "target": "so-sanh-vung",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.5",
+      "source_activity": "TQ10, tr.52 · Tìm hiểu, chia sẻ tiêu chí phát triển kinh tế nơi em sống. Có thể đọc chuỗi huyệ",
+      "target": "tim-hieu-dia-ban",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Giữ toàn bộ ba bảng và biểu đồ có nhãn, đầy đủ các câu hỏi; không thêm số liệu hiện trạng chưa đọc.",
+    "Đề mục nguồn dùng thu nhập nhưng biểu đồ là tổng sản phẩm bình quân; đã đối chiếu hai định nghĩa chính thức, không lặp nhầm lẫn vào câu chính.",
+    "Quy mô bảng5.2 chưa ghi loại giá; không tự suy mức tăng thực hoặc thứ hạng toàn quốc."
+  ]
+}

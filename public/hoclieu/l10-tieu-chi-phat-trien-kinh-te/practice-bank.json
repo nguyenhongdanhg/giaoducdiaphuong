@@ -1,0 +1,66 @@
+{
+  "questions": [
+    {
+      "id": "quiz-ten-chi-tieu",
+      "type": "single",
+      "q": "Hình5.1 biểu diễn chỉ tiêu nào?",
+      "options": [
+        "Tổng sản phẩm bình quân đầu người",
+        "Tiền lương mỗi học sinh nhận",
+        "Thu nhập thực nhận của mọi hộ"
+      ],
+      "answer": 0,
+      "source": "TQ10, tr.51 và dữ liệu đặc tả Cục Thống kê",
+      "explain": "Đọc tên biểu đồ; không đồng nhất GRDP bình quân với thu nhập hộ."
+    },
+    {
+      "id": "quiz-gioi-han",
+      "type": "tf",
+      "q": "Đọc giới hạn bảng.",
+      "items": [
+        "Có thể lấy trung bình năm mốc chọn để thay bình quân2016–2020.",
+        "Tỉ trọng hai năm nên so bằng điểm phần trăm.",
+        "Số2020 địa giới cũ tự động là số tỉnh mới2026."
+      ],
+      "answer": [
+        "false",
+        "true",
+        "false"
+      ],
+      "source": "TQ10, tr.50–52",
+      "explain": "Thiếu2016 trong bảng chọn; phải giữ đại lượng và phạm vi."
+    },
+    {
+      "id": "quiz-thanh-phan",
+      "type": "multiple",
+      "q": "Bảng5.1 giữ những thành phần nào?",
+      "options": [
+        "Nông, lâm nghiệp, thuỷ sản",
+        "Công nghiệp, xây dựng",
+        "Dịch vụ",
+        "Thuế sản phẩm trừ trợ cấp"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "source": "TQ10, tr.50",
+      "explain": "Bốn thành phần được trình bày riêng, không bỏ phần thuế."
+    },
+    {
+      "id": "quiz-doc-cot",
+      "type": "single",
+      "q": "Theo hình5.1, tổng sản phẩm bình quân Tuyên Quang2020 là bao nhiêu?",
+      "options": [
+        "44,7 triệu đồng/người",
+        "64,5 triệu đồng/người",
+        "28,5 triệu đồng/người"
+      ],
+      "answer": 0,
+      "source": "TQ10, tr.51, hình5.1",
+      "explain": "44,7 thuộc cột Tuyên Quang2020;64,5 là cả nước,28,5 là Tuyên Quang2015."
+    }
+  ]
+}

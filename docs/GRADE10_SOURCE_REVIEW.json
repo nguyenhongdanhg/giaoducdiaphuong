@@ -1,0 +1,40 @@
+{
+  "grade": 10,
+  "status": "partial_pilot_test",
+  "checked_at": "2026-11-29",
+  "completed_lessons": [
+    "l10-kien-truc-truyen-thong",
+    "l10-tieu-chi-phat-trien-kinh-te"
+  ],
+  "completed_source_units": [
+    "TQ10.1",
+    "TQ10.5"
+  ],
+  "total_source_units": 15,
+  "sources": [
+    {
+      "id": "HG10",
+      "sha256": "ac9c26508642db8434fc59d87e926f5eb18396d7437ea69f9185b3f95d3c8560"
+    },
+    {
+      "id": "TQ10",
+      "sha256": "7be6709ac5531ee46c895c8bbe494ab93597107ac813d4954e12ead64710254f"
+    }
+  ],
+  "review": [
+    "Read source front matter and contents both books. HG introduction says six themes but lists seven; TQ introduction says seven but actualcontents has eight. Use actual chapters and final activities, not introduction count.",
+    "TQ10.1 PDF5–11 read in full; full contact and seven figure crops reviewed. Preserved detailed Tày/CaoLan/Kinh materials, structural layouts and cultural context, HongThai/AnVinh/DenHa, all questions, mindmap and application. No fictitious sampleCaoLancommunalhouse added despite broad objective. Gendered arrangements described historically, not prescribed.",
+    "NQ1684 clauses21/34/105/106/108 read. MyBang→MyLam,HungThanh→AnTuong,TanQuang→MinhXuan;TanTrao/PhuLuu name retained. KimPhu split: do not assign photograph toone newward withoutsite identification. Rankingdecisiondates retained asbook-cited notindependentlyverified documents.",
+    "TQ10.5 PDF49–52 read full and chartPDF51 enlarged. Three tables transcribed allrows; chartcropped/labelchecked and readabledata kept. SourceusesincomeheadingbutGRDP/GDPpercapitachart. Read official NSO metadata pages forbothdefinitions; separatecomparisonblock, no currentstatisticfabrication. Growthperiodmean notcomputedfromselectedyears, nationaloutputnotprovincialGRDP, pricebasisunspecified."
+  ],
+  "page_mapping": {
+    "TQ10.1": "PDF5–11=printed5–11; nextliteraturePDF12",
+    "TQ10.5": "PDF49–52=printed49–52; nextcareerPDF53"
+  },
+  "unresolved": [
+    "KimPhu house exact location notidentified; oldcommune split between MyLam/MinhXuan.",
+    "Book-cited classificationdecisions notindependentlyread in thisbatch.",
+    "Economic table5.2 scale pricebasis unspecified; no realgrowthderived."
+  ],
+  "next_step": "Read paired HG10.1PDF5–20 andTQ10.3PDF22–32 heritage/destinations; thenpairedliterature/resources/career/law/landscape andHG10.4labour. Grade10 2/15units; grade11 andremaining12pending. Hostingunverified."
+}

@@ -1,0 +1,17 @@
+<?php
+require __DIR__.'/../inc/learning.php';
+function g10check($ok,$m){if(!$ok)throw new RuntimeException($m);}
+$keys=['l10-kien-truc-truyen-thong','l10-tieu-chi-phat-trien-kinh-te'];$units=[];$photos=0;$questions=0;
+foreach($keys as $key){
+ $e=digital_lesson($key);$l=learning_data($key);g10check($e&&$e['grade']===10,'Registry grade');$units=array_merge($units,$e['source_units']);$ids=[];$images=[];
+ foreach($l['sections']as $s)foreach($s['blocks']as $b){g10check(!isset($ids[$b['id']]),'Unique block');$ids[$b['id']]=true;foreach($b['items']??[]as $i)if(isset($i['path']))$images[$i['path']]=$i;}
+ foreach($l['coverage']as $c)g10check(isset($ids[$c['target']]),'Activity trace');
+ foreach($l['practice']as $q){$v=in_array($q['type'],['tf','match','order'])?array_map('strval',$q['answer']):($q['type']==='multiple'?array_map('intval',$q['answer']):(int)$q['answer']);g10check(learning_same_answer($q,$v),'Browser answer payload');if(isset($q['image']))g10check(isset($images[$q['image']]),'Image question trace');$questions++;}
+ foreach($images as $i)g10check(count($i['bbox'])===4&&is_file(__DIR__.'/../public/hoclieu/'.$key.'/'.$i['path']),'Figure exists and has bbox');$photos+=count($images);
+ g10check(isset($images[$l['hero']['path']])&&is_string($l['assignment']['rubric']),'Hero and teacher rubric');
+ g10check(digital_page_key(['source_type'=>'nguon','grade_id'=>10],['title'=>$e['title']])===null,'Original preserved');
+ $bs=[];foreach($l['sections']as $sec)foreach($sec['blocks']as $b)$bs[$b['id']]=$b;
+ if($key==='l10-kien-truc-truyen-thong'){g10check($l['sources'][0]['pdf']===range(5,11),'Architecture boundary');g10check(count($l['coverage'])===7,'All architecture activities');g10check(str_contains($bs['doi-chieu-dia-danh']['text'],'chia'),'Split locality not assigned speculatively');}
+ if($key==='l10-tieu-chi-phat-trien-kinh-te'){g10check(count($bs['bang-so-sanh']['rows'])===8,'Seven historical provinces and national row');g10check($bs['bang-doc-bieu-do']['rows'][4][1]==='44,7','Chart label checked');g10check(count($bs['bang-quy-mo']['rows'])===5,'Five observed years, no fabricated2016');g10check(isset($bs['doi-chieu-khai-niem']),'Income versus product distinction');}
+}
+sort($units);g10check($units===['TQ10.1','TQ10.5'],'Partial exact source coverage');g10check($photos===8&&$questions===8,'Media and practice inventory');g10check(!digital_grade_release(10),'Incomplete grade remains gated');echo "PASS grade10 partial:2 units,8 crops,8 questions;full grade remains gated\n";
