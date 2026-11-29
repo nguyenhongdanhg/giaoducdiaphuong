@@ -4,6 +4,8 @@ header('Content-Type: application/geo+json; charset=utf-8');
 header('X-Content-Type-Options: nosniff');
 $local=__DIR__.'/data/communes.geojson';
 if(is_readable($local)){readfile($local);exit;}
+$cache=__DIR__.'/data/communes-cache.geojson';
+if(is_readable($cache)){readfile($cache);exit;}
 $url='https://onecms.1cdn.vn/assets/bando/TuyenQuang/data/mahoa_xa.json';
 $raw=false;
 if(function_exists('curl_init')){
@@ -15,4 +17,9 @@ $data=$decoded!==false?json_decode($decoded,true):null;
 if(($data['type']??'')!=='FeatureCollection'||count($data['features']??[])!==124){http_response_code(503);echo '{"error":"Administrative data unavailable"}';exit;}
 foreach($data['features'] as $f){if(!in_array($f['geometry']['type']??'', ['Polygon','MultiPolygon'],true)){http_response_code(503);echo '{"error":"Invalid geometry"}';exit;}}
 header('Cache-Control: public, max-age=3600');
-echo json_encode($data,JSON_UNESCAPED_UNICODE|JSON_INVALID_UTF8_SUBSTITUTE);
+$codes=[];foreach($data['features'] as $f){$code=(string)($f['properties']['maxa']??'');if($code===''||isset($codes[$code])){http_response_code(503);echo '{"error":"Invalid administrative codes"}';exit;}$codes[$code]=true;}
+$out=json_encode($data,JSON_UNESCAPED_UNICODE|JSON_INVALID_UTF8_SUBSTITUTE);
+if($out===false){http_response_code(503);exit;}
+$tmp=@tempnam(dirname($cache),'communes-');
+if($tmp!==false){if(@file_put_contents($tmp,$out,LOCK_EX)===strlen($out)){if(!@rename($tmp,$cache))@unlink($tmp);}else @unlink($tmp);}
+echo $out;
