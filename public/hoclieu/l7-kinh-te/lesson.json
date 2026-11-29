@@ -1,0 +1,412 @@
+{
+  "schema": 2,
+  "key": "l7-kinh-te",
+  "grade": 7,
+  "title": "Tiềm năng và chuyển dịch kinh tế quê hương",
+  "topic_id": "L7-kinhte",
+  "category": "",
+  "subtitle": "Nối nguồn lực, ngành nghề và số liệu bằng cách đọc đúng chỉ tiêu.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ7",
+      "unit": "TQ7.6",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 7",
+      "pages": "47–53",
+      "pdf": [
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận biết nguồn lực, đặc điểm và chuyển dịch kinh tế; đọc bảng, biểu đồ đúng chỉ tiêu, thời kỳ; tìm hiểu một ngành có nguồn.",
+          "source": "TQ7, tr. 47"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Từ ảnh cam, chế biến gỗ, du lịch và chăn nuôi, kể ngành, sản phẩm và thế mạnh em biết; nêu điều mới chỉ suy đoán.",
+          "source": "TQ7, tr. 47–48"
+        },
+        {
+          "id": "nganh-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq7-48-1.svg",
+              "caption": "Cam sành trong tư liệu",
+              "source": "TQ7",
+              "pdf": 48,
+              "bbox": [
+                50.31,
+                138.82,
+                265.75,
+                277.69
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq7-48-2.svg",
+              "caption": "Công nghiệp chế biến gỗ",
+              "source": "TQ7",
+              "pdf": 48,
+              "bbox": [
+                270.0,
+                140.04,
+                485.43,
+                277.46
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq7-48-3.svg",
+              "caption": "Lễ hội khinh khí cầu tháng 3/2022 trong tư liệu",
+              "source": "TQ7",
+              "pdf": 48,
+              "bbox": [
+                50.32,
+                377.28,
+                265.75,
+                521.26
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq7-48-4.svg",
+              "caption": "Chăn nuôi trang trại trong tư liệu",
+              "source": "TQ7",
+              "pdf": 48,
+              "bbox": [
+                270.0,
+                377.28,
+                485.43,
+                522.44
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "pham-vi-kinh-te",
+          "type": "source_note",
+          "text": "Các chỉ tiêu ở bài thuộc Tuyên Quang trước sắp xếp, chủ yếu giai đoạn 2015–2020. Không thay tên tỉnh để biến thành số liệu tỉnh mới; câu nói “hiện nay” trong bản nguồn cần hiểu theo thời điểm biên soạn.",
+          "source": "TQ7, tr. 47–53"
+        },
+        {
+          "id": "nguon-luc",
+          "type": "table",
+          "head": [
+            "Mảng",
+            "Nội dung và tác động cần xem xét"
+          ],
+          "rows": [
+            [
+              "Vị trí, giao thông",
+              "Kết nối các vùng qua tuyến đường hỗ trợ trao đổi hàng, văn hoá và dịch vụ; chất lượng kết nối, chi phí và thị trường còn quyết định hiệu quả."
+            ],
+            [
+              "Địa hình, khí hậu, nước",
+              "Đồi núi, đồi trung du, thung lũng; khí hậu có phân hoá, mạng sông hỗ trợ cây trồng, thuỷ sản và các hoạt động thích hợp. Đa dạng không có nghĩa mọi địa điểm phù hợp mọi ngành."
+            ],
+            [
+              "Đất, sinh vật, khoáng sản",
+              "Đất và rừng hỗ trợ nông lâm nghiệp, nguyên liệu; tài nguyên khoáng sản gắn công nghiệp khi đủ điều kiện khai thác, bảo vệ môi trường."
+            ],
+            [
+              "Con người và văn hoá",
+              "Nguồn lao động, tri thức, nghề, di sản và cảnh quan hỗ trợ sản xuất, du lịch; chất lượng lao động cần dữ liệu, không chỉ khẳng định chung."
+            ],
+            [
+              "Vốn, thị trường, chính sách",
+              "Đầu tư, đầu ra, hạ tầng và chính sách phù hợp từng giai đoạn hỗ trợ phát triển; cơ hội không tự bảo đảm kết quả."
+            ]
+          ],
+          "source": "TQ7, tr. 49–50"
+        },
+        {
+          "id": "doc-tiem-nang",
+          "type": "question",
+          "text": "Lấy ví dụ cho mỗi nguồn lực tác động một ngành cụ thể; nêu điều kiện kèm theo, tránh chỉ liệt kê tài nguyên.",
+          "source": "TQ7, tr. 50"
+        },
+        {
+          "id": "tang-truong",
+          "type": "p",
+          "text": "Nguồn nêu tăng trưởng bình quân 2016–2020 đạt 6,76%/năm; nông lâm thuỷ sản 3,02%, công nghiệp xây dựng 10,22%, dịch vụ 6,03%. Đây là tốc độ, không phải tỷ trọng ngành. Biểu đồ tăng trưởng dùng giá so sánh năm 2010; không lấy mức giá hiện hành thay tốc độ thực.",
+          "source": "TQ7, tr. 50"
+        },
+        {
+          "id": "tang-truong-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq7-50-1.svg",
+              "caption": "Tăng trưởng GRDP theo giá so sánh 2010, giai đoạn 2015–2020",
+              "source": "TQ7",
+              "pdf": 50,
+              "bbox": [
+                70.74,
+                399.59,
+                465.01,
+                630.27
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "quy-mo",
+          "type": "p",
+          "text": "GRDP là tổng sản phẩm trên địa bàn; chỉ tiêu bình quân đầu người được tính theo tổng sản phẩm và dân số tương ứng, không phải thu nhập thực nhận của mỗi người. Biểu đồ quy mô theo giá hiện hành phản ánh cả thay đổi giá, khác biểu đồ tăng trưởng giá so sánh.",
+          "source": "TQ7, tr. 50–51"
+        },
+        {
+          "id": "quy-mo-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq7-51-1.svg",
+              "caption": "GRDP theo giá hiện hành, giai đoạn 2015–2020",
+              "source": "TQ7",
+              "pdf": 51,
+              "bbox": [
+                84.67,
+                163.39,
+                455.47,
+                379.39
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "grdp-binh-quan",
+          "type": "table",
+          "head": [
+            "Năm",
+            "GRDP bình quân (triệu đồng/người)"
+          ],
+          "rows": [
+            [
+              2015,
+              "28,5"
+            ],
+            [
+              2017,
+              "33,0"
+            ],
+            [
+              2018,
+              "36,2"
+            ],
+            [
+              2019,
+              "40,7"
+            ],
+            [
+              2020,
+              "44,7"
+            ]
+          ],
+          "source": "TQ7, tr. 51, bảng 6; Niên giám Thống kê Tuyên Quang 2020"
+        },
+        {
+          "id": "phan-biet-chi-tieu",
+          "type": "source_note",
+          "text": "Bảng 6 ghi rõ tổng sản phẩm bình quân. Đoạn văn gọi chung là thu nhập và phần dân cư dùng cặp số 28,5–44,7 cần được phân biệt: bài này dùng đúng nhãn GRDP của bảng, không coi hai khái niệm là một hay lấy số đó đại diện thu nhập mọi hộ.",
+          "source": "TQ7, tr. 43,51"
+        },
+        {
+          "id": "chuyen-dich",
+          "type": "p",
+          "text": "Biểu đồ cơ cấu cho biết tỷ trọng khu vực kinh tế thay đổi trong phạm vi nguồn; nhận xét phải đọc đủ thành phần chú giải, kể cả thuế sản phẩm nếu biểu đồ có. Tỷ trọng một khu vực giảm không tự chứng minh sản lượng khu vực đó giảm.",
+          "source": "TQ7, tr. 51–52"
+        },
+        {
+          "id": "co-cau-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq7-52-1.svg",
+              "caption": "Cơ cấu GRDP theo khu vực kinh tế, dữ liệu 2015–2020",
+              "source": "TQ7",
+              "pdf": 52,
+              "bbox": [
+                46.88,
+                99.21,
+                487.56,
+                334.91
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "thanh-tuu-han-che",
+          "type": "p",
+          "text": "Nguồn mô tả sản xuất hàng hoá, nâng giá trị nông lâm sản, đổi mới công nghiệp, du lịch và đầu tư; đồng thời nêu chuyển dịch còn chậm, kết cấu hạ tầng, tính bền vững và đời sống vùng khó khăn là thách thức. Mô tả chỉ có đường bộ hoặc thành tựu “hơn 30 năm tái lập” thuộc bối cảnh sách, cần kiểm tra lại trước khi nói về tỉnh hiện tại.",
+          "source": "TQ7, tr. 52–53"
+        },
+        {
+          "id": "doc-kinh-te",
+          "type": "question",
+          "text": "Nhận xét tăng trưởng, quy mô, GRDP bình quân và cơ cấu bằng chỉ tiêu riêng; liên hệ nguồn lực, hạn chế bằng chứng cụ thể. Vì sao không suy tỷ trọng giảm thành sản lượng giảm?",
+          "source": "TQ7, tr. 52–53"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "bang-nganh",
+          "type": "question",
+          "text": "Lập bảng ngành – sản phẩm – tiềm năng – điều kiện – hạn chế – nguồn. Bắt đầu từ cây ăn quả rồi thêm nông lâm thuỷ sản, công nghiệp hoặc dịch vụ.",
+          "source": "TQ7, tr. 53"
+        },
+        {
+          "id": "nhan-xet-grdp",
+          "type": "question",
+          "text": "Dựa bảng 6, nhận xét và tính mức tăng, số lần khi phù hợp; nêu rõ đây là GRDP bình quân giá trị theo nguồn, không giải thích biến động bằng một nguyên nhân chưa kiểm tra.",
+          "source": "TQ7, tr. 53"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "mot-nganh",
+          "type": "question",
+          "text": "Sưu tầm ảnh, tư liệu giới thiệu ngành em quan tâm, ghi nguồn, năm, phạm vi, sản phẩm, đóng góp và khó khăn. Dữ liệu mới để hộp riêng, không trộn cùng chuỗi cũ khi chưa bảo đảm phương pháp, địa giới.",
+          "source": "TQ7, tr. 53"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-grdp",
+      "type": "single",
+      "q": "Bảng 6 thể hiện chỉ tiêu nào?",
+      "options": [
+        "Tổng sản phẩm trên địa bàn bình quân đầu người",
+        "Tiền mọi người thực nhận hằng tháng",
+        "Tổng tiền tiết kiệm hộ gia đình"
+      ],
+      "answer": 0,
+      "source": "TQ7, tr. 51",
+      "explain": "Phải đọc nhãn chỉ tiêu; không đồng nhất GRDP với thu nhập."
+    },
+    {
+      "id": "quiz-co-cau",
+      "type": "tf",
+      "q": "Nhận xét cơ cấu.",
+      "items": [
+        "Tỷ trọng giảm luôn có nghĩa sản lượng tuyệt đối giảm.",
+        "Tốc độ tăng và tỷ trọng là hai chỉ tiêu khác nhau."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "TQ7, tr. 50–52",
+      "explain": "Cơ cấu cho biết phần trong tổng; tốc độ nói thay đổi theo thời gian."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ một ngành kinh tế",
+    "prompt": "Nộp bảng nguồn lực và bài đọc biểu đồ, kèm sản phẩm giới thiệu một ngành có nguồn, mốc thời gian và phạm vi; tách cập nhật khỏi dữ liệu lịch sử.",
+    "source": "TQ7, tr. 47–53",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq7-48-2.svg",
+    "caption": "Công nghiệp chế biến gỗ",
+    "source": "TQ7",
+    "pdf": 48,
+    "bbox": [
+      270.0,
+      140.04,
+      485.43,
+      277.46
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ7.6",
+      "source_activity": "TQ7, tr. 47–48 · Từ ảnh cam, chế biến gỗ, du lịch và chăn nuôi, kể ngành, sản phẩm và thế mạnh em",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.6",
+      "source_activity": "TQ7, tr. 50 · Lấy ví dụ cho mỗi nguồn lực tác động một ngành cụ thể; nêu điều kiện kèm theo, t",
+      "target": "doc-tiem-nang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.6",
+      "source_activity": "TQ7, tr. 52–53 · Nhận xét tăng trưởng, quy mô, GRDP bình quân và cơ cấu bằng chỉ tiêu riêng; liên",
+      "target": "doc-kinh-te",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.6",
+      "source_activity": "TQ7, tr. 53 · Lập bảng ngành – sản phẩm – tiềm năng – điều kiện – hạn chế – nguồn. Bắt đầu từ ",
+      "target": "bang-nganh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.6",
+      "source_activity": "TQ7, tr. 53 · Dựa bảng 6, nhận xét và tính mức tăng, số lần khi phù hợp; nêu rõ đây là GRDP bì",
+      "target": "nhan-xet-grdp",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.6",
+      "source_activity": "TQ7, tr. 53 · Sưu tầm ảnh, tư liệu giới thiệu ngành em quan tâm, ghi nguồn, năm, phạm vi, sản ",
+      "target": "mot-nganh",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "questions": [
+    {
+      "id": "quiz-mua-lu",
+      "type": "single",
+      "q": "Khi thấy nước chảy xiết cắt qua đường, cách nào phù hợp?",
+      "options": [
+        "Không cố vượt, tìm người lớn hỗ trợ phương án an toàn",
+        "Tăng tốc lao qua",
+        "Chọn bạn bơi tốt dẫn đầu"
+      ],
+      "answer": 0,
+      "source": "HG7, tr. 60",
+      "explain": "Không dùng tốc độ hay bơi để thử vượt vùng nước nguy hiểm."
+    },
+    {
+      "id": "quiz-du-lieu",
+      "type": "tf",
+      "q": "Nhận xét thông tin trong bài.",
+      "items": [
+        "Số vi phạm xử lí năm 2021 là số tai nạn của tỉnh hiện nay.",
+        "Cần kiểm tra loại xe trước khi áp dụng quy định."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "HG7, tr. 58–61",
+      "explain": "Giữ đúng loại chỉ tiêu, phạm vi và loại phương tiện."
+    }
+  ]
+}

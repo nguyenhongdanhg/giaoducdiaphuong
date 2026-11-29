@@ -1,0 +1,390 @@
+{
+  "schema": 2,
+  "key": "l7-phong-chong-bao-luc",
+  "grade": 7,
+  "title": "Phòng, chống bạo lực học đường",
+  "topic_id": "L7-baoluc",
+  "category": "",
+  "subtitle": "Nhận diện, tìm hỗ trợ và cùng xây dựng lớp học an toàn.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG7",
+      "unit": "HG7.7",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 7",
+      "pages": "50–54",
+      "pdf": [
+        50,
+        51,
+        52,
+        53,
+        54
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận diện hình thức, tác động, nguy cơ bạo lực; đọc dữ liệu đúng phạm vi; biết tìm hỗ trợ, tham gia hoạt động xây dựng lớp học an toàn.",
+          "source": "HG7, tr. 50"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Nếu có bản hát Ngôi trường thân thiện của Nguyễn Quốc Tây được thầy cô cung cấp, nghe hoặc hát rồi trao đổi đặc điểm trường thân thiện. Có thể thảo luận trực tiếp: bạo lực ảnh hưởng môi trường học thế nào? Bài chưa kèm bản thu bài hát.",
+          "source": "HG7, tr. 50"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "nhan-dien",
+          "type": "p",
+          "text": "Bạo lực có thể xâm phạm thể chất, tinh thần, tài sản hoặc tình dục; xảy ra trong, ngoài trường và trên mạng. Đe doạ, làm nhục, tung tin, cô lập, ép đưa tiền đều cần được chú ý, không chỉ hành vi đánh nhau. Không yêu cầu người bị hại phải tự giải quyết hoặc chịu lỗi vì đã bị nhắm đến.",
+          "source": "HG7, tr. 50,53–54"
+        },
+        {
+          "id": "so-lieu",
+          "type": "table",
+          "head": [
+            "Năm học",
+            "Vụ việc",
+            "Đối tượng liên quan",
+            "Nam liên quan",
+            "HS có nguy cơ"
+          ],
+          "rows": [
+            [
+              "2017–2018",
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              "2018–2019",
+              1,
+              7,
+              7,
+              7
+            ],
+            [
+              "2019–2020",
+              5,
+              18,
+              12,
+              4
+            ],
+            [
+              "2020–2021",
+              8,
+              16,
+              12,
+              2
+            ],
+            [
+              "2021–2022",
+              15,
+              51,
+              16,
+              25
+            ]
+          ],
+          "source": "HG7, tr. 51; dẫn Báo cáo 160/BC-SGDĐT ngày 06/5/2022, Sở GDĐT Hà Giang"
+        },
+        {
+          "id": "doc-bang",
+          "type": "source_note",
+          "text": "Bảng phản ánh số được báo cáo trong phạm vi nguồn, không xác định toàn bộ vụ thực tế hoặc hiện trạng tỉnh mới. Số vụ tăng qua các dòng, nhưng số người nam và học sinh có nguy cơ không tăng liên tục; không lặp nhận xét “mọi chỉ tiêu đều gia tăng”. Số 0 không chứng minh không từng có bạo lực ngoài phạm vi ghi nhận.",
+          "source": "HG7, tr. 51"
+        },
+        {
+          "id": "yeu-to-nguy-co",
+          "type": "p",
+          "text": "Nguồn xem xét kiểm soát cảm xúc, cách giải quyết xung đột, ảnh hưởng hành vi bạo lực; sự quan tâm, phối hợp gia đình–nhà trường; điều kiện quản lí, hoạt động, hỗ trợ tâm lí; tác động từ môi trường xã hội và mạng. Đây là những yếu tố cần tìm hiểu, không phải kết luận mọi gia đình bận mưu sinh hoặc mọi người chơi trò chơi đều gây bạo lực.",
+          "source": "HG7, tr. 51"
+        },
+        {
+          "id": "doc-nguyen-nhan",
+          "type": "question",
+          "text": "Nêu dạng bạo lực, đọc biến động từng cột bảng; nhóm các yếu tố nguy cơ theo nguồn và đề xuất yếu tố khác có căn cứ. Phân biệt giả thuyết với kết luận về một vụ việc cụ thể.",
+          "source": "HG7, tr. 52"
+        },
+        {
+          "id": "hoat-dong",
+          "type": "p",
+          "text": "Nguồn giới thiệu quy tắc ứng xử, phân công trách nhiệm, truyền thông, giáo dục kĩ năng, tư vấn tâm lí, tủ sách, sân chơi, phối hợp cha mẹ, cam kết và một số nơi giám sát bằng camera. Các tỉ lệ “100%” là khẳng định của báo cáo được sách dẫn ở thời điểm đó, không phải kiểm chứng hiện trạng mọi trường hôm nay hoặc bằng chứng biện pháp chắc chắn hiệu quả.",
+          "source": "HG7, tr. 52"
+        },
+        {
+          "id": "hoat-dong-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg7-52-1.svg",
+              "caption": "Tiểu phẩm tuyên truyền – ảnh Phạm Văn Phải",
+              "source": "HG7",
+              "pdf": 52,
+              "bbox": [
+                46.0,
+                520.0,
+                258.0,
+                664.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-52-2.svg",
+              "caption": "Thảo luận tình huống – ảnh Phạm Văn Phải",
+              "source": "HG7",
+              "pdf": 52,
+              "bbox": [
+                276.0,
+                520.0,
+                502.0,
+                664.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-53-1.svg",
+              "caption": "Ngoại khoá kĩ năng phòng chống xâm hại trong tư liệu",
+              "source": "HG7",
+              "pdf": 53,
+              "bbox": [
+                46.0,
+                58.0,
+                258.0,
+                268.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-53-2.svg",
+              "caption": "Học sinh tham gia ngoại khoá kĩ năng bảo vệ bản thân",
+              "source": "HG7",
+              "pdf": 53,
+              "bbox": [
+                274.0,
+                58.0,
+                502.0,
+                268.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "tim-ho-tro",
+          "type": "p",
+          "text": "Khi có nguy cơ, ưu tiên rời chỗ nguy hiểm nếu có thể, tìm giáo viên, người lớn tin cậy hoặc đầu mối nhà trường. Không tự đối đầu nhóm bạo lực; không cổ vũ, quay phát tán hình người bị hại. Tin nhắn, thời điểm, nhân chứng có thể báo riêng cho người hỗ trợ khi việc lưu giữ không làm tăng nguy hiểm.",
+          "source": "HG7, tr. 52–54"
+        },
+        {
+          "id": "ho-tro-111",
+          "type": "updated_evidence",
+          "title": "☎ Kênh hỗ trợ đã đối chiếu",
+          "text": "Tổng đài quốc gia bảo vệ trẻ em 111 tiếp nhận thông tin về nguy cơ, xâm hại trẻ em, hoạt động 24/7 và miễn phí. Có thể nhờ người lớn tin cậy cùng liên hệ.",
+          "source_url": "https://tongdai111.vn/sites/gioi-thieu",
+          "source_name": "Tổng đài quốc gia bảo vệ trẻ em 111, trang giới thiệu",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "doc-giai-phap",
+          "type": "question",
+          "text": "Nêu hoạt động trong ảnh và văn bản; việc nào học sinh có thể tham gia, việc nào cần người lớn hoặc cơ quan chuyên môn?",
+          "source": "HG7, tr. 53"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "nhan-xet",
+          "type": "question",
+          "text": "Hùng cho rằng nhỏ tuổi tuyên truyền không ai nghe; hai bạn ép Xá cho chép bài rồi doạ tung tin khi bị từ chối. Nhận xét từng hành vi, đề xuất cách tham gia phù hợp và cách Xá tìm hỗ trợ. Không coi gian lận là giải pháp tránh bị bắt nạt.",
+          "source": "HG7, tr. 53"
+        },
+        {
+          "id": "vung",
+          "type": "question",
+          "text": "Vừng bị người bố say rượu đánh, rồi dùng bạo lực với bạn. Nếu cùng lớp, em hỗ trợ Vừng và bảo vệ các bạn thế nào? Cần báo người có trách nhiệm về cả nguy cơ ở nhà và ở trường; không bắt Vừng tự đối chất người đang say.",
+          "source": "HG7, tr. 53–54"
+        },
+        {
+          "id": "giang",
+          "type": "question",
+          "text": "Nhóm thanh niên trèo vào khu nội trú, ép Giang và các bạn đưa tiền, doạ nếu báo. Em ưu tiên an toàn, báo giáo viên trực và người bảo vệ thế nào? Không tự lập nhóm đánh trả hoặc công khai kế hoạch báo tin trước người đe doạ.",
+          "source": "HG7, tr. 54"
+        },
+        {
+          "id": "minh",
+          "type": "question",
+          "text": "Lan lôi kéo tẩy chay Minh, buộc mua đồ ăn để được chơi cùng. Nếu là Minh hoặc người chứng kiến, em nhận diện điều gì, tìm ai hỗ trợ và góp phần chấm dứt ép buộc ra sao?",
+          "source": "HG7, tr. 54"
+        },
+        {
+          "id": "huy",
+          "type": "question",
+          "text": "Huy sợ bị trả thù nên không muốn tuyên truyền. Nhóm sẽ lắng nghe, chọn vai trò an toàn, nhờ giáo viên bảo vệ như thế nào thay vì ép bạn đứng ra? Kể việc em tham gia nếu có, không yêu cầu kể chuyện tổn thương riêng tư.",
+          "source": "HG7, tr. 54"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "quy-tac",
+          "type": "question",
+          "text": "Xây dựng hoặc hoàn thiện quy tắc lớp: tôn trọng, không ép buộc, không phát tán tin xâm hại, đầu mối hỗ trợ và cách báo riêng. Trình bày bằng bảng, sơ đồ hoặc áp phích; thử xem bạn có biết cần tìm ai khi nguy hiểm không.",
+          "source": "HG7, tr. 54"
+        },
+        {
+          "id": "truyen-thong",
+          "type": "question",
+          "text": "Chọn hoạt động nhà trường, địa phương tổ chức để tham gia phù hợp; làm tranh, khẩu hiệu, thơ hoặc tiểu phẩm. Dùng tình huống giả định, không nêu danh tính hay dựng lại hình ảnh làm tổn thương người thật.",
+          "source": "HG7, tr. 54"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-bang",
+      "type": "single",
+      "q": "Nhận xét nào phù hợp bảng số liệu nguồn?",
+      "options": [
+        "Số vụ được báo cáo tăng qua các năm trong bảng",
+        "Mọi chỉ tiêu đều tăng liên tục",
+        "Bảng mô tả đầy đủ hiện trạng tỉnh mới"
+      ],
+      "answer": 0,
+      "source": "HG7, tr. 51",
+      "explain": "Phải đọc từng cột, giữ phạm vi báo cáo."
+    },
+    {
+      "id": "quiz-ung-xu",
+      "type": "multiple",
+      "q": "Khi thấy bạn bị đe doạ, việc nào phù hợp?",
+      "options": [
+        "Tìm người lớn có trách nhiệm hỗ trợ",
+        "Không chia sẻ hình ảnh làm nhục bạn",
+        "Rủ nhóm đánh trả"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG7, tr. 52–54",
+      "explain": "Ưu tiên an toàn và hỗ trợ có trách nhiệm."
+    }
+  ],
+  "assignment": {
+    "title": "Quy tắc lớp và sản phẩm truyền thông",
+    "prompt": "Nộp bảng quy tắc, kênh hỗ trợ và sản phẩm tình huống giả định; nêu vai trò nhóm. Không thu tên người bị hại, lời kể riêng tư hoặc hình ảnh vụ việc.",
+    "source": "HG7, tr. 50–54",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg7-52-1.svg",
+    "caption": "Tiểu phẩm tuyên truyền – ảnh Phạm Văn Phải",
+    "source": "HG7",
+    "pdf": 52,
+    "bbox": [
+      46.0,
+      520.0,
+      258.0,
+      664.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG7.7",
+      "source_activity": "HG7, tr. 50 · Nếu có bản hát Ngôi trường thân thiện của Nguyễn Quốc Tây được thầy cô cung cấp,",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.7",
+      "source_activity": "HG7, tr. 52 · Nêu dạng bạo lực, đọc biến động từng cột bảng; nhóm các yếu tố nguy cơ theo nguồ",
+      "target": "doc-nguyen-nhan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.7",
+      "source_activity": "HG7, tr. 53 · Nêu hoạt động trong ảnh và văn bản; việc nào học sinh có thể tham gia, việc nào ",
+      "target": "doc-giai-phap",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.7",
+      "source_activity": "HG7, tr. 53 · Hùng cho rằng nhỏ tuổi tuyên truyền không ai nghe; hai bạn ép Xá cho chép bài rồ",
+      "target": "nhan-xet",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.7",
+      "source_activity": "HG7, tr. 53–54 · Vừng bị người bố say rượu đánh, rồi dùng bạo lực với bạn. Nếu cùng lớp, em hỗ tr",
+      "target": "vung",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.7",
+      "source_activity": "HG7, tr. 54 · Nhóm thanh niên trèo vào khu nội trú, ép Giang và các bạn đưa tiền, doạ nếu báo.",
+      "target": "giang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.7",
+      "source_activity": "HG7, tr. 54 · Lan lôi kéo tẩy chay Minh, buộc mua đồ ăn để được chơi cùng. Nếu là Minh hoặc ng",
+      "target": "minh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.7",
+      "source_activity": "HG7, tr. 54 · Huy sợ bị trả thù nên không muốn tuyên truyền. Nhóm sẽ lắng nghe, chọn vai trò a",
+      "target": "huy",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.7",
+      "source_activity": "HG7, tr. 54 · Xây dựng hoặc hoàn thiện quy tắc lớp: tôn trọng, không ép buộc, không phát tán t",
+      "target": "quy-tac",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.7",
+      "source_activity": "HG7, tr. 54 · Chọn hoạt động nhà trường, địa phương tổ chức để tham gia phù hợp; làm tranh, kh",
+      "target": "truyen-thong",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Chỉnh nhận xét bảng: học sinh nguy cơ không tăng liên tục; không suy số báo cáo thành tỷ lệ phổ biến thực tế."
+  ]
+}

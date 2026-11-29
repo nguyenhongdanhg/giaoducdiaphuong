@@ -1,0 +1,310 @@
+{
+  "schema": 2,
+  "key": "l7-uong-nuoc-nho-nguon",
+  "grade": 7,
+  "title": "Uống nước nhớ nguồn bằng việc làm thiết thực",
+  "topic_id": "L7-truyenthong",
+  "category": "",
+  "subtitle": "Giữ lòng biết ơn qua những việc gần gũi và có ích.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ7",
+      "unit": "TQ7.8",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 7",
+      "pages": "61–66",
+      "pdf": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Kể, nhận xét hoạt động tri ân; hiểu ý nghĩa, chọn việc phù hợp lứa tuổi, biết trình bày tình cảm và hành động có trách nhiệm.",
+          "source": "TQ7, tr. 61"
+        },
+        {
+          "id": "tranh-mo-dau",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq7-61-1.svg",
+              "caption": "Tranh khởi động về hoạt động tri ân trong sách",
+              "source": "TQ7",
+              "pdf": 61,
+              "bbox": [
+                130.3,
+                520.1,
+                411.1,
+                694.5
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Quan sát tranh nguồn: các bạn đang làm gì, việc đó thể hiện điều gì? Chỉ ra chi tiết nhìn thấy trước khi nêu nhận xét.",
+          "source": "TQ7, tr. 61"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "dao-li",
+          "type": "p",
+          "text": "Uống nước nhớ nguồn gợi lòng biết ơn người sinh thành, nuôi dưỡng, dạy dỗ, giúp đỡ và những thế hệ đóng góp cho cộng đồng, đất nước. Biết ơn thể hiện qua cách cư xử, chăm sóc, học tập, giữ gìn di sản và công việc có ích, không chỉ nghi thức hoặc quà tặng.",
+          "source": "TQ7, tr. 62–66"
+        },
+        {
+          "id": "hoat-dong-nguon",
+          "type": "p",
+          "text": "Sách kể sinh viên Đại học Tân Trào vệ sinh nghĩa trang, tưởng niệm, thăm gia đình người có công; học sinh Yên Nguyên chăm sóc di tích, nhà bia; học sinh Đông Thọ giúp việc gia đình chính sách, Na Hang quyên góp hỗ trợ bạn. Đây là các hoạt động được nguồn ghi nhận, không tự xác nhận vẫn đang tổ chức với cùng hình thức hiện nay.",
+          "source": "TQ7, tr. 62"
+        },
+        {
+          "id": "tri-an-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq7-63-1.svg",
+              "caption": "Học sinh tưởng nhớ anh hùng liệt sĩ trong tư liệu",
+              "source": "TQ7",
+              "pdf": 63,
+              "bbox": [
+                53.02,
+                414.84,
+                268.46,
+                556.43
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq7-63-2.svg",
+              "caption": "Học sinh tặng hoa cô giáo nhân Ngày Nhà giáo Việt Nam",
+              "source": "TQ7",
+              "pdf": 63,
+              "bbox": [
+                272.46,
+                414.84,
+                487.89,
+                556.83
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq7-64-1.svg",
+              "caption": "Thắp nến tri ân tối 26/7/2021 trong tư liệu",
+              "source": "TQ7",
+              "pdf": 64,
+              "bbox": [
+                50.19,
+                99.21,
+                265.62,
+                219.86
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq7-64-2.svg",
+              "caption": "Thăm, tặng quà Bà mẹ Việt Nam Anh hùng trong tư liệu",
+              "source": "TQ7",
+              "pdf": 64,
+              "bbox": [
+                269.62,
+                99.21,
+                485.06,
+                242.57
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "du-lieu-2020",
+          "type": "source_note",
+          "text": "Đoạn tư liệu địa bàn huyện Hàm Yên trước sắp xếp nêu đầu năm đến tháng 7/2020 vận động 164 triệu đồng, chi 1,6 tỉ đồng cho 849 lượt đối tượng. “Lượt” không đổi thành số người duy nhất. Đoạn về danh hiệu hai Bà mẹ Việt Nam Anh hùng dùng lẫn “truy tặng” và “đều còn sống”; chưa đủ căn cứ khẳng định tình trạng cá nhân, không đưa thành dữ kiện hiện nay hoặc đáp án.",
+          "source": "TQ7, tr. 63"
+        },
+        {
+          "id": "y-nghia",
+          "type": "p",
+          "text": "Các hoạt động giúp người được hỗ trợ về vật chất, tinh thần, giáo dục trách nhiệm, hiểu sự hi sinh và nối quan hệ cộng đồng. Cần tôn trọng mong muốn, đời tư, sức khoẻ người được thăm; không coi đóng góp nhiều tiền hơn là biết ơn hơn.",
+          "source": "TQ7, tr. 62–64"
+        },
+        {
+          "id": "doc-thong-tin",
+          "type": "question",
+          "text": "Kể hoạt động của thanh thiếu niên trong nguồn, điều em cảm nhận từ ảnh; nêu một việc từng tham gia nếu muốn. Phân biệt ảnh ghi ngày 26/7/2021 với lịch hoạt động năm hiện tại.",
+          "source": "TQ7, tr. 62–64"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "nhan-xet",
+          "type": "question",
+          "text": "Nhận xét từng tình huống: Lan cố gắng học để cha mẹ vui; Hoa lảng tránh người thương binh dùng chân giả; Hà nhớ lời thầy; lớp Hùng tưởng niệm ngày 27/7; Dũng cùng gia đình thăm mộ người thân dịp Tết. Giải thích bằng việc tôn trọng, biết ơn; không yêu cầu mọi gia đình phải có cùng nghi thức, điều kiện.",
+          "source": "TQ7, tr. 64"
+        },
+        {
+          "id": "so-do",
+          "type": "question",
+          "text": "Hoàn thành sơ đồ biểu hiện – ý nghĩa – ví dụ của đạo lí; thêm việc vừa sức và người cần phối hợp.",
+          "source": "TQ7, tr. 65"
+        },
+        {
+          "id": "ke-viec",
+          "type": "question",
+          "text": "Kể một việc thể hiện biết ơn người có công: thời điểm, cách làm, ý nghĩa, cảm xúc và điều tiếp tục. Nếu chưa từng tham gia, trình bày kế hoạch thay vì viết như đã làm.",
+          "source": "TQ7, tr. 65"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "san-pham",
+          "type": "question",
+          "text": "Sưu tầm câu nói, bài hát, tư liệu, ảnh về hoạt động địa phương; ghi nguồn và quyền dùng. Chuẩn bị → làm báo tường hoặc video phóng sự → trưng bày, thuyết trình. Không phát tán danh sách gia đình chính sách, hoàn cảnh riêng hoặc hình ảnh chưa xin phép.",
+          "source": "TQ7, tr. 65–66"
+        },
+        {
+          "id": "thu",
+          "type": "question",
+          "text": "Viết thư gửi cha mẹ, người nuôi dưỡng hoặc thầy cô: lí do, tình cảm chân thành, kỉ niệm và việc em muốn làm. Được giữ thư riêng hoặc chỉ nộp phần tự chọn; không bắt buộc công khai chuyện gia đình.",
+          "source": "TQ7, tr. 66"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-luot",
+      "type": "single",
+      "q": "Sách ghi chi trả cho 849 lượt đối tượng. Có thể kết luận gì?",
+      "options": [
+        "Chỉ giữ đơn vị lượt theo nguồn",
+        "Chắc chắn có đúng 849 người khác nhau",
+        "Đó là số hiện tại toàn tỉnh"
+      ],
+      "answer": 0,
+      "source": "TQ7, tr. 63",
+      "explain": "Một người có thể xuất hiện nhiều lượt; không suy số người từ lượt."
+    },
+    {
+      "id": "quiz-tri-an",
+      "type": "multiple",
+      "q": "Việc nào phù hợp?",
+      "options": [
+        "Tôn trọng người dùng chân giả",
+        "Giúp đỡ vừa sức, có tổ chức",
+        "Đăng thông tin riêng để chứng tỏ mình đã giúp"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ7, tr. 62–66",
+      "explain": "Tri ân đi cùng tôn trọng phẩm giá, sự đồng ý."
+    }
+  ],
+  "assignment": {
+    "title": "Sản phẩm tri ân và kế hoạch hành động",
+    "prompt": "Nộp báo tường, bài giới thiệu hoặc video có nguồn, kèm một kế hoạch vừa sức; thư riêng được giữ kín, không chấm mức độ tình cảm bằng giá trị quà tặng.",
+    "source": "TQ7, tr. 61–66",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq7-63-1.svg",
+    "caption": "Học sinh tưởng nhớ anh hùng liệt sĩ trong tư liệu",
+    "source": "TQ7",
+    "pdf": 63,
+    "bbox": [
+      53.02,
+      414.84,
+      268.46,
+      556.43
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ7.8",
+      "source_activity": "TQ7, tr. 61 · Quan sát tranh nguồn: các bạn đang làm gì, việc đó thể hiện điều gì? Chỉ ra chi ",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.8",
+      "source_activity": "TQ7, tr. 62–64 · Kể hoạt động của thanh thiếu niên trong nguồn, điều em cảm nhận từ ảnh; nêu một ",
+      "target": "doc-thong-tin",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.8",
+      "source_activity": "TQ7, tr. 64 · Nhận xét từng tình huống: Lan cố gắng học để cha mẹ vui; Hoa lảng tránh người th",
+      "target": "nhan-xet",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.8",
+      "source_activity": "TQ7, tr. 65 · Hoàn thành sơ đồ biểu hiện – ý nghĩa – ví dụ của đạo lí; thêm việc vừa sức và ng",
+      "target": "so-do",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.8",
+      "source_activity": "TQ7, tr. 65 · Kể một việc thể hiện biết ơn người có công: thời điểm, cách làm, ý nghĩa, cảm xú",
+      "target": "ke-viec",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.8",
+      "source_activity": "TQ7, tr. 65–66 · Sưu tầm câu nói, bài hát, tư liệu, ảnh về hoạt động địa phương; ghi nguồn và quy",
+      "target": "san-pham",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.8",
+      "source_activity": "TQ7, tr. 66 · Viết thư gửi cha mẹ, người nuôi dưỡng hoặc thầy cô: lí do, tình cảm chân thành, ",
+      "target": "thu",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ]
+}

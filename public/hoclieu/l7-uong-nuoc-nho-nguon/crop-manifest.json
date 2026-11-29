@@ -1,0 +1,70 @@
+{
+  "lesson": "l7-uong-nuoc-nho-nguon",
+  "images": [
+    {
+      "path": "assets/tq7-61-1.svg",
+      "caption": "Tranh khởi động về hoạt động tri ân trong sách",
+      "source": "TQ7",
+      "pdf": 61,
+      "bbox": [
+        130.3,
+        520.1,
+        411.1,
+        694.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-63-1.svg",
+      "caption": "Học sinh tưởng nhớ anh hùng liệt sĩ trong tư liệu",
+      "source": "TQ7",
+      "pdf": 63,
+      "bbox": [
+        53.02,
+        414.84,
+        268.46,
+        556.43
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-63-2.svg",
+      "caption": "Học sinh tặng hoa cô giáo nhân Ngày Nhà giáo Việt Nam",
+      "source": "TQ7",
+      "pdf": 63,
+      "bbox": [
+        272.46,
+        414.84,
+        487.89,
+        556.83
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-64-1.svg",
+      "caption": "Thắp nến tri ân tối 26/7/2021 trong tư liệu",
+      "source": "TQ7",
+      "pdf": 64,
+      "bbox": [
+        50.19,
+        99.21,
+        265.62,
+        219.86
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-64-2.svg",
+      "caption": "Thăm, tặng quà Bà mẹ Việt Nam Anh hùng trong tư liệu",
+      "source": "TQ7",
+      "pdf": 64,
+      "bbox": [
+        269.62,
+        99.21,
+        485.06,
+        242.57
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "questions": [
+    {
+      "id": "quiz-mat-do",
+      "type": "single",
+      "q": "Tính mật độ dân số theo công thức nào?",
+      "options": [
+        "Dân số chia diện tích cùng phạm vi",
+        "Diện tích chia dân số",
+        "Cộng mật độ các huyện"
+      ],
+      "answer": 0,
+      "source": "TQ7, tr. 45",
+      "explain": "Giữ đơn vị người/km² và cùng thời điểm."
+    },
+    {
+      "id": "quiz-bang-thong-ke",
+      "type": "tf",
+      "q": "Nhận xét bảng nguồn.",
+      "items": [
+        "Có thể tự sửa ô 2018 nghi sai thành số mình đoán.",
+        "Không thể áp mật độ huyện cũ cho xã mới chỉ vì cùng tên."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "TQ7, tr. 39–45",
+      "explain": "Cần nguồn gốc và địa giới tương ứng."
+    }
+  ]
+}

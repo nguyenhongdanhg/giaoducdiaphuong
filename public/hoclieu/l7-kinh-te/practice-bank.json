@@ -1,0 +1,32 @@
+{
+  "questions": [
+    {
+      "id": "quiz-grdp",
+      "type": "single",
+      "q": "Bảng 6 thể hiện chỉ tiêu nào?",
+      "options": [
+        "Tổng sản phẩm trên địa bàn bình quân đầu người",
+        "Tiền mọi người thực nhận hằng tháng",
+        "Tổng tiền tiết kiệm hộ gia đình"
+      ],
+      "answer": 0,
+      "source": "TQ7, tr. 51",
+      "explain": "Phải đọc nhãn chỉ tiêu; không đồng nhất GRDP với thu nhập."
+    },
+    {
+      "id": "quiz-co-cau",
+      "type": "tf",
+      "q": "Nhận xét cơ cấu.",
+      "items": [
+        "Tỷ trọng giảm luôn có nghĩa sản lượng tuyệt đối giảm.",
+        "Tốc độ tăng và tỷ trọng là hai chỉ tiêu khác nhau."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "TQ7, tr. 50–52",
+      "explain": "Cơ cấu cho biết phần trong tổng; tốc độ nói thay đổi theo thời gian."
+    }
+  ]
+}

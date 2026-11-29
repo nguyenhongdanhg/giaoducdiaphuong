@@ -1,0 +1,33 @@
+{
+  "questions": [
+    {
+      "id": "quiz-hai-chua",
+      "type": "single",
+      "q": "Cần phân biệt điều gì khi đọc tên chùa trong bài?",
+      "options": [
+        "Phật Lâm ở Núi Man và Phúc Lâm ở Thượng Lâm là hai ví dụ riêng",
+        "Mọi tên gần âm đều chỉ một chùa",
+        "Mọi tượng gỗ hiện nay chắc chắn nguyên vẹn từ thời Trần"
+      ],
+      "answer": 0,
+      "source": "TQ7, tr. 28–30",
+      "explain": "Địa điểm, hồ sơ, giai đoạn tu sửa giúp tránh nhập nhầm."
+    },
+    {
+      "id": "quiz-ho-so-di-san",
+      "type": "multiple",
+      "q": "Hồ sơ giới thiệu cần gì?",
+      "options": [
+        "Niên đại và nguồn",
+        "Tách mốc dựng, tu sửa, xếp hạng",
+        "Khẳng định mọi kế hoạch du lịch cũ đã đạt"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG7, tr. 37–42; TQ7, tr. 27–32",
+      "explain": "Giữ đúng đối tượng và thời điểm."
+    }
+  ]
+}

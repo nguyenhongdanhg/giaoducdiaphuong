@@ -1,0 +1,57 @@
+{
+  "lesson": "l7-truyen-thong-gia-dinh",
+  "images": [
+    {
+      "path": "assets/hg7-63-1.svg",
+      "caption": "Vận động xây dựng nếp sống văn minh – nguồn Báo Hà Giang",
+      "source": "HG7",
+      "pdf": 63,
+      "bbox": [
+        46.0,
+        308.0,
+        264.0,
+        460.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg7-63-2.svg",
+      "caption": "Người có uy tín vận động đến trường – ảnh Vũ Ngọc Hải",
+      "source": "HG7",
+      "pdf": 63,
+      "bbox": [
+        282.0,
+        308.0,
+        502.0,
+        460.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg7-63-3.svg",
+      "caption": "Phổ biến pháp luật tại chợ phiên – nguồn Báo Hà Giang",
+      "source": "HG7",
+      "pdf": 63,
+      "bbox": [
+        46.0,
+        516.0,
+        264.0,
+        680.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg7-63-4.svg",
+      "caption": "Khuyến học trong dòng họ – nguồn Báo Hà Giang",
+      "source": "HG7",
+      "pdf": 63,
+      "bbox": [
+        282.0,
+        516.0,
+        502.0,
+        680.0
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "questions": [
+    {
+      "id": "quiz-luot",
+      "type": "single",
+      "q": "Sách ghi chi trả cho 849 lượt đối tượng. Có thể kết luận gì?",
+      "options": [
+        "Chỉ giữ đơn vị lượt theo nguồn",
+        "Chắc chắn có đúng 849 người khác nhau",
+        "Đó là số hiện tại toàn tỉnh"
+      ],
+      "answer": 0,
+      "source": "TQ7, tr. 63",
+      "explain": "Một người có thể xuất hiện nhiều lượt; không suy số người từ lượt."
+    },
+    {
+      "id": "quiz-tri-an",
+      "type": "multiple",
+      "q": "Việc nào phù hợp?",
+      "options": [
+        "Tôn trọng người dùng chân giả",
+        "Giúp đỡ vừa sức, có tổ chức",
+        "Đăng thông tin riêng để chứng tỏ mình đã giúp"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ7, tr. 62–66",
+      "explain": "Tri ân đi cùng tôn trọng phẩm giá, sự đồng ý."
+    }
+  ]
+}

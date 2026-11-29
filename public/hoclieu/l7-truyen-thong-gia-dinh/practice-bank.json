@@ -1,0 +1,35 @@
+{
+  "questions": [
+    {
+      "id": "quiz-hieu-hoc",
+      "type": "multiple",
+      "q": "Việc nào phát huy truyền thống hiếu học?",
+      "options": [
+        "Hỗ trợ bạn gặp khó khăn tiếp tục học",
+        "Rèn kiến thức, kĩ năng và chia sẻ cách học",
+        "Đánh giá giá trị mọi người chỉ theo bằng cấp"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG7, tr. 62–65",
+      "explain": "Khuyến học gắn hỗ trợ, cơ hội và phát triển con người."
+    },
+    {
+      "id": "quiz-moc-thoi-gian",
+      "type": "tf",
+      "q": "Nhận xét dữ kiện nguồn.",
+      "items": [
+        "“10 năm trở lại” trong sách tự động là 10 năm tính đến hôm nay.",
+        "Phỏng vấn và dùng ảnh cần tôn trọng sự đồng ý."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "HG7, tr. 64–65",
+      "explain": "Phải xác định thời điểm nguồn và quyền chia sẻ."
+    }
+  ]
+}

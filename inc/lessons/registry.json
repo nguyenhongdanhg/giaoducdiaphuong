@@ -1252,7 +1252,7 @@
       "review_status": "pilot_test",
       "enabled": true,
       "topic_id": "L7-nhao",
-      "order": 3
+      "order": 4
     },
     {
       "key": "l7-le-hoi",
@@ -1268,7 +1268,7 @@
       "review_status": "pilot_test",
       "enabled": true,
       "topic_id": "L7-lehoi",
-      "order": 4
+      "order": 5
     },
     {
       "key": "l7-mua-dan-gian",
@@ -1284,7 +1284,169 @@
       "review_status": "pilot_test",
       "enabled": true,
       "topic_id": "L7-nghe-thuat",
-      "order": 5
+      "order": 3
+    },
+    {
+      "key": "l7-nghe-nghiep",
+      "grade": 7,
+      "group": "L7-huongnghiep",
+      "title": "Nghề nghiệp quê hương và kế hoạch rèn luyện",
+      "asset_path": "/hoclieu/l7-nghe-nghiep/",
+      "renderer": "structured",
+      "replace_title_pattern": "Nghề nghiệp quê hương và kế hoạch rèn luyện",
+      "source_units": [
+        "HG7.6",
+        "TQ7.7"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L7-huongnghiep",
+      "order": 9
+    },
+    {
+      "key": "l7-phong-chong-bao-luc",
+      "grade": 7,
+      "group": "L7-baoluc",
+      "title": "Phòng, chống bạo lực học đường",
+      "asset_path": "/hoclieu/l7-phong-chong-bao-luc/",
+      "renderer": "structured",
+      "replace_title_pattern": "Phòng, chống bạo lực học đường",
+      "source_units": [
+        "HG7.7"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L7-baoluc",
+      "order": 10
+    },
+    {
+      "key": "l7-an-toan-giao-thong",
+      "grade": 7,
+      "group": "L7-giaothong",
+      "title": "An toàn giao thông trên đường miền núi",
+      "asset_path": "/hoclieu/l7-an-toan-giao-thong/",
+      "renderer": "structured",
+      "replace_title_pattern": "An toàn giao thông trên đường miền núi",
+      "source_units": [
+        "HG7.8"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L7-giaothong",
+      "order": 11
+    },
+    {
+      "key": "l7-truyen-thong-gia-dinh",
+      "grade": 7,
+      "group": "L7-truyenthong",
+      "title": "Truyền thống tốt đẹp của gia đình, dòng họ",
+      "asset_path": "/hoclieu/l7-truyen-thong-gia-dinh/",
+      "renderer": "structured",
+      "replace_title_pattern": "Truyền thống tốt đẹp của gia đình, dòng họ",
+      "source_units": [
+        "HG7.9"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L7-truyenthong",
+      "order": 12
+    },
+    {
+      "key": "l7-uong-nuoc-nho-nguon",
+      "grade": 7,
+      "group": "L7-truyenthong",
+      "title": "Uống nước nhớ nguồn bằng việc làm thiết thực",
+      "asset_path": "/hoclieu/l7-uong-nuoc-nho-nguon/",
+      "renderer": "structured",
+      "replace_title_pattern": "Uống nước nhớ nguồn bằng việc làm thiết thực",
+      "source_units": [
+        "TQ7.8"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L7-truyenthong",
+      "order": 13
+    },
+    {
+      "key": "l7-di-tich-danh-thang",
+      "grade": 7,
+      "group": "L7-ditich",
+      "title": "Di tích, danh thắng và trách nhiệm bảo tồn",
+      "asset_path": "/hoclieu/l7-di-tich-danh-thang/",
+      "renderer": "structured",
+      "replace_title_pattern": "Di tích, danh thắng và trách nhiệm bảo tồn",
+      "source_units": [
+        "HG7.5",
+        "TQ7.4"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L7-ditich",
+      "order": 6
+    },
+    {
+      "key": "l7-dan-cu-lao-dong",
+      "grade": 7,
+      "group": "L7-dancu",
+      "title": "Dân cư, lao động và chất lượng cuộc sống",
+      "asset_path": "/hoclieu/l7-dan-cu-lao-dong/",
+      "renderer": "structured",
+      "replace_title_pattern": "Dân cư, lao động và chất lượng cuộc sống",
+      "source_units": [
+        "TQ7.5"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L7-dancu",
+      "order": 7
+    },
+    {
+      "key": "l7-kinh-te",
+      "grade": 7,
+      "group": "L7-kinhte",
+      "title": "Tiềm năng và chuyển dịch kinh tế quê hương",
+      "asset_path": "/hoclieu/l7-kinh-te/",
+      "renderer": "structured",
+      "replace_title_pattern": "Tiềm năng và chuyển dịch kinh tế quê hương",
+      "source_units": [
+        "TQ7.6"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L7-kinhte",
+      "order": 8
+    },
+    {
+      "key": "l7-da-dang-sinh-hoc",
+      "grade": 7,
+      "group": "L7-sinhhoc",
+      "title": "Đa dạng sinh học và nguồn gen địa phương",
+      "asset_path": "/hoclieu/l7-da-dang-sinh-hoc/",
+      "renderer": "structured",
+      "replace_title_pattern": "Đa dạng sinh học và nguồn gen địa phương",
+      "source_units": [
+        "HG7.10"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L7-sinhhoc",
+      "order": 14
+    },
+    {
+      "key": "l7-tai-nguyen-rung",
+      "grade": 7,
+      "group": "L7-rung",
+      "title": "Bảo vệ và sử dụng bền vững tài nguyên rừng",
+      "asset_path": "/hoclieu/l7-tai-nguyen-rung/",
+      "renderer": "structured",
+      "replace_title_pattern": "Bảo vệ và sử dụng bền vững tài nguyên rừng",
+      "source_units": [
+        "TQ7.9"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L7-rung",
+      "order": 15
     }
   ]
 }

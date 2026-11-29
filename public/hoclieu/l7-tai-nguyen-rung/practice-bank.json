@@ -1,0 +1,41 @@
+{
+  "questions": [
+    {
+      "id": "quiz-ghep-rung",
+      "type": "match",
+      "q": "Ghép mục đích chủ yếu theo nguồn.",
+      "items": [
+        "Đặc dụng",
+        "Phòng hộ",
+        "Sản xuất"
+      ],
+      "choices": [
+        "Cung cấp lâm sản, sinh kế theo quản lí",
+        "Bảo tồn, nghiên cứu và giá trị đặc biệt",
+        "Bảo vệ đất, nước, góp phần hạn chế thiên tai"
+      ],
+      "answer": [
+        "1",
+        "2",
+        "0"
+      ],
+      "source": "TQ7, tr. 67–68",
+      "explain": "Các loại rừng có vai trò giao thoa, phân biệt bằng mục đích chủ yếu."
+    },
+    {
+      "id": "quiz-chat-luong",
+      "type": "tf",
+      "q": "Đọc dữ liệu rừng.",
+      "items": [
+        "Che phủ tăng đủ chứng minh mọi khu rừng đều có chất lượng tốt hơn.",
+        "Cần kiểm tra dòng tổng chưa khớp trước khi tính cơ cấu."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "TQ7, tr. 68–72",
+      "explain": "Diện tích, chất lượng và đa dạng sinh học là các khía cạnh khác nhau."
+    }
+  ]
+}

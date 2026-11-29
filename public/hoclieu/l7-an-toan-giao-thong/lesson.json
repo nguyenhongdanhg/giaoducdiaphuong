@@ -1,0 +1,356 @@
+{
+  "schema": 2,
+  "key": "l7-an-toan-giao-thong",
+  "grade": 7,
+  "title": "An toàn giao thông trên đường miền núi",
+  "topic_id": "L7-giaothong",
+  "category": "",
+  "subtitle": "Đọc đường, nhận nguy cơ và lựa chọn cách đi học an toàn.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG7",
+      "unit": "HG7.8",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 7",
+      "pages": "55–61",
+      "pdf": [
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận biết đặc điểm đường, nguy cơ; đọc thông tin đúng thời điểm; lựa chọn hành vi an toàn và tuyên truyền phù hợp.",
+          "source": "HG7, tr. 55"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Trò chơi kể việc cần làm khi đi xe đạp; giải thích việc ấy bảo vệ ai và trong tình huống nào.",
+          "source": "HG7, tr. 55"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "tuyen-duong",
+          "type": "p",
+          "text": "Nguồn liệt kê Quốc lộ 2, 4, 4C, 34, 279, 280 và các tuyến tỉnh 176, 177, 178, 181, 182, 217. Đây là danh mục ghi trong sách về vùng Hà Giang trước sắp xếp; mã tuyến, cấp đường và kết nối hiện nay cần hồ sơ giao thông cập nhật, không dùng làm dữ liệu dẫn đường.",
+          "source": "HG7, tr. 55–56"
+        },
+        {
+          "id": "chieu-dai",
+          "type": "source_note",
+          "text": "Sách ghi khoảng 8 277 km đường bộ cùng các phần 522, 310, 220, 1 830 và trên 5 140 km; tổng các phần không khớp hoàn toàn con số tổng nên chưa dùng để tính tỷ trọng hoặc chấm tự động. Mốc 100% trung tâm xã có đường ô tô được nguồn nêu tính đến năm 2020, không phải đánh giá chất lượng mọi tuyến hay hiện trạng tỉnh mới.",
+          "source": "HG7, tr. 55–56"
+        },
+        {
+          "id": "duong-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg7-56-1.svg",
+              "caption": "Cửa ngõ đô thị Hà Giang trong tư liệu – nguồn hagiangtv.vn",
+              "source": "HG7",
+              "pdf": 56,
+              "bbox": [
+                46.0,
+                118.0,
+                264.0,
+                300.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-56-2.svg",
+              "caption": "Cung đường vùng cao – ảnh Nguyễn Công Dũng",
+              "source": "HG7",
+              "pdf": 56,
+              "bbox": [
+                282.0,
+                118.0,
+                502.0,
+                300.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-56-3.svg",
+              "caption": "Đường vào thôn Kho Tấu trong tư liệu – ảnh Nguyễn Công Dũng",
+              "source": "HG7",
+              "pdf": 56,
+              "bbox": [
+                46.0,
+                366.0,
+                264.0,
+                526.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-56-4.svg",
+              "caption": "Đường đi Lũng Cú – ảnh Nguyễn Thế Duy",
+              "source": "HG7",
+              "pdf": 56,
+              "bbox": [
+                282.0,
+                366.0,
+                502.0,
+                526.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-57-1.svg",
+              "caption": "Sạt lở Quốc lộ 4C trong tư liệu – ảnh Nguyễn Công Dũng",
+              "source": "HG7",
+              "pdf": 57,
+              "bbox": [
+                70.0,
+                54.0,
+                478.0,
+                284.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "dac-diem",
+          "type": "p",
+          "text": "Đèo dốc, khúc cua, mặt đường hẹp, tầm nhìn hạn chế, sương mù, mưa trơn và sạt lở làm tăng nguy cơ. Tuyến xuống cấp hoặc đoạn có cảnh báo cần kiểm tra trước khi đi; học sinh không tự tới nơi sạt lở, ngầm tràn, vực sâu để khảo sát.",
+          "source": "HG7, tr. 56–58"
+        },
+        {
+          "id": "an-toan",
+          "type": "p",
+          "text": "Đi đúng phần đường, quan sát, giữ khoảng cách, tốc độ phù hợp; khi thời tiết hoặc đường không an toàn, nhờ người lớn chọn phương án khác. Không qua dòng nước chảy xiết, không đứng gần taluy đang sạt; dừng chờ phải ở nơi an toàn, không giữa khúc cua hoặc dưới nơi có thể đất đá rơi. Không diễn giải vạch trắng là bảo đảm địa hình ngoài vạch luôn an toàn để đỗ.",
+          "source": "HG7, tr. 57–58,60"
+        },
+        {
+          "id": "doi-chieu-luat",
+          "type": "updated_evidence",
+          "title": "🚦 Quy tắc đã đối chiếu với luật",
+          "text": "Điều 17 Luật 36/2024/QH15: tại chỗ tránh trên đường hẹp, xe gần chỗ tránh nhường; xe xuống dốc nhường xe lên dốc; xe gặp chướng ngại nhường phía không có chướng ngại. Điều 22: xe từ đường nhánh nhường xe trên đường chính. Điều 18 cấm dừng, đỗ ở đoạn cong hoặc gần đỉnh dốc bị che tầm nhìn. Không dùng lời “xe chậm luôn phải nhường xe nhanh” thay quy tắc cụ thể.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-trat-tu-an-toan-giao-thong-duong-bo-119240909105718285.htm",
+          "source_name": "Luật Trật tự, an toàn giao thông đường bộ 36/2024/QH15, Điều 17,18,22",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "doc-tuyen",
+          "type": "question",
+          "text": "Giới thiệu tuyến ở nơi sống bằng thông tin đã kiểm tra: điểm đầu/cuối, đặc điểm, cảnh báo và cách đi an toàn. Thảo luận bốn trường hợp đường hẹp dốc, sát vực, vừa sạt lở, có nguy cơ lũ quét; nêu khi nào phải ngừng đi và nhờ hỗ trợ.",
+          "source": "HG7, tr. 58"
+        },
+        {
+          "id": "tinh-hinh",
+          "type": "p",
+          "text": "Nguồn nêu quý I/2021 có 5 872 trường hợp vi phạm bị xử lí, tổng tiền phạt 3 294 300 000 đồng trong vùng tỉnh cũ. Đây không phải số tai nạn hoặc hiện trạng hôm nay. Các ví dụ quanh cổng trường gồm tụ tập, dàn hàng, không chấp hành tín hiệu, không dùng trang bị cần thiết, lạng lách; đánh giá hành vi cụ thể thay vì quy kết cho dân tộc hay vùng cư trú.",
+          "source": "HG7, tr. 58–59"
+        },
+        {
+          "id": "trach-nhiem",
+          "type": "p",
+          "text": "Tìm hiểu quy định đang áp dụng đúng loại phương tiện; học sinh chưa đủ điều kiện không điều khiển phương tiện đòi hỏi điều kiện đó. Tôn trọng tín hiệu, không dàn hàng, không lạng lách; đội mũ bảo hiểm phù hợp khi đi phương tiện bắt buộc, nhắc người thân không lái sau uống rượu bia. Hoạt động giáo dục trong sách gồm cam kết, kịch, đố vui, tranh, tài liệu; số buổi, trường được dẫn là dữ kiện quý I/2021.",
+          "source": "HG7, tr. 59–60"
+        },
+        {
+          "id": "phan-loai-phuong-tien",
+          "type": "source_note",
+          "text": "Cần xác định xe đạp, xe đạp máy, xe gắn máy, mô tô theo thông số pháp lí, không chỉ nhãn quảng cáo “xe điện”. Không đưa tuổi, giấy phép hoặc mức phạt từ tư liệu cũ thành đáp án hiện hành khi chưa đối chiếu đúng loại xe.",
+          "source": "HG7, tr. 59–61"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "mua-lu",
+          "type": "question",
+          "text": "Đọc các lời khuyên khi mưa lũ ở sách: vì sao chạy nhanh tránh mưa nguy hiểm? Phân tích áo mưa không che tầm nhìn, tránh cây có nguy cơ đổ và không qua nước xiết; không hiểu tránh cầu là mọi cây cầu trong mọi thời tiết đều cấm đi.",
+          "source": "HG7, tr. 60"
+        },
+        {
+          "id": "deo-doc",
+          "type": "question",
+          "text": "Đánh giá các phương án nhường đường ở đèo dốc, giải thích theo tình huống cụ thể. Đối chiếu khối luật trước khi chốt đáp án, không dùng nguyên tắc chung thiếu điều kiện.",
+          "source": "HG7, tr. 60"
+        },
+        {
+          "id": "ngo-ra-duong",
+          "type": "question",
+          "text": "Đi xe đạp từ ngõ ra đường chính: quan sát, giảm tốc, nhường và chỉ nhập đường khi an toàn; khi tầm nhìn che khuất có thể cần dừng ở vị trí an toàn để quan sát. Không coi mọi phương án đều chỉ chọn một khi nhiều hành động cần kết hợp.",
+          "source": "HG7, tr. 60–61"
+        },
+        {
+          "id": "nguyen-nhan",
+          "type": "question",
+          "text": "Xem các ý về nguyên nhân tai nạn trong sách, tách yếu tố hạ tầng, phương tiện, hành vi, kĩ năng và quản lí. Muốn kết luận “phổ biến” cần số liệu; không coi dân tộc, khăn đội đầu hay nơi sống là nguyên nhân tự thân.",
+          "source": "HG7, tr. 61"
+        },
+        {
+          "id": "loi-khuyen",
+          "type": "question",
+          "text": "Hoa chở Lan bằng xe đạp, Lan dùng ô giữa gió mưa; Kim đi xe điện không đội mũ. Đưa lời khuyên để không dùng ô gây cản trở, che tầm nhìn; xác định loại xe và sử dụng mũ phù hợp, chọn phương án di chuyển an toàn.",
+          "source": "HG7, tr. 61"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "tuyen-an-toan",
+          "type": "question",
+          "text": "Làm sơ đồ tuyến đi học với điểm cần chú ý từ nơi quan sát an toàn hoặc thông tin người lớn cung cấp; không công khai địa chỉ nhà riêng, không tự đánh dấu điểm thiên tai chính xác nếu chưa xác minh.",
+          "source": "HG7, tr. 61"
+        },
+        {
+          "id": "tranh",
+          "type": "question",
+          "text": "Vẽ tranh hoặc thẻ nhắc việc tuân thủ giao thông; ghi quy tắc, nguồn và đối tượng áp dụng.",
+          "source": "HG7, tr. 61"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-mua-lu",
+      "type": "single",
+      "q": "Khi thấy nước chảy xiết cắt qua đường, cách nào phù hợp?",
+      "options": [
+        "Không cố vượt, tìm người lớn hỗ trợ phương án an toàn",
+        "Tăng tốc lao qua",
+        "Chọn bạn bơi tốt dẫn đầu"
+      ],
+      "answer": 0,
+      "source": "HG7, tr. 60",
+      "explain": "Không dùng tốc độ hay bơi để thử vượt vùng nước nguy hiểm."
+    },
+    {
+      "id": "quiz-du-lieu",
+      "type": "tf",
+      "q": "Nhận xét thông tin trong bài.",
+      "items": [
+        "Số vi phạm xử lí năm 2021 là số tai nạn của tỉnh hiện nay.",
+        "Cần kiểm tra loại xe trước khi áp dụng quy định."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "HG7, tr. 58–61",
+      "explain": "Giữ đúng loại chỉ tiêu, phạm vi và loại phương tiện."
+    }
+  ],
+  "assignment": {
+    "title": "Sơ đồ tuyến và thông điệp giao thông",
+    "prompt": "Nộp sơ đồ không lộ địa chỉ nhà, cảnh báo có nguồn, cách đi an toàn và sản phẩm truyền thông; nêu điều chưa xác minh.",
+    "source": "HG7, tr. 55–61",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg7-56-2.svg",
+    "caption": "Cung đường vùng cao – ảnh Nguyễn Công Dũng",
+    "source": "HG7",
+    "pdf": 56,
+    "bbox": [
+      282.0,
+      118.0,
+      502.0,
+      300.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG7.8",
+      "source_activity": "HG7, tr. 55 · Trò chơi kể việc cần làm khi đi xe đạp; giải thích việc ấy bảo vệ ai và trong tì",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.8",
+      "source_activity": "HG7, tr. 58 · Giới thiệu tuyến ở nơi sống bằng thông tin đã kiểm tra: điểm đầu/cuối, đặc điểm,",
+      "target": "doc-tuyen",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.8",
+      "source_activity": "HG7, tr. 60 · Đọc các lời khuyên khi mưa lũ ở sách: vì sao chạy nhanh tránh mưa nguy hiểm? Phâ",
+      "target": "mua-lu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.8",
+      "source_activity": "HG7, tr. 60 · Đánh giá các phương án nhường đường ở đèo dốc, giải thích theo tình huống cụ thể",
+      "target": "deo-doc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.8",
+      "source_activity": "HG7, tr. 60–61 · Đi xe đạp từ ngõ ra đường chính: quan sát, giảm tốc, nhường và chỉ nhập đường kh",
+      "target": "ngo-ra-duong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.8",
+      "source_activity": "HG7, tr. 61 · Xem các ý về nguyên nhân tai nạn trong sách, tách yếu tố hạ tầng, phương tiện, h",
+      "target": "nguyen-nhan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.8",
+      "source_activity": "HG7, tr. 61 · Hoa chở Lan bằng xe đạp, Lan dùng ô giữa gió mưa; Kim đi xe điện không đội mũ. Đ",
+      "target": "loi-khuyen",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.8",
+      "source_activity": "HG7, tr. 61 · Làm sơ đồ tuyến đi học với điểm cần chú ý từ nơi quan sát an toàn hoặc thông tin",
+      "target": "tuyen-an-toan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.8",
+      "source_activity": "HG7, tr. 61 · Vẽ tranh hoặc thẻ nhắc việc tuân thủ giao thông; ghi quy tắc, nguồn và đối tượng",
+      "target": "tranh",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Danh mục mã tuyến và tổng chiều dài cần kiểm tra; không dùng số chênh lệch làm đáp án.",
+    "Thay khái quát quy kết dân tộc bằng phân tích hành vi, điều kiện cụ thể."
+  ]
+}

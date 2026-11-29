@@ -1,0 +1,507 @@
+{
+  "schema": 2,
+  "key": "l7-nghe-nghiep",
+  "grade": 7,
+  "title": "Nghề nghiệp quê hương và kế hoạch rèn luyện",
+  "topic_id": "L7-huongnghiep",
+  "category": "",
+  "subtitle": "Khám phá việc làm địa phương, hiểu bản thân và rèn luyện từng bước.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG7",
+      "unit": "HG7.6",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 7",
+      "pages": "43–49",
+      "pdf": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ]
+    },
+    {
+      "id": "TQ7",
+      "unit": "TQ7.7",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 7",
+      "pages": "54–60",
+      "pdf": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận diện nghề, nhiệm vụ, đóng góp, lợi thế và khó khăn; tìm hiểu yêu cầu nghề, tự đánh giá điểm phù hợp, cần rèn luyện; thực hiện dự án và công việc đơn giản có hướng dẫn.",
+          "source": "HG7, tr. 43; TQ7, tr. 54"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Chia nhóm kể nghề sản xuất, kinh doanh, dịch vụ trong trò chơi khoảng 10 phút; giải thích cách xếp, chấp nhận nghề có nhiệm vụ giao thoa nhiều lĩnh vực. Kể nghề ở nơi em sống và nguồn em biết.",
+          "source": "HG7, tr. 43; TQ7, tr. 54"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "nhom-nghe",
+          "type": "table",
+          "head": [
+            "Lĩnh vực",
+            "Ví dụ, nhiệm vụ và đóng góp"
+          ],
+          "rows": [
+            [
+              "Nông, lâm nghiệp, thuỷ sản",
+              "Trồng lúa, ngô, chè Shan tuyết, cam, dược liệu; chăn nuôi, ong mật, cá lồng; trồng, chăm sóc rừng. Tạo lương thực, nguyên liệu, thu nhập và việc làm."
+            ],
+            [
+              "Công nghiệp, thủ công, xây dựng",
+              "Chế biến nông sản, gỗ, sản xuất vật liệu, xây dựng, sửa chữa; khai khoáng chỉ trong khuôn khổ được phép và có bảo vệ môi trường. Tăng giá trị sản phẩm, cung ứng hàng hoá, hạ tầng."
+            ],
+            [
+              "Thương mại, dịch vụ",
+              "Vận tải, bưu chính, viễn thông, du lịch, lưu trú, nhà hàng, văn hoá, giáo dục; kết nối sản phẩm, con người, tri thức và trải nghiệm."
+            ]
+          ],
+          "source": "HG7, tr. 44–45; TQ7, tr. 54–56"
+        },
+        {
+          "id": "nghe-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg7-44-1.svg",
+              "caption": "Trồng lúa – ảnh Nguyễn Quang Chung",
+              "source": "HG7",
+              "pdf": 44,
+              "bbox": [
+                46.0,
+                498.0,
+                264.0,
+                670.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-44-2.svg",
+              "caption": "Hướng dẫn viên du lịch – ảnh Nguyễn Quang Chung",
+              "source": "HG7",
+              "pdf": 44,
+              "bbox": [
+                284.0,
+                498.0,
+                502.0,
+                670.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-45-1.svg",
+              "caption": "Chế biến gỗ – nguồn Báo Hà Giang",
+              "source": "HG7",
+              "pdf": 45,
+              "bbox": [
+                46.0,
+                54.0,
+                264.0,
+                202.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-45-2.svg",
+              "caption": "Trồng chè Shan tuyết – nguồn Báo Hà Giang",
+              "source": "HG7",
+              "pdf": 45,
+              "bbox": [
+                282.0,
+                54.0,
+                501.0,
+                202.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-45-3.svg",
+              "caption": "Nuôi cá lồng – nguồn Báo Hà Giang",
+              "source": "HG7",
+              "pdf": 45,
+              "bbox": [
+                46.0,
+                225.0,
+                264.0,
+                374.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-45-4.svg",
+              "caption": "Nuôi ong mật – ảnh Nguyễn Công Dũng",
+              "source": "HG7",
+              "pdf": 45,
+              "bbox": [
+                282.0,
+                225.0,
+                501.0,
+                374.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-45-5.svg",
+              "caption": "Trồng cam sành – nguồn Báo Hà Giang",
+              "source": "HG7",
+              "pdf": 45,
+              "bbox": [
+                46.0,
+                396.0,
+                264.0,
+                538.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-45-6.svg",
+              "caption": "Trồng nấm rơm – nguồn Báo Hà Giang",
+              "source": "HG7",
+              "pdf": 45,
+              "bbox": [
+                282.0,
+                396.0,
+                501.0,
+                538.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-45-7.svg",
+              "caption": "Sửa chữa ô tô – ảnh Nguyễn Công Dũng",
+              "source": "HG7",
+              "pdf": 45,
+              "bbox": [
+                145.0,
+                562.0,
+                401.0,
+                704.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq7-56-1.svg",
+              "caption": "Chế biến gỗ xuất khẩu trong tư liệu",
+              "source": "TQ7",
+              "pdf": 56,
+              "bbox": [
+                50.31,
+                122.33,
+                265.75,
+                265.02
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq7-56-2.svg",
+              "caption": "Chăm sóc rừng keo trong tư liệu",
+              "source": "TQ7",
+              "pdf": 56,
+              "bbox": [
+                268.94,
+                122.33,
+                486.51,
+                266.4
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq7-56-3.svg",
+              "caption": "Thu hái chè Shan tuyết trong tư liệu",
+              "source": "TQ7",
+              "pdf": 56,
+              "bbox": [
+                49.14,
+                356.5,
+                266.91,
+                500.2
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq7-56-4.svg",
+              "caption": "Tham quan Lán Nà Nưa trong tư liệu",
+              "source": "TQ7",
+              "pdf": 56,
+              "bbox": [
+                270.0,
+                357.53,
+                485.43,
+                500.22
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "loi-the",
+          "type": "table",
+          "head": [
+            "Vùng hoặc nguồn lực trong tư liệu",
+            "Liên hệ nghề và điều kiện phát triển"
+          ],
+          "rows": [
+            [
+              "Vùng cao nguyên đá",
+              "Cảnh quan, khí hậu, văn hoá gắn du lịch; điều kiện một số nơi phù hợp cây ôn đới, ong mật. Không suy mọi cây phù hợp mọi điểm cao nguyên."
+            ],
+            [
+              "Vùng núi đất phía tây",
+              "Chè Shan tuyết, lúa, ngô, chăn nuôi, rừng và cảnh quan mở hướng nông, lâm nghiệp, du lịch."
+            ],
+            [
+              "Vùng thấp, sông hồ, rừng trồng",
+              "Cây ăn quả, nguyên liệu gỗ, giấy, thuỷ sản; chế biến và vận chuyển hỗ trợ chuỗi giá trị."
+            ],
+            [
+              "Di sản, tri thức cộng đồng",
+              "Di tích, nghệ thuật, làng nghề, cảnh quan hỗ trợ hướng dẫn, homestay, sản phẩm thủ công và dịch vụ; lợi thế cần đi cùng bảo tồn, kĩ năng, thị trường."
+            ]
+          ],
+          "source": "HG7, tr. 46–47; TQ7, tr. 55–56"
+        },
+        {
+          "id": "kho-khan",
+          "type": "p",
+          "text": "Nguồn Hà Giang nêu hạn chế chế biến sâu, liên kết chuỗi, thu hút đầu tư, mẫu mã làng nghề, ứng dụng công nghệ và quản lí tài nguyên; du lịch chưa tương xứng tiềm năng tại thời điểm biên soạn. Các hướng được sách đề xuất gồm nâng chất lượng chăn nuôi, nông sản, chế biến, bảo quản, du lịch, thương mại cửa khẩu, làng nghề gắn môi trường. Không gọi các định hướng cũ là kế hoạch đang có hiệu lực của tỉnh mới.",
+          "source": "HG7, tr. 46–47"
+        },
+        {
+          "id": "so-lieu-nguon",
+          "type": "table",
+          "head": [
+            "Phạm vi, kỳ số liệu",
+            "Số liệu được sách dẫn; chỉ dùng đọc tư liệu"
+          ],
+          "rows": [
+            [
+              "Hà Giang trước sắp xếp, 2016–2020",
+              "Tăng trưởng bình quân được sách nêu 6,0–6,2%; sản phẩm bình quân đầu người năm 2020 trên 29,5 triệu đồng. Cách ghi khoảng tăng trưởng cần xem báo cáo gốc trước khi so sánh."
+            ],
+            [
+              "Tuyên Quang trước sắp xếp, 2021",
+              "Nông, lâm, thuỷ sản tăng 5,3%; 79 sản phẩm OCOP; công nghiệp chế biến tăng 16,11%; 386 cơ sở lưu trú, 11 đơn vị lữ hành, trên 1,6 triệu lượt khách, doanh thu du lịch 1 488 tỉ đồng. Sách dẫn báo cáo Cục Thống kê năm 2021."
+            ]
+          ],
+          "source": "HG7, tr. 44; TQ7, tr. 54–55"
+        },
+        {
+          "id": "phạm-vi-du-lieu",
+          "type": "source_note",
+          "text": "Không cộng các chỉ tiêu khác năm, khác phạm vi thành số liệu tỉnh sau sắp xếp; số cơ sở, sản phẩm, vị trí xếp hạng và quy hoạch trong sách không mặc nhiên còn đúng hiện nay. Các tên huyện ở dẫn chứng được hiểu theo địa bàn trước sắp xếp; chưa đổi thành xã cùng tên.",
+          "source": "HG7, tr. 44–47; TQ7, tr. 54–56"
+        },
+        {
+          "id": "doc-nghe",
+          "type": "question",
+          "text": "Kể nghề, nhiệm vụ và sản phẩm từ ảnh, văn bản; bổ sung ví dụ có nguồn ở nơi em sống. Vì sao điều kiện tự nhiên, xã hội hỗ trợ nghề? Nêu cả khó khăn, giới hạn và điều cần xác minh về triển vọng.",
+          "source": "HG7, tr. 46–47; TQ7, tr. 56"
+        },
+        {
+          "id": "ban-than",
+          "type": "p",
+          "text": "Tìm hiểu yêu cầu về tri thức, phẩm chất, kĩ năng, điều kiện lao động rồi đối chiếu hứng thú, năng lực học tập và hoàn cảnh bản thân. Đây là tự khám phá và kế hoạch rèn luyện ở lớp 7, không phải quyết định nghề cố định hay cam kết có việc làm. Không giới hạn nghề theo giới hoặc dân tộc.",
+          "source": "TQ7, tr. 57–58,60"
+        },
+        {
+          "id": "so-do-ban-than",
+          "type": "question",
+          "text": "Chọn một nghề, chẳng hạn hướng dẫn viên: nêu hiểu biết địa phương và những phẩm chất, kĩ năng cần có; ghi điểm mình phù hợp, chưa phù hợp, bằng chứng và cách rèn luyện.",
+          "source": "TQ7, tr. 57–58"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "du-an",
+          "type": "table",
+          "head": [
+            "Bước",
+            "Việc cần thực hiện"
+          ],
+          "rows": [
+            [
+              "1. Chọn nghề, mục tiêu",
+              "Đặt tên dự án theo nghề và nơi tìm hiểu đã xác định; nêu mục tiêu, sản phẩm."
+            ],
+            [
+              "2. Nhiệm vụ, phân công",
+              "Tìm lịch sử nghề, công việc, sản phẩm, đóng góp, yêu cầu người làm, thị trường, thuận lợi và khó khăn. Chia người, nguồn, thời điểm."
+            ],
+            [
+              "3. Công cụ, thu thập",
+              "Chuẩn bị câu hỏi, phiếu, sổ; phỏng vấn, đọc sách báo, tham quan được phép; xin đồng ý trước ghi âm, chụp ảnh."
+            ],
+            [
+              "4. Trải nghiệm",
+              "Quan sát quy trình; làm một hoặc hai việc đơn giản phù hợp tuổi dưới hướng dẫn. Không sử dụng máy, hoá chất, nguồn nhiệt hay tham gia khai thác nguy hiểm."
+            ],
+            [
+              "5. Thời gian, báo cáo",
+              "Nguồn gợi ý hai tuần ngoài giờ; thống nhất với giáo viên. Tổng hợp cá nhân, thảo luận, báo cáo nhóm và cảm nhận."
+            ]
+          ],
+          "source": "HG7, tr. 47–49; TQ7, tr. 58–59"
+        },
+        {
+          "id": "phieu-thu-thap",
+          "type": "question",
+          "text": "Lập bảng người thực hiện – nhiệm vụ – nguồn – thời hạn và phiếu nghề – nơi làm việc – đóng góp – yêu cầu phẩm chất, năng lực. Chỉ thu thông tin cá nhân cần thiết, được đồng ý; không yêu cầu công khai thu nhập riêng. Thực hiện phỏng vấn, đọc nguồn, tổng hợp và trình bày.",
+          "source": "TQ7, tr. 58–59; HG7, tr. 48–49"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "nhat-ki",
+          "type": "question",
+          "text": "Ghi công việc được phép làm, cách thực hiện, kết quả, nhận xét của người hướng dẫn và điều học được. Có thể dùng ví dụ trồng, chế biến chè trong sách nhưng chọn phần an toàn, phù hợp tuổi.",
+          "source": "HG7, tr. 48–49"
+        },
+        {
+          "id": "ke-hoach-ren-luyen",
+          "type": "question",
+          "text": "Liệt kê yếu tố ảnh hưởng lựa chọn nghề, các năng lực, phẩm chất cần thiết; đặt mục tiêu học tập, hành động, thời hạn, người hỗ trợ và cách tự kiểm tra tiến bộ. Điều chỉnh khi hiểu thêm về nghề và bản thân.",
+          "source": "TQ7, tr. 60"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-thong-tin-nghe",
+      "type": "multiple",
+      "q": "Thông tin nào cần có khi tìm hiểu nghề?",
+      "options": [
+        "Nhiệm vụ, sản phẩm, yêu cầu năng lực",
+        "Lợi thế, khó khăn, nguồn và thời điểm",
+        "Chỉ xem tên nghề rồi khẳng định ai cũng phù hợp"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG7, tr. 48; TQ7, tr. 57–59",
+      "explain": "Cần đối chiếu cả nghề và bản thân."
+    },
+    {
+      "id": "quiz-so-lieu",
+      "type": "tf",
+      "q": "Cách dùng số liệu trong bài.",
+      "items": [
+        "Có thể cộng chỉ tiêu hai tỉnh khác năm thành hiện trạng tỉnh mới.",
+        "Trải nghiệm cần phù hợp tuổi và có hướng dẫn."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "HG7, tr. 44,48–49; TQ7, tr. 55",
+      "explain": "Giữ phạm vi, năm; không tự thực hành việc nguy hiểm."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ nghề và kế hoạch cá nhân",
+    "prompt": "Nộp phiếu nghiên cứu, nguồn, nhật kí trải nghiệm an toàn nếu có và kế hoạch rèn luyện; nêu rõ số liệu lịch sử, điều chưa xác minh, đóng góp của từng thành viên.",
+    "source": "HG7, tr. 43–49; TQ7, tr. 54–60",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg7-44-1.svg",
+    "caption": "Trồng lúa – ảnh Nguyễn Quang Chung",
+    "source": "HG7",
+    "pdf": 44,
+    "bbox": [
+      46.0,
+      498.0,
+      264.0,
+      670.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG7.6",
+      "source_activity": "HG7, tr. 43; TQ7, tr. 54 · Chia nhóm kể nghề sản xuất, kinh doanh, dịch vụ trong trò chơi khoảng 10 phút; g",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.6",
+      "source_activity": "HG7, tr. 46–47; TQ7, tr. 56 · Kể nghề, nhiệm vụ và sản phẩm từ ảnh, văn bản; bổ sung ví dụ có nguồn ở nơi em s",
+      "target": "doc-nghe",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.7",
+      "source_activity": "TQ7, tr. 57–58 · Chọn một nghề, chẳng hạn hướng dẫn viên: nêu hiểu biết địa phương và những phẩm ",
+      "target": "so-do-ban-than",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.7",
+      "source_activity": "TQ7, tr. 58–59; HG7, tr. 48–49 · Lập bảng người thực hiện – nhiệm vụ – nguồn – thời hạn và phiếu nghề – nơi làm v",
+      "target": "phieu-thu-thap",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.6",
+      "source_activity": "HG7, tr. 48–49 · Ghi công việc được phép làm, cách thực hiện, kết quả, nhận xét của người hướng d",
+      "target": "nhat-ki",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.7",
+      "source_activity": "TQ7, tr. 60 · Liệt kê yếu tố ảnh hưởng lựa chọn nghề, các năng lực, phẩm chất cần thiết; đặt m",
+      "target": "ke-hoach-ren-luyen",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ]
+}

@@ -37,6 +37,8 @@ Registry và releases.json là cổng kích hoạt kĩ thuật. Không đánh d�
 Không đưa toàn bộ PDF, OCR hoặc kho sách nguồn vào thay đổi này.
 
 
-## Đợt lớp 7 đang thực hiện – 29/11/2026
+## Lớp 7 – hoàn tất biên tập kiểm thử ngày 29/11/2026
 
-Đã biên tập kiểm thử 5 bài: lịch sử, tục ngữ–ca dao, nhà ở truyền thống, lễ hội và múa dân gian; đối chiếu 7/19 đơn vị nguồn, 32 ảnh crop, 13 câu hỏi tương tác cùng các hoạt động mở và bài nộp. Chưa kích hoạt thay thế cả lớp 7. Các lớp 8–11 và phần còn lại lớp 12 còn chờ biên tập; không coi đợt này là hoàn tất. Đẩy GitHub không xác nhận đã triển khai hosting.
+15 bài, đủ 19/19 đơn vị nguồn, 117 ảnh crop và 33 câu hỏi tương tác; giữ các hoạt động mở, bảng, bản đồ lịch sử, thực hành và bài nộp. Các chỗ mâu thuẫn, dữ liệu chưa xác minh ghi riêng, không dùng làm đáp án chắc chắn. Xem GRADE7_SOURCE_REVIEW.json.
+
+Đủ điều kiện mở lớp ở mức pilot_test; chưa nghiệm thu chuyên môn. Các lớp 8–11 và phần còn lại lớp 12 còn chờ biên tập. Đẩy GitHub không xác nhận đã triển khai hosting.

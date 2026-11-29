@@ -1,0 +1,57 @@
+{
+  "lesson": "l7-phong-chong-bao-luc",
+  "images": [
+    {
+      "path": "assets/hg7-52-1.svg",
+      "caption": "Tiểu phẩm tuyên truyền – ảnh Phạm Văn Phải",
+      "source": "HG7",
+      "pdf": 52,
+      "bbox": [
+        46.0,
+        520.0,
+        258.0,
+        664.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg7-52-2.svg",
+      "caption": "Thảo luận tình huống – ảnh Phạm Văn Phải",
+      "source": "HG7",
+      "pdf": 52,
+      "bbox": [
+        276.0,
+        520.0,
+        502.0,
+        664.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg7-53-1.svg",
+      "caption": "Ngoại khoá kĩ năng phòng chống xâm hại trong tư liệu",
+      "source": "HG7",
+      "pdf": 53,
+      "bbox": [
+        46.0,
+        58.0,
+        258.0,
+        268.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg7-53-2.svg",
+      "caption": "Học sinh tham gia ngoại khoá kĩ năng bảo vệ bản thân",
+      "source": "HG7",
+      "pdf": 53,
+      "bbox": [
+        274.0,
+        58.0,
+        502.0,
+        268.0
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "lesson": "l7-dan-cu-lao-dong",
+  "images": [
+    {
+      "path": "assets/tq7-35-1.svg",
+      "caption": "Dân số trung bình 2009–2020, phạm vi Tuyên Quang trước sắp xếp",
+      "source": "TQ7",
+      "pdf": 35,
+      "bbox": [
+        90.41,
+        99.21,
+        451.01,
+        315.81
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-37-1.svg",
+      "caption": "Cơ cấu nhóm tuổi năm 2019, phạm vi tỉnh cũ",
+      "source": "TQ7",
+      "pdf": 37,
+      "bbox": [
+        171.0,
+        97.0,
+        371.0,
+        287.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-37-2.svg",
+      "caption": "Cơ cấu thành phần dân tộc năm 2019, phạm vi tỉnh cũ",
+      "source": "TQ7",
+      "pdf": 37,
+      "bbox": [
+        141.0,
+        430.0,
+        400.0,
+        645.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-38-1.svg",
+      "caption": "Thêu trang phục Pà Thẻn trong tư liệu",
+      "source": "TQ7",
+      "pdf": 38,
+      "bbox": [
+        47.02,
+        103.21,
+        265.29,
+        242.11
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-38-2.svg",
+      "caption": "Thêu trang phục Dao, Tày trong tư liệu",
+      "source": "TQ7",
+      "pdf": 38,
+      "bbox": [
+        269.29,
+        102.17,
+        487.56,
+        242.48
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-39-1.svg",
+      "caption": "Bản đồ dân cư theo địa giới trong sách, dữ liệu lịch sử",
+      "source": "TQ7",
+      "pdf": 39,
+      "bbox": [
+        40.0,
+        68.49,
+        501.27,
+        678.92
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-41-1.svg",
+      "caption": "Đô thị Tuyên Quang trong ảnh nguồn",
+      "source": "TQ7",
+      "pdf": 41,
+      "bbox": [
+        53.15,
+        93.54,
+        268.58,
+        229.01
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-41-2.svg",
+      "caption": "Lăng Căn trong ảnh nguồn",
+      "source": "TQ7",
+      "pdf": 41,
+      "bbox": [
+        272.83,
+        93.54,
+        488.27,
+        228.29
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-42-1.svg",
+      "caption": "Cơ cấu lao động theo khu vực kinh tế năm 2015, 2020 – kèm chú giải",
+      "source": "TQ7",
+      "pdf": 42,
+      "bbox": [
+        47.0,
+        237.0,
+        489.0,
+        421.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-43-1.svg",
+      "caption": "Phiên giao dịch việc làm trong tư liệu",
+      "source": "TQ7",
+      "pdf": 43,
+      "bbox": [
+        217.12,
+        106.21,
+        491.43,
+        283.43
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-44-1.svg",
+      "caption": "Giữ gìn Then trong hoạt động ngoại khoá",
+      "source": "TQ7",
+      "pdf": 44,
+      "bbox": [
+        47.81,
+        99.21,
+        268.25,
+        229.61
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-44-2.svg",
+      "caption": "Phòng truyền thống trường học trong tư liệu",
+      "source": "TQ7",
+      "pdf": 44,
+      "bbox": [
+        270.0,
+        98.2,
+        485.43,
+        230.69
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-44-3.svg",
+      "caption": "Tiêm vắc xin COVID-19 tại thời điểm ảnh chụp",
+      "source": "TQ7",
+      "pdf": 44,
+      "bbox": [
+        52.42,
+        396.08,
+        267.86,
+        539.98
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-44-4.svg",
+      "caption": "Hoạt động khám chữa bệnh trong tư liệu",
+      "source": "TQ7",
+      "pdf": 44,
+      "bbox": [
+        272.02,
+        396.03,
+        487.46,
+        539.93
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

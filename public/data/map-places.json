@@ -23,7 +23,8 @@
       "lat": 23.25625,
       "lng": 105.26209,
       "lessons": [
-        "l4-nhan-vat"
+        "l4-nhan-vat",
+        "l7-di-tich-danh-thang"
       ],
       "review_status": "reference_unverified"
     },
@@ -35,7 +36,8 @@
       "lng": 105.31634,
       "lessons": [
         "l1-di-tich",
-        "l6-vi-tri"
+        "l6-vi-tri",
+        "l7-di-tich-danh-thang"
       ],
       "review_status": "reference_unverified"
     },
@@ -154,7 +156,9 @@
       "category": "Di tích lịch sử",
       "lat": 22.61572,
       "lng": 104.47933,
-      "lessons": [],
+      "lessons": [
+        "l7-di-tich-danh-thang"
+      ],
       "review_status": "reference_unverified"
     },
     {

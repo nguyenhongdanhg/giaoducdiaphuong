@@ -1,24 +1,7 @@
 {
   "grade": 7,
-  "status": "partial_pilot_test",
+  "status": "pilot_test",
   "checked_at": "2026-11-29",
-  "completed_lessons": [
-    "l7-lich-su-x-xvi",
-    "l7-tuc-ngu-ca-dao",
-    "l7-nha-o-truyen-thong",
-    "l7-le-hoi",
-    "l7-mua-dan-gian"
-  ],
-  "completed_source_units": [
-    "HG7.1",
-    "TQ7.3",
-    "HG7.2",
-    "TQ7.1",
-    "HG7.3",
-    "HG7.4",
-    "TQ7.2"
-  ],
-  "total_source_units": 19,
   "sources": [
     {
       "id": "HG7",
@@ -29,26 +12,131 @@
       "sha256": "897347ef476d989661ee36854040604dba2f4686dd7a778f095ca5861001ced1"
     }
   ],
-  "checks": [
-    "History HG7 PDF5–10 compared with scan contact and figure crops; TQ7 PDF19–25 text and figure extraction.",
-    "Literature HG7 PDF11–20 OCR read; page18 figure checked against scan. Unverified native-language transliterations not reproduced. TQ7 PDF5–10 read.",
-    "Distinct source activities preserved as source-linked reading, discussion, writing and collection tasks.",
-    "No full-grade activation; original scans and HTML preserved.",
-    "Housing HG7 PDF21–27 and festivals HG7 PDF28–34 compared with page contact sheets and selected crop review.",
-    "Dance TQ7 PDF11–18 read; all four extracted illustrations reviewed.",
-    "Festival scheduling ambiguity corrected; staged and ritual dance distinguished, no risky technical exercise assigned."
+  "lessons": [
+    {
+      "key": "l7-lich-su-x-xvi",
+      "source_units": [
+        "HG7.1",
+        "TQ7.3"
+      ]
+    },
+    {
+      "key": "l7-tuc-ngu-ca-dao",
+      "source_units": [
+        "HG7.2",
+        "TQ7.1"
+      ]
+    },
+    {
+      "key": "l7-mua-dan-gian",
+      "source_units": [
+        "TQ7.2"
+      ]
+    },
+    {
+      "key": "l7-nha-o-truyen-thong",
+      "source_units": [
+        "HG7.3"
+      ]
+    },
+    {
+      "key": "l7-le-hoi",
+      "source_units": [
+        "HG7.4"
+      ]
+    },
+    {
+      "key": "l7-di-tich-danh-thang",
+      "source_units": [
+        "HG7.5",
+        "TQ7.4"
+      ]
+    },
+    {
+      "key": "l7-dan-cu-lao-dong",
+      "source_units": [
+        "TQ7.5"
+      ]
+    },
+    {
+      "key": "l7-kinh-te",
+      "source_units": [
+        "TQ7.6"
+      ]
+    },
+    {
+      "key": "l7-nghe-nghiep",
+      "source_units": [
+        "HG7.6",
+        "TQ7.7"
+      ]
+    },
+    {
+      "key": "l7-phong-chong-bao-luc",
+      "source_units": [
+        "HG7.7"
+      ]
+    },
+    {
+      "key": "l7-an-toan-giao-thong",
+      "source_units": [
+        "HG7.8"
+      ]
+    },
+    {
+      "key": "l7-truyen-thong-gia-dinh",
+      "source_units": [
+        "HG7.9"
+      ]
+    },
+    {
+      "key": "l7-uong-nuoc-nho-nguon",
+      "source_units": [
+        "TQ7.8"
+      ]
+    },
+    {
+      "key": "l7-da-dang-sinh-hoc",
+      "source_units": [
+        "HG7.10"
+      ]
+    },
+    {
+      "key": "l7-tai-nguyen-rung",
+      "source_units": [
+        "TQ7.9"
+      ]
+    }
   ],
-  "unresolved": [
-    "Administrative subdivision counts between history sources differ; no automatic answer key for counts.",
-    "Chronology of maize, cassava and quoted Le Quy Don passage requires separate historical verification.",
-    "Phuc Lam/Phat Lam name variant in TQ7 requires monument dossier.",
-    "Native-language transliterations require speaker verification; no guessed corrections.",
-    "Individual building locations not assigned new commune addresses without exact location verification.",
-    "Dance count description and pang loong ritual wording require practitioner review."
+  "source_units": 19,
+  "figures": 117,
+  "questions": 33,
+  "boundary_corrections": {
+    "HG7.10": "Body PDF66–74; bibliography and credits75–76 excluded.",
+    "TQ7.9": "Body PDF67–75; glossary, image credits, publication76–78 excluded."
+  },
+  "editorial_resolutions": [
+    "History subdivision counts, crop chronology, retrospective Le Quy Don quote flagged; not graded as verified facts.",
+    "Phat Lam Nui Man and Phuc Lam Thuong Lam treated separately.",
+    "Festival customs not used as current schedules; rain ceremony conditional.",
+    "Dangerous dance stunts not assigned; ritual/performance variants distinguished.",
+    "Violence table non-monotonic counts described accurately; no victim-blaming or forced disclosure.",
+    "Traffic historical statistics scoped; rule block links Law36/2024; no ethnic stereotypes or always-yield-to-faster rule.",
+    "Relative family data not re-dated; conflicting mothers status not current fact.",
+    "Labour2018 inconsistent280.6/474.9 flagged; not guessed. Demographic dividend not defined by over50% alone.",
+    "GRDP distinguished from income;28.5/44.7 cross-referenced to table6.",
+    "Forest2017/2018 category sums differ from totals, not silently repaired.",
+    "Pomu classification corrected using Kew; uncertain common-name equivalences not guessed. Lion foodweb labelled model, not local inventory.",
+    "Administrative updates scoped to matched components; no whole county replaced by same-name commune."
+  ],
+  "review": [
+    "Source chapter text read, HG7 scan contacts and selected pages compared; selected crops visually reviewed.",
+    "TQ7 native text, charts, historical map and picture credits read; decorative headers excluded.",
+    "Original PDF/HTML and learner identifiers preserved."
   ],
   "limitations": [
-    "Pilot only; not professional acceptance.",
-    "No cPanel deployment or MySQL submission flow verified.",
-    "Grades8–11 and remaining grade12 units not completed in this batch."
+    "Technical pilot awaiting professional pedagogical acceptance.",
+    "No production deployment or MySQL submission flow verified.",
+    "Grades8–11 and remaining grade12 not completed by this release."
   ]
 }

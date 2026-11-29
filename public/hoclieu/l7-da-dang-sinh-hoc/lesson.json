@@ -1,0 +1,523 @@
+{
+  "schema": 2,
+  "key": "l7-da-dang-sinh-hoc",
+  "grade": 7,
+  "title": "Đa dạng sinh học và nguồn gen địa phương",
+  "topic_id": "L7-sinhhoc",
+  "category": "",
+  "subtitle": "Từ loài, sinh cảnh đến nguồn gen cây trồng và vật nuôi.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG7",
+      "unit": "HG7.10",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 7",
+      "pages": "66–74",
+      "pdf": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nêu các nơi bảo tồn được nguồn giới thiệu, ví dụ sinh vật, vai trò và biện pháp bảo vệ; tìm hiểu cây trồng, vật nuôi bằng báo cáo có nguồn.",
+          "source": "HG7, tr. 66"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Kể một nơi bảo tồn em biết; bằng chứng nào cho biết nơi đó có hoạt động bảo vệ loài, sinh cảnh? Ảnh cảnh quan không đủ tự xác định từng loài cây.",
+          "source": "HG7, tr. 66"
+        },
+        {
+          "id": "canh-quan",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg7-66-1.svg",
+              "caption": "Cảnh quan minh hoạ vùng bảo tồn trong nguồn – ảnh Nguyễn Quang Chung",
+              "source": "HG7",
+              "pdf": 66,
+              "bbox": [
+                46.0,
+                396.0,
+                326.0,
+                558.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "khai-niem",
+          "type": "p",
+          "text": "Đa dạng sinh học gồm đa dạng nguồn gen, loài và hệ sinh thái. Môi trường sống, lịch sử tự nhiên và tác động con người liên hệ sự phong phú; không chỉ đếm số loài hoặc coi địa điểm nóng ẩm nào cũng đa dạng hơn mọi nơi khác.",
+          "source": "HG7, tr. 69–70"
+        },
+        {
+          "id": "bao-ton",
+          "type": "table",
+          "head": [
+            "Nhóm thông tin trong nguồn",
+            "Mục đích và ví dụ"
+          ],
+          "rows": [
+            [
+              "Vườn quốc gia, khu dự trữ",
+              "Du Già – Cao nguyên đá Đồng Văn, Phong Quang, Bắc Mê, Bát Đại Sơn, Tây Côn Lĩnh, Hoàng Su Phì được nêu trong mạch quy hoạch 2015–2020, định hướng 2030. Bảo vệ rừng, cảnh quan, nguồn gen và sinh cảnh."
+            ],
+            [
+              "Loài và sinh cảnh",
+              "Khau Ca gắn voọc mũi hếch; các đề xuất khác gắn linh trưởng, núi đá, sông Lô, cá và nơi sinh sản. Không đồng nhất đề xuất quy hoạch với khu đã thành lập."
+            ],
+            [
+              "Nguồn gen, cơ sở lưu giữ",
+              "Vườn cây thuốc, bảo tồn thông và cây vùng cao, sa mộc dầu là các hướng nguồn nêu; cần quyết định, hồ sơ quản lí cập nhật để xác nhận tên, ranh giới, tình trạng hiện tại."
+            ]
+          ],
+          "source": "HG7, tr. 66–68"
+        },
+        {
+          "id": "quy-hoach",
+          "type": "source_note",
+          "text": "Đoạn nguồn gộp tên khu, địa bàn và cơ sở dự kiến; có câu đặt Bắc Mê thuộc Vị Xuyên không rõ đối tượng. Bài chỉ giữ như danh mục cần đối chiếu, không xác nhận ranh giới, tên pháp lí, bộ máy hiện hành hay tất cả đã được thành lập. Các tên huyện là phạm vi trước sắp xếp.",
+          "source": "HG7, tr. 67"
+        },
+        {
+          "id": "thuc-vat",
+          "type": "p",
+          "text": "Nguồn giới thiệu sa mộc dầu, thông, pơ mu, bách, nghiến, trai lí, cây thuốc và lan; ước khoảng 1 500 loài thực vật có mạch theo tư liệu quy hoạch đến 2020. Những con số, nhóm phân loại cũ, tỷ lệ so cả nước và tính đặc hữu cần nguồn điều tra tương ứng, không coi là kiểm kê năm hiện tại.",
+          "source": "HG7, tr. 67–68,70–71"
+        },
+        {
+          "id": "thuc-vat-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg7-68-1.svg",
+              "caption": "Lá khôi tía – nguồn Báo Hà Giang",
+              "source": "HG7",
+              "pdf": 68,
+              "bbox": [
+                46.0,
+                142.0,
+                264.0,
+                294.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-68-2.svg",
+              "caption": "Sâm cau – nguồn Báo Hà Giang",
+              "source": "HG7",
+              "pdf": 68,
+              "bbox": [
+                282.0,
+                142.0,
+                502.0,
+                294.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-71-1.svg",
+              "caption": "Cây nghiến trong tư liệu – ảnh Nguyễn Công Dũng",
+              "source": "HG7",
+              "pdf": 71,
+              "bbox": [
+                118.0,
+                140.0,
+                432.0,
+                318.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "phan-loai-doi-chieu",
+          "type": "updated_evidence",
+          "title": "🔬 Đối chiếu phân loại thực vật",
+          "text": "Không xếp pơ mu (Fokienia hodginsii) vào Hạt kín như ví dụ ở trang 71: cơ sở Kew ghi họ Cupressaceae, bộ Pinales, phân lớp Pinidae, thuộc nhóm cây hạt trần. Các tên thường gọi khác chưa định danh chắc cần tra tên khoa học trước khi xếp nhóm.",
+          "source_url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262079-1",
+          "source_name": "Royal Botanic Gardens, Kew – Plants of the World Online, Fokienia hodginsii",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "dong-vat",
+          "type": "p",
+          "text": "Nguồn nêu cá, lưỡng cư, bò sát, chim, thú và động vật không xương sống; các ví dụ có voọc mũi hếch, khỉ mặt đỏ, cá bỗng, rùa bốn mắt, gà lôi, cu li. Số loài toàn vùng Hà Giang và số ở Cao nguyên đá là các phạm vi khác nhau, không cộng. Việc một loài từng có mặt không chứng minh quần thể còn ở đúng vị trí hôm nay.",
+          "source": "HG7, tr. 68–73"
+        },
+        {
+          "id": "dong-vat-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg7-68-3.svg",
+              "caption": "Voọc mũi hếch – nguồn Báo Hà Giang",
+              "source": "HG7",
+              "pdf": 68,
+              "bbox": [
+                104.0,
+                514.0,
+                444.0,
+                690.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-69-1.svg",
+              "caption": "Khỉ mặt đỏ – nguồn Báo Hà Giang",
+              "source": "HG7",
+              "pdf": 69,
+              "bbox": [
+                132.0,
+                54.0,
+                414.0,
+                260.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-71-2.svg",
+              "caption": "Cá bỗng trong tư liệu – nguồn Báo Hà Giang",
+              "source": "HG7",
+              "pdf": 71,
+              "bbox": [
+                132.0,
+                508.0,
+                392.0,
+                682.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-72-1.svg",
+              "caption": "Rùa bốn mắt trong tư liệu",
+              "source": "HG7",
+              "pdf": 72,
+              "bbox": [
+                74.0,
+                132.0,
+                238.0,
+                284.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-72-2.svg",
+              "caption": "Thả gà lôi trong hoạt động chuyên môn của nguồn",
+              "source": "HG7",
+              "pdf": 72,
+              "bbox": [
+                46.0,
+                356.0,
+                270.0,
+                500.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-72-3.svg",
+              "caption": "Thả cu li trong hoạt động chuyên môn của nguồn",
+              "source": "HG7",
+              "pdf": 72,
+              "bbox": [
+                46.0,
+                564.0,
+                270.0,
+                708.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "sach-do",
+          "type": "source_note",
+          "text": "Các nhãn quý hiếm, Sách đỏ ở sách gắn phiên bản và nguồn trước đây; Sách đỏ, mức nguy cấp quốc tế, danh mục pháp luật và điều tra hiện trạng không thay thế nhau. Không tự gán mức bảo vệ pháp lí chỉ từ ảnh hoặc tên thường gọi.",
+          "source": "HG7, tr. 68–73"
+        },
+        {
+          "id": "dan-chung",
+          "type": "question",
+          "text": "Nêu dẫn chứng đa dạng thực vật, động vật theo nguồn, tách nhóm và phạm vi thống kê. Việc bảo vệ các loài quý hiếm, nơi sống có ý nghĩa gì?",
+          "source": "HG7, tr. 69,73"
+        },
+        {
+          "id": "vai-tro",
+          "type": "p",
+          "text": "Sinh vật cung cấp lương thực, nguyên liệu, nguồn gen, góp phần điều hoà, duy trì các quan hệ sinh thái, có giá trị khoa học, văn hoá và sinh kế. Giá trị không chỉ là giá bán hoặc khả năng khai thác; các loài liên hệ qua dinh dưỡng và môi trường.",
+          "source": "HG7, tr. 69–70"
+        },
+        {
+          "id": "luoi-thuc-an",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg7-70-1.svg",
+              "caption": "Sơ đồ minh hoạ quan hệ dinh dưỡng; không phải danh sách loài tại Hà Giang",
+              "source": "HG7",
+              "pdf": 70,
+              "bbox": [
+                60.0,
+                55.0,
+                489.0,
+                325.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-so-do",
+          "type": "source_note",
+          "text": "Trong sơ đồ, mũi tên từ thức ăn tới sinh vật sử dụng thức ăn. Đây là mô hình minh hoạ có cả sư tử, không phải danh sách loài đang sống cùng một rừng tại Hà Giang. Không lấy hình để khẳng định sư tử là động vật địa phương.",
+          "source": "HG7, tr. 70"
+        },
+        {
+          "id": "bao-ve",
+          "type": "p",
+          "text": "Phá rừng, suy giảm sinh cảnh, khai thác quá mức, săn bắt, mua bán trái phép tạo áp lực. Bảo vệ cần giữ nơi sống, nguồn gen, thực hiện quy định, phối hợp quản lí và sinh kế phù hợp. Học sinh quan sát từ nơi an toàn, không bắt, mua, tự thả động vật hoặc hái cây quý để làm bộ sưu tập. Các ảnh thả là hoạt động chuyên môn.",
+          "source": "HG7, tr. 70–72"
+        },
+        {
+          "id": "hoi-bao-ve",
+          "type": "question",
+          "text": "Giải thích vai trò, lí do và biện pháp bảo vệ đa dạng sinh học; phân biệt việc học sinh làm được với cứu hộ, quản lí cần chuyên môn.",
+          "source": "HG7, tr. 70"
+        },
+        {
+          "id": "cay-vat-nuoi",
+          "type": "table",
+          "head": [
+            "Nhóm",
+            "Ví dụ tên trong nguồn"
+          ],
+          "rows": [
+            [
+              "Lương thực",
+              "Lúa Khẩu mang, Già Dui, ngô và một số cây thực phẩm."
+            ],
+            [
+              "Ăn quả",
+              "Cam sành, hồng không hạt Quản Bạ, lê, mận, quýt, bưởi."
+            ],
+            [
+              "Nguyên liệu, cây thuốc",
+              "Chè Shan Lũng Phìn, Cao Bồ, Chất Tiền; tam thất, thảo quả, giảo cổ lam. Ấu tẩu chỉ nhận diện tên trong nguồn, không hướng dẫn tự dùng."
+            ],
+            [
+              "Vật nuôi",
+              "Gà địa phương, lợn hung, lợn đen Lũng Pù, bò Mông, trâu, ngựa; mô hình mới chỉ là ví dụ tại thời điểm được kể."
+            ]
+          ],
+          "source": "HG7, tr. 73–74"
+        },
+        {
+          "id": "san-pham-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg7-73-1.svg",
+              "caption": "Cam sành trong tư liệu",
+              "source": "HG7",
+              "pdf": 73,
+              "bbox": [
+                46.0,
+                422.0,
+                264.0,
+                580.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-73-2.svg",
+              "caption": "Chè Shan tuyết trong tư liệu",
+              "source": "HG7",
+              "pdf": 73,
+              "bbox": [
+                282.0,
+                422.0,
+                502.0,
+                580.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "nguon-gen",
+          "type": "question",
+          "text": "Kể cây trồng, vật nuôi, phân biệt giống và loài khi đủ thông tin; vì sao nguồn gen bản địa có thể suy giảm? Nêu điều cần điều tra về thay giống, môi trường và cách chăm sóc, không kết luận từ một ảnh.",
+          "source": "HG7, tr. 73–74"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "bang-dia-phuong",
+          "type": "question",
+          "text": "Tìm hiểu cây trồng, vật nuôi tại nơi sống; lập bảng tên – quy mô nhỏ lẻ/trang trại – đặc điểm quan sát – biện pháp bảo vệ, phát triển – nguồn, thời điểm. Không thu địa chỉ riêng hay bí mật cơ sở; không tới gần vật nuôi nguy hiểm.",
+          "source": "HG7, tr. 74"
+        },
+        {
+          "id": "he-thong",
+          "type": "question",
+          "text": "Liệt kê nơi bảo tồn và các nhóm sinh vật của nguồn; đánh dấu tên, trạng thái quản lí cần kiểm tra, nêu nhóm sinh vật em quan sát được có căn cứ.",
+          "source": "HG7, tr. 74"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "huong-dan-vien",
+          "type": "question",
+          "text": "Làm bài giới thiệu một nơi bảo tồn: tên được xác nhận, phạm vi nguồn, sinh cảnh, ví dụ loài, giá trị, quy tắc tham quan; nếu chưa có dữ liệu mới, ghi rõ theo tư liệu sách, không tự vẽ ranh giới hay điểm loài quý.",
+          "source": "HG7, tr. 74"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-mui-ten",
+      "type": "single",
+      "q": "Mũi tên trong sơ đồ thức ăn nguồn chỉ hướng nào?",
+      "options": [
+        "Từ thức ăn tới sinh vật sử dụng nó",
+        "Từ con lớn tới con nhỏ bất kì",
+        "Chỉ ranh giới sinh cảnh"
+      ],
+      "answer": 0,
+      "source": "HG7, tr. 70",
+      "explain": "Phải đọc quy ước sơ đồ, không suy đó là quần xã địa phương."
+    },
+    {
+      "id": "quiz-giu-nguon-gen",
+      "type": "multiple",
+      "q": "Việc nào phù hợp?",
+      "options": [
+        "Ghi nguồn khi nhận diện",
+        "Giữ sinh cảnh và hỏi người chuyên môn khi chưa rõ",
+        "Mua động vật rồi tự thả ở bất cứ rừng nào"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG7, tr. 70–74",
+      "explain": "Cứu hộ, thả cần chuyên môn, điều kiện sinh cảnh và thủ tục phù hợp."
+    }
+  ],
+  "assignment": {
+    "title": "Báo cáo đa dạng sinh học địa phương",
+    "prompt": "Nộp bảng cây trồng, vật nuôi, nguồn, thời điểm và bài giới thiệu nơi bảo tồn; giữ kín vị trí loài nhạy cảm, không thu mẫu hoặc tự thả con vật.",
+    "source": "HG7, tr. 66–74",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg7-68-3.svg",
+    "caption": "Voọc mũi hếch – nguồn Báo Hà Giang",
+    "source": "HG7",
+    "pdf": 68,
+    "bbox": [
+      104.0,
+      514.0,
+      444.0,
+      690.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG7.10",
+      "source_activity": "HG7, tr. 66 · Kể một nơi bảo tồn em biết; bằng chứng nào cho biết nơi đó có hoạt động bảo vệ l",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.10",
+      "source_activity": "HG7, tr. 69,73 · Nêu dẫn chứng đa dạng thực vật, động vật theo nguồn, tách nhóm và phạm vi thống ",
+      "target": "dan-chung",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.10",
+      "source_activity": "HG7, tr. 70 · Giải thích vai trò, lí do và biện pháp bảo vệ đa dạng sinh học; phân biệt việc h",
+      "target": "hoi-bao-ve",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.10",
+      "source_activity": "HG7, tr. 73–74 · Kể cây trồng, vật nuôi, phân biệt giống và loài khi đủ thông tin; vì sao nguồn g",
+      "target": "nguon-gen",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.10",
+      "source_activity": "HG7, tr. 74 · Tìm hiểu cây trồng, vật nuôi tại nơi sống; lập bảng tên – quy mô nhỏ lẻ/trang tr",
+      "target": "bang-dia-phuong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.10",
+      "source_activity": "HG7, tr. 74 · Liệt kê nơi bảo tồn và các nhóm sinh vật của nguồn; đánh dấu tên, trạng thái quả",
+      "target": "he-thong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.10",
+      "source_activity": "HG7, tr. 74 · Làm bài giới thiệu một nơi bảo tồn: tên được xác nhận, phạm vi nguồn, sinh cảnh,",
+      "target": "huong-dan-vien",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Thân bài kết thúc PDF74; PDF75–76 là tài liệu tham khảo và xuất bản.",
+    "Đã sửa ví dụ pơ mu xếp nhầm Hạt kín; các tên hoàng đàn rủ/ngọc am chưa định danh không đưa vào đáp án."
+  ]
+}

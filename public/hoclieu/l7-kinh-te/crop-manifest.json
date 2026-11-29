@@ -1,0 +1,96 @@
+{
+  "lesson": "l7-kinh-te",
+  "images": [
+    {
+      "path": "assets/tq7-48-1.svg",
+      "caption": "Cam sành trong tư liệu",
+      "source": "TQ7",
+      "pdf": 48,
+      "bbox": [
+        50.31,
+        138.82,
+        265.75,
+        277.69
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-48-2.svg",
+      "caption": "Công nghiệp chế biến gỗ",
+      "source": "TQ7",
+      "pdf": 48,
+      "bbox": [
+        270.0,
+        140.04,
+        485.43,
+        277.46
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-48-3.svg",
+      "caption": "Lễ hội khinh khí cầu tháng 3/2022 trong tư liệu",
+      "source": "TQ7",
+      "pdf": 48,
+      "bbox": [
+        50.32,
+        377.28,
+        265.75,
+        521.26
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-48-4.svg",
+      "caption": "Chăn nuôi trang trại trong tư liệu",
+      "source": "TQ7",
+      "pdf": 48,
+      "bbox": [
+        270.0,
+        377.28,
+        485.43,
+        522.44
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-50-1.svg",
+      "caption": "Tăng trưởng GRDP theo giá so sánh 2010, giai đoạn 2015–2020",
+      "source": "TQ7",
+      "pdf": 50,
+      "bbox": [
+        70.74,
+        399.59,
+        465.01,
+        630.27
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-51-1.svg",
+      "caption": "GRDP theo giá hiện hành, giai đoạn 2015–2020",
+      "source": "TQ7",
+      "pdf": 51,
+      "bbox": [
+        84.67,
+        163.39,
+        455.47,
+        379.39
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-52-1.svg",
+      "caption": "Cơ cấu GRDP theo khu vực kinh tế, dữ liệu 2015–2020",
+      "source": "TQ7",
+      "pdf": 52,
+      "bbox": [
+        46.88,
+        99.21,
+        487.56,
+        334.91
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

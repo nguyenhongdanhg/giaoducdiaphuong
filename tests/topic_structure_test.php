@@ -14,5 +14,5 @@ expect_topic(digital_page_key($b,['title'=>'Làng nghề truyền thống'])===n
 expect_topic(digital_page_key($b,['title'=>'Nghề đan lát'])==='l1-dan-lat','Specific child is preserved');
 expect_topic(digital_page_topic(['source_type'=>'nguon','grade_id'=>1],['title'=>'Làng nghề truyền thống'])===null,'Source reader untouched');
 expect_topic(count(digital_topic('L2-trai-nghiem')['groups'])===2,'Distinct experience groups retained under common topic');
-expect_topic(digital_page_topic(['source_type'=>'hop_nhat','grade_id'=>7],['title'=>'Làng nghề truyền thống'])===null,'Unready grade is not redirected');
+expect_topic(digital_page_topic(['source_type'=>'hop_nhat','grade_id'=>8],['title'=>'Làng nghề truyền thống'])===null,'Unready grade is not redirected');
 echo "PASS common topics, distinct child groups, 133 source plans and original reader protection\n";

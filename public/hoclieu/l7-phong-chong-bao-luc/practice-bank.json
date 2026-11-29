@@ -1,0 +1,33 @@
+{
+  "questions": [
+    {
+      "id": "quiz-bang",
+      "type": "single",
+      "q": "Nhận xét nào phù hợp bảng số liệu nguồn?",
+      "options": [
+        "Số vụ được báo cáo tăng qua các năm trong bảng",
+        "Mọi chỉ tiêu đều tăng liên tục",
+        "Bảng mô tả đầy đủ hiện trạng tỉnh mới"
+      ],
+      "answer": 0,
+      "source": "HG7, tr. 51",
+      "explain": "Phải đọc từng cột, giữ phạm vi báo cáo."
+    },
+    {
+      "id": "quiz-ung-xu",
+      "type": "multiple",
+      "q": "Khi thấy bạn bị đe doạ, việc nào phù hợp?",
+      "options": [
+        "Tìm người lớn có trách nhiệm hỗ trợ",
+        "Không chia sẻ hình ảnh làm nhục bạn",
+        "Rủ nhóm đánh trả"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG7, tr. 52–54",
+      "explain": "Ưu tiên an toàn và hỗ trợ có trách nhiệm."
+    }
+  ]
+}

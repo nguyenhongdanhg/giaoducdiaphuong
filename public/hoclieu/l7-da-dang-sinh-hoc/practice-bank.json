@@ -1,0 +1,33 @@
+{
+  "questions": [
+    {
+      "id": "quiz-mui-ten",
+      "type": "single",
+      "q": "Mũi tên trong sơ đồ thức ăn nguồn chỉ hướng nào?",
+      "options": [
+        "Từ thức ăn tới sinh vật sử dụng nó",
+        "Từ con lớn tới con nhỏ bất kì",
+        "Chỉ ranh giới sinh cảnh"
+      ],
+      "answer": 0,
+      "source": "HG7, tr. 70",
+      "explain": "Phải đọc quy ước sơ đồ, không suy đó là quần xã địa phương."
+    },
+    {
+      "id": "quiz-giu-nguon-gen",
+      "type": "multiple",
+      "q": "Việc nào phù hợp?",
+      "options": [
+        "Ghi nguồn khi nhận diện",
+        "Giữ sinh cảnh và hỏi người chuyên môn khi chưa rõ",
+        "Mua động vật rồi tự thả ở bất cứ rừng nào"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG7, tr. 70–74",
+      "explain": "Cứu hộ, thả cần chuyên môn, điều kiện sinh cảnh và thủ tục phù hợp."
+    }
+  ]
+}

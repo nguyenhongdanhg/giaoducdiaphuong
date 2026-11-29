@@ -1,0 +1,743 @@
+{
+  "schema": 2,
+  "key": "l7-dan-cu-lao-dong",
+  "grade": 7,
+  "title": "Dân cư, lao động và chất lượng cuộc sống",
+  "topic_id": "L7-dancu",
+  "category": "",
+  "subtitle": "Đọc số liệu có kiểm chứng để hiểu con người và đời sống quê hương.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ7",
+      "unit": "TQ7.5",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 7",
+      "pages": "33–46",
+      "pdf": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Đọc bản đồ, bảng, biểu đồ để mô tả dân cư, lao động, đô thị và đời sống; nhận ra thuận lợi, thách thức; sưu tầm có nguồn, không dùng dữ liệu cũ làm hiện trạng.",
+          "source": "TQ7, tr. 33"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Xếp các ý ở sách về quy mô, tính cần cù, khả năng tiếp thu kĩ thuật, đào tạo, việc làm, phân bố dân cư vào nhóm thuận lợi hoặc hạn chế. Ý nào cần số liệu trước khi chấp nhận? Không chọn theo nhãn có sẵn nếu dữ liệu không chứng minh.",
+          "source": "TQ7, tr. 34"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "pham-vi-dan-cu",
+          "type": "source_note",
+          "text": "Toàn bộ bảng, biểu đồ, bản đồ trong bài này dùng phạm vi Tuyên Quang trước sắp xếp, chủ yếu 2009–2020; không mô tả tỉnh mới. Tên huyện, thành phố trên bản đồ giữ để đọc dữ liệu lịch sử, không đổi thành xã hiện tại.",
+          "source": "TQ7, tr. 34–46"
+        },
+        {
+          "id": "quy-mo",
+          "type": "p",
+          "text": "Dân số trung bình năm 2020 được nguồn nêu 792,9 nghìn người; biểu đồ thể hiện quy mô tăng từ 2009 đến 2020. So sánh thứ hạng, tỉ trọng cả nước trong đoạn nguồn chỉ có giá trị ở kỳ đó. Tăng tự nhiên liên quan sinh, tử; khác tổng thay đổi dân số còn chịu di cư và thay đổi phạm vi.",
+          "source": "TQ7, tr. 34–35"
+        },
+        {
+          "id": "quy-mo-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq7-35-1.svg",
+              "caption": "Dân số trung bình 2009–2020, phạm vi Tuyên Quang trước sắp xếp",
+              "source": "TQ7",
+              "pdf": 35,
+              "bbox": [
+                90.41,
+                99.21,
+                451.01,
+                315.81
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "tang-tu-nhien",
+          "type": "table",
+          "head": [
+            "Năm",
+            "Sinh thô (‰)",
+            "Tử thô (‰)",
+            "Tăng tự nhiên (%)"
+          ],
+          "rows": [
+            [
+              2009,
+              "18,0",
+              "6,2",
+              "1,18"
+            ],
+            [
+              2015,
+              "20,5",
+              "8,0",
+              "1,25"
+            ],
+            [
+              2017,
+              "18,6",
+              "7,3",
+              "1,13"
+            ],
+            [
+              2019,
+              "16,3",
+              "7,1",
+              "0,92"
+            ],
+            [
+              2020,
+              "17,1",
+              "6,8",
+              "1,03"
+            ]
+          ],
+          "source": "TQ7, tr. 35; Niên giám Thống kê tỉnh Tuyên Quang 2020 và Việt Nam 2010,2020"
+        },
+        {
+          "id": "doc-quy-mo",
+          "type": "question",
+          "text": "Đọc hình 5.1, bảng tăng tự nhiên: quy mô thay đổi thế nào? Từng chỉ tiêu biến động ra sao, có giảm liên tục không? Khi lấy sinh thô trừ tử thô phải đổi từ phần nghìn sang phần trăm.",
+          "source": "TQ7, tr. 36"
+        },
+        {
+          "id": "gioi-tinh",
+          "type": "table",
+          "head": [
+            "Năm",
+            "Nam (%)",
+            "Nữ (%)"
+          ],
+          "rows": [
+            [
+              2009,
+              "50,1",
+              "49,9"
+            ],
+            [
+              2015,
+              "50,2",
+              "49,8"
+            ],
+            [
+              2017,
+              "50,3",
+              "49,7"
+            ],
+            [
+              2019,
+              "50,4",
+              "49,6"
+            ],
+            [
+              2020,
+              "50,4",
+              "49,6"
+            ]
+          ],
+          "source": "TQ7, tr. 36; Niên giám Thống kê dẫn trong sách"
+        },
+        {
+          "id": "nhom-tuoi-dan-toc",
+          "type": "p",
+          "text": "Biểu đồ tuổi năm 2019 phân nhóm 0–14, 15–64, từ 65 trở lên. Đọc cơ cấu để thảo luận nhu cầu học tập, việc làm, chăm sóc người cao tuổi; không định nghĩa dân số vàng chỉ bằng một ngưỡng “trên 50%” như câu diễn đạt đơn giản trong nguồn. Biểu đồ dân tộc cho thấy tính đa dạng cộng đồng, không dùng số dân tộc ghi trong sách làm số kiểm kê hiện tại tỉnh mới.",
+          "source": "TQ7, tr. 36–38"
+        },
+        {
+          "id": "co-cau-va-van-hoa",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq7-37-1.svg",
+              "caption": "Cơ cấu nhóm tuổi năm 2019, phạm vi tỉnh cũ",
+              "source": "TQ7",
+              "pdf": 37,
+              "bbox": [
+                171.0,
+                97.0,
+                371.0,
+                287.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq7-37-2.svg",
+              "caption": "Cơ cấu thành phần dân tộc năm 2019, phạm vi tỉnh cũ",
+              "source": "TQ7",
+              "pdf": 37,
+              "bbox": [
+                141.0,
+                430.0,
+                400.0,
+                645.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq7-38-1.svg",
+              "caption": "Thêu trang phục Pà Thẻn trong tư liệu",
+              "source": "TQ7",
+              "pdf": 38,
+              "bbox": [
+                47.02,
+                103.21,
+                265.29,
+                242.11
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq7-38-2.svg",
+              "caption": "Thêu trang phục Dao, Tày trong tư liệu",
+              "source": "TQ7",
+              "pdf": 38,
+              "bbox": [
+                269.29,
+                102.17,
+                487.56,
+                242.48
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-co-cau",
+          "type": "question",
+          "text": "Trình bày cơ cấu giới tính, tuổi, thành phần dân tộc theo bảng, biểu đồ; nêu nguồn và năm. Mô tả nhóm thống kê không đồng nghĩa mọi người trong nhóm có cùng tập quán, nghề hoặc năng lực.",
+          "source": "TQ7, tr. 38"
+        },
+        {
+          "id": "phan-bo",
+          "type": "p",
+          "text": "Nguồn nêu mật độ bình quân năm 2020 là 135 người/km², thấp hơn cả nước 295, gần mức vùng 134; dân cư phân bố khác nhau giữa địa bàn. Cần xem thang màu, đơn vị, năm và ranh giới bản đồ trước khi so sánh. Không suy chỉ từ chênh mật độ rằng cư dân “sử dụng lao động lãng phí” ở một địa điểm cụ thể.",
+          "source": "TQ7, tr. 38–40"
+        },
+        {
+          "id": "ban-do-nguon",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq7-39-1.svg",
+              "caption": "Bản đồ dân cư theo địa giới trong sách, dữ liệu lịch sử",
+              "source": "TQ7",
+              "pdf": 39,
+              "bbox": [
+                40.0,
+                68.49,
+                501.27,
+                678.92
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-ban-do",
+          "type": "question",
+          "text": "Xác định địa bàn mật độ cao, thấp trên bản đồ gốc; đọc địa bàn nơi em sống theo ranh giới khi lập bản đồ. Nếu đã đổi địa giới, không áp số huyện cũ cho xã mới; nêu điều cần dữ liệu để tính lại.",
+          "source": "TQ7, tr. 40"
+        },
+        {
+          "id": "do-thi-hoa",
+          "type": "table",
+          "head": [
+            "Năm",
+            "Thành thị (%)",
+            "Nông thôn (%)"
+          ],
+          "rows": [
+            [
+              2009,
+              "13,0",
+              "87,0"
+            ],
+            [
+              2015,
+              "13,5",
+              "86,5"
+            ],
+            [
+              2017,
+              "13,7",
+              "86,3"
+            ],
+            [
+              2019,
+              "13,8",
+              "86,2"
+            ],
+            [
+              2020,
+              "13,8",
+              "86,2"
+            ]
+          ],
+          "source": "TQ7, tr. 40"
+        },
+        {
+          "id": "mang-do-thi",
+          "type": "p",
+          "text": "Nguồn mô tả tỷ lệ thành thị tăng chậm, giữ 13,8% hai mốc 2019,2020; năm 2021 ghi một đô thị loại II và sáu loại V trong phạm vi tỉnh cũ. Các so sánh với vùng, cả nước cần kiểm tra cùng định nghĩa, năm. Phân loại đô thị không đồng nhất với cấp hành chính; ảnh và danh mục trong sách không xác nhận hiện trạng hôm nay.",
+          "source": "TQ7, tr. 40–41"
+        },
+        {
+          "id": "do-thi-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq7-41-1.svg",
+              "caption": "Đô thị Tuyên Quang trong ảnh nguồn",
+              "source": "TQ7",
+              "pdf": 41,
+              "bbox": [
+                53.15,
+                93.54,
+                268.58,
+                229.01
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq7-41-2.svg",
+              "caption": "Lăng Căn trong ảnh nguồn",
+              "source": "TQ7",
+              "pdf": 41,
+              "bbox": [
+                272.83,
+                93.54,
+                488.27,
+                228.29
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-do-thi",
+          "type": "question",
+          "text": "Nhận xét tỉ lệ thành thị, xác định đô thị trên bản đồ nguồn; liên hệ tác động tới việc làm, dịch vụ, hạ tầng bằng căn cứ, tránh kết luận một nguyên nhân duy nhất.",
+          "source": "TQ7, tr. 41"
+        },
+        {
+          "id": "lao-dong",
+          "type": "table",
+          "head": [
+            "Năm",
+            "Lực lượng từ 15+ (nghìn)",
+            "Đang làm việc (nghìn)",
+            "Đã đào tạo trong lao động làm việc (%)"
+          ],
+          "rows": [
+            [
+              2015,
+              "472,6",
+              "467,8",
+              "20,5"
+            ],
+            [
+              2017,
+              "472,3",
+              "468,2",
+              "20,2"
+            ],
+            [
+              2018,
+              "280,6 [cần xác minh]",
+              "474,9",
+              "16,1"
+            ],
+            [
+              2019,
+              "489,9",
+              "483,6",
+              "19,2"
+            ],
+            [
+              2020,
+              "480,5",
+              "474,3",
+              "21,1"
+            ]
+          ],
+          "source": "TQ7, tr. 41, bảng 5.4; Niên giám Thống kê Tuyên Quang 2020"
+        },
+        {
+          "id": "loi-bang-lao-dong",
+          "type": "source_note",
+          "text": "Bảng gốc in 280,6 ở dòng lực lượng lao động năm 2018 nhưng số đang làm việc lại 474,9; đây là dấu hiệu bất hợp lí cần bản thống kê gốc. Không tự đổi thành 480,6 hoặc dùng ô này tính toán. Nhãn đơn vị chung “%” trong bảng không áp cho các dòng nghìn người. Tỷ lệ qua đào tạo không tăng liên tục trong chuỗi.",
+          "source": "TQ7, tr. 41–42"
+        },
+        {
+          "id": "viec-lam",
+          "type": "p",
+          "text": "Nguồn nêu tỷ lệ thất nghiệp từ 1,1% năm 2015 lên 1,4% năm 2020; thiếu việc làm từ 2,9% lên 4,3%. Phân biệt hai chỉ tiêu, không cộng thành tỉ lệ chung. Hỗ trợ được mô tả gồm tư vấn, dạy nghề, vốn tạo việc làm, làm việc ở nước ngoài theo chương trình; gần 218 nghìn lao động giai đoạn 2011–2020 là kết quả nguồn dẫn, không phải số người đang có việc hiện tại.",
+          "source": "TQ7, tr. 42–43"
+        },
+        {
+          "id": "lao-dong-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq7-42-1.svg",
+              "caption": "Cơ cấu lao động theo khu vực kinh tế năm 2015, 2020 – kèm chú giải",
+              "source": "TQ7",
+              "pdf": 42,
+              "bbox": [
+                47.0,
+                237.0,
+                489.0,
+                421.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq7-43-1.svg",
+              "caption": "Phiên giao dịch việc làm trong tư liệu",
+              "source": "TQ7",
+              "pdf": 43,
+              "bbox": [
+                217.12,
+                106.21,
+                491.43,
+                283.43
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-lao-dong",
+          "type": "question",
+          "text": "Dùng hình 5.9 nhận xét cơ cấu ngành; nêu điểm mạnh, hạn chế và lí do quan tâm việc làm. Đánh dấu ô nghi vấn trong bảng 5.4, không lấy làm bằng chứng kết luận.",
+          "source": "TQ7, tr. 43"
+        },
+        {
+          "id": "chat-luong-song",
+          "type": "p",
+          "text": "Thu nhập, giáo dục, y tế và tuổi thọ là các mặt cần xem đồng thời. Nguồn ghi tỷ lệ biết chữ 15+ là 94,5% năm 2015, 93,6% năm 2020; tuổi thọ 71,9 lên 72,3 năm. Không mô tả mọi chỉ tiêu đều tăng. Cặp 28,5 và 44,7 triệu đồng trùng bảng 6, tr. 51 ghi GRDP bình quân đầu người. Không gọi đó là thu nhập thực nhận; chưa dùng làm đáp án tính tăng thu nhập.",
+          "source": "TQ7, tr. 43–44,51"
+        },
+        {
+          "id": "doi-song-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq7-44-1.svg",
+              "caption": "Giữ gìn Then trong hoạt động ngoại khoá",
+              "source": "TQ7",
+              "pdf": 44,
+              "bbox": [
+                47.81,
+                99.21,
+                268.25,
+                229.61
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq7-44-2.svg",
+              "caption": "Phòng truyền thống trường học trong tư liệu",
+              "source": "TQ7",
+              "pdf": 44,
+              "bbox": [
+                270.0,
+                98.2,
+                485.43,
+                230.69
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq7-44-3.svg",
+              "caption": "Tiêm vắc xin COVID-19 tại thời điểm ảnh chụp",
+              "source": "TQ7",
+              "pdf": 44,
+              "bbox": [
+                52.42,
+                396.08,
+                267.86,
+                539.98
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq7-44-4.svg",
+              "caption": "Hoạt động khám chữa bệnh trong tư liệu",
+              "source": "TQ7",
+              "pdf": 44,
+              "bbox": [
+                272.02,
+                396.03,
+                487.46,
+                539.93
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-doi-song",
+          "type": "question",
+          "text": "Trình bày đời sống qua từng chỉ tiêu và hình ảnh, nêu năm, đơn vị. Một ảnh trường học, bệnh viện không đủ chứng minh chất lượng toàn địa bàn tăng.",
+          "source": "TQ7, tr. 44"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "so-do-dan-cu",
+          "type": "question",
+          "text": "Hoàn thành sơ đồ thuận lợi – hạn chế, mỗi ý có số liệu hoặc thông tin hỗ trợ, điều kiện và thời điểm.",
+          "source": "TQ7, tr. 45"
+        },
+        {
+          "id": "dien-tich-dan-so",
+          "type": "table",
+          "head": [
+            "Địa bàn năm 2020",
+            "Diện tích km²",
+            "Dân số người"
+          ],
+          "rows": [
+            [
+              "Thành phố Tuyên Quang",
+              184,
+              130216
+            ],
+            [
+              "Na Hang",
+              864,
+              43749
+            ],
+            [
+              "Chiêm Hoá",
+              1279,
+              128863
+            ],
+            [
+              "Hàm Yên",
+              901,
+              122476
+            ],
+            [
+              "Yên Sơn",
+              1068,
+              150831
+            ],
+            [
+              "Sơn Dương",
+              788,
+              185290
+            ],
+            [
+              "Lâm Bình",
+              785,
+              31475
+            ]
+          ],
+          "source": "TQ7, tr. 45, bảng 5.6"
+        },
+        {
+          "id": "tinh-mat-do",
+          "type": "question",
+          "text": "Tính mật độ = dân số/diện tích, làm tròn thống nhất và so sánh theo bảng 2020. Diện tích đã làm tròn nên kết quả có sai số. Không lấy trung bình cộng bảy mật độ để tính bình quân tỉnh; muốn tính cần tổng dân số chia tổng diện tích cùng phạm vi.",
+          "source": "TQ7, tr. 45"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "giai-phap",
+          "type": "question",
+          "text": "Tìm hiểu việc giải quyết việc làm, nâng chất lượng sống tại nơi em sống: hoạt động, nguồn, thời điểm, người thụ hưởng ở mức được phép chia sẻ và kết quả đã có căn cứ.",
+          "source": "TQ7, tr. 46"
+        },
+        {
+          "id": "cac-dan-toc",
+          "type": "question",
+          "text": "Lập bảng cộng đồng – ví dụ sản xuất – sản phẩm tiêu biểu – nơi, thời điểm, nguồn; không coi mỗi dân tộc chỉ làm một nghề hoặc gán tính cách theo nhóm.",
+          "source": "TQ7, tr. 46"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-mat-do",
+      "type": "single",
+      "q": "Tính mật độ dân số theo công thức nào?",
+      "options": [
+        "Dân số chia diện tích cùng phạm vi",
+        "Diện tích chia dân số",
+        "Cộng mật độ các huyện"
+      ],
+      "answer": 0,
+      "source": "TQ7, tr. 45",
+      "explain": "Giữ đơn vị người/km² và cùng thời điểm."
+    },
+    {
+      "id": "quiz-bang-thong-ke",
+      "type": "tf",
+      "q": "Nhận xét bảng nguồn.",
+      "items": [
+        "Có thể tự sửa ô 2018 nghi sai thành số mình đoán.",
+        "Không thể áp mật độ huyện cũ cho xã mới chỉ vì cùng tên."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "TQ7, tr. 39–45",
+      "explain": "Cần nguồn gốc và địa giới tương ứng."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ dân cư và bài đọc số liệu",
+    "prompt": "Nộp bảng tính mật độ theo dữ liệu lịch sử, nhận xét các biểu đồ, sơ đồ thuận lợi–hạn chế và tư liệu địa phương mới nếu có; ghi điều chưa xác minh.",
+    "source": "TQ7, tr. 33–46",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq7-38-1.svg",
+    "caption": "Thêu trang phục Pà Thẻn trong tư liệu",
+    "source": "TQ7",
+    "pdf": 38,
+    "bbox": [
+      47.02,
+      103.21,
+      265.29,
+      242.11
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ7.5",
+      "source_activity": "TQ7, tr. 34 · Xếp các ý ở sách về quy mô, tính cần cù, khả năng tiếp thu kĩ thuật, đào tạo, vi",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.5",
+      "source_activity": "TQ7, tr. 36 · Đọc hình 5.1, bảng tăng tự nhiên: quy mô thay đổi thế nào? Từng chỉ tiêu biến độ",
+      "target": "doc-quy-mo",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.5",
+      "source_activity": "TQ7, tr. 38 · Trình bày cơ cấu giới tính, tuổi, thành phần dân tộc theo bảng, biểu đồ; nêu ngu",
+      "target": "doc-co-cau",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.5",
+      "source_activity": "TQ7, tr. 40 · Xác định địa bàn mật độ cao, thấp trên bản đồ gốc; đọc địa bàn nơi em sống theo ",
+      "target": "doc-ban-do",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.5",
+      "source_activity": "TQ7, tr. 41 · Nhận xét tỉ lệ thành thị, xác định đô thị trên bản đồ nguồn; liên hệ tác động tớ",
+      "target": "doc-do-thi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.5",
+      "source_activity": "TQ7, tr. 43 · Dùng hình 5.9 nhận xét cơ cấu ngành; nêu điểm mạnh, hạn chế và lí do quan tâm vi",
+      "target": "doc-lao-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.5",
+      "source_activity": "TQ7, tr. 44 · Trình bày đời sống qua từng chỉ tiêu và hình ảnh, nêu năm, đơn vị. Một ảnh trườn",
+      "target": "doc-doi-song",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.5",
+      "source_activity": "TQ7, tr. 45 · Hoàn thành sơ đồ thuận lợi – hạn chế, mỗi ý có số liệu hoặc thông tin hỗ trợ, đi",
+      "target": "so-do-dan-cu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.5",
+      "source_activity": "TQ7, tr. 45 · Tính mật độ = dân số/diện tích, làm tròn thống nhất và so sánh theo bảng 2020. D",
+      "target": "tinh-mat-do",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.5",
+      "source_activity": "TQ7, tr. 46 · Tìm hiểu việc giải quyết việc làm, nâng chất lượng sống tại nơi em sống: hoạt độ",
+      "target": "giai-phap",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.5",
+      "source_activity": "TQ7, tr. 46 · Lập bảng cộng đồng – ví dụ sản xuất – sản phẩm tiêu biểu – nơi, thời điểm, nguồn",
+      "target": "cac-dan-toc",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Giữ riêng dữ liệu lịch sử; không tạo hiện trạng tỉnh mới bằng cộng hoặc thay tên địa bàn.",
+    "Bảng lao động 2018, tên chỉ tiêu thu nhập và cách xác định dân số vàng chờ nguồn gốc."
+  ]
+}

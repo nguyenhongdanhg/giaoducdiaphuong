@@ -1,0 +1,35 @@
+{
+  "questions": [
+    {
+      "id": "quiz-thong-tin-nghe",
+      "type": "multiple",
+      "q": "Thông tin nào cần có khi tìm hiểu nghề?",
+      "options": [
+        "Nhiệm vụ, sản phẩm, yêu cầu năng lực",
+        "Lợi thế, khó khăn, nguồn và thời điểm",
+        "Chỉ xem tên nghề rồi khẳng định ai cũng phù hợp"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG7, tr. 48; TQ7, tr. 57–59",
+      "explain": "Cần đối chiếu cả nghề và bản thân."
+    },
+    {
+      "id": "quiz-so-lieu",
+      "type": "tf",
+      "q": "Cách dùng số liệu trong bài.",
+      "items": [
+        "Có thể cộng chỉ tiêu hai tỉnh khác năm thành hiện trạng tỉnh mới.",
+        "Trải nghiệm cần phù hợp tuổi và có hướng dẫn."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "HG7, tr. 44,48–49; TQ7, tr. 55",
+      "explain": "Giữ phạm vi, năm; không tự thực hành việc nguy hiểm."
+    }
+  ]
+}

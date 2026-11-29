@@ -1,0 +1,509 @@
+{
+  "schema": 2,
+  "key": "l7-tai-nguyen-rung",
+  "grade": 7,
+  "title": "Bảo vệ và sử dụng bền vững tài nguyên rừng",
+  "topic_id": "L7-rung",
+  "category": "",
+  "subtitle": "Giữ rừng bằng hiểu biết, sinh kế bền vững và hành động phù hợp.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ7",
+      "unit": "TQ7.9",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 7",
+      "pages": "67–75",
+      "pdf": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Phân biệt loại rừng theo mục đích chủ yếu, nhận biết giá trị, đọc hiện trạng lịch sử; phân tích nguy cơ, biện pháp và đề xuất việc học sinh làm được.",
+          "source": "TQ7, tr. 67"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Chia sẻ một khu rừng hoặc nơi bảo tồn em biết, nguồn và thời điểm thông tin; chưa có hồ sơ thì không tự xác định tên pháp lí, loại rừng và ranh giới.",
+          "source": "TQ7, tr. 67"
+        },
+        {
+          "id": "cham-chu",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq7-67-1.svg",
+              "caption": "Rừng đặc dụng Cham Chu – tư liệu sách GDĐP lớp 6 Tuyên Quang",
+              "source": "TQ7",
+              "pdf": 67,
+              "bbox": [
+                268.0,
+                367.1,
+                494.8,
+                537.1
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "loai-rung",
+          "type": "table",
+          "head": [
+            "Loại theo mục đích chủ yếu trong nguồn",
+            "Giá trị và yêu cầu cần chú ý"
+          ],
+          "rows": [
+            [
+              "Đặc dụng",
+              "Bảo tồn hệ sinh thái, nguồn sinh vật, nghiên cứu, di tích, cảnh quan; hoạt động trải nghiệm phải theo phân khu và quy định quản lí."
+            ],
+            [
+              "Phòng hộ",
+              "Bảo vệ đất, nước, hạn chế xói mòn, góp phần giảm thiên tai, điều hoà môi trường. Không suy có rừng là không thể xảy ra lũ, sạt lở."
+            ],
+            [
+              "Sản xuất",
+              "Cung cấp lâm sản và sinh kế theo quản lí, khai thác phù hợp; vẫn có vai trò môi trường, không phải rừng được tự do chặt."
+            ]
+          ],
+          "source": "TQ7, tr. 67–68"
+        },
+        {
+          "id": "loai-dia-phuong",
+          "type": "question",
+          "text": "Kể loại rừng ở nơi sống dựa hồ sơ hoặc người quản lí; phân biệt phân loại theo mục đích với rừng tự nhiên/rừng trồng theo nguồn gốc.",
+          "source": "TQ7, tr. 68"
+        },
+        {
+          "id": "dien-tich",
+          "type": "table",
+          "head": [
+            "Năm",
+            "Tổng ha",
+            "Đặc dụng ha",
+            "Phòng hộ ha",
+            "Sản xuất ha",
+            "Che phủ %"
+          ],
+          "rows": [
+            [
+              2017,
+              "420 890,01",
+              "45 579,39",
+              "114 900,61",
+              "240 257,87",
+              "64,9"
+            ],
+            [
+              2018,
+              "422 472,52",
+              "45 579,39",
+              "114 917,82",
+              "241 822,05",
+              "65,0"
+            ],
+            [
+              2019,
+              "424 689,40",
+              "45 582,37",
+              "114 997,32",
+              "264 109,71",
+              "65,2"
+            ],
+            [
+              2020,
+              "425 365,07",
+              "45 574,94",
+              "115 135,23",
+              "264 654,90",
+              "65,2"
+            ],
+            [
+              2021,
+              "426 042,45",
+              "45 585,45",
+              "115 183,05",
+              "265 273,95",
+              "65,21"
+            ]
+          ],
+          "source": "TQ7, tr. 68, bảng 9.1; dẫn các quyết định công bố hiện trạng rừng 2017–2021"
+        },
+        {
+          "id": "doc-dien-tich",
+          "type": "source_note",
+          "text": "Dữ liệu thuộc Tuyên Quang trước sắp xếp. Ba cột loại rừng năm 2017,2018 không cộng bằng tổng; cần quyết định gốc để biết phần thiếu phân loại hay lỗi bảng. Không tự sửa, không tính cơ cấu đủ 100% từ hai dòng này. Che phủ là chỉ tiêu diện tích, không thay đánh giá chất lượng hoặc đa dạng sinh học.",
+          "source": "TQ7, tr. 68"
+        },
+        {
+          "id": "phan-bo",
+          "type": "p",
+          "text": "Nguồn mô tả rừng đặc dụng, phòng hộ chủ yếu tại các địa bàn miền núi; rừng sản xuất gắn nhiều thung lũng, rừng trồng và vùng nguyên liệu. Các tên Na Hang, Lâm Bình, Hàm Yên, Sơn Dương, Chiêm Hoá, Yên Sơn trong mô tả chỉ phạm vi huyện trước sắp xếp; không đổi toàn vùng thành xã cùng tên.",
+          "source": "TQ7, tr. 69"
+        },
+        {
+          "id": "rung-canh-quan",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq7-69-1.svg",
+              "caption": "Rừng trong ảnh nguồn ngành nông nghiệp Tuyên Quang",
+              "source": "TQ7",
+              "pdf": 69,
+              "bbox": [
+                224.32,
+                99.76,
+                491.42,
+                299.83
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "sinh-vat-kinh-te",
+          "type": "p",
+          "text": "Nguồn dẫn các loài thực vật, chim, linh trưởng và động vật khác để minh hoạ giá trị nơi sống; nhận diện, mức quý hiếm cần hồ sơ loài và kỳ đánh giá. Số trên 10 000 ha khai thác, trồng mới, trên 900 000 m³ gỗ và trên 35 800 ha chứng chỉ được sách nêu không có mốc thống kê đủ rõ trong đoạn, không coi là kết quả năm hiện tại. Chứng chỉ và tình trạng loài phải kiểm tra riêng.",
+          "source": "TQ7, tr. 69"
+        },
+        {
+          "id": "doc-hien-trang",
+          "type": "question",
+          "text": "Trình bày hiện trạng theo dữ liệu đến 2021: diện tích, che phủ và thông tin trồng mới; đánh dấu chỉ tiêu thiếu năm, dòng có tổng chưa khớp thay vì hoàn thiện bằng đoán.",
+          "source": "TQ7, tr. 70"
+        },
+        {
+          "id": "vai-tro",
+          "type": "p",
+          "text": "Rừng giữ sinh cảnh, tham gia chu trình carbon, điều tiết nước, bảo vệ đất, cảnh quan; rừng sản xuất cung cấp nguyên liệu gỗ, giấy, bột giấy, dăm, ván, viên nén và việc làm. Giá trị môi trường, kinh tế, xã hội cần cân bằng; độ che phủ cao không có nghĩa được giảm trách nhiệm bảo vệ rừng tự nhiên.",
+          "source": "TQ7, tr. 70–71"
+        },
+        {
+          "id": "vai-tro-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq7-71-1.svg",
+              "caption": "Giá trị cảnh quan rừng – Truyền hình Hàm Yên",
+              "source": "TQ7",
+              "pdf": 71,
+              "bbox": [
+                53.86,
+                183.84,
+                270.31,
+                332.38
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq7-71-2.svg",
+              "caption": "Sản xuất, chế biến gỗ – Báo Tuyên Quang",
+              "source": "TQ7",
+              "pdf": 71,
+              "bbox": [
+                272.83,
+                183.84,
+                488.27,
+                331.99
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-vai-tro",
+          "type": "question",
+          "text": "Nêu ví dụ môi trường, sinh kế, sản xuất và du lịch; giải thích mối liên hệ, không khẳng định một khu rừng ngăn được mọi thiên tai.",
+          "source": "TQ7, tr. 71"
+        },
+        {
+          "id": "nguy-co-hau-qua",
+          "type": "p",
+          "text": "Cháy, chặt phá, chuyển đổi và khai thác không phù hợp có thể làm mất hoặc suy giảm chất lượng sinh cảnh dù tổng diện tích báo cáo tăng. Hậu quả liên quan nguồn sống, xói mòn, khả năng giữ nước, nguy cơ lũ, sạt; từng vụ thiên tai còn phụ thuộc mưa, địa chất, địa hình, hạ tầng nên không kết luận chỉ một nguyên nhân khi chưa điều tra.",
+          "source": "TQ7, tr. 71–72"
+        },
+        {
+          "id": "bien-phap",
+          "type": "p",
+          "text": "Nguồn nêu quy hoạch, tuần tra, phòng cháy, giao rừng, khoanh nuôi tái sinh, sinh kế, chi trả dịch vụ môi trường, không khai thác trái phép, bảo tồn loài và du lịch bền vững. Học sinh không tự chữa cháy rừng, bắt người phá rừng hoặc vào hiện trường; báo người lớn, người quản lí từ nơi an toàn.",
+          "source": "TQ7, tr. 72"
+        },
+        {
+          "id": "bao-ve-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq7-71-3.svg",
+              "caption": "Tập huấn phòng cháy rừng – Báo Tuyên Quang",
+              "source": "TQ7",
+              "pdf": 71,
+              "bbox": [
+                269.34,
+                493.14,
+                490.39,
+                632.74
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq7-72-1.svg",
+              "caption": "Kiểm lâm tuần tra – Truyền hình Hàm Yên",
+              "source": "TQ7",
+              "pdf": 72,
+              "bbox": [
+                50.19,
+                432.84,
+                265.62,
+                568.51
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq7-72-2.svg",
+              "caption": "Hướng dẫn trồng rừng – Truyền hình Hàm Yên",
+              "source": "TQ7",
+              "pdf": 72,
+              "bbox": [
+                268.55,
+                431.75,
+                486.14,
+                569.77
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "nguyen-nhan-bien-phap",
+          "type": "question",
+          "text": "Lập chuỗi nguy cơ – hậu quả – biện pháp với hình ảnh, nguồn; nêu người chịu trách nhiệm và việc học sinh có thể hỗ trợ.",
+          "source": "TQ7, tr. 72–73"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "dieu-tra",
+          "type": "question",
+          "text": "Lập nhóm và kế hoạch người thực hiện – nhiệm vụ – nguồn; phiếu nội dung – số liệu – năm, phạm vi – ảnh. Đọc tài liệu, phỏng vấn được phép, tổng hợp và báo cáo; không tự vào vùng rừng nguy hiểm để thu thập.",
+          "source": "TQ7, tr. 73–74"
+        },
+        {
+          "id": "y-tuong",
+          "type": "question",
+          "text": "Xây dựng ý tưởng tuyên truyền: tranh, thi tái chế, tái sử dụng giấy hoặc hình thức khác. Chọn thông điệp đúng, vật liệu an toàn, đối tượng và cách nhận phản hồi.",
+          "source": "TQ7, tr. 74"
+        },
+        {
+          "id": "thuc-hien",
+          "type": "question",
+          "text": "Thực hiện sản phẩm và giới thiệu biện pháp bảo vệ; ghi người làm, nguồn, hoạt động thực tế đã làm. Ảnh trồng cây minh hoạ hoạt động, không tự chứng minh cây sống hoặc diện tích rừng tăng.",
+          "source": "TQ7, tr. 74–75"
+        },
+        {
+          "id": "trong-cay",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq7-75-1.svg",
+              "caption": "Trồng cây trong tư liệu – Báo Tuyên Quang",
+              "source": "TQ7",
+              "pdf": 75,
+              "bbox": [
+                157.7,
+                123.9,
+                383.7,
+                283.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "doan-van",
+          "type": "question",
+          "text": "Viết đoạn 10–15 câu về sự gắn bó của cư dân với rừng, có ví dụ, nguồn hoặc lời kể được đồng ý. Phân biệt trải nghiệm với thông tin đọc được.",
+          "source": "TQ7, tr. 75"
+        },
+        {
+          "id": "nam-viec",
+          "type": "question",
+          "text": "Đề xuất năm việc vừa sức: tiết kiệm giấy, chăm cây phù hợp có hướng dẫn, không mua sản phẩm rừng trái phép, tôn trọng quy định tham quan, chia sẻ thông tin đúng. Ghi kế hoạch và người hỗ trợ; không tự thay hoạt động chuyên môn.",
+          "source": "TQ7, tr. 75"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-ghep-rung",
+      "type": "match",
+      "q": "Ghép mục đích chủ yếu theo nguồn.",
+      "items": [
+        "Đặc dụng",
+        "Phòng hộ",
+        "Sản xuất"
+      ],
+      "choices": [
+        "Cung cấp lâm sản, sinh kế theo quản lí",
+        "Bảo tồn, nghiên cứu và giá trị đặc biệt",
+        "Bảo vệ đất, nước, góp phần hạn chế thiên tai"
+      ],
+      "answer": [
+        "1",
+        "2",
+        "0"
+      ],
+      "source": "TQ7, tr. 67–68",
+      "explain": "Các loại rừng có vai trò giao thoa, phân biệt bằng mục đích chủ yếu."
+    },
+    {
+      "id": "quiz-chat-luong",
+      "type": "tf",
+      "q": "Đọc dữ liệu rừng.",
+      "items": [
+        "Che phủ tăng đủ chứng minh mọi khu rừng đều có chất lượng tốt hơn.",
+        "Cần kiểm tra dòng tổng chưa khớp trước khi tính cơ cấu."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "TQ7, tr. 68–72",
+      "explain": "Diện tích, chất lượng và đa dạng sinh học là các khía cạnh khác nhau."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ rừng và sản phẩm tuyên truyền",
+    "prompt": "Nộp phiếu dữ liệu có năm, phạm vi, nguồn, chuỗi nguyên nhân–biện pháp, sản phẩm tuyên truyền và năm việc phù hợp; chỉ nêu việc đã làm khi có căn cứ.",
+    "source": "TQ7, tr. 67–75",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq7-69-1.svg",
+    "caption": "Rừng trong ảnh nguồn ngành nông nghiệp Tuyên Quang",
+    "source": "TQ7",
+    "pdf": 69,
+    "bbox": [
+      224.32,
+      99.76,
+      491.42,
+      299.83
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ7.9",
+      "source_activity": "TQ7, tr. 67 · Chia sẻ một khu rừng hoặc nơi bảo tồn em biết, nguồn và thời điểm thông tin; chư",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.9",
+      "source_activity": "TQ7, tr. 68 · Kể loại rừng ở nơi sống dựa hồ sơ hoặc người quản lí; phân biệt phân loại theo m",
+      "target": "loai-dia-phuong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.9",
+      "source_activity": "TQ7, tr. 70 · Trình bày hiện trạng theo dữ liệu đến 2021: diện tích, che phủ và thông tin trồn",
+      "target": "doc-hien-trang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.9",
+      "source_activity": "TQ7, tr. 71 · Nêu ví dụ môi trường, sinh kế, sản xuất và du lịch; giải thích mối liên hệ, khôn",
+      "target": "doc-vai-tro",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.9",
+      "source_activity": "TQ7, tr. 72–73 · Lập chuỗi nguy cơ – hậu quả – biện pháp với hình ảnh, nguồn; nêu người chịu trác",
+      "target": "nguyen-nhan-bien-phap",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.9",
+      "source_activity": "TQ7, tr. 73–74 · Lập nhóm và kế hoạch người thực hiện – nhiệm vụ – nguồn; phiếu nội dung – số liệ",
+      "target": "dieu-tra",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.9",
+      "source_activity": "TQ7, tr. 74 · Xây dựng ý tưởng tuyên truyền: tranh, thi tái chế, tái sử dụng giấy hoặc hình th",
+      "target": "y-tuong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.9",
+      "source_activity": "TQ7, tr. 74–75 · Thực hiện sản phẩm và giới thiệu biện pháp bảo vệ; ghi người làm, nguồn, hoạt độ",
+      "target": "thuc-hien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.9",
+      "source_activity": "TQ7, tr. 75 · Viết đoạn 10–15 câu về sự gắn bó của cư dân với rừng, có ví dụ, nguồn hoặc lời k",
+      "target": "doan-van",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.9",
+      "source_activity": "TQ7, tr. 75 · Đề xuất năm việc vừa sức: tiết kiệm giấy, chăm cây phù hợp có hướng dẫn, không m",
+      "target": "nam-viec",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Thân bài kết thúc PDF75; PDF76–78 là thuật ngữ, nguồn ảnh và xuất bản.",
+    "Dòng rừng 2017–2018 có tổng không bằng ba nhóm; chưa dùng tính cơ cấu hoặc đáp án."
+  ]
+}

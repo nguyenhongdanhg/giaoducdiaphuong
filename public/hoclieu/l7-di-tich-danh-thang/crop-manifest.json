@@ -1,0 +1,161 @@
+{
+  "lesson": "l7-di-tich-danh-thang",
+  "images": [
+    {
+      "path": "assets/hg7-35-1.svg",
+      "caption": "Cột cờ Lũng Cú – ảnh Thành Tân",
+      "source": "HG7",
+      "pdf": 35,
+      "bbox": [
+        114.0,
+        476.0,
+        432.0,
+        688.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg7-36-1.svg",
+      "caption": "Sơ đồ nhóm di tích trong sách",
+      "source": "HG7",
+      "pdf": 36,
+      "bbox": [
+        140.0,
+        356.0,
+        410.0,
+        598.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg7-37-1.svg",
+      "caption": "Hang Nà Chảo – ảnh Nguyễn Quang Chung",
+      "source": "HG7",
+      "pdf": 37,
+      "bbox": [
+        116.0,
+        478.0,
+        430.0,
+        688.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg7-38-1.svg",
+      "caption": "Phiến đá chạm khắc Nấm Dẩn – ảnh Trình Năng Chung",
+      "source": "HG7",
+      "pdf": 38,
+      "bbox": [
+        156.0,
+        410.0,
+        392.0,
+        594.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg7-39-1.svg",
+      "caption": "Chuông Bình Lâm – ảnh Nguyễn Quang Chung",
+      "source": "HG7",
+      "pdf": 39,
+      "bbox": [
+        338.0,
+        182.0,
+        460.0,
+        360.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg7-40-1.svg",
+      "caption": "Phố cổ Đồng Văn – ảnh Nguyễn Quang Chung",
+      "source": "HG7",
+      "pdf": 40,
+      "bbox": [
+        118.0,
+        290.0,
+        432.0,
+        498.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg7-41-1.svg",
+      "caption": "Cổng khu Nhà Vương",
+      "source": "HG7",
+      "pdf": 41,
+      "bbox": [
+        108.0,
+        160.0,
+        436.0,
+        364.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg7-41-2.svg",
+      "caption": "Không gian bên trong khu Nhà Vương",
+      "source": "HG7",
+      "pdf": 41,
+      "bbox": [
+        108.0,
+        466.0,
+        436.0,
+        682.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-27-1.svg",
+      "caption": "Chùa Bảo Ninh Sùng Phúc",
+      "source": "TQ7",
+      "pdf": 27,
+      "bbox": [
+        230.01,
+        498.27,
+        491.43,
+        671.42
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-28-1.svg",
+      "caption": "Văn bia Bảo Ninh Sùng Phúc",
+      "source": "TQ7",
+      "pdf": 28,
+      "bbox": [
+        284.14,
+        99.21,
+        487.83,
+        370.94
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-29-1.svg",
+      "caption": "Chùa Phúc Lâm ở Thượng Lâm",
+      "source": "TQ7",
+      "pdf": 29,
+      "bbox": [
+        110.82,
+        511.21,
+        446.81,
+        682.55
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-30-1.svg",
+      "caption": "Tượng gỗ trong chùa Phúc Lâm",
+      "source": "TQ7",
+      "pdf": 30,
+      "bbox": [
+        48.19,
+        322.41,
+        487.56,
+        583.4
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

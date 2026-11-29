@@ -1,0 +1,109 @@
+{
+  "lesson": "l7-tai-nguyen-rung",
+  "images": [
+    {
+      "path": "assets/tq7-67-1.svg",
+      "caption": "Rừng đặc dụng Cham Chu – tư liệu sách GDĐP lớp 6 Tuyên Quang",
+      "source": "TQ7",
+      "pdf": 67,
+      "bbox": [
+        268.0,
+        367.1,
+        494.8,
+        537.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-69-1.svg",
+      "caption": "Rừng trong ảnh nguồn ngành nông nghiệp Tuyên Quang",
+      "source": "TQ7",
+      "pdf": 69,
+      "bbox": [
+        224.32,
+        99.76,
+        491.42,
+        299.83
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-71-1.svg",
+      "caption": "Giá trị cảnh quan rừng – Truyền hình Hàm Yên",
+      "source": "TQ7",
+      "pdf": 71,
+      "bbox": [
+        53.86,
+        183.84,
+        270.31,
+        332.38
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-71-2.svg",
+      "caption": "Sản xuất, chế biến gỗ – Báo Tuyên Quang",
+      "source": "TQ7",
+      "pdf": 71,
+      "bbox": [
+        272.83,
+        183.84,
+        488.27,
+        331.99
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-71-3.svg",
+      "caption": "Tập huấn phòng cháy rừng – Báo Tuyên Quang",
+      "source": "TQ7",
+      "pdf": 71,
+      "bbox": [
+        269.34,
+        493.14,
+        490.39,
+        632.74
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-72-1.svg",
+      "caption": "Kiểm lâm tuần tra – Truyền hình Hàm Yên",
+      "source": "TQ7",
+      "pdf": 72,
+      "bbox": [
+        50.19,
+        432.84,
+        265.62,
+        568.51
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-72-2.svg",
+      "caption": "Hướng dẫn trồng rừng – Truyền hình Hàm Yên",
+      "source": "TQ7",
+      "pdf": 72,
+      "bbox": [
+        268.55,
+        431.75,
+        486.14,
+        569.77
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-75-1.svg",
+      "caption": "Trồng cây trong tư liệu – Báo Tuyên Quang",
+      "source": "TQ7",
+      "pdf": 75,
+      "bbox": [
+        157.7,
+        123.9,
+        383.7,
+        283.0
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

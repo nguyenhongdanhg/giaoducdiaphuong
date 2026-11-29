@@ -1,0 +1,70 @@
+{
+  "lesson": "l7-an-toan-giao-thong",
+  "images": [
+    {
+      "path": "assets/hg7-56-1.svg",
+      "caption": "Cửa ngõ đô thị Hà Giang trong tư liệu – nguồn hagiangtv.vn",
+      "source": "HG7",
+      "pdf": 56,
+      "bbox": [
+        46.0,
+        118.0,
+        264.0,
+        300.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg7-56-2.svg",
+      "caption": "Cung đường vùng cao – ảnh Nguyễn Công Dũng",
+      "source": "HG7",
+      "pdf": 56,
+      "bbox": [
+        282.0,
+        118.0,
+        502.0,
+        300.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg7-56-3.svg",
+      "caption": "Đường vào thôn Kho Tấu trong tư liệu – ảnh Nguyễn Công Dũng",
+      "source": "HG7",
+      "pdf": 56,
+      "bbox": [
+        46.0,
+        366.0,
+        264.0,
+        526.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg7-56-4.svg",
+      "caption": "Đường đi Lũng Cú – ảnh Nguyễn Thế Duy",
+      "source": "HG7",
+      "pdf": 56,
+      "bbox": [
+        282.0,
+        366.0,
+        502.0,
+        526.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg7-57-1.svg",
+      "caption": "Sạt lở Quốc lộ 4C trong tư liệu – ảnh Nguyễn Công Dũng",
+      "source": "HG7",
+      "pdf": 57,
+      "bbox": [
+        70.0,
+        54.0,
+        478.0,
+        284.0
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

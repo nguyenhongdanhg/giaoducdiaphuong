@@ -5969,17 +5969,9 @@
         {
           "pdf": 74,
           "side": ""
-        },
-        {
-          "pdf": 75,
-          "side": ""
-        },
-        {
-          "pdf": 76,
-          "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "checked-body-end-before-appendices",
       "checks": {
         "text": false,
         "media": false,
@@ -6414,21 +6406,9 @@
         {
           "pdf": 75,
           "side": ""
-        },
-        {
-          "pdf": 76,
-          "side": ""
-        },
-        {
-          "pdf": 77,
-          "side": ""
-        },
-        {
-          "pdf": 78,
-          "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "checked-body-end-before-appendices",
       "checks": {
         "text": false,
         "media": false,
