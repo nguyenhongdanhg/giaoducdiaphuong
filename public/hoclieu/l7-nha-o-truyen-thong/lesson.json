@@ -1,0 +1,399 @@
+{
+  "schema": 2,
+  "key": "l7-nha-o-truyen-thong",
+  "grade": 7,
+  "title": "Nhà ở truyền thống và bảo tồn kiến trúc",
+  "topic_id": "L7-nhao",
+  "category": "",
+  "subtitle": "Quan sát kiến trúc, tìm hiểu đời sống và mô phỏng bằng sáng tạo.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG7",
+      "unit": "HG7.3",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 7",
+      "pages": "21–27",
+      "pdf": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận biết hình dáng, cấu tạo, vật liệu một số kiểu nhà; giải thích quan hệ với sinh hoạt, cảnh quan; vẽ hoặc làm mô hình đơn giản, đề xuất bảo tồn có trách nhiệm.",
+          "source": "HG7, tr. 21"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Quan sát nhà Chúng Pủa: hình khối, mái, tường, cửa và vật liệu có thể nhận ra là gì? Phân biệt điều nhìn thấy với điều cần tư liệu hoặc chủ nhà xác nhận.",
+          "source": "HG7, tr. 21"
+        },
+        {
+          "id": "chung-pua",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg7-21-1.svg",
+              "caption": "Nhà cổ Chúng Pủa – ảnh Phan Văn Diện",
+              "source": "HG7",
+              "pdf": 21,
+              "bbox": [
+                46.0,
+                426.0,
+                500.0,
+                672.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "da-dang",
+          "type": "p",
+          "text": "Nguồn giới thiệu nhà trình tường, nhà sàn, nhà đất và công trình giao thoa phong cách. Đây là những ví dụ trong vùng Hà Giang trước sắp xếp; không coi mỗi dân tộc chỉ có một kiểu nhà hoặc mọi nhà hiện nay vẫn giống mô tả.",
+          "source": "HG7, tr. 22"
+        },
+        {
+          "id": "kieu-nha",
+          "type": "table",
+          "head": [
+            "Cộng đồng, ví dụ",
+            "Hình dáng, cấu tạo và vật liệu theo tư liệu"
+          ],
+          "rows": [
+            [
+              "Mông",
+              "Tường đất nện dày, cột gỗ, mái ngói âm dương; ví dụ có cửa chính giữa, ít cửa sổ, gác chứa lương thực, rào đá xếp. Việc tạo khuôn, nện đất, dựng khung, lợp mái thể hiện kĩ năng và sự hợp tác."
+            ],
+            [
+              "Lô Lô",
+              "Ví dụ ba gian, có nhà hai tầng; tường đất nện, khung gỗ, mái ngói; gác chứa đồ, có thể dùng vải phân không gian. Số bậc thang 9–11 là mô tả trong nguồn, không phải quy chuẩn xây dựng."
+            ],
+            [
+              "Tày",
+              "Nhà sàn nâng cao nền sinh hoạt; gầm từng được dùng chứa nông cụ, nuôi vật nuôi. Có nhà hai hoặc bốn mái, vật liệu tranh, cọ, ngói; gian giữa gắn bàn thờ. Mức sàn khoảng 1,8 m và thang chín bậc là ví dụ, quan niệm trong sách."
+            ],
+            [
+              "Giáy",
+              "Có nhà sàn và nhà đất tuỳ địa bàn. Ví dụ khung gỗ, nứa, mái tranh hoặc ngói, ba gian, cửa sổ thoáng; cửa, ban công, cấu kiện có thể trang trí hoa lá, con vật."
+            ]
+          ],
+          "source": "HG7, tr. 22–24"
+        },
+        {
+          "id": "cac-kieu-nha",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg7-22-1.svg",
+              "caption": "Nhà trình tường người Mông trong tư liệu",
+              "source": "HG7",
+              "pdf": 22,
+              "bbox": [
+                94.0,
+                342.0,
+                454.0,
+                552.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-23-1.svg",
+              "caption": "Nhà người Lô Lô trong tư liệu",
+              "source": "HG7",
+              "pdf": 23,
+              "bbox": [
+                120.0,
+                166.0,
+                426.0,
+                358.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-23-2.svg",
+              "caption": "Nhà sàn người Tày trong tư liệu",
+              "source": "HG7",
+              "pdf": 23,
+              "bbox": [
+                120.0,
+                524.0,
+                426.0,
+                704.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-24-1.svg",
+              "caption": "Nhà người Giáy trong tư liệu",
+              "source": "HG7",
+              "pdf": 24,
+              "bbox": [
+                46.0,
+                260.0,
+                500.0,
+                540.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-kieu-nha",
+          "type": "question",
+          "text": "Nêu dấu hiệu nhận diện và so sánh các ví dụ. Cách nâng sàn, làm gác, bố trí gian, chọn vật liệu liên hệ với sinh hoạt và môi trường như thế nào? Điều nào có trong ảnh, điều nào mới là thông tin mô tả?",
+          "source": "HG7, tr. 24"
+        },
+        {
+          "id": "pho-co",
+          "type": "p",
+          "text": "Nguồn mô tả phố cổ Đồng Văn có sự kết hợp kiến trúc bản địa với ảnh hưởng Hoa Nam và quy hoạch thời Pháp. Ví dụ thường có hai tầng, gác thấp, ban công, tường đất nện hoặc gạch, cột gỗ, mái ngói âm dương. Một số nhà cổ người Mông dùng vật liệu gỗ, mái ngói, quy mô lớn hơn; tuổi nhà và tình trạng tu sửa trong sách là thông tin ở thời điểm biên soạn.",
+          "source": "HG7, tr. 25–26"
+        },
+        {
+          "id": "pho-co-va-nha",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg7-25-1.svg",
+              "caption": "Nhà tại phố cổ Đồng Văn",
+              "source": "HG7",
+              "pdf": 25,
+              "bbox": [
+                46.0,
+                246.0,
+                500.0,
+                472.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-26-1.svg",
+              "caption": "Nhà cổ người Mông trong tư liệu Đồng Văn",
+              "source": "HG7",
+              "pdf": 26,
+              "bbox": [
+                70.0,
+                54.0,
+                478.0,
+                328.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "so-sanh-pho",
+          "type": "question",
+          "text": "Nhận xét nhà phố cổ và nhà cổ người Mông; so sánh với nhà trình tường, nhà sàn trong phần trước theo hình khối, mái, tường, cửa, không gian và vật liệu. Nêu bằng chứng, tránh nhận diện dân tộc chỉ dựa ngoại hình một ngôi nhà.",
+          "source": "HG7, tr. 26"
+        },
+        {
+          "id": "nha-cong-dong",
+          "type": "p",
+          "text": "Nhà cộng đồng Nậm Đăm được nguồn ghi xây năm 2016, đưa vào bài như ví dụ vận dụng hình thức truyền thống vào công năng cộng đồng. So sánh ảnh với nhà trình tường về khối nhà, tầng, cửa, thang, màu tường, vật liệu có thể nhận diện; không coi năm 2016 là niên đại mọi nhà trong thôn.",
+          "source": "HG7, tr. 26–27"
+        },
+        {
+          "id": "nam-dam",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg7-27-1.svg",
+              "caption": "Nhà cộng đồng Nậm Đăm – ảnh Vàng Thị Hạnh",
+              "source": "HG7",
+              "pdf": 27,
+              "bbox": [
+                74.0,
+                54.0,
+                472.0,
+                352.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "chu-giai-noi-chup",
+          "type": "source_note",
+          "text": "Các chú thích gốc có thị trấn Mèo Vạc, thị trấn Đồng Văn, thị trấn Yên Phú và huyện Đồng Văn, Bắc Mê, Quản Bạ. Đó là đơn vị hoặc phạm vi trước sắp xếp; ảnh trong bài dùng tên công trình, cộng đồng và địa danh riêng. Chưa gán địa chỉ xã hiện tại cho từng công trình khi chưa đối chiếu chính xác vị trí.",
+          "source": "HG7, tr. 21–27"
+        },
+        {
+          "id": "gia-tri",
+          "type": "p",
+          "text": "Ngôi nhà lưu giữ tri thức vật liệu, kĩ thuật, cách tổ chức sinh hoạt, quan niệm và tình cộng đồng. Bảo tồn cần tôn trọng người đang sống trong nhà, công năng và điều kiện an toàn; không biến ví dụ lịch sử nuôi gia súc dưới sàn hay lấy gỗ rừng thành khuyến nghị thực hành hiện nay.",
+          "source": "HG7, tr. 22–24,27"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "bang-tong-hop",
+          "type": "question",
+          "text": "Lập bảng kiểu nhà – cộng đồng, ví dụ – thành phần cấu tạo – vật liệu – công năng – nguồn. Ghi “chưa rõ” ở chi tiết không đọc được, không điền bằng phỏng đoán.",
+          "source": "HG7, tr. 26"
+        },
+        {
+          "id": "mo-hinh",
+          "type": "question",
+          "text": "Vẽ hoặc làm mô hình từ bìa, giấy báo, giấy màu; chọn kiểu nhà và giải thích dấu hiệu đã mô phỏng. Dùng vật liệu, dụng cụ phù hợp, có người lớn hỗ trợ khi cần; mô hình học tập không phải thiết kế thi công.",
+          "source": "HG7, tr. 27"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "anh-va-cau-chuyen",
+          "type": "question",
+          "text": "Sưu tầm ảnh nhà truyền thống và cảnh quan được phép sử dụng; viết 5–7 câu giới thiệu đặc điểm, ý nghĩa với đời sống, ghi nguồn, nơi chụp nếu đã xác minh. Không công bố địa chỉ riêng tư nếu chủ nhà không đồng ý.",
+          "source": "HG7, tr. 27"
+        },
+        {
+          "id": "bao-ton",
+          "type": "question",
+          "text": "Làm nhóm thuyết trình hoặc áp phích: giá trị cần giữ, nguy cơ có căn cứ, việc học sinh có thể làm, cách hỏi ý kiến cư dân. Không đề xuất tự tu sửa di tích hay tháo cấu kiện nhà cổ.",
+          "source": "HG7, tr. 27"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-nhan-dien",
+      "type": "single",
+      "q": "Ảnh nguồn giới thiệu kiểu nhà nào?",
+      "image": "assets/hg7-23-2.svg",
+      "alt": "Nhà có nền sinh hoạt nâng cao trên hệ cột",
+      "options": [
+        "Nhà sàn người Tày",
+        "Tất cả nhà ở của mọi dân tộc",
+        "Nhà phố hai tầng trong ảnh Đồng Văn"
+      ],
+      "answer": 0,
+      "source": "HG7, tr. 23, hình 4",
+      "explain": "Nhận diện ví dụ bằng ảnh và chú thích, không khái quát mọi nhà của cộng đồng."
+    },
+    {
+      "id": "quiz-bao-ton",
+      "type": "multiple",
+      "q": "Việc nào phù hợp khi giới thiệu nhà truyền thống?",
+      "options": [
+        "Ghi nguồn, xin phép chủ nhà khi cần",
+        "Phân biệt mô tả trong sách với hiện trạng đã xác minh",
+        "Tự tháo cấu kiện mang về làm mô hình"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG7, tr. 26–27",
+      "explain": "Sưu tầm và mô phỏng cần tôn trọng người, tài sản và di sản."
+    }
+  ],
+  "assignment": {
+    "title": "Mô hình và hồ sơ ngôi nhà",
+    "prompt": "Nộp tranh hoặc mô hình kèm bảng đặc điểm, nguồn ảnh, đoạn giới thiệu và đề xuất bảo tồn; phân biệt mô tả lịch sử với thông tin hiện tại.",
+    "source": "HG7, tr. 21–27",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg7-21-1.svg",
+    "caption": "Nhà cổ Chúng Pủa – ảnh Phan Văn Diện",
+    "source": "HG7",
+    "pdf": 21,
+    "bbox": [
+      46.0,
+      426.0,
+      500.0,
+      672.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG7.3",
+      "source_activity": "HG7, tr. 21 · Quan sát nhà Chúng Pủa: hình khối, mái, tường, cửa và vật liệu có thể nhận ra là",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.3",
+      "source_activity": "HG7, tr. 24 · Nêu dấu hiệu nhận diện và so sánh các ví dụ. Cách nâng sàn, làm gác, bố trí gian",
+      "target": "doc-kieu-nha",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.3",
+      "source_activity": "HG7, tr. 26 · Nhận xét nhà phố cổ và nhà cổ người Mông; so sánh với nhà trình tường, nhà sàn t",
+      "target": "so-sanh-pho",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.3",
+      "source_activity": "HG7, tr. 26 · Lập bảng kiểu nhà – cộng đồng, ví dụ – thành phần cấu tạo – vật liệu – công năng",
+      "target": "bang-tong-hop",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.3",
+      "source_activity": "HG7, tr. 27 · Vẽ hoặc làm mô hình từ bìa, giấy báo, giấy màu; chọn kiểu nhà và giải thích dấu ",
+      "target": "mo-hinh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.3",
+      "source_activity": "HG7, tr. 27 · Sưu tầm ảnh nhà truyền thống và cảnh quan được phép sử dụng; viết 5–7 câu giới t",
+      "target": "anh-va-cau-chuyen",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.3",
+      "source_activity": "HG7, tr. 27 · Làm nhóm thuyết trình hoặc áp phích: giá trị cần giữ, nguy cơ có căn cứ, việc họ",
+      "target": "bao-ton",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ]
+}

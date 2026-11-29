@@ -1,0 +1,62 @@
+{
+  "questions": [
+    {
+      "id": "quiz-ghep-dieu-mua",
+      "type": "match",
+      "q": "Ghép điệu múa với cộng đồng được giới thiệu trong nguồn.",
+      "items": [
+        "Múa bát",
+        "Múa bắt ba ba",
+        "Pâng loóng",
+        "Múa khèn"
+      ],
+      "choices": [
+        "Dao",
+        "Mông",
+        "Tày",
+        "Cao Lan"
+      ],
+      "answer": [
+        "2",
+        "0",
+        "3",
+        "1"
+      ],
+      "source": "TQ7, tr. 13–17",
+      "explain": "Ghép các ví dụ trong sách, không nói mỗi cộng đồng chỉ có một điệu múa."
+    },
+    {
+      "id": "quiz-hoc-mua",
+      "type": "multiple",
+      "q": "Cách tìm hiểu phù hợp là gì?",
+      "options": [
+        "Học động tác cơ bản với người hướng dẫn",
+        "Ghi nguồn, phân biệt tiết mục biên đạo với bản truyền thống",
+        "Tự bắt chước biểu diễn trên cọc gần nguồn nhiệt"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ7, tr. 16–18",
+      "explain": "Kĩ thuật biểu diễn chuyên sâu không phải bài tập tự thực hành."
+    },
+    {
+      "id": "quiz-quy-trinh",
+      "type": "order",
+      "q": "Sắp xếp ba bước xây dựng sản phẩm giới thiệu điệu múa theo gợi ý nguồn.",
+      "items": [
+        "Tìm kiếm, kiểm tra thông tin",
+        "Chọn hình thức và làm sản phẩm",
+        "Báo cáo, chia sẻ sản phẩm"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2"
+      ],
+      "source": "TQ7, tr. 18",
+      "explain": "Cần có thông tin trước khi làm sản phẩm và báo cáo."
+    }
+  ]
+}

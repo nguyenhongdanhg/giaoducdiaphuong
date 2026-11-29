@@ -1,0 +1,361 @@
+{
+  "schema": 2,
+  "key": "l7-mua-dan-gian",
+  "grade": 7,
+  "title": "Múa dân gian và truyền dạy nghệ thuật",
+  "topic_id": "L7-nghe-thuat",
+  "category": "",
+  "subtitle": "Từ chuyển động, âm thanh và đạo cụ đến câu chuyện văn hoá.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ7",
+      "unit": "TQ7.2",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 7",
+      "pages": "11–18",
+      "pdf": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Trình bày đặc điểm, ý nghĩa một số điệu múa; nhận biết quan hệ với lao động, lễ hội, nghi lễ; đề xuất hoạt động giữ gìn và giới thiệu có nguồn.",
+          "source": "TQ7, tr. 11"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Kể điệu múa em biết, cộng đồng thực hành và nơi em xem hoặc đọc. Nếu chưa có video được xác định nguồn, chỉ nhận diện qua ảnh, không đoán tiết tấu hay âm thanh từ ảnh tĩnh.",
+          "source": "TQ7, tr. 11"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "khai-quat",
+          "type": "p",
+          "text": "Múa dân gian có thể gắn lao động, sinh hoạt, lễ hội hoặc nghi lễ, biểu đạt ước vọng, tình cảm và bản sắc. Nguồn giới thiệu Tày với sluông trầu, múa bát; Dao với múa bắt ba ba; Cao Lan với xúc tép, pâng loóng; Mông với múa khèn, gậy Sinh tiền. Đây là các ví dụ trong sách về tỉnh trước sắp xếp, không phải danh mục đầy đủ hiện tại.",
+          "source": "TQ7, tr. 11–12"
+        },
+        {
+          "id": "mua-bat",
+          "type": "p",
+          "text": "Múa bát của người Tày trong nguồn gắn hình ảnh ươm tơ, dệt vải. Bát và đũa trở thành đạo cụ, tiếng gõ hoà chuyển động cổ tay, chân, nhịp nhanh chậm; thường có nhóm 6–8 người trong mô tả, không phải số lượng bắt buộc. Điệu múa gợi công sức lao động, mong ước đủ ăn, mặc đẹp và niềm vui cộng đồng.",
+          "source": "TQ7, tr. 13"
+        },
+        {
+          "id": "mua-bat-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq7-13-1.svg",
+              "caption": "Múa bát của người Tày",
+              "source": "TQ7",
+              "pdf": 13,
+              "bbox": [
+                236.18,
+                125.1,
+                499.8,
+                318.44
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "bat-ba-ba",
+          "type": "p",
+          "text": "Nguồn mô tả múa bắt ba ba của người Dao trong lễ Cấp sắc, Tết nhảy, có người dẫn, nhạc cụ gõ và chũm choẹ. Động tác cúi, bước chéo, chuyển hướng, xoay và phối hợp tay chân thể hiện cuộc săn trong diễn xướng nghi lễ. Các góc bước, chuỗi nhịp chi tiết ở bản nguồn dành để đọc đối chiếu, chưa đủ thay hướng dẫn trực tiếp; câu mô tả nhịp đếm trong sách còn cần người thực hành xác nhận.",
+          "source": "TQ7, tr. 14–15"
+        },
+        {
+          "id": "bat-ba-ba-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq7-14-1.svg",
+              "caption": "Múa bắt ba ba của người Dao trong tư liệu",
+              "source": "TQ7",
+              "pdf": 14,
+              "bbox": [
+                48.34,
+                302.35,
+                487.02,
+                495.87
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "pang-loong",
+          "type": "p",
+          "text": "Pâng loóng của người Cao Lan gắn mừng cơm mới, bày tỏ cảm ơn về mùa màng. Động tác ước lệ nối quá trình làm nương, tra hạt, thu hoạch, giã gạo; trống và ống tre tạo thanh âm sôi nổi, có phối hợp nhiều người. Sách vừa diễn đạt là không diễn ra trong nghi lễ, vừa mô tả ý nghĩa tâm linh; cần phân biệt bối cảnh hội cơm mới với các nghi thức cụ thể, tránh kết luận tuyệt đối.",
+          "source": "TQ7, tr. 15–16"
+        },
+        {
+          "id": "pang-loong-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq7-15-1.svg",
+              "caption": "Múa pâng loóng của người Cao Lan",
+              "source": "TQ7",
+              "pdf": 15,
+              "bbox": [
+                49.95,
+                317.69,
+                491.48,
+                530.79
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "mua-khen",
+          "type": "p",
+          "text": "Khèn là nhạc khí hơi đồng thời là đạo cụ; người diễn tấu kết hợp tiếng khèn với bước nhún, đi, quay và các động tác theo lối thực hành. Có khác biệt giữa nhóm người, địa bàn, múa nghi lễ và múa vui; không dùng lời khái quát trong sách để buộc mọi người Mông thổi khèn đều cùng động tác. Điệu múa gắn cội nguồn, giao lưu và đời sống tinh thần.",
+          "source": "TQ7, tr. 16–17"
+        },
+        {
+          "id": "mua-khen-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq7-16-1.svg",
+              "caption": "Múa khèn của người Mông",
+              "source": "TQ7",
+              "pdf": 16,
+              "bbox": [
+                300.79,
+                244.21,
+                487.17,
+                482.04
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "thuc-hanh-co-huong-dan",
+          "type": "source_note",
+          "text": "Nguồn có mô tả lộn người, đứng cọc, biểu diễn gần chảo nóng. Giữ thông tin này ở mức nhận biết kĩ thuật biểu diễn được sách kể; không chuyển thành bài tập học sinh. Chỉ tập động tác cơ bản phù hợp khi có người hướng dẫn, không dùng vật sắc, nền cao hoặc nguồn nhiệt. Phần nghi lễ được tìm hiểu với sự tôn trọng, không yêu cầu tái hiện.",
+          "source": "TQ7, tr. 14–16"
+        },
+        {
+          "id": "bao-ton",
+          "type": "p",
+          "text": "Nguồn nêu câu lạc bộ, đội văn nghệ, trường học, hội diễn, nghệ nhân truyền dạy, tác phẩm biên đạo từ chất liệu dân gian và biểu dương người có đóng góp. Khi giới thiệu hiện trạng ở nơi mình sống, cần kiểm tra hoạt động đang diễn ra, người thực hành và thời điểm; tiết mục sân khấu sáng tạo nên ghi rõ khác bản truyền thống.",
+          "source": "TQ7, tr. 12,17"
+        },
+        {
+          "id": "bang-dieu-mua",
+          "type": "question",
+          "text": "Lập bảng tên điệu múa – cộng đồng – bối cảnh – động tác, nhạc cụ, đạo cụ – nội dung, ý nghĩa – nguồn. Với thông tin chưa kiểm chứng, đặt câu hỏi cho nghệ nhân thay vì tự điền.",
+          "source": "TQ7, tr. 17"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "viet-y-nghia",
+          "type": "question",
+          "text": "Viết đoạn văn về ý nghĩa múa dân gian, đưa ví dụ cụ thể từ bài hoặc từ trải nghiệm có nguồn; tránh chỉ liệt kê tên.",
+          "source": "TQ7, tr. 17"
+        },
+        {
+          "id": "viec-nen-lam",
+          "type": "question",
+          "text": "Chia sẻ việc có thể làm: học với nghệ nhân, tìm hiểu lời giới thiệu, tham gia câu lạc bộ, ghi chép được phép, giới thiệu có nguồn; tôn trọng quyền hình ảnh, tập quán và giới hạn an toàn.",
+          "source": "TQ7, tr. 17"
+        },
+        {
+          "id": "clb",
+          "type": "question",
+          "text": "Thôn dự kiến lập câu lạc bộ nhưng ít bạn nhỏ đăng kí. Em sẽ hỏi lí do thế nào, giới thiệu lợi ích, tổ chức buổi trải nghiệm phù hợp và mời tự nguyện ra sao? Không gây áp lực, không ép các bạn biểu diễn để chứng tỏ bản sắc.",
+          "source": "TQ7, tr. 17"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "ho-so-dieu-mua",
+          "type": "question",
+          "text": "Tìm hiểu một điệu múa qua người am hiểu, bảo tàng, thư viện hoặc nguồn số xác định tác giả. Chọn video, bài trình chiếu, sách ảnh hoặc áp phích; ghi nguồn, thời điểm, sự đồng ý khi ghi hình. Báo cáo bằng thuyết trình, triển lãm hoặc trình chiếu; chỉ trình diễn động tác được hướng dẫn phù hợp.",
+          "source": "TQ7, tr. 18"
+        },
+        {
+          "id": "truyen-day",
+          "type": "question",
+          "text": "Giới thiệu hoạt động khôi phục, truyền dạy tại nơi sống: ai tổ chức, cộng đồng nào, hoạt động gì, bằng chứng và kết quả, điều còn cần hỗ trợ. Nếu chưa tìm được hoạt động, đề xuất có căn cứ thay vì viết như đã thực hiện.",
+          "source": "TQ7, tr. 18"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-ghep-dieu-mua",
+      "type": "match",
+      "q": "Ghép điệu múa với cộng đồng được giới thiệu trong nguồn.",
+      "items": [
+        "Múa bát",
+        "Múa bắt ba ba",
+        "Pâng loóng",
+        "Múa khèn"
+      ],
+      "choices": [
+        "Dao",
+        "Mông",
+        "Tày",
+        "Cao Lan"
+      ],
+      "answer": [
+        "2",
+        "0",
+        "3",
+        "1"
+      ],
+      "source": "TQ7, tr. 13–17",
+      "explain": "Ghép các ví dụ trong sách, không nói mỗi cộng đồng chỉ có một điệu múa."
+    },
+    {
+      "id": "quiz-hoc-mua",
+      "type": "multiple",
+      "q": "Cách tìm hiểu phù hợp là gì?",
+      "options": [
+        "Học động tác cơ bản với người hướng dẫn",
+        "Ghi nguồn, phân biệt tiết mục biên đạo với bản truyền thống",
+        "Tự bắt chước biểu diễn trên cọc gần nguồn nhiệt"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ7, tr. 16–18",
+      "explain": "Kĩ thuật biểu diễn chuyên sâu không phải bài tập tự thực hành."
+    },
+    {
+      "id": "quiz-quy-trinh",
+      "type": "order",
+      "q": "Sắp xếp ba bước xây dựng sản phẩm giới thiệu điệu múa theo gợi ý nguồn.",
+      "items": [
+        "Tìm kiếm, kiểm tra thông tin",
+        "Chọn hình thức và làm sản phẩm",
+        "Báo cáo, chia sẻ sản phẩm"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2"
+      ],
+      "source": "TQ7, tr. 18",
+      "explain": "Cần có thông tin trước khi làm sản phẩm và báo cáo."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ giới thiệu và kế hoạch truyền dạy",
+    "prompt": "Nộp sản phẩm giới thiệu điệu múa, bảng đặc điểm, nguồn và một đề xuất hoạt động phù hợp lứa tuổi; không yêu cầu tái hiện nghi lễ hoặc kĩ thuật nguy hiểm.",
+    "source": "TQ7, tr. 11–18",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq7-13-1.svg",
+    "caption": "Múa bát của người Tày",
+    "source": "TQ7",
+    "pdf": 13,
+    "bbox": [
+      236.18,
+      125.1,
+      499.8,
+      318.44
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ7.2",
+      "source_activity": "TQ7, tr. 11 · Kể điệu múa em biết, cộng đồng thực hành và nơi em xem hoặc đọc. Nếu chưa có vid",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.2",
+      "source_activity": "TQ7, tr. 17 · Lập bảng tên điệu múa – cộng đồng – bối cảnh – động tác, nhạc cụ, đạo cụ – nội d",
+      "target": "bang-dieu-mua",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.2",
+      "source_activity": "TQ7, tr. 17 · Viết đoạn văn về ý nghĩa múa dân gian, đưa ví dụ cụ thể từ bài hoặc từ trải nghi",
+      "target": "viet-y-nghia",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.2",
+      "source_activity": "TQ7, tr. 17 · Chia sẻ việc có thể làm: học với nghệ nhân, tìm hiểu lời giới thiệu, tham gia câ",
+      "target": "viec-nen-lam",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.2",
+      "source_activity": "TQ7, tr. 17 · Thôn dự kiến lập câu lạc bộ nhưng ít bạn nhỏ đăng kí. Em sẽ hỏi lí do thế nào, g",
+      "target": "clb",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.2",
+      "source_activity": "TQ7, tr. 18 · Tìm hiểu một điệu múa qua người am hiểu, bảo tàng, thư viện hoặc nguồn số xác đị",
+      "target": "ho-so-dieu-mua",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.2",
+      "source_activity": "TQ7, tr. 18 · Giới thiệu hoạt động khôi phục, truyền dạy tại nơi sống: ai tổ chức, cộng đồng n",
+      "target": "truyen-day",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Nhịp mô tả múa bắt ba ba và diễn đạt nghi lễ pâng loóng cần nghệ nhân xác nhận; không đưa thành đáp án kĩ thuật."
+  ]
+}

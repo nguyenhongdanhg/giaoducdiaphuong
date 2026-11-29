@@ -1,0 +1,35 @@
+{
+  "questions": [
+    {
+      "id": "quiz-nhan-dien",
+      "type": "single",
+      "q": "Ảnh nguồn giới thiệu kiểu nhà nào?",
+      "image": "assets/hg7-23-2.svg",
+      "alt": "Nhà có nền sinh hoạt nâng cao trên hệ cột",
+      "options": [
+        "Nhà sàn người Tày",
+        "Tất cả nhà ở của mọi dân tộc",
+        "Nhà phố hai tầng trong ảnh Đồng Văn"
+      ],
+      "answer": 0,
+      "source": "HG7, tr. 23, hình 4",
+      "explain": "Nhận diện ví dụ bằng ảnh và chú thích, không khái quát mọi nhà của cộng đồng."
+    },
+    {
+      "id": "quiz-bao-ton",
+      "type": "multiple",
+      "q": "Việc nào phù hợp khi giới thiệu nhà truyền thống?",
+      "options": [
+        "Ghi nguồn, xin phép chủ nhà khi cần",
+        "Phân biệt mô tả trong sách với hiện trạng đã xác minh",
+        "Tự tháo cấu kiện mang về làm mô hình"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG7, tr. 26–27",
+      "explain": "Sưu tầm và mô phỏng cần tôn trọng người, tài sản và di sản."
+    }
+  ]
+}

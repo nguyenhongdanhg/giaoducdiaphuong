@@ -1,0 +1,57 @@
+{
+  "lesson": "l7-mua-dan-gian",
+  "images": [
+    {
+      "path": "assets/tq7-13-1.svg",
+      "caption": "Múa bát của người Tày",
+      "source": "TQ7",
+      "pdf": 13,
+      "bbox": [
+        236.18,
+        125.1,
+        499.8,
+        318.44
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-14-1.svg",
+      "caption": "Múa bắt ba ba của người Dao trong tư liệu",
+      "source": "TQ7",
+      "pdf": 14,
+      "bbox": [
+        48.34,
+        302.35,
+        487.02,
+        495.87
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-15-1.svg",
+      "caption": "Múa pâng loóng của người Cao Lan",
+      "source": "TQ7",
+      "pdf": 15,
+      "bbox": [
+        49.95,
+        317.69,
+        491.48,
+        530.79
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-16-1.svg",
+      "caption": "Múa khèn của người Mông",
+      "source": "TQ7",
+      "pdf": 16,
+      "bbox": [
+        300.79,
+        244.21,
+        487.17,
+        482.04
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

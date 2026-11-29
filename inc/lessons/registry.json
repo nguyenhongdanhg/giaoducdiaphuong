@@ -1237,6 +1237,54 @@
       "enabled": true,
       "topic_id": "L7-vanhoc",
       "order": 2
+    },
+    {
+      "key": "l7-nha-o-truyen-thong",
+      "grade": 7,
+      "group": "L7-nhao",
+      "title": "Nhà ở truyền thống và bảo tồn kiến trúc",
+      "asset_path": "/hoclieu/l7-nha-o-truyen-thong/",
+      "renderer": "structured",
+      "replace_title_pattern": "Nhà ở truyền thống và bảo tồn kiến trúc",
+      "source_units": [
+        "HG7.3"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L7-nhao",
+      "order": 3
+    },
+    {
+      "key": "l7-le-hoi",
+      "grade": 7,
+      "group": "L7-lehoi",
+      "title": "Lễ hội và giá trị văn hoá cộng đồng",
+      "asset_path": "/hoclieu/l7-le-hoi/",
+      "renderer": "structured",
+      "replace_title_pattern": "Lễ hội và giá trị văn hoá cộng đồng",
+      "source_units": [
+        "HG7.4"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L7-lehoi",
+      "order": 4
+    },
+    {
+      "key": "l7-mua-dan-gian",
+      "grade": 7,
+      "group": "L7-nghethuat",
+      "title": "Múa dân gian và truyền dạy nghệ thuật",
+      "asset_path": "/hoclieu/l7-mua-dan-gian/",
+      "renderer": "structured",
+      "replace_title_pattern": "Múa dân gian và truyền dạy nghệ thuật",
+      "source_units": [
+        "TQ7.2"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L7-nghe-thuat",
+      "order": 5
     }
   ]
 }

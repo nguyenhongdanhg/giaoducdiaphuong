@@ -1,0 +1,41 @@
+{
+  "questions": [
+    {
+      "id": "quiz-ghep-le-hoi",
+      "type": "match",
+      "q": "Ghép dấu hiệu được nhấn mạnh trong bài với lễ hội.",
+      "items": [
+        "Vạch luống cày đầu năm",
+        "Trống đồng, đàn nhị trong nghi thức xin mưa",
+        "Hội xuân cầu phúc của người Mông"
+      ],
+      "choices": [
+        "Gầu tào",
+        "Lồng tồng",
+        "Cầu mưa Lô Lô"
+      ],
+      "answer": [
+        "1",
+        "2",
+        "0"
+      ],
+      "source": "HG7, tr. 29–33",
+      "explain": "Đây là dấu hiệu theo mô tả của nguồn, không kết luận mọi lễ hội ở mọi nơi giống nhau."
+    },
+    {
+      "id": "quiz-lich-hoi",
+      "type": "tf",
+      "q": "Đánh giá thông tin lịch lễ hội.",
+      "items": [
+        "Khoảng thời gian trong sách tự động là lịch chính thức năm nay.",
+        "Cần đọc điều kiện tổ chức và kiểm tra thông báo hiện tại."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "HG7, tr. 29–32",
+      "explain": "Đặc biệt lễ Cầu mưa trong nguồn phụ thuộc điều kiện thời tiết."
+    }
+  ]
+}

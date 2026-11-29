@@ -39,4 +39,4 @@ Không đưa toàn bộ PDF, OCR hoặc kho sách nguồn vào thay đổi này.
 
 ## Đợt lớp 7 đang thực hiện – 29/11/2026
 
-Đã biên tập kiểm thử hai bài lịch sử và tục ngữ–ca dao, đối chiếu 4/19 đơn vị nguồn (HG7.1, HG7.2, TQ7.1, TQ7.3), 12 ảnh crop, 6 câu hỏi tương tác cùng các hoạt động mở và bài nộp. Chưa kích hoạt thay thế cả lớp 7. Các lớp 8–11 và phần còn lại lớp 12 còn đang chờ biên tập; không coi đợt này là hoàn tất. Việc đẩy GitHub không xác nhận đã triển khai trên hosting.
+Đã biên tập kiểm thử 5 bài: lịch sử, tục ngữ–ca dao, nhà ở truyền thống, lễ hội và múa dân gian; đối chiếu 7/19 đơn vị nguồn, 32 ảnh crop, 13 câu hỏi tương tác cùng các hoạt động mở và bài nộp. Chưa kích hoạt thay thế cả lớp 7. Các lớp 8–11 và phần còn lại lớp 12 còn chờ biên tập; không coi đợt này là hoàn tất. Đẩy GitHub không xác nhận đã triển khai hosting.

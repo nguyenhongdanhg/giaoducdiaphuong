@@ -1,0 +1,409 @@
+{
+  "schema": 2,
+  "key": "l7-le-hoi",
+  "grade": 7,
+  "title": "Lễ hội và giá trị văn hoá cộng đồng",
+  "topic_id": "L7-lehoi",
+  "category": "",
+  "subtitle": "Khám phá lễ hội bằng hiểu biết, tôn trọng và ứng xử văn minh.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG7",
+      "unit": "HG7.4",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 7",
+      "pages": "28–34",
+      "pdf": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Giới thiệu Lồng tồng, Cầu mưa, Gầu tào qua mục đích, hoạt động, ý nghĩa; so sánh và lựa chọn cách giữ gìn giá trị văn hoá, ứng xử văn minh.",
+          "source": "HG7, tr. 28"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Quan sát ảnh diễn tấu trống đồng: em biết nhạc cụ, sinh hoạt nào? Chia sẻ lễ hội từng dự hoặc đọc, phân biệt trải nghiệm với thông tin nghe kể; chỉ từ một nhạc cụ chưa đủ kết luận tên lễ hội.",
+          "source": "HG7, tr. 28"
+        },
+        {
+          "id": "trong-dong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg7-28-1.svg",
+              "caption": "Diễn tấu trống đồng trong lễ hội – ảnh Nguyễn Công Dũng",
+              "source": "HG7",
+              "pdf": 28,
+              "bbox": [
+                118.0,
+                376.0,
+                432.0,
+                562.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "long-tong",
+          "type": "p",
+          "text": "Lồng tồng, nghĩa là xuống đồng, gắn cư dân nông nghiệp Tày, Nùng và ước vọng mùa màng, cuộc sống no ấm. Nguồn ghi dịp đầu xuân, khoảng mồng 3–15 tháng Giêng âm lịch; đó là khoảng thời gian mô tả trong sách, không phải lịch tổ chức được xác nhận cho năm hiện tại.",
+          "source": "HG7, tr. 28–29"
+        },
+        {
+          "id": "long-tong-hoat-dong",
+          "type": "p",
+          "text": "Phần lễ chuẩn bị sản vật, hạt giống, nước và cây nêu, sau nghi thức có vạch luống cày đầu năm. Phần hội có ném còn, đẩy gậy, kéo co, đánh yến, đánh quay, thi cày cấy, hát đối đáp. Quan niệm quả còn qua vòng đem may mắn là tín ngưỡng được giới thiệu, không phải quan hệ nhân quả dự báo mùa vụ. Then, Sli, Lượn và trò chơi tạo dịp gặp gỡ, giao lưu.",
+          "source": "HG7, tr. 29–30"
+        },
+        {
+          "id": "long-tong-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg7-29-1.svg",
+              "caption": "Vạch luống cày đầu năm trong lễ Lồng tồng",
+              "source": "HG7",
+              "pdf": 29,
+              "bbox": [
+                78.0,
+                284.0,
+                466.0,
+                542.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-30-1.svg",
+              "caption": "Ném còn",
+              "source": "HG7",
+              "pdf": 30,
+              "bbox": [
+                46.0,
+                90.0,
+                266.0,
+                252.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-30-2.svg",
+              "caption": "Đẩy gậy",
+              "source": "HG7",
+              "pdf": 30,
+              "bbox": [
+                282.0,
+                90.0,
+                502.0,
+                252.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-long-tong",
+          "type": "question",
+          "text": "Lễ hội gắn tín ngưỡng nào? Phân biệt hoạt động lễ và hội, nêu ý nghĩa; chọn hoạt động em ấn tượng, giải thích bằng dẫn chứng.",
+          "source": "HG7, tr. 30"
+        },
+        {
+          "id": "cau-mua",
+          "type": "p",
+          "text": "Lễ Cầu mưa của người Lô Lô được sách mô tả trong vùng cao nguyên đá, gắn mong muốn đủ nước, mùa màng tốt. Nguồn nêu nửa đầu tháng Ba âm lịch nhưng đồng thời nói không phải năm nào cũng tổ chức, còn tuỳ thời tiết, nhu cầu cộng đồng; vì vậy không công bố thành lịch cố định hằng năm.",
+          "source": "HG7, tr. 30–31"
+        },
+        {
+          "id": "cau-mua-hoat-dong",
+          "type": "p",
+          "text": "Cộng đồng mời người uy tín làm chủ lễ, chuẩn bị sản vật, trống đồng và đàn nhị. Nguồn mô tả nghi thức tại bãi đất gần nương, lời khấn bằng tiếng Lô Lô hoà nhạc cụ; sau đó giao lưu, múa hát, liên hoan. Tìm hiểu ở góc độ văn hoá và tín ngưỡng, không hướng dẫn học sinh tái hiện nghi lễ hay cầm vật sắc nhọn.",
+          "source": "HG7, tr. 31"
+        },
+        {
+          "id": "cau-mua-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg7-31-1.svg",
+              "caption": "Phụ nữ Lô Lô tham gia lễ Cầu mưa",
+              "source": "HG7",
+              "pdf": 31,
+              "bbox": [
+                116.0,
+                332.0,
+                430.0,
+                540.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "cau-mua-y-nghia",
+          "type": "p",
+          "text": "Trang phục, nhạc cụ, làn điệu và điệu múa thể hiện thẩm mĩ, kĩ năng của cộng đồng. Lễ hội còn tạo dịp tụ họp, trao đổi kinh nghiệm sản xuất và giao lưu giữa các nhóm cư dân. Không hiểu lễ cầu có khả năng thay thế dự báo, cấp nước hoặc biện pháp thích ứng hạn hán.",
+          "source": "HG7, tr. 31"
+        },
+        {
+          "id": "hoi-cau-mua",
+          "type": "question",
+          "text": "Giới thiệu mục đích, hoạt động, ý nghĩa lễ Cầu mưa. Khi hai đoạn nguồn nói “thường vào tháng Ba” và “không phải năm nào cũng tổ chức”, em cần diễn đạt lịch thế nào cho chính xác? Em ấn tượng điều gì, vì sao?",
+          "source": "HG7, tr. 31–32"
+        },
+        {
+          "id": "gau-tao",
+          "type": "p",
+          "text": "Nguồn mô tả Gầu tào khởi từ mong ước gia đình, rồi mở rộng thành hội xuân cầu phúc, sức khoẻ, mùa màng, bình yên cho bản làng. Khoảng mồng 1–rằm tháng Giêng âm lịch được nêu như tập quán ở nguồn; lịch thực tế cần thông báo của ban tổ chức.",
+          "source": "HG7, tr. 32"
+        },
+        {
+          "id": "gau-tao-hoat-dong",
+          "type": "p",
+          "text": "Phần lễ có dựng nêu và sản vật, hạt giống; phần hội có hát giao duyên, múa khèn, sáo, gậy Sinh tiền, thi đẩy gậy, đánh cù, đánh yến, thêu, giã bánh, đan quẩy tấu và các hoạt động khác. Đây là mô tả trong sách, không quy định nữ hoặc nam chỉ được làm một nhóm việc. Cộng đồng và khách tham dự cùng giao lưu, vui xuân.",
+          "source": "HG7, tr. 32–33"
+        },
+        {
+          "id": "gau-tao-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg7-32-1.svg",
+              "caption": "Lễ vật trong lễ Gầu tào – nguồn H’Mông Village",
+              "source": "HG7",
+              "pdf": 32,
+              "bbox": [
+                249.0,
+                465.0,
+                501.0,
+                619.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-33-1.svg",
+              "caption": "Trình diễn trong lễ Gầu tào – tư liệu Sở Văn hoá, Thể thao và Du lịch Hà Giang",
+              "source": "HG7",
+              "pdf": 33,
+              "bbox": [
+                96.0,
+                140.0,
+                450.0,
+                390.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-33-2.svg",
+              "caption": "Cuộc thi từ hoạt động đời sống – ảnh Nguyễn Công Dũng",
+              "source": "HG7",
+              "pdf": 33,
+              "bbox": [
+                96.0,
+                442.0,
+                450.0,
+                684.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-gau-tao",
+          "type": "question",
+          "text": "Nêu mục đích, hoạt động, ý nghĩa của Gầu tào; hoạt động nào thể hiện kĩ năng lao động, nghệ thuật, cộng đồng? Lí giải điều em ấn tượng.",
+          "source": "HG7, tr. 34"
+        },
+        {
+          "id": "pham-vi-nguon",
+          "type": "source_note",
+          "text": "Các mô tả trong sách thuộc vùng Hà Giang trước sắp xếp. Tên huyện dùng xác định vùng phân bố truyền thống, không phải địa chỉ hành chính hiện hành. Bài này không gán vị trí xã mới hay lịch hội hiện tại khi chưa có dữ liệu tương ứng.",
+          "source": "HG7, tr. 28–34"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "bang-le-hoi",
+          "type": "question",
+          "text": "Lập bảng ba lễ hội: thời gian theo nguồn và điều kiện tổ chức, cộng đồng, mục đích, phần lễ, phần hội, ý nghĩa. Chỉ ra điểm chung về ước vọng nông nghiệp, đoàn kết và nét riêng của từng lễ.",
+          "source": "HG7, tr. 34"
+        },
+        {
+          "id": "bao-ton",
+          "type": "question",
+          "text": "Đề xuất cách giữ gìn tiếng nói, âm nhạc, trò chơi, kĩ năng, tri thức và vai trò cộng đồng. Phân biệt bảo tồn với sao chép nghi thức bất chấp an toàn, môi trường hoặc ý kiến người thực hành.",
+          "source": "HG7, tr. 34"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "gioi-thieu-hoi",
+          "type": "question",
+          "text": "Viết hoặc trình bày về lễ hội địa phương em, ghi rõ nguồn, ngày tìm hiểu, người cung cấp thông tin; muốn ghi lịch, nơi tổ chức hiện tại cần thông báo có thẩm quyền. Nếu chỉ có tư liệu sách, giới thiệu là mô tả tại thời điểm biên soạn.",
+          "source": "HG7, tr. 34"
+        },
+        {
+          "id": "van-minh",
+          "type": "question",
+          "text": "Tìm hiểu hoạt động cần bảo tồn và hành vi cần thay đổi dựa trên tác động cụ thể: vệ sinh, an toàn, lãng phí, ép buộc, tôn trọng người khác. Không mặc nhiên gọi tín ngưỡng, trang phục hoặc tập quán khác mình là hủ tục; trao đổi với giáo viên và cộng đồng bằng thái độ tôn trọng.",
+          "source": "HG7, tr. 34"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-ghep-le-hoi",
+      "type": "match",
+      "q": "Ghép dấu hiệu được nhấn mạnh trong bài với lễ hội.",
+      "items": [
+        "Vạch luống cày đầu năm",
+        "Trống đồng, đàn nhị trong nghi thức xin mưa",
+        "Hội xuân cầu phúc của người Mông"
+      ],
+      "choices": [
+        "Gầu tào",
+        "Lồng tồng",
+        "Cầu mưa Lô Lô"
+      ],
+      "answer": [
+        "1",
+        "2",
+        "0"
+      ],
+      "source": "HG7, tr. 29–33",
+      "explain": "Đây là dấu hiệu theo mô tả của nguồn, không kết luận mọi lễ hội ở mọi nơi giống nhau."
+    },
+    {
+      "id": "quiz-lich-hoi",
+      "type": "tf",
+      "q": "Đánh giá thông tin lịch lễ hội.",
+      "items": [
+        "Khoảng thời gian trong sách tự động là lịch chính thức năm nay.",
+        "Cần đọc điều kiện tổ chức và kiểm tra thông báo hiện tại."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "HG7, tr. 29–32",
+      "explain": "Đặc biệt lễ Cầu mưa trong nguồn phụ thuộc điều kiện thời tiết."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ giới thiệu lễ hội",
+    "prompt": "Nộp bảng so sánh và bài giới thiệu có nguồn, hình ảnh được phép dùng, thời điểm thông tin; đề xuất việc giữ gìn và một việc ứng xử văn minh có căn cứ.",
+    "source": "HG7, tr. 28–34",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg7-29-1.svg",
+    "caption": "Vạch luống cày đầu năm trong lễ Lồng tồng",
+    "source": "HG7",
+    "pdf": 29,
+    "bbox": [
+      78.0,
+      284.0,
+      466.0,
+      542.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG7.4",
+      "source_activity": "HG7, tr. 28 · Quan sát ảnh diễn tấu trống đồng: em biết nhạc cụ, sinh hoạt nào? Chia sẻ lễ hội",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.4",
+      "source_activity": "HG7, tr. 30 · Lễ hội gắn tín ngưỡng nào? Phân biệt hoạt động lễ và hội, nêu ý nghĩa; chọn hoạt",
+      "target": "hoi-long-tong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.4",
+      "source_activity": "HG7, tr. 31–32 · Giới thiệu mục đích, hoạt động, ý nghĩa lễ Cầu mưa. Khi hai đoạn nguồn nói “thườ",
+      "target": "hoi-cau-mua",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.4",
+      "source_activity": "HG7, tr. 34 · Nêu mục đích, hoạt động, ý nghĩa của Gầu tào; hoạt động nào thể hiện kĩ năng lao",
+      "target": "hoi-gau-tao",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.4",
+      "source_activity": "HG7, tr. 34 · Lập bảng ba lễ hội: thời gian theo nguồn và điều kiện tổ chức, cộng đồng, mục đí",
+      "target": "bang-le-hoi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.4",
+      "source_activity": "HG7, tr. 34 · Đề xuất cách giữ gìn tiếng nói, âm nhạc, trò chơi, kĩ năng, tri thức và vai trò ",
+      "target": "bao-ton",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.4",
+      "source_activity": "HG7, tr. 34 · Viết hoặc trình bày về lễ hội địa phương em, ghi rõ nguồn, ngày tìm hiểu, người ",
+      "target": "gioi-thieu-hoi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.4",
+      "source_activity": "HG7, tr. 34 · Tìm hiểu hoạt động cần bảo tồn và hành vi cần thay đổi dựa trên tác động cụ thể:",
+      "target": "van-minh",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Sửa mâu thuẫn diễn đạt lịch Cầu mưa: khoảng thời gian truyền thống không đồng nghĩa tổ chức hằng năm."
+  ]
+}
