@@ -1,0 +1,626 @@
+{
+  "updated": "2025-10-01",
+  "source": "Báo Tuyên Quang / ONECMS",
+  "rows": [
+    {
+      "name": "Phường An Tường",
+      "secretary": "Nguyễn Đình Trung",
+      "chair": "Đỗ Đình Đạt"
+    },
+    {
+      "name": "Xã Bạch Đích",
+      "secretary": "Hoàng Anh Tuấn",
+      "chair": "Vi Trung Viết"
+    },
+    {
+      "name": "Xã Bạch Ngọc",
+      "secretary": "Thiều Văn Bốn",
+      "chair": "Phạm Tiến Duật"
+    },
+    {
+      "name": "Xã Bạch Xa",
+      "secretary": "Tống Xuân Quang",
+      "chair": "Đoàn Cải Lương"
+    },
+    {
+      "name": "Xã Bản Máy",
+      "secretary": "Lù Văn Chung",
+      "chair": "Nguyễn Quang Duẩn"
+    },
+    {
+      "name": "Xã Bắc Mê",
+      "secretary": "Phạm Thị Hồng Yên",
+      "chair": "Lý Hải Vĩnh"
+    },
+    {
+      "name": "Xã Bắc Quang",
+      "secretary": "Phan Ngọc Hiệp",
+      "chair": "Hà Mạnh Thắng"
+    },
+    {
+      "name": "Xã Bằng Hành",
+      "secretary": "Lý Hồng Quang",
+      "chair": "Nguyễn Bá Tuấn"
+    },
+    {
+      "name": "Xã Bằng Lang",
+      "secretary": "Tăng Trung In",
+      "chair": "Nguyễn Thị Túc"
+    },
+    {
+      "name": "Xã Bình An",
+      "secretary": "Trịnh Văn Năm",
+      "chair": "Ma Văn Lâm"
+    },
+    {
+      "name": "Xã Bình Ca",
+      "secretary": "Dương Văn Hòa",
+      "chair": "Lưu Thị Lan Hương"
+    },
+    {
+      "name": "Phường Bình Thuận",
+      "secretary": "Phạm Thị Kiều Trang",
+      "chair": "Nguyễn Hồng Quân"
+    },
+    {
+      "name": "Xã Bình Xa",
+      "secretary": "Ma Văn Giáo",
+      "chair": "Trần Danh Tuyên"
+    },
+    {
+      "name": "Xã Cán Tỷ",
+      "secretary": "Phạm Ngọc Pha",
+      "chair": "Vi Ngọc Tình"
+    },
+    {
+      "name": "Xã Cao Bồ",
+      "secretary": "Nguyễn Văn Châu",
+      "chair": "Nguyễn Văn Dương"
+    },
+    {
+      "name": "Xã Chiêm Hóa",
+      "secretary": "Lý Đỗ Thành Quang",
+      "chair": "Lý Đỗ Thành Quang"
+    },
+    {
+      "name": "Xã Côn Lôn",
+      "secretary": "Nguyễn Trọng Đoan",
+      "chair": "Hoàng Văn Hiếu"
+    },
+    {
+      "name": "Xã Du Già",
+      "secretary": "Sính Phái Chơ",
+      "chair": "Nguyễn Đình Phúc"
+    },
+    {
+      "name": "Xã Đồng Tâm",
+      "secretary": "Thèn Văn Quân",
+      "chair": "Lục Hải Xuyến"
+    },
+    {
+      "name": "Xã Đông Thọ",
+      "secretary": "Phạm Hữu Tân",
+      "chair": "Nguyễn Thanh Tùng"
+    },
+    {
+      "name": "Xã Đồng Văn",
+      "secretary": "Nguyễn Tiến Dũng",
+      "chair": "Phạm Đức Nam"
+    },
+    {
+      "name": "Xã Đồng Yên",
+      "secretary": "Phạm Hồng Thanh",
+      "chair": "Nguyễn Thành Chung"
+    },
+    {
+      "name": "Xã Đường Hồng",
+      "secretary": "Trần Mạnh Tuyên",
+      "chair": "Đỗ Việt Dũng"
+    },
+    {
+      "name": "Xã Đường Thượng",
+      "secretary": "Nguyễn Đình Duẩn",
+      "chair": "Lê Hoàng Giang"
+    },
+    {
+      "name": "Xã Giáp Trung",
+      "secretary": "Bồn Văn Quốc",
+      "chair": "Vũ Văn Hường"
+    },
+    {
+      "name": "Phường Hà Giang 1",
+      "secretary": "Nguyễn Danh Hùng",
+      "chair": "Trần Song Hà"
+    },
+    {
+      "name": "Phường Hà Giang 2",
+      "secretary": "Vàng Seo Cón",
+      "chair": "Hà Minh Mẫn"
+    },
+    {
+      "name": "Xã Hàm Yên",
+      "secretary": "Mai Hồng Hà",
+      "chair": "Đỗ Văn Hòa"
+    },
+    {
+      "name": "Xã Hòa An",
+      "secretary": "Trần Văn Tuyên",
+      "chair": "Đỗ Văn Hiếu"
+    },
+    {
+      "name": "Xã Hoàng Su Phì",
+      "secretary": "Vàng Đình Chiến",
+      "chair": "Vương Văn Thắng"
+    },
+    {
+      "name": "Xã Hồ Thầu",
+      "secretary": "Lý Chòi Nhàn",
+      "chair": "Hoàng Xuân Hòa"
+    },
+    {
+      "name": "Xã Hồng Sơn",
+      "secretary": "Hoàng Hải Trường",
+      "chair": "Hoàng Anh Tuân"
+    },
+    {
+      "name": "Xã Hồng Thái",
+      "secretary": "Ma Quý Đôn",
+      "chair": "Lê Văn Tú"
+    },
+    {
+      "name": "Xã Hùng An",
+      "secretary": "Nguyễn Thùy Linh",
+      "chair": "Nguyễn Xuân Hải"
+    },
+    {
+      "name": "Xã Hùng Đức",
+      "secretary": "Chẩu Thanh Bình",
+      "chair": "Ma Văn Liên"
+    },
+    {
+      "name": "Xã Hùng Lợi",
+      "secretary": "Trần Giang Tuyên",
+      "chair": "Nguyễn Đình Tứ"
+    },
+    {
+      "name": "Xã Khâu Vai",
+      "secretary": "Ngô Mạnh Cường",
+      "chair": "Hoàng Ngọc Thành"
+    },
+    {
+      "name": "Xã Khuôn Lùng",
+      "secretary": "Nguyễn Cao Cường",
+      "chair": "Lò Văn Sơn"
+    },
+    {
+      "name": "Xã Kiên Đài",
+      "secretary": "Lâm Thị Hồng Ngân",
+      "chair": "Bùi Mạnh Hùng"
+    },
+    {
+      "name": "Xã Kiến Thiết",
+      "secretary": "Phùng Quang Bình",
+      "chair": "Lê Hồng Việt"
+    },
+    {
+      "name": "Xã Kim Bình",
+      "secretary": "Lê Thiện Quang",
+      "chair": "Lê Thiện Quang"
+    },
+    {
+      "name": "Xã Lao Chải",
+      "secretary": "Lý Tiến Công",
+      "chair": "Nông Khánh Toàn"
+    },
+    {
+      "name": "Xã Lâm Bình",
+      "secretary": "Âu Thế Thái",
+      "chair": "Trương Văn Quang"
+    },
+    {
+      "name": "Xã Liên Hiệp",
+      "secretary": "Nguyễn Đàm Thuyên",
+      "chair": "Trần Minh Hữu"
+    },
+    {
+      "name": "Xã Linh Hồ",
+      "secretary": "Hoàng Thanh Tịnh",
+      "chair": "Trần Mạnh Thắng"
+    },
+    {
+      "name": "Xã Lũng Cú",
+      "secretary": "Dương Ngọc Đức",
+      "chair": "Trần Đức Chung"
+    },
+    {
+      "name": "Xã Lũng Phìn",
+      "secretary": "Nguyễn Trung Kiên",
+      "chair": "Nguyễn Văn Chinh"
+    },
+    {
+      "name": "Xã Lùng Tám",
+      "secretary": "Hà Văn Chung",
+      "chair": "Nguyễn Chiến Thuật"
+    },
+    {
+      "name": "Xã Lực Hành",
+      "secretary": "Lê Quang Toàn",
+      "chair": "Chẩu Bình Yên"
+    },
+    {
+      "name": "Xã Mậu Duệ",
+      "secretary": "Nguyễn Song Toàn",
+      "chair": "Nguyễn Thị Hoài"
+    },
+    {
+      "name": "Xã Mèo Vạc",
+      "secretary": "Phạm Văn Tú",
+      "chair": "Hoàng Văn Hùng"
+    },
+    {
+      "name": "Xã Minh Ngọc",
+      "secretary": "Nguyễn Thị Bình",
+      "chair": "Trương Trung Sơn"
+    },
+    {
+      "name": "Xã Minh Quang",
+      "secretary": "Ma Văn Khắp",
+      "chair": "Chẩu Thị Khuyên"
+    },
+    {
+      "name": "Xã Minh Sơn",
+      "secretary": "Đặng Lê Dung",
+      "chair": "Vũ Đức Khanh"
+    },
+    {
+      "name": "Xã Minh Tân",
+      "secretary": "Lý Nam Thủy",
+      "chair": "Vi Quang Ngọc"
+    },
+    {
+      "name": "Xã Minh Thanh",
+      "secretary": "Hứa Thị Hà",
+      "chair": "Bùi Xuân Mừng"
+    },
+    {
+      "name": "Phường Minh Xuân",
+      "secretary": "Đỗ Hùng Đức",
+      "chair": "Phạm Quốc Chương"
+    },
+    {
+      "name": "Phường Mỹ Lâm",
+      "secretary": "Nguyễn Đại Thành",
+      "chair": "Vũ Tiến Hiệp"
+    },
+    {
+      "name": "Xã Nà Hang",
+      "secretary": "Bùi Thị Xuyên",
+      "chair": "Bùi Thị Xuyên"
+    },
+    {
+      "name": "Xã Nấm Dẩn",
+      "secretary": "Nguyễn Ngọc Khuyên",
+      "chair": "Nguyễn Quang Hưng"
+    },
+    {
+      "name": "Xã Nậm Dịch",
+      "secretary": "Hoàng Đức Tân",
+      "chair": "Trần Trung Sơn"
+    },
+    {
+      "name": "Xã Nghĩa Thuận",
+      "secretary": "Thẩm Hữu Thanh",
+      "chair": "Đặng Thị Hưởng"
+    },
+    {
+      "name": "Xã Ngọc Đường",
+      "secretary": "Bùi Huy Hoàng",
+      "chair": "Nguyễn Mạnh Thắng"
+    },
+    {
+      "name": "Xã Ngọc Long",
+      "secretary": "Nguyễn Quốc Trung",
+      "chair": "Nguyễn Văn Đỉnh"
+    },
+    {
+      "name": "Xã Nhữ Khê",
+      "secretary": "Nguyễn Hữu Phương",
+      "chair": "Đỗ Chí Thanh"
+    },
+    {
+      "name": "Xã Niêm Sơn",
+      "secretary": "Phạm Văn Hợp",
+      "chair": "Lương Vũ Khoa"
+    },
+    {
+      "name": "Phường Nông Tiến",
+      "secretary": "Nguyễn Thanh Hà",
+      "chair": "Phạm Ngọc Hải"
+    },
+    {
+      "name": "Xã Pà Vầy Sủ",
+      "secretary": "Đỗ Thị Hương",
+      "chair": "Dương Việt Hùng"
+    },
+    {
+      "name": "Xã Phố Bảng",
+      "secretary": "Giàng Xuân Thắng",
+      "chair": "Nguyễn Thanh Tuân"
+    },
+    {
+      "name": "Xã Phú Linh",
+      "secretary": "Lưu Đức Hùng",
+      "chair": "Lê Xuân Hướng"
+    },
+    {
+      "name": "Xã Phú Lương",
+      "secretary": "Phạm Thị Thu Hà",
+      "chair": "Dương Anh Chung"
+    },
+    {
+      "name": "Xã Phù Lưu",
+      "secretary": "Hoàng Thị Xuyến",
+      "chair": "Nông Quang Sự"
+    },
+    {
+      "name": "Xã Pờ Ly Ngài",
+      "secretary": "Lù Thị Chỉnh",
+      "chair": "Phan Thanh Tùng"
+    },
+    {
+      "name": "Xã Quản Bạ",
+      "secretary": "Nguyễn Hải Dương",
+      "chair": "Đỗ Quang Dũng"
+    },
+    {
+      "name": "Xã Quang Bình",
+      "secretary": "Đào Quang Diệu",
+      "chair": "Bùi Xuân Hải"
+    },
+    {
+      "name": "Xã Quảng Nguyên",
+      "secretary": "Thèn Văn Tính",
+      "chair": "Hoàng Văn Dũng"
+    },
+    {
+      "name": "Xã Sà Phìn",
+      "secretary": "Đỗ Quốc Hương",
+      "chair": "Nguyễn Văn Thơ"
+    },
+    {
+      "name": "Xã Sơn Dương",
+      "secretary": "Nguyễn Thị Thanh Huyền",
+      "chair": "Phùng Việt Hưng"
+    },
+    {
+      "name": "Xã Sơn Thủy",
+      "secretary": "Đỗ Quang Minh",
+      "chair": "Trần Văn Bút"
+    },
+    {
+      "name": "Xã Sơn Vĩ",
+      "secretary": "Nguyễn Huy Sắc",
+      "chair": "Sùng Mí Nô"
+    },
+    {
+      "name": "Xã Sủng Máng",
+      "secretary": "Vương Thị Thủy",
+      "chair": "Bùi Văn Thư"
+    },
+    {
+      "name": "Xã Tát Ngà",
+      "secretary": "Hồng Mí Sinh",
+      "chair": "Nguyễn Văn Lưu"
+    },
+    {
+      "name": "Xã Tân An",
+      "secretary": "Nguyễn Văn Đông",
+      "chair": "Nguyễn Văn Đông"
+    },
+    {
+      "name": "Xã Tân Long",
+      "secretary": "Nguyễn Mạnh Tiến",
+      "chair": "Trần Đức Luân"
+    },
+    {
+      "name": "Xã Tân Mỹ",
+      "secretary": "Hoàng Mạnh Hùng",
+      "chair": "Hoàng Mạnh Hùng"
+    },
+    {
+      "name": "Xã Tân Quang",
+      "secretary": "Nguyễn Trung Nguyên",
+      "chair": "Đỗ Hà Văn"
+    },
+    {
+      "name": "Xã Tân Thanh",
+      "secretary": "Đỗ Xuân Phúc",
+      "chair": "Vũ Văn Thụ"
+    },
+    {
+      "name": "Xã Tân Tiến",
+      "secretary": "Phùng Thế Tài",
+      "chair": "Nguyễn Đình Vụ"
+    },
+    {
+      "name": "Xã Tân Trào",
+      "secretary": "Giang Tuấn Anh",
+      "chair": "Dương Minh Tuấn"
+    },
+    {
+      "name": "Xã Tân Trịnh",
+      "secretary": "Nguyễn Anh Đức",
+      "chair": "Mai Thị Niệm"
+    },
+    {
+      "name": "Xã Thái Bình",
+      "secretary": "Nguyễn Ngọc Toàn",
+      "chair": "Lê Anh Sơn"
+    },
+    {
+      "name": "Xã Thái Hòa",
+      "secretary": "Ma Phúc Dự",
+      "chair": "Trần Vũ Hưng"
+    },
+    {
+      "name": "Xã Thái Sơn",
+      "secretary": "Nhữ Thị Tuyết Thanh",
+      "chair": "Nguyễn Việt Phương"
+    },
+    {
+      "name": "Xã Thàng Tín",
+      "secretary": "Hoàng Tiến Dũng",
+      "chair": "Nguyễn Việt Tuân"
+    },
+    {
+      "name": "Xã Thanh Thủy",
+      "secretary": "Phùng Viết Vinh",
+      "chair": "Lê Mạnh Dũng"
+    },
+    {
+      "name": "Xã Thắng Mố",
+      "secretary": "Nguyễn Xuân Triệu",
+      "chair": "Đào Thế Vinh"
+    },
+    {
+      "name": "Xã Thông Nguyên",
+      "secretary": "Trần Quang Bằng",
+      "chair": "Vũ Thế Phương"
+    },
+    {
+      "name": "Xã Thuận Hòa",
+      "secretary": "Đặng Thị Phượng",
+      "chair": "Triệu Quốc Đạt"
+    },
+    {
+      "name": "Xã Thượng Lâm",
+      "secretary": "Nguyễn Văn Hòa",
+      "chair": "Ma Công Khâm"
+    },
+    {
+      "name": "Xã Thượng Nông",
+      "secretary": "Ma Thế Hải",
+      "chair": "Nguyễn Anh Dũng"
+    },
+    {
+      "name": "Xã Thượng Sơn",
+      "secretary": "Mai Thị Hạnh",
+      "chair": "Nguyễn Văn Vinh"
+    },
+    {
+      "name": "Xã Tiên Nguyên",
+      "secretary": "Nguyễn Văn Hưng",
+      "chair": "Hoàng Văn Phương"
+    },
+    {
+      "name": "Xã Tiên Yên",
+      "secretary": "Hoàng Trọng Khoắn",
+      "chair": "Lê Thị Hồng Thắng"
+    },
+    {
+      "name": "Xã Tri Phú",
+      "secretary": "Lê Ngọc Tân",
+      "chair": "Nguyễn Minh Phú"
+    },
+    {
+      "name": "Xã Trung Hà",
+      "secretary": "Hoàng Việt Hùng",
+      "chair": "Nguyễn Mạnh Cường"
+    },
+    {
+      "name": "Xã Trung Sơn",
+      "secretary": "Nguyễn Anh Tuấn",
+      "chair": "Nguyễn Mạnh Hà"
+    },
+    {
+      "name": "Xã Trung Thịnh",
+      "secretary": "Vương Đình Thuấn",
+      "chair": "Đào Xuân Hòa"
+    },
+    {
+      "name": "Xã Trường Sinh",
+      "secretary": "Dương Thị Phương Nhung",
+      "chair": "Dương Thị Phương Nhung"
+    },
+    {
+      "name": "Xã Tùng Bá",
+      "secretary": "Triệu Sơn An",
+      "chair": "Hoàng Trung Tá"
+    },
+    {
+      "name": "Xã Tùng Vài",
+      "secretary": "Hạng Dương Thành",
+      "chair": "Nguyễn Văn Lý"
+    },
+    {
+      "name": "Xã Vị Xuyên",
+      "secretary": "Đinh Thế Mạnh",
+      "chair": "Nguyễn Tiến Hùng"
+    },
+    {
+      "name": "Xã Việt Lâm",
+      "secretary": "Hoàng Thị Thanh Huyền",
+      "chair": "Lê Kiên"
+    },
+    {
+      "name": "Xã Vĩnh Tuy",
+      "secretary": "Ngô Văn Hiếu",
+      "chair": "Nguyễn Văn Cường"
+    },
+    {
+      "name": "Xã Xín Mần",
+      "secretary": "Ngô Văn Tăng",
+      "chair": "Thèn Văn Tiến"
+    },
+    {
+      "name": "Xã Xuân Giang",
+      "secretary": "Trần Trung Thành",
+      "chair": "Đỗ Diên Hiếu"
+    },
+    {
+      "name": "Xã Xuân Vân",
+      "secretary": "Lê Thị Hoa",
+      "chair": "Hà Mạnh Linh"
+    },
+    {
+      "name": "Xã Yên Cường",
+      "secretary": "Nông Văn Tuyến",
+      "chair": "Lê Minh Căn"
+    },
+    {
+      "name": "Xã Yên Hoa",
+      "secretary": "Nguyễn Thế Mạnh",
+      "chair": "Vi Văn Chung"
+    },
+    {
+      "name": "Xã Yên Lập",
+      "secretary": "Nguyễn Ngọc Hưng",
+      "chair": "Trần Văn Chính"
+    },
+    {
+      "name": "Xã Yên Minh",
+      "secretary": "Hoàng Cừ",
+      "chair": "Phạm Văn Sơn"
+    },
+    {
+      "name": "Xã Yên Nguyên",
+      "secretary": "Hà Thị Minh Quang",
+      "chair": "Nguyễn Gia Luyện"
+    },
+    {
+      "name": "Xã Yên Phú",
+      "secretary": "Nguyễn Văn Ước",
+      "chair": "Trịnh Quốc Sáng"
+    },
+    {
+      "name": "Xã Yên Sơn",
+      "secretary": "Nguyễn Văn Thắng",
+      "chair": "Đinh Văn Tính"
+    },
+    {
+      "name": "Xã Yên Thành",
+      "secretary": "Chẳng Thị Liên",
+      "chair": "Lò Mùi Hàn"
+    }
+  ]
+}
