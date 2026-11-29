@@ -1,6 +1,7 @@
 <?php
 require __DIR__.'/_bootstrap.php';
 admin_header('Không gian làm việc', 'dashboard');
+if(($_SESSION['role']??'')==='admin')echo '<div class="panel"><a href="ai-assistant.php">Cấu hình trợ lý AI học sinh</a></div>';
 echo '<div class="admin-intro"><h2>Biên soạn học liệu, bắt đầu từ một cuốn sách</h2><p>Chọn sách → chọn bài → chèn nội dung và media → xem trước → lưu. Giữ nguyên tài liệu nguồn khi đối chiếu.</p></div><div class="admin-quicklinks"><a class="panel" href="books.php"><h2>📚 Mở sách để chỉnh sửa</h2><p>Tìm theo lớp và trạng thái, vào ngay mục lục sách.</p></a><a class="panel" href="media.php"><h2>▦ Chuẩn bị media</h2><p>Tải ảnh, video, âm thanh và bổ sung nguồn ghi công.</p></a><a class="panel" href="pages.php"><h2>✎ Soạn bài & bố cục</h2><p>Tạo hàng media 1–4 cột, xem trước và lưu phiên bản.</p></a></div>';
 
 
