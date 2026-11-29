@@ -19,3 +19,10 @@ function ai_context(string $question,string $lesson,int $grade): array {
 }
 
 function ai_page_text(string $content): string {$blocks=json_decode($content,true);if(!is_array($blocks))return trim(strip_tags($content));$texts=[];foreach($blocks as $b)if(is_array($b))foreach(['text','caption'] as $k)if(is_string($b[$k]??null))$texts[]=strip_tags($b[$k]);return implode("\n",$texts);}
+
+function ai_guest_reserve(): bool {
+ db()->exec("CREATE TABLE IF NOT EXISTS ai_guest_daily (day DATE NOT NULL, visitor CHAR(64) NOT NULL, calls INT NOT NULL DEFAULT 0, PRIMARY KEY(day,visitor))");
+ $visitor=hash_hmac('sha256',(string)($_SERVER['REMOTE_ADDR']??'unknown'),ai_key(''));
+ $st=db()->prepare("INSERT IGNORE INTO ai_guest_daily(day,visitor,calls) VALUES(CURRENT_DATE,?,0)");$st->execute([$visitor]);
+ $st=db()->prepare("UPDATE ai_guest_daily SET calls=calls+1 WHERE day=CURRENT_DATE AND visitor=? AND calls<15");$st->execute([$visitor]);return $st->rowCount()===1;
+}
