@@ -1,0 +1,60 @@
+{
+  "questions": [
+    {
+      "id": "quiz-ghep",
+      "type": "match",
+      "q": "Ghép ca khúc với nhạc sĩ theo nguồn.",
+      "items": [
+        "Về Hà Giang",
+        "Hà Giang ta đó",
+        "Sắc hoa văn Hà Giang",
+        "Chào thành phố Hà Giang"
+      ],
+      "choices": [
+        "Trần Đức",
+        "Ngô Sỹ Tùng",
+        "Hồ Trọng Tuấn",
+        "Đinh Tiến Bình"
+      ],
+      "answer": [
+        "2",
+        "0",
+        "3",
+        "1"
+      ],
+      "source": "HG8, tr. 21–23",
+      "explain": "Về Hà Giang còn có lời thơ Hồ Đức Phớc; không bỏ vai trò tác giả thơ."
+    },
+    {
+      "id": "quiz-nguon-nghe",
+      "type": "tf",
+      "q": "Cách học nào có căn cứ?",
+      "items": [
+        "Nghe đọc văn bản là bản hát của ca khúc.",
+        "Nhớ về Hà Giang cần ghi cả người sáng tác nhạc và lời thơ theo nguồn."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "HG8, tr. 23–24",
+      "explain": "TTS chỉ đọc văn bản; tiêu đề scan ghi Hoàng Thuỳ Dung và Vũ Ngọc Kì."
+    },
+    {
+      "id": "quiz-trinh-dien",
+      "type": "multiple",
+      "q": "Chọn việc cần làm khi chia sẻ phần trình diễn.",
+      "options": [
+        "Ghi tác giả và nguồn nhạc đệm",
+        "Xin phép người được ghi hình",
+        "Đổi tên tác phẩm theo xã mới để đồng bộ"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG8, tr. 24, vận dụng",
+      "explain": "Tên tác phẩm giữ nguyên; chia sẻ cần tôn trọng nguồn và người tham gia."
+    }
+  ]
+}

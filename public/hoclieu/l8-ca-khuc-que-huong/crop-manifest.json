@@ -1,0 +1,83 @@
+{
+  "lesson": "l8-ca-khuc-que-huong",
+  "images": [
+    {
+      "path": "assets/hg8-18-1.svg",
+      "caption": "Con đường Hạnh Phúc – Nguyễn Quang Chung, hình1",
+      "source": "HG8",
+      "pdf": 18,
+      "bbox": [
+        113.0,
+        492.0,
+        435.0,
+        699.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-21-1.svg",
+      "caption": "Núi đá và cung đường trong ảnh nguồn – Nguyễn Công Dũng, hình2",
+      "source": "HG8",
+      "pdf": 21,
+      "bbox": [
+        44.0,
+        195.0,
+        501.0,
+        452.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-22-1.svg",
+      "caption": "Khu vực Tam Sơn, Quản Bạ theo ảnh nguồn – Nguyễn Quang Chung, hình3",
+      "source": "HG8",
+      "pdf": 22,
+      "bbox": [
+        75.0,
+        78.0,
+        474.0,
+        256.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-22-2.svg",
+      "caption": "Mùa hoa tam giác mạch – Nguyễn Công Dũng, hình4",
+      "source": "HG8",
+      "pdf": 22,
+      "bbox": [
+        269.0,
+        505.0,
+        502.0,
+        639.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-23-1.svg",
+      "caption": "Cảnh quan Mã Pì Lèng theo ảnh nguồn – Nguyễn Quang Chung, hình5",
+      "source": "HG8",
+      "pdf": 23,
+      "bbox": [
+        104.0,
+        137.0,
+        441.0,
+        343.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-23-2.svg",
+      "caption": "Khu vực đô thị Hà Giang theo ảnh nguồn – Nguyễn Công Dũng, hình6",
+      "source": "HG8",
+      "pdf": 23,
+      "bbox": [
+        104.0,
+        519.0,
+        441.0,
+        699.0
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

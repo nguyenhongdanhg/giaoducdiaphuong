@@ -13,7 +13,7 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 5 | 14 | 14 | 14 | Đủ phạm vi kiểm thử |
 | 6 | 16 | 19 | 19 | Đủ phạm vi kiểm thử |
 | 7 | 15 | 19 | 19 | Đủ phạm vi kiểm thử |
-| 8 | 4 | 5 | 20 | Đang biên tập kiểm thử |
+| 8 | 6 | 7 | 20 | Đang biên tập kiểm thử |
 | 9 | 0 | 0 | 17 | Chưa hoàn thành biên tập |
 | 10 | 0 | 0 | 15 | Chưa hoàn thành biên tập |
 | 11 | 0 | 0 | 13 | Chưa hoàn thành biên tập |
@@ -63,3 +63,10 @@ Tiếp theo đọc HG8.1 PDF5–11 và TQ8.3 PDF25–34 lịch sử, giữ phạ
 HG8.1 PDF5–11 và TQ8.3 PDF25–34 được đọc, đối chiếu sơ đồ/lược đồ/bảng và biên tập trong một bài lịch sử. Giữ phần riêng XVI–XVIII, chứng cứ từng vùng, các mốc lịch sử,8 ảnh/lược đồ/sơ đồ cắt riêng,4 câu luyện tập; hoạt động mở có tiêu chí giáo viên đánh giá. Các mâu thuẫn ghi chờ đối chiếu, không chấm tự động. Tổng hiện tại4 bài,5/20 đơn vị,46 hình,15 câu. Chưa kích hoạt cả lớp, chưa nghiệm thu chuyên môn, chưa kiểm chứng hosting.
 
 Tiếp theo TQ8.4 PDF35–43 nhân vật lịch sử, HG8.3 PDF18–24 dân ca. Tác vụ theo giờ đã tắt theo yêu cầu; tiếp tục trực tiếp trong phiên làm việc.
+
+
+### Lớp8: nhân vật và ca khúc
+
+Thêm TQ8.4 (PDF35–43, số in32–40) với sáu hồ sơ nhân vật,7 ảnh,3 câu luyện tập; HG8.3 (PDF18–24) về tám ca khúc,6 ảnh,3 câu luyện tập. Đã đọc nguồn, xem scan, đối chiếu chú thích và ảnh crop. Các câu hỏi nguồn, bảng so sánh, nghe/hát, trình diễn, nghiên cứu di tích giữ theo điều kiện học liệu. Bản nhạc/lời ca đầy đủ giữ ở sách scan đối chiếu; không giả tệp nghe. Các mốc/tên gọi chưa chắc ghi chờ xác minh, không chấm tự động.
+
+Hiện lớp8 có6 bài,7/20 đơn vị nguồn,59 ảnh,21 câu. Chưa mở phát hành cả lớp; chưa nghiệm thu chuyên môn hoặc kiểm chứng hosting. Tiếp theo HG8.4 về tự nhiên/tài nguyên và TQ8.5 nông–lâm–thuỷ sản; các lớp9–11 và bài12 còn lại tiếp tục chờ biên tập.

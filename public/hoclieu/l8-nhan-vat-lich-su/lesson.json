@@ -1,0 +1,578 @@
+{
+  "schema": 2,
+  "key": "l8-nhan-vat-lich-su",
+  "grade": 8,
+  "title": "Nhân vật lịch sử và đóng góp với quê hương",
+  "topic_id": "L8-nhanvat",
+  "category": "",
+  "subtitle": "Từ thân thế và việc làm đến dấu tích, nguồn tư liệu và trách nhiệm hôm nay.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ8",
+      "unit": "TQ8.4",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 8",
+      "pages": "32–40",
+      "pdf": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Khái quát nhân vật lịch sử qua các thời kì; giới thiệu thân thế, sự nghiệp, đóng góp của sáu nhân vật; biết trân trọng, tìm hiểu bằng tư liệu, liên hệ trách nhiệm xây dựng quê hương.",
+          "source": "TQ8, tr. 32 (PDF35)"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Chia sẻ hiểu biết về một nhân vật gắn với vùng Tuyên Quang trong lịch sử. Đóng góp đó có ý nghĩa gì với xây dựng quê hương hiện nay? Nêu căn cứ, phân biệt điều em biết với điều cần tìm hiểu.",
+          "source": "TQ8, tr. 32 (PDF35)"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "khai-niem",
+          "type": "p",
+          "text": "Nhân vật lịch sử là người tạo ra giá trị, có ảnh hưởng tới xã hội, cộng đồng trong một thời kì, được ghi nhận về đóng góp xây dựng, bảo vệ quê hương, đất nước. Tìm hiểu một nhân vật phải đặt trong bối cảnh và hoạt động của nhân dân; không coi lịch sử chỉ do cá nhân quyết định.",
+          "source": "TQ8, tr. 33 (PDF36); tư liệu dẫn Phan Ngọc Liên (chủ biên), Phương pháp dạy học lịch sử, tập1, tr.197"
+        },
+        {
+          "id": "vi-du",
+          "type": "p",
+          "text": "Nguồn nêu Hà Di Khánh thời Lý, Trần Quang Bưu làm Hành khiển thời Trần, Tạ Thông làm Phó Đô ngự sử, Vũ Văn Mật từ Gia Lộc lên Khau Bầu, Đại Đồng; sáu hồ sơ dưới đây là ví dụ được lựa chọn, không phải danh sách đầy đủ toàn tỉnh hiện nay. Nhân vật gắn địa phương có thể sinh ở nơi khác.",
+          "source": "TQ8, tr. 32–33 (PDF35–36)"
+        },
+        {
+          "id": "doc-khai-niem",
+          "type": "question",
+          "text": "Nêu khái niệm và kể tên nhân vật em biết. Giải thích vì sao một người quê ở nơi khác vẫn có thể có đóng góp cho vùng Tuyên Quang.",
+          "source": "TQ8, tr. 33 (PDF36)"
+        },
+        {
+          "id": "ha-than-the",
+          "type": "p",
+          "text": "Hà Di Khánh, còn gọi Hà Hưng Tông, được sách ghi sinh1069, đời thứ 15 dòng họ Hà ở châu Vị Long, người Tày, quan hệ mật thiết với nhà Lý. Năm1086 được phong Tiết độ sứ châu Vị Long, kiểm hiệu Thái phó, giao giữ vùng biên. Con số 49 động,15 huyện và các tên Chiêm Hoá, Na Hang, Yên Sơn, Hàm Yên trong sách là mô tả phạm vi lịch sử; không quy đổi bằng xã hiện nay.",
+          "source": "TQ8, tr. 34 (PDF37)"
+        },
+        {
+          "id": "ha-dong-gop",
+          "type": "p",
+          "text": "Nguồn mô tả khuyến nông, giảm thuế, khoan sức dân, ngụ binh ư nông, đồng thời dùng thuật ngữ “tỉnh điền”; thuật ngữ này cần đối chiếu văn bia và nghiên cứu chuyên môn, không dùng làm đáp án chắc chắn về chế độ ruộng đất. Năm1107, ông dựng chùa Bảo Ninh Sùng Phúc, lập bia ghi giáo lí, sự kiện dòng họ, bảo vệ đất nước và phát triển châu Vị Long; mời nhà sư truyền dạy đạo Phật, đề cao hiếu kính, nghĩa tình, điều thiện.",
+          "source": "TQ8, tr. 34–35 (PDF37–38)"
+        },
+        {
+          "id": "ha-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-37-1.svg",
+              "caption": "Chùa Bảo Ninh Sùng Phúc – hình 4.1",
+              "source": "TQ8",
+              "pdf": 37,
+              "bbox": [
+                76.0,
+                394.0,
+                496.0,
+                625.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-38-1.svg",
+              "caption": "Bia chùa Bảo Ninh Sùng Phúc – hình 4.2",
+              "source": "TQ8",
+              "pdf": 38,
+              "bbox": [
+                117.0,
+                440.0,
+                299.0,
+                664.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-38-2.svg",
+              "caption": "Bản giới thiệu văn bia trong ảnh nguồn – hình 4.2",
+              "source": "TQ8",
+              "pdf": 38,
+              "bbox": [
+                314.0,
+                440.0,
+                495.0,
+                664.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "ha-tu-lieu",
+          "type": "p",
+          "text": "Tư liệu2 dẫn Đinh Khắc Thuân, Văn bia chữ Hán Việt Nam từ thời Bắc thuộc đến thời Trần, tr.179, trình bày quan niệm về nền tảng đạo đức của nước và giáo hoá dân. Phân biệt lời tư liệu với đánh giá hiện nay; học lịch sử không đòi hỏi thực hành tín ngưỡng.",
+          "source": "TQ8, tr. 35 (PDF38)"
+        },
+        {
+          "id": "ha-bia-pham-vi",
+          "type": "source_note",
+          "text": "Chú thích sách gọi bia là “một trong18 bảo vật quốc gia”. Con số thuộc đợt hoặc thời điểm nguồn, chưa đối chiếu quyết định gốc; không hiểu tổng số bảo vật hiện nay chỉ18. Địa chỉ xã Yên Nguyên, huyện Chiêm Hoá của nguồn thuộc bối cảnh hành chính cũ, chưa tự gán địa chỉ mới.",
+          "source": "TQ8, tr. 34–35 (PDF37–38)"
+        },
+        {
+          "id": "doc-ha",
+          "type": "question",
+          "text": "Giới thiệu thân thế, sự nghiệp Hà Di Khánh; từ hình4.1,4.2 và đoạn đọc, nhận xét đóng góp với lịch sử dân tộc và vùng Tuyên Quang. Ảnh bia không thay bản dịch đã kiểm chứng.",
+          "source": "TQ8, tr. 36 (PDF39)"
+        },
+        {
+          "id": "tran-than-the",
+          "type": "p",
+          "text": "Trần Nhật Duật1254–1330 là con thứ sáu Trần Thái Tông; nguồn mô tả giỏi võ, am hiểu Đạo giáo, có tài ngoại giao, được ban tước Chiêu Văn Vương tháng 8/1267. Năm1285 gắn với nhiệm vụ trấn giữ các lộ vùng Tuyên Quang và cuộc chống Nguyên lần hai. Đây là lộ lịch sử, không phải phạm vi tỉnh hiện nay.",
+          "source": "TQ8, tr. 36 (PDF39)"
+        },
+        {
+          "id": "tran-rut-quan",
+          "type": "p",
+          "text": "Khi quân Nguyên từ Vân Nam tiến vào, Trần Nhật Duật cho quân rút theo sông Chảy để bảo toàn lực lượng. Nhận thấy đối phương đuổi chậm bất thường, ông cho dò xét, phát hiện chặn hạ lưu rồi chuyển lên bộ, tránh phục kích. Tư liệu4 dẫn Đại Việt sử kí toàn thư, tr.614 là căn cứ phân tích sự quan sát và quyết đoán, không dựng thêm diễn biến ngoài nguồn.",
+          "source": "TQ8, tr. 36 (PDF39)"
+        },
+        {
+          "id": "tran-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-40-1.svg",
+              "caption": "Đền Pác Tạ – hình 4.3; nguồn giới thiệu nơi thờ người thiếp của Trần Nhật Duật",
+              "source": "TQ8",
+              "pdf": 40,
+              "bbox": [
+                126.0,
+                61.0,
+                475.0,
+                246.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "tran-nien-dai",
+          "type": "source_note",
+          "text": "Tư liệu3 chép “cuối mùa đông năm Giáp Thân (năm 1285)”; tên can chi và năm quy đổi cần đối chiếu nguyên bản. Không đưa cặp này thành câu hỏi chấm tự động. Hình4.3 giới thiệu đền Pác Tạ ở huyện Na Hang theo địa danh cũ, không gọi nhầm là đền trực tiếp thờ Trần Nhật Duật khi chú thích nguồn nói thờ người thiếp.",
+          "source": "TQ8, tr. 36–37 (PDF39–40)"
+        },
+        {
+          "id": "doc-tran",
+          "type": "question",
+          "text": "Giới thiệu thân thế, sự nghiệp và đóng góp của Trần Nhật Duật với vùng Tuyên Quang. Phân tích cách bảo toàn lực lượng bằng chứng cứ, ghi điểm niên đại còn phải kiểm tra.",
+          "source": "TQ8, tr. 37 (PDF40)"
+        },
+        {
+          "id": "vu-mat",
+          "type": "p",
+          "text": "Vũ Văn Mật1493–1571, quê Ba Đông, Gia Phúc trong cách gọi lịch sử của nguồn; sách chú giải Gia Lộc, Hải Dương ở thời xuất bản, không phải địa chỉ hiện hành đã kiểm chứng. Ông là chúa Bầu đời thứ hai; nguồn nêu sáu đời gần200 năm, thời Lê Anh Tông được giao cai quản Đại Đồng, phong Gia quốc công. Đại Đồng không đồng nhất tỉnh hoặc xã hiện nay.",
+          "source": "TQ8, tr. 37 (PDF40)"
+        },
+        {
+          "id": "vu-mat-dong-gop",
+          "type": "p",
+          "text": "Ông chiêu tập người lưu vong sản xuất, ổn định đời sống, phát triển giao thương; sửa đường vận lương, đào hào, dựng thành trên gò Bầu để phòng thủ. Tư liệu5 dẫn Địa chí tỉnh Tuyên Quang (2014), tr.378, liệt kê Nghị Lang ở Lương Sơn, Cát Tường ở Khánh Vân, Bắc Pha ở Đà Dương, Bình Ca ở Hàm Yên, Việt Tĩnh ở Diên Gia – châu Thu; các chú giải địa giới trong tư liệu chỉ theo sách. Giữ tên để tra cứu, chưa đặt toạ độ hay coi các thành là cùng một di tích.",
+          "source": "TQ8, tr. 37–38 (PDF40–41)"
+        },
+        {
+          "id": "vu-mat-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-40-2.svg",
+              "caption": "Di tích thành nhà Bầu – hình 4.4",
+              "source": "TQ8",
+              "pdf": 40,
+              "bbox": [
+                305.0,
+                537.0,
+                522.0,
+                666.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-vu-mat",
+          "type": "question",
+          "text": "Từ đoạn đọc, hình4.4 và tư liệu5, khái quát việc sản xuất, giao thương, phòng thủ của Vũ Văn Mật. Chọn một dấu tích để tìm tư liệu, ghi rõ chỗ chưa xác minh địa chỉ.",
+          "source": "TQ8, tr. 37–38 (PDF40–41); câu bổ trợ khai thác tư liệu"
+        },
+        {
+          "id": "vu-mui",
+          "type": "p",
+          "text": "Vũ Mùi sinh, lớn lên ở Tân Hoà, Vũ Thư, Thái Bình theo địa danh nguồn; cán bộ Xứ uỷ Bắc Kỳ phụ trách phong trào Tuyên Quang năm 1938. Cuối1938 lãnh đạo hai cuộc đình công công nhân mỏ than, đòi tăng lương, giảm giờ làm, chống đánh đập, cúp phạt. Ngày20/3/1940, Chi bộ Mỏ Than thành lập, ông được chỉ định Bí thư.",
+          "source": "TQ8, tr. 38 (PDF41)"
+        },
+        {
+          "id": "chi-bo",
+          "type": "p",
+          "text": "Nguồn nêu bảy thành viên: Vũ Mùi, Lương Quang Mai (Kiến con), Trần Xuân Hồng (Hồng lớn), Bùi Văn Đức (Đức Kim), Lương Hải Bằng (Lương Văn Hải), Trần Hải Kế, Vũ Thị Minh Châu. Phong trào tiếp tục phát triển; năm 1941 thành lập Ban cán sự Đảng Tuyên Quang, sau là Đảng bộ tỉnh trong diễn biến nguồn. Không dùng danh sách để yêu cầu học thuộc biệt danh thay hiểu vai trò tổ chức.",
+          "source": "TQ8, tr. 38–39 (PDF41–42)"
+        },
+        {
+          "id": "vu-mui-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-41-1.svg",
+              "caption": "Di tích Chi bộ Mỏ Than – hình 4.5",
+              "source": "TQ8",
+              "pdf": 41,
+              "bbox": [
+                243.0,
+                450.0,
+                500.0,
+                607.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-vu-mui",
+          "type": "question",
+          "text": "Nêu đóng góp của Vũ Mùi với phong trào công nhân và hoạt động Chi bộ Mỏ Than. Phân biệt vai trò cá nhân với tập thể bảy thành viên và quần chúng.",
+          "source": "TQ8, tr. 39 (PDF42)"
+        },
+        {
+          "id": "ban-hong-tien",
+          "type": "p",
+          "text": "Bàn Hồng Tiên1925–2004, người Dao Tiền, gắn Yên Nguyên, Chiêm Hoá trong phạm vi địa danh nguồn. Sau Cách mạng Tháng Tám, ông vận động định cư, làm thuỷ lợi, đắp đập, đào mương, dẫn nước sản xuất ở Đồng Hoang. Nguồn kể ruộng mở rộng, năng suất tăng, người dân đổi tên Đồng Hoang thành Đồng Vàng; đây là cách kể lịch sử địa phương, không suy một đổi tên thôn hiện nay khi chưa có quyết định.",
+          "source": "TQ8, tr. 39 (PDF42)"
+        },
+        {
+          "id": "ban-san-xuat",
+          "type": "p",
+          "text": "Khi làm chủ nhiệm hợp tác xã Đồng Vàng, ông hướng dẫn luân canh, gối vụ: đông trồng ớt, ngô, xuân trồng dưa hấu, dưa lê, rồi rau màu, phục vụ gia đình và chợ phiên. Ngày11/1/1967 được phong Anh hùng lao động theo nguồn. Vai trò sáng tạo, vận động tập thể là trọng tâm; không hiểu câu biểu dương “luôn được mùa” là đảm bảo khoa học cho mọi vụ, không áp lịch canh tác lịch sử thành khuyến cáo hiện nay.",
+          "source": "TQ8, tr. 39 (PDF42)"
+        },
+        {
+          "id": "ban-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-42-1.svg",
+              "caption": "Bàn Hồng Tiên – hình 4.6",
+              "source": "TQ8",
+              "pdf": 42,
+              "bbox": [
+                348.0,
+                429.0,
+                516.0,
+                610.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "ban-danh-hieu",
+          "type": "source_note",
+          "text": "Hình4.6 gọi ông người đầu tiên của tỉnh được phong Anh hùng lao động; cần giữ phạm vi tỉnh trong thời điểm nguồn. Đoạn cuối liên hệ danh hiệu Anh hùng lao động thời kì đổi mới của địa phương, không gán thành lần phong thứ hai cho cá nhân nếu chưa đối chiếu quyết định.",
+          "source": "TQ8, tr. 39 (PDF42)"
+        },
+        {
+          "id": "doc-ban",
+          "type": "question",
+          "text": "Nêu đóng góp nổi bật của Bàn Hồng Tiên với sản xuất và đời sống; dùng ví dụ thuỷ lợi, định cư, luân canh và hợp tác, phân biệt đóng góp với câu ca ngợi.",
+          "source": "TQ8, tr. 40 (PDF43)"
+        },
+        {
+          "id": "luong-son-tuyet",
+          "type": "p",
+          "text": "Lương Sơn Tuyết1942–1970, người Kinh, quê Kỳ Lâm trong cách ghi “xã Kỳ Lâm, thị trấn Sơn Dương, huyện Sơn Dương” của sách. Cách ghi cấp xã/thị trấn cần xác minh, không tự chuẩn hoá thành địa chỉ mới. Ông nhập ngũ tháng 9/1966; năm 1967 là Tiểu đội trưởng bộ binh Đại đội 5, Tiểu đoàn 1, Trung đoàn 174, Sư đoàn 316, tham gia quân tình nguyện tại Lào.",
+          "source": "TQ8, tr. 40 (PDF43)"
+        },
+        {
+          "id": "luong-chien-dau",
+          "type": "p",
+          "text": "Năm1969, ông chỉ huy tiểu đội chốt Phu Keng thuộc khu vực cánh đồng Chum. Nguồn nêu tiểu đội diệt khoảng 140 đối phương, cá nhân20, góp giữ cao điểm; ông được Huân chương Chiến công hạng Nhất. Tháng2/1970 hi sinh trong chiến đấu; ngày 25/8/1970 được truy tặng Anh hùng lực lượng vũ trang nhân dân. Giữ số liệu, niên đại theo nguồn và sự khác nhau giữa thành tích tập thể, cá nhân; không cộng hai con số thành tổng mới.",
+          "source": "TQ8, tr. 40 (PDF43)"
+        },
+        {
+          "id": "doc-luong",
+          "type": "question",
+          "text": "Nêu đóng góp của Lương Sơn Tuyết đối với lịch sử dân tộc và tinh thần đoàn kết, làm nghĩa vụ quốc tế; không đánh giá lòng yêu nước bằng việc nhớ số thương vong.",
+          "source": "TQ8, tr. 40 (PDF43)"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "vi-sao-hoc",
+          "type": "question",
+          "text": "Vì sao cần tìm hiểu cuộc đời, sự nghiệp, đóng góp của nhân vật lịch sử? Liên hệ cách học từ phẩm chất, việc làm phù hợp hôm nay, không thần thánh hoá hoặc bỏ qua bối cảnh.",
+          "source": "TQ8, tr. 40 (PDF43)"
+        },
+        {
+          "id": "khung-bang",
+          "type": "table",
+          "head": [
+            "Nhân vật",
+            "Thời kì/thân thế",
+            "Việc làm, đóng góp",
+            "Tư liệu, di tích",
+            "Điểm cần xác minh"
+          ],
+          "rows": [
+            [
+              "Hà Di Khánh",
+              "Em điền",
+              "Em điền",
+              "Em ghi nguồn",
+              "Em ghi nếu có"
+            ],
+            [
+              "Trần Nhật Duật",
+              "Em điền",
+              "Em điền",
+              "Em ghi nguồn",
+              "Em ghi nếu có"
+            ],
+            [
+              "Vũ Văn Mật",
+              "Em điền",
+              "Em điền",
+              "Em ghi nguồn",
+              "Em ghi nếu có"
+            ],
+            [
+              "Vũ Mùi",
+              "Em điền",
+              "Em điền",
+              "Em ghi nguồn",
+              "Em ghi nếu có"
+            ],
+            [
+              "Bàn Hồng Tiên",
+              "Em điền",
+              "Em điền",
+              "Em ghi nguồn",
+              "Em ghi nếu có"
+            ],
+            [
+              "Lương Sơn Tuyết",
+              "Em điền",
+              "Em điền",
+              "Em ghi nguồn",
+              "Em ghi nếu có"
+            ]
+          ],
+          "source": "TQ8, tr. 40 (PDF43)"
+        },
+        {
+          "id": "bang-nhan-vat",
+          "type": "question",
+          "text": "Hoàn thành bảng sáu nhân vật; ghi nguồn từng nhận xét. Phân biệt sinh quán với địa bàn hoạt động, công trạng cá nhân với tập thể và di tích hiện còn với nơi nguồn kể.",
+          "source": "TQ8, tr. 40 (PDF43)"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "suu-tam",
+          "type": "question",
+          "text": "Sưu tầm, giới thiệu một nhân vật lịch sử ở địa phương và tìm di tích, công trình liên quan hiện nay. Ghi tên tư liệu, cơ quan/tác giả, thời điểm, link hoặc trang, quyền dùng ảnh; chỉ ghi địa chỉ hiện hành khi có căn cứ đúng vị trí. Có thể chọn nhân vật khác sáu ví dụ.",
+          "source": "TQ8, tr. 40 (PDF43)"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-ghep",
+      "type": "match",
+      "q": "Ghép nhân vật với việc làm trong bài.",
+      "items": [
+        "Hà Di Khánh",
+        "Trần Nhật Duật",
+        "Vũ Mùi",
+        "Bàn Hồng Tiên"
+      ],
+      "choices": [
+        "Vận động thuỷ lợi, luân canh ở Đồng Vàng",
+        "Lãnh đạo công nhân, Bí thư Chi bộ Mỏ Than",
+        "Dựng chùa Bảo Ninh Sùng Phúc",
+        "Phát hiện nguy cơ phục kích, bảo toàn quân"
+      ],
+      "answer": [
+        "2",
+        "3",
+        "1",
+        "0"
+      ],
+      "source": "TQ8, tr. 34–39 (PDF37–42)",
+      "explain": "Ghép theo nội dung nguồn, không coi mỗi người chỉ có một đóng góp."
+    },
+    {
+      "id": "quiz-cach-doc",
+      "type": "tf",
+      "q": "Cách dùng tư liệu nào phù hợp?",
+      "items": [
+        "Ảnh di tích tự chứng minh mọi chi tiết tiểu sử.",
+        "Cần phân biệt địa bàn hoạt động với quê quán."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "TQ8, tr. 33–40 (PDF36–43)",
+      "explain": "Tư liệu cần đọc trong bối cảnh và đối chiếu."
+    },
+    {
+      "id": "quiz-ho-so",
+      "type": "multiple",
+      "q": "Chọn việc cần làm khi giới thiệu nhân vật.",
+      "options": [
+        "Ghi nguồn cho nhận xét và ảnh",
+        "Nêu điểm địa chỉ, niên đại chưa rõ",
+        "Tự gán địa chỉ xã mới từ huyện cùng tên"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ8, tr. 40 (PDF43), hoạt động vận dụng",
+      "explain": "Không chuẩn hoá địa danh bằng phỏng đoán."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ một nhân vật lịch sử",
+    "prompt": "Nộp bảng sáu nhân vật và bài giới thiệu một người có nguồn, hình ảnh được phép dùng, ghi rõ di tích liên quan và điều chưa xác minh. Nêu một việc em có thể học tập; giáo viên nhận xét lập luận, không tự động chấm câu mở.",
+    "source": "TQ8, tr. 32–40",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq8-37-1.svg",
+    "caption": "Chùa Bảo Ninh Sùng Phúc – hình 4.1",
+    "source": "TQ8",
+    "pdf": 37,
+    "bbox": [
+      76.0,
+      394.0,
+      496.0,
+      625.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ8.4",
+      "source_activity": "TQ8, tr. 32 (PDF35) · Chia sẻ hiểu biết về một nhân vật gắn với vùng Tuyên Quang trong lịch sử. Đóng g",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.4",
+      "source_activity": "TQ8, tr. 33 (PDF36) · Nêu khái niệm và kể tên nhân vật em biết. Giải thích vì sao một người quê ở nơi ",
+      "target": "doc-khai-niem",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.4",
+      "source_activity": "TQ8, tr. 36 (PDF39) · Giới thiệu thân thế, sự nghiệp Hà Di Khánh; từ hình4.1,4.2 và đoạn đọc, nhận xét",
+      "target": "doc-ha",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.4",
+      "source_activity": "TQ8, tr. 37 (PDF40) · Giới thiệu thân thế, sự nghiệp và đóng góp của Trần Nhật Duật với vùng Tuyên Qua",
+      "target": "doc-tran",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.4",
+      "source_activity": "TQ8, tr. 37–38 (PDF40–41); câu bổ trợ khai thác tư liệu · Từ đoạn đọc, hình4.4 và tư liệu5, khái quát việc sản xuất, giao thương, phòng th",
+      "target": "doc-vu-mat",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.4",
+      "source_activity": "TQ8, tr. 39 (PDF42) · Nêu đóng góp của Vũ Mùi với phong trào công nhân và hoạt động Chi bộ Mỏ Than. Ph",
+      "target": "doc-vu-mui",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.4",
+      "source_activity": "TQ8, tr. 40 (PDF43) · Nêu đóng góp nổi bật của Bàn Hồng Tiên với sản xuất và đời sống; dùng ví dụ thuỷ",
+      "target": "doc-ban",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.4",
+      "source_activity": "TQ8, tr. 40 (PDF43) · Nêu đóng góp của Lương Sơn Tuyết đối với lịch sử dân tộc và tinh thần đoàn kết, ",
+      "target": "doc-luong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.4",
+      "source_activity": "TQ8, tr. 40 (PDF43) · Vì sao cần tìm hiểu cuộc đời, sự nghiệp, đóng góp của nhân vật lịch sử? Liên hệ ",
+      "target": "vi-sao-hoc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.4",
+      "source_activity": "TQ8, tr. 40 (PDF43) · Hoàn thành bảng sáu nhân vật; ghi nguồn từng nhận xét. Phân biệt sinh quán với đ",
+      "target": "bang-nhan-vat",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.4",
+      "source_activity": "TQ8, tr. 40 (PDF43) · Sưu tầm, giới thiệu một nhân vật lịch sử ở địa phương và tìm di tích, công trình",
+      "target": "suu-tam",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Đọc toàn PDF35–43; đối chiếu contact toàn chương và scan37,38,40,41,42 cho ảnh, chú thích.",
+    "Tư liệu dài biên tập tóm ý, giữ nguồn/trang, không tải toàn văn sách.",
+    "Chưa xác minh: thuật ngữ tỉnh điền, cặp Giáp Thân/1285, quyết định bảo vật, địa chỉ cấp xã/thị trấn Kỳ Lâm, phạm vi danh hiệu tập thể cuối mục Bàn Hồng Tiên."
+  ]
+}

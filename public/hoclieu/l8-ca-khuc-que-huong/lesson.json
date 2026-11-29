@@ -1,0 +1,497 @@
+{
+  "schema": 2,
+  "key": "l8-ca-khuc-que-huong",
+  "grade": 8,
+  "title": "Ca khúc về quê hương và cảm hứng nghệ thuật",
+  "topic_id": "L8-amnhac",
+  "category": "",
+  "subtitle": "Nghe có nguồn, hiểu tác phẩm và thể hiện tình yêu quê hương bằng thực hành phù hợp.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG8",
+      "unit": "HG8.3",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 8",
+      "pages": "18–24",
+      "pdf": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Kể tên nhạc sĩ và ca khúc viết về vùng Hà Giang; nhận xét nội dung, đặc điểm nghệ thuật, ý nghĩa trong đời sống qua tư liệu và bản nghe có nguồn; biết thực hành phù hợp, bảo tồn nét đẹp văn hoá.",
+          "source": "HG8, tr. 18"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Nếu có bản thu được giáo viên lựa chọn, nghe Hà Giang quê tôi, nêu cảm nhận nội dung và nghệ thuật. Kể tên các bài hát em biết; ghi tác giả khi có căn cứ. Chưa có bản thu thì xem phần giới thiệu và giữ hoạt động nghe chờ học liệu, không giả đã nghe.",
+          "source": "HG8, tr. 18"
+        },
+        {
+          "id": "anh-cam-hung",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-18-1.svg",
+              "caption": "Con đường Hạnh Phúc – Nguyễn Quang Chung, hình1",
+              "source": "HG8",
+              "pdf": 18,
+              "bbox": [
+                113.0,
+                492.0,
+                435.0,
+                699.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "cam-hung",
+          "type": "p",
+          "text": "Cảnh quan đá, hoa, núi rừng, đường đèo, sinh hoạt và bản sắc cộng đồng gợi cảm hứng sáng tác. Bài chọn tám ca khúc trong nguồn HG8, không đại diện toàn bộ âm nhạc tỉnh hiện nay. Tên tác phẩm có Hà Giang hoặc thành phố Hà Giang được giữ nguyên, không đổi theo sắp xếp hành chính.",
+          "source": "HG8, tr. 18–24"
+        },
+        {
+          "id": "thanh-phuc",
+          "type": "p",
+          "text": "Thanh Phúc không sinh tại Hà Giang nhưng gắn bó từ trẻ. Hà Giang quê tôi được nguồn giới thiệu với lời ca giản dị, giai điệu trong sáng, tha thiết, âm hưởng dân gian; như lời mời đến thăm, bộc lộ tình yêu, tự hào và sự gắn bó xuôi – ngược. Sách ghi bài từng được chọn làm nhạc hiệu Đài Phát thanh và Truyền hình Hà Giang; đây là thông tin theo thời điểm nguồn, không xác nhận nhạc hiệu cơ quan hiện nay.",
+          "source": "HG8, tr. 19–20"
+        },
+        {
+          "id": "ban-nhac",
+          "type": "source_note",
+          "text": "Bản nhạc Hà Giang quê tôi nằm ở nguồn tr.19–20, ghi nhạc và lời Thanh Phúc, tính chất vừa phải, thắm thiết. Giữ vị trí đối chiếu để giáo viên hướng dẫn đọc nhạc, hát; không sao chép toàn bộ bản nhạc/lời ca lên bài biên tập. Chưa kèm tệp diễn tấu hoặc giọng hát có quyền sử dụng; nghe đọc thiết bị chỉ đọc văn bản.",
+          "source": "HG8, tr. 19–20"
+        },
+        {
+          "id": "thanh-phuc-su-nghiep",
+          "type": "p",
+          "text": "Sách nêu Thanh Phúc có 60 ca khúc gắn quê hương và nhắc chùm năm tác phẩm: Người Mèo ơn Đảng, Nhớ giọng hát Bác Hồ, Chẳng kẻ thù nào ngăn nổi bước ta đi, Hà Giang quê tôi, Hồ Chí Minh giữa thành phố tên vàng. Tên tác phẩm lịch sử giữ nguyên cách gọi, không dùng tên dân tộc trong nhan đề để gọi người hôm nay. Nguồn liên hệ Giải thưởng Nhà nước đợt I năm 2001, danh hiệu công dân danh dự; chưa đối chiếu quyết định gốc nên không dùng số lượng, đợt, năm làm đáp án chắc chắn.",
+          "source": "HG8, tr. 20"
+        },
+        {
+          "id": "doc-thanh-phuc",
+          "type": "question",
+          "text": "Hà Giang quê tôi do ai sáng tác, được nguồn giới thiệu và tôn vinh ra sao? Em cảm nhận thế nào khi có bản nghe xác định nguồn? Tách nội dung nguồn nói về tác giả với điều em nghe trực tiếp.",
+          "source": "HG8, tr. 20"
+        },
+        {
+          "id": "ve-ha-giang",
+          "type": "p",
+          "text": "Về Hà Giang do Hồ Trọng Tuấn sáng tác dựa lời thơ Hồ Đức Phớc. Nguồn mô tả âm hưởng vùng cao, hình ảnh núi đá, mây trắng, ruộng bậc thang, cao nguyên, gợi lời mời khám phá và cảm xúc trước thiên nhiên. Không trích dài lời ca; đọc đoạn nguồn trong hồ sơ đối chiếu nếu cần.",
+          "source": "HG8, tr. 21"
+        },
+        {
+          "id": "ve-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-21-1.svg",
+              "caption": "Núi đá và cung đường trong ảnh nguồn – Nguyễn Công Dũng, hình2",
+              "source": "HG8",
+              "pdf": 21,
+              "bbox": [
+                44.0,
+                195.0,
+                501.0,
+                452.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-ve",
+          "type": "question",
+          "text": "Nêu tên nhạc sĩ và người viết lời thơ của Về Hà Giang. Sau khi nghe bản được giáo viên chọn, nêu cảm xúc cùng một dấu hiệu âm nhạc hoặc hình ảnh trong bài.",
+          "source": "HG8, tr. 21"
+        },
+        {
+          "id": "ta-do",
+          "type": "p",
+          "text": "Hà Giang ta đó do Trần Đức sáng tác, kết hợp chất liệu Then với nhịp điệu đương đại; nguồn nêu núi rừng, nương chè, sông Lô. Phân biệt chất liệu gợi từ Then với việc coi mọi ca khúc dùng chất liệu này là một nghi lễ Then.",
+          "source": "HG8, tr. 21"
+        },
+        {
+          "id": "doc-ta-do",
+          "type": "question",
+          "text": "Ca khúc Hà Giang ta đó khắc hoạ cảnh đẹp nào? Chỉ rõ chi tiết có trong nguồn; nếu nghe, giải thích cảm nhận riêng bằng dấu hiệu, không đoán từ ảnh.",
+          "source": "HG8, tr. 21"
+        },
+        {
+          "id": "ha-giang-oi",
+          "type": "p",
+          "text": "Hà Giang ơi do Đoàn Đông Đức, nghệ danh Quách Beem, sáng tác. Sách kể tác giả quê vùng Ninh Hoà, Khánh Hoà, cảm hứng từ chuyến thiện nguyện năm 2020 và vẻ đẹp cao nguyên, con người. Địa danh quê quán là cách ghi nguồn, chưa coi địa chỉ hành chính hiện hành. Không biến chuyến đi thành niên đại công bố bài hát nếu thiếu tư liệu.",
+          "source": "HG8, tr. 22"
+        },
+        {
+          "id": "ha-giang-oi-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-22-1.svg",
+              "caption": "Khu vực Tam Sơn, Quản Bạ theo ảnh nguồn – Nguyễn Quang Chung, hình3",
+              "source": "HG8",
+              "pdf": 22,
+              "bbox": [
+                75.0,
+                78.0,
+                474.0,
+                256.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-oi",
+          "type": "question",
+          "text": "Khi có bản nghe Hà Giang ơi, em cảm nhận điều gì? Phân biệt câu chuyện sáng tác trong sách với những điều bản thân nghe và cảm nhận.",
+          "source": "HG8, tr. 22"
+        },
+        {
+          "id": "sac-hoa",
+          "type": "p",
+          "text": "Sắc hoa văn Hà Giang do Đinh Tiến Bình sáng tác. Nguồn nhấn giai điệu trữ tình, âm sắc khèn, hình Quản Bạ, núi Cô Tiên, Tây Côn Lĩnh, sắc xuân. Những tên cảnh quan còn được giữ theo tác phẩm; chưa xác định ranh giới hoặc điểm chụp chỉ từ tên.",
+          "source": "HG8, tr. 22"
+        },
+        {
+          "id": "sac-hoa-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-22-2.svg",
+              "caption": "Mùa hoa tam giác mạch – Nguyễn Công Dũng, hình4",
+              "source": "HG8",
+              "pdf": 22,
+              "bbox": [
+                269.0,
+                505.0,
+                502.0,
+                639.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-sac",
+          "type": "question",
+          "text": "Bài Sắc hoa văn Hà Giang khắc hoạ hình ảnh gì? Nếu có bản nghe, ghi dấu hiệu nghe được; ảnh tam giác mạch là tư liệu minh hoạ, không tự chứng minh toàn bộ lời ca.",
+          "source": "HG8, tr. 22"
+        },
+        {
+          "id": "nho-ve",
+          "type": "p",
+          "text": "Nhớ về Hà Giang: sáng tác Hoàng Thuỳ Dung, lời thơ Vũ Ngọc Kì theo tiêu đề scan. Nguồn mô tả phong cách nhẹ nhàng, trữ tình, hình đèo Mã Pì Lèng và mây, khơi nỗi nhớ quê. Cần ghi đủ vai trò nhạc sĩ và tác giả thơ, không bỏ tên vì OCR không nhận tiêu đề.",
+          "source": "HG8, tr. 23"
+        },
+        {
+          "id": "nho-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-23-1.svg",
+              "caption": "Cảnh quan Mã Pì Lèng theo ảnh nguồn – Nguyễn Quang Chung, hình5",
+              "source": "HG8",
+              "pdf": 23,
+              "bbox": [
+                104.0,
+                137.0,
+                441.0,
+                343.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-nho",
+          "type": "question",
+          "text": "Nêu cảm nhận sau khi nghe Nhớ về Hà Giang từ bản thu có nguồn; ghi tác giả nhạc, thơ. Không dùng cảm xúc mẫu làm đáp án duy nhất.",
+          "source": "HG8, tr. 23"
+        },
+        {
+          "id": "chao-thanh-pho",
+          "type": "p",
+          "text": "Chào thành phố Hà Giang do Ngô Sỹ Tùng sáng tác. Nguồn mô tả phần mở vocalise, tức hát bằng nguyên âm/âm tiết không lời, tính chất bay bổng, ngợi ca, tự hào về đô thị chuyển mình. “Thành phố Hà Giang” là tên tác phẩm và địa danh bối cảnh nguồn, không đổi nhan đề thành tên phường mới.",
+          "source": "HG8, tr. 23"
+        },
+        {
+          "id": "chao-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-23-2.svg",
+              "caption": "Khu vực đô thị Hà Giang theo ảnh nguồn – Nguyễn Công Dũng, hình6",
+              "source": "HG8",
+              "pdf": 23,
+              "bbox": [
+                104.0,
+                519.0,
+                441.0,
+                699.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-chao",
+          "type": "question",
+          "text": "Khi có bản nghe Chào thành phố Hà Giang, nêu cảm nhận về tính chất, giai điệu; chỉ rõ phần nghe và nhận xét riêng. Từ hình6, điều gì quan sát được, điều gì cần tư liệu lịch sử đô thị?",
+          "source": "HG8, tr. 24; ảnh tr. 23"
+        },
+        {
+          "id": "mo-ve",
+          "type": "p",
+          "text": "Mơ về Hà Giang được nguồn ghi sáng tác Ngô Sỹ Tùng – Ngô Sỹ Ngọc; chưa tự phân vai người phổ nhạc, người viết lời khi nguồn chỉ ghi chung. Âm hưởng dân ca Mông, hình chợ tình Khâu Vai, đá và hoa gợi sắc thái văn hoá, chất thơ. Không coi cảm hứng âm nhạc là mô tả đầy đủ lịch sử lễ hội.",
+          "source": "HG8, tr. 24"
+        },
+        {
+          "id": "doc-mo",
+          "type": "question",
+          "text": "Khi có bản nghe Mơ về Hà Giang, chia sẻ điều em cảm nhận; phân biệt tên tác giả trong nguồn và suy đoán vai trò sáng tác.",
+          "source": "HG8, tr. 24"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "hat",
+          "type": "question",
+          "text": "Chọn một ca khúc thiếu nhi về vùng Hà Giang hoặc đoạn trích trong các bài học, tập hát đúng lời, giai điệu với giáo viên và bản nhạc/bản thu hợp lệ. Nếu chưa có học liệu, có thể lập kế hoạch luyện tập, không báo đã hoàn thành phần nghe/hát.",
+          "source": "HG8, tr. 24"
+        },
+        {
+          "id": "phieu-nghe",
+          "type": "question",
+          "text": "Lập phiếu: tên ca khúc – tác giả, vai trò – bản nghe/người biểu diễn – hình ảnh quê hương – dấu hiệu giai điệu/âm sắc – cảm xúc – điều cần kiểm tra. Giáo viên nhận xét câu mở, không chấm cảm xúc bằng từ khoá.",
+          "source": "HG8, tr. 18–24; hoạt động bổ trợ cho nghe và luyện tập"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "trinh-dien",
+          "type": "question",
+          "text": "Tập trình diễn ca khúc đã học, chọn đoạn phù hợp giọng, điều kiện lớp; ghi tác giả, nguồn nhạc đệm và người biểu diễn; xin phép trước ghi hình, chia sẻ. Không dùng TTS thay giọng hát, không tự tạo âm thanh giả bản gốc.",
+          "source": "HG8, tr. 24"
+        },
+        {
+          "id": "bao-ton",
+          "type": "question",
+          "text": "Nêu việc bảo tồn, phát huy nét đẹp văn hoá: tìm hiểu nguồn và tác giả, nghe có hướng dẫn, giới thiệu đúng, tôn trọng bản quyền, người thực hành và cộng đồng. Không lấy tên dân tộc, địa danh lịch sử trong tác phẩm làm căn cứ gắn nhãn người hôm nay.",
+          "source": "HG8, tr. 24"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-ghep",
+      "type": "match",
+      "q": "Ghép ca khúc với nhạc sĩ theo nguồn.",
+      "items": [
+        "Về Hà Giang",
+        "Hà Giang ta đó",
+        "Sắc hoa văn Hà Giang",
+        "Chào thành phố Hà Giang"
+      ],
+      "choices": [
+        "Trần Đức",
+        "Ngô Sỹ Tùng",
+        "Hồ Trọng Tuấn",
+        "Đinh Tiến Bình"
+      ],
+      "answer": [
+        "2",
+        "0",
+        "3",
+        "1"
+      ],
+      "source": "HG8, tr. 21–23",
+      "explain": "Về Hà Giang còn có lời thơ Hồ Đức Phớc; không bỏ vai trò tác giả thơ."
+    },
+    {
+      "id": "quiz-nguon-nghe",
+      "type": "tf",
+      "q": "Cách học nào có căn cứ?",
+      "items": [
+        "Nghe đọc văn bản là bản hát của ca khúc.",
+        "Nhớ về Hà Giang cần ghi cả người sáng tác nhạc và lời thơ theo nguồn."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "HG8, tr. 23–24",
+      "explain": "TTS chỉ đọc văn bản; tiêu đề scan ghi Hoàng Thuỳ Dung và Vũ Ngọc Kì."
+    },
+    {
+      "id": "quiz-trinh-dien",
+      "type": "multiple",
+      "q": "Chọn việc cần làm khi chia sẻ phần trình diễn.",
+      "options": [
+        "Ghi tác giả và nguồn nhạc đệm",
+        "Xin phép người được ghi hình",
+        "Đổi tên tác phẩm theo xã mới để đồng bộ"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG8, tr. 24, vận dụng",
+      "explain": "Tên tác phẩm giữ nguyên; chia sẻ cần tôn trọng nguồn và người tham gia."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ nghe và trình diễn",
+    "prompt": "Nộp phiếu tìm hiểu tám tác phẩm và chọn một ca khúc/đoạn phù hợp để luyện, kèm nguồn bản nghe nếu có. Nêu cảm nhận và một việc bảo tồn; phần chưa có âm thanh ghi chờ học liệu. Giáo viên đánh giá kiến thức, căn cứ, nỗ lực thực hành, không chấm tự động câu cảm nhận.",
+    "source": "HG8, tr. 18–24",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg8-18-1.svg",
+    "caption": "Con đường Hạnh Phúc – Nguyễn Quang Chung, hình1",
+    "source": "HG8",
+    "pdf": 18,
+    "bbox": [
+      113.0,
+      492.0,
+      435.0,
+      699.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG8.3",
+      "source_activity": "HG8, tr. 18 · Nếu có bản thu được giáo viên lựa chọn, nghe Hà Giang quê tôi, nêu cảm nhận nội ",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.3",
+      "source_activity": "HG8, tr. 20 · Hà Giang quê tôi do ai sáng tác, được nguồn giới thiệu và tôn vinh ra sao? Em cả",
+      "target": "doc-thanh-phuc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.3",
+      "source_activity": "HG8, tr. 21 · Nêu tên nhạc sĩ và người viết lời thơ của Về Hà Giang. Sau khi nghe bản được giá",
+      "target": "doc-ve",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.3",
+      "source_activity": "HG8, tr. 21 · Ca khúc Hà Giang ta đó khắc hoạ cảnh đẹp nào? Chỉ rõ chi tiết có trong nguồn; nế",
+      "target": "doc-ta-do",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.3",
+      "source_activity": "HG8, tr. 22 · Khi có bản nghe Hà Giang ơi, em cảm nhận điều gì? Phân biệt câu chuyện sáng tác ",
+      "target": "doc-oi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.3",
+      "source_activity": "HG8, tr. 22 · Bài Sắc hoa văn Hà Giang khắc hoạ hình ảnh gì? Nếu có bản nghe, ghi dấu hiệu ngh",
+      "target": "doc-sac",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.3",
+      "source_activity": "HG8, tr. 23 · Nêu cảm nhận sau khi nghe Nhớ về Hà Giang từ bản thu có nguồn; ghi tác giả nhạc,",
+      "target": "doc-nho",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.3",
+      "source_activity": "HG8, tr. 24; ảnh tr. 23 · Khi có bản nghe Chào thành phố Hà Giang, nêu cảm nhận về tính chất, giai điệu; c",
+      "target": "doc-chao",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.3",
+      "source_activity": "HG8, tr. 24 · Khi có bản nghe Mơ về Hà Giang, chia sẻ điều em cảm nhận; phân biệt tên tác giả ",
+      "target": "doc-mo",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.3",
+      "source_activity": "HG8, tr. 24 · Chọn một ca khúc thiếu nhi về vùng Hà Giang hoặc đoạn trích trong các bài học, t",
+      "target": "hat",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.3",
+      "source_activity": "HG8, tr. 18–24; hoạt động bổ trợ cho nghe và luyện tập · Lập phiếu: tên ca khúc – tác giả, vai trò – bản nghe/người biểu diễn – hình ảnh ",
+      "target": "phieu-nghe",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.3",
+      "source_activity": "HG8, tr. 24 · Tập trình diễn ca khúc đã học, chọn đoạn phù hợp giọng, điều kiện lớp; ghi tác g",
+      "target": "trinh-dien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.3",
+      "source_activity": "HG8, tr. 24 · Nêu việc bảo tồn, phát huy nét đẹp văn hoá: tìm hiểu nguồn và tác giả, nghe có h",
+      "target": "bao-ton",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Đọc OCR18–24, contact toàn chương và scan18,21–23, vùng câu hỏi20. Khôi phục tên tác giả bị OCR bỏ ở tr.23.",
+    "Giữ bản nhạc19–20 ở sách gốc để đối chiếu; không tải toàn bộ lời ca hoặc bản nhạc lên GitHub.",
+    "Chưa có tệp nghe xác định quyền sử dụng. Không giả audio/video.",
+    "Niên đại/đợt giải thưởng và danh hiệu Thanh Phúc chưa đối chiếu quyết định gốc, không chấm tự động."
+  ]
+}

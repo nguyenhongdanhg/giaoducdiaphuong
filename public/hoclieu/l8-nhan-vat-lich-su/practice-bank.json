@@ -1,0 +1,60 @@
+{
+  "questions": [
+    {
+      "id": "quiz-ghep",
+      "type": "match",
+      "q": "Ghép nhân vật với việc làm trong bài.",
+      "items": [
+        "Hà Di Khánh",
+        "Trần Nhật Duật",
+        "Vũ Mùi",
+        "Bàn Hồng Tiên"
+      ],
+      "choices": [
+        "Vận động thuỷ lợi, luân canh ở Đồng Vàng",
+        "Lãnh đạo công nhân, Bí thư Chi bộ Mỏ Than",
+        "Dựng chùa Bảo Ninh Sùng Phúc",
+        "Phát hiện nguy cơ phục kích, bảo toàn quân"
+      ],
+      "answer": [
+        "2",
+        "3",
+        "1",
+        "0"
+      ],
+      "source": "TQ8, tr. 34–39 (PDF37–42)",
+      "explain": "Ghép theo nội dung nguồn, không coi mỗi người chỉ có một đóng góp."
+    },
+    {
+      "id": "quiz-cach-doc",
+      "type": "tf",
+      "q": "Cách dùng tư liệu nào phù hợp?",
+      "items": [
+        "Ảnh di tích tự chứng minh mọi chi tiết tiểu sử.",
+        "Cần phân biệt địa bàn hoạt động với quê quán."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "TQ8, tr. 33–40 (PDF36–43)",
+      "explain": "Tư liệu cần đọc trong bối cảnh và đối chiếu."
+    },
+    {
+      "id": "quiz-ho-so",
+      "type": "multiple",
+      "q": "Chọn việc cần làm khi giới thiệu nhân vật.",
+      "options": [
+        "Ghi nguồn cho nhận xét và ảnh",
+        "Nêu điểm địa chỉ, niên đại chưa rõ",
+        "Tự gán địa chỉ xã mới từ huyện cùng tên"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ8, tr. 40 (PDF43), hoạt động vận dụng",
+      "explain": "Không chuẩn hoá địa danh bằng phỏng đoán."
+    }
+  ]
+}

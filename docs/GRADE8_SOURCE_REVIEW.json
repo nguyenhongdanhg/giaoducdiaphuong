@@ -6,14 +6,18 @@
     "l8-nhac-cu-truyen-thong",
     "l8-phong-tuc-tap-quan",
     "l8-hoa-van-trang-phuc",
-    "l8-lich-su-the-ki-xvi-1918"
+    "l8-lich-su-the-ki-xvi-1918",
+    "l8-nhan-vat-lich-su",
+    "l8-ca-khuc-que-huong"
   ],
   "completed_source_units": [
     "TQ8.1",
     "HG8.2",
     "TQ8.2",
     "HG8.1",
-    "TQ8.3"
+    "TQ8.3",
+    "TQ8.4",
+    "HG8.3"
   ],
   "total_source_units": 20,
   "sources": [
@@ -37,19 +41,24 @@
     "Five community examples retain techniques, placement, meanings, comparison, writing, inquiry, preservation and group presentation activities. Source2019 heritage claim awaits original decision; not an automatic quiz answer.",
     "HG8 PDF5–11 and TQ8 PDF25–34 OCR fully read; both complete chapter contact sheets inspected. Individual scans HG8 PDF8,10,11 and TQ8 PDF25,26,28,30,33 checked for diagrams, map, tables, captions and OCR corrections. Eight selected figure crops reviewed visually.",
     "Merged parallel nineteenth-century themes, preserving HG-only XVI–XVIII extension, all four HG documentary extracts as attributed summaries, source tables, diagram chronology, and separate regional examples.",
-    "Unresolved historical statements retained in source notes, excluded from scored questions: military administrative chronology, prison century,1831/1835, treaty sequence, Nho education claim, Tuấn Đạt/Tuần Dật."
+    "Unresolved historical statements retained in source notes, excluded from scored questions: military administrative chronology, prison century,1831/1835, treaty sequence, Nho education claim, Tuấn Đạt/Tuần Dật.",
+    "TQ8.4 PDF35–43 OCR fully read and whole-chapter contact reviewed; individual scans37,38,40,41,42 checked; seven photo crops reviewed. Six biographies retain contributions, documentary extracts as attributed summaries, comparison and local research activities. Unclear dates, terminology and awards are marked, not scored.",
+    "HG8.3 PDF18–24 OCR read; chapter contact, individual18,21–23 and question area20 inspected. Recovered composer/poet headings dropped by OCR for Nhớ về Hà Giang and Chào thành phố Hà Giang. Six landscape crops reviewed.",
+    "HG8.3 is modern authored songs, not a folk-song unit. Full score/lyrics remain in original scan19–20 for authorized comparison; not uploaded into edited lesson. Listening and singing conditional on verified audio, no fabricated recording."
   ],
   "page_mapping": {
     "TQ8.1": "PDF8–15 correspond printed5–12, offset3; OCR footers unreliable.",
     "TQ8.2": "PDF16–24 = printed13–21, verified scan footers; next chapter begins PDF25.",
     "HG8.1": "PDF5–11 = printed5–11, chapter2 starts PDF12.",
-    "TQ8.3": "PDF25–34 = printed22–31; chapter4 starts PDF35."
+    "TQ8.3": "PDF25–34 = printed22–31; chapter4 starts PDF35.",
+    "TQ8.4": "PDF35–43 = printed32–40; following chapter startsPDF44.",
+    "HG8.3": "PDF18–24 = printed18–24; following chapter startsPDF25."
   },
   "limitations": [
     "No audio files fabricated; listening requires teacher-selected verified recordings.",
     "Source ritual statements and dimension examples not universal prescriptions. No automatic scoring of open responses.",
     "No full-grade release, no professional acceptance, no hosting deployment verified."
   ],
-  "next_step": "Read TQ8.4 PDF35–43 historical figures, then HG8.3 PDF18–24 songs. Remaining15 grade8 units, grades9–11 and remaining grade12 pending.",
+  "next_step": "Read HG8.4 PDF25–35 natural conditions/resources and TQ8.5 PDF44–55 agroforestry/fisheries; preserve separate scope, historical statistics and meaningful tables/maps. Remaining13 grade8 units,9–11 and remaining12 pending.",
   "legal_source": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-52-2014-qh13-6127-7343?format=pdf"
 }
