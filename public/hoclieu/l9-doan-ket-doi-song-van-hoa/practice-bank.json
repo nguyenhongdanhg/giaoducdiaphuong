@@ -1,0 +1,63 @@
+{
+  "questions": [
+    {
+      "id": "quiz-viec-lam",
+      "type": "multiple",
+      "q": "Việc nào phù hợp góp phần xây dựng đời sống văn hoá?",
+      "options": [
+        "Giữ vệ sinh không gian chung",
+        "Học hỏi, hỗ trợ bạn trong khả năng",
+        "Chê bai công khai gia đình khó khăn",
+        "Bảo vệ thiết bị nhà văn hoá"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "source": "HG9, tr.75–78",
+      "explain": "Đoàn kết gắn với tôn trọng và việc làm thiết thực."
+    },
+    {
+      "id": "quiz-du-lieu",
+      "type": "tf",
+      "q": "Đọc đúng dẫn chứng.",
+      "items": [
+        "94 hộ trong đoạn là số hộ hiện nay đã được xác minh.",
+        "Không đủ căn cứ biến “tăng 28,16 triệu” thành mức thu nhập tuyệt đối."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "HG9, tr.77",
+      "explain": "Mốc và phạm vi nguồn phải được giữ, chỗ thiếu không tự điền."
+    },
+    {
+      "id": "quiz-giao-tiep",
+      "type": "single",
+      "q": "Khi góp ý việc nuôi gia súc gần nhà, nên làm gì?",
+      "options": [
+        "Trao đổi tôn trọng, nêu tác động và cùng tìm giải pháp",
+        "Tự ý phá chuồng",
+        "Quay phim bêu tên"
+      ],
+      "answer": 0,
+      "source": "HG9, tr.78",
+      "explain": "Câu mở cần phân tích điều kiện thực tế; không xâm phạm tài sản hay danh dự."
+    },
+    {
+      "id": "quiz-nguon-anh",
+      "type": "single",
+      "q": "Ảnh giấy chứng nhận trong sách chứng minh điều gì?",
+      "options": [
+        "Có tư liệu minh hoạ danh hiệu ở thời điểm nguồn",
+        "Mọi gia đình hiện nay đều được công nhận",
+        "Ảnh thay thế thủ tục xét danh hiệu hiện hành"
+      ],
+      "answer": 0,
+      "source": "HG9, tr.74–76",
+      "explain": "Tư liệu minh hoạ không là danh sách công nhận hiện nay."
+    }
+  ]
+}

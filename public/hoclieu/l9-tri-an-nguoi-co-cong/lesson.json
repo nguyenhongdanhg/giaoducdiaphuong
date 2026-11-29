@@ -1,0 +1,423 @@
+{
+  "schema": 2,
+  "key": "l9-tri-an-nguoi-co-cong",
+  "grade": 9,
+  "title": "Tri ân người có công và hoạt động đền ơn đáp nghĩa",
+  "topic_id": "L9-giadinhcocong",
+  "category": "",
+  "subtitle": "Hiểu tư liệu chính sách, trân trọng đóng góp và tham gia việc tri ân phù hợp.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ9",
+      "unit": "TQ9.8",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 9",
+      "pages": "71–75",
+      "pdf": [
+        72,
+        73,
+        74,
+        75,
+        76
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Kể các nhóm chính sách trong tư liệu; giải thích ý nghĩa đối với gia đình người có công; thể hiện trách nhiệm qua hoạt động đền ơn đáp nghĩa phù hợp.",
+          "source": "TQ9, tr.71 (PDF72)"
+        },
+        {
+          "id": "goi-nho",
+          "type": "question",
+          "text": "Nêu một anh hùng, liệt sĩ hoặc gia đình có công em đã tìm hiểu. Ghi nguồn, thời gian; không yêu cầu nêu thông tin sức khoẻ, địa chỉ riêng hoặc hồ sơ chính sách của người thật.",
+          "source": "TQ9, tr.71 (PDF72)"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "boi-canh",
+          "type": "p",
+          "text": "1. Bối cảnh và phạm vi tư liệu. Tuyên Quang được nguồn nhắc với vai trò Thủ đô Khu Giải phóng, Thủ đô Kháng chiến; truyền thống uống nước nhớ nguồn gắn chăm lo người có công. Thống kê, tên cơ quan và hoạt động dưới đây thuộc tỉnh Tuyên Quang trước sáp nhập, chủ yếu đến năm 2024. Không thay thế hướng dẫn xác định đối tượng, mức trợ cấp hoặc thủ tục hiện hành.",
+          "source": "TQ9, tr.71–73 (PDF72–74)"
+        },
+        {
+          "id": "thong-ke-nguon",
+          "type": "table",
+          "head": [
+            "Nhóm/thông tin sách nêu, chưa rõ ngày chốt",
+            "Giá trị nguồn"
+          ],
+          "rows": [
+            [
+              "Đối tượng chính sách",
+              "Trên 7.000"
+            ],
+            [
+              "Bà mẹ Việt Nam Anh hùng còn sống ở thời điểm nguồn",
+              "10"
+            ],
+            [
+              "Thương binh, bệnh binh",
+              "Gần 3.000"
+            ],
+            [
+              "Gia đình liệt sĩ",
+              "Trên 4.000"
+            ],
+            [
+              "Người bị nhiễm chất độc màu da cam/dioxin",
+              "Gần 3.000"
+            ]
+          ],
+          "source": "TQ9, tr.71 (PDF72)"
+        },
+        {
+          "id": "khong-cong-nhom",
+          "type": "source_note",
+          "text": "Các nhóm có thể khác đơn vị đếm (người/gia đình) và chồng lấn; số tổng không suy ra bằng cộng các hàng. Không dùng các số này làm thống kê hiện tại của tỉnh mới hoặc để xác định quyền hưởng của cá nhân.",
+          "source": "TQ9, tr.71 (PDF72)"
+        },
+        {
+          "id": "suc-khoe",
+          "type": "p",
+          "text": "2. Các nhóm hoạt động, chính sách trong nguồn. Chăm sóc sức khoẻ: tổ chức điều dưỡng tập trung, đo khám dụng cụ chỉnh hình cho thương binh, bệnh binh; thăm hỏi, quà dịp lễ Tết. Dịp 77 năm Ngày Thương binh–Liệt sĩ (27/7/1947–27/7/2024), nguồn ghi trên 16.000 suất quà của Chủ tịch nước và của tỉnh được trao. Suất quà không đồng nghĩa số người riêng biệt. Tên Sở/Bộ Lao động–Thương binh và Xã hội giữ theo bối cảnh hoạt động, chưa xác nhận cơ quan giải quyết hiện nay.",
+          "source": "TQ9, tr.72 (PDF73)"
+        },
+        {
+          "id": "nha-o",
+          "type": "table",
+          "head": [
+            "Thời kì và phạm vi tỉnh cũ",
+            "Kết quả hỗ trợ làm mới/sửa nhà trong nguồn"
+          ],
+          "rows": [
+            [
+              "Năm 2021",
+              "139 nhà; 4,2 tỉ đồng, từ nguồn xã hội hoá và Quỹ Đền ơn đáp nghĩa các cấp."
+            ],
+            [
+              "Năm 2023 và sáu tháng đầu 2024",
+              "71 nhà; 2,5 tỉ đồng."
+            ]
+          ],
+          "source": "TQ9, tr.72 (PDF73)"
+        },
+        {
+          "id": "tro-cap",
+          "type": "p",
+          "text": "Nguồn nhấn mạnh bố trí, huy động nguồn lực làm mới/sửa nhà, chi trả trợ cấp kịp thời, đầy đủ và hỗ trợ gia đình vượt khó. Các số kinh phí là kết quả giai đoạn được sách ghi, không phải mức hỗ trợ cố định cho từng hộ hiện nay.",
+          "source": "TQ9, tr.72 (PDF73)"
+        },
+        {
+          "id": "cong-trinh",
+          "type": "table",
+          "head": [
+            "Công trình ghi công trong thống kê sách, chưa rõ ngày chốt",
+            "Số lượng"
+          ],
+          "rows": [
+            [
+              "Tổng",
+              "90"
+            ],
+            [
+              "Đền thờ liệt sĩ",
+              "1"
+            ],
+            [
+              "Nghĩa trang liệt sĩ",
+              "15"
+            ],
+            [
+              "Đài tưởng niệm",
+              "2"
+            ],
+            [
+              "Nhà bia ghi tên liệt sĩ",
+              "67"
+            ],
+            [
+              "Nhà truyền thống",
+              "5"
+            ]
+          ],
+          "source": "TQ9, tr.72 (PDF73); Sở Lao động–Thương binh và Xã hội được sách dẫn"
+        },
+        {
+          "id": "ghi-cong",
+          "type": "p",
+          "text": "Hoạt động được nguồn kể: đón nhận, di chuyển và an táng hài cốt theo quy định; tu bổ, tôn tạo công trình; tuyên truyền trách nhiệm xã hội; ủng hộ Quỹ Đền ơn đáp nghĩa, phụng dưỡng Bà mẹ Việt Nam Anh hùng, đỡ đầu con liệt sĩ/con thương binh/bệnh binh nặng, thăm hỏi hỗ trợ. Nhận định mức sống bằng hoặc cao hơn trung bình trong nguồn chưa có bảng đo kèm, không khái quát mọi gia đình hiện nay.",
+          "source": "TQ9, tr.72–73 (PDF73–74)"
+        },
+        {
+          "id": "anh-tri-an",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-74-1.svg",
+              "caption": "Hình 8.1. Hội Cựu chiến binh hỗ trợ nhà tình nghĩa trong tư liệu.",
+              "source": "TQ9",
+              "pdf": 74,
+              "bbox": [
+                58.0,
+                142.0,
+                260.0,
+                293.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-74-2.svg",
+              "caption": "Hình 8.2. Thăm cụ Ma Thị Kẹ, mẹ liệt sĩ, tại Làng Hản, địa bàn Kim Quan nay thuộc xã Tân Trào (khoản 34 NQ1684).",
+              "source": "TQ9",
+              "pdf": 74,
+              "bbox": [
+                283.0,
+                142.0,
+                485.0,
+                293.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-74-3.svg",
+              "caption": "Hình 8.3. Khám sức khoẻ người có công tại địa bàn thành phố Tuyên Quang trước sáp nhập.",
+              "source": "TQ9",
+              "pdf": 74,
+              "bbox": [
+                58.0,
+                367.0,
+                260.0,
+                517.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-74-4.svg",
+              "caption": "Hình 8.4. Hỗ trợ nhà gia đình bà Trần Thị Quý, mẹ liệt sĩ Lâm Văn Tiến, thôn Yên Thái, địa bàn Hoàng Khai nay thuộc phường An Tường (khoản 108 NQ1684).",
+              "source": "TQ9",
+              "pdf": 74,
+              "bbox": [
+                283.0,
+                367.0,
+                485.0,
+                517.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-hoat-dong",
+          "type": "question",
+          "text": "Nêu nhóm chính sách và việc làm từ thông tin; em, gia đình đã tham gia gì? Phân biệt ví dụ thực tế với kế hoạch; được chọn hình thức trả lời không tiết lộ dữ liệu cá nhân.",
+          "source": "TQ9, tr.73 (PDF74)"
+        },
+        {
+          "id": "y-nghia",
+          "type": "p",
+          "text": "3. Ý nghĩa. Chăm lo người có công là trách nhiệm và tình cảm của các cấp, ngành, toàn xã hội; thể hiện đạo lí uống nước nhớ nguồn. Hỗ trợ vật chất, chăm sóc sức khoẻ và tinh thần góp phần giảm khó khăn, động viên gia đình ổn định cuộc sống, tiếp tục lao động và xây dựng quê hương; bồi đắp truyền thống cho thế hệ sau. Không chỉ là hoạt động một ngày lễ.",
+          "source": "TQ9, tr.74 (PDF75)"
+        },
+        {
+          "id": "hoi-y-nghia",
+          "type": "question",
+          "text": "Giải thích ý nghĩa của các nhóm hoạt động đối với gia đình người có công, cộng đồng và học sinh; liên hệ một ví dụ có căn cứ.",
+          "source": "TQ9, tr.74 (PDF75)"
+        },
+        {
+          "id": "dia-danh-moi",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Địa bàn Kim Quan trong chú thích nguồn nay thuộc xã Tân Trào; Hoàng Khai nay thuộc phường An Tường. Đối chiếu cập nhật địa bàn ảnh, không đổi tên cơ quan hoặc thời gian hoạt động lịch sử.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "UBTVQH – Nghị quyết 1684/NQ-UBTVQH15, khoản 34,108",
+          "checked_at": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "so-do-nha-truong",
+          "type": "question",
+          "text": "Bổ sung sơ đồ hoạt động đền ơn đáp nghĩa của giáo viên/học sinh. Từ ví dụ thắp nến tri ân tại nghĩa trang, nêu việc trường đã làm hoặc dự kiến; ghi rõ thời gian, đơn vị tổ chức. Việc có lửa phải do người lớn tổ chức và phù hợp điều kiện.",
+          "source": "TQ9, tr.74 (PDF75)"
+        },
+        {
+          "id": "tinh-huong-a-b",
+          "type": "question",
+          "text": "A muốn cùng chung tay tri ân tại địa phương; B cho rằng đó là việc lãnh đạo, học sinh không làm được gì. Em nhận xét ý kiến B và lí do; nếu là A, em đáp lại thế nào? Đề xuất việc nhỏ, tự nguyện, phù hợp, không nhận nhiệm vụ xác định chính sách hay quản lí trợ cấp.",
+          "source": "TQ9, tr.75 (PDF76)"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "ke-hoach-ho-tro",
+          "type": "question",
+          "text": "Lập và thực hiện kế hoạch giúp bạn thuộc gia đình chính sách, thương binh, liệt sĩ theo sự tổ chức của trường/gia đình: tìm nhu cầu qua người phụ trách và sự đồng ý; vận động bạn bè, người thân tự nguyện; chọn tiền, hiện vật hoặc hỗ trợ học tập phù hợp; lập thời gian, địa điểm, phân công; triển khai và đánh giá. Không đăng hồ sơ/hoàn cảnh riêng, không ép đóng góp hoặc tự thu tiền ngoài kế hoạch được quản lí. Nếu chưa thực hiện, nộp kế hoạch và ghi rõ chưa triển khai.",
+          "source": "TQ9, tr.75 (PDF76)"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-nhom-hoat-dong",
+      "type": "multiple",
+      "q": "Việc nào được nguồn giới thiệu trong hoạt động tri ân?",
+      "options": [
+        "Chăm sóc sức khoẻ",
+        "Hỗ trợ sửa nhà",
+        "Tu bổ công trình ghi công",
+        "Tự công bố hồ sơ cá nhân người hưởng"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "TQ9, tr.72–73 (PDF73–74)",
+      "explain": "Nguồn nêu hỗ trợ thiết thực; không có yêu cầu công khai dữ liệu riêng."
+    },
+    {
+      "id": "quiz-doc-so",
+      "type": "tf",
+      "q": "Đọc đúng thống kê.",
+      "items": [
+        "16.000 suất quà chắc chắn là 16.000 người khác nhau.",
+        "139 nhà/4,2 tỉ đồng là kết quả năm 2021 trong nguồn.",
+        "Có thể cộng số gia đình và số người thành tổng người hưởng."
+      ],
+      "answer": [
+        "false",
+        "true",
+        "false"
+      ],
+      "source": "TQ9, tr.71–72 (PDF72–73)",
+      "explain": "Giữ năm và đơn vị; suất, người, gia đình không tự quy đổi."
+    },
+    {
+      "id": "quiz-hoc-sinh",
+      "type": "single",
+      "q": "Học sinh có thể tham gia thế nào?",
+      "options": [
+        "Việc nhỏ tự nguyện theo tổ chức, tôn trọng người được hỗ trợ",
+        "Tự quyết định ai đủ điều kiện hưởng trợ cấp",
+        "Ép các bạn đóng góp"
+      ],
+      "answer": 0,
+      "source": "TQ9, tr.74–75 (PDF75–76)",
+      "explain": "Vai trò học sinh là tham gia phù hợp, không thay cơ quan có thẩm quyền."
+    },
+    {
+      "id": "quiz-ke-hoach",
+      "type": "order",
+      "q": "Sắp xếp kế hoạch hỗ trợ.",
+      "items": [
+        "Tìm hiểu nhu cầu qua người phụ trách, có sự đồng ý",
+        "Chọn cách hỗ trợ, phân công, thời gian và nguồn lực",
+        "Triển khai theo kế hoạch được tổ chức",
+        "Đánh giá kết quả và rút kinh nghiệm"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "source": "TQ9, tr.75 (PDF76)",
+      "explain": "Kế hoạch bắt đầu từ nhu cầu, kết thúc bằng đánh giá thực tế."
+    }
+  ],
+  "assignment": {
+    "title": "Kế hoạch và báo cáo hoạt động tri ân",
+    "prompt": "Nộp sơ đồ hoạt động, nhận xét tình huống A–B, kế hoạch và báo cáo nếu đã làm. Có nguồn, thời gian, kết quả thật; bảo vệ riêng tư, tự nguyện. Giáo viên đánh giá ý nghĩa, căn cứ, khả năng thực hiện và hợp tác.",
+    "source": "TQ9, tr. 71–75",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq9-74-1.svg",
+    "caption": "Hình 8.1. Hội Cựu chiến binh hỗ trợ nhà tình nghĩa trong tư liệu.",
+    "source": "TQ9",
+    "pdf": 74,
+    "bbox": [
+      58.0,
+      142.0,
+      260.0,
+      293.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ9.8",
+      "source_activity": "TQ9, tr.71 (PDF72) · Nêu một anh hùng, liệt sĩ hoặc gia đình có công em đã tìm hiểu. Ghi nguồn, thời ",
+      "target": "goi-nho",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.8",
+      "source_activity": "TQ9, tr.73 (PDF74) · Nêu nhóm chính sách và việc làm từ thông tin; em, gia đình đã tham gia gì? Phân ",
+      "target": "doc-hoat-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.8",
+      "source_activity": "TQ9, tr.74 (PDF75) · Giải thích ý nghĩa của các nhóm hoạt động đối với gia đình người có công, cộng đ",
+      "target": "hoi-y-nghia",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.8",
+      "source_activity": "TQ9, tr.74 (PDF75) · Bổ sung sơ đồ hoạt động đền ơn đáp nghĩa của giáo viên/học sinh. Từ ví dụ thắp n",
+      "target": "so-do-nha-truong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.8",
+      "source_activity": "TQ9, tr.75 (PDF76) · A muốn cùng chung tay tri ân tại địa phương; B cho rằng đó là việc lãnh đạo, học",
+      "target": "tinh-huong-a-b",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.8",
+      "source_activity": "TQ9, tr.75 (PDF76) · Lập và thực hiện kế hoạch giúp bạn thuộc gia đình chính sách, thương binh, liệt ",
+      "target": "ke-hoach-ho-tro",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "TQ9.8 PDF72–76=số in71–75; đọc đủ hoạt động, số liệu và tình huống.",
+    "Sửa lỗi trích chữ Thương binh, Ma Thị Kẹ, Trần Thị Quý, Yên Thái từ scan; không tự xác nhận địa chỉ hành chính mới chưa có căn cứ."
+  ]
+}

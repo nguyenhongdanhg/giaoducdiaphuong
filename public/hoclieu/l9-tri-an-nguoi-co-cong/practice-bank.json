@@ -1,0 +1,71 @@
+{
+  "questions": [
+    {
+      "id": "quiz-nhom-hoat-dong",
+      "type": "multiple",
+      "q": "Việc nào được nguồn giới thiệu trong hoạt động tri ân?",
+      "options": [
+        "Chăm sóc sức khoẻ",
+        "Hỗ trợ sửa nhà",
+        "Tu bổ công trình ghi công",
+        "Tự công bố hồ sơ cá nhân người hưởng"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "TQ9, tr.72–73 (PDF73–74)",
+      "explain": "Nguồn nêu hỗ trợ thiết thực; không có yêu cầu công khai dữ liệu riêng."
+    },
+    {
+      "id": "quiz-doc-so",
+      "type": "tf",
+      "q": "Đọc đúng thống kê.",
+      "items": [
+        "16.000 suất quà chắc chắn là 16.000 người khác nhau.",
+        "139 nhà/4,2 tỉ đồng là kết quả năm 2021 trong nguồn.",
+        "Có thể cộng số gia đình và số người thành tổng người hưởng."
+      ],
+      "answer": [
+        "false",
+        "true",
+        "false"
+      ],
+      "source": "TQ9, tr.71–72 (PDF72–73)",
+      "explain": "Giữ năm và đơn vị; suất, người, gia đình không tự quy đổi."
+    },
+    {
+      "id": "quiz-hoc-sinh",
+      "type": "single",
+      "q": "Học sinh có thể tham gia thế nào?",
+      "options": [
+        "Việc nhỏ tự nguyện theo tổ chức, tôn trọng người được hỗ trợ",
+        "Tự quyết định ai đủ điều kiện hưởng trợ cấp",
+        "Ép các bạn đóng góp"
+      ],
+      "answer": 0,
+      "source": "TQ9, tr.74–75 (PDF75–76)",
+      "explain": "Vai trò học sinh là tham gia phù hợp, không thay cơ quan có thẩm quyền."
+    },
+    {
+      "id": "quiz-ke-hoach",
+      "type": "order",
+      "q": "Sắp xếp kế hoạch hỗ trợ.",
+      "items": [
+        "Tìm hiểu nhu cầu qua người phụ trách, có sự đồng ý",
+        "Chọn cách hỗ trợ, phân công, thời gian và nguồn lực",
+        "Triển khai theo kế hoạch được tổ chức",
+        "Đánh giá kết quả và rút kinh nghiệm"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "source": "TQ9, tr.75 (PDF76)",
+      "explain": "Kế hoạch bắt đầu từ nhu cầu, kết thúc bằng đánh giá thực tế."
+    }
+  ]
+}

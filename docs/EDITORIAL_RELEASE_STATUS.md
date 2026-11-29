@@ -14,7 +14,7 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 6 | 16 | 19 | 19 | Đủ phạm vi kiểm thử |
 | 7 | 15 | 19 | 19 | Đủ phạm vi kiểm thử |
 | 8 | 16 | 20 | 20 | Đủ phạm vi kiểm thử |
-| 9 | 5 | 6 | 17 | Đang biên tập kiểm thử |
+| 9 | 7 | 8 | 17 | Đang biên tập kiểm thử |
 | 10 | 0 | 0 | 15 | Chưa hoàn thành biên tập |
 | 11 | 0 | 0 | 13 | Chưa hoàn thành biên tập |
 | 12 | 1 bài mẫu | 2 | 14 | Giữ mẫu bố cục; chưa đủ toàn khối |
@@ -128,3 +128,10 @@ TQ9.5 PDF44–56:17 hình gồm2 biểu đồ,14 ảnh và bản đồ đủ ch�
 HG9.6 PDF66–73 và TQ9.7 PDF65–71 hợp nhất phần tìm hiểu cơ sở/ngành, giữ bảng ngành và liên kết, tiềm năng từng địa bàn, nghiên cứu hồ sơ, tham vấn, trải nghiệm, báo cáo và lựa chọn sau THCS. Đã đối chiếu trang cuối: chương HG tiếp theo bắt đầu PDF74; không bỏ đánh giá/vận dụng trang73.14 ảnh riêng,4 câu luyện tập; bảng và quy trình hoạt động là text.
 
 Tên cơ sở, danh mục tuyển sinh, hạng lái xe, thu nhập/việc làm và số liệu tài nguyên thuộc bối cảnh nguồn, không xác nhận hiện trạng. Mâu thuẫn13/14 cơ sở,7 trung tâm/6 tên và tên trường khác nhau được ghi chờ xác minh, không chấm tự động. Mục tiêu du lịch2030 phân biệt kết quả. Lớp9 hiện5 bài,6/17 đơn vị,48 ảnh,20 câu; chưa mở toàn khối hoặc nghiệm thu chuyên môn. Giữ thay đổi quản trị đồng thời trên GitHub; hosting chưa kiểm chứng.
+
+
+### Lớp 9: đời sống văn hoá và tri ân
+
+HG9.7 PDF74–78 giữ năm nội dung, bảy phong trào, hai thông tin, hai tình huống và vận dụng;4 ảnh. TQ9.8 PDF72–76 giữ nhóm hoạt động, số liệu có kì/phạm vi, ý nghĩa, sơ đồ nhà trường, tình huống A–B và kế hoạch hỗ trợ tự nguyện;4 ảnh.8 câu luyện tập mới, câu mở do giáo viên nhận xét. Giữ “tăng28,16 triệu”, không biến thành mức thu nhập; không cộng người/gia đình/suất quà hoặc khẳng định mức hưởng hiện nay.
+
+Đối chiếu NQ1684: Kim Quan→Tân Trào, Hoàng Khai→An Tường, Sủng Cháng→Thắng Mố; Khâu Vai/Quản Bạ còn tên nhưng phạm vi mới không thay thống kê cũ. Lớp9 hiện7 bài,8/17 đơn vị,56 ảnh,28 câu; chưa mở cả lớp, chưa nghiệm thu chuyên môn hoặc kiểm chứng hosting. Tiếp phòng chống mua bán người và môi trường, rồi các phần lịch sử/văn học/dân cư/kinh tế còn lại.

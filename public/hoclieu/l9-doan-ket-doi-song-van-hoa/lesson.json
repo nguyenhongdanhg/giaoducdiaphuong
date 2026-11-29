@@ -1,0 +1,425 @@
+{
+  "schema": 2,
+  "key": "l9-doan-ket-doi-song-van-hoa",
+  "grade": 9,
+  "title": "Đoàn kết xây dựng đời sống văn hoá trong cộng đồng",
+  "topic_id": "L9-doanket",
+  "category": "",
+  "subtitle": "Từ phong trào trong tư liệu đến việc làm thiết thực ở cộng đồng và trường học.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG9",
+      "unit": "HG9.7",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 9",
+      "pages": "74–78",
+      "pdf": [
+        74,
+        75,
+        76,
+        77,
+        78
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nêu chính sách và hoạt động xây dựng đời sống văn hoá được nguồn giới thiệu; nhận xét hành vi; thực hiện việc phù hợp góp phần xây dựng cộng đồng và văn hoá học đường.",
+          "source": "HG9, tr.74"
+        },
+        {
+          "id": "anh-mo-dau",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-74-1.svg",
+              "caption": "Hình 1. Giấy chứng nhận gia đình văn hoá trong tư liệu.",
+              "source": "HG9",
+              "pdf": 74,
+              "bbox": [
+                45.7,
+                523.4,
+                265.0,
+                693.8
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg9-74-2.svg",
+              "caption": "Hình 2. Nhà văn hoá thôn Nặm Đăm, địa bàn xã Quản Bạ trong nguồn. Ảnh: Chu Quốc Chí.",
+              "source": "HG9",
+              "pdf": 74,
+              "bbox": [
+                273.7,
+                522.5,
+                502.2,
+                694.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg9-75-1.svg",
+              "caption": "Hình 3. Cổng làng văn hoá tại địa bàn Hà Giang trong tư liệu. Ảnh: Vàng Mí Thanh.",
+              "source": "HG9",
+              "pdf": 75,
+              "bbox": [
+                44.3,
+                53.9,
+                269.1,
+                243.3
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg9-75-2.svg",
+              "caption": "Hình 4. Phố cổ Đồng Văn trong tư liệu. Ảnh: Nguyễn Quang Chung.",
+              "source": "HG9",
+              "pdf": 75,
+              "bbox": [
+                286.9,
+                53.3,
+                501.4,
+                243.8
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "quan-sat",
+          "type": "question",
+          "text": "Các hình phản ánh phong trào nào? Chia sẻ điều em biết về hoạt động tương tự ở nơi sống; phân biệt giấy chứng nhận trong ảnh với kết quả công nhận hiện nay.",
+          "source": "HG9, tr.74–75"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "muc-dich",
+          "type": "p",
+          "text": "1. Mục đích và nội dung phong trào. Nguồn giới thiệu Phong trào Toàn dân đoàn kết xây dựng đời sống văn hoá tại tỉnh Hà Giang trước sáp nhập: xây dựng con người có đạo đức, lối sống văn hoá, môi trường lành mạnh; bảo tồn giá trị truyền thống, hạn chế tệ nạn xã hội. Nội dung dưới đây phản ánh chính sách ở thời điểm sách, không phải bộ tiêu chuẩn xét danh hiệu hiện hành.",
+          "source": "HG9, tr.75"
+        },
+        {
+          "id": "nam-noi-dung",
+          "type": "table",
+          "head": [
+            "Nội dung được nguồn nêu",
+            "Liên hệ để thảo luận"
+          ],
+          "rows": [
+            [
+              "Đoàn kết giúp nhau xoá đói giảm nghèo",
+              "Giúp đỡ phù hợp, tôn trọng người nhận."
+            ],
+            [
+              "Thực hiện nếp sống văn hoá, kỉ cương pháp luật",
+              "Tôn trọng quy định, ứng xử có trách nhiệm."
+            ],
+            [
+              "Xây dựng môi trường văn hoá",
+              "Giữ cảnh quan, giao tiếp văn minh."
+            ],
+            [
+              "Xây dựng, hoàn thiện thiết chế văn hoá, thể thao",
+              "Bảo vệ, sử dụng không gian sinh hoạt chung."
+            ],
+            [
+              "Xây dựng tư tưởng, chính trị lành mạnh",
+              "Học tập, tìm hiểu thông tin có căn cứ."
+            ]
+          ],
+          "source": "HG9, tr.75"
+        },
+        {
+          "id": "bay-phong-trao",
+          "type": "table",
+          "head": [
+            "Các phong trào theo danh mục nguồn"
+          ],
+          "rows": [
+            [
+              "Gia đình văn hoá."
+            ],
+            [
+              "Làng văn hoá, tổ dân phố văn hoá."
+            ],
+            [
+              "Cơ quan, đơn vị, doanh nghiệp đạt chuẩn văn hoá."
+            ],
+            [
+              "Toàn dân rèn luyện thân thể theo gương Bác Hồ vĩ đại."
+            ],
+            [
+              "Cuộc vận động Toàn dân đoàn kết xây dựng đời sống văn hoá ở khu dân cư."
+            ],
+            [
+              "Học tập, lao động, sáng tạo."
+            ],
+            [
+              "Người tốt việc tốt, các điển hình tiên tiến."
+            ]
+          ],
+          "source": "HG9, tr.76"
+        },
+        {
+          "id": "to-chuc",
+          "type": "p",
+          "text": "Nguồn nêu UBND tỉnh Hà Giang chỉ đạo các sở, ngành xây dựng kế hoạch, mục tiêu và giải pháp thiết thực để người dân hiểu vai trò phong trào, tham gia rộng rãi. Giữ tên cơ quan theo bối cảnh lịch sử, không suy ra thẩm quyền hiện nay.",
+          "source": "HG9, tr.76"
+        },
+        {
+          "id": "doc-chinh-sach",
+          "type": "question",
+          "text": "Nêu năm nội dung, bảy phong trào trong nguồn; thảo luận nhiệm vụ học sinh có thể làm để thực hiện. Một việc có thể góp phần nhiều nội dung, cần giải thích chứ không ghép máy móc.",
+          "source": "HG9, tr.76"
+        },
+        {
+          "id": "hoat-dong",
+          "type": "p",
+          "text": "2. Hoạt động và kết quả trong tư liệu. Thông tin 1 nêu hỗ trợ vay vốn, giống, khoa học–kĩ thuật và đào tạo nghề; các Hội Phụ nữ, Nông dân, Cựu chiến binh, Đoàn Thanh niên giúp phát triển kinh tế. Người dân và Nhà nước góp kinh phí, công sức làm đường, kênh mương, nhà văn hoá; thôn, bản, tổ, khu phố đăng kí xây dựng đời sống văn hoá. Không coi nhận định tiến bộ trong nguồn là đo lường hiện trạng mọi nơi.",
+          "source": "HG9, tr.76–77"
+        },
+        {
+          "id": "dan-chung",
+          "type": "table",
+          "head": [
+            "Địa bàn/phạm vi theo nguồn",
+            "Dẫn chứng lịch sử"
+          ],
+          "rows": [
+            [
+              "Các khu vực huyện Yên Minh, Quản Bạ, Mèo Vạc trước sáp nhập",
+              "Hỗ trợ đường bê tông, điện, sửa nhà, vệ sinh, nghề thanh niên, thiết chế và trang phục truyền thống."
+            ],
+            [
+              "Cháng Lộ, xã Sủng Cháng, huyện Yên Minh trước sáp nhập",
+              "Đường đất năm 2014 được thay bằng đường bê tông dài hơn 1,5 km theo bài nguồn; không rõ năm hoàn thành trong đoạn."
+            ],
+            [
+              "Sán Séo Tỷ, xã Khâu Vai, huyện Mèo Vạc trước sáp nhập",
+              "Nguồn nêu 94 hộ, sinh kế nương rẫy/chăn nuôi; người dân góp công làm đường để đi lại, giao thương, trẻ em đến trường. Không xem 94 là số hộ hiện nay."
+            ],
+            [
+              "Xã Quản Bạ, huyện Quản Bạ trước sáp nhập, mốc 2018",
+              "Nguồn ghi đạt nông thôn mới sau bảy năm; hàng nghìn ngày công, hiến trên 20.165 m² đất; bê tông 23,33 km đường; gần 5 km kênh mương, ba nhà văn hoá; tỉ lệ hộ nghèo còn 11,87%."
+            ]
+          ],
+          "source": "HG9, tr.77; Báo Hà Giang được sách dẫn"
+        },
+        {
+          "id": "thu-nhap",
+          "type": "source_note",
+          "text": "Đoạn nguồn viết thu nhập bình quân “tăng 28,16 triệu đồng/người/năm” nhưng không nêu mốc so sánh. Giữ đúng diễn đạt, không sửa thành mức thu nhập tuyệt đối hoặc mức tăng có năm gốc đã biết. Không biến phạm vi xã/huyện cũ thành toàn xã sau sáp nhập.",
+          "source": "HG9, tr.77"
+        },
+        {
+          "id": "hoc-tap-sang-tao",
+          "type": "p",
+          "text": "Thông tin 2 kể phong trào học tập, lao động sáng tạo, doanh nghiệp giỏi, hộ nông dân sản xuất giỏi, cơ quan văn hoá; ứng dụng công nghệ thông tin và khoa học–kĩ thuật, nhất là nông nghiệp. Người tốt việc tốt, thôn/làng/tổ/khu phố văn hoá, xã/phường/thị trấn văn minh đô thị, gia đình văn hoá hướng tới môi trường an toàn, lành mạnh. Danh mục này là tư liệu thời điểm nguồn, không tự xác nhận danh hiệu hiện nay.",
+          "source": "HG9, tr.77; hagiangtv.vn được sách dẫn"
+        },
+        {
+          "id": "ket-qua",
+          "type": "question",
+          "text": "Kể tên hoạt động và kết quả từ hai thông tin; tìm ví dụ ở địa phương, ghi thời gian và căn cứ. Nêu khác biệt giữa một minh hoạ và kết luận cho toàn cộng đồng.",
+          "source": "HG9, tr.77"
+        },
+        {
+          "id": "dia-danh-moi",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Địa bàn Sủng Cháng trong dẫn chứng nay thuộc xã Thắng Mố. Khâu Vai, Quản Bạ vẫn là tên xã sau sắp xếp nhưng phạm vi đã mở rộng; số liệu lịch sử của xã cũ không áp cho toàn phạm vi mới.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "UBTVQH – Nghị quyết 1684/NQ-UBTVQH15, khoản 52,55,64",
+          "checked_at": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "gia-dinh",
+          "type": "question",
+          "text": "Chia sẻ việc em và gia đình tham gia xây dựng đời sống văn hoá; em học được gì và có thể cải thiện gì? Có thể chọn ví dụ không tiết lộ thông tin riêng.",
+          "source": "HG9, tr.78"
+        },
+        {
+          "id": "chuong-trai",
+          "type": "question",
+          "text": "Tình huống: bản của chị Vừ Thị Lam còn hộ chăn nuôi gia súc dưới gầm sàn. Phân tích ảnh hưởng đến vệ sinh, sinh hoạt; nếu là Lam, em thuyết phục chuyển chuồng cách khu nhà ở như thế nào, lắng nghe khó khăn và tìm hỗ trợ ra sao? Không tự ấn định khoảng cách pháp lí hay tự ý di dời tài sản.",
+          "source": "HG9, tr.78"
+        },
+        {
+          "id": "truong-thon",
+          "type": "question",
+          "text": "Tình huống: A Mí muốn làm việc như bác trưởng thôn cần cù, sáng tạo, tận tâm, có kinh nghiệm; bác vận động phát triển kinh tế, đổi cây/con, xây dựng gia đình văn hoá, cho con tới trường. Chỉ ra các nội dung/phong trào liên quan; A Mí cần học tập, rèn luyện gì để thực hiện ước mơ?",
+          "source": "HG9, tr.78"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "san-pham",
+          "type": "question",
+          "text": "Chọn một: sưu tầm câu chuyện/tấm gương tại nơi sống, học tập và nêu điều cần noi theo; hoặc sưu tầm tranh ảnh/viết giới thiệu thay đổi đời sống vật chất, tinh thần địa phương. Ghi nguồn, thời gian và địa bàn; xin phép nhân vật, không bịa danh hiệu hoặc phán xét gia đình.",
+          "source": "HG9, tr.78"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-viec-lam",
+      "type": "multiple",
+      "q": "Việc nào phù hợp góp phần xây dựng đời sống văn hoá?",
+      "options": [
+        "Giữ vệ sinh không gian chung",
+        "Học hỏi, hỗ trợ bạn trong khả năng",
+        "Chê bai công khai gia đình khó khăn",
+        "Bảo vệ thiết bị nhà văn hoá"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "source": "HG9, tr.75–78",
+      "explain": "Đoàn kết gắn với tôn trọng và việc làm thiết thực."
+    },
+    {
+      "id": "quiz-du-lieu",
+      "type": "tf",
+      "q": "Đọc đúng dẫn chứng.",
+      "items": [
+        "94 hộ trong đoạn là số hộ hiện nay đã được xác minh.",
+        "Không đủ căn cứ biến “tăng 28,16 triệu” thành mức thu nhập tuyệt đối."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "HG9, tr.77",
+      "explain": "Mốc và phạm vi nguồn phải được giữ, chỗ thiếu không tự điền."
+    },
+    {
+      "id": "quiz-giao-tiep",
+      "type": "single",
+      "q": "Khi góp ý việc nuôi gia súc gần nhà, nên làm gì?",
+      "options": [
+        "Trao đổi tôn trọng, nêu tác động và cùng tìm giải pháp",
+        "Tự ý phá chuồng",
+        "Quay phim bêu tên"
+      ],
+      "answer": 0,
+      "source": "HG9, tr.78",
+      "explain": "Câu mở cần phân tích điều kiện thực tế; không xâm phạm tài sản hay danh dự."
+    },
+    {
+      "id": "quiz-nguon-anh",
+      "type": "single",
+      "q": "Ảnh giấy chứng nhận trong sách chứng minh điều gì?",
+      "options": [
+        "Có tư liệu minh hoạ danh hiệu ở thời điểm nguồn",
+        "Mọi gia đình hiện nay đều được công nhận",
+        "Ảnh thay thế thủ tục xét danh hiệu hiện hành"
+      ],
+      "answer": 0,
+      "source": "HG9, tr.74–76",
+      "explain": "Tư liệu minh hoạ không là danh sách công nhận hiện nay."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ việc tốt và kế hoạch tham gia",
+    "prompt": "Nộp sản phẩm đã chọn, có nguồn/thời gian/phạm vi, nhận xét hai tình huống và một kế hoạch việc làm phù hợp. Giáo viên nhận xét căn cứ, sự tôn trọng, khả năng thực hiện và cách trình bày.",
+    "source": "HG9, tr. 74–78",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg9-74-2.svg",
+    "caption": "Hình 2. Nhà văn hoá thôn Nặm Đăm, địa bàn xã Quản Bạ trong nguồn. Ảnh: Chu Quốc Chí.",
+    "source": "HG9",
+    "pdf": 74,
+    "bbox": [
+      273.7,
+      522.5,
+      502.2,
+      694.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG9.7",
+      "source_activity": "HG9, tr.74–75 · Các hình phản ánh phong trào nào? Chia sẻ điều em biết về hoạt động tương tự ở n",
+      "target": "quan-sat",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.7",
+      "source_activity": "HG9, tr.76 · Nêu năm nội dung, bảy phong trào trong nguồn; thảo luận nhiệm vụ học sinh có thể",
+      "target": "doc-chinh-sach",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.7",
+      "source_activity": "HG9, tr.77 · Kể tên hoạt động và kết quả từ hai thông tin; tìm ví dụ ở địa phương, ghi thời g",
+      "target": "ket-qua",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.7",
+      "source_activity": "HG9, tr.78 · Chia sẻ việc em và gia đình tham gia xây dựng đời sống văn hoá; em học được gì v",
+      "target": "gia-dinh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.7",
+      "source_activity": "HG9, tr.78 · Tình huống: bản của chị Vừ Thị Lam còn hộ chăn nuôi gia súc dưới gầm sàn. Phân t",
+      "target": "chuong-trai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.7",
+      "source_activity": "HG9, tr.78 · Tình huống: A Mí muốn làm việc như bác trưởng thôn cần cù, sáng tạo, tận tâm, có",
+      "target": "truong-thon",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.7",
+      "source_activity": "HG9, tr.78 · Chọn một: sưu tầm câu chuyện/tấm gương tại nơi sống, học tập và nêu điều cần noi",
+      "target": "san-pham",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Boundary HG9.7 PDF74–78; mục lục73 bị lệch, PDF73 còn là hướng nghiệp.",
+    "Đã đọc đủ chương, xem scan trang76–77; giữ mức tăng thu nhập đúng nguồn, không đổi thành mức tuyệt đối."
+  ]
+}

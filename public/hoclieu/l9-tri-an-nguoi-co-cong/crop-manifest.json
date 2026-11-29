@@ -1,0 +1,57 @@
+{
+  "lesson": "l9-tri-an-nguoi-co-cong",
+  "images": [
+    {
+      "path": "assets/tq9-74-1.svg",
+      "caption": "Hình 8.1. Hội Cựu chiến binh hỗ trợ nhà tình nghĩa trong tư liệu.",
+      "source": "TQ9",
+      "pdf": 74,
+      "bbox": [
+        58.0,
+        142.0,
+        260.0,
+        293.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-74-2.svg",
+      "caption": "Hình 8.2. Thăm cụ Ma Thị Kẹ, mẹ liệt sĩ, tại Làng Hản, địa bàn Kim Quan nay thuộc xã Tân Trào (khoản 34 NQ1684).",
+      "source": "TQ9",
+      "pdf": 74,
+      "bbox": [
+        283.0,
+        142.0,
+        485.0,
+        293.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-74-3.svg",
+      "caption": "Hình 8.3. Khám sức khoẻ người có công tại địa bàn thành phố Tuyên Quang trước sáp nhập.",
+      "source": "TQ9",
+      "pdf": 74,
+      "bbox": [
+        58.0,
+        367.0,
+        260.0,
+        517.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-74-4.svg",
+      "caption": "Hình 8.4. Hỗ trợ nhà gia đình bà Trần Thị Quý, mẹ liệt sĩ Lâm Văn Tiến, thôn Yên Thái, địa bàn Hoàng Khai nay thuộc phường An Tường (khoản 108 NQ1684).",
+      "source": "TQ9",
+      "pdf": 74,
+      "bbox": [
+        283.0,
+        367.0,
+        485.0,
+        517.0
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}
