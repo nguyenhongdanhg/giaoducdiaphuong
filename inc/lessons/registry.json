@@ -1951,6 +1951,22 @@
       "enabled": true,
       "topic_id": "L10-tieuchikinhte",
       "order": 1
+    },
+    {
+      "key": "l10-lao-dong-viec-lam",
+      "grade": 10,
+      "group": "L10-laodong",
+      "title": "Nguồn lao động và việc làm",
+      "asset_path": "/hoclieu/l10-lao-dong-viec-lam/",
+      "renderer": "structured",
+      "replace_title_pattern": "Nguồn lao động và việc làm",
+      "source_units": [
+        "HG10.4"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L10-laodong",
+      "order": 1
     }
   ]
 }

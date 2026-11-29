@@ -62,10 +62,10 @@
     11
   ],
   "remaining_grade12": true,
-  "next_step": "Read paired HG10.1PDF5–20 andTQ10.3PDF22–32 heritage/destinations; thenpairedliterature/resources/career/law/landscape andHG10.4labour. Grade10 2/15units; grade11 andremaining12pending. Hostingunverified.",
+  "next_step": "Grade10 3/15units; nextpairedheritageHG10.1PDF5–20/TQ10.3PDF22–32, thenremainingpairedthemes. Grade11 andremaining12pending;hostingunverified.",
   "production_deployment_verified": false,
   "source_access": "Source books and local work are currently in /workspace/scratch/c87f1cab3502; if unavailable, recover authorized Drive sources, not raw OCR in GitHub.",
-  "base_commit": "7a780dab0adadce1cc1c8d99554554cd97e3521a",
+  "base_commit": "54b3b1b35c711c190cd7b14bb5256297f02ca0f6",
   "grade9": {
     "status": "pilot_test",
     "completed_source_units": [
@@ -109,13 +109,15 @@
     "status": "partial_pilot_test",
     "completed_source_units": [
       "TQ10.1",
-      "TQ10.5"
+      "TQ10.5",
+      "HG10.4"
     ],
     "lessons": [
       "l10-kien-truc-truyen-thong",
-      "l10-tieu-chi-phat-trien-kinh-te"
+      "l10-tieu-chi-phat-trien-kinh-te",
+      "l10-lao-dong-viec-lam"
     ],
-    "figures": 8,
-    "questions": 8
+    "figures": 9,
+    "questions": 12
   }
 }

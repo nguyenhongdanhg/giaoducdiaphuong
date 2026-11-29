@@ -1,0 +1,505 @@
+{
+  "schema": 2,
+  "key": "l10-lao-dong-viec-lam",
+  "grade": 10,
+  "title": "Nguồn lao động và việc làm",
+  "topic_id": "L10-laodong",
+  "category": "",
+  "subtitle": "Đọc đúng mẫu số và phân loại để hiểu lao động, việc làm.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG10",
+      "unit": "HG10.4",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 10",
+      "pages": "45–49",
+      "pdf": [
+        45,
+        46,
+        47,
+        48,
+        49
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Trình bày số lượng, chất lượng, cơ cấu lao động; phân tích việc làm, định hướng sử dụng nguồn lao động và giải quyết việc làm. Sử dụng bảng, lược đồ/bản đồ nếu có căn cứ, vẽ biểu đồ phù hợp và viết báo cáo ngắn.",
+          "source": "HG10, tr.45"
+        },
+        {
+          "id": "khoi-dong-lao-dong",
+          "type": "question",
+          "text": "Lao động, việc làm là vấn đề được quan tâm khi hội nhập. Em biết gì về nguồn lao động, việc làm và cách sử dụng nguồn lực ở địa phương? Phân biệt điều đã có nguồn với câu hỏi cần nghiên cứu.",
+          "source": "HG10, tr.45"
+        },
+        {
+          "id": "pham-vi-thong-ke",
+          "type": "source_note",
+          "text": "Dữ liệu sau thuộc địa bàn Hà Giang trong các năm nguồn, trước sáp nhập; không phải số tỉnh Tuyên Quang mới. “15 tuổi trở lên”, “trong độ tuổi”, “có việc làm”, “lực lượng lao động”, “so với dân số” là các phạm vi/đại lượng khác nhau. Không tự chuyển số huyện cũ thành số xã cùng tên hoặc coi thống kê là quy định độ tuổi tuyển dụng.",
+          "source": "HG10, tr.45–49"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "quy-mo-nguon",
+          "type": "p",
+          "text": "1. Số lượng nguồn lao động. Năm 2020, lực lượng lao động từ 15 tuổi trở lên có 529.363 người;524.426 có việc làm và 4.937 thất nghiệp. Trong người có việc làm: thành thị 78.431, nông thôn 445.995. Bảng ngành cho biết phân bố người đang làm việc, không phải tổng số dân hay mọi người trong độ tuổi.",
+          "source": "HG10, tr.45–46"
+        },
+        {
+          "id": "bang-nganh",
+          "type": "table",
+          "head": [
+            "Khu vực kinh tế 2020",
+            "Người đang làm việc",
+            "Tỉ trọng (%)"
+          ],
+          "rows": [
+            [
+              "Nông, lâm nghiệp, thuỷ sản",
+              "406.528",
+              "77,52"
+            ],
+            [
+              "Công nghiệp, xây dựng",
+              "39.637",
+              "7,56"
+            ],
+            [
+              "Dịch vụ",
+              "78.261",
+              "14,92"
+            ],
+            [
+              "Tổng",
+              "524.426",
+              "100,00"
+            ]
+          ],
+          "source": "HG10, tr.46"
+        },
+        {
+          "id": "chat-luong",
+          "type": "p",
+          "text": "Chất lượng lao động được nguồn mô tả cải thiện nhờ giáo dục, đào tạo. Tỉ lệ người từ 15 tuổi trở lên đang làm việc đã qua đào tạo:9,5% năm 2015 và 12,8% năm 2019; đoạn tiếp ghi 12,8% năm 2020. Các kì riêng được giữ nguyên, không sửa năm vì số bằng nhau. Nguồn nêu đội ngũ cán bộ được chuẩn hoá nhưng trình độ sau đại học ở ngành đặc thù còn thấp; y tế, xây dựng, khoa học–công nghệ thiếu chuyên môn sâu. Năm 2020, chuyên môn kĩ thuật bậc cao chiếm 4,8% theo đoạn. Đây là nhận xét thời điểm nguồn.",
+          "source": "HG10, tr.46"
+        },
+        {
+          "id": "trinh-bay-nguon",
+          "type": "question",
+          "text": "Trình bày thực trạng nguồn lao động trong mục 1: quy mô, phân bố, đào tạo và hạn chế. Giữ mẫu số, thời gian của từng tỉ lệ.",
+          "source": "HG10, tr.46"
+        },
+        {
+          "id": "co-cau",
+          "type": "p",
+          "text": "2. Đọc các bảng về giới tính, thành thị/nông thôn và nghề nghiệp. Bảng 4.1–4.2 có tiêu đề về cơ cấu nhưng hàng đầu ghi “so với dân số”. Vì vậy các cột nam/nữ hoặc thành thị/nông thôn không phải các phần cộng thành 100%; không dùng để vẽ hình tròn cơ cấu giới tính/khu vực. Giữ nhãn của bảng, cần metadata thống kê nếu diễn giải sâu về từng mẫu số.",
+          "source": "HG10, tr.46–47"
+        },
+        {
+          "id": "bang-gioi",
+          "type": "table",
+          "head": [
+            "Năm",
+            "Tổng số so với dân số (%)",
+            "Nam, nhãn nguồn (%)",
+            "Nữ, nhãn nguồn (%)"
+          ],
+          "rows": [
+            [
+              "2015",
+              "60,96",
+              "61,11",
+              "60,80"
+            ],
+            [
+              "2017",
+              "61,50",
+              "61,99",
+              "61,00"
+            ],
+            [
+              "2019",
+              "61,53",
+              "62,25",
+              "60,80"
+            ],
+            [
+              "2020",
+              "60,18",
+              "60,24",
+              "60,11"
+            ]
+          ],
+          "source": "HG10, tr.46, bảng4.1; Niên giám Hà Giang2020"
+        },
+        {
+          "id": "bang-khu-vuc",
+          "type": "table",
+          "head": [
+            "Năm",
+            "Tổng số so với dân số (%)",
+            "Thành thị, nhãn nguồn (%)",
+            "Nông thôn, nhãn nguồn (%)"
+          ],
+          "rows": [
+            [
+              "2015",
+              "60,96",
+              "56,72",
+              "61,70"
+            ],
+            [
+              "2017",
+              "61,50",
+              "58,90",
+              "61,95"
+            ],
+            [
+              "2019",
+              "61,53",
+              "61,66",
+              "61,51"
+            ],
+            [
+              "2020",
+              "60,18",
+              "57,0",
+              "60,79"
+            ]
+          ],
+          "source": "HG10, tr.47, bảng4.2; Niên giám Hà Giang2020"
+        },
+        {
+          "id": "bang-nghe",
+          "type": "table",
+          "head": [
+            "Nhóm nghề theo bảng",
+            "2015 (người)",
+            "2017 (người)",
+            "2019 (người)",
+            "2020 (người)"
+          ],
+          "rows": [
+            [
+              "Nghề trong nông, lâm, ngư nghiệp",
+              "8.530",
+              "7.503",
+              "–",
+              "–"
+            ],
+            [
+              "Thợ thủ công và thợ liên quan",
+              "11.182",
+              "12.355",
+              "20.859",
+              "19.565"
+            ],
+            [
+              "Thợ lắp ráp, vận hành máy móc/thiết bị",
+              "3.431",
+              "5.037",
+              "8.301",
+              "7.802"
+            ],
+            [
+              "Dịch vụ cá nhân, bảo vệ, bán hàng",
+              "21.067",
+              "22.048",
+              "28.017",
+              "27.575"
+            ],
+            [
+              "Nghề giản đơn",
+              "416.769",
+              "422.039",
+              "429.233",
+              "429.936"
+            ]
+          ],
+          "source": "HG10, tr.47, bảng4.3; Niên giám Hà Giang2020"
+        },
+        {
+          "id": "phan-loai-nghe",
+          "type": "source_note",
+          "text": "Dấu “–” trong bảng nghề được giữ như nguồn, không chuyển thành 0. Phân theo nghề khác phân theo ngành: số 406.528 thuộc ngành nông–lâm–thuỷ sản không thay cho hàng nghề nông–lâm–ngư. Bảng nghề chỉ liệt kê năm nhóm, không gắn nhãn là đủ tất cả nhóm nghề của địa bàn.",
+          "source": "HG10, tr.46–47"
+        },
+        {
+          "id": "phan-tich-co-cau",
+          "type": "question",
+          "text": "Dùng mục 1–2 và bảng 4.1–4.3 trình bày số lượng, chất lượng và các khía cạnh phân bố lao động. Chỉ rõ bảng nào là tỉ lệ so với dân số, bảng nào là số người theo nghề.",
+          "source": "HG10, tr.47"
+        },
+        {
+          "id": "viec-lam",
+          "type": "p",
+          "text": "3. Vấn đề việc làm. Nguồn nêu 524,4 nghìn người có việc làm năm 2020, khoảng 85% sống nông thôn và 49,4% là nữ. Tỉ lệ thất nghiệp của lực lượng lao động trong độ tuổi là 1,03%; thành thị 3,27%, nông thôn 0,62%; nam 0,71%, nữ 1,38%. Trong 100 người đang làm việc trong độ tuổi có 2,8 người thiếu việc làm theo cách trình bày sách. Thất nghiệp và thiếu việc làm khác nhau; không cộng các tỉ lệ có mẫu số khác.",
+          "source": "HG10, tr.48"
+        },
+        {
+          "id": "sai-khac-ti-le",
+          "type": "source_note",
+          "text": "Đoạn tr.48 ghi tỉ lệ người từ 15 tuổi trở lên đang làm việc so với dân số năm 2020 là 60,3%, còn hai bảng 4.1–4.2 ghi 60,18%. Chưa đủ căn cứ chọn một số để sửa số kia, không dùng điểm này làm đáp án. Xếp hạng thất nghiệp 9/14 và thiếu việc làm 10/14 thuộc tập tỉnh/kì nguồn, không phải xếp hạng hiện nay.",
+          "source": "HG10, tr.46–48"
+        },
+        {
+          "id": "thuc-trang-viec-lam",
+          "type": "question",
+          "text": "Trình bày vấn đề việc làm từ mục 3. Phân tích khác biệt thành thị/nông thôn và giới theo đúng chỉ tiêu; không suy nguyên nhân cá nhân hay hiện trạng tỉnh mới từ bảng cũ.",
+          "source": "HG10, tr.48"
+        },
+        {
+          "id": "dinh-huong",
+          "type": "table",
+          "head": [
+            "Hướng trong nguồn",
+            "Nội dung và ví dụ có kì"
+          ],
+          "rows": [
+            [
+              "Phát triển kinh tế",
+              "Tạo thêm chỗ làm; cần gắn chất lượng việc làm với nhu cầu thực tế."
+            ],
+            [
+              "Giáo dục nghề nghiệp, nhân lực",
+              "Đổi mới chất lượng, gắn thị trường, giáo dục tác phong;2020 thẩm định/cấp phép 227 lớp cho lao động nông thôn, không phải số người hoàn thành học."
+            ],
+            [
+              "Vốn giải quyết việc làm",
+              "Nguồn Quỹ quốc gia về việc làm và vốn địa phương uỷ thác qua Ngân hàng Chính sách xã hội theo cơ chế thời nguồn."
+            ],
+            [
+              "Làm việc ở nước ngoài theo hợp đồng",
+              "Tập huấn chính sách lao động/việc làm và an toàn vệ sinh lao động; không xem đây là thông tin tuyển dụng hoặc bảo đảm việc làm hiện tại."
+            ],
+            [
+              "Thị trường, giới thiệu việc làm",
+              "Dữ liệu cung–cầu, khảo sát nhu cầu, dịch vụ việc làm/cung ứng lao động."
+            ],
+            [
+              "Thông tin, tuyên truyền",
+              "Nhu cầu, cơ chế/chính sách/chương trình phù hợp người lao động;2020 có 4 hội chợ,165 phiên lưu động, giới thiệu việc làm cho 1.506 lao động theo nguồn."
+            ]
+          ],
+          "source": "HG10, tr.48–49"
+        },
+        {
+          "id": "anh-dich-vu",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg10-49-1.svg",
+              "caption": "Hình 4.1. Hoạt động tại Trung tâm dịch vụ việc làm trong tư liệu Hà Giang; tên cơ sở theo thời điểm nguồn, chưa xác minh tên/cơ cấu hiện nay.",
+              "source": "HG10",
+              "pdf": 49,
+              "bbox": [
+                238.29,
+                138.9,
+                480.12,
+                301.38
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "dinh-huong-giai-phap",
+          "type": "question",
+          "text": "Quan sát hình 4.1 và mục 4, nêu định hướng sử dụng hợp lí nguồn lao động, giải quyết việc làm; giải thích quan hệ giữa đào tạo, thông tin thị trường, vốn và cơ hội việc làm. Không coi tên cơ sở trong ảnh là xác nhận địa chỉ liên hệ hiện nay.",
+          "source": "HG10, tr.49"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "lua-chon-luyen-tap",
+          "type": "question",
+          "text": "Chọn một trong ba nhiệm vụ: (1) nhận xét biến đổi các tỉ lệ theo giới/khu vực trong bảng 4.1–4.2, giữ nhãn “so với dân số”; (2) phân tích ưu điểm, hạn chế nguồn lao động; (3) giải thích vì sao việc làm là vấn đề kinh tế–xã hội lớn. Có dẫn chứng và giới hạn.",
+          "source": "HG10, tr.49"
+        },
+        {
+          "id": "ve-bieu-do",
+          "type": "question",
+          "text": "Để thực hành kĩ năng biểu đồ của mục tiêu, chọn dữ liệu phù hợp: biểu đồ cột về số người theo nghề qua các năm hoặc tỉ trọng ngành 2020 có tổng 100%. Giữ ô chưa có dữ liệu; không dùng bảng 4.1–4.2 để ghép thành hình tròn. Ghi nguồn và giải thích lựa chọn.",
+          "source": "HG10, tr.45–47; hoạt động hỗ trợ mục tiêu vẽ biểu đồ"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "bao-cao-dia-phuong",
+          "type": "question",
+          "text": "Thu thập dữ liệu và viết báo cáo ngắn về lao động hoặc việc làm nơi sống: câu hỏi, phạm vi, năm, chỉ tiêu, nguồn, bảng/biểu đồ, nhận xét và giới hạn. Nếu dùng huyện cũ, ghi rõ phạm vi lịch sử; nếu dùng xã mới, chỉ lấy số cùng địa bàn đã kiểm tra. Không thu thông tin cá nhân nhạy cảm để minh hoạ.",
+          "source": "HG10, tr.49"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-mau-so",
+      "type": "single",
+      "q": "Các cột nam/nữ ở bảng 4.1 có cộng thành 100% để vẽ hình tròn không?",
+      "options": [
+        "Không; bảng ghi tỉ lệ so với dân số",
+        "Có; cứ có nam/nữ là đủ 100%",
+        "Chỉ cần tự điều chỉnh số cho đủ 100%"
+      ],
+      "answer": 0,
+      "source": "HG10, tr.46, bảng4.1",
+      "explain": "Đọc đúng nhãn; không tự sửa số thành cơ cấu."
+    },
+    {
+      "id": "quiz-phan-biet",
+      "type": "tf",
+      "q": "Phân biệt nguồn dữ liệu.",
+      "items": [
+        "Dấu gạch ngang tự động nghĩa là 0 người.",
+        "Phân ngành và phân nghề là cùng một cách chia.",
+        "227 lớp không phải 227 người học."
+      ],
+      "answer": [
+        "false",
+        "false",
+        "true"
+      ],
+      "source": "HG10, tr.46–48",
+      "explain": "Giữ đơn vị, nhãn và giới hạn phân loại."
+    },
+    {
+      "id": "quiz-ho-so",
+      "type": "multiple",
+      "q": "Báo cáo việc làm cần ghi những gì?",
+      "options": [
+        "Năm và phạm vi địa bàn",
+        "Tên chỉ tiêu, đơn vị, nguồn",
+        "Giới hạn hoặc dữ liệu chưa kiểm tra",
+        "Đổi mọi số huyện cũ thành số xã mới cùng tên"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG10, tr.45–49",
+      "explain": "Dữ liệu lịch sử không tự trở thành dữ liệu đơn vị mới."
+    },
+    {
+      "id": "quiz-nguoi-viec-lam",
+      "type": "single",
+      "q": "Số 524.426 năm 2020 thuộc nhóm nào trong nguồn?",
+      "options": [
+        "Người từ 15 tuổi trở lên có việc làm",
+        "Tổng dân số toàn tỉnh",
+        "Tổng số người thất nghiệp"
+      ],
+      "answer": 0,
+      "source": "HG10, tr.45–46",
+      "explain": "529.363 là lực lượng lao động,4.937 thất nghiệp;524.426 có việc làm."
+    }
+  ],
+  "assignment": {
+    "title": "Báo cáo lao động hoặc việc làm địa phương",
+    "prompt": "Nộp báo cáo có nguồn/kì/phạm vi, bảng hoặc biểu đồ phù hợp; kèm nhiệm vụ luyện tập đã chọn. Nêu định hướng và dữ kiện chưa thống nhất; giáo viên đánh giá căn cứ, lập luận và trình bày, không AI tự chấm câu mở.",
+    "source": "HG10, tr. 45–49",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg10-49-1.svg",
+    "caption": "Hình 4.1. Hoạt động tại Trung tâm dịch vụ việc làm trong tư liệu Hà Giang; tên cơ sở theo thời điểm nguồn, chưa xác minh tên/cơ cấu hiện nay.",
+    "source": "HG10",
+    "pdf": 49,
+    "bbox": [
+      238.29,
+      138.9,
+      480.12,
+      301.38
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG10.4",
+      "source_activity": "HG 10, tr.45 · Lao động, việc làm là vấn đề được quan tâm khi hội nhập. Em biết gì về nguồn lao",
+      "target": "khoi-dong-lao-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.4",
+      "source_activity": "HG 10, tr.46 · Trình bày thực trạng nguồn lao động trong mục 1: quy mô, phân bố, đào tạo và hạn ",
+      "target": "trinh-bay-nguon",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.4",
+      "source_activity": "HG 10, tr.47 · Dùng mục 1–2 và bảng 4.1–4.3 trình bày số lượng, chất lượng và các khía cạnh phân ",
+      "target": "phan-tich-co-cau",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.4",
+      "source_activity": "HG 10, tr.48 · Trình bày vấn đề việc làm từ mục 3. Phân tích khác biệt thành thị/nông thôn và gi",
+      "target": "thuc-trang-viec-lam",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.4",
+      "source_activity": "HG 10, tr.49 · Quan sát hình 4.1 và mục 4, nêu định hướng sử dụng hợp lí nguồn lao động, giải quy",
+      "target": "dinh-huong-giai-phap",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.4",
+      "source_activity": "HG 10, tr.49 · Chọn một trong ba nhiệm vụ: (1) nhận xét biến đổi các tỉ lệ theo giới/khu vực tr",
+      "target": "lua-chon-luyen-tap",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.4",
+      "source_activity": "HG 10, tr.45–47; hoạt động hỗ trợ mục tiêu vẽ biểu đồ · Để thực hành kĩ năng biểu đồ của mục tiêu, chọn dữ liệu phù hợp: biểu đồ cột về ",
+      "target": "ve-bieu-do",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.4",
+      "source_activity": "HG 10, tr.49 · Thu thập dữ liệu và viết báo cáo ngắn về lao động hoặc việc làm nơi sống: câu hỏ",
+      "target": "bao-cao-dia-phuong",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Đã đọc đủPDF 45–49, đọc lại bảng trên scan; không cắt hoạt động cuối chương.",
+    "Tiêu đề cơ cấu trong nguồn nhưng bảng 4.1–4.2 ghi so với dân số; giữ nhãn và giới hạn, không vẽ cơ cấu sai.",
+    "60,3% đoạn văn khác 60,18% bảng được ghi rõ; số thất nghiệp 15+ không đồng nhất phạm vi trong độ tuổi."
+  ]
+}

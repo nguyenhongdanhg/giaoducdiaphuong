@@ -15,7 +15,7 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 7 | 15 | 19 | 19 | Đủ phạm vi kiểm thử |
 | 8 | 16 | 20 | 20 | Đủ phạm vi kiểm thử |
 | 9 | 13 | 17 | 17 | Đủ phạm vi kiểm thử |
-| 10 | 2 | 2 | 15 | Đang biên tập kiểm thử |
+| 10 | 3 | 3 | 15 | Đang biên tập kiểm thử |
 | 11 | 0 | 0 | 13 | Chưa hoàn thành biên tập |
 | 12 | 1 bài mẫu | 2 | 14 | Giữ mẫu bố cục; chưa đủ toàn khối |
 
@@ -179,3 +179,10 @@ Lớp9 đủ17/17 đơn vị nguồn,13 bài,139 hình,56 câu; chỉ là techni
 Hai phần riêng TQ10.1 PDF5–11/TQ10.5 PDF49–52 giữ thành bài trong chủ đề đúng khối. Kiến trúc giữ kết cấu/không gian/quan niệm trong bối cảnh,7 ảnh và đủ hoạt động; địa danh đối chiếu NQ1684, không gán riêng vị trí nhà ở Kim Phú vì xã cũ bị chia. Tiêu chí kinh tế giữ ba bảng đủ hàng, biểu đồ có nhãn và hoạt động; đối chiếu hai định nghĩa Cục Thống kê để phân biệt thu nhập với tổng sản phẩm bình quân. Không biến số cũ thành hiện trạng, không tự điền loại giá hoặc tính bình quân giai đoạn từ năm mốc chọn.
 
 Lớp10 mới2/15 đơn vị,2 bài,8 hình,8 câu; chưa mở toàn khối. Lớp9 đã cập nhật tại7a780dab0adadce1cc1c8d99554554cd97e3521a, đủ phạm vi kiểm thử, chưa nghiệm thu chuyên môn. Tiếp cặp di tích và các phần còn lại. Hosting chưa kiểm chứng; lịch theo giờ vẫn tắt.
+
+
+### Lớp 10: lao động và việc làm
+
+HG10.4 PDF45–49 giữ số lượng/chất lượng, ba bảng, ngành/nghề, giới/khu vực, việc làm/thất nghiệp/thiếu việc làm và sáu định hướng, đủ hoạt động cuối chương;1 ảnh và4 câu mới. Bảng4.1–4.2 ghi “so với dân số” nên không biến thành cơ cấu cộng100%; dấu gạch không đổi thành0. Chênh60,3%/60,18% và phạm vi15+/trong độ tuổi ghi rõ, không tự sửa hoặc chấm.
+
+Lớp10 hiện3/15 đơn vị,3 bài,9 hình,12 câu; chưa mở toàn khối. Hai bài đầu đã đẩy tại54b3b1b35c711c190cd7b14bb5256297f02ca0f6. Tiếp cặp di tích, rồi các phần còn lại; hosting chưa kiểm chứng.

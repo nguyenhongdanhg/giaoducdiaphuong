@@ -1,0 +1,65 @@
+{
+  "questions": [
+    {
+      "id": "quiz-mau-so",
+      "type": "single",
+      "q": "Các cột nam/nữ ở bảng 4.1 có cộng thành 100% để vẽ hình tròn không?",
+      "options": [
+        "Không; bảng ghi tỉ lệ so với dân số",
+        "Có; cứ có nam/nữ là đủ 100%",
+        "Chỉ cần tự điều chỉnh số cho đủ 100%"
+      ],
+      "answer": 0,
+      "source": "HG10, tr.46, bảng4.1",
+      "explain": "Đọc đúng nhãn; không tự sửa số thành cơ cấu."
+    },
+    {
+      "id": "quiz-phan-biet",
+      "type": "tf",
+      "q": "Phân biệt nguồn dữ liệu.",
+      "items": [
+        "Dấu gạch ngang tự động nghĩa là 0 người.",
+        "Phân ngành và phân nghề là cùng một cách chia.",
+        "227 lớp không phải 227 người học."
+      ],
+      "answer": [
+        "false",
+        "false",
+        "true"
+      ],
+      "source": "HG10, tr.46–48",
+      "explain": "Giữ đơn vị, nhãn và giới hạn phân loại."
+    },
+    {
+      "id": "quiz-ho-so",
+      "type": "multiple",
+      "q": "Báo cáo việc làm cần ghi những gì?",
+      "options": [
+        "Năm và phạm vi địa bàn",
+        "Tên chỉ tiêu, đơn vị, nguồn",
+        "Giới hạn hoặc dữ liệu chưa kiểm tra",
+        "Đổi mọi số huyện cũ thành số xã mới cùng tên"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG10, tr.45–49",
+      "explain": "Dữ liệu lịch sử không tự trở thành dữ liệu đơn vị mới."
+    },
+    {
+      "id": "quiz-nguoi-viec-lam",
+      "type": "single",
+      "q": "Số 524.426 năm 2020 thuộc nhóm nào trong nguồn?",
+      "options": [
+        "Người từ 15 tuổi trở lên có việc làm",
+        "Tổng dân số toàn tỉnh",
+        "Tổng số người thất nghiệp"
+      ],
+      "answer": 0,
+      "source": "HG10, tr.45–46",
+      "explain": "529.363 là lực lượng lao động,4.937 thất nghiệp;524.426 có việc làm."
+    }
+  ]
+}
