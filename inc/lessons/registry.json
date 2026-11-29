@@ -1771,6 +1771,23 @@
       "enabled": true,
       "topic_id": "L9-chebiengo",
       "order": 4
+    },
+    {
+      "key": "l9-co-so-dao-tao-huong-nghiep",
+      "grade": 9,
+      "group": "L9-huongnghiep",
+      "title": "Cơ sở đào tạo và định hướng nghề nghiệp sau THCS",
+      "asset_path": "/hoclieu/l9-co-so-dao-tao-huong-nghiep/",
+      "renderer": "structured",
+      "replace_title_pattern": "Cơ sở đào tạo và định hướng nghề nghiệp sau THCS",
+      "source_units": [
+        "HG9.6",
+        "TQ9.7"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L9-huongnghiep",
+      "order": 5
     }
   ]
 }

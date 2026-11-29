@@ -1,0 +1,71 @@
+{
+  "questions": [
+    {
+      "id": "quiz-ho-so",
+      "type": "multiple",
+      "q": "Khi tìm hiểu một chương trình sau THCS, thông tin nào cần xác minh?",
+      "options": [
+        "Đối tượng, bậc học và thông báo tuyển sinh có năm",
+        "Học phí và điều kiện sinh hoạt",
+        "Mọi ngành có tên đại học đều nhận thẳng sau THCS",
+        "Ngành, thời gian và nguồn chính thức"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "source": "HG9, tr.72–73; TQ9, tr.68–70",
+      "explain": "Tên cơ sở không đủ kết luận điều kiện đầu vào; cần chương trình cụ thể."
+    },
+    {
+      "id": "quiz-so-lieu",
+      "type": "tf",
+      "q": "Đọc số liệu hướng nghiệp.",
+      "items": [
+        "Mục tiêu 5 triệu lượt khách năm 2030 là kết quả đã đạt.",
+        "84% trong nguồn không tự thành cam kết việc làm hiện nay.",
+        "Có thể tự thêm một tên để đủ bảy trung tâm khi sách chỉ nêu sáu."
+      ],
+      "answer": [
+        "false",
+        "true",
+        "false"
+      ],
+      "source": "HG9, tr.71; TQ9, tr.65,67",
+      "explain": "Phân biệt mục tiêu, thống kê thiếu kì và danh mục chưa nhất quán."
+    },
+    {
+      "id": "quiz-trinh-tu",
+      "type": "order",
+      "q": "Sắp xếp tiến trình nghiên cứu cơ sở.",
+      "items": [
+        "Lập mục tiêu, câu hỏi và kế hoạch",
+        "Thu thập, kiểm tra thông tin theo nguồn",
+        "Làm hồ sơ/báo cáo, chia sẻ",
+        "Tự đánh giá và điều chỉnh dự định"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "source": "HG9, tr.71–73; TQ9, tr.68–70",
+      "explain": "Kế hoạch định hướng tìm hiểu; phản hồi giúp hoàn thiện lựa chọn."
+    },
+    {
+      "id": "quiz-bao-cao",
+      "type": "single",
+      "q": "Em chỉ quan sát tại xưởng. Cách báo cáo nào đúng?",
+      "options": [
+        "Ghi hoạt động quan sát và điều học được",
+        "Ghi đã tự vận hành máy dù chưa làm",
+        "Bỏ nguồn và ngày tìm hiểu"
+      ],
+      "answer": 0,
+      "source": "TQ9, tr.70 (PDF71)",
+      "explain": "Báo cáo phản ánh đúng hoạt động, không bịa trải nghiệm."
+    }
+  ]
+}

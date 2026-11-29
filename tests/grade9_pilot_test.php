@@ -1,7 +1,7 @@
 <?php
 require __DIR__.'/../inc/learning.php';
 function g9check($ok,$m){if(!$ok)throw new RuntimeException($m);}
-$keys=['l9-ngon-ngu-dan-toc','l9-di-san-phi-vat-the','l9-thuong-mai-giao-thong-du-lich','l9-cong-nghiep-che-bien-go'];$units=[];$photos=0;$questions=0;
+$keys=['l9-ngon-ngu-dan-toc','l9-di-san-phi-vat-the','l9-thuong-mai-giao-thong-du-lich','l9-cong-nghiep-che-bien-go','l9-co-so-dao-tao-huong-nghiep'];$units=[];$photos=0;$questions=0;
 foreach($keys as $key){
  $e=digital_lesson($key);$l=learning_data($key);g9check($e&&$e['grade']===9,'Registry grade');$units=array_merge($units,$e['source_units']);$ids=[];$images=[];
  foreach($l['sections']as $s)foreach($s['blocks']as $b){g9check(!isset($ids[$b['id']]),'Unique block');$ids[$b['id']]=true;foreach($b['items']??[]as $i)if(isset($i['path']))$images[$i['path']]=$i;}
@@ -30,5 +30,13 @@ foreach($keys as $key){
   g9check(count($bs['bang-so-sanh']['rows'])===11,'Ten historical provinces and printed total retained');
  }
 
+ if($key==='l9-co-so-dao-tao-huong-nghiep'){
+  g9check($l['sources'][0]['pdf']===range(66,73),'HG career includes final evaluation/application page73');
+  $bs=[];foreach($l['sections']as $sec)foreach($sec['blocks']as $b)$bs[$b['id']]=$b;
+  g9check(count($bs['lien-ket-hg']['rows'])===6,'Six source partner programs retained');
+  g9check(str_contains($bs['kiem-dem-tq']['text'],'14'),'Source institutional count conflict explicitly retained');
+  g9check(isset($bs['bao-cao-trai-nghiem'],$bs['danh-gia-ho-so'],$bs['lua-chon-ca-nhan']),'Open report/evaluation/application retained');
+ }
+
 }
-sort($units);g9check($units===['TQ9.1','TQ9.2','TQ9.5','TQ9.6'],'Partial coverage exact');g9check($photos===34&&$questions===16,'Selected media and question inventory');g9check(!digital_grade_release(9),'Incomplete grade stays gated');echo "PASS grade9 partial:4 units,34 crops,16 questions;full grade remains gated\n";
+sort($units);g9check($units===['HG9.6','TQ9.1','TQ9.2','TQ9.5','TQ9.6','TQ9.7'],'Partial coverage exact');g9check($photos===48&&$questions===20,'Selected media and question inventory');g9check(!digital_grade_release(9),'Incomplete grade stays gated');echo "PASS grade9 partial:6 units,48 crops,20 questions;full grade remains gated\n";

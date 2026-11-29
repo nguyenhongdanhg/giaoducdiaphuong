@@ -6,13 +6,16 @@
     "l9-ngon-ngu-dan-toc",
     "l9-di-san-phi-vat-the",
     "l9-thuong-mai-giao-thong-du-lich",
-    "l9-cong-nghiep-che-bien-go"
+    "l9-cong-nghiep-che-bien-go",
+    "l9-co-so-dao-tao-huong-nghiep"
   ],
   "completed_source_units": [
     "TQ9.1",
     "TQ9.2",
     "TQ9.5",
-    "TQ9.6"
+    "TQ9.6",
+    "HG9.6",
+    "TQ9.7"
   ],
   "total_source_units": 17,
   "sources": [
@@ -32,17 +35,22 @@
     "All11selected images,8practice items,source activity targets and teacher assignments checked. No fictional pronunciation, recording,decision,current institution name or location invented.",
     "TQ9.5 PDF44–56 fully read; chapter contact and individual45,46,48–50,52,55 inspected.17figure crops include2charts14photos1map; exact chart values and both tables reconstructed from scan. Map preserved904x1202 with full legend; adjacent text removed from actual masked photo boundaries.",
     "TQ9.6 PDF57–64 fully read; contact and individual61,62,64 inspected.6photos and all3tables retained. Values, units and sampled years preserved; no invented2019/2021 observations or recalculated period mean.",
-    "Service tourism table lacks2022; wood export narrative14.3% versus table14.0%, aggregate110millionUSD versus average18326thousandUSD need original report. Not silently corrected or used as scored calculations. Highway progress/speed, certifications, wages, tourism portals and rankings remain historical source context, not present guarantees."
+    "Service tourism table lacks2022; wood export narrative14.3% versus table14.0%, aggregate110millionUSD versus average18326thousandUSD need original report. Not silently corrected or used as scored calculations. Highway progress/speed, certifications, wages, tourism portals and rankings remain historical source context, not present guarantees.",
+    "HG9.6 PDF66–73 and TQ9.7 PDF65–71 fully read; chapter contact sheets and individualHG67–68 checked. HG chapter7 beginsPDF74, not73; final evaluation/application retained.14photos cropped individually and visually reviewed. Source diagrams transcribed into workflow and tables.",
+    "Institution/course examples retain historical scope and entry-level distinctions; HG technical/economics name mismatch and possible vocational-college overlap remain unresolved. TQ source13total versus sum14 and7centres versus6names explicitly flagged; no invented names or current admission/job promises. Medical continuing education and source driving categories are historical listings, not training authorization or instructions.",
+    "All institution/program tables, local potential examples, target2030 versus outcomes, study/report/evaluation/consultation/experience/application activities retained. Four scored practice questions avoid unresolved institutional counts and open career judgments."
   ],
   "page_mapping": {
     "TQ9.1": "PDF6–14=printed5–13;nextchapterstartsPDF15.",
     "TQ9.2": "PDF15–21=printed14–20;nextchapterstartsPDF22.",
     "TQ9.5": "PDF44–56=printed43–55;nextchapterPDF57.",
-    "TQ9.6": "PDF57–64=printed56–63;nextchapterPDF65."
+    "TQ9.6": "PDF57–64=printed56–63;nextchapterPDF65.",
+    "HG9.6": "PDF66–73=printed66–73; chapter7 beginsPDF74.",
+    "TQ9.7": "PDF65–71=printed64–70;chapter8 beginsPDF72."
   },
   "unresolved": [
     "Detailed phonetics,dialect count,inscription scope for NômDao inlanguageunit.",
     "Ritual ages vary and are not legal adulthood;ngọcphả attribution chronology not scored."
   ],
-  "next_step": "Read HG9.6 PDF66–72 andTQ9.7 PDF65–71 for actual overlap of training institutions/career orientation. Grade9partial4/17 units; remaining13. Historygroup periods need merge preservingHG1919–1975 versusTQ1919–1954."
+  "next_step": "Read remaining HG9 history/literature/demography/economy and TQ9 history/families before merging; grade9 6/17 source units,11 remain. Grades10–11 and remaining12 not complete."
 }

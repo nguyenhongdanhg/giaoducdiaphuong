@@ -1,0 +1,875 @@
+{
+  "schema": 2,
+  "key": "l9-co-so-dao-tao-huong-nghiep",
+  "grade": 9,
+  "title": "Cơ sở đào tạo và định hướng nghề nghiệp sau THCS",
+  "topic_id": "L9-huongnghiep",
+  "category": "",
+  "subtitle": "Đọc tư liệu đào tạo, tìm hiểu nghề và lập phương án học tập có căn cứ.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG9",
+      "unit": "HG9.6",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 9",
+      "pages": "66–73",
+      "pdf": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ]
+    },
+    {
+      "id": "TQ9",
+      "unit": "TQ9.7",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 9",
+      "pages": "64–70",
+      "pdf": [
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận biết các cơ sở và nhóm ngành đào tạo qua hai nguồn; tìm hiểu nghề có tiềm năng ở địa phương; tham vấn gia đình, thầy cô; lập kế hoạch nghiên cứu một đến hai cơ sở; thực hiện trải nghiệm phù hợp và đề xuất lựa chọn sau THCS dựa năng lực, sở thích, sức khoẻ, điều kiện gia đình.",
+          "source": "HG9, tr.66; TQ9, tr.64 (PDF65)"
+        },
+        {
+          "id": "mo-dau-nghe",
+          "type": "question",
+          "text": "Kể tên trường hoặc trung tâm em biết, nghề được đào tạo và nguồn thông tin. Phân biệt điều em biết từ sách với thông tin tuyển sinh có năm và đơn vị ban hành; chưa biết thì ghi câu hỏi cần tìm hiểu.",
+          "source": "HG9, tr.66; TQ9, tr.64 (PDF65)"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "doc-ho-so-nguon",
+          "type": "p",
+          "text": "1. Cơ sở và ngành đào tạo trong hai bộ tài liệu. Tên cơ sở, địa bàn, chương trình dưới đây giữ bối cảnh sách của hai tỉnh trước sáp nhập. Đây là tư liệu tìm hiểu nghề, không phải danh mục tuyển sinh hiện hành. Chương trình đại học, liên thông, bồi dưỡng cán bộ không mặc nhiên tuyển học sinh vừa tốt nghiệp THCS; kiểm tra yêu cầu đầu vào, bậc học và thông báo chính thức của từng năm.",
+          "source": "HG9, tr.66–68; TQ9, tr.65–67 (PDF66–68)"
+        },
+        {
+          "id": "he-thong-hg",
+          "type": "p",
+          "text": "1.1. Tài liệu Hà Giang cũ nêu Cao đẳng Kĩ thuật và Công nghệ, Cao đẳng nghề, Cao đẳng Sư phạm, Trung cấp Y tế, một trung tâm GDNN–GDTX cấp tỉnh và chín trung tâm cấp huyện. Chưa có hồ sơ pháp lí để khẳng định các tên đều là những cơ sở khác nhau còn hoạt động hiện nay.",
+          "source": "HG9, tr.66–68"
+        },
+        {
+          "id": "nganh-hg",
+          "type": "table",
+          "head": [
+            "Cơ sở được nguồn ghi",
+            "Bậc học và nhóm ngành trong nguồn"
+          ],
+          "rows": [
+            [
+              "Cao đẳng Kĩ thuật và Công nghệ tỉnh Hà Giang",
+              "Cao đẳng, trung cấp, sơ cấp; các ngành được liệt kê: Vận hành nhà máy thuỷ điện; Thú y; Quản trị cơ sở dữ liệu; Kĩ thuật xây dựng; Công nghệ ô tô; Điện công nghiệp; Điện dân dụng; Điện tử dân dụng; Kế toán doanh nghiệp; Chăn nuôi gia súc, gia cầm; Trồng cây lương thực, thực phẩm; May thời trang; Gia công và thiết kế sản phẩm mộc; Chăn nuôi–Thú y; Trồng trọt; Quản lí đất đai; Lâm sinh; Pháp luật. Sách còn nêu đào tạo lái ô tô B1, B2, C theo phân hạng ở thời điểm nguồn."
+            ],
+            [
+              "Cao đẳng nghề tỉnh Hà Giang",
+              "Cao đẳng: thuỷ điện, Thú y, cơ sở dữ liệu, xây dựng, ô tô, kế toán doanh nghiệp, điện công nghiệp. Trung cấp: các nhóm này cùng chăn nuôi gia súc/gia cầm, điện dân dụng, điện tử dân dụng, may, mộc, trồng lương thực/thực phẩm, Chăn nuôi–Thú y, Trồng trọt, Quản lí đất đai, Lâm sinh, Pháp luật. Sơ cấp: lái ô tô B1, B2, C theo nguồn."
+            ],
+            [
+              "Cao đẳng Sư phạm Hà Giang",
+              "Sư phạm mầm non."
+            ],
+            [
+              "Trung cấp Y tế tỉnh Hà Giang",
+              "Trung cấp: Y sĩ, Dược sĩ. Đào tạo liên tục: Dược; Nội khoa; Ngoại khoa; Chăm sóc sức khoẻ sinh sản; Nhi khoa; Y học cổ truyền; Phục hồi chức năng và vật lí trị liệu; Điều dưỡng; Các bệnh chuyên khoa; Truyền nhiễm; Vệ sinh phòng bệnh và cung cấp nước sạch; Dược lí; Truyền thông giáo dục sức khoẻ; Nuôi con bằng sữa mẹ; Cập nhật luật bảo hiểm Việt Nam và bảo hiểm y tế; Cấp cứu ban đầu và sử dụng thuốc tại tuyến y tế cơ sở; Giao tiếp và quy tắc ứng xử; Kiểm soát nhiễm khuẩn cho cán bộ y tế cơ sở. Liên thông cao đẳng: Dược sĩ, Điều dưỡng, Hộ sinh."
+            ]
+          ],
+          "source": "HG9, tr.67; đối chiếu bảng scan"
+        },
+        {
+          "id": "ten-truong-hg",
+          "type": "source_note",
+          "text": "Bảng và ảnh không thống nhất tên Kĩ thuật và Công nghệ/Kinh tế và Công nghệ; chưa đủ căn cứ về đổi tên, sáp nhập hoặc quan hệ với Cao đẳng nghề. Giữ tên theo từng nguồn, không đếm thành số cơ sở hiện hành. Phân hạng lái xe và chương trình y tế chỉ là nội dung lịch sử; không dùng làm hướng dẫn cấp bằng, hành nghề hay điều trị.",
+          "source": "HG9, tr.67–68"
+        },
+        {
+          "id": "lien-ket-hg",
+          "type": "table",
+          "head": [
+            "Đơn vị liên kết được sách ghi",
+            "Ngành/chương trình"
+          ],
+          "rows": [
+            [
+              "Đại học Khoa học – Đại học Thái Nguyên",
+              "Toán tin, Tin học; nâng chuẩn cao đẳng lên đại học Toán, Văn học, Vật lí; liên thông Thông tin thư viện."
+            ],
+            [
+              "Đại học Hùng Vương",
+              "Âm nhạc, Mĩ thuật, Tiểu học, Mầm non, Tiếng Anh, Sinh học, Hoá học, Lịch sử, Địa lí, Giáo dục thể chất."
+            ],
+            [
+              "Đại học Công nghệ thông tin – Đại học Thái Nguyên",
+              "Công nghệ thông tin."
+            ],
+            [
+              "Đại học Sư phạm Hà Nội",
+              "Giáo dục Công dân."
+            ],
+            [
+              "Đại học Mở (đặt trạm đào tạo trong nguồn)",
+              "Kế toán; Tài chính ngân hàng; Luật; Luật kinh tế; Ngôn ngữ Anh; Công nghệ thông tin."
+            ],
+            [
+              "Khoa Luật – Đại học Quốc gia Hà Nội",
+              "Cử nhân Luật."
+            ]
+          ],
+          "source": "HG9, tr.68; các liên kết của Trung tâm GDNN–GDTX tỉnh Hà Giang trong nguồn"
+        },
+        {
+          "id": "trung-tam-hg",
+          "type": "p",
+          "text": "Bắc Mê, Hoàng Su Phì, Đồng Văn, Mèo Vạc, Quản Bạ, Quang Bình, Vị Xuyên, Xín Mần, Bắc Quang là tên chín trung tâm cấp huyện trong nguồn. Phạm vi huyện trước sáp nhập được giữ để tra cứu lịch sử, không coi tên này là chín đơn vị cấp huyện hiện hành.",
+          "source": "HG9, tr.68"
+        },
+        {
+          "id": "nghe-ngan-hg",
+          "type": "p",
+          "text": "Các trung tâm trong nguồn chủ yếu đào tạo sơ cấp, dưới ba tháng theo đặt hàng địa phương. Danh mục ví dụ: Hàn; Xây dựng (nề); May; Dệt thổ cẩm; Đan lát; Nghiệp vụ nhà hàng, khách sạn; Hướng dẫn du lịch; Chế biến món ăn; Quản trị hợp tác xã; Kế toán hợp tác xã; Ngoại ngữ; Giáo dục định hướng xuất khẩu lao động; Y tế thôn bản; Y tá; Dược tá; Trồng, chế biến chè, dược liệu và cây có múi; Nuôi và phòng trị bệnh trâu, bò, ngựa, dê; Nuôi ong lấy mật; Sản xuất nông, lâm nghiệp quy mô nhỏ; Chế biến sản phẩm thịt trâu, bò, ngựa.",
+          "source": "HG9, tr.68"
+        },
+        {
+          "id": "anh-hoc-nghe-hg",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-68-1.svg",
+              "caption": "Hình 1. Giờ sửa động cơ ô tô trong tư liệu Cao đẳng Kĩ thuật và Công nghệ Hà Giang. Nguồn ảnh: baohagiang.vn được sách dẫn.",
+              "source": "HG9",
+              "pdf": 68,
+              "bbox": [
+                45.6,
+                533.1,
+                264.1,
+                677.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg9-68-2.svg",
+              "caption": "Hình 2. Lớp may trong tư liệu; chú thích sách ghi Cao đẳng Kinh tế và Công nghệ Hà Giang, khác tên ở bảng. Chưa tự đồng nhất hai tên. Nguồn: baohagiang.vn được sách dẫn.",
+              "source": "HG9",
+              "pdf": 68,
+              "bbox": [
+                284.9,
+                533.0,
+                502.2,
+                676.9
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-hg",
+          "type": "question",
+          "text": "Từ các bảng, kể tên cơ sở và ngành đào tạo được tài liệu giới thiệu; địa phương em có cơ sở nào? Muốn xác nhận cơ sở hiện nay, cần thêm thông báo nào và năm nào?",
+          "source": "HG9, tr.69"
+        },
+        {
+          "id": "he-thong-tq",
+          "type": "p",
+          "text": "1.2. Tài liệu Tuyên Quang cũ mô tả thời điểm đầu năm 2024: Đại học Tân Trào; Cao đẳng Kĩ thuật–Công nghệ Tuyên Quang; Trung cấp Việt Nhật; Trung cấp Nông dân Việt Nam–Phân hiệu Tuyên Quang; Trung tâm Giáo dục thường xuyên tỉnh; các trung tâm GDNN–GDTX cấp huyện; Trường Dạy nghề và Sát hạch lái xe, Trường Dạy nghề và Đào tạo lái xe theo tên trong sách.",
+          "source": "TQ9, tr.65 (PDF66)"
+        },
+        {
+          "id": "kiem-dem-tq",
+          "type": "source_note",
+          "text": "Nguồn nói 13 cơ sở, nhưng cộng các nhóm 1 đại học + 1 cao đẳng + 2 trung cấp + 1 trung tâm tỉnh + 7 trung tâm huyện + 2 trường lái xe được 14. Nguồn ghi bảy trung tâm huyện nhưng chỉ nêu sáu tên: Yên Sơn, Sơn Dương, Hàm Yên, Chiêm Hoá, Na Hang, Lâm Bình. Chưa kết luận nhóm nào bị tính trùng hay tên nào thiếu; không dùng tổng này làm câu hỏi chấm điểm.",
+          "source": "TQ9, tr.65 (PDF66)"
+        },
+        {
+          "id": "trung-tam-tq",
+          "type": "table",
+          "head": [
+            "Địa bàn trung tâm trong nguồn",
+            "Ví dụ đào tạo/nghề"
+          ],
+          "rows": [
+            [
+              "Na Hang, Lâm Bình (phạm vi huyện trước sáp nhập)",
+              "Đan lát, hướng dẫn du lịch, chè Shan, nuôi thuỷ sản, hàn. Ảnh nguồn còn minh hoạ điện–điện tử, nấu ăn và pha chế."
+            ],
+            [
+              "Chiêm Hoá (phạm vi huyện trước sáp nhập)",
+              "Chăn nuôi–Thú y; trồng, chăm sóc, bón phân, thu hoạch và hiệu quả kinh tế cây có múi; nấm, dưa chuột, ớt; máy nông nghiệp."
+            ]
+          ],
+          "source": "TQ9, tr.65–66 (PDF66–67)"
+        },
+        {
+          "id": "hinh-thuc-tq",
+          "type": "p",
+          "text": "Sách giới thiệu sơ cấp, đào tạo dưới ba tháng, kèm nghề, truyền nghề, tập nghề, bồi dưỡng nâng cao và đào tạo lao động nông thôn. Đây là các hình thức được nguồn mô tả, không xác nhận một trung tâm hiện nay được phép mở mọi ngành kể trên.",
+          "source": "TQ9, tr.65 (PDF66)"
+        },
+        {
+          "id": "anh-trung-tam-tq",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-67-1.svg",
+              "caption": "Hình 7.2. Kĩ thuật điện, điện tử tại Trung tâm GDNN–GDTX khu vực huyện Na Hang trước sáp nhập.",
+              "source": "TQ9",
+              "pdf": 67,
+              "bbox": [
+                62.1,
+                62.5,
+                267.1,
+                194.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-67-2.svg",
+              "caption": "Hình 7.3. Hàn tại Trung tâm GDNN–GDTX khu vực huyện Lâm Bình trước sáp nhập.",
+              "source": "TQ9",
+              "pdf": 67,
+              "bbox": [
+                286.5,
+                63.5,
+                504.8,
+                194.2
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-67-3.svg",
+              "caption": "Hình 7.4. Đan lát tại Trung tâm GDNN–GDTX khu vực huyện Na Hang trước sáp nhập.",
+              "source": "TQ9",
+              "pdf": 67,
+              "bbox": [
+                65.1,
+                250.5,
+                267.0,
+                383.9
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-67-4.svg",
+              "caption": "Hình 7.5. Nấu ăn, pha chế phục vụ du lịch trong tư liệu tại Na Hang.",
+              "source": "TQ9",
+              "pdf": 67,
+              "bbox": [
+                277.0,
+                252.5,
+                500.7,
+                383.9
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "tan-trao",
+          "type": "p",
+          "text": "Đại học Tân Trào: nguồn ghi địa chỉ Trung Môn, huyện Yên Sơn trước sáp nhập; nêu 23 ngành, với ví dụ Điều dưỡng, Dược học, Giáo dục Mầm non, Giáo dục Tiểu học, Sư phạm Toán, Sư phạm Sinh, Kế toán, Khoa học môi trường, Sinh học ứng dụng, Khoa học cây trồng, Chăn nuôi, Kinh tế nông nghiệp, Công nghệ thông tin, Quản trị dịch vụ du lịch và lữ hành. Con số và tên ngành thuộc thời điểm tài liệu, không xác nhận đợt tuyển sinh hiện nay.",
+          "source": "TQ9, tr.66 (PDF67)"
+        },
+        {
+          "id": "dia-chi-tq",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Địa bàn Trung Môn và phường Ỷ La trong địa chỉ nguồn nay thuộc phường Minh Xuân theo khoản 106. Đối chiếu này chỉ cập nhật địa bàn, chưa xác nhận địa chỉ hoạt động hoặc tên pháp lí hiện tại của trường.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, khoản 106",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "anh-dai-hoc",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-65-1.svg",
+              "caption": "Hình 7.1. Trường Đại học Tân Trào trong tư liệu; địa bàn Trung Môn cũ nay thuộc phường Minh Xuân theo khoản 106 NQ1684.",
+              "source": "TQ9",
+              "pdf": 65,
+              "bbox": [
+                105.6,
+                485.1,
+                449.4,
+                676.5
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-68-1.svg",
+              "caption": "Hình 7.6. Đào tạo Điều dưỡng, Đại học Tân Trào trong tư liệu.",
+              "source": "TQ9",
+              "pdf": 68,
+              "bbox": [
+                61.7,
+                62.3,
+                271.7,
+                198.4
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-68-2.svg",
+              "caption": "Hình 7.7. Học tập trải nghiệm văn hoá–du lịch, Đại học Tân Trào trong tư liệu.",
+              "source": "TQ9",
+              "pdf": 68,
+              "bbox": [
+                282.0,
+                62.0,
+                487.0,
+                200.9
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "cao-dang-tq",
+          "type": "p",
+          "text": "Cao đẳng Kĩ thuật–Công nghệ Tuyên Quang: nguồn đặt tại Ỷ La, thành phố Tuyên Quang trước sáp nhập; các ngành ví dụ Điện công nghiệp, Công nghệ thông tin, Công nghệ ô tô, Hàn, Công nghệ kĩ thuật cơ khí, Kế toán doanh nghiệp, Chăn nuôi–Thú y, Vận hành máy thi công nền, Kĩ thuật xây dựng, Kinh doanh thương mại dịch vụ, Quản lí kinh doanh nông nghiệp.",
+          "source": "TQ9, tr.67 (PDF68)"
+        },
+        {
+          "id": "viec-lam-nguon",
+          "type": "source_note",
+          "text": "Nguồn nêu trên 84% có việc làm trong sáu tháng và mức lương 6–15 triệu đồng/tháng nhưng không chỉ rõ khoá, năm khảo sát, mẫu và cách tính. Không dùng làm cam kết tuyển dụng/thu nhập hiện nay hoặc căn cứ chắc chắn để chọn trường.",
+          "source": "TQ9, tr.67 (PDF68)"
+        },
+        {
+          "id": "anh-cao-dang-tq",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-68-3.svg",
+              "caption": "Hình 7.8. Điện công nghiệp, Cao đẳng Kĩ thuật–Công nghệ Tuyên Quang trong tư liệu.",
+              "source": "TQ9",
+              "pdf": 68,
+              "bbox": [
+                58.7,
+                523.5,
+                266.4,
+                659.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-68-4.svg",
+              "caption": "Hình 7.9. Công nghệ ô tô, Cao đẳng Kĩ thuật–Công nghệ Tuyên Quang trong tư liệu.",
+              "source": "TQ9",
+              "pdf": 68,
+              "bbox": [
+                283.7,
+                523.5,
+                491.7,
+                659.1
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "bang-nghe",
+          "type": "question",
+          "text": "Trình bày hệ thống được giới thiệu, rồi lập bảng Nghề – Cơ sở – Bậc học/đối tượng – Thời gian/liên thông – Nguồn/ngày kiểm tra. Chỉ đánh dấu phù hợp sau THCS khi có thông tin đầu vào của chương trình cụ thể.",
+          "source": "TQ9, tr.68 (PDF69)"
+        },
+        {
+          "id": "tiem-nang",
+          "type": "p",
+          "text": "2. Liên hệ tiềm năng với nghề. Phần Hà Giang cũ nêu trồng trọt, chăn nuôi, lâm sinh, dược liệu, khai khoáng và du lịch. Tiềm năng tài nguyên không đồng nghĩa nhu cầu tuyển dụng đã được xác nhận; lựa chọn nghề còn phụ thuộc đào tạo, công nghệ, thị trường, bảo vệ môi trường và năng lực cá nhân.",
+          "source": "HG9, tr.69–71"
+        },
+        {
+          "id": "nongsan-nghe",
+          "type": "table",
+          "head": [
+            "Dẫn chứng lịch sử trong nguồn",
+            "Cách đọc khi tìm hiểu nghề"
+          ],
+          "rows": [
+            [
+              "Trên 201.000 ha đất nông nghiệp; cây có múi và sản phẩm vùng cao",
+              "Không rõ kì thống kê của tổng diện tích. Có thể tìm hiểu trồng trọt, chăn nuôi, chế biến và kinh doanh nông sản; cần thông tin thị trường có năm."
+            ],
+            [
+              "Chè năm 2021: 20.367,3 ha; sách nêu 70% chè Shan vùng cao",
+              "Giữ phạm vi tỉnh Hà Giang trước sáp nhập, không thành số hiện trạng tỉnh mới."
+            ],
+            [
+              "Hoàng Su Phì: hồng trà, bạch trà, bột trà, phổ nhĩ; chế biến ở Bắc Quang, Vị Xuyên, Hoàng Su Phì, Quang Bình; chè Ngam La, Lũng Phìn",
+              "Các vùng/địa bàn theo nguồn; tìm hiểu chuỗi trồng–chế biến–kiểm soát chất lượng–tiêu thụ. Không tự xác nhận xếp hạng lớn nhất Việt Nam."
+            ]
+          ],
+          "source": "HG9, tr.69"
+        },
+        {
+          "id": "anh-che",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-69-1.svg",
+              "caption": "Hình 3. Chè Shan tuyết ở địa bàn Trung Thành, khu vực huyện Vị Xuyên trước sáp nhập; chứng nhận hữu cơ là thông tin trong nguồn, chưa kiểm tra hiệu lực hiện nay.",
+              "source": "HG9",
+              "pdf": 69,
+              "bbox": [
+                138.9,
+                483.6,
+                406.8,
+                684.8
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "lam-nghiep",
+          "type": "table",
+          "head": [
+            "Chỉ tiêu trong nguồn, chưa rõ kì",
+            "Số liệu theo tỉnh Hà Giang trước sáp nhập"
+          ],
+          "rows": [
+            [
+              "Đất lâm nghiệp",
+              "576.321,4 ha"
+            ],
+            [
+              "Trong đó đặc dụng",
+              "59.525,8 ha"
+            ],
+            [
+              "Phòng hộ",
+              "233.534,3 ha"
+            ],
+            [
+              "Sản xuất",
+              "283.261,3 ha"
+            ],
+            [
+              "Rừng tự nhiên được sách nêu riêng",
+              "381.823,8 ha"
+            ]
+          ],
+          "source": "HG9, tr.70"
+        },
+        {
+          "id": "anh-rung",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-70-1.svg",
+              "caption": "Hình 4. Rừng trồng ba năm tuổi ở địa bàn Ngọc Đường, thành phố Hà Giang trước sáp nhập. Nguồn: baohagiang.vn được sách dẫn.",
+              "source": "HG9",
+              "pdf": 70,
+              "bbox": [
+                100.6,
+                150.2,
+                447.9,
+                381.5
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "duoc-lieu",
+          "type": "p",
+          "text": "Dược liệu: nguồn nêu 1.560 loài, 824 chi, 202 họ; 39% số loài cả nước, 51 loài trong Sách Đỏ và 97 loài trong danh mục cần bảo tồn. Chưa rõ năm và danh mục đối chiếu; không coi mọi số là hiện trạng. Đây là gợi ý tìm hiểu bảo tồn, trồng và chế biến có chuyên môn, không hướng dẫn tự hái, dùng thuốc hoặc khai thác loài được bảo vệ.",
+          "source": "HG9, tr.70"
+        },
+        {
+          "id": "khoang-san",
+          "type": "p",
+          "text": "Khoáng sản: nguồn nêu 215 điểm/mỏ, 28 loại; sắt 21, chì–kẽm 16, mangan 27; antimon là nhóm quan trọng nhưng đoạn không cho số điểm. Vàng được nhắc tại sông Con, Ngòi Sảo, sông Lô; thiếc–vonfram tại Hố Quáng Phìn (phạm vi huyện Đồng Văn trước sáp nhập); antimon Bó Mới (phạm vi huyện Yên Minh trước sáp nhập). Không xem thống kê là giấy phép khai thác hay dự báo việc làm.",
+          "source": "HG9, tr.70"
+        },
+        {
+          "id": "du-lich-nghe",
+          "type": "p",
+          "text": "Du lịch: nguồn gợi ý thiết kế, điều hành tour, hướng dẫn viên, nhà hàng, khách sạn; liên hệ cảnh quan, văn hoá và dịch vụ. Nhận định CNN năm 2021 trong nguồn cần bài gốc để kiểm tra phạm vi, không đưa thành xếp hạng chắc chắn trong luyện tập.",
+          "source": "HG9, tr.70–71"
+        },
+        {
+          "id": "muc-tieu-quy-hoach",
+          "type": "table",
+          "head": [
+            "Chỉ tiêu mục tiêu đến 2030 trong nguồn quy hoạch 2021–2030, tầm nhìn 2050",
+            "Giá trị/định hướng"
+          ],
+          "rows": [
+            [
+              "Cao nguyên đá Đồng Văn",
+              "Hướng tới khu du lịch quốc gia"
+            ],
+            [
+              "Khách",
+              "5 triệu lượt"
+            ],
+            [
+              "Doanh thu du lịch",
+              "20.600 tỉ đồng"
+            ],
+            [
+              "Tỉ trọng giá trị du lịch trong GRDP",
+              "14,34%"
+            ],
+            [
+              "Việc làm trực tiếp",
+              "Trên 20.000"
+            ]
+          ],
+          "source": "HG9, tr.71; chỉ tiêu kế hoạch được sách dẫn"
+        },
+        {
+          "id": "khong-hien-trang",
+          "type": "source_note",
+          "text": "Các chỉ tiêu 2030 là mục tiêu của nguồn, không phải kết quả đã đạt; chưa đối chiếu văn bản điều chỉnh sau sáp nhập. Không cộng với chỉ tiêu Tuyên Quang cũ.",
+          "source": "HG9, tr.71"
+        },
+        {
+          "id": "anh-du-lich",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-71-1.svg",
+              "caption": "Hình 5. Du lịch tại Mèo Vạc trong tư liệu. Ảnh: Nguyễn Quang Chung.",
+              "source": "HG9",
+              "pdf": 71,
+              "bbox": [
+                66.5,
+                211.6,
+                479.2,
+                480.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "nghe-tiem-nang",
+          "type": "question",
+          "text": "Kể tên nghề có thế mạnh từ nguồn, nêu căn cứ và giới hạn; đề xuất nghề khác có lí do. Em muốn tìm hiểu nghề nào? Liên hệ sở thích, năng lực, điều kiện gia đình và thông tin có thể kiểm chứng.",
+          "source": "HG9, tr.71"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "ho-so-nghien-cuu",
+          "type": "question",
+          "text": "Lập kế hoạch tìm hiểu một đến hai cơ sở: tên, địa điểm và lí do chọn; mục tiêu; ngành, bậc học và thời gian; đối tượng/phương thức tuyển sinh; yêu cầu học lực, sức khoẻ; điều kiện học và sinh hoạt; học phí, chi phí khác, học bổng; cơ hội việc làm và nơi có thể làm. Ghi điều đã biết, câu hỏi chưa trả lời, nguồn và thời hạn cần kiểm tra.",
+          "source": "HG9, tr.71–72"
+        },
+        {
+          "id": "ke-hoach-phuong-phap",
+          "type": "table",
+          "head": [
+            "Thành phần kế hoạch",
+            "Việc thực hiện"
+          ],
+          "rows": [
+            [
+              "Cách tìm hiểu",
+              "Thông báo chính thức của cơ sở; trao đổi cán bộ, học viên/cựu học viên; chuẩn bị câu hỏi. Xin phép trước ghi âm/ảnh, không công khai dữ liệu cá nhân."
+            ],
+            [
+              "Phân công và lịch",
+              "Ai thu thập mục nào, ngày bắt đầu/kết thúc, cách lưu thông tin; chuẩn bị giấy A4, bút, thước hoặc máy tính nếu có."
+            ],
+            [
+              "Kết quả dự kiến",
+              "Hồ sơ trả lời các câu hỏi, có ảnh/tư liệu được phép, nguồn/ngày; chỉ rõ mục chưa xác minh."
+            ],
+            [
+              "Thực hiện",
+              "Thu thập theo kế hoạch, so sánh nguồn; liên hệ ngành đào tạo với nhu cầu địa phương; không tự đi khảo sát khi chưa được tổ chức."
+            ],
+            [
+              "Báo cáo và chia sẻ",
+              "Bài viết, giấy trưng bày hoặc trình chiếu; trình bày điều đã tìm hiểu, suy nghĩ/nguyện vọng; lắng nghe, chỉnh sửa."
+            ]
+          ],
+          "source": "HG9, tr.72–73; TQ9, tr.68 (PDF69)"
+        },
+        {
+          "id": "danh-gia-ho-so",
+          "type": "question",
+          "text": "Tự đánh giá và nhận phản hồi: hồ sơ có đủ nội dung dự kiến không, trình bày rõ không, đã rút ra điều gì? So sánh yêu cầu đầu vào, học lực, sức khoẻ, cơ sở vật chất, ăn ở/sinh hoạt, học phí với khả năng bản thân/gia đình. Ngành định chọn có phù hợp địa phương không, vì sao? Điều gì chưa biết cần hỏi tiếp? Không yêu cầu công khai thu nhập hoặc bệnh riêng.",
+          "source": "HG9, tr.73"
+        },
+        {
+          "id": "tham-van",
+          "type": "table",
+          "head": [
+            "Nội dung trao đổi với gia đình, thầy cô",
+            "Ghi chép"
+          ],
+          "rows": [
+            [
+              "Ngành có lợi thế và tiềm năng tại địa phương",
+              "Căn cứ, kì số liệu; nhu cầu tuyển dụng còn cần kiểm tra."
+            ],
+            [
+              "Định hướng sau THCS",
+              "Phương án có điều kiện đầu vào cụ thể, nguồn tư vấn."
+            ],
+            [
+              "Dự định của em",
+              "Sở thích, năng lực, điều kiện và lí do."
+            ],
+            [
+              "Kế hoạch thực hiện",
+              "Việc học, rèn luyện sức khoẻ, tìm thông tin, người hỗ trợ và mốc xem xét lại."
+            ]
+          ],
+          "source": "TQ9, tr.69 (PDF70)"
+        },
+        {
+          "id": "ke-hoach-trai-nghiem",
+          "type": "question",
+          "text": "Chọn cơ sở phù hợp để giáo viên tổ chức: mục đích, tên nghề, phân công, thời gian, địa điểm, hoạt động. Chia sẻ và sửa kế hoạch theo điều kiện thực tế; chuẩn bị đồ dùng, quy định của nơi đến và hỗ trợ cần thiết.",
+          "source": "TQ9, tr.69 (PDF70)"
+        },
+        {
+          "id": "quy-trinh-trai-nghiem",
+          "type": "p",
+          "text": "Quy trình trải nghiệm: nghe giới thiệu → quan sát người làm nghề → phỏng vấn → làm một công việc phù hợp lứa tuổi dưới hướng dẫn → ghi điều cần lưu ý → chia sẻ, nhận xét. Ảnh nghề hàn, điện, cơ khí, y tế chỉ để quan sát; không yêu cầu học sinh vận hành máy, tiếp xúc điện sống, thực hiện thủ thuật hay công việc nguy hiểm. Có thể nghiên cứu hồ sơ và mô phỏng an toàn tại lớp nếu không tổ chức được chuyến đi.",
+          "source": "TQ9, tr.70 (PDF71)"
+        },
+        {
+          "id": "bao-cao-trai-nghiem",
+          "type": "question",
+          "text": "Báo cáo tên nghề, thời gian/địa điểm, các hoạt động thực sự tham gia, điều đã học và cảm nghĩ. Nếu chỉ quan sát hoặc mô phỏng, ghi đúng hình thức; không viết như đã trực tiếp làm nghề.",
+          "source": "TQ9, tr.70 (PDF71)"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "co-so-khac",
+          "type": "question",
+          "text": "Tìm hiểu một cơ sở khác chưa có trong bài hoặc hoàn thiện hồ sơ còn thiếu; tham khảo người tin cậy và thông báo có thời gian. Lập việc học/rèn luyện phù hợp để chuẩn bị theo học, có thể thay đổi lựa chọn khi có thông tin mới.",
+          "source": "HG9, tr.73"
+        },
+        {
+          "id": "lua-chon-ca-nhan",
+          "type": "table",
+          "head": [
+            "Lựa chọn sau THCS",
+            "Thuận lợi",
+            "Khó khăn",
+            "Cách khắc phục/nguồn hỗ trợ"
+          ],
+          "rows": [
+            [
+              "Phương án em đang cân nhắc",
+              "Ghi căn cứ phù hợp",
+              "Ghi điều cần giải quyết, không công khai riêng tư",
+              "Việc cụ thể, người hỗ trợ, thời hạn xem xét"
+            ]
+          ],
+          "source": "TQ9, tr.70 (PDF71)"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-ho-so",
+      "type": "multiple",
+      "q": "Khi tìm hiểu một chương trình sau THCS, thông tin nào cần xác minh?",
+      "options": [
+        "Đối tượng, bậc học và thông báo tuyển sinh có năm",
+        "Học phí và điều kiện sinh hoạt",
+        "Mọi ngành có tên đại học đều nhận thẳng sau THCS",
+        "Ngành, thời gian và nguồn chính thức"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "source": "HG9, tr.72–73; TQ9, tr.68–70",
+      "explain": "Tên cơ sở không đủ kết luận điều kiện đầu vào; cần chương trình cụ thể."
+    },
+    {
+      "id": "quiz-so-lieu",
+      "type": "tf",
+      "q": "Đọc số liệu hướng nghiệp.",
+      "items": [
+        "Mục tiêu 5 triệu lượt khách năm 2030 là kết quả đã đạt.",
+        "84% trong nguồn không tự thành cam kết việc làm hiện nay.",
+        "Có thể tự thêm một tên để đủ bảy trung tâm khi sách chỉ nêu sáu."
+      ],
+      "answer": [
+        "false",
+        "true",
+        "false"
+      ],
+      "source": "HG9, tr.71; TQ9, tr.65,67",
+      "explain": "Phân biệt mục tiêu, thống kê thiếu kì và danh mục chưa nhất quán."
+    },
+    {
+      "id": "quiz-trinh-tu",
+      "type": "order",
+      "q": "Sắp xếp tiến trình nghiên cứu cơ sở.",
+      "items": [
+        "Lập mục tiêu, câu hỏi và kế hoạch",
+        "Thu thập, kiểm tra thông tin theo nguồn",
+        "Làm hồ sơ/báo cáo, chia sẻ",
+        "Tự đánh giá và điều chỉnh dự định"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "source": "HG9, tr.71–73; TQ9, tr.68–70",
+      "explain": "Kế hoạch định hướng tìm hiểu; phản hồi giúp hoàn thiện lựa chọn."
+    },
+    {
+      "id": "quiz-bao-cao",
+      "type": "single",
+      "q": "Em chỉ quan sát tại xưởng. Cách báo cáo nào đúng?",
+      "options": [
+        "Ghi hoạt động quan sát và điều học được",
+        "Ghi đã tự vận hành máy dù chưa làm",
+        "Bỏ nguồn và ngày tìm hiểu"
+      ],
+      "answer": 0,
+      "source": "TQ9, tr.70 (PDF71)",
+      "explain": "Báo cáo phản ánh đúng hoạt động, không bịa trải nghiệm."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ tìm hiểu nghề và kế hoạch sau THCS",
+    "prompt": "Nộp hồ sơ cơ sở/ngành có nguồn và ngày, kế hoạch cùng báo cáo tìm hiểu hoặc trải nghiệm thực tế, bảng lựa chọn–thuận lợi–khó khăn–giải pháp. Ghi rõ phần chưa xác minh; giáo viên đánh giá, không AI tự quyết định nghề phù hợp.",
+    "source": "HG9, tr. 66–73; TQ9, tr. 64–70",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq9-65-1.svg",
+    "caption": "Hình 7.1. Trường Đại học Tân Trào trong tư liệu; địa bàn Trung Môn cũ nay thuộc phường Minh Xuân theo khoản 106 NQ1684.",
+    "source": "TQ9",
+    "pdf": 65,
+    "bbox": [
+      105.6,
+      485.1,
+      449.4,
+      676.5
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG9.6",
+      "source_activity": "HG9, tr.66; TQ9, tr.64 (PDF65) · Kể tên trường hoặc trung tâm em biết, nghề được đào tạo và nguồn thông tin. Phân",
+      "target": "mo-dau-nghe",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.6",
+      "source_activity": "HG9, tr.69 · Từ các bảng, kể tên cơ sở và ngành đào tạo được tài liệu giới thiệu; địa phương ",
+      "target": "doc-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.7",
+      "source_activity": "TQ9, tr.68 (PDF69) · Trình bày hệ thống được giới thiệu, rồi lập bảng Nghề – Cơ sở – Bậc học/đối tượn",
+      "target": "bang-nghe",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.6",
+      "source_activity": "HG9, tr.71 · Kể tên nghề có thế mạnh từ nguồn, nêu căn cứ và giới hạn; đề xuất nghề khác có l",
+      "target": "nghe-tiem-nang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.6",
+      "source_activity": "HG9, tr.71–72 · Lập kế hoạch tìm hiểu một đến hai cơ sở: tên, địa điểm và lí do chọn; mục tiêu; ",
+      "target": "ho-so-nghien-cuu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.6",
+      "source_activity": "HG9, tr.73 · Tự đánh giá và nhận phản hồi: hồ sơ có đủ nội dung dự kiến không, trình bày rõ k",
+      "target": "danh-gia-ho-so",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.7",
+      "source_activity": "TQ9, tr.69 (PDF70) · Chọn cơ sở phù hợp để giáo viên tổ chức: mục đích, tên nghề, phân công, thời gia",
+      "target": "ke-hoach-trai-nghiem",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.7",
+      "source_activity": "TQ9, tr.70 (PDF71) · Báo cáo tên nghề, thời gian/địa điểm, các hoạt động thực sự tham gia, điều đã họ",
+      "target": "bao-cao-trai-nghiem",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.6",
+      "source_activity": "HG9, tr.73 · Tìm hiểu một cơ sở khác chưa có trong bài hoặc hoàn thiện hồ sơ còn thiếu; tham ",
+      "target": "co-so-khac",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "HG9.6 kết thúc PDF73, chương7 bắt đầu PDF74; đã đối chiếu phần đánh giá/vận dụng cuối chương.",
+    "TQ9.7 PDF65–71=số in64–70; đủ hệ thống, cơ sở, tham vấn, trải nghiệm, báo cáo, phương án sauTHCS.",
+    "14 ảnh cắt riêng; sơ đồ hoạt động được chuyển thành quy trình/bảng văn bản, không nguyên trang.",
+    "Giữ danh mục nguồn nhưng không đồng nhất tên cơ sở, hạng lái xe hoặc danh mục tuyển sinh với hiện trạng; các số thiếu kì/mâu thuẫn không dùng làm đáp án."
+  ]
+}

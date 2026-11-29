@@ -14,7 +14,7 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 6 | 16 | 19 | 19 | Đủ phạm vi kiểm thử |
 | 7 | 15 | 19 | 19 | Đủ phạm vi kiểm thử |
 | 8 | 16 | 20 | 20 | Đủ phạm vi kiểm thử |
-| 9 | 4 | 4 | 17 | Đang biên tập kiểm thử |
+| 9 | 5 | 6 | 17 | Đang biên tập kiểm thử |
 | 10 | 0 | 0 | 15 | Chưa hoàn thành biên tập |
 | 11 | 0 | 0 | 13 | Chưa hoàn thành biên tập |
 | 12 | 1 bài mẫu | 2 | 14 | Giữ mẫu bố cục; chưa đủ toàn khối |
@@ -121,3 +121,10 @@ Lớp9 mới2/17 đơn vị nguồn, chưa kích hoạt toàn lớp; lớp8 đã
 TQ9.5 PDF44–56:17 hình gồm2 biểu đồ,14 ảnh và bản đồ đủ chú giải904×1202; giữ các chuỗi số, bảng vận tải/du lịch, bản đồ và hoạt động quảng bá. TQ9.6 PDF57–64:6 ảnh,3 bảng, vai trò, điều kiện, khó khăn, chuỗi giá trị và hoạt động địa phương. Phân biệt công suất/sản lượng, doanh thu/kim ngạch, đơn vị và phạm vi; không điền năm thiếu hoặc tự tính lại bình quân giai đoạn từ3 năm chọn.
 
 Đã kiểm thử nội dung/ảnh/đáp án/bố cục; lớp9 hiện4/17 đơn vị,4 bài,34 hình,16 câu luyện tập; chưa mở cả lớp. Tiếp theo cơ sở giáo dục nghề nghiệp và định hướng sauTHCS, đọc cảHG9.6/TQ9.7 trước hợp nhất. Hosting chưa kiểm chứng; không thay bài mẫu12 hoặc dữ liệu người dùng.
+
+
+### Lớp 9: cơ sở đào tạo và hướng nghiệp
+
+HG9.6 PDF66–73 và TQ9.7 PDF65–71 hợp nhất phần tìm hiểu cơ sở/ngành, giữ bảng ngành và liên kết, tiềm năng từng địa bàn, nghiên cứu hồ sơ, tham vấn, trải nghiệm, báo cáo và lựa chọn sau THCS. Đã đối chiếu trang cuối: chương HG tiếp theo bắt đầu PDF74; không bỏ đánh giá/vận dụng trang73.14 ảnh riêng,4 câu luyện tập; bảng và quy trình hoạt động là text.
+
+Tên cơ sở, danh mục tuyển sinh, hạng lái xe, thu nhập/việc làm và số liệu tài nguyên thuộc bối cảnh nguồn, không xác nhận hiện trạng. Mâu thuẫn13/14 cơ sở,7 trung tâm/6 tên và tên trường khác nhau được ghi chờ xác minh, không chấm tự động. Mục tiêu du lịch2030 phân biệt kết quả. Lớp9 hiện5 bài,6/17 đơn vị,48 ảnh,20 câu; chưa mở toàn khối hoặc nghiệm thu chuyên môn. Giữ thay đổi quản trị đồng thời trên GitHub; hosting chưa kiểm chứng.
