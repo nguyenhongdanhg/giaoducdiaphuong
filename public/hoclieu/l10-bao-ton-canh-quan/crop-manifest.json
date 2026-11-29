@@ -1,0 +1,343 @@
+{
+  "lesson": "l10-bao-ton-canh-quan",
+  "images": [
+    {
+      "path": "assets/hg10-77-1.svg",
+      "caption": "Hình7.1. Cảnh quan mở đầu trong nguồn; quan sát đặc điểm và đối chiếu để nhận diện. Ảnh: Bùi Đức Tân.",
+      "source": "HG10",
+      "pdf": 77,
+      "bbox": [
+        134.6,
+        55.7,
+        405.8,
+        244.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-77-1.svg",
+      "caption": "Hình8.1. Hồ sinh thái Na Hang trong nguồn. Chú thích bản in ghi huyện Chiêm Hoá, chưa đủ định vị góc chụp để xác nhận; không gán xã mới. Ảnh: Lê Hồng Đức.",
+      "source": "TQ10",
+      "pdf": 77,
+      "bbox": [
+        86.5,
+        453.0,
+        452.1,
+        658.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-78-1.svg",
+      "caption": "Hình7.2. Cao nguyên đá Đồng Văn. Ảnh: Bùi Đức Tân.",
+      "source": "HG10",
+      "pdf": 78,
+      "bbox": [
+        56.7,
+        55.5,
+        256.5,
+        204.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-78-2.svg",
+      "caption": "Hình7.3. Động Lùng Khuý. Ảnh: Nguyễn Quang Chung.",
+      "source": "HG10",
+      "pdf": 78,
+      "bbox": [
+        281.4,
+        55.5,
+        483.4,
+        204.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-78-3.svg",
+      "caption": "Hình7.4. Nho Quế dưới Mã Pì Lèng. Ảnh: Bùi Đức Tân.",
+      "source": "HG10",
+      "pdf": 78,
+      "bbox": [
+        128.4,
+        485.9,
+        409.3,
+        663.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-79-1.svg",
+      "caption": "Hình7.5. Cây đỉnh tùng trong tư liệu Du Già. Nguồn: tài liệu tuyên truyền giáo viên/học sinh về công viên địa chất, Sở GD Hà Giang được sách dẫn.",
+      "source": "HG10",
+      "pdf": 79,
+      "bbox": [
+        55.6,
+        234.2,
+        257.6,
+        382.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-79-2.svg",
+      "caption": "Hình7.6. Voọc mũi hếch trong tư liệu Du Già. Nguồn: tài liệu tuyên truyền giáo viên/học sinh về công viên địa chất, Sở GD Hà Giang được sách dẫn.",
+      "source": "HG10",
+      "pdf": 79,
+      "bbox": [
+        283.0,
+        234.2,
+        481.9,
+        382.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-80-1.svg",
+      "caption": "Hình7.7. Thác Tiên, cảnh quan Thác Tiên–Đèo Gió. Ảnh: Bùi Đức Tân.",
+      "source": "HG10",
+      "pdf": 80,
+      "bbox": [
+        279.8,
+        81.2,
+        481.6,
+        408.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-80-2.svg",
+      "caption": "Hình7.8. Cảnh quan Tây Côn Lĩnh. Ảnh: Phi Anh, Báo Hà Giang.",
+      "source": "HG10",
+      "pdf": 80,
+      "bbox": [
+        283.5,
+        520.3,
+        483.3,
+        646.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-81-1.svg",
+      "caption": "Hình7.9. Đỉnh Tây Côn Lĩnh trong tư liệu. Ảnh: Nguyễn Văn Nam.",
+      "source": "HG10",
+      "pdf": 81,
+      "bbox": [
+        283.0,
+        81.4,
+        481.9,
+        345.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-82-1.svg",
+      "caption": "Hình7.10. Rừng Bát Đại Sơn. Ảnh: Nguyễn Văn Nam.",
+      "source": "HG10",
+      "pdf": 82,
+      "bbox": [
+        282.0,
+        56.6,
+        481.9,
+        203.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-78-1.svg",
+      "caption": "Hình8.2. Núi Pác Tạ trong cảnh quan Na Hang–Lâm Bình. Ảnh: Lê Hồng Đức.",
+      "source": "TQ10",
+      "pdf": 78,
+      "bbox": [
+        94.6,
+        426.1,
+        443.5,
+        658.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-79-1.svg",
+      "caption": "Hình8.3. Voọc mũi hếch trong tư liệu Na Hang–Lâm Bình. Nguồn: Báo Tuyên Quang được sách dẫn.",
+      "source": "TQ10",
+      "pdf": 79,
+      "bbox": [
+        59.5,
+        265.8,
+        266.5,
+        394.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-79-2.svg",
+      "caption": "Hình8.4. Thác Khuổi Nhi. Ảnh: Lê Hồng Đức.",
+      "source": "TQ10",
+      "pdf": 79,
+      "bbox": [
+        272.1,
+        265.8,
+        479.1,
+        396.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-80-1.svg",
+      "caption": "Hình8.5. Rừng đặc dụng Cham Chu. Ảnh: Lê Hồng Đức.",
+      "source": "TQ10",
+      "pdf": 80,
+      "bbox": [
+        58.2,
+        275.1,
+        267.7,
+        416.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-80-2.svg",
+      "caption": "Hình8.6. Cây chò được nguồn gọi ngàn năm tại Cham Chu; không xác định tuổi bằng ảnh. Ảnh: Lê Hồng Đức.",
+      "source": "TQ10",
+      "pdf": 80,
+      "bbox": [
+        272.1,
+        275.1,
+        479.1,
+        416.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-84-1.svg",
+      "caption": "Hình7.11. Tuyên truyền di sản địa chất tại Niêm Sơn. Nguồn: dongvangeopark.com được sách dẫn.",
+      "source": "HG10",
+      "pdf": 84,
+      "bbox": [
+        56.7,
+        205.3,
+        256.5,
+        338.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-84-2.svg",
+      "caption": "Hình7.12. Vườn ươm bách vàng tại trạm bảo tồn Bát Đại Sơn. Ảnh: Hoàng Yến, Báo Hà Giang.",
+      "source": "HG10",
+      "pdf": 84,
+      "bbox": [
+        283.4,
+        205.5,
+        482.3,
+        337.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-84-3.svg",
+      "caption": "Hình7.13. Đốt nương trong tư liệu; quan sát để phân tích tác động, không suy mọi hộ đều có hành vi này. Ảnh: Tuấn Quỳnh, hagiangtv.vn.",
+      "source": "HG10",
+      "pdf": 84,
+      "bbox": [
+        55.5,
+        404.4,
+        257.7,
+        535.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-84-4.svg",
+      "caption": "Hình7.14. Khai thác gỗ trái phép trong tư liệu. Ảnh: Hữu Thuỵ, hagiang.gov.vn.",
+      "source": "HG10",
+      "pdf": 84,
+      "bbox": [
+        282.6,
+        405.4,
+        480.7,
+        534.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-85-1.svg",
+      "caption": "Hình7.15. Học sinh PTDTBT TH&THCS Cao Bồ tham gia hội thi về bảo vệ/phát triển rừng trong nguồn. Ảnh: Nguyễn Phương, Báo Hà Giang.",
+      "source": "HG10",
+      "pdf": 85,
+      "bbox": [
+        65.6,
+        296.3,
+        265.0,
+        431.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-82-1.svg",
+      "caption": "Hình8.7. Kiểm lâm tuyên truyền tại địa bàn Phúc Sơn, nay thuộc xã Minh Quang. Ảnh: Cao Lâm, Báo Tuyên Quang.",
+      "source": "TQ10",
+      "pdf": 82,
+      "bbox": [
+        59.4,
+        217.2,
+        266.3,
+        364.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-82-2.svg",
+      "caption": "Hình8.8. Trồng/chăm sóc rừng trong tư liệu. Nguồn: snntuyenquang.gov.vn được sách dẫn.",
+      "source": "TQ10",
+      "pdf": 82,
+      "bbox": [
+        270.9,
+        217.2,
+        480.0,
+        365.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-82-3.svg",
+      "caption": "Hình8.9. Diễn tập phòng cháy/chữa cháy rừng tại địa bàn Sơn Dương trong nguồn. Nguồn: Báo Tuyên Quang được sách dẫn.",
+      "source": "TQ10",
+      "pdf": 82,
+      "bbox": [
+        59.4,
+        438.0,
+        266.3,
+        573.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-82-4.svg",
+      "caption": "Hình8.10. Rừng bị khai thác trái phép trong tư liệu. Ảnh: Lê Hồng Đức.",
+      "source": "TQ10",
+      "pdf": 82,
+      "bbox": [
+        271.0,
+        436.9,
+        479.1,
+        575.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-83-1.svg",
+      "caption": "Hình8.11. Đoàn viên, thanh niên thu dọn rác khu hồ Na Hang trong nguồn. Nguồn: dulichtuyenquang.gov.vn được sách dẫn.",
+      "source": "TQ10",
+      "pdf": 83,
+      "bbox": [
+        63.0,
+        403.7,
+        263.3,
+        545.7
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

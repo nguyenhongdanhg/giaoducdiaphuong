@@ -2001,6 +2001,23 @@
       "enabled": true,
       "topic_id": "L10-vanhoc",
       "order": 1
+    },
+    {
+      "key": "l10-bao-ton-canh-quan",
+      "grade": 10,
+      "group": "L10-canhquan",
+      "title": "Bảo tồn và phát triển cảnh quan thiên nhiên",
+      "asset_path": "/hoclieu/l10-bao-ton-canh-quan/",
+      "renderer": "structured",
+      "replace_title_pattern": "Bảo tồn và phát triển cảnh quan thiên nhiên",
+      "source_units": [
+        "HG10.7",
+        "TQ10.8"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L10-canhquan",
+      "order": 1
     }
   ]
 }

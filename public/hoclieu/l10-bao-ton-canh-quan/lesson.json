@@ -1,0 +1,1006 @@
+{
+  "schema": 2,
+  "key": "l10-bao-ton-canh-quan",
+  "grade": 10,
+  "title": "Bảo tồn và phát triển cảnh quan thiên nhiên",
+  "topic_id": "L10-canhquan",
+  "category": "",
+  "subtitle": "Hiểu giá trị, đọc đúng phạm vi và cùng bảo vệ cảnh quan.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG10",
+      "unit": "HG10.7",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 10",
+      "pages": "76–87",
+      "pdf": [
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87
+      ]
+    },
+    {
+      "id": "TQ10",
+      "unit": "TQ10.8",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 10",
+      "pages": "77–84",
+      "pdf": [
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Trình bày giá trị cảnh quan tiêu biểu, tìm hiểu tác động tích cực/tiêu cực qua tư liệu và quan sát có căn cứ; nêu biện pháp, xây dựng và thực hiện kế hoạch tuyên truyền bảo vệ cảnh quan địa phương.",
+          "source": "HG10, tr.76; TQ10, tr.77"
+        },
+        {
+          "id": "anh-khoi-dong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg10-77-1.svg",
+              "caption": "Hình 7.1. Cảnh quan mở đầu trong nguồn; quan sát đặc điểm và đối chiếu để nhận diện. Ảnh: Bùi Đức Tân.",
+              "source": "HG10",
+              "pdf": 77,
+              "bbox": [
+                134.6,
+                55.7,
+                405.8,
+                244.5
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-77-1.svg",
+              "caption": "Hình 8.1. Hồ sinh thái Na Hang trong nguồn. Chú thích bản in ghi huyện Chiêm Hoá, chưa đủ định vị góc chụp để xác nhận; không gán xã mới. Ảnh: Lê Hồng Đức.",
+              "source": "TQ10",
+              "pdf": 77,
+              "bbox": [
+                86.5,
+                453.0,
+                452.1,
+                658.5
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khoi-dong-hg",
+          "type": "question",
+          "text": "Quan sát hình 7.1, thử nhận diện cảnh quan bằng đặc điểm và nguồn đối chiếu. Chia sẻ nơi em biết hoặc đã trải nghiệm; không ghi đã đến nếu chỉ xem tư liệu.",
+          "source": "HG10, tr.76–77"
+        },
+        {
+          "id": "khoi-dong-tq",
+          "type": "question",
+          "text": "Chia sẻ thông tin cảnh quan em biết/đã tham quan ở địa phương, nêu nơi, thời gian và điều quan sát; phân biệt ảnh nguồn với hiện trạng.",
+          "source": "TQ10, tr.77"
+        },
+        {
+          "id": "pham-vi",
+          "type": "source_note",
+          "text": "Diện tích, số loài, địa giới và quy hoạch trong sách thuộc các kì tư liệu được dẫn; không tự biến thành kiểm kê tỉnh mới. Khu bảo tồn, vườn quốc gia, danh thắng, công viên địa chất và đơn vị hành chính là phạm vi khác nhau. Không cộng các diện tích/số loài chồng lấn hoặc đồng nhất cảnh quan rộng với xã mới cùng tên.",
+          "source": "HG10, tr.77–84; TQ10, tr.78–82"
+        }
+      ]
+    },
+    {
+      "id": "canh-quan-1",
+      "title": "2. Cao nguyên đá và rừng núi phía Bắc",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "khai-niem",
+          "type": "p",
+          "text": "Cảnh quan thiên nhiên hình thành từ địa chất, địa hình, khí hậu, thuỷ văn, đất và sinh vật. Giá trị có thể gồm cảnh sắc/du lịch, địa chất/khoa học, đa dạng sinh học, phòng hộ/điều tiết nước, văn hoá và sinh kế. Bảo tồn không chỉ giữ vẻ đẹp mà còn duy trì thành phần, cấu trúc theo chiều đứng/ngang/thời gian và chức năng hệ sinh thái.",
+          "source": "HG10, tr.77,82–83; TQ10, tr.78,81"
+        },
+        {
+          "id": "cao-nguyen-da",
+          "type": "p",
+          "text": "1. Cao nguyên đá Đồng Văn. Nguồn ghi diện tích khoảng 2.345 km² trên Quản Bạ, Yên Minh, Đồng Văn, Mèo Vạc trong địa giới huyện cũ; độ cao trung bình 1.000–1.600 m. Núi đá tai mèo, khe sâu hẹp, vách đứng, hang/vườn đá tạo giá trị địa mạo, cảnh quan và du lịch. Sách nêu công nhận 2010; cần phân biệt lịch sử mạng lưới với danh hiệu trong đối chiếu UNESCO bên dưới.",
+          "source": "HG10, tr.77–78"
+        },
+        {
+          "id": "cao-nguyen-gia-tri",
+          "type": "table",
+          "head": [
+            "Mảng",
+            "Tư liệu nguồn"
+          ],
+          "rows": [
+            [
+              "Địa chất/cảnh quan",
+              "Khoảng 160 điểm thuộc 30 cụm di sản được điều tra theo sách, không ghi ngày chốt. Mã Pì Lèng được nguồn ghi danh thắng quốc gia 2009; hẻm vực/vách đứt gãy, thung lũng cổ Mèo Vạc, tháp kim Pả Vi; Nho Quế và điểm quan sát đèo có giá trị nổi bật, không chấm xếp hạng đẹp nhất."
+            ],
+            [
+              "Sinh vật",
+              "Chứa một phần Du Già/Khau Ca theo nguồn;289 loài thực vật bậc cao, gần 300 động vật có xương sống,27 loài quý hiếm theo Sách đỏ 2007. Ví dụ dẻ tùng sọc nâu, thông tre lá ngắn, hoàng đàn rủ, thông đỏ; bạc hà, hà thủ ô đỏ, bảy lá một hoa, đỉnh tùng; voọc mũi hếch."
+            ],
+            [
+              "Nước và sinh kế",
+              "Rừng thường xanh phòng hộ đầu nguồn lưu vực Gâm/suối; sách ghi “hồ thuỷ điện Hà Giang” chưa xác định công trình. Du lịch tạo cơ hội dịch vụ/việc làm và cải thiện đời sống, không là số kết quả hiện tại."
+            ]
+          ],
+          "source": "HG10, tr.78–79; quy hoạch tỉnh2021–2030 và công viên địa chất được sách dẫn"
+        },
+        {
+          "id": "anh-cao-nguyen",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg10-78-1.svg",
+              "caption": "Hình 7.2. Cao nguyên đá Đồng Văn. Ảnh: Bùi Đức Tân.",
+              "source": "HG10",
+              "pdf": 78,
+              "bbox": [
+                56.7,
+                55.5,
+                256.5,
+                204.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg10-78-2.svg",
+              "caption": "Hình 7.3. Động Lùng Khuý. Ảnh: Nguyễn Quang Chung.",
+              "source": "HG10",
+              "pdf": 78,
+              "bbox": [
+                281.4,
+                55.5,
+                483.4,
+                204.1
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg10-78-3.svg",
+              "caption": "Hình 7.4. Nho Quế dưới Mã Pì Lèng. Ảnh: Bùi Đức Tân.",
+              "source": "HG10",
+              "pdf": 78,
+              "bbox": [
+                128.4,
+                485.9,
+                409.3,
+                663.7
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg10-79-1.svg",
+              "caption": "Hình 7.5. Cây đỉnh tùng trong tư liệu Du Già. Nguồn: tài liệu tuyên truyền giáo viên/học sinh về công viên địa chất, Sở GD Hà Giang được sách dẫn.",
+              "source": "HG10",
+              "pdf": 79,
+              "bbox": [
+                55.6,
+                234.2,
+                257.6,
+                382.4
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg10-79-2.svg",
+              "caption": "Hình 7.6. Voọc mũi hếch trong tư liệu Du Già. Nguồn: tài liệu tuyên truyền giáo viên/học sinh về công viên địa chất, Sở GD Hà Giang được sách dẫn.",
+              "source": "HG10",
+              "pdf": 79,
+              "bbox": [
+                283.0,
+                234.2,
+                481.9,
+                382.7
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doi-chieu-unesco",
+          "type": "updated_evidence",
+          "title": "🌐 Đối chiếu hồ sơ UNESCO",
+          "text": "Trang UNESCO đang ghi 234.500 ha, tương ứng 2.345 km², và mục “Designation date” là 2015. Sách ghi 2010; giữ hai mốc với đúng nguồn, chưa dùng chúng như cùng một lần công nhận để chấm. Danh hiệu công viên địa chất toàn cầu không đồng nghĩa di sản thế giới. Trang vẫn dùng địa danh tỉnh Hà Giang theo cách trình bày của nguồn, không thay cập nhật hành chính của bài.",
+          "source_url": "https://www.unesco.org/en/iggp/dong-van-karst-plateau-unesco-global-geopark",
+          "source_name": "UNESCO, hồ sơ Dong Van Karst Plateau UNESCO Global Geopark; diện tích và mục Designation date, trang chưa ghi kì cập nhật dữ liệu.",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "thac-tien",
+          "type": "p",
+          "text": "2. Thác Tiên–Đèo Gió. Sách ghi danh thắng quốc gia 2009 tại địa bàn Xín Mần cũ, gồm rừng nguyên sinh và thác. Rừng kín thường xanh có giá trị bảo tồn, cảnh quan/du lịch, phòng hộ và điều hoà nước tưới; dòng thác tương đối ổn định theo nguồn. Tư liệu liệt kê 318 loài thực vật(sến, táu, dổi, de kháo…) và 134 động vật, kể hổ, báo, gấu, hươu, nai, hoẵng, sơn dương, sóc bay, lợn rừng, hoạ mi, các tên én đỏ/xanh/vàng. Không có kì/địa điểm ghi nhận từng loài nên danh sách không xác nhận những loài này hiện còn tại điểm du lịch.",
+          "source": "HG10, tr.80"
+        },
+        {
+          "id": "anh-thac-tien",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg10-80-1.svg",
+              "caption": "Hình 7.7. Thác Tiên, cảnh quan Thác Tiên–Đèo Gió. Ảnh: Bùi Đức Tân.",
+              "source": "HG10",
+              "pdf": 80,
+              "bbox": [
+                279.8,
+                81.2,
+                481.6,
+                408.4
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "tay-con-linh",
+          "type": "p",
+          "text": "3. Tây Côn Lĩnh. Nguồn quy hoạch đa dạng sinh học đến 2020, định hướng 2030 ghi 15.012 ha tại 9 xã thuộc Vị Xuyên, thành phố Hà Giang, Hoàng Su Phì cũ. Dãy núi dốc, chia cắt, chạy tây–đông rồi phát triển xuống nam; đỉnh 2.428,5 m; suối dốc, thác ghềnh. Rừng nhiệt đới/á nhiệt đới núi cao được nguồn thống kê 236 loài thực vật bậc cao,46 thú,114 chim,18 bò sát,11 ếch nhái. Phòng hộ Lô/Chảy, hỗ trợ dân cư qua kĩ thuật lâm sinh, gắn an ninh vùng biên theo nguồn. Không dùng số cũ làm kiểm kê mới.",
+          "source": "HG10, tr.80–81"
+        },
+        {
+          "id": "anh-tay-con-linh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg10-80-2.svg",
+              "caption": "Hình 7.8. Cảnh quan Tây Côn Lĩnh. Ảnh: Phi Anh, Báo Hà Giang.",
+              "source": "HG10",
+              "pdf": 80,
+              "bbox": [
+                283.5,
+                520.3,
+                483.3,
+                646.6
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg10-81-1.svg",
+              "caption": "Hình 7.9. Đỉnh Tây Côn Lĩnh trong tư liệu. Ảnh: Nguyễn Văn Nam.",
+              "source": "HG10",
+              "pdf": 81,
+              "bbox": [
+                283.0,
+                81.4,
+                481.9,
+                345.5
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "bat-dai-son",
+          "type": "p",
+          "text": "4. Bát Đại Sơn. Nguồn ghi 6.704,9 ha tại địa bàn Quản Bạ cũ. Núi đá vôi phần lớn trên 1.000 m, thấp tây bắc–đông nam, đỉnh/sườn dốc, khe suối sâu hẹp; rừng đặc trưng núi đá vôi miền Bắc. Có 361 loài thực vật trong thống kê nguồn; kể chi thìa là hoá gỗ với hai loài việt/leonid được nguồn gọi mới/đặc hữu và cây bách vàng quý hiếm. Nhận định mới cho khoa học gắn thời kì tư liệu, chưa tự cập nhật danh pháp hoặc tình trạng bảo tồn. Rừng góp cải thiện môi trường, điều tiết nước lân cận.",
+          "source": "HG10, tr.81–82"
+        },
+        {
+          "id": "anh-bat-dai-son",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg10-82-1.svg",
+              "caption": "Hình 7.10. Rừng Bát Đại Sơn. Ảnh: Nguyễn Văn Nam.",
+              "source": "HG10",
+              "pdf": 82,
+              "bbox": [
+                282.0,
+                56.6,
+                481.9,
+                203.8
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "bang-gia-tri-hg",
+          "type": "question",
+          "text": "Lập bảng bốn cảnh quan trên với giá trị cảnh sắc/du lịch, đa dạng sinh học và giá trị khác. Chọn một nơi để giới thiệu, giữ năm/phạm vi và điểm chưa xác minh.",
+          "source": "HG10, tr.82"
+        }
+      ]
+    },
+    {
+      "id": "canh-quan-2",
+      "title": "3. Hồ, rừng và sinh cảnh",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "na-hang-lam-binh",
+          "type": "p",
+          "text": "5. Na Hang–Lâm Bình. Sách mô tả danh thắng quốc gia đặc biệt, diện tích bảo vệ 61.349,11 ha trên 15 xã/thị trấn của Na Hang/Lâm Bình cũ, dọc Gâm/Năng, rừng và hang phong phú; được ví với Hạ Long trên cạn. Phạm vi danh thắng không tự đồng nhất với một khu rừng đặc dụng hoặc toàn bộ huyện/xã.",
+          "source": "TQ10, tr.78"
+        },
+        {
+          "id": "na-hang-so-loai",
+          "type": "table",
+          "head": [
+            "Nhóm",
+            "Số theo tư liệu tr.79"
+          ],
+          "rows": [
+            [
+              "Thú",
+              "Khoảng 88"
+            ],
+            [
+              "Chim",
+              "294"
+            ],
+            [
+              "Bò sát",
+              "30"
+            ],
+            [
+              "Lưỡng cư",
+              "18, nguồn dùng chữ “loại”"
+            ],
+            [
+              "Bướm",
+              "300"
+            ],
+            [
+              "Dơi",
+              "40, có thể thuộc nhóm thú, không cộng thêm thành tổng động vật"
+            ],
+            [
+              "Cá",
+              "Nguồn viết hàng nghìn “loại”, chưa rõ kiểm kê/phạm vi; không xác nhận là số loài khoa học"
+            ],
+            [
+              "Thực vật",
+              "Gần 2.000 loài, chưa ghi ngày điều tra"
+            ]
+          ],
+          "source": "TQ10, tr.79"
+        },
+        {
+          "id": "na-hang-gia-tri",
+          "type": "p",
+          "text": "Nguồn kể voọc mũi hếch đặc hữu Việt Nam, nhóm quý hiếm theo Sách đỏ chưa ghi phiên bản; cá dầm xanh, anh vũ, lăng, chiên, bỗng; trai, nghiến, lát hoa, đinh, thông tre, hoàng đàn, trầm gió, lan hài/cây thuốc. Cảnh quan Thượng Lâm, hang Nà Chao, Pác Khoang, Pác Ban, Pác Hẩu, Khuổi Nhi; di chỉ đồ đá mới/kim khí, cộng đồng Tày, Dao, Mông…tạo giá trị sinh thái–văn hoá và phòng hộ. Hồ sơ Ba Bể–Na Hang trong sách là hướng đề xuất, không phải tuyên bố đã được UNESCO công nhận.",
+          "source": "TQ10, tr.79"
+        },
+        {
+          "id": "anh-na-hang",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-78-1.svg",
+              "caption": "Hình 8.2. Núi Pác Tạ trong cảnh quan Na Hang–Lâm Bình. Ảnh: Lê Hồng Đức.",
+              "source": "TQ10",
+              "pdf": 78,
+              "bbox": [
+                94.6,
+                426.1,
+                443.5,
+                658.8
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-79-1.svg",
+              "caption": "Hình 8.3. Voọc mũi hếch trong tư liệu Na Hang–Lâm Bình. Nguồn: Báo Tuyên Quang được sách dẫn.",
+              "source": "TQ10",
+              "pdf": 79,
+              "bbox": [
+                59.5,
+                265.8,
+                266.5,
+                394.4
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-79-2.svg",
+              "caption": "Hình 8.4. Thác Khuổi Nhi. Ảnh: Lê Hồng Đức.",
+              "source": "TQ10",
+              "pdf": 79,
+              "bbox": [
+                272.1,
+                265.8,
+                479.1,
+                396.7
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doi-chieu-quy-hoach",
+          "type": "updated_evidence",
+          "title": "📍 Mốc quy hoạch đã đối chiếu",
+          "text": "Báo Điện tử Chính phủ 16/4/2025 giới thiệu Quyết định 763/QĐ-TTg 15/4/2025 về nhiệm vụ lập quy hoạch: vùng nghiên cứu khoảng 132.142,59 ha, còn khu khoanh bảo vệI–II là 61.349,11 ha. Đây là hai phạm vi khác nhau; phê duyệt nhiệm vụ lập quy hoạch không đồng nghĩa đồ án đã được duyệt hay danh hiệu di sản thế giới đã có. Địa giới văn bản là tại thời điểm 2025.",
+          "source_url": "https://baochinhphu.vn/phe-duyet-nhiem-vu-lap-quy-hoach-tu-bo-phuc-hoi-khu-bao-ton-thien-nhien-na-hang-lam-binh-102250416153442695.htm",
+          "source_name": "Báo Điện tử Chính phủ,16/4/2025; giới thiệu Quyết định 763/QĐ-TTg 15/4/2025, phạm vi nghiên cứu/bảo vệ.",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "cham-chu",
+          "type": "p",
+          "text": "6. Cham Chu. Nguồn ghi hơn 15.000 ha thuộc Trung Hà, Hà Lang, Hoà Phú(Chiêm Hoá cũ), Yên Thuận, Phù Lưu(Hàm Yên cũ); ba đỉnh trung tâm Cham Chu, Pù Loan, Khau Vuông. Rừng núi phía Bắc phong phú, phòng hộ đầu nguồn và tiềm năng sinh thái. Ví dụ nguồn: voọc đen má trắng, khỉ lông vàng/mặt đỏ, cu li lớn/nhỏ, tắc kè, rắn hổ mang; bách xanh đá, gù hương, trai lí, nghiến, đinh, phong lan. Không xem mọi tên là ghi nhận hiện tại hoặc dùng ảnh cây để xác nhận tuổi nghìn năm.",
+          "source": "TQ10, tr.80"
+        },
+        {
+          "id": "cham-chu-nguon-gen",
+          "type": "p",
+          "text": "Nguồn gen có giá trị cho nông/lâm/thuỷ sản, giống, dược liệu và các nhóm vật liệu/nhiên liệu theo sách. Giá trị tiềm năng không là quyền thu hái/khai thác loài quý hoặc tài nguyên trong khu bảo tồn.",
+          "source": "TQ10, tr.80"
+        },
+        {
+          "id": "anh-cham-chu",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-80-1.svg",
+              "caption": "Hình 8.5. Rừng đặc dụng Cham Chu. Ảnh: Lê Hồng Đức.",
+              "source": "TQ10",
+              "pdf": 80,
+              "bbox": [
+                58.2,
+                275.1,
+                267.7,
+                416.7
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-80-2.svg",
+              "caption": "Hình 8.6. Cây chò được nguồn gọi ngàn năm tại Cham Chu; không xác định tuổi bằng ảnh. Ảnh: Lê Hồng Đức.",
+              "source": "TQ10",
+              "pdf": 80,
+              "bbox": [
+                272.1,
+                275.1,
+                479.1,
+                416.8
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "bang-gia-tri-tq",
+          "type": "question",
+          "text": "Lập bảng Na Hang–Lâm Bình và Cham Chu theo đa dạng sinh học, cảnh sắc/du lịch, phòng hộ đầu nguồn; chọn một cảnh quan giới thiệu bằng chứng cứ.",
+          "source": "TQ10, tr.81"
+        },
+        {
+          "id": "doi-chieu-dia-danh",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Phúc Sơn nay thuộc Minh Quang; Hà Lang thuộc Tân An, Hoà Phú thuộc Yên Nguyên, Yên Thuận thuộc Bạch Xa. Phù Lưu và Trung Hà còn tên. Việc đối chiếu các xã không xác lập lại ranh giới hay diện tích khu Cham Chu; cảnh quan nhiều xã vẫn là phạm vi riêng.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH 15, khoản 3,12,18,20,21,112",
+          "checked_at": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "bao-ton",
+      "title": "4. Tác động và bảo tồn",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "tac-dong",
+          "type": "table",
+          "head": [
+            "Nhóm",
+            "Biểu hiện nguồn"
+          ],
+          "rows": [
+            [
+              "Tiêu cực",
+              "Phá rừng làm nương, lâm sản quá mức, xây dựng không phù hợp; cao nguyên có khai thác đá làm biến dạng/phá huỷ mỏm, vực, quần thể đá. Nguồn TQ nhấn mạnh chuyển đất, suy thoái thực vật, khai thác sinh vật, ô nhiễm, vi phạm bảo vệ động vật. Nhận định gắn kì sách, không gán mọi cư dân hiện nay."
+            ],
+            [
+              "Tích cực",
+              "Tuyên truyền, vườn ươm/trồng chăm sóc rừng, kiểm lâm/quản lí, bảo vệ môi trường và thu gom rác; quan sát từng ảnh để xác định chứng cứ, không suy mức tác động định lượng từ một ảnh."
+            ]
+          ],
+          "source": "HG10, tr.83–85; TQ10, tr.81–83"
+        },
+        {
+          "id": "anh-tac-dong-hg",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg10-84-1.svg",
+              "caption": "Hình 7.11. Tuyên truyền di sản địa chất tại Niêm Sơn. Nguồn: dongvangeopark.com được sách dẫn.",
+              "source": "HG10",
+              "pdf": 84,
+              "bbox": [
+                56.7,
+                205.3,
+                256.5,
+                338.4
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg10-84-2.svg",
+              "caption": "Hình 7.12. Vườn ươm bách vàng tại trạm bảo tồn Bát Đại Sơn. Ảnh: Hoàng Yến, Báo Hà Giang.",
+              "source": "HG10",
+              "pdf": 84,
+              "bbox": [
+                283.4,
+                205.5,
+                482.3,
+                337.9
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg10-84-3.svg",
+              "caption": "Hình 7.13. Đốt nương trong tư liệu; quan sát để phân tích tác động, không suy mọi hộ đều có hành vi này. Ảnh: Tuấn Quỳnh, hagiangtv.vn.",
+              "source": "HG10",
+              "pdf": 84,
+              "bbox": [
+                55.5,
+                404.4,
+                257.7,
+                535.5
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg10-84-4.svg",
+              "caption": "Hình 7.14. Khai thác gỗ trái phép trong tư liệu. Ảnh: Hữu Thuỵ, hagiang.gov.vn.",
+              "source": "HG10",
+              "pdf": 84,
+              "bbox": [
+                282.6,
+                405.4,
+                480.7,
+                534.9
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg10-85-1.svg",
+              "caption": "Hình 7.15. Học sinh PTDTBT TH&THCS Cao Bồ tham gia hội thi về bảo vệ/phát triển rừng trong nguồn. Ảnh: Nguyễn Phương, Báo Hà Giang.",
+              "source": "HG10",
+              "pdf": 85,
+              "bbox": [
+                65.6,
+                296.3,
+                265.0,
+                431.1
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "anh-tac-dong-tq",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-82-1.svg",
+              "caption": "Hình 8.7. Kiểm lâm tuyên truyền tại địa bàn Phúc Sơn, nay thuộc xã Minh Quang. Ảnh: Cao Lâm, Báo Tuyên Quang.",
+              "source": "TQ10",
+              "pdf": 82,
+              "bbox": [
+                59.4,
+                217.2,
+                266.3,
+                364.5
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-82-2.svg",
+              "caption": "Hình 8.8. Trồng/chăm sóc rừng trong tư liệu. Nguồn: snntuyenquang.gov.vn được sách dẫn.",
+              "source": "TQ10",
+              "pdf": 82,
+              "bbox": [
+                270.9,
+                217.2,
+                480.0,
+                365.5
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-82-3.svg",
+              "caption": "Hình 8.9. Diễn tập phòng cháy/chữa cháy rừng tại địa bàn Sơn Dương trong nguồn. Nguồn: Báo Tuyên Quang được sách dẫn.",
+              "source": "TQ10",
+              "pdf": 82,
+              "bbox": [
+                59.4,
+                438.0,
+                266.3,
+                573.6
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-82-4.svg",
+              "caption": "Hình 8.10. Rừng bị khai thác trái phép trong tư liệu. Ảnh: Lê Hồng Đức.",
+              "source": "TQ10",
+              "pdf": 82,
+              "bbox": [
+                271.0,
+                436.9,
+                479.1,
+                575.4
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-83-1.svg",
+              "caption": "Hình 8.11. Đoàn viên, thanh niên thu dọn rác khu hồ Na Hang trong nguồn. Nguồn: dulichtuyenquang.gov.vn được sách dẫn.",
+              "source": "TQ10",
+              "pdf": 83,
+              "bbox": [
+                63.0,
+                403.7,
+                263.3,
+                545.7
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "bien-phap",
+          "type": "table",
+          "head": [
+            "Hướng",
+            "Công việc theo nguồn"
+          ],
+          "rows": [
+            [
+              "Di sản địa chất",
+              "Giữ nếp uốn, đỉnh/hoang mạc/núi sót/hang, hoá thạch nguyên vị trí và hình dạng; không đục, vẽ, lấy mẫu tự ý."
+            ],
+            [
+              "Sinh kế bền vững",
+              "Giải quyết sinh kế vùng đệm, cây/con bản địa/đặc sản, nông–lâm kết hợp, mô hình hộ và kĩ thuật phù hợp; du lịch sinh thái/văn hoá gắn bảo tồn, cộng đồng hưởng lợi."
+            ],
+            [
+              "Giáo dục",
+              "Thông tin, nâng nhận thức, không khai thác đá/lâm sản trái phép, không săn bắt; tôn trọng bản sắc, không biến bảo tồn thành khẩu hiệu."
+            ],
+            [
+              "Rừng và quản lí",
+              "Bảo vệ/trồng/khôi phục rừng núi đá; kiểm tra kiểm lâm, giao/cho thuê rừng, quản lí nương rẫy theo cơ chế thời nguồn, không tự coi bài là hướng dẫn thủ tục hiện hành."
+            ],
+            [
+              "Khoa học và du lịch",
+              "Nghiên cứu, mô hình giống/năng suất phù hợp vùng đệm, truyền thông cảnh quan và văn hoá; khai thác du lịch phải giữ môi trường/đa dạng sinh học."
+            ]
+          ],
+          "source": "HG10, tr.83–84, phương án2021–2030/tầm nhìn2050; TQ10, tr.82"
+        },
+        {
+          "id": "phan-tich-anh-hg",
+          "type": "question",
+          "text": "Đọc và quan sát hình 7.11–7.14, xác định tác động tích cực/tiêu cực; thu thập tư liệu bổ sung có địa điểm, ngày và nguồn.",
+          "source": "HG10, tr.84"
+        },
+        {
+          "id": "phan-tich-anh-tq",
+          "type": "question",
+          "text": "Từ hình 8.7–8.10 xác định hoạt động, ảnh hưởng; thu thập thêm thông tin trong khai thác/bảo tồn ở địa phương.",
+          "source": "TQ10, tr.82–83"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "5. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "hoat-dong-nhom-hg",
+          "type": "question",
+          "text": "Chuẩn bị ảnh/clip/bài tự làm hoặc sưu tầm; nhóm phân loại hoạt động–mô tả ảnh hưởng, dùng hội thi Cao Bồ làm ví dụ nâng nhận thức; chia sẻ sản phẩm, ghi nguồn và điều quan sát được.",
+          "source": "HG10, tr.85"
+        },
+        {
+          "id": "hoat-dong-nhom-tq",
+          "type": "question",
+          "text": "Chuẩn bị tư liệu, phân loại hoạt động–ảnh hưởng và chia sẻ; ví dụ đoàn viên thu dọn rác hồ Na Hang. Không nhận ảnh báo là ảnh mình chụp; không gọi một ảnh là điều tra đầy đủ.",
+          "source": "TQ10, tr.83"
+        },
+        {
+          "id": "nen-khong-nen",
+          "type": "table",
+          "head": [
+            "Việc nên làm",
+            "Việc không nên làm",
+            "Giải thích bằng bối cảnh địa phương"
+          ],
+          "rows": [
+            [
+              "Đề xuất có căn cứ",
+              "Đề xuất có căn cứ",
+              "Tác động/cách thực hiện phù hợp"
+            ]
+          ],
+          "source": "HG10, tr.86; TQ10, tr.84"
+        },
+        {
+          "id": "de-xuat-viec",
+          "type": "question",
+          "text": "Đề xuất việc nên/không nên làm để bảo vệ cảnh quan nơi sống, giải thích ích lợi và điều kiện; không thu gom hoá chất/vật nguy hiểm hoặc tự tiếp cận khai thác trái phép.",
+          "source": "HG10, tr.86; TQ10, tr.84"
+        },
+        {
+          "id": "ke-hoach",
+          "type": "table",
+          "head": [
+            "Giai đoạn",
+            "Nhiệm vụ giữ từ hai nguồn"
+          ],
+          "rows": [
+            [
+              "Chọn hoạt động",
+              "Tờ rơi/báo tường; kịch; thời trang chủ đề; trồng/chăm cây, vệ sinh/thu gom rác phù hợp."
+            ],
+            [
+              "Lập kế hoạch",
+              "Tên nhóm/hoạt động, mục tiêu, thời gian, địa điểm, công việc, lưu ý, chuẩn bị; bảngSTT–nhiệm vụ–thời gian–thành viên."
+            ],
+            [
+              "Góp ý/chỉnh sửa",
+              "Trình bày kế hoạch, điều chỉnh theo thực tế địa phương."
+            ],
+            [
+              "Thực hiện",
+              "Làm theo bản đã hoàn thiện với hướng dẫn phù hợp; không giả kết quả chưa làm."
+            ],
+            [
+              "Báo cáo",
+              "Chia sẻ kết quả, minh chứng và cảm nghĩ khi tham gia."
+            ]
+          ],
+          "source": "HG10, tr.86–87; TQ10, tr.84"
+        },
+        {
+          "id": "thuc-hien-ke-hoach",
+          "type": "question",
+          "text": "Xây dựng và thực hiện kế hoạch tuyên truyền theo các bước, phân công rõ, lưu phiên bản góp ý, minh chứng và tự đánh giá kết quả.",
+          "source": "HG10, tr.86–87; TQ10, tr.84"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "6. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "san-pham-hg",
+          "type": "question",
+          "text": "Viết bài, tập san hoặc phim ngắn về bảo tồn cảnh quan; chọn và thực hiện một hành động cụ thể nơi sống, ghi kết quả thật. Nếu chỉ có kịch bản, ghi rõ chưa quay/chưa thực hiện.",
+          "source": "HG10, tr.87"
+        },
+        {
+          "id": "san-pham-tq",
+          "type": "question",
+          "text": "Viết bài, vẽ tranh hoặc làm video giới thiệu, chia sẻ bảo tồn cảnh quan địa phương. Có nguồn ảnh, thông tin đã kiểm tra và đề xuất phù hợp, không tạo video/âm thanh giả để lấp khối.",
+          "source": "TQ10, tr.84"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-pham-vi",
+      "type": "single",
+      "q": "Số 61.349,11 ha trong đối chiếu 2025 thuộc phạm vi nào?",
+      "options": [
+        "Khu khoanh bảo vệI–II của danh thắng",
+        "Toàn vùng nghiên cứu 132.142,59 ha",
+        "Toàn tỉnh Tuyên Quang mới"
+      ],
+      "answer": 0,
+      "source": "Báo Điện tử Chính phủ16/4/2025",
+      "explain": "Phân biệt phạm vi bảo vệ và nghiên cứu."
+    },
+    {
+      "id": "quiz-bao-ton",
+      "type": "multiple",
+      "q": "Hành động nào phù hợp nội dung bảo tồn?",
+      "options": [
+        "Giữ hoá thạch nguyên vị trí",
+        "Gắn sinh kế vùng đệm với bảo vệ rừng",
+        "Thu gom rác an toàn, ghi kết quả thật",
+        "Đục lấy hoá thạch mang về làm sản phẩm"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG10, tr.83–87;TQ10, tr.82–84",
+      "explain": "Giữ di sản và thực hiện việc phù hợp khả năng."
+    },
+    {
+      "id": "quiz-doc-so-loai",
+      "type": "tf",
+      "q": "Đọc thống kê loài trong nguồn.",
+      "items": [
+        "Có thể cộng 40 loài dơi vào 88 loài thú để chắc chắn được tổng 128 loài khác nhau.",
+        "Danh sách loài không ghi kì không tự xác nhận loài hiện còn tại điểm tham quan.",
+        "Diện tích khu bảo tồn tự động bằng diện tích xã cùng tên."
+      ],
+      "answer": [
+        "false",
+        "true",
+        "false"
+      ],
+      "source": "TQ10, tr.79;HG10, tr.77–82",
+      "explain": "Phải biết phạm vi, nhóm bao chứa và kì điều tra."
+    },
+    {
+      "id": "quiz-hinh-uom",
+      "type": "single",
+      "q": "Ảnh minh hoạ hoạt động nào?",
+      "options": [
+        "Vườn ươm bách vàng",
+        "Khai thác gỗ trái phép",
+        "Đốt nương"
+      ],
+      "answer": 0,
+      "source": "HG10, tr.84, hình7.12",
+      "explain": "Nhận diện đúng nội dung chú thích đã đọc.",
+      "image": "assets/hg10-84-2.svg"
+    }
+  ],
+  "assignment": {
+    "title": "Kế hoạch và sản phẩm bảo tồn cảnh quan",
+    "prompt": "Nộp bảng giá trị, tư liệu hoạt động–tác động và kế hoạch đã góp ý; sản phẩm truyền thông, minh chứng việc thật, tự đánh giá. Giáo viên đánh giá nguồn, lập luận, thực hiện phù hợp; không AI tự chấm câu mở.",
+    "source": "HG10, tr. 76–87; TQ10, tr. 77–84",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg10-78-3.svg",
+    "caption": "Hình 7.4. Nho Quế dưới Mã Pì Lèng. Ảnh: Bùi Đức Tân.",
+    "source": "HG10",
+    "pdf": 78,
+    "bbox": [
+      128.4,
+      485.9,
+      409.3,
+      663.7
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG10.7",
+      "source_activity": "HG 10, tr.76–77 · Quan sát hình 7.1, thử nhận diện cảnh quan bằng đặc điểm và nguồn đối chiếu. Chia",
+      "target": "khoi-dong-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.8",
+      "source_activity": "TQ 10, tr.77 · Chia sẻ thông tin cảnh quan em biết/đã tham quan ở địa phương, nêu nơi, thời gia",
+      "target": "khoi-dong-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.7",
+      "source_activity": "HG 10, tr.82 · Lập bảng bốn cảnh quan trên với giá trị cảnh sắc/du lịch, đa dạng sinh học và gi",
+      "target": "bang-gia-tri-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.8",
+      "source_activity": "TQ 10, tr.81 · Lập bảng Na Hang–Lâm Bình và Cham Chu theo đa dạng sinh học, cảnh sắc/du lịch, p",
+      "target": "bang-gia-tri-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.7",
+      "source_activity": "HG 10, tr.84 · Đọc và quan sát hình 7.11–7.14, xác định tác động tích cực/tiêu cực; thu thập tư ",
+      "target": "phan-tich-anh-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.8",
+      "source_activity": "TQ 10, tr.82–83 · Từ hình 8.7–8.10 xác định hoạt động, ảnh hưởng; thu thập thêm thông tin trong kha",
+      "target": "phan-tich-anh-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.7",
+      "source_activity": "HG 10, tr.85 · Chuẩn bị ảnh/clip/bài tự làm hoặc sưu tầm; nhóm phân loại hoạt động–mô tả ảnh hư",
+      "target": "hoat-dong-nhom-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.8",
+      "source_activity": "TQ 10, tr.83 · Chuẩn bị tư liệu, phân loại hoạt động–ảnh hưởng và chia sẻ; ví dụ đoàn viên thu ",
+      "target": "hoat-dong-nhom-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.7",
+      "source_activity": "HG 10, tr.86; TQ 10, tr.84 · Đề xuất việc nên/không nên làm để bảo vệ cảnh quan nơi sống, giải thích ích lợi ",
+      "target": "de-xuat-viec",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.7",
+      "source_activity": "HG 10, tr.86–87; TQ 10, tr.84 · Xây dựng và thực hiện kế hoạch tuyên truyền theo các bước, phân công rõ, lưu phi",
+      "target": "thuc-hien-ke-hoach",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.7",
+      "source_activity": "HG 10, tr.87 · Viết bài, tập san hoặc phim ngắn về bảo tồn cảnh quan; chọn và thực hiện một hàn",
+      "target": "san-pham-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.8",
+      "source_activity": "TQ 10, tr.84 · Viết bài, vẽ tranh hoặc làm video giới thiệu, chia sẻ bảo tồn cảnh quan địa phươ",
+      "target": "san-pham-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.8",
+      "target": "de-xuat-viec",
+      "source_activity": "TQ10, tr.84 · Đề xuất việc nên/không nên làm để bảo vệ cảnh quan nơi sống, giải thích ích lợi và điều kiện; không thu gom hoá chất/vật nguy hiểm hoặc tự tiếp cận khai thác trái phép.",
+      "treatment": "merged_duplicate_activity"
+    },
+    {
+      "unit": "TQ10.8",
+      "target": "thuc-hien-ke-hoach",
+      "source_activity": "TQ10, tr.84 · Xây dựng và thực hiện kế hoạch tuyên truyền theo các bước, phân công rõ, lưu phiên bản góp ý, minh chứng và tự đánh giá kết quả.",
+      "treatment": "merged_duplicate_activity"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "HG10.7 kết thúc PDF87 trước thuật ngữ88; TQ10.8 kết thúc PDF84 trước thuật ngữ85. Nguồn ảnh cuối sách chỉ phục vụ đối chiếu, không tính là nội dung bài.",
+    "26 hình riêng, HG15/TQ11; nguồn ảnh đã đọc tại credits. Bảng và quy trình chuyển thành văn bản, không chèn nguyên trang.",
+    "Số loài, diện tích giữ kì/phạm vi, không cộng nhóm bao chứa hoặc tự xác nhận hiện trạng động vật quý.",
+    "Đã đọc đối chiếu UNESCO và Báo Điện tử Chính phủ; không đồng nhất mốc2010/2015 hoặc danh hiệu công viên địa chất với di sản thế giới."
+  ]
+}

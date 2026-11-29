@@ -1,0 +1,66 @@
+{
+  "questions": [
+    {
+      "id": "quiz-pham-vi",
+      "type": "single",
+      "q": "Số 61.349,11 ha trong đối chiếu 2025 thuộc phạm vi nào?",
+      "options": [
+        "Khu khoanh bảo vệI–II của danh thắng",
+        "Toàn vùng nghiên cứu 132.142,59 ha",
+        "Toàn tỉnh Tuyên Quang mới"
+      ],
+      "answer": 0,
+      "source": "Báo Điện tử Chính phủ16/4/2025",
+      "explain": "Phân biệt phạm vi bảo vệ và nghiên cứu."
+    },
+    {
+      "id": "quiz-bao-ton",
+      "type": "multiple",
+      "q": "Hành động nào phù hợp nội dung bảo tồn?",
+      "options": [
+        "Giữ hoá thạch nguyên vị trí",
+        "Gắn sinh kế vùng đệm với bảo vệ rừng",
+        "Thu gom rác an toàn, ghi kết quả thật",
+        "Đục lấy hoá thạch mang về làm sản phẩm"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG10, tr.83–87;TQ10, tr.82–84",
+      "explain": "Giữ di sản và thực hiện việc phù hợp khả năng."
+    },
+    {
+      "id": "quiz-doc-so-loai",
+      "type": "tf",
+      "q": "Đọc thống kê loài trong nguồn.",
+      "items": [
+        "Có thể cộng 40 loài dơi vào 88 loài thú để chắc chắn được tổng 128 loài khác nhau.",
+        "Danh sách loài không ghi kì không tự xác nhận loài hiện còn tại điểm tham quan.",
+        "Diện tích khu bảo tồn tự động bằng diện tích xã cùng tên."
+      ],
+      "answer": [
+        "false",
+        "true",
+        "false"
+      ],
+      "source": "TQ10, tr.79;HG10, tr.77–82",
+      "explain": "Phải biết phạm vi, nhóm bao chứa và kì điều tra."
+    },
+    {
+      "id": "quiz-hinh-uom",
+      "type": "single",
+      "q": "Ảnh minh hoạ hoạt động nào?",
+      "options": [
+        "Vườn ươm bách vàng",
+        "Khai thác gỗ trái phép",
+        "Đốt nương"
+      ],
+      "answer": 0,
+      "source": "HG10, tr.84, hình7.12",
+      "explain": "Nhận diện đúng nội dung chú thích đã đọc.",
+      "image": "assets/hg10-84-2.svg"
+    }
+  ]
+}

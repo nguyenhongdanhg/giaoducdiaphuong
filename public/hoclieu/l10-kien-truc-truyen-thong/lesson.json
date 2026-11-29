@@ -44,7 +44,7 @@
           "items": [
             {
               "path": "assets/tq10-5-1.svg",
-              "caption": "Hình 1.1. Nhà sàn truyền thống tại xã Tân Trào, tỉnh Tuyên Quang.",
+              "caption": "Hình 1.1. Nhà sàn truyền thống tại xã Tân Trào, tỉnh Tuyên Quang. Nguồn ảnh theo bảng cuối sách: Báo Tuyên Quang.",
               "source": "TQ10",
               "pdf": 5,
               "bbox": [
@@ -96,7 +96,7 @@
           "items": [
             {
               "path": "assets/tq10-6-1.svg",
-              "caption": "Hình 1.2. Nhà sàn Tày tại xã Phù Lưu, tỉnh Tuyên Quang.",
+              "caption": "Hình 1.2. Nhà sàn Tày tại xã Phù Lưu, tỉnh Tuyên Quang. Nguồn ảnh theo bảng cuối sách: Lê Hồng Đức.",
               "source": "TQ10",
               "pdf": 6,
               "bbox": [
@@ -128,7 +128,7 @@
           "items": [
             {
               "path": "assets/tq10-7-1.svg",
-              "caption": "Hình 1.3. Nhà Cao Lan tại địa bàn xã Kim Phú trong ảnh nguồn. Kim Phú được chia vào Mỹ Lâm và Minh Xuân; chưa đủ vị trí để gán riêng ngôi nhà.",
+              "caption": "Hình 1.3. Nhà Cao Lan tại địa bàn xã Kim Phú trong ảnh nguồn. Kim Phú được chia vào Mỹ Lâm và Minh Xuân; chưa đủ vị trí để gán riêng ngôi nhà. Nguồn ảnh theo bảng cuối sách: Lê Hồng Đức.",
               "source": "TQ10",
               "pdf": 7,
               "bbox": [
@@ -160,7 +160,7 @@
           "items": [
             {
               "path": "assets/tq10-8-1.svg",
-              "caption": "Hình 1.4. Nhà người Kinh tại địa bàn Mỹ Bằng, nay thuộc phường Mỹ Lâm.",
+              "caption": "Hình 1.4. Nhà người Kinh tại địa bàn Mỹ Bằng, nay thuộc phường Mỹ Lâm. Nguồn ảnh theo bảng cuối sách: Lê Hồng Đức.",
               "source": "TQ10",
               "pdf": 8,
               "bbox": [
@@ -198,7 +198,7 @@
           "items": [
             {
               "path": "assets/tq10-9-1.svg",
-              "caption": "Hình 1.5. Đình Hồng Thái, xã Tân Trào, tỉnh Tuyên Quang.",
+              "caption": "Hình 1.5. Đình Hồng Thái, xã Tân Trào, tỉnh Tuyên Quang. Nguồn ảnh theo bảng cuối sách: Lê Hồng Đức.",
               "source": "TQ10",
               "pdf": 9,
               "bbox": [
@@ -224,7 +224,7 @@
           "items": [
             {
               "path": "assets/tq10-10-1.svg",
-              "caption": "Hình 1.6. Chùa An Vinh tại địa bàn Hưng Thành, nay thuộc phường An Tường.",
+              "caption": "Hình 1.6. Chùa An Vinh tại địa bàn Hưng Thành, nay thuộc phường An Tường. Nguồn ảnh theo bảng cuối sách: Lê Hồng Đức.",
               "source": "TQ10",
               "pdf": 10,
               "bbox": [
@@ -250,7 +250,7 @@
           "items": [
             {
               "path": "assets/tq10-10-2.svg",
-              "caption": "Hình 1.7. Đền Hạ tại địa bàn Tân Quang, nay thuộc phường Minh Xuân.",
+              "caption": "Hình 1.7. Đền Hạ tại địa bàn Tân Quang, nay thuộc phường Minh Xuân. Nguồn ảnh theo bảng cuối sách: Lê Hồng Đức.",
               "source": "TQ10",
               "pdf": 10,
               "bbox": [
@@ -393,7 +393,7 @@
   },
   "hero": {
     "path": "assets/tq10-9-1.svg",
-    "caption": "Hình 1.5. Đình Hồng Thái, xã Tân Trào, tỉnh Tuyên Quang.",
+    "caption": "Hình 1.5. Đình Hồng Thái, xã Tân Trào, tỉnh Tuyên Quang. Nguồn ảnh theo bảng cuối sách: Lê Hồng Đức.",
     "source": "TQ10",
     "pdf": 9,
     "bbox": [

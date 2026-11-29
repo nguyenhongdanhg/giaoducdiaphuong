@@ -15,7 +15,7 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 7 | 15 | 19 | 19 | Đủ phạm vi kiểm thử |
 | 8 | 16 | 20 | 20 | Đủ phạm vi kiểm thử |
 | 9 | 13 | 17 | 17 | Đủ phạm vi kiểm thử |
-| 10 | 5 | 7 | 15 | Đang biên tập kiểm thử |
+| 10 | 6 | 9 | 15 | Đang biên tập kiểm thử |
 | 11 | 0 | 0 | 13 | Chưa hoàn thành biên tập |
 | 12 | 1 bài mẫu | 2 | 14 | Giữ mẫu bố cục; chưa đủ toàn khối |
 
@@ -200,3 +200,10 @@ Bản scan xác nhận lỗi12/2020 trong chuỗi xây Lũng Cú2001 và câu đ
 HG10.2 PDF21–35/TQ10.2 PDF12–21 giữ tổng quan/thể loại/ví dụ, năm hồ sơ đọc nguyên tác tại sách đối chiếu, chỉ dẫn/chú giải và26 mục hoạt động. Giữ KWL đầu/cuối, báo cáo ba bước, nói7–10phút, tranh luận Lan–Hoa, song ngữ, bảng sưu tầm và chuyển thể/biểu diễn.4 ảnh chọn đã cắt bỏ lề chữ nguyên tác; không đưa toàn văn/OCR lên GitHub.4 câu luyện tập gồm ghép, câu mở do giáo viên nhận xét.
 
 Phân biệt hình tượng với khoa học, bản kể với hiện trạng phong tục/địa danh; phiên âm chưa khớp giữ chờ đối chiếu. Lớp10 hiện5 bài,7/15 đơn vị,39 hình,22 câu; chưa mở cả khối, chưa nghiệm thu chuyên môn hoặc kiểm chứng hosting. Tiếp bốn cặp nguồn lực, hướng nghiệp, pháp luật, cảnh quan.
+
+
+### Lớp 10: bảo tồn cảnh quan
+
+HG10.7 PDF76–87/TQ10.8 PDF77–84 dừng trước thuật ngữ/credits, giữ sáu hồ sơ cảnh quan và số liệu đúng kì/phạm vi, tác động, biện pháp, bảng/điều tra và toàn quy trình kế hoạch tuyên truyền.26 hình riêng có nguồn ảnh,4 câu luyện tập; không cộng dơi vào thú, không xác nhận danh sách động vật cũ là hiện trạng.
+
+Đã đọc đối chiếu hồ sơ UNESCO và Báo Điện tử Chính phủ về nhiệm vụ quy hoạch763/2025: tách mốc danh hiệu, công viên địa chất/di sản thế giới, vùng nghiên cứu/khoanh bảo vệ. Rà nguồn ảnh cuối hai sách và bổ sung tác giả cho các ảnh lớp10 trước đó; mâu thuẫn tác giả hình3.7 và năm ấn bản Thương giữ rõ để kiểm tra. Lớp10 hiện6 bài,9/15 đơn vị,65 hình,26 câu; còn ba cặp nguồn lực/hướng nghiệp/pháp luật. Chưa mở cả khối, chưa nghiệm thu chuyên môn hoặc kiểm chứng hosting.
