@@ -7,7 +7,7 @@ $msg = null; $err = null;
 // Loại khối trang chủ: nhãn + gợi ý cách điền
 $TYPES = [
     'banner'   => ['🏷️', 'Banner chính (slider)', 'Dòng phụ dưới tiêu đề (VD: Chuẩn mực · Khoa học · Đậm bản địa)'],
-    'film'     => ['🎞️', 'Dải phim ảnh di tích', 'Mỗi dòng một khung ảnh:  URL Ảnh | Chú thích | Mô tả alt'],
+    'film'     => ['🎞️', 'Dải phim ảnh di tích', 'Mảng JSON: [["URL ảnh","Chú thích","Mô tả alt"]]'],
     'hero'     => ['✨', 'Giới thiệu + ô tìm kiếm', 'Mô tả | Link nút 1 | Chữ nút 1 | Link nút 2 | Chữ nút 2'],
     'stats'    => ['🔢', 'Dải số liệu', 'Mỗi dòng một số:  Con số | Nhãn'],
     'grades'   => ['🎒', 'Lưới khối lớp 1–12', null],
@@ -106,7 +106,7 @@ admin_header('Trang chủ — sắp xếp khối', 'home');
 flash($msg); flash($err, true);
 ?>
 <div class="panel">
-  <h2>🏠 Các khối trên trang chủ</h2>
+  <h2>Các khối dữ liệu trang chủ</h2><p class="help">Trang chủ mới đọc film (ảnh trình chiếu), video và HTML. Các khối khác thuộc bố cục cũ, không điều khiển các phần cố định hiện tại. Thứ tự chỉ có tác dụng trong nhóm cùng loại.</p><a href="/" target="_blank" rel="noopener">Xem trang chủ hiện tại</a>
   <p style="color:var(--muted)">Kéo ⠿ để đổi thứ tự khối. Ẩn để tạm gỡ khỏi trang mà không xóa dữ liệu.</p>
   <div id="homeBlocks" style="display:flex;flex-direction:column;gap:8px">
     <?php foreach ($sections as $s): [$ic, $label] = $TYPES[$s['type']] ?? ['🧱', $s['type']]; ?>

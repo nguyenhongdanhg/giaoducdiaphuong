@@ -72,14 +72,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['delete'])) {
 }
 
 if (isset($_POST['save']) && !$err && !empty($id)) $_GET['edit']=$id;
-admin_header('Sách & học liệu','books');
+$type=in_array($_GET['type']??'', ['nguon','hop_nhat'],true)?$_GET['type']:'';admin_header($type==='nguon'?'Sách HTML nguồn':'Sách & học liệu',$type==='nguon'?'source_books':'books');
 $edit = null;
 if (isset($_GET['edit'])) {
     $st = db()->prepare("SELECT * FROM books WHERE id=?"); $st->execute([(int)$_GET['edit']]); $edit = $st->fetch();
 }
 flash($msg); flash($err, true);
 ?>
-<div class="admin-intro"><h2>Chọn sách, mở mục lục, bắt đầu chỉnh sửa</h2><p>Mỗi sách có một không gian soạn bài riêng; thay đổi nội dung của sách đang xuất bản có hiệu lực ngay sau khi lưu.</p></div>
+<div class="toolbar"><a class="btn gray" href="?type=hop_nhat">Học liệu hợp nhất</a><a class="btn gray" href="?type=nguon">Sách HTML nguồn</a><a class="btn gray" href="?">Tất cả</a></div><div class="admin-intro"><h2>Chọn sách, mở mục lục, bắt đầu chỉnh sửa</h2><p>Mỗi sách có một không gian soạn bài riêng; thay đổi nội dung của sách đang xuất bản có hiệu lực ngay sau khi lưu.</p></div>
 <details class="book-details" <?= $edit||isset($_GET['new'])?'open':'' ?>><summary><?= $edit?'Sửa thông tin sách':'＋ Tạo sách mới' ?></summary><div class="panel">
   <h2><?= $edit ? '✏️ Sửa sách' : '➕ Thêm sách mới' ?></h2>
   <form method="post"><?= admin_csrf_field() ?>
@@ -90,8 +90,8 @@ flash($msg); flash($err, true);
       </label>
       <label class="f">Loại học liệu
         <select class="sel" name="source_type">
-          <option value="hop_nhat" <?= ($edit['source_type'] ?? '')==='hop_nhat'?'selected':'' ?>>Nội dung hợp nhất</option>
-          <option value="nguon" <?= ($edit['source_type'] ?? '')==='nguon'?'selected':'' ?>>Tài liệu nguồn</option>
+          <option value="hop_nhat" <?= ($edit['source_type'] ?? ($type?:'hop_nhat'))==='hop_nhat'?'selected':'' ?>>Nội dung hợp nhất</option>
+          <option value="nguon" <?= ($edit['source_type'] ?? ($type?:'hop_nhat'))==='nguon'?'selected':'' ?>>Tài liệu nguồn</option>
         </select>
       </label>
       <label class="f">Lớp
@@ -133,7 +133,7 @@ flash($msg); flash($err, true);
     <tr><th>Tên sách</th><th>Lớp</th><th>Loại</th><th>Trạng thái</th><th>Thao tác</th></tr>
     <?php
     $rows = db()->query("SELECT b.*, g.name gn,(SELECT COUNT(*) FROM pages p WHERE p.book_id=b.id) page_count FROM books b LEFT JOIN grades g ON g.id=b.grade_id ORDER BY b.id DESC")->fetchAll();
-    foreach ($rows as $b): ?>
+    foreach ($rows as $b): if($type!==''&&$b['source_type']!==$type)continue; ?>
     <tr data-library-book data-grade="<?= (int)$b['grade_id'] ?>" data-state="<?= e($b['status']) ?>">
       <td><a href="books.php?edit=<?= $b['id'] ?>"><strong><?= e($b['title']) ?></strong></a><small class="help"><?= (int)$b['page_count'] ?> bài / trang</small></td>
       <td><?= $b['grade_id']?'Lớp '.(int)$b['grade_id']:'—' ?></td>

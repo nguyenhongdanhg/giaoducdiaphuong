@@ -7,12 +7,12 @@ $U = ['name' => $_SESSION['name'], 'role' => $_SESSION['role']];
 function admin_header(string $title, string $active) {
     $U = $GLOBALS['U'];
     $groups = [
- 'Tổng quan'=>['dashboard'=>['◫','Tổng quan','dashboard.php']],
- 'Quản lý nội dung'=>['books'=>['▤','Sách & học liệu','books.php'],'pages'=>['✎','Soạn bài & trang sách','pages.php'],'text_review'=>['✓','Rà soát nội dung','text-review.php'],'editorial_corpus'=>['▤','Kho chữ nguồn 1–12','editorial-corpus.php'],'reconciliation'=>['⇄','Đối chiếu & hợp nhất','reconciliation.php']],
- 'Khám phá và bản đồ'=>['discovery'=>['✎','Bài viết Khám phá','discovery.php'],'places'=>['⌖','Địa điểm & bản đồ','places.php']],
- 'Đa phương tiện'=>['media'=>['▦','Thư viện media','media.php']],
+ 'Tổng quan'=>['dashboard'=>['◫','Tổng quan','dashboard.php'],'sync'=>['⇄','Đồng bộ website','site-sync.php']],
+ 'Quản lý nội dung'=>['books'=>['▤','Học liệu hợp nhất','books.php?type=hop_nhat'],'source_books'=>['▤','Sách HTML nguồn','books.php?type=nguon'],'pages'=>['✎','Soạn bài & trang sách','pages.php'],'text_review'=>['✓','Rà soát nội dung','text-review.php'],'editorial_corpus'=>['▤','Kho chữ nguồn 1–12','editorial-corpus.php'],'reconciliation'=>['⇄','Đối chiếu & hợp nhất','reconciliation.php']],
+ 'Khám phá và bản đồ'=>['discovery'=>['✎','Bài viết Khám phá','discovery.php'],'places'=>['⌖','Địa danh trong bài đọc','places.php'],'map_data'=>['⌖','Dữ liệu bản đồ & liên kết','site-sync.php?view=map']],
+ 'Đa phương tiện'=>['media'=>['▦','Kho tệp media','media.php'],'gallery'=>['▦','Bộ sưu tập từ bài học','site-sync.php?view=media']],
  'Học tập và đánh giá'=>['learning'=>['◇','Lớp học & bài nộp','learning.php'],'questions'=>['?','Ngân hàng câu hỏi','questions.php']],
- 'Giao diện website'=>['home'=>['⌂','Nội dung trang chủ','home.php'],'brand'=>['◈','Bộ nhận diện','brand.php']],
+ 'Giao diện website'=>['home'=>['⌂','Nội dung trang chủ','home.php'],'brand'=>['◈','Bộ nhận diện SVG cũ','brand.php'],'banner'=>['◈','Banner chung','site-sync.php?view=brand']],
  'Trí tuệ nhân tạo'=>['ai'=>['✦','Công cụ AI','ai.php'],'ai_assistant'=>['✧','Cấu hình trợ lý AI','ai-assistant.php']],
  'Cài đặt hệ thống'=>['settings'=>['⚙','Cài đặt & công cụ','settings.php'],'users'=>['♙','Tài khoản & quyền','users.php'],'audit'=>['↺','Lịch sử thao tác','audit.php']],
  ];
@@ -24,7 +24,7 @@ function admin_header(string $title, string $active) {
     foreach ($groups as $label=>$items) {
         $links='';
         foreach ($items as $key=>[$icon,$name,$href]) {
-            if (in_array($key,['learning','settings','brand','users','audit','discovery','ai_assistant'],true) && $U['role']!=='admin') continue;
+            if (in_array($key,['learning','settings','brand','users','audit','discovery','ai_assistant','sync','map_data','gallery','banner'],true) && $U['role']!=='admin') continue;
             if ($key==='ai' && $U['role']==='kiem_duyet') continue;
             $class=$key===$active?'item active':'item';
             $links .= '<a class="'.e($class).'" href="/admin/'.e($href).'"'.($key===$active?' aria-current="page"':'').'><span aria-hidden="true">'.$icon.'</span><span class="txt">'.e($name).'</span></a>';
