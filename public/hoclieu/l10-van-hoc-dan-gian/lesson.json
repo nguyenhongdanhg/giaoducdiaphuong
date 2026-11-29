@@ -1,0 +1,867 @@
+{
+  "schema": 2,
+  "key": "l10-van-hoc-dan-gian",
+  "grade": 10,
+  "title": "Văn học dân gian: thể loại, tác phẩm và bản sắc",
+  "topic_id": "L10-vanhoc",
+  "category": "",
+  "subtitle": "Đọc nghệ thuật ngôn từ, lắng nghe bản kể và giữ tiếng nói cộng đồng.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG10",
+      "unit": "HG10.2",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 10",
+      "pages": "21–35",
+      "pdf": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "TQ10",
+      "unit": "TQ10.2",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 10",
+      "pages": "12–21",
+      "pdf": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Khái quát văn học dân gian hai địa bàn nguồn, đọc hiểu tác phẩm và bản sắc; trân trọng, bảo tồn. Thực hiện báo cáo về một vấn đề, dự án sưu tầm/giới thiệu hoặc kịch bản sân khấu hoá có nguồn.",
+          "source": "HG10, tr.21; TQ10, tr.12"
+        },
+        {
+          "id": "gioi-thieu-tac-pham",
+          "type": "question",
+          "text": "Giới thiệu ngắn tác phẩm dân gian em yêu thích: tên, thể loại, bản kể/nguồn, điều gây ấn tượng và câu hỏi muốn tìm hiểu.",
+          "source": "HG10, tr.21"
+        },
+        {
+          "id": "kwl",
+          "type": "table",
+          "head": [
+            "K – Đã biết",
+            "W – Muốn biết",
+            "L – Đã học/điều yêu thích"
+          ],
+          "rows": [
+            [
+              "Ghi thể loại/tác phẩm biết trước",
+              "Ghi câu hỏi cần tìm hiểu",
+              "Điền trong hoặc sau khi học, kèm căn cứ"
+            ]
+          ],
+          "source": "TQ10, tr.12"
+        },
+        {
+          "id": "kwl-khoi-dong",
+          "type": "question",
+          "text": "Điền cộtK vàW trước khi đọc; giữ lại để bổ sungL, kiểm tra điều đã thay đổi trong hiểu biết.",
+          "source": "TQ10, tr.12"
+        },
+        {
+          "id": "nguyen-tac-doi-chieu",
+          "type": "source_note",
+          "text": "Nguyên tác truyện và dân ca mở tại các trang nguồn dưới từng hồ sơ đọc. Bài số cung cấp bản đồ đọc, phân tích và nhiệm vụ, không thay nguyên tác bằng ảnh cả trang. Bản kể/phiên âm có thể có dị bản; tên địa danh và nhận định trong truyện không mặc nhiên là dữ liệu địa lí hiện nay.",
+          "source": "HG10, tr.21–35; TQ10, tr.12–21"
+        }
+      ]
+    },
+    {
+      "id": "khai-quat-vhdg",
+      "title": "2. Thể loại, bản sắc và giá trị",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "khai-quat",
+          "type": "p",
+          "text": "Văn học dân gian là nghệ thuật ngôn từ do cộng đồng sáng tạo, lưu truyền, gắn đời sống và diễn xướng. Hai nguồn cho thấy quan niệm về vũ trụ/con người, thiên nhiên, gia đình, tình yêu, lao động, xã hội, phong tục, triết lí và ước mơ. Lưu truyền giữa thế hệ, bản làng, vùng và dân tộc tạo dị bản; bản ghi/phiên âm, bản tiếng Việt phổ thông giúp tiếp cận chứ không xoá ngôn ngữ gốc.",
+          "source": "HG10, tr.21–22; TQ10, tr.12–13"
+        },
+        {
+          "id": "ban-sac-hg",
+          "type": "p",
+          "text": "Kho Hà Giang trong nguồn kết hợp bản sắc La Chí, Dao, Lô Lô, Pu Péo, Giáy, Pà Thẻn, Cờ Lao…; tên nhân vật như Tồng Đu và Chở, Nù Sính và Gầu Mùa, Cháng Pi Sáo mồ côi. Ví dụ dân ca Mông: Mời hát, Thách hát; Pu Péo: Bài ca chào mặt trời, Đón năm mới; Giáy: Hát gà gáy, Hát xin dâu. Sách nói tác phẩm ghi bằng tiếng dân tộc và tiếng Việt; không hiểu thành mọi dân tộc dùng chung một thứ tiếng hoặc mọi tác phẩm chỉ có đúng hai bản.",
+          "source": "HG10, tr.22"
+        },
+        {
+          "id": "gia-tri",
+          "type": "p",
+          "text": "Kho tri thức đời sống, giáo dục đạo lí và giá trị thẩm mĩ góp bản sắc cho văn học địa phương/Việt Nam. Văn học phản ánh thế giới nội tâm và xung đột bằng hình tượng; không dùng cái kì ảo làm giải thích khoa học hay áp tục lệ của bản kể cho mọi người hiện nay.",
+          "source": "HG10, tr.22–25; TQ10, tr.13–16"
+        },
+        {
+          "id": "so-do-dac-diem",
+          "type": "question",
+          "text": "Hoàn thiện cây sơ đồ đặc điểm văn học dân gian từ nhánh tổng hoà bản sắc: bổ sung các nhánh phù hợp, giải thích bằng ví dụ; nêu giá trị của kho tàng.",
+          "source": "HG10, tr.22"
+        },
+        {
+          "id": "the-loai-hg",
+          "type": "table",
+          "head": [
+            "Mảng",
+            "Nội dung và ví dụ nguồn"
+          ],
+          "rows": [
+            [
+              "Thần thoại/truyền thuyết",
+              "Nguồn gốc vũ trụ, hiện tượng, vai trò lao động/cộng đồng; Vì sao ban ngày có Mặt Trời, ban đêm có Mặt Trăng; Gà trống cất tiếng gáy. Nguồn gốc người, hồng thuỷ, chung nguồn và đoàn kết: Quả bầu mẹ, Bàn Vương, Nguồn gốc người Tày, người Mông Sa."
+            ],
+            [
+              "Cổ tích: lao động và tài năng",
+              "Khó nhọc nhưng tìm niềm vui, khát vọng vượt tự nhiên qua nhân vật tài lạ: Phù Nải Hồ, Quả dưa thối, Trâu kéo cày, Cây ngô."
+            ],
+            [
+              "Cổ tích: tình yêu",
+              "Thuỷ chung, nghĩa vợ chồng, tự do yêu và phê phán cản trở: Chù Dín Thài, Nàng Sáng Pò, Triệu Vân Lồng."
+            ],
+            [
+              "Cổ tích: xung đột",
+              "Trong nhà, anh/chị tham lam đối lập em mồ côi: Vợ chồng chàng mồ côi, Thần gió, Quả thần, Hai anh em mồ côi, Mùi Mụi, Mùi Nái. Người nghèo/mồ côi đối lập quyền thế: Mồ côi và nàng tiên, Bốn anh em; ước mơ điều lành cho người lương thiện."
+            ],
+            [
+              "Cổ tích: phong tục/loài vật",
+              "Sự tích làm ma, Sự tích nghi lễ đám ma của người Mông, Sự tích về nhà chồng và lễ đón dâu không chú rể; truyện loài vật như Sự tích chim Pò ơi, Sự tích chim Cô ơi giải thích nguồn gốc và quan hệ tự nhiên qua triết lí đẹp–thiện."
+            ],
+            [
+              "Ca dao/dân ca",
+              "Thiên nhiên núi rừng, niềm tự hào, lao động, gia đình, tình yêu; nghi lễ cưới/tang/bào thai/đặt tên/sinh nhật/vòng đời. Nguồn kể Khèn gốc Quan làng, Gấu Xống, Lor Chêr; dân ca được diễn xướng, mang nội dung trữ tình."
+            ]
+          ],
+          "source": "HG10, tr.23–25,28; Chương60 Địa chí Hà Giang tậpII(2020) được sách dẫn"
+        },
+        {
+          "id": "noi-dung-hg",
+          "type": "question",
+          "text": "Trình bày vấn đề được thần thoại/truyền thuyết phản ánh, các mảng chính cổ tích và ca dao/dân ca. Chọn tên minh chứng, phân biệt kiến thức thể loại với tóm tắt cốt truyện.",
+          "source": "HG10, tr.25"
+        },
+        {
+          "id": "the-loai-tq",
+          "type": "table",
+          "head": [
+            "Thể loại",
+            "Đặc điểm/ví dụ nguồn"
+          ],
+          "rows": [
+            [
+              "Thần thoại",
+              "Nguồn vũ trụ, loài người: Dao – Truyện người cung trăng và nguồn gốc loài người; Mông – Chử Lầu, Bọc thịt, Thần Nông, Ông Chày–bà Chày; Cao Lan – Vợ chồng trời đất; Sán Dìu – Quả bầu; Pà Thẻn – Thần Sấm Sét, Ông Trời."
+            ],
+            [
+              "Truyền thuyết",
+              "Thời Hùng Vương: Truyện đẻ trăm trứng; Pú Lương Quân(Thần Nông), Nguồn gốc của người Dao."
+            ],
+            [
+              "Cổ tích",
+              "Ở địa bàn Chiêm Hoá cũ: Sự tích đèo Nàng, Vua cóc, Cây lá dong đỏ, Vợ chồng nhà họ Lý; Na Hang cũ: Sự tích hoa Phặc Phiền, Vua quạ; Lâm Bình cũ: Sự tích thác Tin Tốc, Nguồn gốc nghề dệt ở Lăng Can, Sự tích 99 ngọn núi Thượng Lâm. Gắn địa danh: Sự tích đèo Ái Âu, Sự tích sông Gâm, núi thần Chiêm Hoá; phong tục: Người Dao kiêng ăn thịt chó, Vì sao không dùng gỗ mít(Cao Lan), Thần Bạch Ngưu(Tày)."
+            ],
+            [
+              "Ngụ ngôn",
+              "Gắn sản xuất/sinh hoạt/phong tục, bài học qua chuyện: Đẽo cày giữa đường(Kinh), Hươu và rùa thi tài(Tày), Sói và cọp(Dao)."
+            ],
+            [
+              "Truyện cười",
+              "Có thể giao thoa ngụ ngôn; bất đồng ngôn ngữ/không hiểu phong tục, vô tình, trái tự nhiên, trí khôn: Mua nồi đất, Hả tu lò, Ông quan lang và người hầu, Trí khôn, Người anh keo kiệt."
+            ],
+            [
+              "Tục ngữ",
+              "Tri thức và nghệ thuật cô đọng: thời tiết/thời vụ, chăn nuôi/sản xuất, ý nghĩa lao động, gia đình/xã hội; ví dụ các cộng đồng Mông, Dao, Pà Thẻn, Tày ở tr.14."
+            ],
+            [
+              "Câu đố",
+              "Liên tưởng nét giống giữa sự vật/hiện tượng, tạo bất ngờ; vật dụng và môi trường quen thuộc nhưng cách đố riêng từng cộng đồng."
+            ],
+            [
+              "Ca dao và thể loại khác",
+              "Quan niệm vũ trụ/nhân sinh, quê hương, lao động/sản xuất, đấu tranh xã hội, đôi lứa; ví dụ Sán Chay, Pà Thẻn ở tr.16. Tổng quan còn kể truyện thơ, không có văn bản mẫu riêng trong đoạn đọc."
+            ]
+          ],
+          "source": "TQ10, tr.13–16; Địa chí Tuyên Quang2014 được sách dẫn"
+        },
+        {
+          "id": "ho-so-cau-do",
+          "type": "table",
+          "head": [
+            "Cộng đồng trong nguồn",
+            "Đối tượng đáp án – nét liên tưởng cần đọc ở bản gốc"
+          ],
+          "rows": [
+            [
+              "Tày",
+              "Chuồn chuồn – thân mảnh và bốn cánh gợi tấm ván; quả mít – mốc mùa gặt trong câu đố, không áp cho mọi giống/vùng."
+            ],
+            [
+              "Sán Chay",
+              "Nhà sàn – không gian bao kín và âm thanh sinh hoạt; mặt nước – bề mặt phẳng không cỏ trong phép đố."
+            ],
+            [
+              "Pà Thẻn",
+              "Cái ô – khác kích thước khi thu/mở."
+            ],
+            [
+              "Dao",
+              "Cây lau – nét sắc không qua mài; khoai sọ – tán lá và củ gợi ô/ổ trứng."
+            ],
+            [
+              "Mông",
+              "Quả tim – nhịp chuyển động liên tục trong lời đố."
+            ]
+          ],
+          "source": "TQ10, tr.15–16; đọc lời đố nguyên dạng tại hồ sơ đối chiếu"
+        },
+        {
+          "id": "phan-biet-the-loai",
+          "type": "question",
+          "text": "Kể tên các thể loại và đặc điểm từ tổng quan Tuyên Quang; đối chiếu hai kho, nêu ví dụ chung và nét riêng. Một tên có thể xuất hiện ở mảng khác nhau theo bản kể; cần dẫn bản cụ thể.",
+          "source": "TQ10, tr.16"
+        }
+      ]
+    },
+    {
+      "id": "doc-tac-pham",
+      "title": "3. Đọc tác phẩm có đối chiếu",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "ho-so-mat-troi",
+          "type": "p",
+          "text": "1. Mặt Trời và Mặt Trăng. Đọc nguyên tác HG 10 tr.25–27, Lò Giàng Páo–Hoàng Nam, Truyện cổ Lô Lô tập 1(1994), tr.7–12 được sách dẫn. Bản đồ đọc: trật tự trời/đất và nhiều mặt trời/trăng gây tai hoạ; ông Sáng nâng trời, nguồn sáng rơi mất; chàng trai cùng cộng đồng tìm kiếm, nhận thông tin từ hổ/bìm bịp, thực hiện cách gọi trở lại; kết thúc lập trật tự một mặt trời/một mặt trăng, có thời gian lao động và nghỉ. Đây là tóm tắt định hướng, không thay nguyên tác.",
+          "source": "HG10, tr.25–28"
+        },
+        {
+          "id": "tranh-than-thoai",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg10-28-1.svg",
+              "caption": "Tranh minh hoạ Mặt Trời và Mặt Trăng; không phải tư liệu tái hiện một sự kiện thiên văn.",
+              "source": "HG10",
+              "pdf": 28,
+              "bbox": [
+                52.86,
+                50.33,
+                491.57,
+                293.49
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "luu-y-khi-doc",
+          "type": "source_note",
+          "text": "Theo dõi chỉ dẫn lề: mở đầu, sức mạnh vị thần, việc làm chàng trai. Cảnh hiến vật, hình phạt loài vật và quan niệm người làm chủ là chi tiết bản kể để phân tích thế giới quan, không thành hướng dẫn đối xử với động vật. Nhân vật siêu nhiên không thay kiến thức thiên văn.",
+          "source": "HG10, tr.25–27"
+        },
+        {
+          "id": "mat-troi-vung-nui",
+          "type": "question",
+          "text": "Chi tiết thiên nhiên và sinh hoạt nào tạo dấu ấn vùng núi? Tìm chi tiết rồi lí giải tác dụng, không chỉ liệt kê địa hình.",
+          "source": "HG10, tr.28"
+        },
+        {
+          "id": "mat-troi-sieu-nhien",
+          "type": "question",
+          "text": "Sức mạnh ông Sáng, Mặt Trời, Mặt Trăng thể hiện qua đâu? Nhận xét chi tiết ấy; chọn yếu tố kì ảo em thích và giải thích.",
+          "source": "HG10, tr.28"
+        },
+        {
+          "id": "mat-troi-thong-diep",
+          "type": "question",
+          "text": "Qua chàng trai tài giỏi, cộng đồng gửi thông điệp gì? Kết thúc có ý nghĩa nào? Truyện gợi nhớ nhân vật nào trong kho Việt Nam, giống/khác ở căn cứ nào?",
+          "source": "HG10, tr.28"
+        },
+        {
+          "id": "ho-so-thuong",
+          "type": "p",
+          "text": "2. Thương. Đọc HG 10 tr.29–30; nguồn ghi Shông Ntiêx Tuôv, Hùng Đình Quý, Dân ca Mông Hà Giang tập 1(2001), tr.119–122. Gầu Mông chỉ cô gái, Đrâu Mông chỉ chàng trai, Già Pủa được chú “đúng là”. Chú ý diễn biến thái độ chàng trai khi biết tin tang, đến nơi và rời mộ; cách lặp/đối ứng, hình ảnh và cảm xúc. Không tự ghép thêm cốt truyện tình yêu chưa có trong đoạn trích.",
+          "source": "HG10, tr.29"
+        },
+        {
+          "id": "tranh-thuong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg10-30-1.svg",
+              "caption": "Tranh minh hoạ bên bài dân ca Thương; không dùng để xác nhận nghi lễ hiện hành của mọi gia đình.",
+              "source": "HG10",
+              "pdf": 30,
+              "bbox": [
+                93.54,
+                26.64,
+                444.35,
+                212
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "thuong-chu-de",
+          "type": "question",
+          "text": "Xác định chủ đề; nhận xét tình cảm Đrâu Mông với Gầu Mông bằng chi tiết trong đoạn; chỉ ra hình ảnh và tác dụng thể hiện nội dung.",
+          "source": "HG10, tr.30"
+        },
+        {
+          "id": "thuong-phong-tuc",
+          "type": "question",
+          "text": "Nhận diện tục lệ tang ma được bài đề cập. Hiện nay tại nơi em sống có còn hay đã thay đổi, vì sao? Nếu chưa có quan sát/phỏng vấn được đồng ý thì ghi chưa rõ; không khái quát mọi cộng đồng hoặc yêu cầu tái hiện nghi lễ.",
+          "source": "HG10, tr.30"
+        },
+        {
+          "id": "ho-so-chao-mat-troi",
+          "type": "p",
+          "text": "3. Bài ca chào mặt trời. Đọc HG 10 tr.30–31; Lê Trung Vũ, Dân ca Pu Péo(1993), tr.13–16 được dẫn. Theo dõi hình tượng mặt trời/trăng rơi vực, hai anh em và gà trống đi gọi, lời mời và niềm vui khi ánh sáng trở lại; liên hệ núi rừng, bản làng, nương. Lưu ý cách diễn xướng, điệp và nhân hoá. Tên anh em được bản in ghi Cau Cuông/Cau Cựa rồi Câu Cuông/Câu Cựa; giữ chờ kiểm tra phiên âm, không chấm khác dấu thành sai.",
+          "source": "HG10, tr.30–32"
+        },
+        {
+          "id": "tranh-chao-mat-troi",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg10-31-1.svg",
+              "caption": "Tranh minh hoạ cảnh quan cuối Bài ca chào mặt trời.",
+              "source": "HG10",
+              "pdf": 31,
+              "bbox": [
+                95,
+                498,
+                446,
+                695
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "chao-mat-troi-nguon",
+          "type": "question",
+          "text": "Bài dân ca thuộc cộng đồng nào trong nguồn, nói điều gì? Phân biệt người sưu tầm/biên soạn với tác giả cộng đồng.",
+          "source": "HG10, tr.32"
+        },
+        {
+          "id": "chao-mat-troi-tu-tu",
+          "type": "question",
+          "text": "Chỉ ra biện pháp tu từ và tác dụng; nhận diện mô típ quen thuộc, kể hai tác phẩm khác có mô típ ấy và giải thích quan hệ bằng dẫn chứng.",
+          "source": "HG10, tr.32"
+        },
+        {
+          "id": "chao-mat-troi-y-nghia",
+          "type": "question",
+          "text": "Nhận xét nội dung, ý nghĩa; chia sẻ vai trò mặt trời với đời sống. Tách giải thích nghệ thuật với kiến thức khoa học khi liên hệ.",
+          "source": "HG10, tr.32"
+        },
+        {
+          "id": "ho-so-ban-ba",
+          "type": "p",
+          "text": "4. Sự tích thác Bản Ba. Đọc TQ 10 tr.16–20; sách dẫn Tống Đại Hồng, Chuyện tình thác Bản Ba, Văn học nghệ thuật tỉnh Tuyên Quang. Bản đồ đọc: nàng Ba và chàng trai nghèo bị cấm lấy nhau; hành trình, chia lìa, lao động gây dựng cuộc sống và chờ đợi; sức ép hôn nhân dẫn bi kịch; hoá thân gắn đá, núi, thác. Tình yêu thuỷ chung, khát vọng tự do, phê phán ràng buộc được biểu đạt bằng chi tiết thần kì.",
+          "source": "TQ10, tr.16–20"
+        },
+        {
+          "id": "anh-ban-ba",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-17-1.svg",
+              "caption": "Hình 2.1. Thác Bản Ba trong tư liệu, địa bàn huyện Chiêm Hoá trước sáp nhập. Ảnh không đủ vị trí để suy phạm vi hành chính mới; truyện tích không thay hồ sơ địa lí.",
+              "source": "TQ10",
+              "pdf": 17,
+              "bbox": [
+                127.67,
+                163.82,
+                428.43,
+                325.54
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "dia-danh-nghe-thuat",
+          "type": "table",
+          "head": [
+            "Tên trong truyện",
+            "Liên hệ hình tượng cần theo dõi"
+          ],
+          "rows": [
+            [
+              "Thác Củm/Tát Củm",
+              "Tiếng tâm sự, loài chim Lăm Củm và giọt lệ trong bản kể."
+            ],
+            [
+              "Thác Cao/Tát Thung",
+              "Điểm nghỉ đêm cao hơn, nỗi buồn dâng."
+            ],
+            [
+              "Thác Gió/Tát Lồm",
+              "Gió, chia lìa, tiếng nước và hoá thân nàng Ba."
+            ],
+            [
+              "Bản Ba/Khau Nhoi",
+              "Ba tầng thác, đá và núi gắn chuyện đôi lứa; lời kể giải thích cảnh quan bằng biểu tượng."
+            ],
+            [
+              "Lá dong đỏ, Lạc Bạn, Nong Nanh",
+              "Chi tiết màu lá, tên xóm nhắc lời hẹn, cầu Chòng Chành; phân tích chức năng gắn hành trình, không coi truyện là nguồn duy nhất xác nhận địa danh."
+            ]
+          ],
+          "source": "TQ10, tr.17–20"
+        },
+        {
+          "id": "doc-bi-kich",
+          "type": "source_note",
+          "text": "Chi tiết trích máu, vực sâu, bè theo thác và hoá thân thuộc thế giới truyện. Phân tích bằng lời/kịch bản tượng trưng; không tái hiện gây thương tích hay hành động nguy hiểm. Không coi cái chết là giải pháp cho tình yêu; thảo luận quyền được tôn trọng, tìm hỗ trợ và phản đối ép buộc.",
+          "source": "TQ10, tr.18–20; định hướng đọc bi kịch trong hoạt động lớp"
+        },
+        {
+          "id": "ban-ba-nguon-goc",
+          "type": "question",
+          "text": "Chỉ ra cách dân gian giải thích nguồn gốc thác Củm, Cao, Gió và Bản Ba; nối chi tiết với hình tượng, phân biệt với cơ chế địa chất/thuỷ văn.",
+          "source": "TQ10, tr.20"
+        },
+        {
+          "id": "ban-ba-nhan-vat",
+          "type": "question",
+          "text": "Phân tích nàng Ba, chàng Khau Nhoi và cách kể tình yêu; xác định yếu tố thần kì, tác dụng. Không lấy một nhãn đạo đức thay dẫn chứng hành động, lời nói và hoàn cảnh.",
+          "source": "TQ10, tr.20"
+        },
+        {
+          "id": "ban-ba-khat-vong",
+          "type": "question",
+          "text": "Truyện gửi ước mơ/khát vọng gì? Nhận xét kết thúc và dụng ý; cho phép cách hiểu khác có căn cứ.",
+          "source": "TQ10, tr.20"
+        },
+        {
+          "id": "ho-so-mua-nang",
+          "type": "p",
+          "text": "5. Đọc thêm Vì sao trời vừa mưa vừa nắng tại HG 10 tr.34–35; Truyện cổ Lô Lô tập 1(1994), tr.178–181 được dẫn. Theo dõi hạn hán, gia đình nghèo bị phán xét, ước mong giúp cộng đồng và lời kể hoá thân mưa–nắng. Không coi không có con/nghèo khó là do phẩm chất đạo đức, không biến hiến sinh trong truyện thành lời khuyên hành động. Vị trí miếu “gần phố Đồng Văn” là lời nguồn chưa định vị hiện hành.",
+          "source": "HG10, tr.34–35"
+        },
+        {
+          "id": "mua-nang-nhan-vat",
+          "type": "question",
+          "text": "Nhận xét hai vợ chồng trong truyện; chọn chi tiết em thích và giải thích; nêu thông điệp nhận được, có thể bàn cả sự bất công của cách dân làng phán xét họ.",
+          "source": "HG10, tr.35"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "4. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "quy-trinh-bao-cao",
+          "type": "table",
+          "head": [
+            "Bước nguồn",
+            "Công việc"
+          ],
+          "rows": [
+            [
+              "1. Chuẩn bị",
+              "Chọn vấn đề: thần thoại/nguồn tự nhiên hoặc dân ca/tình yêu/phong tục/nghi lễ/gia đình; hồ sơ tranh, ảnh, bài, tư liệu; phỏng vấn chuyên gia/nghệ nhân khi được đồng ý; sắp xếp tài liệu; đề cương gồm tên, mở đầu, nội dung, kết luận, tài liệu tham khảo, phụ lục nếu có."
+            ],
+            [
+              "2. Viết",
+              "Đặt tiêu đề, viết các phần, tài liệu tham khảo. Ví dụ hướng nghiên cứu hình tượng Mặt Trời; phân biệt nguồn, nhận xét và điều chưa xác minh."
+            ],
+            [
+              "3. Giới thiệu/đánh giá",
+              "Chọn bài viết, trình chiếu hoặc video nếu đã làm; đánh giá nội dung, hình thức, chỉnh sửa."
+            ]
+          ],
+          "source": "HG10, tr.32–33"
+        },
+        {
+          "id": "viet-bao-cao",
+          "type": "question",
+          "text": "Thực hiện báo cáo theo ba bước; lưu lựa chọn vấn đề, hồ sơ nguồn, đề cương, bản viết và góp ý. Không ghi đã phỏng vấn hoặc có video nếu chưa thực hiện.",
+          "source": "HG10, tr.32–33"
+        },
+        {
+          "id": "trinh-bay-bao-cao",
+          "type": "question",
+          "text": "Trình bày vấn đề vừa nghiên cứu trong 7–10 phút; dẫn nguồn, minh chứng, cách lí giải, giới hạn; nghe và phản hồi góp ý.",
+          "source": "HG10, tr.33"
+        },
+        {
+          "id": "trao-doi-lan-hoa",
+          "type": "question",
+          "text": "Lan cho rằng bài học đạo đức dân gian còn áp dụng được; Hoa cho rằng áp dụng hiện nay rất khó. Em đồng ý/không đồng ý ở điểm nào, vì sao? Dùng ví dụ, phân biệt giá trị nhân văn với phong tục cần xem xét bối cảnh.",
+          "source": "HG10, tr.33"
+        },
+        {
+          "id": "tom-tat-ban-ba",
+          "type": "question",
+          "text": "Tóm tắt diễn biến chính Sự tích thác Bản Ba; giữ nguyên quan hệ nhân vật–hoàn cảnh–xung đột–kết thúc, không trộn dị bản không có nguồn.",
+          "source": "TQ10, tr.20"
+        },
+        {
+          "id": "kich-ban-ban-ba",
+          "type": "question",
+          "text": "Chuyển truyện thành hoạt cảnh ngắn: chọn màn/cảnh/hồi; lời người kể và nhân vật; phân vai, tập, biểu diễn lớp. Ghi phần lược/chuyển thể và nguồn; dùng biểu tượng cho chi tiết nguy hiểm, không đóng thật cảnh trích máu/nhảy vực/đu dây.",
+          "source": "TQ10, tr.20–21"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "5. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "net-doc-dao",
+          "type": "question",
+          "text": "Phân tích nét độc đáo văn học dân gian qua một hoặc vài tác phẩm em thích, có tên bản kể và dẫn chứng; không suy đặc tính cố định của mọi cá nhân từ hình tượng truyện.",
+          "source": "HG10, tr.33"
+        },
+        {
+          "id": "song-ngu",
+          "type": "question",
+          "text": "Việc dùng tiếng dân tộc và tiếng Việt phổ thông trong tuyển tập Dân ca Pu Péo, Dân ca Mông Hà Giang…có tác dụng gì? Bàn gìn giữ ngôn ngữ, tiếp cận và giới hạn dịch/phiên âm.",
+          "source": "HG10, tr.34"
+        },
+        {
+          "id": "bang-suu-tam",
+          "type": "table",
+          "head": [
+            "Thể loại",
+            "Tác phẩm/bản kể, nơi/nguồn sưu tầm",
+            "Nội dung, dị bản nếu có"
+          ],
+          "rows": [
+            [
+              "Truyện cổ",
+              "Điền có nguồn",
+              "Ghi nhận xét"
+            ],
+            [
+              "Ca dao/tục ngữ",
+              "Điền có nguồn",
+              "Ghi nhận xét"
+            ],
+            [
+              "Câu đố",
+              "Điền có nguồn",
+              "Ghi lời giải và nét liên tưởng"
+            ]
+          ],
+          "source": "TQ10, tr.21"
+        },
+        {
+          "id": "thong-ke-suu-tam",
+          "type": "question",
+          "text": "Thống kê tác phẩm theo bảng, ghi người cung cấp/tuyển tập và được đồng ý khi ghi âm/hình; không coi bộ sưu tập cá nhân là kiểm kê toàn tỉnh.",
+          "source": "TQ10, tr.21"
+        },
+        {
+          "id": "kwl-ket-thuc",
+          "type": "question",
+          "text": "Bổ sung và chia sẻ cộtL: điều đã hiểu, yêu thích, câu hỏi đã giải quyết và câu hỏi còn mở; đối chiếu cộtK/W ban đầu.",
+          "source": "TQ10, tr.21"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-nguon-dan-ca",
+      "type": "single",
+      "q": "Bài ca chào mặt trời được nguồn giới thiệu thuộc cộng đồng nào?",
+      "options": [
+        "Pu Péo",
+        "Chỉ do cá nhân người biên soạn sáng tác",
+        "Không thể tra nguồn vì là truyền miệng"
+      ],
+      "answer": 0,
+      "source": "HG10, tr.30–31",
+      "explain": "Cộng đồng Pu Péo được nêu; tên Lê Trung Vũ gắn tuyển tập, không tự đổi thành tác giả cá nhân."
+    },
+    {
+      "id": "quiz-ho-so-doc",
+      "type": "multiple",
+      "q": "Phân tích dân gian cần gì?",
+      "options": [
+        "Bản kể/nguồn và chi tiết minh chứng",
+        "Đặc điểm thể loại, nội dung, nghệ thuật",
+        "Tách yếu tố kì ảo với giải thích khoa học",
+        "Tự áp phong tục trong truyện cho mọi người hiện nay"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG10, tr.21–35;TQ10, tr.12–21",
+      "explain": "Giữ bối cảnh, dị bản và căn cứ."
+    },
+    {
+      "id": "quiz-doc-van-ban",
+      "type": "tf",
+      "q": "Đọc các tác phẩm trong bài.",
+      "items": [
+        "Yếu tố thần kì có thể biểu đạt ước mơ của cộng đồng.",
+        "Lời kể nguồn gốc thác thay cho khảo sát địa chất.",
+        "Câu hỏi mở chỉ có một đáp án từ khoá do AI quyết định."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "false"
+      ],
+      "source": "TQ10, tr.20;HG10, tr.28,32",
+      "explain": "Cần lí giải có căn cứ; giáo viên xem xét cách hiểu câu mở."
+    },
+    {
+      "id": "quiz-ghep-the-loai",
+      "type": "match",
+      "q": "Ghép hướng đọc với nội dung phù hợp.",
+      "answer": [
+        "0",
+        "1",
+        "2"
+      ],
+      "source": "TQ10, tr.15,20–21; HG10, tr.32–33",
+      "explain": "Mỗi hoạt động có cách khai thác và sản phẩm riêng.",
+      "items": [
+        "Câu đố",
+        "Báo cáo nghiên cứu",
+        "Sân khấu hoá"
+      ],
+      "choices": [
+        "Liên tưởng để nhận diện sự vật",
+        "Vấn đề, tư liệu, lập luận, nguồn",
+        "Cảnh, lời thoại, phân vai"
+      ]
+    }
+  ],
+  "assignment": {
+    "title": "Báo cáo và sản phẩm văn học dân gian",
+    "prompt": "Nộp hồ sơ đọc có trả lời bằng dẫn chứng, báo cáo một vấn đề, bảng sưu tầm/KWL và sản phẩm chuyển thể nếu chọn. Ghi nguồn, dị bản, phân công, tự đánh giá; giáo viên nhận xét câu mở, không AI tự chấm.",
+    "source": "HG10, tr. 21–35; TQ10, tr. 12–21",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq10-17-1.svg",
+    "caption": "Hình 2.1. Thác Bản Ba trong tư liệu, địa bàn huyện Chiêm Hoá trước sáp nhập. Ảnh không đủ vị trí để suy phạm vi hành chính mới; truyện tích không thay hồ sơ địa lí.",
+    "source": "TQ10",
+    "pdf": 17,
+    "bbox": [
+      127.67,
+      163.82,
+      428.43,
+      325.54
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG10.2",
+      "source_activity": "HG 10, tr.21 · Giới thiệu ngắn tác phẩm dân gian em yêu thích: tên, thể loại, bản kể/nguồn, điề",
+      "target": "gioi-thieu-tac-pham",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.2",
+      "source_activity": "TQ 10, tr.12 · Điền cộtK vàW trước khi đọc; giữ lại để bổ sungL, kiểm tra điều đã thay đổi tron",
+      "target": "kwl-khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.2",
+      "source_activity": "HG 10, tr.22 · Hoàn thiện cây sơ đồ đặc điểm văn học dân gian từ nhánh tổng hoà bản sắc: bổ sun",
+      "target": "so-do-dac-diem",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.2",
+      "source_activity": "HG 10, tr.25 · Trình bày vấn đề được thần thoại/truyền thuyết phản ánh, các mảng chính cổ tích ",
+      "target": "noi-dung-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.2",
+      "source_activity": "TQ 10, tr.16 · Kể tên các thể loại và đặc điểm từ tổng quan Tuyên Quang; đối chiếu hai kho, nêu",
+      "target": "phan-biet-the-loai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.2",
+      "source_activity": "HG 10, tr.28 · Chi tiết thiên nhiên và sinh hoạt nào tạo dấu ấn vùng núi? Tìm chi tiết rồi lí g",
+      "target": "mat-troi-vung-nui",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.2",
+      "source_activity": "HG 10, tr.28 · Sức mạnh ông Sáng, Mặt Trời, Mặt Trăng thể hiện qua đâu? Nhận xét chi tiết ấy; c",
+      "target": "mat-troi-sieu-nhien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.2",
+      "source_activity": "HG 10, tr.28 · Qua chàng trai tài giỏi, cộng đồng gửi thông điệp gì? Kết thúc có ý nghĩa nào? T",
+      "target": "mat-troi-thong-diep",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.2",
+      "source_activity": "HG 10, tr.30 · Xác định chủ đề; nhận xét tình cảm Đrâu Mông với Gầu Mông bằng chi tiết trong đo",
+      "target": "thuong-chu-de",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.2",
+      "source_activity": "HG 10, tr.30 · Nhận diện tục lệ tang ma được bài đề cập. Hiện nay tại nơi em sống có còn hay đã",
+      "target": "thuong-phong-tuc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.2",
+      "source_activity": "HG 10, tr.32 · Bài dân ca thuộc cộng đồng nào trong nguồn, nói điều gì? Phân biệt người sưu tầm",
+      "target": "chao-mat-troi-nguon",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.2",
+      "source_activity": "HG 10, tr.32 · Chỉ ra biện pháp tu từ và tác dụng; nhận diện mô típ quen thuộc, kể hai tác phẩm",
+      "target": "chao-mat-troi-tu-tu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.2",
+      "source_activity": "HG 10, tr.32 · Nhận xét nội dung, ý nghĩa; chia sẻ vai trò mặt trời với đời sống. Tách giải thí",
+      "target": "chao-mat-troi-y-nghia",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.2",
+      "source_activity": "TQ 10, tr.20 · Chỉ ra cách dân gian giải thích nguồn gốc thác Củm, Cao, Gió và Bản Ba; nối chi ",
+      "target": "ban-ba-nguon-goc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.2",
+      "source_activity": "TQ 10, tr.20 · Phân tích nàng Ba, chàng Khau Nhoi và cách kể tình yêu; xác định yếu tố thần kì,",
+      "target": "ban-ba-nhan-vat",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.2",
+      "source_activity": "TQ 10, tr.20 · Truyện gửi ước mơ/khát vọng gì? Nhận xét kết thúc và dụng ý; cho phép cách hiểu ",
+      "target": "ban-ba-khat-vong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.2",
+      "source_activity": "HG 10, tr.35 · Nhận xét hai vợ chồng trong truyện; chọn chi tiết em thích và giải thích; nêu th",
+      "target": "mua-nang-nhan-vat",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.2",
+      "source_activity": "HG 10, tr.32–33 · Thực hiện báo cáo theo ba bước; lưu lựa chọn vấn đề, hồ sơ nguồn, đề cương, bản ",
+      "target": "viet-bao-cao",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.2",
+      "source_activity": "HG 10, tr.33 · Trình bày vấn đề vừa nghiên cứu trong 7–10 phút; dẫn nguồn, minh chứng, cách lí gi",
+      "target": "trinh-bay-bao-cao",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.2",
+      "source_activity": "HG 10, tr.33 · Lan cho rằng bài học đạo đức dân gian còn áp dụng được; Hoa cho rằng áp dụng hiệ",
+      "target": "trao-doi-lan-hoa",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.2",
+      "source_activity": "TQ 10, tr.20 · Tóm tắt diễn biến chính Sự tích thác Bản Ba; giữ nguyên quan hệ nhân vật–hoàn cả",
+      "target": "tom-tat-ban-ba",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.2",
+      "source_activity": "TQ 10, tr.20–21 · Chuyển truyện thành hoạt cảnh ngắn: chọn màn/cảnh/hồi; lời người kể và nhân vật;",
+      "target": "kich-ban-ban-ba",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.2",
+      "source_activity": "HG 10, tr.33 · Phân tích nét độc đáo văn học dân gian qua một hoặc vài tác phẩm em thích, có tê",
+      "target": "net-doc-dao",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.2",
+      "source_activity": "HG 10, tr.34 · Việc dùng tiếng dân tộc và tiếng Việt phổ thông trong tuyển tập Dân ca Pu Péo, D",
+      "target": "song-ngu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.2",
+      "source_activity": "TQ 10, tr.21 · Thống kê tác phẩm theo bảng, ghi người cung cấp/tuyển tập và được đồng ý khi ghi",
+      "target": "thong-ke-suu-tam",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.2",
+      "source_activity": "TQ 10, tr.21 · Bổ sung và chia sẻ cộtL: điều đã hiểu, yêu thích, câu hỏi đã giải quyết và câu h",
+      "target": "kwl-ket-thuc",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Nguyên tác dân ca/truyện mở tại sách đối chiếu; chỉ đăng bản đồ đọc, nội dung biên tập, nhiệm vụ và 4 ảnh chọn, không toàn văn/OCR.",
+    "Đã đọc HG 21–35/TQ 12–21, contactscan; giữ sơ đồ, chỉ dẫn lề, chú giải, câu hỏi từng tác phẩm, đọc thêm và tất cả hoạt động.",
+    "Phiên âm Cau/Câu và thông tin miếu trong truyện chưa đủ căn cứ sửa/định vị; không dùng làm đáp án."
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "lesson": "l10-van-hoc-dan-gian",
+  "images": [
+    {
+      "path": "assets/hg10-28-1.svg",
+      "caption": "Tranh minh hoạ Mặt Trời và Mặt Trăng; không phải tư liệu tái hiện một sự kiện thiên văn.",
+      "source": "HG10",
+      "pdf": 28,
+      "bbox": [
+        52.86,
+        50.33,
+        491.57,
+        293.49
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-30-1.svg",
+      "caption": "Tranh minh hoạ bên bài dân ca Thương; không dùng để xác nhận nghi lễ hiện hành của mọi gia đình.",
+      "source": "HG10",
+      "pdf": 30,
+      "bbox": [
+        93.54,
+        26.64,
+        444.35,
+        212
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-31-1.svg",
+      "caption": "Tranh minh hoạ cảnh quan cuối Bài ca chào mặt trời.",
+      "source": "HG10",
+      "pdf": 31,
+      "bbox": [
+        95,
+        498,
+        446,
+        695
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-17-1.svg",
+      "caption": "Hình2.1. Thác Bản Ba trong tư liệu, địa bàn huyện Chiêm Hoá trước sáp nhập. Ảnh không đủ vị trí để suy phạm vi hành chính mới; truyện tích không thay hồ sơ địa lí.",
+      "source": "TQ10",
+      "pdf": 17,
+      "bbox": [
+        127.67,
+        163.82,
+        428.43,
+        325.54
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

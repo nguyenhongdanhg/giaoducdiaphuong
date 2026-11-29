@@ -1984,6 +1984,23 @@
       "enabled": true,
       "topic_id": "L10-ditich",
       "order": 1
+    },
+    {
+      "key": "l10-van-hoc-dan-gian",
+      "grade": 10,
+      "group": "L10-vanhoc",
+      "title": "Văn học dân gian: thể loại, tác phẩm và bản sắc",
+      "asset_path": "/hoclieu/l10-van-hoc-dan-gian/",
+      "renderer": "structured",
+      "replace_title_pattern": "Văn học dân gian: thể loại, tác phẩm và bản sắc",
+      "source_units": [
+        "HG10.2",
+        "TQ10.2"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L10-vanhoc",
+      "order": 1
     }
   ]
 }

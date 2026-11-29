@@ -6,14 +6,17 @@
     "l10-kien-truc-truyen-thong",
     "l10-tieu-chi-phat-trien-kinh-te",
     "l10-lao-dong-viec-lam",
-    "l10-di-tich-danh-thang"
+    "l10-di-tich-danh-thang",
+    "l10-van-hoc-dan-gian"
   ],
   "completed_source_units": [
     "TQ10.1",
     "TQ10.5",
     "HG10.4",
     "HG10.1",
-    "TQ10.3"
+    "TQ10.3",
+    "HG10.2",
+    "TQ10.2"
   ],
   "total_source_units": 15,
   "sources": [
@@ -36,14 +39,19 @@
     "Read both fullheritageunits and fullscancontacts; enlarged HG7/13/17 andTQ31, reviewed26figurecrops includingfourartifacts fromNậmDầu. Retained all11historicaldistrictrows andnationalasterisklegend, distinctHoangVanThungsites, pairedsourcecountperiods, allprofiles, sidebars andopenactivities.",
     "Merged commonoverview/value/conservation, retained separateCangBacMe/NhaVuong/NamDau/LungCu/terraces andTanTrao/KimBinh/LangNgoiDaBanprofiles. Preserved HGprojecttemplate, communicationplan,posterandarticle plusTQcomparison/revolutionarymuseum/guiding/specialnationalmonumentwriting. No fakecoordinates/media/AI.",
     "HG13scan confirms12/2020 inside2000–2001constructionsequence; TQ30–31scan confirmsbroken/repeatedLaoFrontrolephrase, notmerelyOCR. Bothareexplicitunresolvednotes,excludedfromautomaticanswers. Conference13–15/14–15AugustdifferentwithinTQsource kept.",
-    "Cangdetentionclosure1942HG10 versus1939–1941HG9 heading needsprimaryrecorddistinction. Checkpoint doesnotdeclareallspecialisedhistorical/geologicalclaimsverified. NQ1684mappedonlyspecificcommunes; broadHoangSuPhiterracelandscape andMãPìLèng notassignedtonewsame-namecommune."
+    "Cangdetentionclosure1942HG10 versus1939–1941HG9 heading needsprimaryrecorddistinction. Checkpoint doesnotdeclareallspecialisedhistorical/geologicalclaimsverified. NQ1684mappedonlyspecificcommunes; broadHoangSuPhiterracelandscape andMãPìLèng notassignedtonewsame-namecommune.",
+    "Read fullpairedliteratureunits andfullscancontacts; enlargedHG30/31, selectedfourillustrations reviewed and tightened toexcludequestions/poemtext/pagefooter. Preserved genre/theme/exampleinventories,sourcefootnotes,marginalreadingguides, fiveworkreadingmaps and26adaptedactivityrows; no fulloriginalsongs/stories/OCRuploaded.",
+    "Kept originalreadingreferences for MặtTrờivàMặtTrăng,Thương,Bàicachàomặttrời,Vìsaotrờivừamưavừanắng,SựtíchthácBảnBa; all sixmythquestions, fourThươngquestions, fivePuPéoprompts, fiveBảnBaprompts andthreeadditionalstoryprompts represented incombinedquestionblocks. KWL,start/end, reportthree-stepworkflow,7–10minpresentation,Lan/Hoadiscussion,bilingualreflection,summary/script/performance andcollectiontable retained.",
+    "Criticalreading separatesmythfromscience, gender/customsfromcurrentprescription, ceremonialnarrativefromanimalharm instructions, andtragicself-sacrificefromrealworldadvice; stagingonlysymbolic, no dangerousreenactment. Cau/Câuvariation remains noted; oldĐồngVănmiếu notinventedcoordinates. Addedmatchingwithactualitems/choices schema."
   ],
   "page_mapping": {
     "TQ10.1": "PDF5–11=printed5–11; nextliteraturePDF12",
     "TQ10.5": "PDF49–52=printed49–52; nextcareerPDF53",
     "HG10.4": "PDF45–49=printed45–49;nextcareerPDF50",
     "HG10.1": "PDF5–20=printed5–20; allproject/media/applicationpages retained",
-    "TQ10.3": "PDF22–32=printed22–32; finaltable/application retained"
+    "TQ10.3": "PDF22–32=printed22–32; finaltable/application retained",
+    "HG10.2": "PDF21–35 printed21–35, including additionalstory/questions",
+    "TQ10.2": "PDF12–21 printed12–21, including KWLend/scripting/collectiontable"
   },
   "unresolved": [
     "KimPhu house exact location notidentified; oldcommune split between MyLam/MinhXuan.",
@@ -51,7 +59,8 @@
     "Economic table5.2 scale pricebasis unspecified; no realgrowthderived.",
     "HG10.4:60.3% versus60.18%;table4.1/4.2 denominator metadata insufficientfornewinterpretation, both source labels retained.",
     "HG10.1:LungCu12/2020chronology;Cangdetentionphaseboundary;geologicalnames/firstfindclaimsneed specialistoriginals.",
-    "TQ10.3:counts658/182points/dateunspecifiednotnewprovinceaggregate;conferencewindows;printedLaoFrontsentencebroken."
+    "TQ10.3:counts658/182points/dateunspecifiednotnewprovinceaggregate;conferencewindows;printedLaoFrontsentencebroken.",
+    "HG10.2:Cau/CâuCuông/Cựa spelling requiresoriginalPuPéotranscription;miếu“nearĐồngVăn”unlocated. BảnBatraditionnotindependentgeographicboundaryevidence."
   ],
-  "next_step": "Grade10 5/15units in4lessons35figures18questions; remainingliteratureHG21–35/TQ12–21,resourcesHG36–44/TQ33–48,careerHG50–66/TQ53–66,lawHG67–75/TQ67–76,landscapeHG76–lastactualchapter/TQ77–lastactualchapter. Grade11 andremaining12pending;hostingunverified."
+  "next_step": "Grade10 7/15units5lessons39figures22questions. Remainingfourpairs:resourcesHG36–44/TQ33–48;careerHG50–66/TQ53–66;lawHG67–75/TQ67–76;landscapeHG76–actualend/TQ77–actualend. Grade11andremaining12pending;hostingunverified."
 }

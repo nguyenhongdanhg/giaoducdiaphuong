@@ -1,0 +1,74 @@
+{
+  "questions": [
+    {
+      "id": "quiz-nguon-dan-ca",
+      "type": "single",
+      "q": "Bài ca chào mặt trời được nguồn giới thiệu thuộc cộng đồng nào?",
+      "options": [
+        "Pu Péo",
+        "Chỉ do cá nhân người biên soạn sáng tác",
+        "Không thể tra nguồn vì là truyền miệng"
+      ],
+      "answer": 0,
+      "source": "HG10, tr.30–31",
+      "explain": "Cộng đồng Pu Péo được nêu; tên Lê Trung Vũ gắn tuyển tập, không tự đổi thành tác giả cá nhân."
+    },
+    {
+      "id": "quiz-ho-so-doc",
+      "type": "multiple",
+      "q": "Phân tích dân gian cần gì?",
+      "options": [
+        "Bản kể/nguồn và chi tiết minh chứng",
+        "Đặc điểm thể loại, nội dung, nghệ thuật",
+        "Tách yếu tố kì ảo với giải thích khoa học",
+        "Tự áp phong tục trong truyện cho mọi người hiện nay"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG10, tr.21–35;TQ10, tr.12–21",
+      "explain": "Giữ bối cảnh, dị bản và căn cứ."
+    },
+    {
+      "id": "quiz-doc-van-ban",
+      "type": "tf",
+      "q": "Đọc các tác phẩm trong bài.",
+      "items": [
+        "Yếu tố thần kì có thể biểu đạt ước mơ của cộng đồng.",
+        "Lời kể nguồn gốc thác thay cho khảo sát địa chất.",
+        "Câu hỏi mở chỉ có một đáp án từ khoá do AI quyết định."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "false"
+      ],
+      "source": "TQ10, tr.20;HG10, tr.28,32",
+      "explain": "Cần lí giải có căn cứ; giáo viên xem xét cách hiểu câu mở."
+    },
+    {
+      "id": "quiz-ghep-the-loai",
+      "type": "match",
+      "q": "Ghép hướng đọc với nội dung phù hợp.",
+      "answer": [
+        "0",
+        "1",
+        "2"
+      ],
+      "source": "TQ10, tr.15,20–21; HG10, tr.32–33",
+      "explain": "Mỗi hoạt động có cách khai thác và sản phẩm riêng.",
+      "items": [
+        "Câu đố",
+        "Báo cáo nghiên cứu",
+        "Sân khấu hoá"
+      ],
+      "choices": [
+        "Liên tưởng để nhận diện sự vật",
+        "Vấn đề, tư liệu, lập luận, nguồn",
+        "Cảnh, lời thoại, phân vai"
+      ]
+    }
+  ]
+}

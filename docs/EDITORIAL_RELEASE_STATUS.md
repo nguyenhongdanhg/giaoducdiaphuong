@@ -15,7 +15,7 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 7 | 15 | 19 | 19 | Đủ phạm vi kiểm thử |
 | 8 | 16 | 20 | 20 | Đủ phạm vi kiểm thử |
 | 9 | 13 | 17 | 17 | Đủ phạm vi kiểm thử |
-| 10 | 4 | 5 | 15 | Đang biên tập kiểm thử |
+| 10 | 5 | 7 | 15 | Đang biên tập kiểm thử |
 | 11 | 0 | 0 | 13 | Chưa hoàn thành biên tập |
 | 12 | 1 bài mẫu | 2 | 14 | Giữ mẫu bố cục; chưa đủ toàn khối |
 
@@ -193,3 +193,10 @@ Lớp10 hiện3/15 đơn vị,3 bài,9 hình,12 câu; chưa mở toàn khối. H
 HG10.1 PDF5–20/TQ10.3 PDF22–32 hợp nhất khái quát/giá trị/bảo tồn, giữ các hồ sơ và hoạt động riêng:11 dòng địa bàn bảng1.1 cùng dấu xếp hạng, hai địa điểm Hoàng Vần Thùng phân biệt, dự án/kế hoạch/áp phích/bài viết và bảng/thuyết minh của TQ.26 hình cắt,6 câu luyện tập mới; ảnh/di vật được rà riêng.
 
 Bản scan xác nhận lỗi12/2020 trong chuỗi xây Lũng Cú2001 và câu đứt/lặp về Mặt trận Lào; không tự sửa hay chấm. Số kiểm kê khác ngày/đơn vị không cộng, khu nhiều xã không thay bằng xã cùng tên. Lớp10 hiện4 bài,5/15 đơn vị,35 hình,18 câu, chưa mở cả khối. Tiếp năm cặp chủ đề còn lại. Hosting chưa kiểm chứng, chưa nghiệm thu chuyên môn.
+
+
+### Lớp 10: văn học dân gian
+
+HG10.2 PDF21–35/TQ10.2 PDF12–21 giữ tổng quan/thể loại/ví dụ, năm hồ sơ đọc nguyên tác tại sách đối chiếu, chỉ dẫn/chú giải và26 mục hoạt động. Giữ KWL đầu/cuối, báo cáo ba bước, nói7–10phút, tranh luận Lan–Hoa, song ngữ, bảng sưu tầm và chuyển thể/biểu diễn.4 ảnh chọn đã cắt bỏ lề chữ nguyên tác; không đưa toàn văn/OCR lên GitHub.4 câu luyện tập gồm ghép, câu mở do giáo viên nhận xét.
+
+Phân biệt hình tượng với khoa học, bản kể với hiện trạng phong tục/địa danh; phiên âm chưa khớp giữ chờ đối chiếu. Lớp10 hiện5 bài,7/15 đơn vị,39 hình,22 câu; chưa mở cả khối, chưa nghiệm thu chuyên môn hoặc kiểm chứng hosting. Tiếp bốn cặp nguồn lực, hướng nghiệp, pháp luật, cảnh quan.
