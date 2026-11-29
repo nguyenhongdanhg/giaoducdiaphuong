@@ -13,7 +13,7 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 5 | 14 | 14 | 14 | Đủ phạm vi kiểm thử |
 | 6 | 16 | 19 | 19 | Đủ phạm vi kiểm thử |
 | 7 | 15 | 19 | 19 | Đủ phạm vi kiểm thử |
-| 8 | 11 | 13 | 20 | Đang biên tập kiểm thử |
+| 8 | 13 | 15 | 20 | Đang biên tập kiểm thử |
 | 9 | 0 | 0 | 17 | Chưa hoàn thành biên tập |
 | 10 | 0 | 0 | 15 | Chưa hoàn thành biên tập |
 | 11 | 0 | 0 | 13 | Chưa hoàn thành biên tập |
@@ -91,3 +91,10 @@ Tổng lớp8:9 bài,10/20 đơn vị,84 hình,31 câu; cổng phát hành toàn
 TQ8.6 PDF56–62:6 hình, bảng GRDP giá hiện hành/cơ cấu/sản phẩm, ghép điều kiện nhiều đáp án hợp lí. HG8.6 PDF42–48 vàTQ8.7 PDF63–70: hợp nhất kiến thức chung, giữ riêng giống cây, nghề cam, bảng chè/cam/bưởi, thực hành và báo cáo;16 hình. Tham chiếu bảng chè và số bưởi2019 sửa theo scan; đơn vị điện, chứng nhận và giải thích sinh học chưa chắc không chấm tự động.
 
 Hiện11 bài,13/20 đơn vị,106 hình,38 câu luyện tập. Kiểm thử kĩ thuật đạt, chưa mở toàn lớp hoặc nghiệm thu chuyên môn; chưa xác nhận hosting. Tiếp TQ8.8 lao động/đào tạo vàHG8.7 phòng tránh tệ nạn.
+
+
+### Lớp8: lao động và phòng tránh tệ nạn
+
+TQ8.8 PDF71–77:13 ảnh, bảng số liệu2021, ngành đào tạo, hồ sơ nghề, hội chợ mô phỏng và kế hoạch cá nhân. HG8.7 PDF49–54:4 ảnh, dữ liệu lịch sử, hoạt động trường học, bốn tình huống và truyền thông; bổ sung hướng dẫn Công an tỉnh Tuyên Quang29/5/2025 có nguồn. Bỏ diễn đạt kỳ thị, không suy kết người từ ảnh, không biến câu mở thành đáp án pháp lí/y khoa. Sai khác776/417 và kì số liệu không bị tự sửa.
+
+Hiện13 bài,15/20 đơn vị,123 hình,46 câu luyện tập; kiểm thử kĩ thuật đạt, chưa mở toàn lớp hoặc nghiệm thu chuyên môn, chưa xác nhận hosting. Tiếp HG8.8 PDF55–62 vàTQ8.9 PDF78–85.

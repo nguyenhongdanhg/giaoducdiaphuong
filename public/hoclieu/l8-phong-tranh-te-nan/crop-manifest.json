@@ -1,0 +1,57 @@
+{
+  "lesson": "l8-phong-tranh-te-nan",
+  "images": [
+    {
+      "path": "assets/hg8-50-1.svg",
+      "caption": "Hình 1. Tư liệu hoạt động bắt giữ ngày 18/3/2023; ảnh nguồn baohagiang.vn. Không suy kết bản án từ hình ảnh.",
+      "source": "HG8",
+      "pdf": 50,
+      "bbox": [
+        104.4,
+        285.3,
+        444.1,
+        477.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-52-1.svg",
+      "caption": "Hình 2. Lực lượng chức năng phá cây thuốc phiện tại khu vực huyện Mèo Vạc trước sáp nhập; nguồn hagiangtv.vn.",
+      "source": "HG8",
+      "pdf": 52,
+      "bbox": [
+        50.8,
+        57.9,
+        261.0,
+        197.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-52-2.svg",
+      "caption": "Hình 3. Truyền thông cho thanh thiếu niên tại thị trấn Yên Phú, huyện Bắc Mê trong nguồn (địa danh trước sáp nhập); nguồn baohagiang.vn.",
+      "source": "HG8",
+      "pdf": 52,
+      "bbox": [
+        282.2,
+        57.9,
+        501.9,
+        199.2
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-53-1.svg",
+      "caption": "Hình 4. Hội thi tuyên truyền tại khu vực thành phố Hà Giang trước sáp nhập; nguồn tinhdoanhagiang.gov.vn.",
+      "source": "HG8",
+      "pdf": 53,
+      "bbox": [
+        107.8,
+        52.7,
+        437.8,
+        280.3
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

@@ -1,0 +1,540 @@
+{
+  "schema": 2,
+  "key": "l8-lao-dong-dao-tao",
+  "grade": 8,
+  "title": "Lao động, đào tạo và định hướng nghề nghiệp",
+  "topic_id": "L8-laodong",
+  "category": "",
+  "subtitle": "Hiểu thị trường lao động từ dữ liệu có thời gian, rồi xây dựng kế hoạch rèn luyện.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ8",
+      "unit": "TQ8.8",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 8",
+      "pages": "68–74",
+      "pdf": [
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Trình bày đặc điểm nguồn lao động, một số ngành nghề có nhu cầu tuyển dụng và hoạt động đào tạo; tìm hiểu phẩm chất, năng lực của người làm nghề; xây dựng kế hoạch rèn luyện phù hợp.",
+          "source": "TQ8, tr. 68 (PDF71)"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Kể doanh nghiệp hoặc cơ sở sản xuất em biết: họ làm sản phẩm gì, sử dụng những nghề nào? Phân biệt điều đã quan sát với thông báo tuyển dụng có ngày và nguồn.",
+          "source": "TQ8, tr. 68 (PDF71)"
+        },
+        {
+          "id": "anh-mo-dau",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-71-1.svg",
+              "caption": "Hình 8.1. Sản xuất gỗ xuất khẩu.",
+              "source": "TQ8",
+              "pdf": 71,
+              "bbox": [
+                142.0,
+                478.0,
+                421.0,
+                647.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "nguon-lao-dong",
+          "type": "p",
+          "text": "1. Nguồn lao động và nhu cầu sử dụng. Số liệu dưới đây thuộc tỉnh Tuyên Quang trước sáp nhập, năm 2021. Nguồn mô tả kết hợp tạo việc làm tại chỗ, giới thiệu việc làm ngoài tỉnh và làm việc ở nước ngoài; nhu cầu tuyển dụng tại doanh nghiệp trong tỉnh còn hạn chế ở thời điểm được phản ánh. Không coi đây là thông báo tuyển dụng hiện nay.",
+          "source": "TQ8, tr. 69 (PDF72); Niên giám thống kê tỉnh Tuyên Quang 2021 được sách dẫn"
+        },
+        {
+          "id": "so-lieu",
+          "type": "table",
+          "head": [
+            "Chỉ tiêu năm 2021",
+            "Giá trị",
+            "Phạm vi"
+          ],
+          "rows": [
+            [
+              "Lực lượng lao động từ 15 tuổi trở lên",
+              "379.000 người",
+              "Tỉnh Tuyên Quang trước sáp nhập"
+            ],
+            [
+              "Doanh nghiệp thực tế hoạt động",
+              "2.096 doanh nghiệp",
+              "Cùng phạm vi, cùng năm"
+            ],
+            [
+              "Doanh nghiệp chế biến, chế tạo",
+              "328 doanh nghiệp",
+              "Một bộ phận trong tổng số"
+            ],
+            [
+              "Doanh nghiệp nông, lâm nghiệp và thuỷ sản",
+              "325 doanh nghiệp",
+              "Một bộ phận trong tổng số"
+            ]
+          ],
+          "source": "TQ8, tr. 69 (PDF72); nguồn niên giám 2021"
+        },
+        {
+          "id": "viec-lam",
+          "type": "p",
+          "text": "Các ví dụ trong nguồn gồm may mặc, chế biến gỗ xuất khẩu, nông sản, khoáng sản và sản xuất phân bón. Nguồn nêu cụm công nghiệp Thắng Quân, Phúc Ứng và khu công nghiệp Long Bình An như những nơi có thể tìm hiểu việc làm. Địa chỉ huyện Yên Sơn, huyện Sơn Dương, thành phố Tuyên Quang đi kèm là phạm vi hành chính trước sáp nhập; không chuyển toàn địa bàn ấy thành xã cùng tên.",
+          "source": "TQ8, tr. 69–70 (PDF72–73)"
+        },
+        {
+          "id": "anh-san-xuat",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-72-1.svg",
+              "caption": "Hình 8.2. Tìm hiểu việc làm và tuyển sinh tại phiên giao dịch ở khu vực huyện Lâm Bình trước sáp nhập.",
+              "source": "TQ8",
+              "pdf": 72,
+              "bbox": [
+                93.0,
+                479.0,
+                300.0,
+                606.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-72-2.svg",
+              "caption": "Hình 8.3. Lao động nhà máy may xuất khẩu.",
+              "source": "TQ8",
+              "pdf": 72,
+              "bbox": [
+                309.0,
+                479.0,
+                518.0,
+                606.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-73-1.svg",
+              "caption": "Hình 8.4. Sản xuất, chế biến gỗ xuất khẩu.",
+              "source": "TQ8",
+              "pdf": 73,
+              "bbox": [
+                73.0,
+                61.0,
+                282.0,
+                187.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-73-2.svg",
+              "caption": "Hình 8.5. Chế biến chè tại khu vực huyện Na Hang trước sáp nhập.",
+              "source": "TQ8",
+              "pdf": 73,
+              "bbox": [
+                294.0,
+                61.0,
+                503.0,
+                187.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "chon-nganh",
+          "type": "question",
+          "text": "Trong bốn lựa chọn may mặc, dịch vụ du lịch, nghề truyền thống và chế biến gỗ, nhóm nào được đoạn về tuyển dụng nêu rõ? Lập sơ đồ ba nhánh: lực lượng lao động – nghề có nhu cầu – số doanh nghiệp; ghi năm và phạm vi. Không suy ra nghề không được đoạn nêu là không có nhu cầu.",
+          "source": "TQ8, tr. 70 (PDF73)"
+        },
+        {
+          "id": "dao-tao",
+          "type": "p",
+          "text": "2. Đào tạo gắn với nghề và địa phương. Năm 2021, tỉ lệ người từ 15 tuổi trở lên đang làm việc đã qua đào tạo có bằng cấp, chứng chỉ là 23,1% trong phạm vi tỉnh cũ. Chỉ tiêu này không đồng nghĩa toàn bộ lao động từng được hướng dẫn hoặc tập huấn. Đào tạo gắn với nhu cầu xã hội, giải quyết việc làm và trải nghiệm hướng nghiệp.",
+          "source": "TQ8, tr. 70–71 (PDF73–74); Niên giám 2021 được sách dẫn"
+        },
+        {
+          "id": "gioi-han-ti-le",
+          "type": "source_note",
+          "text": "Sách còn nêu trên 80% học viên có việc làm sau tốt nghiệp, nhưng đoạn chưa xác định khoá học, nhóm cơ sở và thời kì theo dõi. Giữ làm thông tin cần kiểm chứng, không dùng để cam kết việc làm hoặc chấm tính toán.",
+          "source": "TQ8, tr. 71 (PDF74)"
+        },
+        {
+          "id": "co-so",
+          "type": "p",
+          "text": "Nguồn giới thiệu Đại học Tân Trào, Cao đẳng Nghề Kĩ thuật – Công nghệ Tuyên Quang và trung tâm Giáo dục nghề nghiệp – Giáo dục thường xuyên ở các huyện theo tổ chức lúc biên soạn. Khi tìm khoá học hiện nay cần đọc thông tin chính thức mới về tên cơ sở, chương trình, điều kiện và thời hạn; bài chưa xác minh tuyển sinh hiện tại.",
+          "source": "TQ8, tr. 71 (PDF74)"
+        },
+        {
+          "id": "nghe-dao-tao",
+          "type": "table",
+          "head": [
+            "Mảng nghề",
+            "Ví dụ nguồn",
+            "Liên hệ địa bàn trong nguồn"
+          ],
+          "rows": [
+            [
+              "Nông nghiệp",
+              "Trồng trọt, chăn nuôi gia súc, gia cầm; chè shan tuyết, nuôi cá lồng",
+              "Chè tại khu vực các huyện Na Hang, Lâm Bình; cá lồng tại khu vực huyện Hàm Yên trước sáp nhập"
+            ],
+            [
+              "Phi nông nghiệp",
+              "Xây dựng, sửa chữa máy nông nghiệp, nấu ăn, du lịch; may, gò hàn, mộc, mây tre đan",
+              "May và gò hàn tại khu vực huyện Sơn Dương; mộc, đan, sửa máy tại khu vực huyện Chiêm Hoá trước sáp nhập"
+            ]
+          ],
+          "source": "TQ8, tr. 71–72 (PDF74–75)"
+        },
+        {
+          "id": "lua-chon-dao-tao",
+          "type": "p",
+          "text": "Ở vùng cao, ví dụ nguồn nhấn mạnh nghề nông nghiệp theo lợi thế; gần trung tâm có cả nghề nông nghiệp và phi nông nghiệp. Đây là cách mô tả ví dụ, không giới hạn người vùng cao chỉ được học nghề nông nghiệp.",
+          "source": "TQ8, tr. 71 (PDF74)"
+        },
+        {
+          "id": "anh-dao-tao",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-74-1.svg",
+              "caption": "Hình 8.6. Đào tạo trồng nấm tại khu vực huyện Lâm Bình trước sáp nhập.",
+              "source": "TQ8",
+              "pdf": 74,
+              "bbox": [
+                98.0,
+                320.0,
+                301.0,
+                442.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-74-2.svg",
+              "caption": "Hình 8.7. Đào tạo sửa chữa ô tô tại cơ sở đào tạo trong nguồn.",
+              "source": "TQ8",
+              "pdf": 74,
+              "bbox": [
+                319.0,
+                320.0,
+                521.0,
+                442.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-74-3.svg",
+              "caption": "Hình 8.8. Liên kết đào tạo may tại khu vực huyện Sơn Dương trước sáp nhập.",
+              "source": "TQ8",
+              "pdf": 74,
+              "bbox": [
+                98.0,
+                498.0,
+                301.0,
+                620.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-74-4.svg",
+              "caption": "Hình 8.9. Học mây tre đan tại địa bàn xã Hùng Mỹ, huyện Chiêm Hoá trong nguồn (địa danh trước sáp nhập).",
+              "source": "TQ8",
+              "pdf": 74,
+              "bbox": [
+                319.0,
+                498.0,
+                521.0,
+                620.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-75-1.svg",
+              "caption": "Hình 8.10. Đào tạo Điều dưỡng tại Đại học Tân Trào trong nguồn.",
+              "source": "TQ8",
+              "pdf": 75,
+              "bbox": [
+                77.0,
+                61.0,
+                281.0,
+                196.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-75-2.svg",
+              "caption": "Hình 8.11. Đào tạo nghiệp vụ du lịch tại khu vực huyện Na Hang trước sáp nhập.",
+              "source": "TQ8",
+              "pdf": 75,
+              "bbox": [
+                300.0,
+                61.0,
+                504.0,
+                196.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "phan-loai",
+          "type": "question",
+          "text": "Lập bảng hai mảng đào tạo nông nghiệp và phi nông nghiệp; chọn ví dụ, chỉ ra nhu cầu và lợi thế tương ứng trong đoạn đọc. Nêu thêm điều cần hỏi trước khi chọn một cơ sở đào tạo.",
+          "source": "TQ8, tr. 72 (PDF75)"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "ho-so-nghe",
+          "type": "question",
+          "text": "Sưu tầm thông tin, ảnh, bài viết về nhu cầu tuyển dụng địa phương; ghi nguồn và ngày đăng. Nhóm dán lên A1 hoặc bảng số, chia sẻ và hoàn thành bảng: việc làm – mô tả công việc – phẩm chất, năng lực cần có. Nếu chưa có tin đã kiểm chứng, ghi rõ hồ sơ mô phỏng. Không điền số chỗ tuyển hoặc lương bằng phỏng đoán.",
+          "source": "TQ8, tr. 72–73 (PDF75–76)"
+        },
+        {
+          "id": "vi-du-nghe",
+          "type": "table",
+          "head": [
+            "Việc làm minh hoạ",
+            "Công việc trong nguồn",
+            "Yêu cầu trong ví dụ"
+          ],
+          "rows": [
+            [
+              "Thợ hàn cơ khí",
+              "Hàn cơ khí, làm biển quảng cáo",
+              "Biết hàn, sức khoẻ phù hợp, nhanh nhẹn, chăm chỉ"
+            ],
+            [
+              "Nghề em chọn",
+              "Điền từ nguồn có ngày",
+              "Nêu kĩ năng, phẩm chất và điều cần xác minh"
+            ]
+          ],
+          "source": "TQ8, tr. 73 (PDF76)"
+        },
+        {
+          "id": "anh-hoi-cho",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-76-1.svg",
+              "caption": "Hình 8.12. Thợ hàn cơ khí – minh hoạ nghề, không phải hoạt động thực hành cho học sinh.",
+              "source": "TQ8",
+              "pdf": 76,
+              "bbox": [
+                142.0,
+                91.0,
+                261.0,
+                172.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-76-2.svg",
+              "caption": "Hình 8.13. Tư vấn tuyển dụng tại khu vực huyện Lâm Bình trước sáp nhập.",
+              "source": "TQ8",
+              "pdf": 76,
+              "bbox": [
+                194.0,
+                495.0,
+                412.0,
+                639.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-cho",
+          "type": "question",
+          "text": "Mô phỏng hội chợ việc làm: (1) mỗi nhóm sưu tầm hoặc soạn thông báo cho doanh nghiệp giả định, trình bày A1; (2) trưng bày, cử hai bạn đóng vai tuyển dụng; (3) các bạn đóng vai ứng viên, phỏng vấn và phản hồi. Gắn nhãn mô phỏng, không thu căn cước, số điện thoại hoặc hồ sơ thật. Hoạt động là tìm hiểu nghề, không cho học sinh thực hành hàn, vận hành máy hay tham gia tuyển dụng thật.",
+          "source": "TQ8, tr. 73 (PDF76)"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "ke-hoach",
+          "type": "question",
+          "text": "Lập kế hoạch ba cột: sở thích, khả năng – nghề mong muốn và yêu cầu – việc rèn luyện cụ thể. Ví dụ nguồn: thích hoạt động tập thể, kinh doanh; tìm hiểu nhân viên phát triển kinh doanh cần giao tiếp, tin học văn phòng, tiếng Anh; kế hoạch tham gia ngoại khoá, học tiếng Anh, Toán và tìm chương trình đào tạo. Tự điều chỉnh theo căn cứ, không xem sở thích là kết luận chắc chắn về nghề.",
+          "source": "TQ8, tr. 74 (PDF77)"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-tuyen-dung",
+      "type": "multiple",
+      "q": "Nhóm nào được đoạn tuyển dụng của nguồn nêu rõ?",
+      "options": [
+        "May mặc",
+        "Chế biến gỗ",
+        "Dịch vụ du lịch",
+        "Nghề truyền thống"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ8, tr. 69–70 (PDF72–73)",
+      "explain": "Đáp án chỉ theo đoạn đọc, không kết luận hai nhóm còn lại không có nhu cầu."
+    },
+    {
+      "id": "quiz-pham-vi",
+      "type": "tf",
+      "q": "Đọc đúng dữ liệu.",
+      "items": [
+        "379.000 là lực lượng lao động từ 15 tuổi trở lên năm 2021 của tỉnh cũ.",
+        "23,1% là tỉ lệ mọi người từng học bất kì lớp hướng dẫn nào."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "TQ8, tr. 69–70 (PDF72–73)",
+      "explain": "Giữ năm, phạm vi và định nghĩa có bằng cấp, chứng chỉ."
+    },
+    {
+      "id": "quiz-hoi-cho",
+      "type": "order",
+      "q": "Sắp xếp tiến trình mô phỏng.",
+      "items": [
+        "Chuẩn bị thông tin, ghi nguồn hoặc nhãn mô phỏng",
+        "Trưng bày, phân vai tuyển dụng",
+        "Phỏng vấn và trao đổi phản hồi"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2"
+      ],
+      "source": "TQ8, tr. 73 (PDF76)",
+      "explain": "Đây là hoạt động hướng nghiệp trong lớp."
+    },
+    {
+      "id": "quiz-ke-hoach",
+      "type": "single",
+      "q": "Kế hoạch nào thể hiện đủ ba cột của bài?",
+      "options": [
+        "Em thích kinh doanh nên chắc chắn thành công.",
+        "Sở thích, năng lực hiện tại → yêu cầu nghề có căn cứ → việc rèn luyện cụ thể.",
+        "Chép quảng cáo tuyển dụng mà không kiểm tra ngày."
+      ],
+      "answer": 1,
+      "source": "TQ8, tr. 74 (PDF77)",
+      "explain": "Nối hiểu mình, hiểu nghề và hành động; giáo viên nhận xét kế hoạch mở."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ nghề và kế hoạch cá nhân",
+    "prompt": "Nộp bảng tìm hiểu một nghề có nguồn/ngày, sản phẩm hội chợ mô phỏng và kế hoạch ba cột. Giáo viên đánh giá căn cứ, tính phù hợp, trình bày và hợp tác; không chấm lựa chọn nghề bằng đáp án duy nhất.",
+    "source": "TQ8, tr. 68–74",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq8-71-1.svg",
+    "caption": "Hình 8.1. Sản xuất gỗ xuất khẩu.",
+    "source": "TQ8",
+    "pdf": 71,
+    "bbox": [
+      142.0,
+      478.0,
+      421.0,
+      647.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ8.8",
+      "source_activity": "TQ8, tr. 68 (PDF71) · Kể doanh nghiệp hoặc cơ sở sản xuất em biết: họ làm sản phẩm gì, sử dụng những n",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.8",
+      "source_activity": "TQ8, tr. 70 (PDF73) · Trong bốn lựa chọn may mặc, dịch vụ du lịch, nghề truyền thống và chế biến gỗ, n",
+      "target": "chon-nganh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.8",
+      "source_activity": "TQ8, tr. 72 (PDF75) · Lập bảng hai mảng đào tạo nông nghiệp và phi nông nghiệp; chọn ví dụ, chỉ ra nhu",
+      "target": "phan-loai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.8",
+      "source_activity": "TQ8, tr. 72–73 (PDF75–76) · Sưu tầm thông tin, ảnh, bài viết về nhu cầu tuyển dụng địa phương; ghi nguồn và ",
+      "target": "ho-so-nghe",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.8",
+      "source_activity": "TQ8, tr. 73 (PDF76) · Mô phỏng hội chợ việc làm: (1) mỗi nhóm sưu tầm hoặc soạn thông báo cho doanh ng",
+      "target": "hoi-cho",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.8",
+      "source_activity": "TQ8, tr. 74 (PDF77) · Lập kế hoạch ba cột: sở thích, khả năng – nghề mong muốn và yêu cầu – việc rèn l",
+      "target": "ke-hoach",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Đã đọc PDF71–77, đối chiếu scan các ảnh8.1–8.13 và hoạt động; số in68–74.",
+    "Tên cơ sở, địa bàn huyện và số liệu giữ bối cảnh nguồn; chưa xác minh tuyển sinh, tuyển dụng hiện hành."
+  ]
+}

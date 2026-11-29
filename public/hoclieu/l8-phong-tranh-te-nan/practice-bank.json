@@ -1,0 +1,66 @@
+{
+  "questions": [
+    {
+      "id": "quiz-du-lieu",
+      "type": "tf",
+      "q": "Đọc tư liệu đúng cách.",
+      "items": [
+        "78 vụ thuộc kì 15/12/2020–14/12/2021 trong nguồn Hà Giang trước sáp nhập.",
+        "20.000 lượt nghe chắc chắn là 20.000 người riêng biệt."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "HG8, tr. 50–52",
+      "explain": "Giữ kì số liệu, phạm vi và phân biệt người với lượt."
+    },
+    {
+      "id": "quiz-ho-tro",
+      "type": "multiple",
+      "q": "Lựa chọn phù hợp khi bị rủ dùng thuốc lạ.",
+      "options": [
+        "Từ chối và tìm người lớn hỗ trợ",
+        "Uống thử để kiểm tra",
+        "Rời tình huống nguy cơ an toàn",
+        "Đăng ảnh người bị nghi để mọi người tự kết tội"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "source": "HG8, tr. 53–54; Công an tỉnh Tuyên Quang,29/5/2025",
+      "explain": "Không thử chất lạ; tìm hỗ trợ, tránh đối đầu hoặc công khai nghi vấn."
+    },
+    {
+      "id": "quiz-mau-thuan",
+      "type": "single",
+      "q": "Ba nhóm cơ sở trong bảng cộng417, tổng nguồn ghi776. Cách xử lí nào đúng?",
+      "options": [
+        "Tự thay776 bằng 417",
+        "Ghi chờ đối chiếu, không tính cơ cấu từ bảng chưa rõ",
+        "Khẳng định359 cơ sở còn lại đều vi phạm"
+      ],
+      "answer": 1,
+      "source": "HG8, tr. 50",
+      "explain": "Thiếu thống nhất cần xác minh; không suy diễn về cơ sở kinh doanh."
+    },
+    {
+      "id": "quiz-ung-pho",
+      "type": "order",
+      "q": "Sắp xếp cách xử lí tình huống bị rủ chơi ăn tiền.",
+      "items": [
+        "Nói rõ không tham gia",
+        "Rời tình huống, tìm nơi và người hỗ trợ an toàn",
+        "Trao đổi với thầy cô hoặc gia đình để được hướng dẫn"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2"
+      ],
+      "source": "HG8, tr. 53–54; hoạt động mô phỏng",
+      "explain": "Đây là tiến trình thực hành an toàn, không thay nhiệm vụ cơ quan chuyên môn."
+    }
+  ]
+}

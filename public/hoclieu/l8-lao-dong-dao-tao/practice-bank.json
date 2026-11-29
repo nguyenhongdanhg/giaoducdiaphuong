@@ -1,0 +1,66 @@
+{
+  "questions": [
+    {
+      "id": "quiz-tuyen-dung",
+      "type": "multiple",
+      "q": "Nhóm nào được đoạn tuyển dụng của nguồn nêu rõ?",
+      "options": [
+        "May mặc",
+        "Chế biến gỗ",
+        "Dịch vụ du lịch",
+        "Nghề truyền thống"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ8, tr. 69–70 (PDF72–73)",
+      "explain": "Đáp án chỉ theo đoạn đọc, không kết luận hai nhóm còn lại không có nhu cầu."
+    },
+    {
+      "id": "quiz-pham-vi",
+      "type": "tf",
+      "q": "Đọc đúng dữ liệu.",
+      "items": [
+        "379.000 là lực lượng lao động từ 15 tuổi trở lên năm 2021 của tỉnh cũ.",
+        "23,1% là tỉ lệ mọi người từng học bất kì lớp hướng dẫn nào."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "TQ8, tr. 69–70 (PDF72–73)",
+      "explain": "Giữ năm, phạm vi và định nghĩa có bằng cấp, chứng chỉ."
+    },
+    {
+      "id": "quiz-hoi-cho",
+      "type": "order",
+      "q": "Sắp xếp tiến trình mô phỏng.",
+      "items": [
+        "Chuẩn bị thông tin, ghi nguồn hoặc nhãn mô phỏng",
+        "Trưng bày, phân vai tuyển dụng",
+        "Phỏng vấn và trao đổi phản hồi"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2"
+      ],
+      "source": "TQ8, tr. 73 (PDF76)",
+      "explain": "Đây là hoạt động hướng nghiệp trong lớp."
+    },
+    {
+      "id": "quiz-ke-hoach",
+      "type": "single",
+      "q": "Kế hoạch nào thể hiện đủ ba cột của bài?",
+      "options": [
+        "Em thích kinh doanh nên chắc chắn thành công.",
+        "Sở thích, năng lực hiện tại → yêu cầu nghề có căn cứ → việc rèn luyện cụ thể.",
+        "Chép quảng cáo tuyển dụng mà không kiểm tra ngày."
+      ],
+      "answer": 1,
+      "source": "TQ8, tr. 74 (PDF77)",
+      "explain": "Nối hiểu mình, hiểu nghề và hành động; giáo viên nhận xét kế hoạch mở."
+    }
+  ]
+}

@@ -23,7 +23,9 @@
       "TQ8.5",
       "TQ8.6",
       "HG8.6",
-      "TQ8.7"
+      "TQ8.7",
+      "TQ8.8",
+      "HG8.7"
     ],
     "expected_units": 20,
     "lessons": [
@@ -37,11 +39,13 @@
       "l8-truyen-thong-du-lich",
       "l8-nong-lam-thuy-san",
       "l8-cong-nghiep",
-      "l8-cay-lau-nam-trai-nghiem"
+      "l8-cay-lau-nam-trai-nghiem",
+      "l8-lao-dong-dao-tao",
+      "l8-phong-tranh-te-nan"
     ],
     "status": "partial_pilot_test",
-    "figures": 106,
-    "questions": 38
+    "figures": 123,
+    "questions": 46
   },
   "pending_grades": [
     8,
@@ -50,8 +54,8 @@
     11
   ],
   "remaining_grade12": true,
-  "next_step": "Read TQ8.8 PDF71–77 and HG8.7 PDF49–54; neither read yet. Grade8 only13/20 units,11lessons; fullgrade stays disabled. Hourly automation remains paused.",
+  "next_step": "Read HG8.8 PDF55–62 and TQ8.9 PDF78–85; five grade8units remain. Grade8 partial15/20; no fullrelease. Grades9–11,remaining12 pending; automation paused,hosting unverified.",
   "production_deployment_verified": false,
   "source_access": "Source books and local work are currently in /workspace/scratch/c87f1cab3502; if unavailable, recover authorized Drive sources, not raw OCR in GitHub.",
-  "base_commit": "adbc5aec742226fd29bbbd53c1173afe2628ca23"
+  "base_commit": "970e8b504d93d67821f27cc14190a33dd9e4f84b"
 }
