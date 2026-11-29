@@ -26,3 +26,13 @@ function ai_guest_reserve(): bool {
  $st=db()->prepare("INSERT IGNORE INTO ai_guest_daily(day,visitor,calls) VALUES(CURRENT_DATE,?,0)");$st->execute([$visitor]);
  $st=db()->prepare("UPDATE ai_guest_daily SET calls=calls+1 WHERE day=CURRENT_DATE AND visitor=? AND calls<15");$st->execute([$visitor]);return $st->rowCount()===1;
 }
+
+/** Reuse the existing OpenAI configuration only for the official endpoint. */
+function ai_effective_key(array $s): string {
+ $key=ai_decrypt((string)($s['api_secret']??''));
+ if($key!=='')return $key;
+ if(!function_exists('setting'))return '';
+ if(rtrim((string)setting('ai_base_url','https://api.openai.com/v1'),'/')!=='https://api.openai.com/v1')return '';
+ $key=trim((string)setting('ai_key',''));
+ return str_starts_with($key,'sk-')?$key:'';
+}
