@@ -12,8 +12,8 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 4 | 13 | 14 | 14 | Đủ phạm vi kiểm thử |
 | 5 | 14 | 14 | 14 | Đủ phạm vi kiểm thử |
 | 6 | 16 | 19 | 19 | Đủ phạm vi kiểm thử |
-| 7 | 0 | 0 | 19 | Chưa hoàn thành biên tập |
-| 8 | 0 | 0 | 20 | Chưa hoàn thành biên tập |
+| 7 | 15 | 19 | 19 | Đủ phạm vi kiểm thử |
+| 8 | 3 | 3 | 20 | Đang biên tập kiểm thử |
 | 9 | 0 | 0 | 17 | Chưa hoàn thành biên tập |
 | 10 | 0 | 0 | 15 | Chưa hoàn thành biên tập |
 | 11 | 0 | 0 | 13 | Chưa hoàn thành biên tập |
@@ -49,3 +49,10 @@ Không đưa toàn bộ PDF, OCR hoặc kho sách nguồn vào thay đổi này.
 Đã biên tập kiểm thử hai bài: Nhạc cụ truyền thống và đời sống văn hoá (TQ8.1, PDF8–15, số in5–12) và Phong tục, tập quán và nếp sống văn minh (HG8.2, PDF12–17). Tổng17 ảnh crop,7 câu tương tác; giữ hoạt động đọc, bảng so sánh, thực hành, vận dụng và bài nộp. Chưa kích hoạt thay thế cả lớp8 (2/20 đơn vị nguồn). Hoạt động hôn nhân có đối chiếu Công báo, không chấm suy đoán hay yêu cầu tiết lộ đời tư.
 
 Tiếp theo: TQ8.2 PDF16–24 về hoa văn trang phục, chưa đọc/biên tập. Các lớp9–11 và phần lớp12 còn thiếu vẫn chưa hoàn tất. Chưa xác nhận hosting. Xem GRADE8_SOURCE_REVIEW.json và EDITORIAL_CHECKPOINT.json.
+
+
+### Lớp8: bổ sung hoa văn trang phục
+
+TQ8.2 PDF16–24 (số in13–21): giữ năm nhóm ví dụ, kĩ thuật, vị trí, ý nghĩa, toàn bộ hoạt động đọc/thực hành/vận dụng;21 ảnh cắt riêng,4 câu tương tác. Đã đối chiếu scan và xem toàn bộ ảnh crop. Mốc ghi danh2019 giữ chờ quyết định gốc, không đưa vào đáp án. Tổng lớp8:3/20 đơn vị,3 bài,38 ảnh,11 câu; chưa mở phát hành cả lớp. Bảng đầu trang được đồng bộ trạng thái lớp7–8.
+
+Tiếp theo đọc HG8.1 PDF5–11 và TQ8.3 PDF25–34 lịch sử, giữ phạm vi thời kì riêng. Lớp9–11 và phần còn lại lớp12 chưa hoàn tất; chưa kiểm chứng hosting.

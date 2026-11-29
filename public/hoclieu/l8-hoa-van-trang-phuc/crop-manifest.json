@@ -1,0 +1,278 @@
+{
+  "lesson": "l8-hoa-van-trang-phuc",
+  "images": [
+    {
+      "path": "assets/tq8-16-1.svg",
+      "caption": "Quan sát mở đầu – hình 2.1",
+      "source": "TQ8",
+      "pdf": 16,
+      "bbox": [
+        135.0,
+        453.0,
+        294.0,
+        556.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-16-2.svg",
+      "caption": "Quan sát mở đầu – hình 2.2",
+      "source": "TQ8",
+      "pdf": 16,
+      "bbox": [
+        135.0,
+        579.0,
+        294.0,
+        681.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-16-3.svg",
+      "caption": "Quan sát mở đầu – hình 2.3",
+      "source": "TQ8",
+      "pdf": 16,
+      "bbox": [
+        308.0,
+        453.0,
+        504.0,
+        679.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-18-1.svg",
+      "caption": "Dao Đỏ: nẹp áo, tua trang trí – hình 2.4",
+      "source": "TQ8",
+      "pdf": 18,
+      "bbox": [
+        92.0,
+        85.0,
+        284.0,
+        235.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-18-2.svg",
+      "caption": "Dao Đỏ: gấu áo và dải hoạ tiết – hình 2.4",
+      "source": "TQ8",
+      "pdf": 18,
+      "bbox": [
+        302.0,
+        85.0,
+        493.0,
+        235.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-18-3.svg",
+      "caption": "Dao Đỏ: hoa văn ống quần – hình 2.4",
+      "source": "TQ8",
+      "pdf": 18,
+      "bbox": [
+        92.0,
+        254.0,
+        284.0,
+        404.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-18-4.svg",
+      "caption": "Dao Đỏ: dải hoa văn – hình 2.4",
+      "source": "TQ8",
+      "pdf": 18,
+      "bbox": [
+        302.0,
+        254.0,
+        493.0,
+        404.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-19-1.svg",
+      "caption": "Dao Tiền: chi tiết hoa văn – hình 2.5",
+      "source": "TQ8",
+      "pdf": 19,
+      "bbox": [
+        280.0,
+        435.0,
+        371.0,
+        538.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-19-2.svg",
+      "caption": "Dao Tiền: trang phục trong ảnh nguồn – hình 2.5",
+      "source": "TQ8",
+      "pdf": 19,
+      "bbox": [
+        377.0,
+        435.0,
+        503.0,
+        538.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-19-3.svg",
+      "caption": "Dao Tiền: hoạ tiết thêu – hình 2.5",
+      "source": "TQ8",
+      "pdf": 19,
+      "bbox": [
+        280.0,
+        543.0,
+        503.0,
+        656.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-20-1.svg",
+      "caption": "Mông Hoa: dải hoa văn – hình 2.6",
+      "source": "TQ8",
+      "pdf": 20,
+      "bbox": [
+        89.0,
+        480.0,
+        290.0,
+        659.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-20-2.svg",
+      "caption": "Mông Hoa: váy áo trong ảnh nguồn – hình 2.6",
+      "source": "TQ8",
+      "pdf": 20,
+      "bbox": [
+        309.0,
+        479.0,
+        513.0,
+        657.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-21-1.svg",
+      "caption": "Pà Thẻn: khung cửi và trang phục – hình 2.7",
+      "source": "TQ8",
+      "pdf": 21,
+      "bbox": [
+        86.0,
+        392.0,
+        296.0,
+        518.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-21-2.svg",
+      "caption": "Pà Thẻn: thực hành dệt – hình 2.7",
+      "source": "TQ8",
+      "pdf": 21,
+      "bbox": [
+        296.0,
+        392.0,
+        495.0,
+        518.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-21-3.svg",
+      "caption": "Pà Thẻn: chi tiết trang phục – hình 2.7",
+      "source": "TQ8",
+      "pdf": 21,
+      "bbox": [
+        86.0,
+        518.0,
+        296.0,
+        635.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-21-4.svg",
+      "caption": "Pà Thẻn: trang phục trong sinh hoạt – hình 2.7",
+      "source": "TQ8",
+      "pdf": 21,
+      "bbox": [
+        296.0,
+        518.0,
+        495.0,
+        635.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-23-1.svg",
+      "caption": "Nùng: chi tiết thêu – hình 2.8",
+      "source": "TQ8",
+      "pdf": 23,
+      "bbox": [
+        78.0,
+        88.0,
+        210.0,
+        260.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-23-2.svg",
+      "caption": "Nùng: hoa văn trên vải – hình 2.8",
+      "source": "TQ8",
+      "pdf": 23,
+      "bbox": [
+        222.0,
+        88.0,
+        352.0,
+        260.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-23-3.svg",
+      "caption": "Nùng: người thực hành trong ảnh nguồn – hình 2.8",
+      "source": "TQ8",
+      "pdf": 23,
+      "bbox": [
+        374.0,
+        88.0,
+        500.0,
+        260.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-23-4.svg",
+      "caption": "Nùng: trang phục và trang sức – hình 2.8",
+      "source": "TQ8",
+      "pdf": 23,
+      "bbox": [
+        78.0,
+        273.0,
+        264.0,
+        412.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-23-5.svg",
+      "caption": "Nùng: sinh hoạt cộng đồng – hình 2.8",
+      "source": "TQ8",
+      "pdf": 23,
+      "bbox": [
+        278.0,
+        273.0,
+        500.0,
+        412.0
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

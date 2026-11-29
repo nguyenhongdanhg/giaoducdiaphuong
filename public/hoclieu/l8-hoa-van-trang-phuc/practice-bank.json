@@ -1,0 +1,73 @@
+{
+  "questions": [
+    {
+      "id": "quiz-sap-ong",
+      "type": "single",
+      "q": "Trong bài, sự kết hợp in sáp ong, cắt may, thêu và nhuộm chàm được nhấn mạnh ở ví dụ nào?",
+      "options": [
+        "Dao Tiền",
+        "Nùng",
+        "Không có ví dụ nào"
+      ],
+      "answer": 0,
+      "source": "TQ8, tr. 17 (PDF20)",
+      "explain": "Bài nhấn tổ hợp kĩ thuật ở Dao Tiền; không kết luận cộng đồng khác không dùng sáp ong."
+    },
+    {
+      "id": "quiz-ghep-y-nghia",
+      "type": "match",
+      "q": "Ghép ý nghĩa hoạ tiết Pà Thẻn theo bài đọc.",
+      "items": [
+        "Hình chó",
+        "Hình cầu",
+        "Hình nhà",
+        "Quả trám"
+      ],
+      "choices": [
+        "Tình yêu",
+        "Cuộc sống tích cực, trong sạch",
+        "Tương trợ, bảo vệ",
+        "Hạnh phúc, hi sinh"
+      ],
+      "answer": [
+        "2",
+        "0",
+        "3",
+        "1"
+      ],
+      "source": "TQ8, tr. 19 (PDF22)",
+      "explain": "Đây là cách giải thích của nguồn về ví dụ Pà Thẻn, không phải quy tắc chung."
+    },
+    {
+      "id": "quiz-doc-nguon",
+      "type": "tf",
+      "q": "Cách đọc nào có căn cứ?",
+      "items": [
+        "Thấy hình giống nhau có thể gán cùng ý nghĩa cho mọi dân tộc.",
+        "Các con số về mẫu váy Dao Tiền là mô tả mẫu nguồn."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "TQ8, tr. 17–20 (PDF20–23)",
+      "explain": "Cần xét cộng đồng, mẫu và nguồn diễn giải."
+    },
+    {
+      "id": "quiz-bao-ton",
+      "type": "multiple",
+      "q": "Chọn những việc phù hợp khi giới thiệu trang phục.",
+      "options": [
+        "Ghi nguồn ảnh và hỏi người thực hành",
+        "Xin phép dùng trang phục mượn",
+        "Gán tên dân tộc cho một người chỉ từ quần áo"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ8, tr. 21 (PDF24)",
+      "explain": "Tôn trọng người thực hành và phân biệt mẫu trang phục với danh tính cá nhân."
+    }
+  ]
+}

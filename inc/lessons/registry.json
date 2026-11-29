@@ -1479,6 +1479,22 @@
       "enabled": true,
       "topic_id": "L8-phongtuc",
       "order": 2
+    },
+    {
+      "key": "l8-hoa-van-trang-phuc",
+      "grade": 8,
+      "group": "L8-trangphuc",
+      "title": "Hoa văn trên trang phục truyền thống",
+      "asset_path": "/hoclieu/l8-hoa-van-trang-phuc/",
+      "renderer": "structured",
+      "replace_title_pattern": "Hoa văn trên trang phục truyền thống",
+      "source_units": [
+        "TQ8.2"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L8-trangphuc",
+      "order": 3
     }
   ]
 }

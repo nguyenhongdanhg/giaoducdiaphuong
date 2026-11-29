@@ -1,0 +1,673 @@
+{
+  "schema": 2,
+  "key": "l8-hoa-van-trang-phuc",
+  "grade": 8,
+  "title": "Hoa văn trên trang phục truyền thống",
+  "topic_id": "L8-trangphuc",
+  "category": "",
+  "subtitle": "Từ hình, màu, kĩ thuật đến ý nghĩa và trao truyền tri thức.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ8",
+      "unit": "TQ8.2",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 8",
+      "pages": "13–21",
+      "pdf": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận biết đặc điểm, kĩ thuật và ý nghĩa một số hoa văn; giới thiệu nghệ thuật trang trí trang phục; đề xuất việc bảo tồn, phát huy bằng hành động phù hợp.",
+          "source": "TQ8, tr. 13 (PDF16)"
+        },
+        {
+          "id": "quan-sat-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-16-1.svg",
+              "caption": "Quan sát mở đầu – hình 2.1",
+              "source": "TQ8",
+              "pdf": 16,
+              "bbox": [
+                135.0,
+                453.0,
+                294.0,
+                556.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-16-2.svg",
+              "caption": "Quan sát mở đầu – hình 2.2",
+              "source": "TQ8",
+              "pdf": 16,
+              "bbox": [
+                135.0,
+                579.0,
+                294.0,
+                681.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-16-3.svg",
+              "caption": "Quan sát mở đầu – hình 2.3",
+              "source": "TQ8",
+              "pdf": 16,
+              "bbox": [
+                308.0,
+                453.0,
+                504.0,
+                679.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "quan-sat-mo-dau",
+          "type": "question",
+          "text": "Quan sát ba ảnh mở đầu: dự đoán trang phục của cộng đồng nào, dùng hoạ tiết gì; nêu dấu hiệu nhìn thấy rồi đối chiếu với bài đọc. Không kết luận danh tính một người chỉ từ trang phục.",
+          "source": "TQ8, tr. 13 (PDF16)"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "khai-quat",
+          "type": "p",
+          "text": "Hoa văn lưu giữ dấu ấn lịch sử, đời sống, tín ngưỡng, thẩm mĩ và quan hệ với thiên nhiên; thể hiện tài năng người làm và tri thức cộng đồng. Cách tạo hình, phối màu khác nhau giữa nhóm, địa phương, người thực hành. Bài chọn ví dụ từ địa bàn Tuyên Quang trước sắp xếp, không phải danh mục đầy đủ toàn tỉnh hiện nay.",
+          "source": "TQ8, tr. 14 (PDF17)"
+        },
+        {
+          "id": "ki-thuat",
+          "type": "p",
+          "text": "Dệt, thêu bằng chỉ màu, ghép vải, vẽ hoặc in sáp ong, nhuộm tạo nên những cách trang trí đa dạng. Nguồn nhắc các màu đen, xanh, vàng, đỏ, trắng; không coi đó là giới hạn màu cho mọi trang phục. Hoa văn mô phỏng động vật, cây cối, hình học, cảnh vật và chứa những cách diễn giải văn hoá.",
+          "source": "TQ8, tr. 14 (PDF17)"
+        },
+        {
+          "id": "dao-nhom",
+          "type": "p",
+          "text": "Nguồn kể các nhóm Dao Đỏ, Dao Tiền, Dao Áo Dài, Dao Coóc Mùn, Lô Gang, Thanh Y, Coóc Ngáng, Quần Trắng, Quần Chẹt và chọn hai nhóm đầu để tìm hiểu. Đây là cách gọi, phạm vi của tài liệu nguồn; không suy thành bảng phân loại duy nhất hoặc hiện trạng dân số.",
+          "source": "TQ8, tr. 14 (PDF17)"
+        },
+        {
+          "id": "dao-do",
+          "type": "p",
+          "text": "Trang phục phụ nữ Dao Đỏ có áo, yếm, quần, khăn, thắt lưng và trang sức; nguồn còn nhắc váy trong phần giới thiệu. Đỏ nổi bật cùng xanh, trắng, vàng, đen, gắn mong ước hạnh phúc, may mắn. Tua len ba màu với đỏ chủ đạo gắn tà áo, mũ cô dâu, vòng cổ; hoạ tiết chữ vạn, gấp khúc, cây thông. Cổ và thân yếm có hoa bạc, hoa tám cánh, khuy chữ nhật chạm hình kỉ hà.",
+          "source": "TQ8, tr. 15 (PDF18)"
+        },
+        {
+          "id": "dao-do-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-18-1.svg",
+              "caption": "Dao Đỏ: nẹp áo, tua trang trí – hình 2.4",
+              "source": "TQ8",
+              "pdf": 18,
+              "bbox": [
+                92.0,
+                85.0,
+                284.0,
+                235.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-18-2.svg",
+              "caption": "Dao Đỏ: gấu áo và dải hoạ tiết – hình 2.4",
+              "source": "TQ8",
+              "pdf": 18,
+              "bbox": [
+                302.0,
+                85.0,
+                493.0,
+                235.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-18-3.svg",
+              "caption": "Dao Đỏ: hoa văn ống quần – hình 2.4",
+              "source": "TQ8",
+              "pdf": 18,
+              "bbox": [
+                92.0,
+                254.0,
+                284.0,
+                404.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-18-4.svg",
+              "caption": "Dao Đỏ: dải hoa văn – hình 2.4",
+              "source": "TQ8",
+              "pdf": 18,
+              "bbox": [
+                302.0,
+                254.0,
+                493.0,
+                404.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "dao-do-vi-tri",
+          "type": "table",
+          "head": [
+            "Vị trí trong ví dụ",
+            "Hoạ tiết và ý nghĩa được nguồn giải thích"
+          ],
+          "rows": [
+            [
+              "Nẹp ngực, tà áo, đầu ống tay",
+              "Dấu chân hổ, răng cưa, quả trám, thập ngoặc; mong cuộc sống phú quý, hạnh phúc, gia đình khoẻ mạnh."
+            ],
+            [
+              "Hai đầu dây lưng",
+              "Chữ vạn, dấu chân hổ, cây thông, thập ngoặc, hình người mặc váy."
+            ],
+            [
+              "Nửa dưới ống quần",
+              "Vuông, chữ nhật đỏ – vàng – trắng, cây thông, chữ vạn; cách thêu cầu kì, tỉ mỉ."
+            ],
+            [
+              "Khăn đội đầu",
+              "Tam giác, quả trám mô phỏng cối giã gạo bằng sức nước; ước mùa màng bội thu, đủ gạo."
+            ]
+          ],
+          "source": "TQ8, tr. 16 (PDF19)"
+        },
+        {
+          "id": "dao-do-di-san",
+          "type": "source_note",
+          "text": "Sách ghi nghệ thuật trang trí trang phục Dao Đỏ được ghi danh di sản văn hoá phi vật thể quốc gia năm 2019. Bài chưa đối chiếu quyết định gốc và phạm vi cộng đồng được ghi danh; giữ đây là thông tin nguồn cần xác minh, không dùng làm đáp án hay coi toàn bộ trang phục Dao đều được ghi danh.",
+          "source": "TQ8, tr. 16 (PDF19)"
+        },
+        {
+          "id": "dao-tien",
+          "type": "p",
+          "text": "Nguồn mô tả khăn vấn, áo, dây lưng, váy, xà cạp, trang sức vàng hoặc bạc. Khăn trắng khoảng một sải có hoa ở hai đầu, cườm xanh lam hoặc xanh ngọc, chỉ đỏ. Áo chàm đen dài tới nửa đùi, xẻ tà; vạt, gấu, tay có các đường chỉ màu song song; lưng và chân vạt có dấu nhân, chữ thập, con vật, cây thông. Hai hàng hoạ tiết con chó, con lừa dọc sống áo; xâu tiền xu và tua đỏ đính ở lưng.",
+          "source": "TQ8, tr. 16–17 (PDF19–20)"
+        },
+        {
+          "id": "dao-tien-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-19-1.svg",
+              "caption": "Dao Tiền: chi tiết hoa văn – hình 2.5",
+              "source": "TQ8",
+              "pdf": 19,
+              "bbox": [
+                280.0,
+                435.0,
+                371.0,
+                538.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-19-2.svg",
+              "caption": "Dao Tiền: trang phục trong ảnh nguồn – hình 2.5",
+              "source": "TQ8",
+              "pdf": 19,
+              "bbox": [
+                377.0,
+                435.0,
+                503.0,
+                538.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-19-3.svg",
+              "caption": "Dao Tiền: hoạ tiết thêu – hình 2.5",
+              "source": "TQ8",
+              "pdf": 19,
+              "bbox": [
+                280.0,
+                543.0,
+                503.0,
+                656.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "dao-tien-vay",
+          "type": "p",
+          "text": "Váy quây ngắn đến gối, xoè rộng, nửa trên chàm đen, nửa dưới có hoa văn xanh lơ in sáp. Mẫu sách tả ba phần: đường tròn đồng xu chia sáu phần; chín đường kẻ trắng song song; ô vuông, tam giác, chữ nhật và gấp khúc nối tiếp. Nghệ thuật in sáp ong kết hợp cắt may, thêu, nhuộm chàm tạo giá trị sử dụng và thẩm mĩ. Các số đếm chỉ mô tả mẫu nguồn, không là chuẩn mọi bộ váy.",
+          "source": "TQ8, tr. 17 (PDF20)"
+        },
+        {
+          "id": "dao-tien-y-nghia",
+          "type": "p",
+          "text": "Theo cách diễn giải trong bài đọc, thập ngoặc gắn quan niệm được thần linh phù trợ; cây thông gợi giai đoạn văn hoá chuyển từ vùng sông nước lên miền núi. Đây là ý nghĩa văn hoá được nguồn kể, không phải bằng chứng rằng hoạ tiết có năng lực bảo vệ thực tế hay kết luận lịch sử di cư đã được kiểm chứng riêng.",
+          "source": "TQ8, tr. 17 (PDF20)"
+        },
+        {
+          "id": "mong-hoa",
+          "type": "p",
+          "text": "Nguồn nêu Mông Trắng, Mông Hoa, Mông Đen với cách phối màu, hoa văn khác nhau. Ví dụ nữ phục Mông Hoa có khăn, áo, váy, tấm che trước váy, thắt lưng, xà cạp; đỏ, hồng, vàng, cam, trắng nổi bật. Vẽ sáp ong, thêu, ghép vải, phối màu tạo hình bông hoa, ô chéo, chữ nhật, vuông, thập; dải chữ nhật xen hoa thêu lớn và đường zích zắc gợi đồi núi. Các hình mô phỏng thiên nhiên, gửi ước vọng gia đình hạnh phúc, mùa màng bội thu.",
+          "source": "TQ8, tr. 17–18 (PDF20–21)"
+        },
+        {
+          "id": "mong-hoa-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-20-1.svg",
+              "caption": "Mông Hoa: dải hoa văn – hình 2.6",
+              "source": "TQ8",
+              "pdf": 20,
+              "bbox": [
+                89.0,
+                480.0,
+                290.0,
+                659.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-20-2.svg",
+              "caption": "Mông Hoa: váy áo trong ảnh nguồn – hình 2.6",
+              "source": "TQ8",
+              "pdf": 20,
+              "bbox": [
+                309.0,
+                479.0,
+                513.0,
+                657.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "pa-then",
+          "type": "p",
+          "text": "Nữ phục Pà Thẻn có khăn, áo, thắt lưng, váy, yếm; sắc đỏ nóng nổi bật. Cấu trúc bộ phận tương đối đơn giản nhưng ghép các lớp vải phức tạp. Dệt, ghép vải, thêu chỉ màu phối hợp; tri thức được trao truyền bên khung cửi. Hình học, chữ A, thoi, núi, sao, mắt cua, hoa đầu chó, cầu, nhà, quả trám phong phú; nguồn nhấn hoa đầu chó đòi hỏi kiên trì và nhiều công sức.",
+          "source": "TQ8, tr. 18–19 (PDF21–22)"
+        },
+        {
+          "id": "pa-then-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-21-1.svg",
+              "caption": "Pà Thẻn: khung cửi và trang phục – hình 2.7",
+              "source": "TQ8",
+              "pdf": 21,
+              "bbox": [
+                86.0,
+                392.0,
+                296.0,
+                518.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-21-2.svg",
+              "caption": "Pà Thẻn: thực hành dệt – hình 2.7",
+              "source": "TQ8",
+              "pdf": 21,
+              "bbox": [
+                296.0,
+                392.0,
+                495.0,
+                518.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-21-3.svg",
+              "caption": "Pà Thẻn: chi tiết trang phục – hình 2.7",
+              "source": "TQ8",
+              "pdf": 21,
+              "bbox": [
+                86.0,
+                518.0,
+                296.0,
+                635.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-21-4.svg",
+              "caption": "Pà Thẻn: trang phục trong sinh hoạt – hình 2.7",
+              "source": "TQ8",
+              "pdf": 21,
+              "bbox": [
+                296.0,
+                518.0,
+                495.0,
+                635.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "pa-then-bo-cuc",
+          "type": "p",
+          "text": "Dải hoa văn ngang phân bố trên khăn, ngực áo, eo, gấu áo, khuỷu tay, thân váy. Hình người, chân chó, mắt cua, con nghé, sừng trâu làm điểm nhấn ở ngực, eo, hông váy; cây thông, cây cỏ, cây thuốc cũng gợi chất liệu tạo hình. Nguồn giải thích hình chó tượng trưng tương trợ, bảo vệ; cầu gợi tình yêu; nhà gợi hạnh phúc và hi sinh; quả trám gợi cuộc sống tích cực, trong sạch. Không tự gán ý nghĩa giống nhau cho hoạ tiết cùng tên của cộng đồng khác.",
+          "source": "TQ8, tr. 19 (PDF22)"
+        },
+        {
+          "id": "nung-pham-vi",
+          "type": "p",
+          "text": "Bài nguồn nêu người Nùng sống tập trung ở các huyện Sơn Dương, Chiêm Hoá, Yên Sơn (theo địa danh cũ trước sáp nhập). Đây là phạm vi mô tả của sách, không thay bằng các xã cùng tên và không suy thành phân bố dân cư hiện nay.",
+          "source": "TQ8, tr. 20 (PDF23)"
+        },
+        {
+          "id": "nung",
+          "type": "p",
+          "text": "Nữ phục Nùng trong ví dụ lấy chàm làm màu chủ đạo, ít trang trí nhưng tinh tế; các nhóm có khác biệt ở cổ, tay, màu vải. Nguồn liệt kê áo, váy, thắt lưng, mũ, túi vải thêu, trang sức bạc. Hoa văn tập trung ở mũ, cổ, nẹp, tay: hình tròn cân xứng gợi Mặt Trời, ngôi sao; vuông, quả trám xếp thành tam giác liền nhau. Khuy bạc hình bướm hai bên, gắn tua tam giác gợi ước mong hạnh phúc. Người làm tự khâu, thêu; giữ nghề góp phần bảo tồn văn hoá.",
+          "source": "TQ8, tr. 20–21 (PDF23–24)"
+        },
+        {
+          "id": "nung-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-23-1.svg",
+              "caption": "Nùng: chi tiết thêu – hình 2.8",
+              "source": "TQ8",
+              "pdf": 23,
+              "bbox": [
+                78.0,
+                88.0,
+                210.0,
+                260.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-23-2.svg",
+              "caption": "Nùng: hoa văn trên vải – hình 2.8",
+              "source": "TQ8",
+              "pdf": 23,
+              "bbox": [
+                222.0,
+                88.0,
+                352.0,
+                260.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-23-3.svg",
+              "caption": "Nùng: người thực hành trong ảnh nguồn – hình 2.8",
+              "source": "TQ8",
+              "pdf": 23,
+              "bbox": [
+                374.0,
+                88.0,
+                500.0,
+                260.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-23-4.svg",
+              "caption": "Nùng: trang phục và trang sức – hình 2.8",
+              "source": "TQ8",
+              "pdf": 23,
+              "bbox": [
+                78.0,
+                273.0,
+                264.0,
+                412.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-23-5.svg",
+              "caption": "Nùng: sinh hoạt cộng đồng – hình 2.8",
+              "source": "TQ8",
+              "pdf": 23,
+              "bbox": [
+                278.0,
+                273.0,
+                500.0,
+                412.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-dac-diem",
+          "type": "question",
+          "text": "Lập bảng đặc điểm hoa văn của Dao Đỏ, Dao Tiền, Mông Hoa, Pà Thẻn, Nùng: vị trí – loại hình – kĩ thuật – ý nghĩa theo nguồn. Phân biệt điều trực tiếp quan sát được và ý nghĩa cần người thực hành hoặc tài liệu giải thích.",
+          "source": "TQ8, tr. 21 (PDF24)"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "y-nghia",
+          "type": "question",
+          "text": "Nêu ý nghĩa một số hoạ tiết trong bài; ghi rõ cộng đồng, trang, cách diễn giải nguồn. Hoạ tiết giống hình không mặc nhiên cùng ý nghĩa.",
+          "source": "TQ8, tr. 21 (PDF24)"
+        },
+        {
+          "id": "gioi-thieu",
+          "type": "question",
+          "text": "Viết đoạn ngắn giới thiệu hoạ tiết trang phục của một cộng đồng: màu, vị trí, kĩ thuật, ý nghĩa, nguồn ảnh; không biến lựa chọn mẫu thành nhận xét hơn kém giữa các cộng đồng.",
+          "source": "TQ8, tr. 21 (PDF24)"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "tim-hieu-khac",
+          "type": "question",
+          "text": "Tìm hiểu hoa văn trang phục của các cộng đồng khác tại địa phương qua người thực hành, bảo tàng hoặc tài liệu có nguồn; ghi người cung cấp, nơi và thời điểm, không tự gán tên từ ảnh.",
+          "source": "TQ8, tr. 21 (PDF24)"
+        },
+        {
+          "id": "bao-ton",
+          "type": "question",
+          "text": "Chia sẻ việc bảo tồn, phát triển: học kĩ thuật có hướng dẫn, tôn trọng ý nghĩa, bảo quản trang phục, ghi nguồn, xin phép chụp và sử dụng hình ảnh; giới thiệu người thực hành.",
+          "source": "TQ8, tr. 21 (PDF24)"
+        },
+        {
+          "id": "trinh-dien",
+          "type": "question",
+          "text": "Mỗi tổ chọn một đến hai bộ trang phục phù hợp để giới thiệu, trình diễn với sự đồng ý của người cho mượn. Thuyết minh tên mẫu, cộng đồng, hoạ tiết và nguồn; có thể trình bày hồ sơ ảnh khi không có trang phục, không ép mua hoặc mượn đồ quý.",
+          "source": "TQ8, tr. 21 (PDF24)"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-sap-ong",
+      "type": "single",
+      "q": "Trong bài, sự kết hợp in sáp ong, cắt may, thêu và nhuộm chàm được nhấn mạnh ở ví dụ nào?",
+      "options": [
+        "Dao Tiền",
+        "Nùng",
+        "Không có ví dụ nào"
+      ],
+      "answer": 0,
+      "source": "TQ8, tr. 17 (PDF20)",
+      "explain": "Bài nhấn tổ hợp kĩ thuật ở Dao Tiền; không kết luận cộng đồng khác không dùng sáp ong."
+    },
+    {
+      "id": "quiz-ghep-y-nghia",
+      "type": "match",
+      "q": "Ghép ý nghĩa hoạ tiết Pà Thẻn theo bài đọc.",
+      "items": [
+        "Hình chó",
+        "Hình cầu",
+        "Hình nhà",
+        "Quả trám"
+      ],
+      "choices": [
+        "Tình yêu",
+        "Cuộc sống tích cực, trong sạch",
+        "Tương trợ, bảo vệ",
+        "Hạnh phúc, hi sinh"
+      ],
+      "answer": [
+        "2",
+        "0",
+        "3",
+        "1"
+      ],
+      "source": "TQ8, tr. 19 (PDF22)",
+      "explain": "Đây là cách giải thích của nguồn về ví dụ Pà Thẻn, không phải quy tắc chung."
+    },
+    {
+      "id": "quiz-doc-nguon",
+      "type": "tf",
+      "q": "Cách đọc nào có căn cứ?",
+      "items": [
+        "Thấy hình giống nhau có thể gán cùng ý nghĩa cho mọi dân tộc.",
+        "Các con số về mẫu váy Dao Tiền là mô tả mẫu nguồn."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "TQ8, tr. 17–20 (PDF20–23)",
+      "explain": "Cần xét cộng đồng, mẫu và nguồn diễn giải."
+    },
+    {
+      "id": "quiz-bao-ton",
+      "type": "multiple",
+      "q": "Chọn những việc phù hợp khi giới thiệu trang phục.",
+      "options": [
+        "Ghi nguồn ảnh và hỏi người thực hành",
+        "Xin phép dùng trang phục mượn",
+        "Gán tên dân tộc cho một người chỉ từ quần áo"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ8, tr. 21 (PDF24)",
+      "explain": "Tôn trọng người thực hành và phân biệt mẫu trang phục với danh tính cá nhân."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ hoa văn trang phục",
+    "prompt": "Nộp bảng so sánh năm ví dụ và đoạn giới thiệu một hoạ tiết kèm ảnh có nguồn. Ghi rõ phần quan sát, phần giải thích; kèm đề xuất bảo tồn hoặc kế hoạch trình diễn nhóm. Giáo viên đánh giá nội dung và căn cứ, không tự động chấm câu mở.",
+    "source": "TQ8, tr. 13–21",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq8-20-1.svg",
+    "caption": "Mông Hoa: dải hoa văn – hình 2.6",
+    "source": "TQ8",
+    "pdf": 20,
+    "bbox": [
+      89.0,
+      480.0,
+      290.0,
+      659.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ8.2",
+      "source_activity": "TQ8, tr. 13 (PDF16) · Quan sát ba ảnh mở đầu: dự đoán trang phục của cộng đồng nào, dùng hoạ tiết gì; ",
+      "target": "quan-sat-mo-dau",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.2",
+      "source_activity": "TQ8, tr. 21 (PDF24) · Lập bảng đặc điểm hoa văn của Dao Đỏ, Dao Tiền, Mông Hoa, Pà Thẻn, Nùng: vị trí ",
+      "target": "doc-dac-diem",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.2",
+      "source_activity": "TQ8, tr. 21 (PDF24) · Nêu ý nghĩa một số hoạ tiết trong bài; ghi rõ cộng đồng, trang, cách diễn giải n",
+      "target": "y-nghia",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.2",
+      "source_activity": "TQ8, tr. 21 (PDF24) · Viết đoạn ngắn giới thiệu hoạ tiết trang phục của một cộng đồng: màu, vị trí, kĩ",
+      "target": "gioi-thieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.2",
+      "source_activity": "TQ8, tr. 21 (PDF24) · Tìm hiểu hoa văn trang phục của các cộng đồng khác tại địa phương qua người thực",
+      "target": "tim-hieu-khac",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.2",
+      "source_activity": "TQ8, tr. 21 (PDF24) · Chia sẻ việc bảo tồn, phát triển: học kĩ thuật có hướng dẫn, tôn trọng ý nghĩa, ",
+      "target": "bao-ton",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.2",
+      "source_activity": "TQ8, tr. 21 (PDF24) · Mỗi tổ chọn một đến hai bộ trang phục phù hợp để giới thiệu, trình diễn với sự đ",
+      "target": "trinh-dien",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Đã đọc OCR toàn PDF16–24, đối chiếu scan PDF18–21,23 và ảnh tổng quan toàn chương; số in13–21.",
+    "Ghi danh Dao Đỏ năm2019 cần quyết định gốc; giữ trạng thái chờ xác minh.",
+    "Nguồn chương tổng hợp Địa chí Tuyên Quang (NXB Chính trị Quốc gia – Sự thật,2014), baotuyenquang.com.vn, tuyenquang.gov.vn; chưa coi các địa chỉ chung là nguồn cập nhật đã xác minh."
+  ]
+}

@@ -12,16 +12,18 @@
   "grade8": {
     "completed_source_units": [
       "TQ8.1",
-      "HG8.2"
+      "HG8.2",
+      "TQ8.2"
     ],
     "expected_units": 20,
     "lessons": [
       "l8-nhac-cu-truyen-thong",
-      "l8-phong-tuc-tap-quan"
+      "l8-phong-tuc-tap-quan",
+      "l8-hoa-van-trang-phuc"
     ],
     "status": "partial_pilot_test",
-    "figures": 17,
-    "questions": 7
+    "figures": 38,
+    "questions": 11
   },
   "pending_grades": [
     8,
@@ -30,8 +32,8 @@
     11
   ],
   "remaining_grade12": true,
-  "next_step": "TQ8.2 PDF16–24 dress patterns, then continue remaining units. Source offset TQ8 PDF-3, HG8 PDF same verified only for reviewed chapters. Do not assume later boundaries without checking.",
+  "next_step": "Read HG8.1 PDF5–11 and TQ8.3 PDF25–34 history units; no history content read yet. Grade8 only3/20 source units, full release stays disabled.",
   "production_deployment_verified": false,
   "source_access": "Source books and local work are currently in /workspace/scratch/c87f1cab3502; if unavailable, recover authorized Drive sources, not raw OCR in GitHub.",
-  "base_commit": "09bb12548477a1c1b1c877ab389219c95b068097"
+  "base_commit": "dad5664a9d01fefbaca68478f35efe89a0f9ecc9"
 }
