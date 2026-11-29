@@ -3,7 +3,7 @@ function ai_schema(): void {
  db()->exec("CREATE TABLE IF NOT EXISTS ai_settings (id INT PRIMARY KEY, api_secret TEXT, enabled TINYINT NOT NULL DEFAULT 0, model VARCHAR(100) NOT NULL, guidance TEXT, daily_limit INT NOT NULL DEFAULT 100)");
  db()->exec("CREATE TABLE IF NOT EXISTS ai_daily (day DATE PRIMARY KEY, calls INT NOT NULL DEFAULT 0)");
 }
-function ai_settings(): array {ai_schema();return db()->query("SELECT * FROM ai_settings WHERE id=1")->fetch()?:['api_secret'=>'','enabled'=>0,'model'=>'gpt-6.2-astra','guidance'=>'','daily_limit'=>100];}
+function ai_settings(): array {ai_schema();return db()->query("SELECT * FROM ai_settings WHERE id=1")->fetch()?:['api_secret'=>'','enabled'=>0,'model'=>'gpt-4.1-mini','guidance'=>'','daily_limit'=>100];}
 function ai_key(string $secret): string {return hash('sha256',DB_PASS.'|'.DB_NAME.'|gddp-ai-v1',true);}
 function ai_encrypt(string $value): string {$iv=random_bytes(12);$tag='';$ct=openssl_encrypt($value,'aes-256-gcm',ai_key(''),OPENSSL_RAW_DATA,$iv,$tag);if($ct===false)throw new RuntimeException('Không thể mã hóa khóa.');return base64_encode($iv.$tag.$ct);}
 function ai_decrypt(string $value): string {$raw=base64_decode($value,true);if(!$raw||strlen($raw)<29)return '';return openssl_decrypt(substr($raw,28),'aes-256-gcm',ai_key(''),OPENSSL_RAW_DATA,substr($raw,0,12),substr($raw,12,16))?:'';}
