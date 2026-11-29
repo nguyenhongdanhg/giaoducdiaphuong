@@ -62,10 +62,10 @@
     11
   ],
   "remaining_grade12": true,
-  "next_step": "Grade9 10/17 units,7remain: HG9.1/HG9.2+TQ9.3/TQ9.4history,HG9.3literature,HG9.4demography,HG9.5economy. Read source chapters and exact tables/maps before authoring. Grades10–11 and remaining12 pending.",
+  "next_step": "Grade9 11/17units,6remain:HG9.5economyPDF52–65 readOCR52–58;next59–65 and scan tables/maps. HistoryHG9.1/HG9.2+TQ9.3/TQ9.4,literatureHG9.3remain. Grades10–11 and remaining12 pending.",
   "production_deployment_verified": false,
   "source_access": "Source books and local work are currently in /workspace/scratch/c87f1cab3502; if unavailable, recover authorized Drive sources, not raw OCR in GitHub.",
-  "base_commit": "10a23e20be8aceaecccb41998a78b151fdf06245",
+  "base_commit": "df2434f7119cee2f6e4a7d23eb5671fc3f3a0434",
   "grade9": {
     "status": "partial_pilot_test",
     "completed_source_units": [
@@ -78,7 +78,8 @@
       "HG9.7",
       "TQ9.8",
       "HG9.8",
-      "TQ9.9"
+      "TQ9.9",
+      "HG9.4"
     ],
     "lessons": [
       "l9-ngon-ngu-dan-toc",
@@ -89,9 +90,10 @@
       "l9-doan-ket-doi-song-van-hoa",
       "l9-tri-an-nguoi-co-cong",
       "l9-phong-chong-mua-ban-nguoi",
-      "l9-bao-ve-moi-truong"
+      "l9-bao-ve-moi-truong",
+      "l9-dan-cu-lao-dong-do-thi"
     ],
-    "figures": 75,
-    "questions": 36
+    "figures": 82,
+    "questions": 40
   }
 }

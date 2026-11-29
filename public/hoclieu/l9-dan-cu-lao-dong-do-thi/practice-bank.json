@@ -1,0 +1,64 @@
+{
+  "questions": [
+    {
+      "id": "quiz-gia-tang",
+      "type": "single",
+      "q": "Dãy gia tăng tự nhiên trong bảng 1 có xu hướng nào?",
+      "options": [
+        "Giảm từ 1,82% xuống 1,38% qua các mốc",
+        "Tăng liên tục",
+        "Bằng tỉ suất xuất cư 5,4‰"
+      ],
+      "answer": 0,
+      "source": "HG9,tr.43,bảng1",
+      "explain": "Giữ đúng chỉ tiêu và đơn vị; dân số vẫn tăng."
+    },
+    {
+      "id": "quiz-that-nghiep",
+      "type": "tf",
+      "q": "Đọc bảng 5.",
+      "items": [
+        "Năm 2013 tỉ lệ nữ cao hơn nam.",
+        "Năm 2020 tỉ lệ thành thị cao hơn nông thôn.",
+        "Tỉ lệ thất nghiệp thấp tự chứng minh không có thiếu việc."
+      ],
+      "answer": [
+        "false",
+        "true",
+        "false"
+      ],
+      "source": "HG9,tr.47–48",
+      "explain": "2013:nữ 0,36<nam 0,43;2020:3,27>0,62; thiếu việc là chỉ tiêu khác."
+    },
+    {
+      "id": "quiz-pham-vi",
+      "type": "multiple",
+      "q": "Cách dùng tư liệu nào đúng?",
+      "options": [
+        "Giữ huyện 2020 là phạm vi cũ",
+        "Gán mật độ huyện cho xã cùng tên hiện nay",
+        "Đối chiếu số người và tỉ lệ, ghi mâu thuẫn",
+        "Coi mọi gia đình cùng dân tộc có cùng phong tục"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "source": "HG9,tr.42–51",
+      "explain": "Phạm vi thống kê và đa dạng nội bộ cần được tôn trọng."
+    },
+    {
+      "id": "quiz-dao-tao",
+      "type": "single",
+      "q": "Bảng 4 có tăng ở mọi mốc liên tiếp không?",
+      "options": [
+        "Không:10,8% năm 2011 xuống 9,0% năm 2013",
+        "Có, tất cả đều tăng",
+        "Không có số 2013"
+      ],
+      "answer": 0,
+      "source": "HG9,tr.47,bảng4",
+      "explain": "Xu hướng sau đó tăng không xoá lần giảm đầu dãy."
+    }
+  ]
+}

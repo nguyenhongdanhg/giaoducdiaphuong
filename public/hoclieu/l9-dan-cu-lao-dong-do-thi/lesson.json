@@ -1,0 +1,876 @@
+{
+  "schema": 2,
+  "key": "l9-dan-cu-lao-dong-do-thi",
+  "grade": 9,
+  "title": "Dân cư, lao động và đô thị hoá: đọc tư liệu Hà Giang",
+  "topic_id": "L9-dancu",
+  "category": "",
+  "subtitle": "Đọc bản đồ, sáu bảng số liệu và hồ sơ văn hoá theo đúng năm, phạm vi.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG9",
+      "unit": "HG9.4",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 9",
+      "pages": "41–51",
+      "pdf": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Trình bày dân số, dân tộc, phân bố, quần cư, lao động/việc làm và đô thị hoá từ nguồn; phân tích thuận lợi/khó khăn đối với kinh tế, xã hội, tài nguyên, môi trường; liên hệ địa phương và viết hồ sơ một dân tộc có nguồn, đề xuất bảo tồn.",
+          "source": "HG9, tr.41"
+        },
+        {
+          "id": "anh-mo-dau",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-41-1.svg",
+              "caption": "Ảnh mở đầu về sinh hoạt cư dân trong tư liệu. Ảnh: Thanh Hải. Không xác định dân tộc của cá nhân chỉ từ ngoại hình.",
+              "source": "HG9",
+              "pdf": 41,
+              "bbox": [
+                314.0,
+                581.0,
+                499.8,
+                705.4
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Quan sát tư liệu, chia sẻ hiểu biết về cư dân/văn hoá. Nếu nhận diện trang phục hay dân tộc, cần căn cứ chú thích và nguồn, không suy từ ngoại hình của người trong ảnh.",
+          "source": "HG9, tr.41"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "pham-vi",
+          "type": "p",
+          "text": "1. Dân cư. Các bảng, bản đồ phản ánh tỉnh Hà Giang trước sáp nhập, chủ yếu 2010–2020. Tên huyện/thành phố trong số liệu giữ phạm vi thống kê lịch sử, không đổi sang xã cùng tên và không cộng với tỉnh cũ khác thành hiện trạng.",
+          "source": "HG9, tr.42–48"
+        },
+        {
+          "id": "ban-do",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-42-1.svg",
+              "caption": "Hình 1. Bản đồ dân cư Hà Giang năm 2020. Địa giới tỉnh/huyện và số liệu theo thời điểm nguồn; không là ranh giới hành chính hiện hành.",
+              "source": "HG9",
+              "pdf": 42,
+              "bbox": [
+                48.0,
+                91.0,
+                503.0,
+                700.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "quy-mo",
+          "type": "table",
+          "head": [
+            "Chỉ tiêu",
+            "2011",
+            "2013",
+            "2015",
+            "2017",
+            "2020"
+          ],
+          "rows": [
+            [
+              "Dân số (người)",
+              "749.537",
+              "778.958",
+              "806.702",
+              "833.692",
+              "870.240"
+            ],
+            [
+              "Gia tăng tự nhiên (%)",
+              "1,82",
+              "1,72",
+              "1,62",
+              "1,52",
+              "1,38"
+            ]
+          ],
+          "source": "HG9, tr.43,bảng1"
+        },
+        {
+          "id": "gia-tang",
+          "type": "p",
+          "text": "Dân số tăng qua các mốc bảng, gia tăng tự nhiên giảm. Nguồn so với mức cả nước và liên hệ áp lực việc làm, nâng chất lượng sống khi phát triển kinh tế chưa tương xứng; chưa có chuỗi cả nước trong bảng để kiểm tra mọi năm. Năm 2020, tỉ suất xuất cư được sách ghi 5,4‰; riêng số xuất cư không đủ kết luận mức nhập cư, di cư ròng hoặc mọi nguyên nhân “thiếu thu hút”.",
+          "source": "HG9, tr.43"
+        },
+        {
+          "id": "hoi-quy-mo",
+          "type": "question",
+          "text": "Nhận xét quy mô và biến động gia tăng tự nhiên từ bảng 1; phân biệt phần trăm với phần nghìn, dân số và tỉ lệ.",
+          "source": "HG9, tr.43"
+        },
+        {
+          "id": "co-cau",
+          "type": "p",
+          "text": "Nguồn nêu năm 2019 có 529.363 người trong độ tuổi lao động, chiếm 60,8%; nam 50,5%, nữ 49,5% (đoạn giới chưa rõ kì riêng); năm 2020 nông thôn 84%, thành thị 16%. Trong độ tuổi lao động không đồng nghĩa lực lượng lao động hoặc số đang có việc. Nhận định so sánh giới cả nước trong nguồn chưa kèm mốc/bảng đối chiếu.",
+          "source": "HG9, tr.43"
+        },
+        {
+          "id": "khac-chi-tieu",
+          "type": "source_note",
+          "text": "Tỉ lệ 60,8% và số 529.363 ở đoạn năm 2019 cần kiểm tra niên giám gốc; phần lao động 2020 cũng dùng 60,8% cho lực lượng lao động. Không tự đồng nhất hai chỉ tiêu khác nhau hoặc chuyển năm.",
+          "source": "HG9, tr.43,47"
+        },
+        {
+          "id": "hoi-co-cau",
+          "type": "question",
+          "text": "Trình bày nét nổi bật cơ cấu dân cư trong nguồn và cơ hội/thách thức; ghi rõ chỉ tiêu, năm và điểm chưa xác minh.",
+          "source": "HG9, tr.43"
+        },
+        {
+          "id": "dan-toc",
+          "type": "p",
+          "text": "1.1. Dân tộc và cư trú. Sách nêu 19 dân tộc cùng sống, đa dạng ẩm thực, trang phục, lễ hội, tập quán. Ngoài các nhóm trong bảng còn kể Pà Thẻn, Cờ Lao, Lô Lô, Bố Y, Phù Lá, Pu Péo, Mường, Sán Chay, Thái, Sán Dìu… Danh mục mang bối cảnh nguồn, không tự khẳng định số dân tộc hiện tại tỉnh mới.",
+          "source": "HG9, tr.44"
+        },
+        {
+          "id": "dan-toc-2020",
+          "type": "table",
+          "head": [
+            "Dân tộc (tên bảng nguồn)",
+            "Số người",
+            "Tỉ lệ nguồn (%)"
+          ],
+          "rows": [
+            [
+              "Mông",
+              "300.627",
+              "34,5"
+            ],
+            [
+              "Tày",
+              "196.541",
+              "22,6"
+            ],
+            [
+              "Dao",
+              "129.930",
+              "14,9"
+            ],
+            [
+              "Kinh",
+              "108.254",
+              "12,4"
+            ],
+            [
+              "Nùng",
+              "83.392",
+              "9,6"
+            ],
+            [
+              "Giáy",
+              "17.771",
+              "2,0"
+            ],
+            [
+              "La Chí",
+              "14.170",
+              "1,6"
+            ],
+            [
+              "Hoa Hán",
+              "8.307",
+              "0,9"
+            ],
+            [
+              "Các dân tộc còn lại",
+              "11.248",
+              "1,5"
+            ]
+          ],
+          "source": "HG9, tr.44,bảng2; năm2020"
+        },
+        {
+          "id": "ti-le-dan-toc",
+          "type": "source_note",
+          "text": "Bản đồ và bảng 3 có số dân một số địa phương khác nhau (ví dụ thành phố 56.472 trên bản đồ,56.485 trong bảng). Chưa đồng nhất hai nguồn hình/bảng. Giữ các giá trị in bảng; một số tỉ lệ không khớp hoàn toàn với số người/tổng 870.240, đáng chú ý hàng còn lại 11.248 và 1,5%. Không tự sửa hay dùng hàng này làm bài tính tỉ lệ chắc chắn. “Hoa Hán” là nhãn nguồn, không tự tạo một dân tộc mới trong danh mục hiện hành.",
+          "source": "HG9, tr.42,44"
+        },
+        {
+          "id": "anh-le-hoi",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-44-1.svg",
+              "caption": "Hình 2. Nhảy lửa của người Pà Thẻn trong tư liệu. Ảnh: Nguyễn Quang Chung. Chỉ quan sát, không thực hành nhảy lửa.",
+              "source": "HG9",
+              "pdf": 44,
+              "bbox": [
+                115.5,
+                136.3,
+                433.0,
+                338.4
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "cu-tru",
+          "type": "p",
+          "text": "Nguồn mô tả Mông Trắng/Mông Hoa tại các vùng huyện Quản Bạ, Yên Minh, Đồng Văn, Mèo Vạc, Hoàng Su Phì, Xín Mần trước sáp nhập, xen cư với Dao, Lô Lô, Pu Péo, Cờ Lao, Tày, Nùng, Phù Lá… Người Tày được mô tả tại thung lũng, triền núi thấp gần nước; bản thường 15–20 nhà, có bản lớn hơn. Ví dụ Giáy tại Má Lé gần khu vực Lũng Cú; các mô tả không có nghĩa một dân tộc chỉ sống tại nơi đó hoặc mọi bản cùng quy mô.",
+          "source": "HG9, tr.44–45"
+        },
+        {
+          "id": "hoi-cu-tru",
+          "type": "question",
+          "text": "Nêu địa bàn cư trú của các nhóm được nguồn giới thiệu; nơi em sống có những dân tộc nào? Dùng tư liệu, trao đổi tự nguyện, không đoán hoặc thống kê cá nhân từ ngoại hình.",
+          "source": "HG9, tr.45"
+        },
+        {
+          "id": "quan-cu",
+          "type": "p",
+          "text": "1.2. Quần cư. Nông thôn chiếm phần lớn: bản làng, trồng ngô/hoa màu trên nương núi đá, lúa ruộng bậc thang ở núi đất/đồi thấp và ruộng thung lũng. Nguồn nói nhiều khu khoảng hơn 20 nhà nhưng đây không là chuẩn mọi bản. Thành thị chủ yếu tại thành phố Hà Giang cũ, nhà cửa tập trung trong thung lũng sông Lô, hạ tầng tương đối đầy đủ theo nhận định nguồn.",
+          "source": "HG9, tr.45"
+        },
+        {
+          "id": "anh-quan-cu",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-45-1.svg",
+              "caption": "Hình 3. Bản của người Mông trong tư liệu. Ảnh: Nguyễn Quang Chung.",
+              "source": "HG9",
+              "pdf": 45,
+              "bbox": [
+                45.4,
+                433.9,
+                269.4,
+                602.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg9-45-2.svg",
+              "caption": "Hình 4. Quang cảnh thành phố Hà Giang bên sông Lô, phạm vi trước sáp nhập. Nguồn: baohagiang.vn được sách dẫn.",
+              "source": "HG9",
+              "pdf": 45,
+              "bbox": [
+                279.1,
+                433.7,
+                499.9,
+                600.9
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-quan-cu",
+          "type": "question",
+          "text": "Xác định loại hình quần cư nơi sống, mô tả đặc điểm và căn cứ; phân biệt cảnh quan quan sát với phân loại hành chính có thời điểm.",
+          "source": "HG9, tr.45"
+        },
+        {
+          "id": "phan-bo",
+          "type": "table",
+          "head": [
+            "Đơn vị theo địa giới 2020",
+            "Dân số (người)",
+            "Mật độ (người/km²)"
+          ],
+          "rows": [
+            [
+              "Toàn tỉnh",
+              "870.240",
+              "110"
+            ],
+            [
+              "TP.Hà Giang",
+              "56.485",
+              "423"
+            ],
+            [
+              "Bắc Quang",
+              "120.076",
+              "109"
+            ],
+            [
+              "Quang Bình",
+              "62.561",
+              "80"
+            ],
+            [
+              "Vị Xuyên",
+              "112.838",
+              "76"
+            ],
+            [
+              "Bắc Mê",
+              "55.671",
+              "65"
+            ],
+            [
+              "Hoàng Su Phì",
+              "67.833",
+              "106"
+            ],
+            [
+              "Xín Mần",
+              "69.190",
+              "118"
+            ],
+            [
+              "Quản Bạ",
+              "54.421",
+              "101"
+            ],
+            [
+              "Yên Minh",
+              "99.639",
+              "129"
+            ],
+            [
+              "Đồng Văn",
+              "83.930",
+              "185"
+            ],
+            [
+              "Mèo Vạc",
+              "87.596",
+              "153"
+            ]
+          ],
+          "source": "HG9, tr.46,bảng3"
+        },
+        {
+          "id": "nhan-xet-phan-bo",
+          "type": "p",
+          "text": "Mật độ toàn tỉnh trong nguồn 110 người/km², thấp hơn mức cả nước 295 được đoạn dẫn; phân bố chênh lệch. Bắc Mê, Vị Xuyên, Quang Bình dưới 100; thành phố Hà Giang cũ cao nhất bảng 423. Địa hình, nước, giao thông, sinh kế và hạ tầng có thể được dùng làm giả thuyết giải thích nhưng cần chứng cứ cụ thể, không quy giản do phẩm chất dân cư.",
+          "source": "HG9, tr.46"
+        },
+        {
+          "id": "hoi-phan-bo",
+          "type": "question",
+          "text": "Dựa mục 4,bảng 3,bản đồ 1 nhận xét và giải thích phân bố; tra mật độ đơn vị lịch sử tương ứng nơi em sống, chỉ khu đông/thưa. Nếu không đủ thông tin đối chiếu phạm vi, ghi chưa xác định; không gán mật độ huyện 2020 cho xã hiện nay.",
+          "source": "HG9, tr.46"
+        },
+        {
+          "id": "lao-dong",
+          "type": "p",
+          "text": "2. Lao động, việc làm. Năm 2020 nguồn nêu 524.426 người đang làm việc,60,3% dân số;406.528 trong nông–lâm–thuỷ sản,77,5% lao động đang làm việc;429.936 làm nghề giản đơn. Lao động có kinh nghiệm nông nghiệp/nghề truyền thống, tập trung nông thôn; nam nhiều hơn nữ theo đoạn. Các chỉ tiêu khác nhau, không cộng chồng lấn.",
+          "source": "HG9, tr.47"
+        },
+        {
+          "id": "dao-tao",
+          "type": "table",
+          "head": [
+            "Năm",
+            "2011",
+            "2013",
+            "2015",
+            "2017",
+            "2020"
+          ],
+          "rows": [
+            [
+              "Lao động đang làm việc đã qua đào tạo (%)",
+              "10,8",
+              "9,0",
+              "9,2",
+              "12,5",
+              "12,8"
+            ]
+          ],
+          "source": "HG9, tr.47,bảng4"
+        },
+        {
+          "id": "hoi-lao-dong",
+          "type": "question",
+          "text": "Trình bày số lượng, chất lượng nguồn lao động; lao động nơi em chủ yếu thuộc lĩnh vực nào? Đề xuất cách nâng trình độ. Chuỗi đào tạo không tăng liên tục ở mọi mốc.",
+          "source": "HG9, tr.47"
+        },
+        {
+          "id": "viec-lam",
+          "type": "p",
+          "text": "Nguồn liên hệ dân số trẻ với nhu cầu tạo việc; nông nghiệp thời vụ làm thời gian nông nhàn/thiếu việc đáng chú ý. Tỉ lệ thất nghiệp thấp không đủ khẳng định ai cũng có việc đầy đủ. Nguồn nói thất nghiệp nữ thường cao hơn nam, nhưng bảng 2013 có chiều ngược; giữ ngoại lệ.",
+          "source": "HG9, tr.47–48"
+        },
+        {
+          "id": "that-nghiep",
+          "type": "table",
+          "head": [
+            "Năm",
+            "Tổng (%)",
+            "Nam (%)",
+            "Nữ (%)",
+            "Thành thị (%)",
+            "Nông thôn (%)"
+          ],
+          "rows": [
+            [
+              "2011",
+              "0,58",
+              "0,28",
+              "0,91",
+              "2,22",
+              "0,30"
+            ],
+            [
+              "2013",
+              "0,40",
+              "0,43",
+              "0,36",
+              "2,56",
+              "0,02"
+            ],
+            [
+              "2015",
+              "0,44",
+              "0,36",
+              "0,52",
+              "2,66",
+              "0,07"
+            ],
+            [
+              "2017",
+              "0,45",
+              "0,38",
+              "0,53",
+              "2,20",
+              "0,14"
+            ],
+            [
+              "2020",
+              "0,93",
+              "0,71",
+              "1,38",
+              "3,27",
+              "0,62"
+            ]
+          ],
+          "source": "HG9, tr.48,bảng5"
+        },
+        {
+          "id": "giai-phap-viec",
+          "type": "p",
+          "text": "Nguồn đề xuất luân/xen/gối vụ, nghề tiểu thủ công, chế biến nông sản tại chỗ, vận tải, thương mại và du lịch; đào tạo nghề giúp nâng chất lượng. Mỗi giải pháp cần phù hợp đất đai, thị trường, môi trường và điều kiện lao động, không phải bảo đảm có việc cho mọi người.",
+          "source": "HG9, tr.47–48"
+        },
+        {
+          "id": "hoi-viec-lam",
+          "type": "question",
+          "text": "Nhận xét thiếu việc nơi sống và đề xuất giải pháp có căn cứ; phân biệt thất nghiệp với thiếu việc, không thu thập hồ sơ riêng tư của người thất nghiệp.",
+          "source": "HG9, tr.48"
+        },
+        {
+          "id": "do-thi",
+          "type": "p",
+          "text": "3. Đô thị hoá. Nguồn mô tả đô thị quy mô nhỏ, lối sống thành thị xen nông thôn, tỉ lệ thành thị thấp, tập trung thành phố Hà Giang cũ và các thị trấn trước sáp nhập; so 16% với 36,8% cả nước nhưng chưa rõ mốc riêng của số so sánh. Không dùng cơ cấu hành chính mới để sửa chuỗi cũ.",
+          "source": "HG9, tr.48"
+        },
+        {
+          "id": "thanh-thi-nong-thon",
+          "type": "table",
+          "head": [
+            "Năm",
+            "Tổng (người)",
+            "Thành thị (người)",
+            "Thành thị (%)",
+            "Nông thôn (người)",
+            "Nông thôn (%)"
+          ],
+          "rows": [
+            [
+              "2010",
+              "737.768",
+              "105.186",
+              "14,26",
+              "632.582",
+              "85,74"
+            ],
+            [
+              "2015",
+              "806.702",
+              "120.937",
+              "15,0",
+              "685.765",
+              "85,0"
+            ],
+            [
+              "2017",
+              "833.692",
+              "125.248",
+              "14,99",
+              "708.444",
+              "85,01"
+            ],
+            [
+              "2020",
+              "870.240",
+              "137.890",
+              "16,0",
+              "732.350",
+              "84,0"
+            ]
+          ],
+          "source": "HG9, tr.48,bảng6"
+        },
+        {
+          "id": "ti-le-do-thi",
+          "type": "source_note",
+          "text": "Các tỉ lệ bảng 6 giữ nguyên bản in; một số không khớp phép chia số dân tương ứng (ví dụ 2017), cần niên giám gốc. Không tự thay tỉ lệ hoặc dùng sai khác làm đáp án tính toán.",
+          "source": "HG9, tr.48"
+        },
+        {
+          "id": "hoi-do-thi",
+          "type": "question",
+          "text": "Nêu đặc điểm đô thị hoá từ tư liệu; kể các đơn vị lịch sử có dân thành thị nhiều/ít dựa bản đồ và bảng, ghi rõ đang đọc số lượng hay tỉ trọng.",
+          "source": "HG9, tr.49"
+        },
+        {
+          "id": "ho-so-van-hoa",
+          "type": "p",
+          "text": "4. Tư liệu tham khảo cho báo cáo. Các hồ sơ dưới đây là mô tả khái quát của sách; không phải quy tắc cư xử bắt buộc hoặc đại diện mọi gia đình, mọi thời điểm. Kiểm tra với chủ thể văn hoá và nguồn chuyên môn, tôn trọng sự đa dạng, quyền tự quyết, bình đẳng.",
+          "source": "HG9, tr.49–51"
+        },
+        {
+          "id": "tham-khao-mong",
+          "type": "table",
+          "head": [
+            "Mảng hồ sơ Mông theo nguồn",
+            "Thông tin và giới hạn"
+          ],
+          "rows": [
+            [
+              "Tên/ngôn ngữ/cư trú",
+              "Các tên nguồn: Mông Đơ (Trắng), Mông Lềnh (Hoa), Mông Sí (Đỏ), Mông Đú (Đen), Mông Súa (Mông Mán); nhóm Mông–Dao, tập trung miền núi cao. Các tên/nhánh cần chuyên gia đối chiếu, không dùng tự gán căn cước."
+            ],
+            [
+              "Kinh tế",
+              "Nguồn kể nương rẫy, ngô, lúa nương/lúa mạch, ruộng bậc thang tại một số nơi; lanh dệt vải, dược liệu; nuôi trâu, bò, ngựa, chó, gà. Mô tả du canh và phân công giới là tư liệu lịch sử, không đồng nhất sinh kế hiện nay hoặc coi vai trò nam/nữ cố định."
+            ],
+            [
+              "Cộng đồng",
+              "Nguồn kể quan hệ dòng họ, giúp đỡ nhau, cư trú gần và trưởng họ lo việc chung; nếp sống có biến đổi, không mọi dòng họ/nhà giống nhau."
+            ],
+            [
+              "Hôn nhân",
+              "Tư liệu kể tự chọn bạn, tránh người cùng dòng họ, một hình thức “háy pừ” được đoạn mô tả là đôi bên hẹn và cha mẹ thuận tình; nhận định vợ chồng ít li hôn mang tính khái quát. Đây không thay quy định pháp luật hoặc cho phép ép buộc; không tái hiện kéo/bắt người."
+            ],
+            [
+              "Văn hoá",
+              "Nguồn nói Tết tháng 12 dương lịch, ba ngày không rau, khèn/đàn môi gọi bạn và ca ngợi quê hương. Lịch, kiêng và thực hành có khác biệt, cần đối chiếu cụ thể, không chấm toàn dân tộc theo một mô tả."
+            ],
+            [
+              "Nhà",
+              "Mẫu ba gian, không chái, khung gỗ/cột–xà; giữa đặt bàn thờ và sinh hoạt, hai bên theo cách phân không gian nguồn; bếp lò, chuồng trước nhà. Là ví dụ kiến trúc, không là yêu cầu vệ sinh hoặc phân vai giới hiện nay."
+            ],
+            [
+              "Trang phục",
+              "Vải lanh, nhuộm, vẽ sáp ong, thêu, ghép, dệt hoa văn, váy rộng; hình thức nam/nữ và nhóm địa phương đa dạng."
+            ]
+          ],
+          "source": "HG9, tr.49–50"
+        },
+        {
+          "id": "anh-theu",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-50-1.svg",
+              "caption": "Hình 5. Thêu hoa văn trang phục Mông trong tư liệu. Ảnh: Bùi Đức Tân.",
+              "source": "HG9",
+              "pdf": 50,
+              "bbox": [
+                138.2,
+                539.6,
+                410.3,
+                711.1
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "tham-khao-tay",
+          "type": "table",
+          "head": [
+            "Mảng hồ sơ Tày theo nguồn",
+            "Thông tin và giới hạn"
+          ],
+          "rows": [
+            [
+              "Tên/ngôn ngữ",
+              "Thổ, Ngạn, Phén, Thu Lao, Pa Dí là các tên nguồn liệt kê; nhóm Tày–Thái. Phân loại/tên tự gọi cần đối chiếu chuyên môn, không gán cho cá nhân."
+            ],
+            [
+              "Kinh tế/cư trú",
+              "Lúa, ngô, khoai, rau quả; bản ven suối/chân núi/thung lũng, tên theo địa hình, bản 15–20 nhà hoặc lớn chia xóm. Là mô tả truyền thống, không giới hạn nghề hiện nay."
+            ],
+            [
+              "Gia đình",
+              "Nguồn có nhận định quý con trai, quy định thành viên, ít li hôn và “không còn ở rể”. Những nhận định rộng chưa có phạm vi khảo sát, không coi là chuẩn của mọi gia đình hay lí do coi nhẹ con gái."
+            ],
+            [
+              "Văn hoá",
+              "Thơ, ca, múa, tục ngữ/ca dao, lượn, hát cưới, ru con; mến khách, trọng bạn cùng tuổi/kết nghĩa là các mô tả nguồn, không gán tính cách cá nhân theo dân tộc."
+            ],
+            [
+              "Nhà",
+              "Nhà sàn, nhà đất, một số vùng giáp biên có nhà phòng thủ; cách phân phòng theo giới được nguồn nêu như tư liệu, không bắt buộc hiện nay."
+            ],
+            [
+              "Trang phục",
+              "Vải bông nhuộm chàm, phong cách thẩm mĩ riêng trong mô tả nguồn."
+            ]
+          ],
+          "source": "HG9, tr.51"
+        },
+        {
+          "id": "anh-nha-san",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-51-1.svg",
+              "caption": "Hình 6. Nhà sàn Tày trong tư liệu. Ảnh: Bùi Đức Tân.",
+              "source": "HG9",
+              "pdf": 51,
+              "bbox": [
+                91.4,
+                440.3,
+                454.3,
+                682.2
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "tong-hop",
+          "type": "question",
+          "text": "Trình bày dân số theo quy mô, gia tăng, cơ cấu, dân tộc, phân bố; phân tích thuận lợi/khó khăn nguồn lao động cho phát triển. Dẫn bảng/năm, nêu điểm chưa khớp và thông tin cần bổ sung; không chấm khác biệt văn hoá thành hơn/kém.",
+          "source": "HG9, tr.49"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "bao-cao",
+          "type": "question",
+          "text": "Sưu tầm và viết báo cáo một dân tộc đang sống tại địa phương: đặc điểm, dân số có thời gian/phạm vi, địa bàn, quần cư, nghề truyền thống, phong tục và điểm nổi bật khác, biện pháp bảo tồn. Dùng tư liệu tham khảo có phê bình, xin phép phỏng vấn/ảnh, không thu thập dữ liệu cá nhân nhạy cảm hoặc tái hiện nghi lễ nguy hiểm.",
+          "source": "HG9, tr.41,49–51"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-gia-tang",
+      "type": "single",
+      "q": "Dãy gia tăng tự nhiên trong bảng 1 có xu hướng nào?",
+      "options": [
+        "Giảm từ 1,82% xuống 1,38% qua các mốc",
+        "Tăng liên tục",
+        "Bằng tỉ suất xuất cư 5,4‰"
+      ],
+      "answer": 0,
+      "source": "HG9,tr.43,bảng1",
+      "explain": "Giữ đúng chỉ tiêu và đơn vị; dân số vẫn tăng."
+    },
+    {
+      "id": "quiz-that-nghiep",
+      "type": "tf",
+      "q": "Đọc bảng 5.",
+      "items": [
+        "Năm 2013 tỉ lệ nữ cao hơn nam.",
+        "Năm 2020 tỉ lệ thành thị cao hơn nông thôn.",
+        "Tỉ lệ thất nghiệp thấp tự chứng minh không có thiếu việc."
+      ],
+      "answer": [
+        "false",
+        "true",
+        "false"
+      ],
+      "source": "HG9,tr.47–48",
+      "explain": "2013:nữ 0,36<nam 0,43;2020:3,27>0,62; thiếu việc là chỉ tiêu khác."
+    },
+    {
+      "id": "quiz-pham-vi",
+      "type": "multiple",
+      "q": "Cách dùng tư liệu nào đúng?",
+      "options": [
+        "Giữ huyện 2020 là phạm vi cũ",
+        "Gán mật độ huyện cho xã cùng tên hiện nay",
+        "Đối chiếu số người và tỉ lệ, ghi mâu thuẫn",
+        "Coi mọi gia đình cùng dân tộc có cùng phong tục"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "source": "HG9,tr.42–51",
+      "explain": "Phạm vi thống kê và đa dạng nội bộ cần được tôn trọng."
+    },
+    {
+      "id": "quiz-dao-tao",
+      "type": "single",
+      "q": "Bảng 4 có tăng ở mọi mốc liên tiếp không?",
+      "options": [
+        "Không:10,8% năm 2011 xuống 9,0% năm 2013",
+        "Có, tất cả đều tăng",
+        "Không có số 2013"
+      ],
+      "answer": 0,
+      "source": "HG9,tr.47,bảng4",
+      "explain": "Xu hướng sau đó tăng không xoá lần giảm đầu dãy."
+    }
+  ],
+  "assignment": {
+    "title": "Báo cáo dân cư và hồ sơ văn hoá",
+    "prompt": "Nộp nhận xét có dẫn bảng/map, phân biệt các chỉ tiêu và một hồ sơ dân tộc có nguồn/ngày/phạm vi, đề xuất bảo tồn tôn trọng chủ thể. Giáo viên đánh giá căn cứ và lập luận; không chấm các khái quát văn hoá như đặc tính cố định của cá nhân.",
+    "source": "HG9, tr. 41–51",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg9-45-2.svg",
+    "caption": "Hình 4. Quang cảnh thành phố Hà Giang bên sông Lô, phạm vi trước sáp nhập. Nguồn: baohagiang.vn được sách dẫn.",
+    "source": "HG9",
+    "pdf": 45,
+    "bbox": [
+      279.1,
+      433.7,
+      499.9,
+      600.9
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG9.4",
+      "source_activity": "HG 9, tr.41 · Quan sát tư liệu, chia sẻ hiểu biết về cư dân/văn hoá. Nếu nhận diện trang phục ",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.4",
+      "source_activity": "HG 9, tr.43 · Nhận xét quy mô và biến động gia tăng tự nhiên từ bảng 1; phân biệt phần trăm với",
+      "target": "hoi-quy-mo",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.4",
+      "source_activity": "HG 9, tr.43 · Trình bày nét nổi bật cơ cấu dân cư trong nguồn và cơ hội/thách thức; ghi rõ chỉ",
+      "target": "hoi-co-cau",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.4",
+      "source_activity": "HG 9, tr.45 · Nêu địa bàn cư trú của các nhóm được nguồn giới thiệu; nơi em sống có những dân ",
+      "target": "hoi-cu-tru",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.4",
+      "source_activity": "HG 9, tr.45 · Xác định loại hình quần cư nơi sống, mô tả đặc điểm và căn cứ; phân biệt cảnh qu",
+      "target": "hoi-quan-cu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.4",
+      "source_activity": "HG 9, tr.46 · Dựa mục 4,bảng 3,bản đồ 1 nhận xét và giải thích phân bố; tra mật độ đơn vị lịch sử",
+      "target": "hoi-phan-bo",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.4",
+      "source_activity": "HG 9, tr.47 · Trình bày số lượng, chất lượng nguồn lao động; lao động nơi em chủ yếu thuộc lĩn",
+      "target": "hoi-lao-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.4",
+      "source_activity": "HG 9, tr.48 · Nhận xét thiếu việc nơi sống và đề xuất giải pháp có căn cứ; phân biệt thất nghi",
+      "target": "hoi-viec-lam",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.4",
+      "source_activity": "HG 9, tr.49 · Nêu đặc điểm đô thị hoá từ tư liệu; kể các đơn vị lịch sử có dân thành thị nhiều",
+      "target": "hoi-do-thi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.4",
+      "source_activity": "HG 9, tr.49 · Trình bày dân số theo quy mô, gia tăng, cơ cấu, dân tộc, phân bố; phân tích thuậ",
+      "target": "tong-hop",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.4",
+      "source_activity": "HG 9, tr.41,49–51 · Sưu tầm và viết báo cáo một dân tộc đang sống tại địa phương: đặc điểm, dân số c",
+      "target": "bao-cao",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "HG 9.4 PDF 41–51; đủ 6 bảng, bản đồ 1,5 ảnh đánh số vàảnhmởđầu.",
+    "Đối chiếu scan 43/44/46/47/48; nhận ra câu hỏi bịOCRbỏ trong hộp màu, giữ trongbài.",
+    "Sai khác tỉ lệ và khái quát vănhoághi rõ, không tự sửa sốnguồnhoặc dùng làm chânlí đánhgiácánhân."
+  ]
+}

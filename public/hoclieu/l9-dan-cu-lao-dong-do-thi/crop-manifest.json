@@ -1,0 +1,96 @@
+{
+  "lesson": "l9-dan-cu-lao-dong-do-thi",
+  "images": [
+    {
+      "path": "assets/hg9-41-1.svg",
+      "caption": "Ảnh mở đầu về sinh hoạt cư dân trong tư liệu. Ảnh: Thanh Hải. Không xác định dân tộc của cá nhân chỉ từ ngoại hình.",
+      "source": "HG9",
+      "pdf": 41,
+      "bbox": [
+        314.0,
+        581.0,
+        499.8,
+        705.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-42-1.svg",
+      "caption": "Hình1. Bản đồ dân cư Hà Giang năm2020. Địa giới tỉnh/huyện và số liệu theo thời điểm nguồn; không là ranh giới hành chính hiện hành.",
+      "source": "HG9",
+      "pdf": 42,
+      "bbox": [
+        48.0,
+        91.0,
+        503.0,
+        700.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-44-1.svg",
+      "caption": "Hình2. Nhảy lửa của người Pà Thẻn trong tư liệu. Ảnh: Nguyễn Quang Chung. Chỉ quan sát, không thực hành nhảy lửa.",
+      "source": "HG9",
+      "pdf": 44,
+      "bbox": [
+        115.5,
+        136.3,
+        433.0,
+        338.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-45-1.svg",
+      "caption": "Hình3. Bản của người Mông trong tư liệu. Ảnh: Nguyễn Quang Chung.",
+      "source": "HG9",
+      "pdf": 45,
+      "bbox": [
+        45.4,
+        433.9,
+        269.4,
+        602.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-45-2.svg",
+      "caption": "Hình4. Quang cảnh thành phố Hà Giang bên sông Lô, phạm vi trước sáp nhập. Nguồn: baohagiang.vn được sách dẫn.",
+      "source": "HG9",
+      "pdf": 45,
+      "bbox": [
+        279.1,
+        433.7,
+        499.9,
+        600.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-50-1.svg",
+      "caption": "Hình5. Thêu hoa văn trang phục Mông trong tư liệu. Ảnh: Bùi Đức Tân.",
+      "source": "HG9",
+      "pdf": 50,
+      "bbox": [
+        138.2,
+        539.6,
+        410.3,
+        711.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-51-1.svg",
+      "caption": "Hình6. Nhà sàn Tày trong tư liệu. Ảnh: Bùi Đức Tân.",
+      "source": "HG9",
+      "pdf": 51,
+      "bbox": [
+        91.4,
+        440.3,
+        454.3,
+        682.2
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

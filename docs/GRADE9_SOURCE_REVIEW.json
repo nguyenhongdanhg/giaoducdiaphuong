@@ -11,7 +11,8 @@
     "l9-doan-ket-doi-song-van-hoa",
     "l9-tri-an-nguoi-co-cong",
     "l9-phong-chong-mua-ban-nguoi",
-    "l9-bao-ve-moi-truong"
+    "l9-bao-ve-moi-truong",
+    "l9-dan-cu-lao-dong-do-thi"
   ],
   "completed_source_units": [
     "TQ9.1",
@@ -23,7 +24,8 @@
     "HG9.7",
     "TQ9.8",
     "HG9.8",
-    "TQ9.9"
+    "TQ9.9",
+    "HG9.4"
   ],
   "total_source_units": 17,
   "sources": [
@@ -53,7 +55,10 @@
     "HG9.8 PDF79–82 fully read and contact reviewed;3photos cropped/reviewed. PDF83references/84publishing excluded. All case pairs, opinions,three recruitment scenarios,two decisions and application preserved; no victim-blaming,ethnic stereotypes,public disclosure or student investigation.",
     "Read CôngbáoND162/2025Articles4–6;111operating24h/free corroborated. Read full MinistryofPublicSecurity29/6/2026warning and4/8/2025victimrights answer; onlinefakejobs,111/113,privacy included. Source18001282 preserved as historical/unverified notactive default. No livecalltested.",
     "TQ9.9 PDF77–84 fully read, wholecontact and individual78/80/81 reviewed;16figurecrops retain9.1collage,all9.2–9.14 andproductexamples. PDF85–86glossary87–89credits90–91end excluded. Observation/causes/definition/modelactivity/projectallstages andposter preserved.",
-    "Read originalLaw72/2020Article3paragraph12inCôngbáo forsourcecloze; readTứKỳofficial14/4/2026packageguidance. No contaminatedchemicalbottles,studenthazardouscollection/biogas/releasingwildfish; historical2016–2020report notcurrentcensus. Localityupdates traceNQ1684clauses15/17/108."
+    "Read originalLaw72/2020Article3paragraph12inCôngbáo forsourcecloze; readTứKỳofficial14/4/2026packageguidance. No contaminatedchemicalbottles,studenthazardouscollection/biogas/releasingwildfish; historical2016–2020report notcurrentcensus. Localityupdates traceNQ1684clauses15/17/108.",
+    "HG9.4 PDF41–51 fully read; chaptercontact and individual42/43/44/46/47/48 inspected. Six complete data tables transcribed, map cropped separately at910x1218 with full legend; sixphotos inclopening. Colored-questionboxes missedbyOCR recovered from scans and retained.",
+    "Map population differs from table3 for some districts; ethnicother11,248/1.5% and urban2017ratios inconsistent; workage2019 versuslabourforce2020 both60.8% require originalyearbook. Values preserved, not silentlyrecalculated or scored on discrepancies. Genderunemployment2013exception retained.",
+    "Mông/Tày sourceprofiles retain allthemes with explicit historical/generalization limits; fixedgenderroles,marriagerules,festivaldates,languageclassification not presented as universal current norms. No ethnicity inferred from individualappearance or unsafefirepractice."
   ],
   "page_mapping": {
     "TQ9.1": "PDF6–14=printed5–13;nextchapterstartsPDF15.",
@@ -65,11 +70,12 @@
     "HG9.7": "PDF74–78=printed74–78; sourceTOC73offset rejected after page review.",
     "TQ9.8": "PDF72–76=printed71–75;nextunitPDF77.",
     "HG9.8": "PDF79–82=printed79–82;83references84publishing excluded.",
-    "TQ9.9": "PDF77–84=printed76–83;85–86glossary87–89credits90–91end excluded."
+    "TQ9.9": "PDF77–84=printed76–83;85–86glossary87–89credits90–91end excluded.",
+    "HG9.4": "PDF41–51=printed41–51;nextchapterPDF52."
   },
   "unresolved": [
     "Detailed phonetics,dialect count,inscription scope for NômDao inlanguageunit.",
     "Ritual ages vary and are not legal adulthood;ngọcphả attribution chronology not scored."
   ],
-  "next_step": "Grade9 10/17 units,7remain: HG9.1/HG9.2+TQ9.3/TQ9.4history,HG9.3literature,HG9.4demography,HG9.5economy. Read source chapters and exact tables/maps before authoring. Grades10–11 and remaining12 pending."
+  "next_step": "Grade9 11/17units,6remain:HG9.5economyPDF52–65 readOCR52–58;next59–65 and scan tables/maps. HistoryHG9.1/HG9.2+TQ9.3/TQ9.4,literatureHG9.3remain. Grades10–11 and remaining12 pending."
 }

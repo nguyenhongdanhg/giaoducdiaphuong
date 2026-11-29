@@ -14,7 +14,7 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 6 | 16 | 19 | 19 | Đủ phạm vi kiểm thử |
 | 7 | 15 | 19 | 19 | Đủ phạm vi kiểm thử |
 | 8 | 16 | 20 | 20 | Đủ phạm vi kiểm thử |
-| 9 | 9 | 10 | 17 | Đang biên tập kiểm thử |
+| 9 | 10 | 11 | 17 | Đang biên tập kiểm thử |
 | 10 | 0 | 0 | 15 | Chưa hoàn thành biên tập |
 | 11 | 0 | 0 | 13 | Chưa hoàn thành biên tập |
 | 12 | 1 bài mẫu | 2 | 14 | Giữ mẫu bố cục; chưa đủ toàn khối |
@@ -142,3 +142,10 @@ HG9.7 PDF74–78 giữ năm nội dung, bảy phong trào, hai thông tin, hai t
 HG9.8 PDF79–82:3 ảnh, đủ trường hợp/quan điểm/tình huống; giữ dữ liệu2016–2020 và biện pháp trong nguồn, sửa diễn đạt quy lỗi/kỳ thị. Đối chiếu Công báo NĐ162/2025 và Bộ Công an29/6/2026 về111, bẫy tuyển dụng trên mạng, bảo vệ riêng tư; không dùng đầu số địa phương cũ chưa xác minh làm mặc định.
 
 TQ9.9 PDF77–84:16 hình, đủ vấn đề/biện pháp/hoạt động, dự án từ đề xuất tới báo cáo và áp phích. Phân biệt quan sát và đo, giữ kì báo cáo2016–2020; không dùng chai thuốc/hoá chất cho dự án.8 câu luyện tập mới. Đã xác định giới hạn chương trước thuật ngữ/credits. Lớp9 hiện9 bài,10/17 đơn vị,75 ảnh,36 câu; chưa phát hành cả khối, chưa nghiệm thu chuyên môn hoặc kiểm chứng hosting. Còn lịch sử, văn học, dân cư, kinh tế.
+
+
+### Lớp 9: dân cư, lao động và đô thị hoá
+
+HG9.4 PDF41–51 giữ sáu bảng, bản đồ đủ chú giải và sáu ảnh (gồm mở đầu); các câu hỏi trong hộp màu bị OCR bỏ đã phục hồi từ scan. Giữ hồ sơ Mông/Tày theo từng mảng, chỉ rõ giới hạn mô tả truyền thống, không gán đặc tính cho mọi cá nhân. Mâu thuẫn tỉ lệ/số dân trong bảng, bản đồ, mốc tuổi lao động/lực lượng lao động được ghi rõ, không tự sửa.
+
+Lớp9 hiện10 bài,11/17 đơn vị,82 hình,40 câu luyện tập; chưa mở toàn khối, chưa nghiệm thu chuyên môn hoặc kiểm chứng hosting. Tiếp địa lí kinh tế, lịch sử và văn học còn lại; các lớp10–11 và phần12 tiếp tục chờ hoàn thiện.
