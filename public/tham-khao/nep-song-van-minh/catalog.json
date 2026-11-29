@@ -1,1021 +1,1030 @@
 {
-  "schema": 1,
-  "title": "Xây dựng nếp sống văn minh",
-  "source_notice": "Nội dung tham khảo thêm, được biên tập dựa trên tài liệu tuyên truyền bài trừ hủ tục dành cho các cấp học của tỉnh Hà Giang (trước sáp nhập).",
-  "groups": [
+ "schema": 1,
+ "title": "Xây dựng nếp sống văn minh",
+ "source_notice": "Nội dung tham khảo thêm, được biên tập dựa trên tài liệu tuyên truyền bài trừ hủ tục dành cho các cấp học của tỉnh Hà Giang (trước sáp nhập).",
+ "groups": [
+  {
+   "id": "van-hoa",
+   "title": "Gìn giữ nét đẹp văn hóa",
+   "icon": "🌿",
+   "intro": "Tìm hiểu những giá trị văn hóa và sinh hoạt cộng đồng trong tư liệu nguồn."
+  },
+  {
+   "id": "nhan-dien",
+   "title": "Nhận diện và xóa bỏ hủ tục",
+   "icon": "🔎",
+   "intro": "Đọc, đối chiếu và trao đổi về các nội dung tuyên truyền trong tài liệu."
+  },
+  {
+   "id": "tinh-huong",
+   "title": "Tình huống và cách ứng xử",
+   "icon": "💬",
+   "intro": "Thảo luận tình huống và tham khảo gợi ý từ nguồn."
+  },
+  {
+   "id": "truyen-thong",
+   "title": "Truyền thông đa phương tiện",
+   "icon": "🎧",
+   "intro": "Hình ảnh, audio, video, trình chiếu, văn bản và liên kết tương tác."
+  },
+  {
+   "id": "hanh-dong",
+   "title": "Học sinh cùng hành động",
+   "icon": "✨",
+   "intro": "Tham khảo hoạt động và cách làm được giới thiệu trong kho tư liệu."
+  }
+ ],
+ "items": [
+  {
+   "id": "588",
+   "title": "Giới thiệu chung",
+   "original_title": "Giới thiệu chung",
+   "group": "van-hoa",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/hoc-dan-bau/",
+   "date": "2017-10-12",
+   "body": "588.html",
+   "description": "Giới thiệu chung Hà Giang có tỷ lệ đồng bào dân tộc thiểu số chiếm gần 90% dân số, trong đó chủ yếu là dân tộc Mông, Tày, Dao... Mỗi dân tộc đều có những nét văn hóa truyền thống, phong tục…",
+   "historical_source": true,
+   "locality_notes": [
     {
-      "id": "van-hoa",
-      "title": "Gìn giữ nét đẹp văn hóa",
-      "icon": "🌿",
-      "intro": "Tìm hiểu những giá trị văn hóa và sinh hoạt cộng đồng trong tư liệu nguồn."
+     "old": "huyện Quang Bình",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
     },
     {
-      "id": "nhan-dien",
-      "title": "Nhận diện và xóa bỏ hủ tục",
-      "icon": "🔎",
-      "intro": "Đọc, đối chiếu và trao đổi về các nội dung tuyên truyền trong tài liệu."
-    },
-    {
-      "id": "tinh-huong",
-      "title": "Tình huống và cách ứng xử",
-      "icon": "💬",
-      "intro": "Thảo luận tình huống và tham khảo gợi ý từ nguồn."
-    },
-    {
-      "id": "truyen-thong",
-      "title": "Truyền thông đa phương tiện",
-      "icon": "🎧",
-      "intro": "Hình ảnh, audio, video, trình chiếu, văn bản và liên kết tương tác."
-    },
-    {
-      "id": "hanh-dong",
-      "title": "Học sinh cùng hành động",
-      "icon": "✨",
-      "intro": "Tham khảo hoạt động và cách làm được giới thiệu trong kho tư liệu."
+     "old": "tỉnh Hà Giang",
+     "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
+     "kind": "former_province"
     }
-  ],
-  "items": [
+   ],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/588.jpg",
+    "origin": "source_photo",
+    "source_url": "https://noitruxinman.edu.vn/xoabohutuc/wp-content/uploads/2023/12/z3938059140693_dbbc3b16da054c0e686e93949bfa2665.jpg",
+    "alt": "Giới thiệu chung"
+   }
+  },
+  {
+   "id": "578",
+   "title": "Một số lễ hội truyền thống",
+   "original_title": "Một số lễ hội truyền thống",
+   "group": "van-hoa",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/mot-so-le-hoi-truyen-thong/",
+   "date": "2017-10-12",
+   "body": "578.html",
+   "description": "Audio tham khảo Hà Giang có tỷ lệ đồng bào dân tộc thiểu số chiếm gần 90% dân số, trong đó chủ yếu là dân tộc Mông, Tày, Dao... Mỗi dân tộc đều có những nét văn hóa truyền thống, phong tục t…",
+   "historical_source": true,
+   "locality_notes": [
     {
-      "id": "588",
-      "title": "Giới thiệu chung",
-      "original_title": "Giới thiệu chung",
-      "group": "van-hoa",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/hoc-dan-bau/",
-      "date": "2017-10-12",
-      "body": "588.html",
-      "description": "Giới thiệu chung Hà Giang có tỷ lệ đồng bào dân tộc thiểu số chiếm gần 90% dân số, trong đó chủ yếu là dân tộc Mông, Tày, Dao... Mỗi dân tộc đều có những nét văn hóa truyền thống, phong tục…",
-      "historical_source": true,
-      "locality_notes": [
-        {
-          "old": "huyện Quang Bình",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        },
-        {
-          "old": "tỉnh Hà Giang",
-          "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
-          "kind": "former_province"
-        }
-      ],
-      "thumbnail": {
-        "src": "https://noitruxinman.edu.vn/baitruhutuc/wp-content/uploads/2017/10/tải-xuống-2.jpg",
-        "origin": "featured_attachment",
-        "alt": "Giới thiệu chung"
-      }
-    },
-    {
-      "id": "578",
-      "title": "Một số lễ hội truyền thống",
-      "original_title": "Một số lễ hội truyền thống",
-      "group": "van-hoa",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/mot-so-le-hoi-truyen-thong/",
-      "date": "2017-10-12",
-      "body": "578.html",
-      "description": "Audio tham khảo Hà Giang có tỷ lệ đồng bào dân tộc thiểu số chiếm gần 90% dân số, trong đó chủ yếu là dân tộc Mông, Tày, Dao... Mỗi dân tộc đều có những nét văn hóa truyền thống, phong tục t…",
-      "historical_source": true,
-      "locality_notes": [
-        {
-          "old": "tỉnh Hà Giang",
-          "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
-          "kind": "former_province"
-        }
-      ],
-      "thumbnail": {
-        "src": "",
-        "origin": "none",
-        "alt": "Một số lễ hội truyền thống"
-      }
-    },
-    {
-      "id": "585",
-      "title": "Nghi lễ cấp sắc dân tộc Dao",
-      "original_title": "Nghi lễ cấp sắc dân tộc Dao",
-      "group": "van-hoa",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/nghi-le-cap-sac-dan-toc-dao/",
-      "date": "2017-10-12",
-      "body": "585.html",
-      "description": "NGHI LỄ CẤP SẮC DÂN TỘC DAO Người Dao quan niệm, đàn ông nếu chưa trải qua Lễ cấp sắc thì dù già vẫn coi là trẻ con vì chưa có thầy Cấp sắc, chưa được cấp đạo sắc, chưa có tên âm. Người đã q…",
-      "historical_source": true,
-      "locality_notes": [
-        {
-          "old": "tỉnh Hà Giang",
-          "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
-          "kind": "former_province"
-        }
-      ],
-      "thumbnail": {
-        "src": "https://noitruxinman.edu.vn/xoabohutuc/wp-content/uploads/2023/11/le-cap-sac2.jpg",
-        "origin": "featured_attachment",
-        "alt": "Nghi lễ cấp sắc dân tộc Dao"
-      }
-    },
-    {
-      "id": "591",
-      "title": "Lễ hội nhảy lửa của người Pà Thẻn",
-      "original_title": "Lễ hội nhảy lửa của người Pà Thẻn",
-      "group": "van-hoa",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/nhay-lua-pa-then/",
-      "date": "2017-10-12",
-      "body": "591.html",
-      "description": "Lễ hội nhảy lửa của người Pà Thẻn Nhảy lửa (Cầu lửa) là lễ hội truyền thống của người Pà Thẻn tại thôn My Bắc, xã Tân Bắc, huyện Quang Bình, tỉnh Hà Giang, thường được tổ chức vào ngày 16/10…",
-      "historical_source": true,
-      "locality_notes": [
-        {
-          "old": "xã Tân Bắc",
-          "current": "xã Tân Trịnh, tỉnh Tuyên Quang",
-          "clause": 91,
-          "kind": "commune",
-          "inline": true
-        },
-        {
-          "old": "huyện Quang Bình",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        },
-        {
-          "old": "tỉnh Hà Giang",
-          "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
-          "kind": "former_province"
-        }
-      ],
-      "thumbnail": {
-        "src": "https://noitruxinman.edu.vn/baitruhutuc/wp-content/uploads/2023/06/hg-6-8457.jpg",
-        "origin": "featured_attachment",
-        "alt": "Lễ hội nhảy lửa của người Pà Thẻn"
-      }
-    },
-    {
-      "id": "773",
-      "title": "Lễ hội Gầu Tào của dân tộc Mông",
-      "original_title": "Lễ hộ Gầu Tào dân tộc Mông",
-      "group": "van-hoa",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/le-hoi-gau-tao-dan-toc-mong/",
-      "date": "2023-11-21",
-      "body": "773.html",
-      "description": "LỄ HỘI GẦU TÀO DÂN TỘC MÔNG Lễ hội Gầu Tào là lễ hội tiêu biểu nhất của người Mông ở Hà Giang, được diễn ra vào khoảng từ ngày mùng 3 đến ngày15 tháng giêng âm lịch hàng năm. Lễ hội Gầu Tào…",
-      "historical_source": true,
-      "locality_notes": [
-        {
-          "old": "tỉnh Hà Giang",
-          "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
-          "kind": "former_province"
-        }
-      ],
-      "thumbnail": {
-        "src": "https://noitruxinman.edu.vn/baitruhutuc/wp-content/uploads/2023/11/ACgG9eZ26x5JrkOd0l7QrjfUBvaOE1dH3YZNAy0Rk1iKbREDeC8HOS2KWKWiV4oBHhgTiHizKAuFoBEbL28mxak_b0ZrIhHDceUife6LKQqmIV-krOiOVqK4U2daXwDKD22jSn8O6IN5d0wVimylGWlNynVA8gJxcSZ1_7twXSBws2048.jpg",
-        "origin": "featured_attachment",
-        "alt": "Lễ hội Gầu Tào của dân tộc Mông"
-      }
-    },
-    {
-      "id": "777",
-      "title": "Lễ hội Lồng tồng của dân tộc Tày, Nùng",
-      "original_title": "Lê hội Lồng Tồng dân tộc Tày, Nùng",
-      "group": "van-hoa",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/le-hoi-long-tong-dan-toc-tay-nung/",
-      "date": "2023-11-21",
-      "body": "777.html",
-      "description": "LỄ HỘI LỒNG TỒNG DÂN TỘC TÀY, NÙNG Lễ hội Lồng Tồng (Lễ xuống đồng) đã có từ rất lâu đời, được truyền từ thế hệ này sang thế hệ khác phổ biến trong cộng đồng dân tộc Tày, Nùng ở Hà Giang; là…",
-      "historical_source": true,
-      "locality_notes": [
-        {
-          "old": "xã Đạo Đức",
-          "current": "xã Vị Xuyên, tỉnh Tuyên Quang",
-          "clause": 76,
-          "kind": "commune",
-          "inline": true
-        },
-        {
-          "old": "huyện Vị Xuyên",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        },
-        {
-          "old": "tỉnh Hà Giang",
-          "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
-          "kind": "former_province"
-        }
-      ],
-      "thumbnail": {
-        "src": "https://noitruxinman.edu.vn/baitruhutuc/wp-content/uploads/2023/11/E9k8wjcnUspD9y3OzdCgm7cKz5lfcDXUGktkiteK0yKnPSCPQLBQ5iSm-LPxeo9F55dOlZnY9H01XczsmVqTe60nrN6-UE19f3nFmg3GI27991AFCOR3GVibSrDHgVxzHX6_pWihaws2048.jpg",
-        "origin": "featured_attachment",
-        "alt": "Lễ hội Lồng tồng của dân tộc Tày, Nùng"
-      }
-    },
-    {
-      "id": "789",
-      "title": "Lễ hội chợ tình Khâu Vai",
-      "original_title": "Lễ hội chợ tình Khâu Vai",
-      "group": "van-hoa",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/le-hoi-cho-tinh-khau-vai/",
-      "date": "2023-11-21",
-      "body": "789.html",
-      "description": "Lễ hội chợ tình Khâu Vai Lễ hội chợ tình Khâu vai mỗi năm một lần duy nhất vào dịp 27/3 (âm lịch) Du khách được chìm đắm trong không khí tưng bừng náo nhiệt của lễ hội, ngây ngất trước khung…",
-      "historical_source": true,
-      "locality_notes": [
-        {
-          "old": "huyện Mèo Vạc",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        },
-        {
-          "old": "tỉnh Hà Giang",
-          "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
-          "kind": "former_province"
-        }
-      ],
-      "thumbnail": {
-        "src": "https://noitruxinman.edu.vn/baitruhutuc/wp-content/uploads/2023/11/1111111.jpg",
-        "origin": "featured_attachment",
-        "alt": "Lễ hội chợ tình Khâu Vai"
-      }
-    },
-    {
-      "id": "793",
-      "title": "Tết của người Lô Lô",
-      "original_title": "Tết Của Người Lô Lô",
-      "group": "van-hoa",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/tet-cua-nguoi-lo-lo/",
-      "date": "2023-11-21",
-      "body": "793.html",
-      "description": "TẾT CỦA NGƯỜI LÔ LÔ Mỗi một mùa xuân về, người Lô Lô sau khi hoàn thành xong những công việc cuối cùng của năm cũ, chuẩn bị đón một năm mới. Không quá ồn ào, khoa trương, những phong tục tập…",
-      "historical_source": true,
-      "locality_notes": [
-        {
-          "old": "huyện Đồng Văn",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        },
-        {
-          "old": "tỉnh Hà Giang",
-          "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
-          "kind": "former_province"
-        }
-      ],
-      "thumbnail": {
-        "src": "https://noitruxinman.edu.vn/baitruhutuc/wp-content/uploads/2023/11/t82Y-LVd24P4Y1hVY8oJQLXL9VLWy2NIq4YR-wwwRoak9UXJj066chT3y26u3TG6jRtM0phJdzDkzcw4lBpr4Nl76K1I8WU2TA_qVZ_xmv51s2048.jpg",
-        "origin": "featured_attachment",
-        "alt": "Tết của người Lô Lô"
-      }
-    },
-    {
-      "id": "796",
-      "title": "Lễ ra đồng \"Pặt Oong” của người Pu Péo",
-      "original_title": "Lễ ra đồng \"Pặt Oong” của người Pu Péo",
-      "group": "van-hoa",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/le-ra-dong-pat-oong-cua-nguoi-pu-peo/",
-      "date": "2023-11-21",
-      "body": "796.html",
-      "description": "LỄ RA ĐỒNG \"PẶT OONG” CỦA NGƯỜI PU PÉO “Lễ Pặt oong” của người Pu Péo ở thôn Chúng Chải, xã Phố Là, huyện Đồng Văn, tỉnh Hà Giang, gắn liền với lịch sử phát triển tộc người của dân tộc Pu Pé…",
-      "historical_source": true,
-      "locality_notes": [
-        {
-          "old": "xã Phố Là",
-          "current": "xã Phố Bảng, tỉnh Tuyên Quang",
-          "clause": 47,
-          "kind": "commune",
-          "inline": true
-        },
-        {
-          "old": "huyện Đồng Văn",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        },
-        {
-          "old": "tỉnh Hà Giang",
-          "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
-          "kind": "former_province"
-        }
-      ],
-      "thumbnail": {
-        "src": "https://noitruxinman.edu.vn/baitruhutuc/wp-content/uploads/2023/11/tải-xuống.jpg",
-        "origin": "featured_attachment",
-        "alt": "Lễ ra đồng \"Pặt Oong” của người Pu Péo"
-      }
-    },
-    {
-      "id": "799",
-      "title": "Lễ cúng thần rừng của người Pu Péo",
-      "original_title": "Lễ cúng thần rừng của người Pu Péo",
-      "group": "van-hoa",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/le-cung-than-rung-cua-nguoi-pu-peo/",
-      "date": "2023-11-21",
-      "body": "799.html",
-      "description": "LỄ CÚNG THẦN RỪNG CỦA NGƯỜI PU PÉO Lễ cúng thần rừng được tổ chức ở khu vực bìa rừng, phía sau làng. Đàn cúng được làm từ những cành cây nhỏ, để nguyên lá, cắm xuống đất, cành đan vào nhau,…",
-      "historical_source": true,
-      "locality_notes": [
-        {
-          "old": "xã Phố Là",
-          "current": "xã Phố Bảng, tỉnh Tuyên Quang",
-          "clause": 47,
-          "kind": "commune",
-          "inline": true
-        },
-        {
-          "old": "huyện Đồng Văn",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        },
-        {
-          "old": "tỉnh Hà Giang",
-          "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
-          "kind": "former_province"
-        }
-      ],
-      "thumbnail": {
-        "src": "https://noitruxinman.edu.vn/baitruhutuc/wp-content/uploads/2023/11/Le-cung-than-rung-cua-nguoi-Pu-Peo.jpg",
-        "origin": "featured_attachment",
-        "alt": "Lễ cúng thần rừng của người Pu Péo"
-      }
-    },
-    {
-      "id": "802",
-      "title": "Tết Khu Cù Tê của người La Chí",
-      "original_title": "Tết Khu Cù Tê của người La Chí",
-      "group": "van-hoa",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/tet-khu-cu-te-cua-nguoi-la-chi-o-ha-giang/",
-      "date": "2023-11-21",
-      "body": "802.html",
-      "description": "TẾT KHU CÙ TÊ CỦA NGƯỜI LA CHÍ Ở HÀ GIANG Người La Chí đã tụ cư lâu đời tại vùng đất Hà Giang hiện nay. Theo truyền thống của tộc người này ở Hà Giang, họ tự coi nhóm La Chí ở bản Díu (huyện…",
-      "historical_source": true,
-      "locality_notes": [
-        {
-          "old": "huyện Xín Mần",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        },
-        {
-          "old": "huyện Hoàng Su Phì",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        }
-      ],
-      "thumbnail": {
-        "src": "https://noitruxinman.edu.vn/baitruhutuc/wp-content/uploads/2023/11/tải-xuống-2.jpg",
-        "origin": "featured_attachment",
-        "alt": "Tết Khu Cù Tê của người La Chí"
-      }
-    },
-    {
-      "id": "806",
-      "title": "Lễ hội mừng năm mới của người Giáy",
-      "original_title": "Lễ hội mừng năm mới của người Giáy",
-      "group": "van-hoa",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/le-hoi-mung-nam-moi-cua-nguoi-giay/",
-      "date": "2023-11-21",
-      "body": "806.html",
-      "description": "LỄ HỘI MỪNG NĂM MỚI CỦA NGƯỜI GIÁY Lễ hội Mừng năm mới (Lễ hội múa trống) là sinh hoạt văn hóa truyền thống của người Giáy, xã Tát Ngà, huyện Mèo Vạc, tỉnh Hà Giang, được tổ chức vào dịp Tết…",
-      "historical_source": true,
-      "locality_notes": [
-        {
-          "old": "huyện Mèo Vạc",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        },
-        {
-          "old": "tỉnh Hà Giang",
-          "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
-          "kind": "former_province"
-        }
-      ],
-      "thumbnail": {
-        "src": "https://noitruxinman.edu.vn/baitruhutuc/wp-content/uploads/2023/11/IMG_4319_khieng-le.jpeg",
-        "origin": "featured_attachment",
-        "alt": "Lễ hội mừng năm mới của người Giáy"
-      }
-    },
-    {
-      "id": "810",
-      "title": "Các nét đẹp trong truyền thống hôn nhân và nghi lễ cưới hỏi",
-      "original_title": "Các nét đẹp trong truyền thống hôn nhân và nghi lễ cưới hỏi",
-      "group": "van-hoa",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/cac-net-dep-trong-truyen-thong-hon-nhan-va-nghi-le-cuoi-hoi/",
-      "date": "2023-11-21",
-      "body": "810.html",
-      "description": "1. Coi trọng tình yêu và hạnh phúc lứa đôi Tự nguyện trong tình yêu và hôn nhân là điều quan trọng, quyết định hạnh phúc của cha mẹ và hạnh phúc của con cái trong gia đình. Các dân tộc ở Hà…",
-      "historical_source": true,
-      "locality_notes": [
-        {
-          "old": "huyện Quang Bình",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        },
-        {
-          "old": "tỉnh Hà Giang",
-          "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
-          "kind": "former_province"
-        }
-      ],
-      "thumbnail": {
-        "src": "https://noitruxinman.edu.vn/baitruhutuc/wp-content/uploads/2023/11/z3945570097170_7eba1f8d132c4ce297d50cf436f18f76.jpg",
-        "origin": "featured_attachment",
-        "alt": "Các nét đẹp trong truyền thống hôn nhân và nghi lễ cưới hỏi"
-      }
-    },
-    {
-      "id": "263",
-      "title": "Những hủ tục lạc hậu và tục lệ biến tướng",
-      "original_title": "Những hủ tục lạc hậu và tục lệ biến tướng",
-      "group": "nhan-dien",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/nhung-hu-tuc-lac-hau-va-tuc-le-bien-tuong/",
-      "date": "2017-10-12",
-      "body": "263.html",
-      "description": "Hủ tục là gì? Là phong tục, tập quán đã lỗi thời, lạc hậu. Những yếu tố tiêu cực của nó không còn phù hợp với xã hội hiện nay mà trở thành vật cản, gánh nặng, kéo lùi sự phát triển của mỗi c…",
-      "historical_source": true,
-      "locality_notes": [],
-      "thumbnail": {
-        "src": "https://noitruxinman.edu.vn/xoabohutuc/wp-content/uploads/2023/06/123456.png",
-        "origin": "article_image",
-        "alt": "Những hủ tục lạc hậu và tục lệ biến tướng"
-      }
-    },
-    {
-      "id": "493",
-      "title": "Hủ tục trong hôn nhân",
-      "original_title": "Hủ tục trong hôn nhân",
-      "group": "nhan-dien",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/hu-tuc-trong-hon-nhan/",
-      "date": "2017-10-12",
-      "body": "493.html",
-      "description": "HỦ TỤC TRONG HÔN NHÂN BIẾN TƯỚNG TRONG TỤC “KÉO VỢ” a. Biến tướng là gì? Theo đại từ điển Tiếng Việt: Biến - thay đổi, tướng - dạng mạo. Biến tướng ý nói đến sự thay đổi hình thái, biến dạng…",
-      "historical_source": true,
-      "locality_notes": [
-        {
-          "old": "huyện Đồng Văn",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        },
-        {
-          "old": "huyện Mèo Vạc",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        },
-        {
-          "old": "huyện Yên Minh",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        },
-        {
-          "old": "tỉnh Hà Giang",
-          "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
-          "kind": "former_province"
-        }
-      ],
-      "thumbnail": {
-        "src": "",
-        "origin": "none",
-        "alt": "Hủ tục trong hôn nhân"
-      }
-    },
-    {
-      "id": "922",
-      "title": "Hủ tục trong đời sống tâm linh",
-      "original_title": "Hủ tục trong đời sống tâm linh",
-      "group": "nhan-dien",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/hu-tuc-trong-doi-song-tam-linh/",
-      "date": "2023-11-23",
-      "body": "922.html",
-      "description": "HỦ TỤC TRONG ĐỜI SỐNG TÂM LINH Tâm linh là nhận thức của con người về nguồn gốc các sự vật, hiện tượng diễn ra trong tự nhiên và đời sống xã hội một cách đúng đắn, thông qua việc cảm nhận, đ…",
-      "historical_source": true,
-      "locality_notes": [
-        {
-          "old": "xã Túng Sán",
-          "current": "xã Tân Tiến, tỉnh Tuyên Quang",
-          "clause": 95,
-          "kind": "commune",
-          "inline": true
-        },
-        {
-          "old": "huyện Mèo Vạc",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        },
-        {
-          "old": "huyện Hoàng Su Phì",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        },
-        {
-          "old": "tỉnh Hà Giang",
-          "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
-          "kind": "former_province"
-        }
-      ],
-      "thumbnail": {
-        "src": "",
-        "origin": "none",
-        "alt": "Hủ tục trong đời sống tâm linh"
-      }
-    },
-    {
-      "id": "932",
-      "title": "Hành vi biến tướng trong lễ hội",
-      "original_title": "Hành vi biến tướng trong lễ hội",
-      "group": "nhan-dien",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/hanh-vi-bien-tuong-trong-le-hoi/",
-      "date": "2023-11-23",
-      "body": "932.html",
-      "description": "HÀNH VI BIẾN TƯỚNG TRONG LỄ HỘI VĂN HOÁ ỨNG XỬ KHÔNG ĐÚNG MỰC Những văn hoá ứng xử không đúng mực khi tham gia lễ hội - Mặc trang phục không phù hợp với lễ hội; - Có hành vi chen lấn, xô đẩy…",
-      "historical_source": true,
-      "locality_notes": [
-        {
-          "old": "tỉnh Hà Giang",
-          "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
-          "kind": "former_province"
-        }
-      ],
-      "thumbnail": {
-        "src": "",
-        "origin": "none",
-        "alt": "Hành vi biến tướng trong lễ hội"
-      }
-    },
-    {
-      "id": "936",
-      "title": "Hủ tục lạc hậu trong đời sống hàng ngày",
-      "original_title": "Hủ tục lạc hậu trong đời sống hàng ngày",
-      "group": "nhan-dien",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/hu-tuc-lac-hau-trong-doi-song-hang-ngay/",
-      "date": "2023-11-23",
-      "body": "936.html",
-      "description": "HỦ TỤC LẠC HẬU TRONG ĐỜI SỐNG HÀNG NGÀY NẠN TỰ TỬ a. Tự tử là vấn nạn trong vùng đồng bào các dân tộc thiểu số Hà Giang Tự tử (tự sát, tự vẫn) là hành động của một người cố ý gây ra cái chết…",
-      "historical_source": true,
-      "locality_notes": [
-        {
-          "old": "tỉnh Hà Giang",
-          "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
-          "kind": "former_province"
-        }
-      ],
-      "thumbnail": {
-        "src": "",
-        "origin": "none",
-        "alt": "Hủ tục lạc hậu trong đời sống hàng ngày"
-      }
-    },
-    {
-      "id": "987",
-      "title": "Biến tướng trong trang phục",
-      "original_title": "Biến tướng trong trang phục",
-      "group": "nhan-dien",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/bien-tuong-trong-trang-phuc/",
-      "date": "2023-11-25",
-      "body": "987.html",
-      "description": "BIẾN TƯỚNG TRONG TRANG PHỤC Trang phục truyền thống Là một yếu tố quan trọng làm nên bản sắc của mỗi dân tộc. Thế nhưng, trước sự phát triển kinh tế, giao lưu của nhiều nền văn hoá, những dấ…",
-      "historical_source": true,
-      "locality_notes": [
-        {
-          "old": "tỉnh Hà Giang",
-          "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
-          "kind": "former_province"
-        }
-      ],
-      "thumbnail": {
-        "src": "",
-        "origin": "none",
-        "alt": "Biến tướng trong trang phục"
-      }
-    },
-    {
-      "id": "945",
-      "title": "Một số tình huống về xóa bỏ hủ tục lạc hậu",
-      "original_title": "Một số tình huống về xóa bỏ hủ tục lạc hậu",
-      "group": "tinh-huong",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/mot-so-tinh-huong-ve-xoa-bo-hu-tuc-lac-hau/",
-      "date": "2023-11-23",
-      "body": "945.html",
-      "description": "Tình huống tuyên truyền bài trừ hủ tục: Chuyện của May Tình huống tuyên truyền bài trừ hủ tục: Đuổi con ma bệnh MỘT SỐ TÌNH HUỐNG VÀ GỢI Ý CÁCH GIẢI QUYẾT TÌNH HUỐNG SỐ 1 Mỷ là cô gái xinh đ…",
-      "historical_source": true,
-      "locality_notes": [
-        {
-          "old": "huyện Xín Mần",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        },
-        {
-          "old": "tỉnh Hà Giang",
-          "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
-          "kind": "former_province"
-        }
-      ],
-      "thumbnail": {
-        "src": "",
-        "origin": "none",
-        "alt": "Một số tình huống về xóa bỏ hủ tục lạc hậu"
-      }
-    },
-    {
-      "id": "967",
-      "title": "Hình ảnh tuyên truyền",
-      "original_title": "Hình ảnh tuyên truyền",
-      "group": "truyen-thong",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/hinh-anh/",
-      "date": "2023-11-23",
-      "body": "967.html",
-      "description": "Tờ rơi về Tảo hôn và hôn nhân cận huyết ( Tiếng Mông) Tờ rơi về Tảo hôn và hôn nhân cận huyết ( Tiếng Thái ) Tờ rơi về Tảo hôn và hôn nhân cận huyết ( Tiếng Việt) Nội dung tham khảo thêm, đư…",
-      "historical_source": true,
-      "locality_notes": [],
-      "thumbnail": {
-        "src": "https://noitruxinman.edu.vn/xoabohutuc/wp-content/uploads/2023/11/0002.jpg",
-        "origin": "article_image",
-        "alt": "Hình ảnh tuyên truyền"
-      }
-    },
-    {
-      "id": "969",
-      "title": "Audio tuyên truyền",
-      "original_title": "Audio tuyên truyền",
-      "group": "truyen-thong",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/audi-tuyen-truyen/",
-      "date": "2023-11-23",
-      "body": "969.html",
-      "description": "BÀI PHÁT THANH TUYÊN TRUYỀN BẰNG TIẾNG CÁC DÂN TỘC ( DO NHÓM CLB CHUNG TAY XÓA BỎ HỦ TỤC - TRƯỜNG PTDTNT THCS&THPT HUYỆN XÍN MẦN THỰC HIỆN) TIẾNG DÂN TỘC DAO: Biên dịch và giọng đọc của bạn…",
-      "historical_source": true,
-      "locality_notes": [],
-      "thumbnail": {
-        "src": "",
-        "origin": "none",
-        "alt": "Audio tuyên truyền"
-      }
-    },
-    {
-      "id": "972",
-      "title": "Video tuyên truyền",
-      "original_title": "Video tuyên truyền",
-      "group": "truyen-thong",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/video-tuyen-truyen/",
-      "date": "2023-11-23",
-      "body": "972.html",
-      "description": "Tập 1: Đừng vội lấy chồng sớm Tập 2: Lấy chồng sớm, lời ru buồn Tập 3: Không nên sinh con ở nhà Tập 4: Rủ ro về mua bán người Tập 7: Nói không với kết hôn trái ý muốn Tập 10: Thủ đoạn mua bá…",
-      "historical_source": true,
-      "locality_notes": [],
-      "thumbnail": {
-        "src": "",
-        "origin": "none",
-        "alt": "Video tuyên truyền"
-      }
-    },
-    {
-      "id": "975",
-      "title": "Khảo sát và trắc nghiệm",
-      "original_title": "Khảo sát - Trắc nghiệm",
-      "group": "truyen-thong",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/khao-sat-trac-nghiem/",
-      "date": "2023-11-23",
-      "body": "975.html",
-      "description": "QUIZZ Tìm hiểu văn hóa truyền thống và hủ tục lạc hậu QUIZZ HỎI ĐÁP VỀ TẢO HÔN, HÔN NHÂN CẬN HUYẾT Phiếu khảo sát đánh giá Mở khảo sát tại dịch vụ nguồn Mở khảo sát tại dịch vụ nguồn Mở khảo…",
-      "historical_source": true,
-      "locality_notes": [],
-      "thumbnail": {
-        "src": "",
-        "origin": "none",
-        "alt": "Khảo sát và trắc nghiệm"
-      }
-    },
-    {
-      "id": "977",
-      "title": "PowerPoint tuyên truyền",
-      "original_title": "PowerPoint tuyên truyền",
-      "group": "truyen-thong",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/powerpoint-tuyen-truyen/",
-      "date": "2023-11-23",
-      "body": "977.html",
-      "description": "Mở tài nguyên tại nguồn Mở tài nguyên tại nguồn Nội dung tham khảo thêm, được biên tập dựa trên tài liệu tuyên truyền bài trừ hủ tục dành cho các cấp học của tỉnh Hà Giang (trước sáp nhập).…",
-      "historical_source": true,
-      "locality_notes": [],
-      "thumbnail": {
-        "src": "",
-        "origin": "none",
-        "alt": "PowerPoint tuyên truyền"
-      }
-    },
-    {
-      "id": "1208",
-      "title": "Các văn bản",
-      "original_title": "Các văn bản",
-      "group": "truyen-thong",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/cac-van-ban/",
-      "date": "2023-12-01",
-      "body": "1208.html",
-      "description": "Nghị quyết số 27-NQ/TU, ngày 01/5/2022 của Ban Chấp hành Đảng bộ tỉnh thực hiện xóa bỏ hủ tục, phong tục, tập quán lạc hậu, xây dựng nếp sống văn minh trong nhân dân các dân tộc tỉnh Hà Gian…",
-      "historical_source": true,
-      "locality_notes": [
-        {
-          "old": "tỉnh Hà Giang",
-          "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
-          "kind": "former_province"
-        }
-      ],
-      "thumbnail": {
-        "src": "",
-        "origin": "none",
-        "alt": "Các văn bản"
-      }
-    },
-    {
-      "id": "1233",
-      "title": "Thanh thiếu niên chung tay xóa bỏ hủ tục",
-      "original_title": "Thanh thiếu niên chung tay xoa bỏ hủ tục",
-      "group": "hanh-dong",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/thanh-thieu-nien-chung-tay-xoa-bo-hu-tuc/",
-      "date": "2023-12-05",
-      "body": "1233.html",
-      "description": "Em Nguyễn Hải Lâm, giải Nhì toàn tỉnh về tuyên truyền viên măng non và được Hội đồng Đội T.Ư trao tặng Giải thưởng Kim Đồng. Đối với 2 em Hoàng Thị Hợi và Mai Thị Sâm đang là học sinh lớp 10…",
-      "historical_source": true,
-      "locality_notes": [
-        {
-          "old": "huyện Xín Mần",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        },
-        {
-          "old": "tỉnh Hà Giang",
-          "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
-          "kind": "former_province"
-        }
-      ],
-      "thumbnail": {
-        "src": "https://noitruxinman.edu.vn/xoabohutuc/wp-content/uploads/2023/12/uom_mam_1_20230605154749.png",
-        "origin": "featured_attachment",
-        "alt": "Thanh thiếu niên chung tay xóa bỏ hủ tục"
-      }
-    },
-    {
-      "id": "1",
-      "title": "Sinh hoạt ngoại khóa: Tuyên truyền bài trừ hủ tục lạc hậu",
-      "original_title": "Sinh hoạt ngoại khóa: Tuyên truyền bài trừ hủ tục lạc hậu",
-      "group": "hanh-dong",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/sinh-hoat-ngoai-khoa-tuyen-truyen-bai-tru-hu-tuc-lac-hau/",
-      "date": "2017-10-11",
-      "body": "1.html",
-      "description": "Nội dung tham khảo thêm, được biên tập dựa trên tài liệu tuyên truyền bài trừ hủ tục dành cho các cấp học của tỉnh Hà Giang (trước sáp nhập).…",
-      "historical_source": true,
-      "locality_notes": [],
-      "thumbnail": {
-        "src": "https://noitruxinman.edu.vn/baitruhutuc/wp-content/uploads/2017/10/313373427_431668415815016_831906985602841310_n.jpg",
-        "origin": "featured_attachment",
-        "alt": "Sinh hoạt ngoại khóa: Tuyên truyền bài trừ hủ tục lạc hậu"
-      }
-    },
-    {
-      "id": "428",
-      "title": "Khăn thắm trên vai - Bài trừ hủ tục",
-      "original_title": "Khăn thắm trên vai - Bài trừ hủ tục",
-      "group": "hanh-dong",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/khan-tham-tren-vai-bai-tru-hu-tuc/",
-      "date": "2017-10-12",
-      "body": "428.html",
-      "description": "Em Nguyễn Hải Lâm - Chi đội 7A, liên đội trường PTDT nội trú THCS&THPT huyện Xín Mần đã xuất sắc đạt giải ba nội dung Tuyên truyền viên măng non - Liên hoan thanh thiếu nhi các dân tộc tỉnh…",
-      "historical_source": true,
-      "locality_notes": [
-        {
-          "old": "huyện Xín Mần",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        },
-        {
-          "old": "tỉnh Hà Giang",
-          "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
-          "kind": "former_province"
-        }
-      ],
-      "thumbnail": {
-        "src": "https://noitruxinman.edu.vn/baitruhutuc/wp-content/uploads/2017/10/uom_mam_1_20230605154749.png",
-        "origin": "featured_attachment",
-        "alt": "Khăn thắm trên vai - Bài trừ hủ tục"
-      }
-    },
-    {
-      "id": "431",
-      "title": "Diễn đàn tuyên truyền bài trừ hủ tục, phong tục lạc hậu",
-      "original_title": "Diễn đàn tuyên truyền bài trừ hủ tục, phong tuc lạc hậu",
-      "group": "hanh-dong",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/dien-dan-tuyen-truyen-bai-tru-hu-tuc-phong-tuc-lac-hau/",
-      "date": "2017-10-12",
-      "body": "431.html",
-      "description": "Nằm trong các kế hoạch tổ chức các hoạt tư vấn tâm lý học đường và giáo dục kỹ năng sống, chiều ngày 21/04/2022 tổ tư vấn tâm lý và giáo dục kỹ năng sống đã tiếp tục tổ chức buổi diễn đàn tu…",
-      "historical_source": true,
-      "locality_notes": [
-        {
-          "old": "tỉnh Hà Giang",
-          "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
-          "kind": "former_province"
-        }
-      ],
-      "thumbnail": {
-        "src": "https://noitruxinman.edu.vn/baitruhutuc/wp-content/uploads/2017/10/278634068_402782865180104_5451015866144621306_n.jpg",
-        "origin": "featured_attachment",
-        "alt": "Diễn đàn tuyên truyền bài trừ hủ tục, phong tục lạc hậu"
-      }
-    },
-    {
-      "id": "445",
-      "title": "Tuyên truyền, giáo dục pháp luật năm học 2022–2023",
-      "original_title": "Tuyên truyền giáo pháp luật năm học 2022 - 2023",
-      "group": "hanh-dong",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/tuyen-truyen-giao-phap-luat-nam-hoc-2022-2023/",
-      "date": "2017-10-12",
-      "body": "445.html",
-      "description": "✍️ Thực hiện nhiệm vụ năm học và công tác tuyên truyền giáo pháp luật năm học 2022 - 2023. Ngày 10/10/2022 trường PTDT nội trú THCS&THPT huyện Xín Mần đã phối hợp với Công an huyện Xín Mần,…",
-      "historical_source": true,
-      "locality_notes": [
-        {
-          "old": "thị trấn Cốc Pài",
-          "current": "xã Pà Vầy Sủ, tỉnh Tuyên Quang",
-          "clause": 101,
-          "kind": "commune",
-          "inline": false
-        },
-        {
-          "old": "huyện Xín Mần",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        }
-      ],
-      "thumbnail": {
-        "src": "https://noitruxinman.edu.vn/baitruhutuc/wp-content/uploads/2017/10/311333247_417986987183159_2351395990974981080_n-1.md_.jpg",
-        "origin": "featured_attachment",
-        "alt": "Tuyên truyền, giáo dục pháp luật năm học 2022–2023"
-      }
-    },
-    {
-      "id": "1236",
-      "title": "Cách làm hay trong tuyên truyền xóa bỏ hủ tục của Trường PTDT Nội trú THCS và THPT huyện Xín Mần",
-      "original_title": "Cách làm hay trong tuyên truyền xóa bỏ hủ tục của Trường PTDT Nội trú THCS và THPT huyện Xín Mần",
-      "group": "hanh-dong",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/cach-lam-hay-trong-tuyen-truyen-xoa-bo-hu-tuc-cua-truong-ptdt-noi-tru-thcs-va-thpt-huyen-xin-man/",
-      "date": "2023-12-05",
-      "body": "1236.html",
-      "description": "Nghị quyết số 27 của BCH Đảng bộ tỉnh về xóa bỏ hủ tục, phong tục, tập quán lạc hậu, xây dựng nếp sống văn minh trong nhân dân các dân tộc tỉnh Hà Giang (Nghị quyết 27) được ban hành ngày 1.…",
-      "historical_source": true,
-      "locality_notes": [
-        {
-          "old": "huyện Xín Mần",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        },
-        {
-          "old": "tỉnh Hà Giang",
-          "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
-          "kind": "former_province"
-        }
-      ],
-      "thumbnail": {
-        "src": "https://noitruxinman.edu.vn/xoabohutuc/wp-content/uploads/2023/12/z4925245207993_1c771e3c75caad8bc0aa51532cad686f.jpg",
-        "origin": "featured_attachment",
-        "alt": "Cách làm hay trong tuyên truyền xóa bỏ hủ tục của Trường PTDT Nội trú THCS và THPT huyện Xín Mần"
-      }
-    },
-    {
-      "id": "1239",
-      "title": "Khẳng định vai trò chủ lực tuyên truyền xóa bỏ hủ tục",
-      "original_title": "Khẳng định vai trò chủ lực tuyên truyền xóa bỏ hủ tục",
-      "group": "hanh-dong",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/khang-dinh-vai-tro-chu-luc-tuyen-truyen-xoa-bo-hu-tuc/",
-      "date": "2023-12-05",
-      "body": "1239.html",
-      "description": "Bằng việc biên soạn các tài liệu tuyên truyền bài trừ, xóa bỏ hủ tục trong các cơ sở giáo dục; đưa văn hóa truyền thống vào giảng dạy; đẩy mạnh giáo dục kỹ năng sống, giáo dục lịch sử, pháp…",
-      "historical_source": true,
-      "locality_notes": [
-        {
-          "old": "huyện Mèo Vạc",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        }
-      ],
-      "thumbnail": {
-        "src": "https://noitruxinman.edu.vn/xoabohutuc/wp-content/uploads/2023/12/grabdbd4btiien_20231127152313.jpg",
-        "origin": "featured_attachment",
-        "alt": "Khẳng định vai trò chủ lực tuyên truyền xóa bỏ hủ tục"
-      }
-    },
-    {
-      "id": "1244",
-      "title": "Đa dạng cách thức bài trừ hủ tục lạc hậu - Nhìn từ Hà Giang",
-      "original_title": "Đa dạng cách thức bài trừ hủ tục lạc hậu - Nhìn từ Hà Giang",
-      "group": "hanh-dong",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/da-dang-cach-thuc-bai-tru-hu-tuc-lac-hau-nhin-tu-ha-giang/",
-      "date": "2023-12-05",
-      "body": "1244.html",
-      "description": "(ĐCSVN) - Hai năm nay, ở tỉnh Hà Giang, việc cưới, việc tang đã thay đổi theo hướng văn minh, gọn nhẹ, tiết kiệm. Hàng nghìn hộ đã di dời chuồng trại ra xa nhà; cải tạo, làm mới nhà vệ sinh,…",
-      "historical_source": true,
-      "locality_notes": [
-        {
-          "old": "xã Du Tiến",
-          "current": "xã Du Già, tỉnh Tuyên Quang",
-          "clause": 59,
-          "kind": "commune",
-          "inline": true
-        },
-        {
-          "old": "xã Hố Quáng Phìn",
-          "current": "xã Lũng Phìn, tỉnh Tuyên Quang",
-          "clause": 48,
-          "kind": "commune",
-          "inline": true
-        },
-        {
-          "old": "xã Phố Cáo",
-          "current": "xã Phố Bảng, tỉnh Tuyên Quang",
-          "clause": 47,
-          "kind": "commune",
-          "inline": true
-        },
-        {
-          "old": "xã Sính Lủng",
-          "current": "xã Sà Phìn, tỉnh Tuyên Quang",
-          "clause": 46,
-          "kind": "commune",
-          "inline": true
-        },
-        {
-          "old": "huyện Xín Mần",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        },
-        {
-          "old": "huyện Đồng Văn",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        },
-        {
-          "old": "huyện Mèo Vạc",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        },
-        {
-          "old": "huyện Yên Minh",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        },
-        {
-          "old": "huyện Quang Bình",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        },
-        {
-          "old": "huyện Bắc Quang",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        },
-        {
-          "old": "huyện Bắc Mê",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        },
-        {
-          "old": "huyện Hoàng Su Phì",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        },
-        {
-          "old": "thành phố Hà Giang",
-          "current": "địa bàn thành phố trước sắp xếp; không tương đương riêng phường Hà Giang 1 hoặc phường Hà Giang 2",
-          "kind": "former_city",
-          "clauses": [
-            110,
-            111
-          ]
-        },
-        {
-          "old": "tỉnh Hà Giang",
-          "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
-          "kind": "former_province"
-        }
-      ],
-      "thumbnail": {
-        "src": "https://noitruxinman.edu.vn/xoabohutuc/wp-content/uploads/2023/12/z3938035850808_32e66e78ee7e4a74a892f9802b750925.jpg",
-        "origin": "featured_attachment",
-        "alt": "Đa dạng cách thức bài trừ hủ tục lạc hậu - Nhìn từ Hà Giang"
-      }
-    },
-    {
-      "id": "1247",
-      "title": "Học sinh vùng cao thiết kế website tuyên truyền bài trừ hủ tục lạc hậu",
-      "original_title": "Học sinh vùng cao thiết kế website tuyên truyền bài trừ hủ tục lạc hậu",
-      "group": "hanh-dong",
-      "source_url": "https://noitruxinman.edu.vn/xoabohutuc/hoc-sinh-vung-cao-thiet-ke-website-tuyen-truyen-bai-tru-hu-tuc-lac-hau/",
-      "date": "2023-12-05",
-      "body": "1247.html",
-      "description": "Hai học sinh lớp 10 tại Hà Giang đã cùng nhau lên ý tưởng thiết kế website tuyên truyền bài trừ hủ tục lạc hậu. Hoàng Thị Hợi (sinh năm 2007) hiện là học sinh lớp 10 Trường Phổ thông Dân tộc…",
-      "historical_source": true,
-      "locality_notes": [
-        {
-          "old": "huyện Xín Mần",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
-          "kind": "former_district"
-        },
-        {
-          "old": "tỉnh Hà Giang",
-          "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
-          "kind": "former_province"
-        }
-      ],
-      "thumbnail": {
-        "src": "https://noitruxinman.edu.vn/xoabohutuc/wp-content/uploads/2023/12/z3938059140693_dbbc3b16da054c0e686e93949bfa2665.jpg",
-        "origin": "featured_attachment",
-        "alt": "Học sinh vùng cao thiết kế website tuyên truyền bài trừ hủ tục lạc hậu"
-      }
+     "old": "tỉnh Hà Giang",
+     "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
+     "kind": "former_province"
     }
-  ]
+   ],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/578.jpg",
+    "origin": "source_photo",
+    "source_url": "https://noitruxinman.edu.vn/xoabohutuc/wp-content/uploads/2023/11/1111111.jpg",
+    "alt": "Một số lễ hội truyền thống"
+   }
+  },
+  {
+   "id": "585",
+   "title": "Nghi lễ cấp sắc dân tộc Dao",
+   "original_title": "Nghi lễ cấp sắc dân tộc Dao",
+   "group": "van-hoa",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/nghi-le-cap-sac-dan-toc-dao/",
+   "date": "2017-10-12",
+   "body": "585.html",
+   "description": "NGHI LỄ CẤP SẮC DÂN TỘC DAO Người Dao quan niệm, đàn ông nếu chưa trải qua Lễ cấp sắc thì dù già vẫn coi là trẻ con vì chưa có thầy Cấp sắc, chưa được cấp đạo sắc, chưa có tên âm. Người đã q…",
+   "historical_source": true,
+   "locality_notes": [
+    {
+     "old": "tỉnh Hà Giang",
+     "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
+     "kind": "former_province"
+    }
+   ],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/585.jpg",
+    "origin": "source_photo",
+    "source_url": "https://noitruxinman.edu.vn/xoabohutuc/wp-content/uploads/2023/12/z3938035850808_32e66e78ee7e4a74a892f9802b750925.jpg",
+    "alt": "Nghi lễ cấp sắc dân tộc Dao"
+   }
+  },
+  {
+   "id": "591",
+   "title": "Lễ hội nhảy lửa của người Pà Thẻn",
+   "original_title": "Lễ hội nhảy lửa của người Pà Thẻn",
+   "group": "van-hoa",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/nhay-lua-pa-then/",
+   "date": "2017-10-12",
+   "body": "591.html",
+   "description": "Lễ hội nhảy lửa của người Pà Thẻn Nhảy lửa (Cầu lửa) là lễ hội truyền thống của người Pà Thẻn tại thôn My Bắc, xã Tân Bắc, huyện Quang Bình, tỉnh Hà Giang, thường được tổ chức vào ngày 16/10…",
+   "historical_source": true,
+   "locality_notes": [
+    {
+     "old": "xã Tân Bắc",
+     "current": "xã Tân Trịnh, tỉnh Tuyên Quang",
+     "clause": 91,
+     "kind": "commune",
+     "inline": true
+    },
+    {
+     "old": "huyện Quang Bình",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
+    },
+    {
+     "old": "tỉnh Hà Giang",
+     "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
+     "kind": "former_province"
+    }
+   ],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/591.jpg",
+    "origin": "source_photo",
+    "source_url": "https://noitruxinman.edu.vn/xoabohutuc/wp-content/uploads/2023/06/hg-6-8457.jpg",
+    "alt": "Lễ hội nhảy lửa của người Pà Thẻn"
+   }
+  },
+  {
+   "id": "773",
+   "title": "Lễ hội Gầu Tào của dân tộc Mông",
+   "original_title": "Lễ hộ Gầu Tào dân tộc Mông",
+   "group": "van-hoa",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/le-hoi-gau-tao-dan-toc-mong/",
+   "date": "2023-11-21",
+   "body": "773.html",
+   "description": "LỄ HỘI GẦU TÀO DÂN TỘC MÔNG Lễ hội Gầu Tào là lễ hội tiêu biểu nhất của người Mông ở Hà Giang, được diễn ra vào khoảng từ ngày mùng 3 đến ngày15 tháng giêng âm lịch hàng năm. Lễ hội Gầu Tào…",
+   "historical_source": true,
+   "locality_notes": [
+    {
+     "old": "tỉnh Hà Giang",
+     "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
+     "kind": "former_province"
+    }
+   ],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/773.jpg",
+    "origin": "source_photo",
+    "source_url": "https://noitruxinman.edu.vn/xoabohutuc/wp-content/uploads/2023/11/ACgG9eZ26x5JrkOd0l7QrjfUBvaOE1dH3YZNAy0Rk1iKbREDeC8HOS2KWKWiV4oBHhgTiHizKAuFoBEbL28mxak_b0ZrIhHDceUife6LKQqmIV-krOiOVqK4U2daXwDKD22jSn8O6IN5d0wVimylGWlNynVA8gJxcSZ1_7twXSBws2048.jpg",
+    "alt": "Lễ hội Gầu Tào của dân tộc Mông"
+   }
+  },
+  {
+   "id": "777",
+   "title": "Lễ hội Lồng tồng của dân tộc Tày, Nùng",
+   "original_title": "Lê hội Lồng Tồng dân tộc Tày, Nùng",
+   "group": "van-hoa",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/le-hoi-long-tong-dan-toc-tay-nung/",
+   "date": "2023-11-21",
+   "body": "777.html",
+   "description": "LỄ HỘI LỒNG TỒNG DÂN TỘC TÀY, NÙNG Lễ hội Lồng Tồng (Lễ xuống đồng) đã có từ rất lâu đời, được truyền từ thế hệ này sang thế hệ khác phổ biến trong cộng đồng dân tộc Tày, Nùng ở Hà Giang; là…",
+   "historical_source": true,
+   "locality_notes": [
+    {
+     "old": "xã Đạo Đức",
+     "current": "xã Vị Xuyên, tỉnh Tuyên Quang",
+     "clause": 76,
+     "kind": "commune",
+     "inline": true
+    },
+    {
+     "old": "huyện Vị Xuyên",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
+    },
+    {
+     "old": "tỉnh Hà Giang",
+     "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
+     "kind": "former_province"
+    }
+   ],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/777.jpg",
+    "origin": "designed_cover",
+    "alt": "Lễ hội Lồng tồng của dân tộc Tày, Nùng"
+   }
+  },
+  {
+   "id": "789",
+   "title": "Lễ hội chợ tình Khâu Vai",
+   "original_title": "Lễ hội chợ tình Khâu Vai",
+   "group": "van-hoa",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/le-hoi-cho-tinh-khau-vai/",
+   "date": "2023-11-21",
+   "body": "789.html",
+   "description": "Lễ hội chợ tình Khâu Vai Lễ hội chợ tình Khâu vai mỗi năm một lần duy nhất vào dịp 27/3 (âm lịch) Du khách được chìm đắm trong không khí tưng bừng náo nhiệt của lễ hội, ngây ngất trước khung…",
+   "historical_source": true,
+   "locality_notes": [
+    {
+     "old": "huyện Mèo Vạc",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
+    },
+    {
+     "old": "tỉnh Hà Giang",
+     "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
+     "kind": "former_province"
+    }
+   ],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/789.jpg",
+    "origin": "designed_cover",
+    "alt": "Lễ hội chợ tình Khâu Vai"
+   }
+  },
+  {
+   "id": "793",
+   "title": "Tết của người Lô Lô",
+   "original_title": "Tết Của Người Lô Lô",
+   "group": "van-hoa",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/tet-cua-nguoi-lo-lo/",
+   "date": "2023-11-21",
+   "body": "793.html",
+   "description": "TẾT CỦA NGƯỜI LÔ LÔ Mỗi một mùa xuân về, người Lô Lô sau khi hoàn thành xong những công việc cuối cùng của năm cũ, chuẩn bị đón một năm mới. Không quá ồn ào, khoa trương, những phong tục tập…",
+   "historical_source": true,
+   "locality_notes": [
+    {
+     "old": "huyện Đồng Văn",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
+    },
+    {
+     "old": "tỉnh Hà Giang",
+     "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
+     "kind": "former_province"
+    }
+   ],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/793.jpg",
+    "origin": "source_photo",
+    "source_url": "https://noitruxinman.edu.vn/xoabohutuc/wp-content/uploads/2023/11/t82Y-LVd24P4Y1hVY8oJQLXL9VLWy2NIq4YR-wwwRoak9UXJj066chT3y26u3TG6jRtM0phJdzDkzcw4lBpr4Nl76K1I8WU2TA_qVZ_xmv51s2048.jpg",
+    "alt": "Tết của người Lô Lô"
+   }
+  },
+  {
+   "id": "796",
+   "title": "Lễ ra đồng \"Pặt Oong” của người Pu Péo",
+   "original_title": "Lễ ra đồng \"Pặt Oong” của người Pu Péo",
+   "group": "van-hoa",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/le-ra-dong-pat-oong-cua-nguoi-pu-peo/",
+   "date": "2023-11-21",
+   "body": "796.html",
+   "description": "LỄ RA ĐỒNG \"PẶT OONG” CỦA NGƯỜI PU PÉO “Lễ Pặt oong” của người Pu Péo ở thôn Chúng Chải, xã Phố Là, huyện Đồng Văn, tỉnh Hà Giang, gắn liền với lịch sử phát triển tộc người của dân tộc Pu Pé…",
+   "historical_source": true,
+   "locality_notes": [
+    {
+     "old": "xã Phố Là",
+     "current": "xã Phố Bảng, tỉnh Tuyên Quang",
+     "clause": 47,
+     "kind": "commune",
+     "inline": true
+    },
+    {
+     "old": "huyện Đồng Văn",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
+    },
+    {
+     "old": "tỉnh Hà Giang",
+     "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
+     "kind": "former_province"
+    }
+   ],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/796.jpg",
+    "origin": "designed_cover",
+    "alt": "Lễ ra đồng \"Pặt Oong” của người Pu Péo"
+   }
+  },
+  {
+   "id": "799",
+   "title": "Lễ cúng thần rừng của người Pu Péo",
+   "original_title": "Lễ cúng thần rừng của người Pu Péo",
+   "group": "van-hoa",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/le-cung-than-rung-cua-nguoi-pu-peo/",
+   "date": "2023-11-21",
+   "body": "799.html",
+   "description": "LỄ CÚNG THẦN RỪNG CỦA NGƯỜI PU PÉO Lễ cúng thần rừng được tổ chức ở khu vực bìa rừng, phía sau làng. Đàn cúng được làm từ những cành cây nhỏ, để nguyên lá, cắm xuống đất, cành đan vào nhau,…",
+   "historical_source": true,
+   "locality_notes": [
+    {
+     "old": "xã Phố Là",
+     "current": "xã Phố Bảng, tỉnh Tuyên Quang",
+     "clause": 47,
+     "kind": "commune",
+     "inline": true
+    },
+    {
+     "old": "huyện Đồng Văn",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
+    },
+    {
+     "old": "tỉnh Hà Giang",
+     "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
+     "kind": "former_province"
+    }
+   ],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/799.jpg",
+    "origin": "designed_cover",
+    "alt": "Lễ cúng thần rừng của người Pu Péo"
+   }
+  },
+  {
+   "id": "802",
+   "title": "Tết Khu Cù Tê của người La Chí",
+   "original_title": "Tết Khu Cù Tê của người La Chí",
+   "group": "van-hoa",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/tet-khu-cu-te-cua-nguoi-la-chi-o-ha-giang/",
+   "date": "2023-11-21",
+   "body": "802.html",
+   "description": "TẾT KHU CÙ TÊ CỦA NGƯỜI LA CHÍ Ở HÀ GIANG Người La Chí đã tụ cư lâu đời tại vùng đất Hà Giang hiện nay. Theo truyền thống của tộc người này ở Hà Giang, họ tự coi nhóm La Chí ở bản Díu (huyện…",
+   "historical_source": true,
+   "locality_notes": [
+    {
+     "old": "huyện Xín Mần",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
+    },
+    {
+     "old": "huyện Hoàng Su Phì",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
+    }
+   ],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/802.jpg",
+    "origin": "designed_cover",
+    "alt": "Tết Khu Cù Tê của người La Chí"
+   }
+  },
+  {
+   "id": "806",
+   "title": "Lễ hội mừng năm mới của người Giáy",
+   "original_title": "Lễ hội mừng năm mới của người Giáy",
+   "group": "van-hoa",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/le-hoi-mung-nam-moi-cua-nguoi-giay/",
+   "date": "2023-11-21",
+   "body": "806.html",
+   "description": "LỄ HỘI MỪNG NĂM MỚI CỦA NGƯỜI GIÁY Lễ hội Mừng năm mới (Lễ hội múa trống) là sinh hoạt văn hóa truyền thống của người Giáy, xã Tát Ngà, huyện Mèo Vạc, tỉnh Hà Giang, được tổ chức vào dịp Tết…",
+   "historical_source": true,
+   "locality_notes": [
+    {
+     "old": "huyện Mèo Vạc",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
+    },
+    {
+     "old": "tỉnh Hà Giang",
+     "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
+     "kind": "former_province"
+    }
+   ],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/806.jpg",
+    "origin": "designed_cover",
+    "alt": "Lễ hội mừng năm mới của người Giáy"
+   }
+  },
+  {
+   "id": "810",
+   "title": "Các nét đẹp trong truyền thống hôn nhân và nghi lễ cưới hỏi",
+   "original_title": "Các nét đẹp trong truyền thống hôn nhân và nghi lễ cưới hỏi",
+   "group": "van-hoa",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/cac-net-dep-trong-truyen-thong-hon-nhan-va-nghi-le-cuoi-hoi/",
+   "date": "2023-11-21",
+   "body": "810.html",
+   "description": "1. Coi trọng tình yêu và hạnh phúc lứa đôi Tự nguyện trong tình yêu và hôn nhân là điều quan trọng, quyết định hạnh phúc của cha mẹ và hạnh phúc của con cái trong gia đình. Các dân tộc ở Hà…",
+   "historical_source": true,
+   "locality_notes": [
+    {
+     "old": "huyện Quang Bình",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
+    },
+    {
+     "old": "tỉnh Hà Giang",
+     "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
+     "kind": "former_province"
+    }
+   ],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/810.jpg",
+    "origin": "designed_cover",
+    "alt": "Các nét đẹp trong truyền thống hôn nhân và nghi lễ cưới hỏi"
+   }
+  },
+  {
+   "id": "263",
+   "title": "Những hủ tục lạc hậu và tục lệ biến tướng",
+   "original_title": "Những hủ tục lạc hậu và tục lệ biến tướng",
+   "group": "nhan-dien",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/nhung-hu-tuc-lac-hau-va-tuc-le-bien-tuong/",
+   "date": "2017-10-12",
+   "body": "263.html",
+   "description": "Hủ tục là gì? Là phong tục, tập quán đã lỗi thời, lạc hậu. Những yếu tố tiêu cực của nó không còn phù hợp với xã hội hiện nay mà trở thành vật cản, gánh nặng, kéo lùi sự phát triển của mỗi c…",
+   "historical_source": true,
+   "locality_notes": [],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/263.jpg",
+    "origin": "designed_cover",
+    "alt": "Những hủ tục lạc hậu và tục lệ biến tướng"
+   }
+  },
+  {
+   "id": "493",
+   "title": "Hủ tục trong hôn nhân",
+   "original_title": "Hủ tục trong hôn nhân",
+   "group": "nhan-dien",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/hu-tuc-trong-hon-nhan/",
+   "date": "2017-10-12",
+   "body": "493.html",
+   "description": "HỦ TỤC TRONG HÔN NHÂN BIẾN TƯỚNG TRONG TỤC “KÉO VỢ” a. Biến tướng là gì? Theo đại từ điển Tiếng Việt: Biến - thay đổi, tướng - dạng mạo. Biến tướng ý nói đến sự thay đổi hình thái, biến dạng…",
+   "historical_source": true,
+   "locality_notes": [
+    {
+     "old": "huyện Đồng Văn",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
+    },
+    {
+     "old": "huyện Mèo Vạc",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
+    },
+    {
+     "old": "huyện Yên Minh",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
+    },
+    {
+     "old": "tỉnh Hà Giang",
+     "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
+     "kind": "former_province"
+    }
+   ],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/493.jpg",
+    "origin": "source_photo",
+    "source_url": "https://noitruxinman.edu.vn/xoabohutuc/wp-content/uploads/2023/12/grabdbd4btiien_20231127152313.jpg",
+    "alt": "Hủ tục trong hôn nhân"
+   }
+  },
+  {
+   "id": "922",
+   "title": "Hủ tục trong đời sống tâm linh",
+   "original_title": "Hủ tục trong đời sống tâm linh",
+   "group": "nhan-dien",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/hu-tuc-trong-doi-song-tam-linh/",
+   "date": "2023-11-23",
+   "body": "922.html",
+   "description": "HỦ TỤC TRONG ĐỜI SỐNG TÂM LINH Tâm linh là nhận thức của con người về nguồn gốc các sự vật, hiện tượng diễn ra trong tự nhiên và đời sống xã hội một cách đúng đắn, thông qua việc cảm nhận, đ…",
+   "historical_source": true,
+   "locality_notes": [
+    {
+     "old": "xã Túng Sán",
+     "current": "xã Tân Tiến, tỉnh Tuyên Quang",
+     "clause": 95,
+     "kind": "commune",
+     "inline": true
+    },
+    {
+     "old": "huyện Mèo Vạc",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
+    },
+    {
+     "old": "huyện Hoàng Su Phì",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
+    },
+    {
+     "old": "tỉnh Hà Giang",
+     "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
+     "kind": "former_province"
+    }
+   ],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/922.jpg",
+    "origin": "designed_cover",
+    "alt": "Hủ tục trong đời sống tâm linh"
+   }
+  },
+  {
+   "id": "932",
+   "title": "Hành vi biến tướng trong lễ hội",
+   "original_title": "Hành vi biến tướng trong lễ hội",
+   "group": "nhan-dien",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/hanh-vi-bien-tuong-trong-le-hoi/",
+   "date": "2023-11-23",
+   "body": "932.html",
+   "description": "HÀNH VI BIẾN TƯỚNG TRONG LỄ HỘI VĂN HOÁ ỨNG XỬ KHÔNG ĐÚNG MỰC Những văn hoá ứng xử không đúng mực khi tham gia lễ hội - Mặc trang phục không phù hợp với lễ hội; - Có hành vi chen lấn, xô đẩy…",
+   "historical_source": true,
+   "locality_notes": [
+    {
+     "old": "tỉnh Hà Giang",
+     "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
+     "kind": "former_province"
+    }
+   ],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/932.jpg",
+    "origin": "designed_cover",
+    "alt": "Hành vi biến tướng trong lễ hội"
+   }
+  },
+  {
+   "id": "936",
+   "title": "Hủ tục lạc hậu trong đời sống hàng ngày",
+   "original_title": "Hủ tục lạc hậu trong đời sống hàng ngày",
+   "group": "nhan-dien",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/hu-tuc-lac-hau-trong-doi-song-hang-ngay/",
+   "date": "2023-11-23",
+   "body": "936.html",
+   "description": "HỦ TỤC LẠC HẬU TRONG ĐỜI SỐNG HÀNG NGÀY NẠN TỰ TỬ a. Tự tử là vấn nạn trong vùng đồng bào các dân tộc thiểu số Hà Giang Tự tử (tự sát, tự vẫn) là hành động của một người cố ý gây ra cái chết…",
+   "historical_source": true,
+   "locality_notes": [
+    {
+     "old": "tỉnh Hà Giang",
+     "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
+     "kind": "former_province"
+    }
+   ],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/936.jpg",
+    "origin": "designed_cover",
+    "alt": "Hủ tục lạc hậu trong đời sống hàng ngày"
+   }
+  },
+  {
+   "id": "987",
+   "title": "Biến tướng trong trang phục",
+   "original_title": "Biến tướng trong trang phục",
+   "group": "nhan-dien",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/bien-tuong-trong-trang-phuc/",
+   "date": "2023-11-25",
+   "body": "987.html",
+   "description": "BIẾN TƯỚNG TRONG TRANG PHỤC Trang phục truyền thống Là một yếu tố quan trọng làm nên bản sắc của mỗi dân tộc. Thế nhưng, trước sự phát triển kinh tế, giao lưu của nhiều nền văn hoá, những dấ…",
+   "historical_source": true,
+   "locality_notes": [
+    {
+     "old": "tỉnh Hà Giang",
+     "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
+     "kind": "former_province"
+    }
+   ],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/987.jpg",
+    "origin": "designed_cover",
+    "alt": "Biến tướng trong trang phục"
+   }
+  },
+  {
+   "id": "945",
+   "title": "Một số tình huống về xóa bỏ hủ tục lạc hậu",
+   "original_title": "Một số tình huống về xóa bỏ hủ tục lạc hậu",
+   "group": "tinh-huong",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/mot-so-tinh-huong-ve-xoa-bo-hu-tuc-lac-hau/",
+   "date": "2023-11-23",
+   "body": "945.html",
+   "description": "Tình huống tuyên truyền bài trừ hủ tục: Chuyện của May Tình huống tuyên truyền bài trừ hủ tục: Đuổi con ma bệnh MỘT SỐ TÌNH HUỐNG VÀ GỢI Ý CÁCH GIẢI QUYẾT TÌNH HUỐNG SỐ 1 Mỷ là cô gái xinh đ…",
+   "historical_source": true,
+   "locality_notes": [
+    {
+     "old": "huyện Xín Mần",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
+    },
+    {
+     "old": "tỉnh Hà Giang",
+     "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
+     "kind": "former_province"
+    }
+   ],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/945.jpg",
+    "origin": "designed_cover",
+    "alt": "Một số tình huống về xóa bỏ hủ tục lạc hậu"
+   }
+  },
+  {
+   "id": "967",
+   "title": "Hình ảnh tuyên truyền",
+   "original_title": "Hình ảnh tuyên truyền",
+   "group": "truyen-thong",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/hinh-anh/",
+   "date": "2023-11-23",
+   "body": "967.html",
+   "description": "Tờ rơi về Tảo hôn và hôn nhân cận huyết ( Tiếng Mông) Tờ rơi về Tảo hôn và hôn nhân cận huyết ( Tiếng Thái ) Tờ rơi về Tảo hôn và hôn nhân cận huyết ( Tiếng Việt) Nội dung tham khảo thêm, đư…",
+   "historical_source": true,
+   "locality_notes": [],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/967.jpg",
+    "origin": "designed_cover",
+    "alt": "Hình ảnh tuyên truyền"
+   }
+  },
+  {
+   "id": "969",
+   "title": "Audio tuyên truyền",
+   "original_title": "Audio tuyên truyền",
+   "group": "truyen-thong",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/audi-tuyen-truyen/",
+   "date": "2023-11-23",
+   "body": "969.html",
+   "description": "BÀI PHÁT THANH TUYÊN TRUYỀN BẰNG TIẾNG CÁC DÂN TỘC ( DO NHÓM CLB CHUNG TAY XÓA BỎ HỦ TỤC - TRƯỜNG PTDTNT THCS&THPT HUYỆN XÍN MẦN THỰC HIỆN) TIẾNG DÂN TỘC DAO: Biên dịch và giọng đọc của bạn…",
+   "historical_source": true,
+   "locality_notes": [],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/969.jpg",
+    "origin": "designed_cover",
+    "alt": "Audio tuyên truyền"
+   }
+  },
+  {
+   "id": "972",
+   "title": "Video tuyên truyền",
+   "original_title": "Video tuyên truyền",
+   "group": "truyen-thong",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/video-tuyen-truyen/",
+   "date": "2023-11-23",
+   "body": "972.html",
+   "description": "Tập 1: Đừng vội lấy chồng sớm Tập 2: Lấy chồng sớm, lời ru buồn Tập 3: Không nên sinh con ở nhà Tập 4: Rủ ro về mua bán người Tập 7: Nói không với kết hôn trái ý muốn Tập 10: Thủ đoạn mua bá…",
+   "historical_source": true,
+   "locality_notes": [],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/972.jpg",
+    "origin": "designed_cover",
+    "alt": "Video tuyên truyền"
+   }
+  },
+  {
+   "id": "975",
+   "title": "Khảo sát và trắc nghiệm",
+   "original_title": "Khảo sát - Trắc nghiệm",
+   "group": "truyen-thong",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/khao-sat-trac-nghiem/",
+   "date": "2023-11-23",
+   "body": "975.html",
+   "description": "QUIZZ Tìm hiểu văn hóa truyền thống và hủ tục lạc hậu QUIZZ HỎI ĐÁP VỀ TẢO HÔN, HÔN NHÂN CẬN HUYẾT Phiếu khảo sát đánh giá Mở khảo sát tại dịch vụ nguồn Mở khảo sát tại dịch vụ nguồn Mở khảo…",
+   "historical_source": true,
+   "locality_notes": [],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/975.jpg",
+    "origin": "designed_cover",
+    "alt": "Khảo sát và trắc nghiệm"
+   }
+  },
+  {
+   "id": "977",
+   "title": "PowerPoint tuyên truyền",
+   "original_title": "PowerPoint tuyên truyền",
+   "group": "truyen-thong",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/powerpoint-tuyen-truyen/",
+   "date": "2023-11-23",
+   "body": "977.html",
+   "description": "Mở tài nguyên tại nguồn Mở tài nguyên tại nguồn Nội dung tham khảo thêm, được biên tập dựa trên tài liệu tuyên truyền bài trừ hủ tục dành cho các cấp học của tỉnh Hà Giang (trước sáp nhập).…",
+   "historical_source": true,
+   "locality_notes": [],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/977.jpg",
+    "origin": "designed_cover",
+    "alt": "PowerPoint tuyên truyền"
+   }
+  },
+  {
+   "id": "1208",
+   "title": "Các văn bản",
+   "original_title": "Các văn bản",
+   "group": "truyen-thong",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/cac-van-ban/",
+   "date": "2023-12-01",
+   "body": "1208.html",
+   "description": "Nghị quyết số 27-NQ/TU, ngày 01/5/2022 của Ban Chấp hành Đảng bộ tỉnh thực hiện xóa bỏ hủ tục, phong tục, tập quán lạc hậu, xây dựng nếp sống văn minh trong nhân dân các dân tộc tỉnh Hà Gian…",
+   "historical_source": true,
+   "locality_notes": [
+    {
+     "old": "tỉnh Hà Giang",
+     "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
+     "kind": "former_province"
+    }
+   ],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/1208.jpg",
+    "origin": "designed_cover",
+    "alt": "Các văn bản"
+   }
+  },
+  {
+   "id": "1233",
+   "title": "Thanh thiếu niên chung tay xóa bỏ hủ tục",
+   "original_title": "Thanh thiếu niên chung tay xoa bỏ hủ tục",
+   "group": "hanh-dong",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/thanh-thieu-nien-chung-tay-xoa-bo-hu-tuc/",
+   "date": "2023-12-05",
+   "body": "1233.html",
+   "description": "Em Nguyễn Hải Lâm, giải Nhì toàn tỉnh về tuyên truyền viên măng non và được Hội đồng Đội T.Ư trao tặng Giải thưởng Kim Đồng. Đối với 2 em Hoàng Thị Hợi và Mai Thị Sâm đang là học sinh lớp 10…",
+   "historical_source": true,
+   "locality_notes": [
+    {
+     "old": "huyện Xín Mần",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
+    },
+    {
+     "old": "tỉnh Hà Giang",
+     "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
+     "kind": "former_province"
+    }
+   ],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/1233.jpg",
+    "origin": "designed_cover",
+    "alt": "Thanh thiếu niên chung tay xóa bỏ hủ tục"
+   }
+  },
+  {
+   "id": "1",
+   "title": "Sinh hoạt ngoại khóa: Tuyên truyền bài trừ hủ tục lạc hậu",
+   "original_title": "Sinh hoạt ngoại khóa: Tuyên truyền bài trừ hủ tục lạc hậu",
+   "group": "hanh-dong",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/sinh-hoat-ngoai-khoa-tuyen-truyen-bai-tru-hu-tuc-lac-hau/",
+   "date": "2017-10-11",
+   "body": "1.html",
+   "description": "Nội dung tham khảo thêm, được biên tập dựa trên tài liệu tuyên truyền bài trừ hủ tục dành cho các cấp học của tỉnh Hà Giang (trước sáp nhập).…",
+   "historical_source": true,
+   "locality_notes": [],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/1.jpg",
+    "origin": "designed_cover",
+    "alt": "Sinh hoạt ngoại khóa: Tuyên truyền bài trừ hủ tục lạc hậu"
+   }
+  },
+  {
+   "id": "428",
+   "title": "Khăn thắm trên vai - Bài trừ hủ tục",
+   "original_title": "Khăn thắm trên vai - Bài trừ hủ tục",
+   "group": "hanh-dong",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/khan-tham-tren-vai-bai-tru-hu-tuc/",
+   "date": "2017-10-12",
+   "body": "428.html",
+   "description": "Em Nguyễn Hải Lâm - Chi đội 7A, liên đội trường PTDT nội trú THCS&THPT huyện Xín Mần đã xuất sắc đạt giải ba nội dung Tuyên truyền viên măng non - Liên hoan thanh thiếu nhi các dân tộc tỉnh…",
+   "historical_source": true,
+   "locality_notes": [
+    {
+     "old": "huyện Xín Mần",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
+    },
+    {
+     "old": "tỉnh Hà Giang",
+     "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
+     "kind": "former_province"
+    }
+   ],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/428.jpg",
+    "origin": "source_photo",
+    "source_url": "https://noitruxinman.edu.vn/xoabohutuc/wp-content/uploads/2023/12/z4925245207993_1c771e3c75caad8bc0aa51532cad686f.jpg",
+    "alt": "Khăn thắm trên vai - Bài trừ hủ tục"
+   }
+  },
+  {
+   "id": "431",
+   "title": "Diễn đàn tuyên truyền bài trừ hủ tục, phong tục lạc hậu",
+   "original_title": "Diễn đàn tuyên truyền bài trừ hủ tục, phong tuc lạc hậu",
+   "group": "hanh-dong",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/dien-dan-tuyen-truyen-bai-tru-hu-tuc-phong-tuc-lac-hau/",
+   "date": "2017-10-12",
+   "body": "431.html",
+   "description": "Nằm trong các kế hoạch tổ chức các hoạt tư vấn tâm lý học đường và giáo dục kỹ năng sống, chiều ngày 21/04/2022 tổ tư vấn tâm lý và giáo dục kỹ năng sống đã tiếp tục tổ chức buổi diễn đàn tu…",
+   "historical_source": true,
+   "locality_notes": [
+    {
+     "old": "tỉnh Hà Giang",
+     "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
+     "kind": "former_province"
+    }
+   ],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/431.jpg",
+    "origin": "source_photo",
+    "source_url": "https://noitruxinman.edu.vn/xoabohutuc/wp-content/uploads/2017/10/278634068_402782865180104_5451015866144621306_n.jpg",
+    "alt": "Diễn đàn tuyên truyền bài trừ hủ tục, phong tục lạc hậu"
+   }
+  },
+  {
+   "id": "445",
+   "title": "Tuyên truyền, giáo dục pháp luật năm học 2022–2023",
+   "original_title": "Tuyên truyền giáo pháp luật năm học 2022 - 2023",
+   "group": "hanh-dong",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/tuyen-truyen-giao-phap-luat-nam-hoc-2022-2023/",
+   "date": "2017-10-12",
+   "body": "445.html",
+   "description": "✍️ Thực hiện nhiệm vụ năm học và công tác tuyên truyền giáo pháp luật năm học 2022 - 2023. Ngày 10/10/2022 trường PTDT nội trú THCS&THPT huyện Xín Mần đã phối hợp với Công an huyện Xín Mần,…",
+   "historical_source": true,
+   "locality_notes": [
+    {
+     "old": "thị trấn Cốc Pài",
+     "current": "xã Pà Vầy Sủ, tỉnh Tuyên Quang",
+     "clause": 101,
+     "kind": "commune",
+     "inline": false
+    },
+    {
+     "old": "huyện Xín Mần",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
+    }
+   ],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/445.jpg",
+    "origin": "designed_cover",
+    "alt": "Tuyên truyền, giáo dục pháp luật năm học 2022–2023"
+   }
+  },
+  {
+   "id": "1236",
+   "title": "Cách làm hay trong tuyên truyền xóa bỏ hủ tục của Trường PTDT Nội trú THCS và THPT huyện Xín Mần",
+   "original_title": "Cách làm hay trong tuyên truyền xóa bỏ hủ tục của Trường PTDT Nội trú THCS và THPT huyện Xín Mần",
+   "group": "hanh-dong",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/cach-lam-hay-trong-tuyen-truyen-xoa-bo-hu-tuc-cua-truong-ptdt-noi-tru-thcs-va-thpt-huyen-xin-man/",
+   "date": "2023-12-05",
+   "body": "1236.html",
+   "description": "Nghị quyết số 27 của BCH Đảng bộ tỉnh về xóa bỏ hủ tục, phong tục, tập quán lạc hậu, xây dựng nếp sống văn minh trong nhân dân các dân tộc tỉnh Hà Giang (Nghị quyết 27) được ban hành ngày 1.…",
+   "historical_source": true,
+   "locality_notes": [
+    {
+     "old": "huyện Xín Mần",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
+    },
+    {
+     "old": "tỉnh Hà Giang",
+     "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
+     "kind": "former_province"
+    }
+   ],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/1236.jpg",
+    "origin": "designed_cover",
+    "alt": "Cách làm hay trong tuyên truyền xóa bỏ hủ tục của Trường PTDT Nội trú THCS và THPT huyện Xín Mần"
+   }
+  },
+  {
+   "id": "1239",
+   "title": "Khẳng định vai trò chủ lực tuyên truyền xóa bỏ hủ tục",
+   "original_title": "Khẳng định vai trò chủ lực tuyên truyền xóa bỏ hủ tục",
+   "group": "hanh-dong",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/khang-dinh-vai-tro-chu-luc-tuyen-truyen-xoa-bo-hu-tuc/",
+   "date": "2023-12-05",
+   "body": "1239.html",
+   "description": "Bằng việc biên soạn các tài liệu tuyên truyền bài trừ, xóa bỏ hủ tục trong các cơ sở giáo dục; đưa văn hóa truyền thống vào giảng dạy; đẩy mạnh giáo dục kỹ năng sống, giáo dục lịch sử, pháp…",
+   "historical_source": true,
+   "locality_notes": [
+    {
+     "old": "huyện Mèo Vạc",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
+    }
+   ],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/1239.jpg",
+    "origin": "designed_cover",
+    "alt": "Khẳng định vai trò chủ lực tuyên truyền xóa bỏ hủ tục"
+   }
+  },
+  {
+   "id": "1244",
+   "title": "Đa dạng cách thức bài trừ hủ tục lạc hậu - Nhìn từ Hà Giang",
+   "original_title": "Đa dạng cách thức bài trừ hủ tục lạc hậu - Nhìn từ Hà Giang",
+   "group": "hanh-dong",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/da-dang-cach-thuc-bai-tru-hu-tuc-lac-hau-nhin-tu-ha-giang/",
+   "date": "2023-12-05",
+   "body": "1244.html",
+   "description": "(ĐCSVN) - Hai năm nay, ở tỉnh Hà Giang, việc cưới, việc tang đã thay đổi theo hướng văn minh, gọn nhẹ, tiết kiệm. Hàng nghìn hộ đã di dời chuồng trại ra xa nhà; cải tạo, làm mới nhà vệ sinh,…",
+   "historical_source": true,
+   "locality_notes": [
+    {
+     "old": "xã Du Tiến",
+     "current": "xã Du Già, tỉnh Tuyên Quang",
+     "clause": 59,
+     "kind": "commune",
+     "inline": true
+    },
+    {
+     "old": "xã Hố Quáng Phìn",
+     "current": "xã Lũng Phìn, tỉnh Tuyên Quang",
+     "clause": 48,
+     "kind": "commune",
+     "inline": true
+    },
+    {
+     "old": "xã Phố Cáo",
+     "current": "xã Phố Bảng, tỉnh Tuyên Quang",
+     "clause": 47,
+     "kind": "commune",
+     "inline": true
+    },
+    {
+     "old": "xã Sính Lủng",
+     "current": "xã Sà Phìn, tỉnh Tuyên Quang",
+     "clause": 46,
+     "kind": "commune",
+     "inline": true
+    },
+    {
+     "old": "huyện Xín Mần",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
+    },
+    {
+     "old": "huyện Đồng Văn",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
+    },
+    {
+     "old": "huyện Mèo Vạc",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
+    },
+    {
+     "old": "huyện Yên Minh",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
+    },
+    {
+     "old": "huyện Quang Bình",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
+    },
+    {
+     "old": "huyện Bắc Quang",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
+    },
+    {
+     "old": "huyện Bắc Mê",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
+    },
+    {
+     "old": "huyện Hoàng Su Phì",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
+    },
+    {
+     "old": "thành phố Hà Giang",
+     "current": "địa bàn thành phố trước sắp xếp; không tương đương riêng phường Hà Giang 1 hoặc phường Hà Giang 2",
+     "kind": "former_city",
+     "clauses": [
+      110,
+      111
+     ]
+    },
+    {
+     "old": "tỉnh Hà Giang",
+     "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
+     "kind": "former_province"
+    }
+   ],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/1244.jpg",
+    "origin": "designed_cover",
+    "alt": "Đa dạng cách thức bài trừ hủ tục lạc hậu - Nhìn từ Hà Giang"
+   }
+  },
+  {
+   "id": "1247",
+   "title": "Học sinh vùng cao thiết kế website tuyên truyền bài trừ hủ tục lạc hậu",
+   "original_title": "Học sinh vùng cao thiết kế website tuyên truyền bài trừ hủ tục lạc hậu",
+   "group": "hanh-dong",
+   "source_url": "https://noitruxinman.edu.vn/xoabohutuc/hoc-sinh-vung-cao-thiet-ke-website-tuyen-truyen-bai-tru-hu-tuc-lac-hau/",
+   "date": "2023-12-05",
+   "body": "1247.html",
+   "description": "Hai học sinh lớp 10 tại Hà Giang đã cùng nhau lên ý tưởng thiết kế website tuyên truyền bài trừ hủ tục lạc hậu. Hoàng Thị Hợi (sinh năm 2007) hiện là học sinh lớp 10 Trường Phổ thông Dân tộc…",
+   "historical_source": true,
+   "locality_notes": [
+    {
+     "old": "huyện Xín Mần",
+     "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+     "kind": "former_district"
+    },
+    {
+     "old": "tỉnh Hà Giang",
+     "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
+     "kind": "former_province"
+    }
+   ],
+   "thumbnail": {
+    "src": "tham-khao/nep-song-van-minh/covers/1247.jpg",
+    "origin": "designed_cover",
+    "alt": "Học sinh vùng cao thiết kế website tuyên truyền bài trừ hủ tục lạc hậu"
+   }
+  }
+ ]
 }
