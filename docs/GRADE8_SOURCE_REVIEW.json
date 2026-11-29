@@ -9,7 +9,9 @@
     "l8-lich-su-the-ki-xvi-1918",
     "l8-nhan-vat-lich-su",
     "l8-ca-khuc-que-huong",
-    "l8-tu-nhien-tai-nguyen"
+    "l8-tu-nhien-tai-nguyen",
+    "l8-truyen-thong-du-lich",
+    "l8-nong-lam-thuy-san"
   ],
   "completed_source_units": [
     "TQ8.1",
@@ -19,7 +21,9 @@
     "TQ8.3",
     "TQ8.4",
     "HG8.3",
-    "HG8.4"
+    "HG8.4",
+    "HG8.5",
+    "TQ8.5"
   ],
   "total_source_units": 20,
   "sources": [
@@ -49,7 +53,10 @@
     "HG8.3 is modern authored songs, not a folk-song unit. Full score/lyrics remain in original scan19–20 for authorized comparison; not uploaded into edited lesson. Listening and singing conditional on verified audio, no fabricated recording.",
     "HG8.4 PDF25–35 OCR fully read; complete chapter contact plus individual scans26–35 inspected. Eight meaningful map/photo/chart crops reviewed; map retained at986x1306 for labels, not a whole-page lesson scan.",
     "Reconstructed complete soil table,2021 land-use chart values, physical-region and river tables. Retained source questions and report activity. Scope limited to legacyHG, no fabricated current-statistics total.",
-    "Flagged internal inconsistencies: general elevation versus lowland; stated number of districts; dry-season month count; soil grouped values; missing observation periods. Not used as numeric quiz answers. Species list remains source description, not verified present occurrence or permission to harvest."
+    "Flagged internal inconsistencies: general elevation versus lowland; stated number of districts; dry-season month count; soil grouped values; missing observation periods. Not used as numeric quiz answers. Species list remains source description, not verified present occurrence or permission to harvest.",
+    "HG8.5 PDF36–41 OCR read, full contact and individual36,37,40,41 reviewed; seven figure crops reviewed. Complete31-entry directory retained with legacy-address column, uncertain locations flagged. Writing, leaflet/video/tour design, roleplay and six-criterion peer review all mapped. Source tour is a planning example, not current service.",
+    "TQ8.5 PDF44–55 OCR read, full contact and individual47–54 inspected. Reconstructed all three tables and all three chart series with scan-verified numbers, correcting OCR especially2018 cereal area62.3 and cattle2017=33.5. Ten figure crops checked, map retained higher resolution.",
+    "OCOP2022 pending five-star assessment is not awarded five stars. FSC36ha and wood volume discrepancy retained as unresolved; historical plans not present results. No current certifications or locations invented."
   ],
   "page_mapping": {
     "TQ8.1": "PDF8–15 correspond printed5–12, offset3; OCR footers unreliable.",
@@ -58,13 +65,15 @@
     "TQ8.3": "PDF25–34 = printed22–31; chapter4 starts PDF35.",
     "TQ8.4": "PDF35–43 = printed32–40; following chapter startsPDF44.",
     "HG8.3": "PDF18–24 = printed18–24; following chapter startsPDF25.",
-    "HG8.4": "PDF25–35 = printed25–35; next chapter beginsPDF36."
+    "HG8.4": "PDF25–35 = printed25–35; next chapter beginsPDF36.",
+    "HG8.5": "PDF36–41 = printed36–41, appendix directory part of practice chapter; chapter6 startsPDF42.",
+    "TQ8.5": "PDF44–55 = printed41–52, mapPDF54, chapter6 startsPDF56."
   },
   "limitations": [
     "No audio files fabricated; listening requires teacher-selected verified recordings.",
     "Source ritual statements and dimension examples not universal prescriptions. No automatic scoring of open responses.",
     "No full-grade release, no professional acceptance, no hosting deployment verified."
   ],
-  "next_step": "Read TQ8.5 PDF44–55 agroforestry/fisheries, then HG8.5 PDF36–41 tourism communication. Remaining12 grade8 units, grades9–11 and remaining12 pending.",
+  "next_step": "Read TQ8.6 PDF56–62 industry and HG8.6 PDF42–48 fruit cultivation; then TQ8.7 PDF63–70 perennial crops for actual overlap. Remaining10 grade8 units,9–11 and remaining12 pending.",
   "legal_source": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-52-2014-qh13-6127-7343?format=pdf"
 }

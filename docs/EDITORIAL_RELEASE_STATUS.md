@@ -13,7 +13,7 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 5 | 14 | 14 | 14 | Đủ phạm vi kiểm thử |
 | 6 | 16 | 19 | 19 | Đủ phạm vi kiểm thử |
 | 7 | 15 | 19 | 19 | Đủ phạm vi kiểm thử |
-| 8 | 7 | 8 | 20 | Đang biên tập kiểm thử |
+| 8 | 9 | 10 | 20 | Đang biên tập kiểm thử |
 | 9 | 0 | 0 | 17 | Chưa hoàn thành biên tập |
 | 10 | 0 | 0 | 15 | Chưa hoàn thành biên tập |
 | 11 | 0 | 0 | 13 | Chưa hoàn thành biên tập |
@@ -77,3 +77,10 @@ Hiện lớp8 có6 bài,7/20 đơn vị nguồn,59 ảnh,21 câu. Chưa mở ph�
 HG8.4 PDF25–35 giữ ba vùng địa hình, khí hậu, các sông, bảy nhóm đất và toàn bảng, biểu đồ2021, sinh vật, khoáng sản cùng câu hỏi/báo cáo.8 hình cắt riêng gồm bản đồ đủ chú giải ở986×1306;3 câu luyện tập. Sai khác nội bộ nguồn và dữ liệu thiếu kì được ghi rõ, không làm đáp án tính toán. Tổng7 bài,8/20 đơn vị,67 hình,24 câu. Kiểm thử kĩ thuật không thay nghiệm thu chuyên môn; chưa kiểm chứng hosting.
 
 Tiếp theo TQ8.5 PDF44–55, HG8.5 PDF36–41. Lịch theo giờ vẫn tắt theo yêu cầu.
+
+
+### Lớp8: truyền thông du lịch và nông–lâm–thuỷ sản
+
+HG8.5 PDF36–41:7 hình, danh mục31 điểm, bài viết, tờ gấp/video/hành trình mẫu, đóng vai và phiếu6 tiêu chí. Địa chỉ/danh hiệu trong nguồn không biến thành hiện trạng; lịch tour chỉ để học thiết kế. TQ8.5 PDF44–55:10 hình,3 bảng và3 chuỗi biểu đồ được đọc lại từ scan, bản đồ giữ đủ chú giải; phân biệt OCOP đề nghị và đã công nhận, dữ liệu cũ và hiện trạng.7 câu luyện tập mới, bài nộp riêng có giáo viên đánh giá.
+
+Tổng lớp8:9 bài,10/20 đơn vị,84 hình,31 câu; cổng phát hành toàn lớp vẫn đóng. Kiểm thử nội dung, ảnh, payload đáp án và bố cục chung đạt; chưa nghiệm thu chuyên môn, chưa xác nhận hosting. Tiếp theo TQ8.6 công nghiệp và HG8.6/TQ8.7 cây trồng.

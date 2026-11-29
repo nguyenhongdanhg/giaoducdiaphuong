@@ -1,0 +1,96 @@
+{
+  "lesson": "l8-truyen-thong-du-lich",
+  "images": [
+    {
+      "path": "assets/hg8-36-1.svg",
+      "caption": "Cổng trời Quản Bạ – Nguyễn Văn Lâu, hình1",
+      "source": "HG8",
+      "pdf": 36,
+      "bbox": [
+        46.0,
+        528.0,
+        266.0,
+        684.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-36-2.svg",
+      "caption": "Ruộng bậc thang Hoàng Su Phì – Nguyễn Quang Chung, hình2",
+      "source": "HG8",
+      "pdf": 36,
+      "bbox": [
+        282.0,
+        528.0,
+        503.0,
+        684.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-37-1.svg",
+      "caption": "Mã Pì Lèng – Nguyễn Quang Chung, hình3",
+      "source": "HG8",
+      "pdf": 37,
+      "bbox": [
+        44.0,
+        21.0,
+        266.0,
+        202.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-37-2.svg",
+      "caption": "Khu nhà Vương – Nguyễn Quang Chung, hình4",
+      "source": "HG8",
+      "pdf": 37,
+      "bbox": [
+        278.0,
+        21.0,
+        502.0,
+        202.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-37-3.svg",
+      "caption": "Căng Bắc Mê – Nguyễn Quang Chung, hình5",
+      "source": "HG8",
+      "pdf": 37,
+      "bbox": [
+        44.0,
+        243.0,
+        266.0,
+        380.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-37-4.svg",
+      "caption": "Bãi đá mặt trăng trên Cao nguyên đá Đồng Văn – hình6, sách ghi hagiang.gov.vn",
+      "source": "HG8",
+      "pdf": 37,
+      "bbox": [
+        278.0,
+        243.0,
+        502.0,
+        380.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-37-5.svg",
+      "caption": "Cột cờ Lũng Cú – Thành Tân, hình7",
+      "source": "HG8",
+      "pdf": 37,
+      "bbox": [
+        278.0,
+        563.0,
+        502.0,
+        706.0
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

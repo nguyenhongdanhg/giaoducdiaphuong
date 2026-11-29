@@ -1,0 +1,73 @@
+{
+  "questions": [
+    {
+      "id": "quiz-so-lieu",
+      "type": "tf",
+      "q": "Đánh giá cách đọc bảng5.3.",
+      "items": [
+        "Mọi vật nuôi đều tăng số lượng trong2015–2021.",
+        "Bò và gia cầm2021 cao hơn2015 trong bảng."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "TQ8, tr. 46 (PDF49), bảng5.3",
+      "explain": "Trâu giảm; lợn2021 thấp hơn2015, nên không khái quát mọi vật nuôi tăng."
+    },
+    {
+      "id": "quiz-ocop",
+      "type": "single",
+      "q": "Nguồn nói một sản phẩm được trình đánh giá5 sao năm 2022. Có thể kết luận gì?",
+      "options": [
+        "Đang được đề nghị đánh giá theo nguồn, chưa chứng minh đã đạt",
+        "Đã chắc chắn đạt5 sao hiện nay",
+        "Mọi sản phẩm địa phương đều đạt5 sao"
+      ],
+      "answer": 0,
+      "source": "TQ8, tr. 43 (PDF46)",
+      "explain": "Phân biệt đề nghị, quyết định và hiệu lực."
+    },
+    {
+      "id": "quiz-so-sanh",
+      "type": "multiple",
+      "q": "Chọn cách dùng số liệu phù hợp.",
+      "options": [
+        "Giữ kì2015–2021 và địa bàn nguồn",
+        "Phân biệt diện tích nuôi với sản lượng ngành",
+        "Cộng số hai tỉnh thành hiện trạng không cần cùng năm"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ8, tr. 44–51 (PDF47–54)",
+      "explain": "Phải giữ khái niệm, đơn vị, thời gian, phạm vi."
+    },
+    {
+      "id": "quiz-ghep-nganh",
+      "type": "match",
+      "q": "Ghép tư liệu với mảng chính trong bài.",
+      "items": [
+        "Bảng diện tích cây ăn quả",
+        "Biểu đồ sản lượng gỗ",
+        "Ảnh cá lồng",
+        "Bảng số lượng gia súc"
+      ],
+      "choices": [
+        "Lâm nghiệp",
+        "Chăn nuôi",
+        "Trồng trọt",
+        "Thuỷ sản"
+      ],
+      "answer": [
+        "2",
+        "0",
+        "3",
+        "1"
+      ],
+      "source": "TQ8, tr. 45–50 (PDF48–53)",
+      "explain": "Dùng tư liệu đúng mảng, vẫn cần ghi mốc và nguồn."
+    }
+  ]
+}

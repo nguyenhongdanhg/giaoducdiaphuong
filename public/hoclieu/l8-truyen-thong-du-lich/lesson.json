@@ -1,0 +1,589 @@
+{
+  "schema": 2,
+  "key": "l8-truyen-thong-du-lich",
+  "grade": 8,
+  "title": "Thực hành truyền thông giới thiệu điểm đến quê hương",
+  "topic_id": "L8-dulich",
+  "category": "",
+  "subtitle": "Từ bài viết có nguồn đến tờ gấp, video hoặc hành trình và phần giới thiệu rõ ràng.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG8",
+      "unit": "HG8.5",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 8",
+      "pages": "36–41",
+      "pdf": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Viết bài giới thiệu danh thắng, di tích lịch sử, văn hoá; thiết kế và giới thiệu sản phẩm truyền thông; tự đánh giá, hợp tác và thể hiện trách nhiệm với di sản.",
+          "source": "HG8, tr. 36"
+        },
+        {
+          "id": "chon-diem",
+          "type": "question",
+          "text": "Quan sát các ảnh, chọn một danh thắng hoặc di tích trong nguồn: Cổng trời, Núi đôi Quản Bạ, Cao nguyên đá Đồng Văn, Lũng Cú, khu nhà Vương, Kì Đài, Mã Pì Lèng, ruộng bậc thang Hoàng Su Phì. Nêu lí do chọn và điều muốn tìm hiểu; có thể chọn điểm khác khi có tư liệu.",
+          "source": "HG8, tr. 36–37"
+        },
+        {
+          "id": "anh-lua-chon",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-36-1.svg",
+              "caption": "Cổng trời Quản Bạ – Nguyễn Văn Lâu, hình 1",
+              "source": "HG8",
+              "pdf": 36,
+              "bbox": [
+                46.0,
+                528.0,
+                266.0,
+                684.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg8-36-2.svg",
+              "caption": "Ruộng bậc thang Hoàng Su Phì – Nguyễn Quang Chung, hình 2",
+              "source": "HG8",
+              "pdf": 36,
+              "bbox": [
+                282.0,
+                528.0,
+                503.0,
+                684.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg8-37-1.svg",
+              "caption": "Mã Pì Lèng – Nguyễn Quang Chung, hình 3",
+              "source": "HG8",
+              "pdf": 37,
+              "bbox": [
+                44.0,
+                21.0,
+                266.0,
+                202.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg8-37-2.svg",
+              "caption": "Khu nhà Vương – Nguyễn Quang Chung, hình 4",
+              "source": "HG8",
+              "pdf": 37,
+              "bbox": [
+                278.0,
+                21.0,
+                502.0,
+                202.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg8-37-3.svg",
+              "caption": "Căng Bắc Mê – Nguyễn Quang Chung, hình 5",
+              "source": "HG8",
+              "pdf": 37,
+              "bbox": [
+                44.0,
+                243.0,
+                266.0,
+                380.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg8-37-4.svg",
+              "caption": "Bãi đá mặt trăng trên Cao nguyên đá Đồng Văn – hình 6, sách ghi hagiang.gov.vn",
+              "source": "HG8",
+              "pdf": 37,
+              "bbox": [
+                278.0,
+                243.0,
+                502.0,
+                380.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "yeu-cau-viet",
+          "type": "p",
+          "text": "Bài viết cần nêu nét nổi bật, đặc trưng, dùng ngôn ngữ sinh động nhưng chính xác, ngắn gọn, dễ hiểu, thể hiện tình yêu di sản. Lập hồ sơ gồm tên điểm, vị trí có căn cứ, giá trị, điều quan sát được, nguồn chữ/ảnh và thông tin cần kiểm tra; không lấy câu quảng bá làm bằng chứng khoa học.",
+          "source": "HG8, tr. 37"
+        },
+        {
+          "id": "lung-cu-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-37-5.svg",
+              "caption": "Cột cờ Lũng Cú – Thành Tân, hình 7",
+              "source": "HG8",
+              "pdf": 37,
+              "bbox": [
+                278.0,
+                563.0,
+                502.0,
+                706.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "lung-cu-vi-du",
+          "type": "p",
+          "text": "Ví dụ nguồn giới thiệu cột cờ Lũng Cú trên núi Rồng/Long Sơn, biểu tượng vùng địa đầu, mô hình gợi Cột cờ Hà Nội; tám mặt phù điêu đá với hình lịch sử, văn hoá, phía trên tám mặt trống đồng. Nguồn nêu độ cao1468 m,839 bậc, ba chặng có điểm nghỉ. Những số đo, số bậc chưa đối chiếu hiện trạng, không dùng để chỉ dẫn chuyến đi hay làm đáp án chắc chắn.",
+          "source": "HG8, tr. 37–38"
+        },
+        {
+          "id": "lung-cu-gioi-han",
+          "type": "source_note",
+          "text": "Địa chỉ xã Lũng Cú, huyện Đồng Văn, tỉnh Hà Giang trong ví dụ thuộc bối cảnh trước sáp nhập. Cột cờ là biểu tượng, không khẳng định chính vị trí cột cờ là điểm có vĩ độ cao nhất lãnh thổ chỉ vì lời tour nguồn. Mùa lúa, hoa tháng 9–12 là lời gợi ý trong tài liệu, không bảo đảm cảnh quan ở mọi năm hoặc mọi điểm.",
+          "source": "HG8, tr. 37–39"
+        },
+        {
+          "id": "to-gap",
+          "type": "p",
+          "text": "Thiết kế tờ gấp: chọn kích thước, hình dạng, màu; mỗi mặt có tên điểm, giới thiệu nét chính, một đến hai ảnh đặc trưng với chú thích và nguồn. Ví dụ phố cổ Đồng Văn nhấn kiến trúc và không gian lịch sử; không gọi đơn vị thị trấn trong nguồn là hành chính hiện nay khi chưa xác minh. Chữ, ảnh, bản đồ phải dễ đọc và thống nhất.",
+          "source": "HG8, tr. 38"
+        },
+        {
+          "id": "video",
+          "type": "p",
+          "text": "Thiết kế video: xác định cảnh cần quay, chọn góc thể hiện đặc trưng, lời giới thiệu hoặc phụ đề, âm nhạc có quyền sử dụng. Quay thực địa chỉ khi nhà trường/gia đình tổ chức phù hợp; có thể dựng từ ảnh đã được phép và ghi rõ video từ ảnh. Không tạo nhãn đã có video khi mới là kịch bản, không dùng ảnh AI giả tư liệu di tích.",
+          "source": "HG8, tr. 38"
+        },
+        {
+          "id": "tour",
+          "type": "p",
+          "text": "Thiết kế hành trình: ghi thời gian, điểm đến, đường đi, mục đích tìm hiểu, điều kiện phương tiện, người phụ trách và thông tin cần xác nhận. Ví dụ hai ngày một đêm dưới đây chỉ là bài tập đọc lịch trình trong sách, không phải tour đang mở bán hoặc lịch di chuyển đã kiểm chứng.",
+          "source": "HG8, tr. 39"
+        },
+        {
+          "id": "lich-trinh-nguon",
+          "type": "table",
+          "head": [
+            "Chặng trong ví dụ",
+            "Thời gian nguồn",
+            "Điểm/hoạt động để phân tích"
+          ],
+          "rows": [
+            [
+              "Ngày1: Hà Giang–Quản Bạ–Yên Minh–Đồng Văn",
+              "7:00–11:30",
+              "Bắc Sum, Cổng trời/Núi đôi, Tam Sơn; Lùng Tám tìm hiểu dệt lanh."
+            ],
+            [
+              "Ngày1: trưa và chiều",
+              "11:30–13:00 ăn trưa; chiều tiếp",
+              "Thẩm Mã, Phố Cáo, Chín Khoanh, Sủng Là/Lũng Cẩm, khu nhà Vương, Lũng Cú."
+            ],
+            [
+              "Ngày1: tối",
+              "18:00 và buổi tối",
+              "Nhận phòng, ăn tối, tìm hiểu phố cổ Đồng Văn."
+            ],
+            [
+              "Ngày2: Đồng Văn–Mã Pì Lèng–Nho Quế",
+              "7:00 ăn sáng;8:00 tiếp tục",
+              "Nguồn gợi chợ phiên nếu Chủ nhật; Mã Pì Lèng, thuyền Nho Quế tới Tu Sản."
+            ],
+            [
+              "Ngày2: trở về",
+              "11:30 ăn trưa;16:30 kết thúc",
+              "Đồng Văn về khu vực đô thị Hà Giang theo lịch nguồn."
+            ]
+          ],
+          "source": "HG8, tr. 39; nguồn sách ghi dulichhagiang.vn"
+        },
+        {
+          "id": "tour-kiem-chung",
+          "type": "source_note",
+          "text": "Lịch nguồn dày, thời gian, cự li Bắc Sum8 km, Mã Pì Lèng16 km,41 công đoạn dệt lanh và các diễn giải tên dốc, xếp hạng “nhất” đều cần tư liệu chuyên môn trước quảng bá. Không chốt lịch thuyền, chợ, đường, vé hiện nay từ sách. Tên “Dinh Vua Mèo” giữ như cách gọi lịch sử của nguồn; ưu tiên tên khu nhà Vương, không dùng cách gọi cũ gắn nhãn người Mông hôm nay.",
+          "source": "HG8, tr. 39"
+        },
+        {
+          "id": "danh-muc-pham-vi",
+          "type": "source_note",
+          "text": "Danh mục dưới giữ các gợi ý tra cứu từ tr.40–41; toàn bộ cột địa bàn là cách ghi nguồn trước sáp nhập, chưa phải địa chỉ hiện hành hoặc quyết định xếp hạng đã kiểm chứng. Các dòng Hồ Noong, Suối Tiên, chuông Bình Lâm, tên viết Xà/Sà Phìn, các tên điểm chung cần xác minh riêng. Không đưa bảng này thành điểm trên bản đồ nếu chưa định vị.",
+          "source": "HG8, tr. 40–41"
+        },
+        {
+          "id": "danh-muc-tham-khao",
+          "type": "table",
+          "head": [
+            "Tên điểm theo sách",
+            "Địa bàn/ghi chú trong sách cũ"
+          ],
+          "rows": [
+            [
+              "Núi Cấm Sơn",
+              "Thành phố Hà Giang"
+            ],
+            [
+              "Di tích Kì Đài",
+              "Thành phố Hà Giang; nguồn ghi xếp hạng quốc gia 1993"
+            ],
+            [
+              "Hồ Noong",
+              "Nguồn ghi thành phố Hà Giang; cần xác minh vị trí"
+            ],
+            [
+              "Suối Tiên",
+              "Nguồn ghi thành phố Hà Giang; cần xác minh vị trí"
+            ],
+            [
+              "Căng Bắc Mê",
+              "Yên Phú, Bắc Mê; nguồn ghi quốc gia 1992"
+            ],
+            [
+              "Chùa Sùng Khánh",
+              "Đạo Đức, Vị Xuyên; nguồn ghi quốc gia 1993"
+            ],
+            [
+              "Tiểu khu Trọng Con",
+              "Bằng Hành, Bắc Quang; nguồn ghi quốc gia 1996"
+            ],
+            [
+              "Khu nhà Vương",
+              "Xà Phìn, Đồng Văn theo bảng; phần khác ghi Sà Phìn"
+            ],
+            [
+              "Hang Đán Cúm",
+              "Yên Cường, Bắc Mê; nguồn ghi quốc gia 2001"
+            ],
+            [
+              "Hang Nà Chảo",
+              "Yên Cường, Bắc Mê; nguồn ghi quốc gia 2001"
+            ],
+            [
+              "Chuông chùa Bình Lâm",
+              "Phú Linh, Vị Xuyên; nguồn ghi xếp hạng quốc gia 2005, cần kiểm tra đúng loại đối tượng"
+            ],
+            [
+              "Di tích Nàn Ma, nơi đội văn công Trung đoàn148 hi sinh",
+              "Nàn Ma, Xín Mần; nguồn ghi cấp tỉnh 2005"
+            ],
+            [
+              "Cổng trời Cán Tỷ",
+              "Cán Tỷ, Quản Bạ"
+            ],
+            [
+              "Núi Đôi",
+              "Quản Bạ"
+            ],
+            [
+              "Hang Khố Mỷ",
+              "Tùng Vài, Quản Bạ"
+            ],
+            [
+              "Hang Thẩm Ké",
+              "Quản Bạ"
+            ],
+            [
+              "Đỉnh Mã Pì Lèng",
+              "Mèo Vạc"
+            ],
+            [
+              "Sông Nho Quế",
+              "Mèo Vạc theo bảng, không phải toàn phạm vi sông"
+            ],
+            [
+              "Lũng Cú",
+              "Đồng Văn"
+            ],
+            [
+              "Cổng trời Sà Phìn",
+              "Đồng Văn"
+            ],
+            [
+              "Hang Phó Bảng",
+              "Đồng Văn"
+            ],
+            [
+              "Phố cổ Đồng Văn",
+              "Đồng Văn"
+            ],
+            [
+              "Bia đá Vĩnh Gia",
+              "Vĩnh Phúc, Bắc Quang"
+            ],
+            [
+              "Thác Nặm Tạu",
+              "Đức Xuân, Bắc Quang"
+            ],
+            [
+              "Đền Trần Hưng Đạo",
+              "Tân Quang, Bắc Quang"
+            ],
+            [
+              "Hồ Quang Minh",
+              "Bắc Quang"
+            ],
+            [
+              "Thác Thí",
+              "Bắc Quang"
+            ],
+            [
+              "Ruộng bậc thang Hoàng Su Phì",
+              "Hoàng Su Phì"
+            ],
+            [
+              "Chè Shan tuyết cổ thụ",
+              "Hoàng Su Phì"
+            ],
+            [
+              "Thác Bay",
+              "Xín Mần"
+            ],
+            [
+              "Suối khoáng nóng",
+              "Vị Xuyên; tên chung, cần xác minh điểm cụ thể"
+            ]
+          ],
+          "source": "HG8, tr. 40–41"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "viet-bai",
+          "type": "question",
+          "text": "Viết bài về điểm đã chọn theo yêu cầu: nét đặc trưng, căn cứ, ngôn ngữ hấp dẫn, ngắn gọn. Ghi địa chỉ mới khi đã đối chiếu đúng vị trí; phần không quy đổi được ghi địa bàn nguồn trước sáp nhập, không đổi huyện thành xã cùng tên.",
+          "source": "HG8, tr. 36–38"
+        },
+        {
+          "id": "thiet-ke",
+          "type": "question",
+          "text": "Từ bài viết, chọn tờ gấp, kịch bản/video hoặc hành trình học tập; bảo đảm nội dung và hình ảnh nhất quán. Có thể tạo nhiều loại nhưng không bắt buộc mua dịch vụ hoặc tự đi thực địa.",
+          "source": "HG8, tr. 38–39"
+        },
+        {
+          "id": "dong-vai",
+          "type": "question",
+          "text": "Chọn vai người truyền thông giới thiệu tờ gấp hoặc hướng dẫn viên giới thiệu hành trình/video. Báo cáo tóm tắt việc đã làm → trình bày bài giới thiệu → trình diễn sản phẩm; phân biệt bản thiết kế với sản phẩm đã thực hiện.",
+          "source": "HG8, tr. 39–40"
+        },
+        {
+          "id": "phieu-tieu-chi",
+          "type": "table",
+          "head": [
+            "Tiêu chí nguồn",
+            "Tự nhận xét/nhận xét bạn"
+          ],
+          "rows": [
+            [
+              "Nêu nét đặc trưng, giá trị điểm đến",
+              "Ghi chứng cứ và điều cần sửa"
+            ],
+            [
+              "Giới thiệu sinh động, hấp dẫn",
+              "Ghi điểm tốt và gợi ý"
+            ],
+            [
+              "Ngắn gọn, dễ hiểu",
+              "Ghi chỗ còn dài/mơ hồ"
+            ],
+            [
+              "Sản phẩm phù hợp, sáng tạo, ảnh rõ",
+              "Kiểm tra chú thích/quyền dùng"
+            ],
+            [
+              "Truyền đạt đúng thông tin, hình thiết kế",
+              "Đối chiếu bài viết và sản phẩm"
+            ],
+            [
+              "Thuyết trình rõ, có sức truyền cảm",
+              "Ghi phản hồi cụ thể"
+            ]
+          ],
+          "source": "HG8, tr. 40"
+        },
+        {
+          "id": "tu-danh-gia",
+          "type": "question",
+          "text": "Tự đánh giá và cùng bạn nhận xét sáu tiêu chí; theo phiếu nguồn, đạt từ bốn yêu cầu, chưa đạt từ ba trở xuống. Đây là hướng dẫn đánh giá thực hành của sách; giáo viên xem chứng cứ và phản hồi, không tự động chấm phẩm chất hay câu mở bằng từ khoá.",
+          "source": "HG8, tr. 40"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "chia-se",
+          "type": "question",
+          "text": "Hoàn thiện và giới thiệu sản phẩm trong lớp; nếu chia sẻ ra ngoài, kiểm tra nguồn, quyền ảnh/nhạc, sự đồng ý khi có hình người và địa chỉ cần công bố. Tiếp nhận góp ý, sửa sai địa danh hoặc thông tin chưa chắc trước phát hành.",
+          "source": "HG8, tr. 39–40"
+        },
+        {
+          "id": "trach-nhiem",
+          "type": "question",
+          "text": "Nêu trách nhiệm khi quảng bá: trung thực, tôn trọng người dân và di sản, giữ cảnh quan, không dùng lời tuyệt đối chưa có căn cứ. Chọn một điểm trong danh mục để lập kế hoạch xác minh thông tin hiện nay.",
+          "source": "HG8, tr. 36–41; bổ trợ mục tiêu trách nhiệm"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-san-pham",
+      "type": "multiple",
+      "q": "Chọn việc cần có trong sản phẩm truyền thông.",
+      "options": [
+        "Nguồn và chú thích ảnh",
+        "Thông tin đã đối chiếu, chỉ rõ điều chưa chắc",
+        "Lời “đẹp nhất” dù chưa có căn cứ"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG8, tr. 37–40",
+      "explain": "Hấp dẫn phải đi cùng thông tin có căn cứ."
+    },
+    {
+      "id": "quiz-lich-trinh",
+      "type": "tf",
+      "q": "Đánh giá cách đọc tour mẫu.",
+      "items": [
+        "Lịch trong sách tự động là giờ xe, thuyền hiện nay.",
+        "Có thể dùng lịch mẫu để tập nhận xét, rồi xác nhận điều kiện thực tế."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "HG8, tr. 39",
+      "explain": "Tour nguồn phục vụ thực hành, không là dịch vụ đã kiểm chứng."
+    },
+    {
+      "id": "quiz-thu-tu",
+      "type": "order",
+      "q": "Sắp trình tự giới thiệu kết quả theo bài.",
+      "items": [
+        "Báo cáo tóm tắt việc đã làm",
+        "Trình bày bài viết về điểm đến",
+        "Giới thiệu sản phẩm truyền thông"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2"
+      ],
+      "source": "HG8, tr. 40",
+      "explain": "Trình tự giúp người xem hiểu căn cứ trước khi xem sản phẩm."
+    }
+  ],
+  "assignment": {
+    "title": "Sản phẩm truyền thông điểm đến",
+    "prompt": "Nộp bài giới thiệu, một sản phẩm hoặc kịch bản/hành trình và phiếu tự đánh giá sáu tiêu chí. Ghi nguồn ảnh/chữ, việc đã kiểm chứng, địa chỉ mới nếu có căn cứ; giáo viên nhận xét và cho sửa trước chia sẻ.",
+    "source": "HG8, tr. 36–41",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg8-36-1.svg",
+    "caption": "Cổng trời Quản Bạ – Nguyễn Văn Lâu, hình 1",
+    "source": "HG8",
+    "pdf": 36,
+    "bbox": [
+      46.0,
+      528.0,
+      266.0,
+      684.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG8.5",
+      "source_activity": "HG8, tr. 36–37 · Quan sát các ảnh, chọn một danh thắng hoặc di tích trong nguồn: Cổng trời, Núi đ",
+      "target": "chon-diem",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.5",
+      "source_activity": "HG8, tr. 36–38 · Viết bài về điểm đã chọn theo yêu cầu: nét đặc trưng, căn cứ, ngôn ngữ hấp dẫn, ",
+      "target": "viet-bai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.5",
+      "source_activity": "HG8, tr. 38–39 · Từ bài viết, chọn tờ gấp, kịch bản/video hoặc hành trình học tập; bảo đảm nội du",
+      "target": "thiet-ke",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.5",
+      "source_activity": "HG8, tr. 39–40 · Chọn vai người truyền thông giới thiệu tờ gấp hoặc hướng dẫn viên giới thiệu hàn",
+      "target": "dong-vai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.5",
+      "source_activity": "HG8, tr. 40 · Tự đánh giá và cùng bạn nhận xét sáu tiêu chí; theo phiếu nguồn, đạt từ bốn yêu c",
+      "target": "tu-danh-gia",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.5",
+      "source_activity": "HG8, tr. 39–40 · Hoàn thiện và giới thiệu sản phẩm trong lớp; nếu chia sẻ ra ngoài, kiểm tra nguồ",
+      "target": "chia-se",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.5",
+      "source_activity": "HG8, tr. 36–41; bổ trợ mục tiêu trách nhiệm · Nêu trách nhiệm khi quảng bá: trung thực, tôn trọng người dân và di sản, giữ cản",
+      "target": "trach-nhiem",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Đọc toàn OCR36–41, contact toàn chương và scan riêng36,37,40,41; phục hồi Tiểu khu Trọng Con từ scan.",
+    "Giữ đủ danh mục31 điểm, tiêu chí đánh giá và lịch mẫu biên tập lại; không coi địa chỉ nguồn, lịch tour, xếp hạng là cập nhật hiện nay.",
+    "Chưa cung cấp tệp video hoặc tour thực tế. Bài nộp có rubric giáo viên, không tự động chấm câu mở."
+  ]
+}

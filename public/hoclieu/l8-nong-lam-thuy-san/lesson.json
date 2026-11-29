@@ -1,0 +1,846 @@
+{
+  "schema": 2,
+  "key": "l8-nong-lam-thuy-san",
+  "grade": 8,
+  "title": "Nông nghiệp, lâm nghiệp và thuỷ sản trong kinh tế địa phương",
+  "topic_id": "L8-nonglam",
+  "category": "",
+  "subtitle": "Đọc các ngành qua nhân tố, phân bố và chuỗi sản xuất, giữ rõ thời gian và phạm vi số liệu.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ8",
+      "unit": "TQ8.5",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 8",
+      "pages": "41–52",
+      "pdf": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nêu nhân tố phát triển và phân bố nông–lâm–thuỷ sản; trình bày các ngành, sản phẩm tiêu biểu; sử dụng bản đồ, bảng, biểu đồ; thu thập thông tin giới thiệu sản phẩm có căn cứ.",
+          "source": "TQ8, tr. 41 (PDF44)"
+        },
+        {
+          "id": "pham-vi",
+          "type": "source_note",
+          "text": "Bài đọc phạm vi tỉnh Tuyên Quang cũ, chủ yếu số liệu2015–2021 và hộp thông tin2022. Các huyện/thành phố nêu trong bài là địa bàn thống kê trước sáp nhập, không biến thành xã cùng tên. Không cộng với Hà Giang để làm hiện trạng tỉnh mới; các câu “hiện nay” trong sách được hiểu theo thời điểm nguồn.",
+          "source": "TQ8, tr. 41–52 (PDF44–55)"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Giới thiệu một sản phẩm nông nghiệp em biết: nơi sản xuất, đặc điểm, nguồn thông tin. Nếu chưa rõ địa chỉ hoặc chứng nhận, ghi cần xác minh, không đoán từ nhãn quảng cáo.",
+          "source": "TQ8, tr. 41 (PDF44)"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "nhan-to-tu-nhien",
+          "type": "table",
+          "head": [
+            "Nhân tố",
+            "Thuận lợi theo nguồn",
+            "Khó khăn, giới hạn"
+          ],
+          "rows": [
+            [
+              "Địa hình, đất",
+              "Đồi, núi, đất feralit cho rừng, cây công nghiệp, cây quả, gia súc; phù sa/thung lũng cho lương thực, hoa màu, chăn nuôi, thuỷ sản.",
+              "Chia cắt mạnh, đất thấp ngập mùa lũ; không chỉ từ tên đất mà chốt cây trồng."
+            ],
+            [
+              "Khí hậu",
+              "Nhiệt đới ẩm gió mùa, đông lạnh ít mưa, hè nóng ẩm; khả năng đa dạng hoá, thâm canh.",
+              "Sương muối, mưa đá, lốc gây tác động; cần điều kiện cụ thể."
+            ],
+            [
+              "Nước",
+              "Mạng sông suối, nước ngầm cấp nước, bồi phù sa, tạo mặt nước nuôi thuỷ sản.",
+              "Lũ, chất lượng nước và khả năng cấp theo mùa cần tính riêng."
+            ],
+            [
+              "Sinh vật",
+              "Đa dạng rừng, nguồn gen, khu bảo tồn, vườn quốc gia.",
+              "Tài nguyên quý hiếm cần bảo tồn, không coi có giá trị kinh tế là được khai thác."
+            ]
+          ],
+          "source": "TQ8, tr. 41–42 (PDF44–45)"
+        },
+        {
+          "id": "nhan-to-xa-hoi",
+          "type": "p",
+          "text": "Nguồn nhấn lao động, kinh nghiệm nhiều cộng đồng, cơ giới hoá, kênh mương, giống, tiến bộ kĩ thuật, thị trường và liên kết. Đoạn nói cơ cấu tuổi15–64, dân số, chất lượng lao động là mô tả nguồn thiếu bảng kì cụ thể, không phải dân số hiện nay. Các nhóm hỗ trợ giống, hạ tầng, đào tạo, chế biến, vốn, hợp tác xã, môi trường được giữ như nội dung lịch sử chính sách, không là cam kết đang có trợ cấp hoặc hướng dẫn vay.",
+          "source": "TQ8, tr. 42–43 (PDF45–46)"
+        },
+        {
+          "id": "doc-nhan-to",
+          "type": "question",
+          "text": "Nêu các nhân tố ảnh hưởng phát triển và phân bố; chọn ví dụ giải thích thuận lợi và khó khăn, phân biệt tự nhiên, lao động, kĩ thuật, thị trường.",
+          "source": "TQ8, tr. 43 (PDF46)"
+        },
+        {
+          "id": "dinh-huong",
+          "type": "p",
+          "text": "Nguồn giới thiệu hướng sản xuất tập trung, bền vững, nông thôn mới, khoa học–công nghệ, nâng giá trị và cạnh tranh; sản phẩm cam, chè, bưởi, mía, lạc, gỗ, trâu, bò thịt, bò sữa, cá lăng, chiên, bỗng. OCOP liên kết sản xuất, chế biến, tiêu thụ, việc làm và giá trị gia tăng; không tự coi mọi sản phẩm trong bài đã có chứng nhận.",
+          "source": "TQ8, tr. 43 (PDF46)"
+        },
+        {
+          "id": "ocop-2022",
+          "type": "source_note",
+          "text": "Đến2022, sách nêu191 sản phẩm trên 94 xã/phường/thị trấn,134 chủ thể:104 hợp tác xã,11 doanh nghiệp,4 tổ hợp tác,15 hộ;149 sản phẩm3 sao,41 sản phẩm4 sao,1 sản phẩm trình hội đồng quốc gia đánh giá5 sao. “Trình đánh giá” chưa có nghĩa đã đạt5 sao. Giữ kì2022 và phạm vi cũ, chưa xác nhận hiệu lực chứng nhận hiện nay.",
+          "source": "TQ8, tr. 43 (PDF46)"
+        },
+        {
+          "id": "luong-thuc",
+          "type": "p",
+          "text": "Trồng trọt phân bố rộng, lúa chủ yếu; thêm ngô, khoai, sắn, rau, đậu, lạc, hoa và cây cảnh. Không đưa tất cả cây nguồn kể vào cùng phạm trù “lương thực có hạt” của bảng. Nguồn mô tả chuyển đổi một số đất lúa sang cây giá trị cao hoặc kết hợp thuỷ sản, tăng lúa chất lượng và giống mới; không coi là chỉ dẫn tự chuyển mục đích đất hiện nay.",
+          "source": "TQ8, tr. 43–45 (PDF46–48)"
+        },
+        {
+          "id": "bang-51",
+          "type": "table",
+          "head": [
+            "Chỉ tiêu",
+            "Đơn vị",
+            "2015",
+            "2017",
+            "2018",
+            "2020",
+            "2021"
+          ],
+          "rows": [
+            [
+              "Diện tích lương thực có hạt",
+              "Nghìn ha",
+              "64,2",
+              "63,8",
+              "62,3",
+              "63,8",
+              "62,7"
+            ],
+            [
+              "Trong đó:lúa",
+              "Nghìn ha",
+              "45,6",
+              "45,2",
+              "44,8",
+              "44,5",
+              "44,2"
+            ],
+            [
+              "Sản lượng lương thực có hạt",
+              "Nghìn tấn",
+              "347,4",
+              "344,5",
+              "340,3",
+              "349,0",
+              "347,3"
+            ],
+            [
+              "Trong đó:lúa",
+              "Nghìn tấn",
+              "266,4",
+              "262,9",
+              "262,4",
+              "261,4",
+              "261,6"
+            ]
+          ],
+          "source": "TQ8, tr. 44 (PDF47), bảng5.1, dẫn Niên giám thống kê Tuyên Quang2021"
+        },
+        {
+          "id": "che",
+          "type": "p",
+          "text": "Nguồn chia vùng chè chế biến công nghiệp ở Sơn Dương, Yên Sơn, Hàm Yên, thành phố Tuyên Quang và shan tuyết ở Na Hang, Lâm Bình theo địa bàn cũ. Biểu đồ cho diện tích giảm từ 8785 ha năm 2015 xuống8370 ha năm 2021, sản lượng tăng từ 54232 lên68253tấn nhưng có dao động. Không hiểu câu “ổn định” là mọi năm không đổi.",
+          "source": "TQ8, tr. 44 (PDF47)"
+        },
+        {
+          "id": "che-bieu-do",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-47-1.svg",
+              "caption": "Diện tích, sản lượng chè2015–2021 – hình 5.1, Niên giám thống kê Tuyên Quang2021",
+              "source": "TQ8",
+              "pdf": 47,
+              "bbox": [
+                78.0,
+                421.0,
+                502.0,
+                633.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "che-so-lieu",
+          "type": "table",
+          "head": [
+            "Năm",
+            "Diện tích(ha)",
+            "Sản lượng(tấn)"
+          ],
+          "rows": [
+            [
+              "2015",
+              "8 785",
+              "54 232"
+            ],
+            [
+              "2017",
+              "8 735",
+              "65 777"
+            ],
+            [
+              "2018",
+              "8 556",
+              "64 158"
+            ],
+            [
+              "2020",
+              "8 468",
+              "67 514"
+            ],
+            [
+              "2021",
+              "8 370",
+              "68 253"
+            ]
+          ],
+          "source": "TQ8, tr. 44 (PDF47), hình5.1"
+        },
+        {
+          "id": "cay-qua",
+          "type": "p",
+          "text": "Cam, nhãn, bưởi được nguồn nhấn ở Hàm Yên, Yên Sơn, Chiêm Hoá, thành phố Tuyên Quang; nhóm hàng hoá, đặc sản ở Na Hang và các huyện khác được kể. Diện tích tổng tăng trong2015–2021 nhưng từng cây, từng năm khác nhau; không kết luận mọi loại quả cùng tăng.",
+          "source": "TQ8, tr. 45 (PDF48)"
+        },
+        {
+          "id": "bang-52",
+          "type": "table",
+          "head": [
+            "Diện tích(ha)",
+            "2015",
+            "2017",
+            "2018",
+            "2020",
+            "2021"
+          ],
+          "rows": [
+            [
+              "Cây ăn quả",
+              "12 630",
+              "15 821",
+              "18 967",
+              "20 062",
+              "20 007"
+            ],
+            [
+              "Cam",
+              "7 243",
+              "8 331",
+              "8 634",
+              "8 653",
+              "8 240"
+            ],
+            [
+              "Nhãn",
+              "1 179",
+              "988",
+              "1 013",
+              "924",
+              "915"
+            ],
+            [
+              "Xoài",
+              "221",
+              "204",
+              "196",
+              "206",
+              "204"
+            ]
+          ],
+          "source": "TQ8, tr. 45 (PDF48), bảng5.2, dẫn Niên giám thống kê Tuyên Quang2021"
+        },
+        {
+          "id": "cay-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-48-1.svg",
+              "caption": "Chè shan tuyết tại khu vực Na Hang theo nguồn – hình 5.2",
+              "source": "TQ8",
+              "pdf": 48,
+              "bbox": [
+                92.0,
+                363.0,
+                296.0,
+                499.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-48-2.svg",
+              "caption": "Trồng cam tại khu vực Hàm Yên theo nguồn – hình 5.3",
+              "source": "TQ8",
+              "pdf": 48,
+              "bbox": [
+                307.0,
+                363.0,
+                511.0,
+                499.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-trong-trot",
+          "type": "question",
+          "text": "Dựa bảng5.1,5.2 và hình 5.1–5.3, nhận xét diện tích, sản lượng cây chính2015–2021; trình bày phân bố. Phân biệt tổng và “trong đó”, diện tích và sản lượng, tăng cả giai đoạn và tăng liên tục.",
+          "source": "TQ8, tr. 45 (PDF48)"
+        },
+        {
+          "id": "chan-nuoi",
+          "type": "p",
+          "text": "Nguồn mô tả hàng hoá tập trung, trang trại/gia trại, an toàn thực phẩm, dịch bệnh, môi trường, công nghệ và liên kết tiêu thụ có truy xuất. Trâu nhiều ở Chiêm Hoá, Sơn Dương, Yên Sơn, Hàm Yên; bò ở Sơn Dương, Yên Sơn, Hàm Yên; lợn ở Sơn Dương, Chiêm Hoá, Yên Sơn; gia cầm Yên Sơn rồi Sơn Dương, Chiêm Hoá, Hàm Yên. Đây là phân bố nguồn, không bảng xếp hạng hiện nay.",
+          "source": "TQ8, tr. 46–47 (PDF49–50)"
+        },
+        {
+          "id": "bang-53",
+          "type": "table",
+          "head": [
+            "Vật nuôi(nghìn con)",
+            "2015",
+            "2017",
+            "2018",
+            "2020",
+            "2021"
+          ],
+          "rows": [
+            [
+              "Trâu",
+              "110,2",
+              "110,7",
+              "103,6",
+              "92,9",
+              "91,7"
+            ],
+            [
+              "Bò",
+              "21,4",
+              "33,5",
+              "35,2",
+              "36,5",
+              "37,6"
+            ],
+            [
+              "Lợn",
+              "562,3",
+              "584,3",
+              "596,0",
+              "528,9",
+              "544,3"
+            ],
+            [
+              "Gia cầm",
+              "5 161,8",
+              "5 768,5",
+              "6 004,7",
+              "6 605,9",
+              "6 950,2"
+            ]
+          ],
+          "source": "TQ8, tr. 46 (PDF49), bảng5.3, dẫn Niên giám thống kê Tuyên Quang2021"
+        },
+        {
+          "id": "chan-nuoi-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-49-1.svg",
+              "caption": "Trang trại lợn Đông Thọ theo địa danh nguồn – hình 5.4",
+              "source": "TQ8",
+              "pdf": 49,
+              "bbox": [
+                266.0,
+                359.0,
+                491.0,
+                506.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "chan-nuoi-luu-y",
+          "type": "source_note",
+          "text": "Câu “tổng đàn phát triển cả số lượng và chất lượng” không có nghĩa mọi vật nuôi tăng: bảng cho trâu giảm, lợn dao động. Hộp2021 kể1 trang trại GlobalGAP/doanh nghiệp công nghệ cao,4 cơ sở lợn VietGAHP,14 cơ sở an toàn dịch bệnh,11 cơ sở công bố giống; chưa kiểm chứng quyết định và hiệu lực hiện nay, không dùng ảnh để chứng nhận cơ sở.",
+          "source": "TQ8, tr. 46 (PDF49)"
+        },
+        {
+          "id": "doc-chan-nuoi",
+          "type": "question",
+          "text": "Nhận xét số lượng vật nuôi2015–2021 và phân bố theo bảng5.3, hình 5.4, bản đồ; chọn biểu đồ phù hợp khác biệt quy mô gia cầm và gia súc, ghi đơn vị rõ.",
+          "source": "TQ8, tr. 47 (PDF50)"
+        },
+        {
+          "id": "lam-nghiep",
+          "type": "p",
+          "text": "Nguồn nêu đất lâm nghiệp khoảng 76% tự nhiên, diện tích rừng trên 426000 ha, cơ cấu đặc dụng gần11%, phòng hộ khoảng 27%, sản xuất trên 62%, che phủ trên 65%. Các biến đất lâm nghiệp, diện tích có rừng và che phủ khác nhau, đoạn thiếu kì/định nghĩa chi tiết; không coi là cùng một số và không cộng với Hà Giang.",
+          "source": "TQ8, tr. 47 (PDF50)"
+        },
+        {
+          "id": "fsc-chua-xac-minh",
+          "type": "source_note",
+          "text": "Sách in giai đoạn2016–2020 gần36 ha được FSC, mục tiêu đến 2030 trên 100000 ha rừng sản xuất. Đơn vị36 ha đáng kiểm tra nhưng không tự sửa thành nghìn ha khi chưa đọc thống kê gốc. Mục tiêu2030 không là kết quả đã đạt, chứng chỉ không tự còn hiệu lực hiện nay.",
+          "source": "TQ8, tr. 47 (PDF50)"
+        },
+        {
+          "id": "tuan-rung-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-50-1.svg",
+              "caption": "Tuần rừng ở khu vực Na Hang theo nguồn – hình 5.5",
+              "source": "TQ8",
+              "pdf": 50,
+              "bbox": [
+                297.0,
+                458.0,
+                530.0,
+                616.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "phat-trien-rung",
+          "type": "p",
+          "text": "Nguồn mô tả bình quân trồng trên 11000 ha/năm, giống keo lai mô, keo lai giâm hom, keo tai tượng, mỡ, bồ đề; thêm cây dược liệu, lâm sản ngoài gỗ dưới tán. Rừng trồng mới nhiều ở Yên Sơn, Hàm Yên, Chiêm Hoá, Sơn Dương. Khai thác gỗ rừng trồng, tre, vầu, giang, nứa phục vụ giấy, bột giấy, ván dán, ván sàn, đũa, thị trường trong nước và xuất khẩu; không biến thành khuyến khích khai thác rừng tự nhiên.",
+          "source": "TQ8, tr. 48 (PDF51)"
+        },
+        {
+          "id": "lam-nghiep-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-51-1.svg",
+              "caption": "Chăm sóc cây giống lâm nghiệp – hình 5.6",
+              "source": "TQ8",
+              "pdf": 51,
+              "bbox": [
+                273.0,
+                171.0,
+                500.0,
+                317.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-51-2.svg",
+              "caption": "Sản lượng gỗ2015–2021 – hình 5.7, Niên giám thống kê Tuyên Quang2021",
+              "source": "TQ8",
+              "pdf": 51,
+              "bbox": [
+                77.0,
+                355.0,
+                495.0,
+                569.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "go-so-lieu",
+          "type": "table",
+          "head": [
+            "Năm",
+            "Sản lượng gỗ(nghìn m³)"
+          ],
+          "rows": [
+            [
+              "2015",
+              "642,8"
+            ],
+            [
+              "2017",
+              "768,2"
+            ],
+            [
+              "2018",
+              "845,1"
+            ],
+            [
+              "2020",
+              "884,6"
+            ],
+            [
+              "2021",
+              "998,1"
+            ]
+          ],
+          "source": "TQ8, tr. 48 (PDF51), hình5.7, dẫn Niên giám thống kê Tuyên Quang2021"
+        },
+        {
+          "id": "go-nguon",
+          "type": "source_note",
+          "text": "Đoạn văn ghi hằng năm trên 1 triệu m³ nhưng biểu đồ2015–2021 có 2021 là998,1 nghìn m³. Không tự thay số của biểu đồ hoặc coi đoạn mô tả không nêu năm là số chính xác2021. Câu hỏi tr.49 gọi “biểu đồ hình 5.5” nhưng hình 5.5 là ảnh tuần rừng; dùng đúng biểu đồ gỗ5.7, giữ ghi chú sửa tham chiếu.",
+          "source": "TQ8, tr. 48–49 (PDF51–52)"
+        },
+        {
+          "id": "doc-lam",
+          "type": "question",
+          "text": "Dựa đoạn2.2, biểu đồ gỗ5.7, ảnh và bản đồ, trình bày phát triển, phân bố lâm nghiệp; phân biệt quản lí/bảo vệ, phát triển, sử dụng, chế biến/thương mại.",
+          "source": "TQ8, tr. 49 (PDF52)"
+        },
+        {
+          "id": "thuy-san",
+          "type": "p",
+          "text": "Nguồn định hướng hàng hoá, chuỗi giá trị, VietGAP/an toàn sinh học, nguồn việc làm, liên kết người nuôi–doanh nghiệp–hợp tác xã, chế biến, thương hiệu, truy xuất, gắn du lịch hồ và bảo tồn nguồn lợi. Đây là mô tả ngành, không chỉ dẫn tự thả giống hoặc chọn thuốc, thức ăn.",
+          "source": "TQ8, tr. 49–50 (PDF52–53)"
+        },
+        {
+          "id": "thuy-san-bieu-do",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-52-1.svg",
+              "caption": "Diện tích nuôi, sản lượng thuỷ sản2015–2021 – hình 5.8",
+              "source": "TQ8",
+              "pdf": 52,
+              "bbox": [
+                91.0,
+                288.0,
+                508.0,
+                503.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "thuy-san-so-lieu",
+          "type": "table",
+          "head": [
+            "Năm",
+            "Diện tích nuôi(ha)",
+            "Sản lượng thuỷ sản(tấn)"
+          ],
+          "rows": [
+            [
+              "2015",
+              "2 976",
+              "6 824"
+            ],
+            [
+              "2017",
+              "3 097",
+              "7 254"
+            ],
+            [
+              "2018",
+              "3 256",
+              "8 009"
+            ],
+            [
+              "2020",
+              "3 356",
+              "9 347"
+            ],
+            [
+              "2021",
+              "3 433",
+              "10 092"
+            ]
+          ],
+          "source": "TQ8, tr. 49 (PDF52), hình5.8; không đồng nhất sản lượng toàn ngành với sản lượng nuôi khi nguồn chưa phân tách"
+        },
+        {
+          "id": "phuong-thuc-ca",
+          "type": "p",
+          "text": "Nuôi lồng trên sông/hồ được nguồn kể với lăng chấm, chiên, bỗng, lăng nha, cá quả, nheo Mỹ, nuôi đơn loài và thức ăn công nghiệp hoặc địa phương. Ao/hồ nhỏ có rô phi, trắm, chép, thâm/bán thâm canh, nâng thuỷ lợi và công nghệ. Lựa chọn loài, mật độ, thức ăn phải theo hướng dẫn chuyên môn và điều kiện môi trường, không dùng sách làm kế hoạch nuôi cụ thể.",
+          "source": "TQ8, tr. 50 (PDF53)"
+        },
+        {
+          "id": "ca-long-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-53-1.svg",
+              "caption": "Nuôi cá lồng khu vực Na Hang theo nguồn – hình 5.9",
+              "source": "TQ8",
+              "pdf": 53,
+              "bbox": [
+                234.0,
+                61.0,
+                505.0,
+                223.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "thuy-san-chung-nhan",
+          "type": "source_note",
+          "text": "Hộp2021 nêu10 cơ sở VietGAP,15 sản phẩm OCOP,2 cơ sở địa chỉ xanh của Bộ Nông nghiệp và Phát triển nông thôn ở thời điểm đó; cá lăng nhận danh hiệu năm 2017 theo sách. Chưa đối chiếu danh sách/chứng nhận gốc, không nói sản phẩm hôm nay mặc nhiên còn chứng nhận hoặc đổi tên cơ quan lịch sử.",
+          "source": "TQ8, tr. 50 (PDF53)"
+        },
+        {
+          "id": "doc-thuy-san",
+          "type": "question",
+          "text": "Nhận xét thay đổi diện tích nuôi và sản lượng ngành theo hình 5.8; dùng ảnh5.9, bản đồ giải thích phân bố và phương thức. Không suy quan hệ nhân quả chỉ từ hai đường cùng tăng.",
+          "source": "TQ8, tr. 50 (PDF53)"
+        },
+        {
+          "id": "ban-do-nong-nghiep",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-54-1.svg",
+              "caption": "Bản đồ nông nghiệp trong nguồn – hình 5.10; ranh giới và số liệu theo thời điểm sách",
+              "source": "TQ8",
+              "pdf": 54,
+              "bbox": [
+                87.0,
+                78.0,
+                544.0,
+                676.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "doc-ban-do",
+          "type": "question",
+          "text": "Xác định phân bố sản phẩm chính trên bản đồ5.10: đọc chú giải, nền sản lượng lương thực bình quân người, kí hiệu cây/con/rừng. Không lấy màu nền đó làm năng suất lúa hoặc ranh giới hiện hành.",
+          "source": "TQ8, tr. 51–52 (PDF54–55)"
+        },
+        {
+          "id": "ve-bieu-do",
+          "type": "question",
+          "text": "Từ bảng5.3, vẽ biểu đồ số lượng một số vật nuôi năm 2015 và2021, nhận xét tăng/giảm bằng trị số, đơn vị, phạm vi. Cân nhắc tách gia cầm để gia súc không bị khó đọc; không coi số nghìn con là số con đơn lẻ.",
+          "source": "TQ8, tr. 52 (PDF55)"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "san-pham-dia-phuong",
+          "type": "question",
+          "text": "Thu thập thông tin giới thiệu sản phẩm nông nghiệp đặc sản: nơi sản xuất hiện hành có căn cứ, đặc điểm, quy trình mô tả phù hợp, nguồn, mốc chứng nhận nếu có, hình ảnh được phép. Không khẳng định chất lượng/an toàn hay OCOP chỉ từ lời quảng cáo.",
+          "source": "TQ8, tr. 52 (PDF55)"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-so-lieu",
+      "type": "tf",
+      "q": "Đánh giá cách đọc bảng5.3.",
+      "items": [
+        "Mọi vật nuôi đều tăng số lượng trong2015–2021.",
+        "Bò và gia cầm2021 cao hơn2015 trong bảng."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "TQ8, tr. 46 (PDF49), bảng5.3",
+      "explain": "Trâu giảm; lợn2021 thấp hơn2015, nên không khái quát mọi vật nuôi tăng."
+    },
+    {
+      "id": "quiz-ocop",
+      "type": "single",
+      "q": "Nguồn nói một sản phẩm được trình đánh giá5 sao năm 2022. Có thể kết luận gì?",
+      "options": [
+        "Đang được đề nghị đánh giá theo nguồn, chưa chứng minh đã đạt",
+        "Đã chắc chắn đạt5 sao hiện nay",
+        "Mọi sản phẩm địa phương đều đạt5 sao"
+      ],
+      "answer": 0,
+      "source": "TQ8, tr. 43 (PDF46)",
+      "explain": "Phân biệt đề nghị, quyết định và hiệu lực."
+    },
+    {
+      "id": "quiz-so-sanh",
+      "type": "multiple",
+      "q": "Chọn cách dùng số liệu phù hợp.",
+      "options": [
+        "Giữ kì2015–2021 và địa bàn nguồn",
+        "Phân biệt diện tích nuôi với sản lượng ngành",
+        "Cộng số hai tỉnh thành hiện trạng không cần cùng năm"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ8, tr. 44–51 (PDF47–54)",
+      "explain": "Phải giữ khái niệm, đơn vị, thời gian, phạm vi."
+    },
+    {
+      "id": "quiz-ghep-nganh",
+      "type": "match",
+      "q": "Ghép tư liệu với mảng chính trong bài.",
+      "items": [
+        "Bảng diện tích cây ăn quả",
+        "Biểu đồ sản lượng gỗ",
+        "Ảnh cá lồng",
+        "Bảng số lượng gia súc"
+      ],
+      "choices": [
+        "Lâm nghiệp",
+        "Chăn nuôi",
+        "Trồng trọt",
+        "Thuỷ sản"
+      ],
+      "answer": [
+        "2",
+        "0",
+        "3",
+        "1"
+      ],
+      "source": "TQ8, tr. 45–50 (PDF48–53)",
+      "explain": "Dùng tư liệu đúng mảng, vẫn cần ghi mốc và nguồn."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ một sản phẩm nông–lâm–thuỷ sản",
+    "prompt": "Nộp phiếu đọc bản đồ, biểu đồ vật nuôi2015/2021 và bài giới thiệu một sản phẩm có nguồn; phân biệt dữ liệu cũ với chứng nhận đã kiểm chứng. Giáo viên nhận xét, không AI tự chấm câu mở.",
+    "source": "TQ8, tr. 41–52",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq8-48-2.svg",
+    "caption": "Trồng cam tại khu vực Hàm Yên theo nguồn – hình 5.3",
+    "source": "TQ8",
+    "pdf": 48,
+    "bbox": [
+      307.0,
+      363.0,
+      511.0,
+      499.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ8.5",
+      "source_activity": "TQ8, tr. 41 (PDF44) · Giới thiệu một sản phẩm nông nghiệp em biết: nơi sản xuất, đặc điểm, nguồn thông",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.5",
+      "source_activity": "TQ8, tr. 43 (PDF46) · Nêu các nhân tố ảnh hưởng phát triển và phân bố; chọn ví dụ giải thích thuận lợi",
+      "target": "doc-nhan-to",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.5",
+      "source_activity": "TQ8, tr. 45 (PDF48) · Dựa bảng5.1,5.2 và hình 5.1–5.3, nhận xét diện tích, sản lượng cây chính2015–2021",
+      "target": "doc-trong-trot",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.5",
+      "source_activity": "TQ8, tr. 47 (PDF50) · Nhận xét số lượng vật nuôi2015–2021 và phân bố theo bảng5.3, hình 5.4, bản đồ; ch",
+      "target": "doc-chan-nuoi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.5",
+      "source_activity": "TQ8, tr. 49 (PDF52) · Dựa đoạn2.2, biểu đồ gỗ5.7, ảnh và bản đồ, trình bày phát triển, phân bố lâm ngh",
+      "target": "doc-lam",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.5",
+      "source_activity": "TQ8, tr. 50 (PDF53) · Nhận xét thay đổi diện tích nuôi và sản lượng ngành theo hình 5.8; dùng ảnh5.9, b",
+      "target": "doc-thuy-san",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.5",
+      "source_activity": "TQ8, tr. 51–52 (PDF54–55) · Xác định phân bố sản phẩm chính trên bản đồ5.10: đọc chú giải, nền sản lượng lươ",
+      "target": "doc-ban-do",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.5",
+      "source_activity": "TQ8, tr. 52 (PDF55) · Từ bảng5.3, vẽ biểu đồ số lượng một số vật nuôi năm 2015 và2021, nhận xét tăng/gi",
+      "target": "ve-bieu-do",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.5",
+      "source_activity": "TQ8, tr. 52 (PDF55) · Thu thập thông tin giới thiệu sản phẩm nông nghiệp đặc sản: nơi sản xuất hiện hà",
+      "target": "san-pham-dia-phuong",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Đọc OCR44–55; contact toàn chương và scan47–54 để sửa lỗi số bảng, kí hiệu, tham chiếu biểu đồ.",
+    "Bảng5.1,5.2,5.3 và ba biểu đồ chè/gỗ/thuỷ sản được phục hồi đầy đủ theo scan, không dùng số OCR hỏng.",
+    "Đơn vị FSC36 ha và mô tả sản lượng gỗ cần xác minh; không tự chữa bằng suy đoán.",
+    "Không gắn địa chỉ huyện cũ thành xã mới; dữ liệu2021/2022 không phải số hiện trạng."
+  ]
+}

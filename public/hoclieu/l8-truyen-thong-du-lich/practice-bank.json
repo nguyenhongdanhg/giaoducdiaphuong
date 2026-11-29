@@ -1,0 +1,52 @@
+{
+  "questions": [
+    {
+      "id": "quiz-san-pham",
+      "type": "multiple",
+      "q": "Chọn việc cần có trong sản phẩm truyền thông.",
+      "options": [
+        "Nguồn và chú thích ảnh",
+        "Thông tin đã đối chiếu, chỉ rõ điều chưa chắc",
+        "Lời “đẹp nhất” dù chưa có căn cứ"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG8, tr. 37–40",
+      "explain": "Hấp dẫn phải đi cùng thông tin có căn cứ."
+    },
+    {
+      "id": "quiz-lich-trinh",
+      "type": "tf",
+      "q": "Đánh giá cách đọc tour mẫu.",
+      "items": [
+        "Lịch trong sách tự động là giờ xe, thuyền hiện nay.",
+        "Có thể dùng lịch mẫu để tập nhận xét, rồi xác nhận điều kiện thực tế."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "HG8, tr. 39",
+      "explain": "Tour nguồn phục vụ thực hành, không là dịch vụ đã kiểm chứng."
+    },
+    {
+      "id": "quiz-thu-tu",
+      "type": "order",
+      "q": "Sắp trình tự giới thiệu kết quả theo bài.",
+      "items": [
+        "Báo cáo tóm tắt việc đã làm",
+        "Trình bày bài viết về điểm đến",
+        "Giới thiệu sản phẩm truyền thông"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2"
+      ],
+      "source": "HG8, tr. 40",
+      "explain": "Trình tự giúp người xem hiểu căn cứ trước khi xem sản phẩm."
+    }
+  ]
+}
