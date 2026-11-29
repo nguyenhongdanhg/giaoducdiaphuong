@@ -13,3 +13,5 @@ jobs:
         run: |
           php --version
           git ls-files -z '*.php' | xargs -0 -r -n 1 php -l
+      - name: Run offline assistant regression tests
+        run: php tests/ai-assistant-smoke.php
