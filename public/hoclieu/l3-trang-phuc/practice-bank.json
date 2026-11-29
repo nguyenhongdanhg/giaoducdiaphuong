@@ -1,0 +1,71 @@
+{
+  "questions": [
+    {
+      "id": "tay-mau",
+      "type": "single",
+      "q": "Màu chủ đạo của trang phục Tày trong tư liệu là gì?",
+      "options": [
+        "Chàm, đen",
+        "Trắng, vàng",
+        "Đỏ, hồng"
+      ],
+      "answer": 0,
+      "source": "TQ3, trang in 40",
+      "explain": "Đáp án theo tư liệu là màu chàm, đen."
+    },
+    {
+      "id": "dao-sap",
+      "type": "single",
+      "q": "Nhóm được tư liệu giới thiệu dùng sáp ong vẽ hoạ tiết là nhóm nào?",
+      "options": [
+        "Dao Tiền",
+        "Dao Đỏ",
+        "Dao Quần Trắng"
+      ],
+      "answer": 0,
+      "source": "TQ3, trang in 37,40",
+      "explain": "Tư liệu nêu nhóm Dao Tiền."
+    },
+    {
+      "id": "cao-lan-mau",
+      "type": "single",
+      "q": "Đen và đỏ là hai màu chủ đạo được giới thiệu của trang phục nào?",
+      "options": [
+        "Cao Lan",
+        "Tày",
+        "Mông Trắng"
+      ],
+      "answer": 0,
+      "source": "TQ3, trang in 38,40",
+      "explain": "Mô tả này thuộc phần Cao Lan."
+    },
+    {
+      "id": "pa-then-mau",
+      "type": "single",
+      "q": "Màu nền chủ đạo của nữ phục Pà Thẻn trong ảnh và tư liệu?",
+      "options": [
+        "Đỏ",
+        "Đen",
+        "Trắng"
+      ],
+      "answer": 0,
+      "source": "HG3, tr. 24",
+      "explain": "Tư liệu mô tả nền vải đỏ."
+    },
+    {
+      "id": "khac-biet",
+      "type": "tf",
+      "q": "Chọn đúng hoặc sai.",
+      "items": [
+        "Trang phục các nhóm Dao có thể khác màu và kiểu dáng.",
+        "Mọi nhóm người Mông mặc hoàn toàn giống nhau."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "HG3, tr. 19–24",
+      "explain": "Cần giữ sự đa dạng của các nhóm dân tộc."
+    }
+  ]
+}

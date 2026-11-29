@@ -1,0 +1,39 @@
+{
+  "questions": [
+    {
+      "id": "mang-thong-tin",
+      "type": "multiple",
+      "q": "Chọn các mảng tìm hiểu có trong hai sách.",
+      "options": [
+        "Vị trí địa lí",
+        "Dân tộc và văn hoá",
+        "Sản xuất",
+        "Di tích và cảnh đẹp",
+        "Mật khẩu tài khoản của người dân"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "source": "HG3, tr. 5–6; TQ3, trang in 5–6",
+      "explain": "Hai nguồn có bốn mảng tìm hiểu này."
+    },
+    {
+      "id": "du-lieu-cu",
+      "type": "tf",
+      "q": "Chọn đúng hoặc sai.",
+      "items": [
+        "Số đơn vị của huyện cũ có thể dùng nguyên làm số đơn vị của xã hiện nay.",
+        "Cần ghi nguồn và kiểm tra địa danh khi giới thiệu địa phương."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "HG3, tr. 7; TQ3, trang in 7; Nghị quyết 1684/NQ-UBTVQH15",
+      "explain": "Phải phân biệt dữ liệu theo thời điểm, phạm vi."
+    }
+  ]
+}

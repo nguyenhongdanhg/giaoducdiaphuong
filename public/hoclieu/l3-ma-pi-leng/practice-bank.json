@@ -1,0 +1,36 @@
+{
+  "questions": [
+    {
+      "id": "dong-song",
+      "type": "single",
+      "q": "Dòng sông được giới thiệu cùng đèo là sông nào?",
+      "options": [
+        "Nho Quế",
+        "Hồng",
+        "Đà"
+      ],
+      "answer": 0,
+      "source": "HG3, tr. 12",
+      "explain": "Đoạn đọc và ảnh giới thiệu sông Nho Quế."
+    },
+    {
+      "id": "buoc-thiep",
+      "type": "order",
+      "q": "Sắp xếp các bước làm bưu thiếp.",
+      "items": [
+        "Dán hoặc vẽ ảnh",
+        "Viết thông tin giới thiệu",
+        "Ghi lời chúc",
+        "Trang trí"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "source": "HG3, tr. 14",
+      "explain": "Đây là thứ tự hướng dẫn trong sách."
+    }
+  ]
+}

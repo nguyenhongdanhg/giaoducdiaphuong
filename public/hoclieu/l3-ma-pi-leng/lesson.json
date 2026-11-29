@@ -1,0 +1,342 @@
+{
+  "schema": 2,
+  "key": "l3-ma-pi-leng",
+  "grade": 3,
+  "title": "Danh lam thắng cảnh Mã Pì Lèng",
+  "topic_id": "L3-canhdep",
+  "category": "",
+  "subtitle": "Quan sát núi đá, con đèo và dòng sông để giới thiệu cảnh đẹp.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG3",
+      "unit": "HG3.2",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 3",
+      "pages": "11–14",
+      "pdf": [
+        11,
+        12,
+        13,
+        14
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "Khởi động",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "canh-dep",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg3-11-1.svg",
+              "source": "HG3",
+              "pdf": 11,
+              "bbox": [
+                41.49,
+                267.93,
+                263.52,
+                416.11
+              ],
+              "caption": "Dốc Chín Khoanh",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-11-2.svg",
+              "source": "HG3",
+              "pdf": 11,
+              "bbox": [
+                275.09,
+                293.82,
+                497.07,
+                443.29
+              ],
+              "caption": "Thác Thí",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-11-3.svg",
+              "source": "HG3",
+              "pdf": 11,
+              "bbox": [
+                41.48,
+                469.79,
+                263.53,
+                618.66
+              ],
+              "caption": "Ruộng bậc thang",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-11-4.svg",
+              "source": "HG3",
+              "pdf": 11,
+              "bbox": [
+                275.07,
+                496.24,
+                497.06,
+                645.24
+              ],
+              "caption": "Thôn Thiên Hương",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        },
+        {
+          "id": "mo-dau-anh",
+          "type": "discussion",
+          "text": "Chọn một cảnh đẹp trong ảnh và chia sẻ điều em ấn tượng.",
+          "source": "HG3, mở đầu tr. 11"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "ma-pi-leng",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg3-12-1.svg",
+              "source": "HG3",
+              "pdf": 12,
+              "bbox": [
+                32.31,
+                171.39,
+                262.04,
+                324.58
+              ],
+              "caption": "Đèo Mã Pì Lèng",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-12-2.svg",
+              "source": "HG3",
+              "pdf": 12,
+              "bbox": [
+                278.33,
+                170.37,
+                509.1,
+                324.62
+              ],
+              "caption": "Hẻm vực sông Nho Quế",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        },
+        {
+          "id": "duong-hanh-phuc",
+          "type": "p",
+          "text": "Đèo Mã Pì Lèng nằm trên con đường Hạnh Phúc, giữa cảnh quan núi đá và hẻm vực sông Nho Quế.",
+          "source": "HG3, tr. 12"
+        },
+        {
+          "id": "dia-danh",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Địa bàn Pải Lủng trong tư liệu nay thuộc xã Đồng Văn; địa bàn Pả Vi nay thuộc xã Mèo Vạc, tỉnh Tuyên Quang.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, khoản 45, 51",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "du-kien-nguon",
+          "type": "source_note",
+          "text": "Sách mô tả đoạn đèo dài khoảng 7 km, đi qua Pải Lủng và Pả Vi; đoạn hẻm vực dài khoảng 1,7 km, sâu 700–800 m; sách dùng nhận định “sâu nhất Việt Nam và Đông Nam Á” và tên gọi “Đệ nhất Hùng Quan”. Đây là dữ kiện, cách mô tả của tài liệu nguồn, không phải kết quả đo đạc mới.",
+          "source": "HG3, tr. 12"
+        },
+        {
+          "id": "ten-goi",
+          "type": "p",
+          "text": "Tên Mã Pì Lèng có các cách giải thích được sách giới thiệu: “mũi ngựa mát”, “tuyết bám mũi ngựa”, “dốc ngựa chết”. Sách ghi năm 2009 danh thắng được xếp hạng cấp quốc gia.",
+          "source": "HG3, tr. 12"
+        },
+        {
+          "id": "doc-hieu",
+          "type": "question",
+          "text": "Nêu địa điểm của đèo theo cách gọi hôm nay; kể các cách giải thích tên gọi; đoạn hẻm vực trong tư liệu dài khoảng bao nhiêu ki-lô-mét?",
+          "source": "HG3, hoạt động 1 tr. 12"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "quan-sat",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg3-13-1.svg",
+              "source": "HG3",
+              "pdf": 13,
+              "bbox": [
+                152.77,
+                161.57,
+                385.3,
+                295.89
+              ],
+              "caption": "Con đường giữa lưng chừng núi",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-13-2.svg",
+              "source": "HG3",
+              "pdf": 13,
+              "bbox": [
+                152.79,
+                356.98,
+                384.78,
+                502.2
+              ],
+              "caption": "Sông Nho Quế dưới chân đèo",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        },
+        {
+          "id": "huong-dan",
+          "type": "question",
+          "text": "Đóng vai người dân địa phương giới thiệu đèo và dòng sông. Gợi tả con đường như sợi chỉ vắt giữa lưng núi, dòng sông như dải lụa.",
+          "source": "HG3, hoạt động 2 tr. 13"
+        },
+        {
+          "id": "phong-vien",
+          "type": "question",
+          "text": "Đóng vai phóng viên: hỏi bạn điều ấn tượng nhất và cảm nghĩ về Mã Pì Lèng; ghi lại câu trả lời.",
+          "source": "HG3, hoạt động 3 tr. 13"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "Vận dụng ở địa phương",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "buoc-buu-thiep",
+          "type": "p",
+          "text": "Chuẩn bị bìa cứng, bút màu, kéo, hồ dán và ảnh. Dán/vẽ cảnh đẹp; viết thông tin giới thiệu; ghi lời chúc; trang trí bưu thiếp. Trưng bày và giới thiệu sản phẩm trước lớp.",
+          "source": "HG3, hoạt động 4–5 tr. 14"
+        },
+        {
+          "id": "bao-ve",
+          "type": "question",
+          "text": "Chia sẻ những việc nên làm để giữ gìn cảnh đẹp quê hương.",
+          "source": "HG3, hoạt động 6 tr. 14"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "dong-song",
+      "type": "single",
+      "q": "Dòng sông được giới thiệu cùng đèo là sông nào?",
+      "options": [
+        "Nho Quế",
+        "Hồng",
+        "Đà"
+      ],
+      "answer": 0,
+      "source": "HG3, tr. 12",
+      "explain": "Đoạn đọc và ảnh giới thiệu sông Nho Quế."
+    },
+    {
+      "id": "buoc-thiep",
+      "type": "order",
+      "q": "Sắp xếp các bước làm bưu thiếp.",
+      "items": [
+        "Dán hoặc vẽ ảnh",
+        "Viết thông tin giới thiệu",
+        "Ghi lời chúc",
+        "Trang trí"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "source": "HG3, tr. 14",
+      "explain": "Đây là thứ tự hướng dẫn trong sách."
+    }
+  ],
+  "assignment": {
+    "title": "Bưu thiếp Mã Pì Lèng",
+    "prompt": "Nộp phần giới thiệu trên bưu thiếp; trưng bày ảnh sản phẩm tại lớp. Nêu một việc bảo vệ cảnh đẹp.",
+    "source": "HG3, tr. 11–14",
+    "rubric": "Thông tin đúng nguồn; lời giới thiệu rõ; có lời chúc và cảm nhận; dùng địa danh đã đối chiếu."
+  },
+  "hero": {
+    "path": "assets/hg3-12-1.svg",
+    "source": "HG3",
+    "pdf": 12,
+    "bbox": [
+      32.31,
+      171.39,
+      262.04,
+      324.58
+    ],
+    "caption": "Đèo Mã Pì Lèng",
+    "method": "reviewed_photo_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG3.2",
+      "source_activity": "Mở đầu",
+      "target": "mo-dau-anh",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.2",
+      "source_activity": "1",
+      "target": "doc-hieu",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.2",
+      "source_activity": "2",
+      "target": "huong-dan",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.2",
+      "source_activity": "3",
+      "target": "phong-vien",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.2",
+      "source_activity": "4–5",
+      "target": "buoc-buu-thiep",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.2",
+      "source_activity": "6",
+      "target": "bao-ve",
+      "treatment": "integrated"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập để kiểm thử; chưa thay thế nghiệm thu chuyên môn.",
+    "Đối chiếu trang PDF trực quan, không xuất bản nguyên OCR.",
+    "Câu hỏi mở, sản phẩm và bài nộp do giáo viên nhận xét; không chấm bằng từ khóa."
+  ]
+}

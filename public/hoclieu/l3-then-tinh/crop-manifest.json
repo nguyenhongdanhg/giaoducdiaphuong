@@ -1,0 +1,239 @@
+{
+  "lesson": "l3-then-tinh",
+  "images": [
+    {
+      "path": "assets/hg3-26-1.svg",
+      "source": "HG3",
+      "pdf": 26,
+      "bbox": [
+        114.35,
+        501.84,
+        435.8,
+        696.13
+      ],
+      "caption": "Ảnh tư liệu HG3, trang PDF 26, hình 1",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-27-1.svg",
+      "source": "HG3",
+      "pdf": 27,
+      "bbox": [
+        81.43,
+        150.61,
+        476.41,
+        378.38
+      ],
+      "caption": "Ảnh tư liệu HG3, trang PDF 27, hình 1",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-27-2.svg",
+      "source": "HG3",
+      "pdf": 27,
+      "bbox": [
+        82.52,
+        424.3,
+        475.4,
+        660.84
+      ],
+      "caption": "Ảnh tư liệu HG3, trang PDF 27, hình 2",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-18-1.svg",
+      "source": "TQ3",
+      "pdf": 18,
+      "bbox": [
+        80.33,
+        360.64,
+        303.45,
+        504.16
+      ],
+      "caption": "Ảnh tư liệu TQ3, trang PDF 18, hình 1",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-18-2.svg",
+      "source": "TQ3",
+      "pdf": 18,
+      "bbox": [
+        315.35,
+        360.64,
+        541.45,
+        504.16
+      ],
+      "caption": "Ảnh tư liệu TQ3, trang PDF 18, hình 2",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-19-1.svg",
+      "source": "TQ3",
+      "pdf": 19,
+      "bbox": [
+        163.62,
+        65.97,
+        422.45,
+        238.22
+      ],
+      "caption": "Ảnh tư liệu TQ3, trang PDF 19, hình 1",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-19-2.svg",
+      "source": "TQ3",
+      "pdf": 19,
+      "bbox": [
+        163.62,
+        274.88,
+        422.45,
+        443.46
+      ],
+      "caption": "Ảnh tư liệu TQ3, trang PDF 19, hình 2",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-21-1.svg",
+      "source": "TQ3",
+      "pdf": 21,
+      "bbox": [
+        119.0,
+        113.92,
+        267.75,
+        312.38
+      ],
+      "caption": "Ảnh tư liệu TQ3, trang PDF 21, hình 1",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-21-2.svg",
+      "source": "TQ3",
+      "pdf": 21,
+      "bbox": [
+        303.45,
+        113.92,
+        422.45,
+        312.38
+      ],
+      "caption": "Ảnh tư liệu TQ3, trang PDF 21, hình 2",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-22-1.svg",
+      "source": "TQ3",
+      "pdf": 22,
+      "bbox": [
+        83.3,
+        165.83,
+        303.45,
+        313.22
+      ],
+      "caption": "Ảnh tư liệu TQ3, trang PDF 22, hình 1",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-22-2.svg",
+      "source": "TQ3",
+      "pdf": 22,
+      "bbox": [
+        315.35,
+        165.83,
+        541.45,
+        313.22
+      ],
+      "caption": "Ảnh tư liệu TQ3, trang PDF 22, hình 2",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-22-3.svg",
+      "source": "TQ3",
+      "pdf": 22,
+      "bbox": [
+        83.3,
+        386.93,
+        303.45,
+        534.32
+      ],
+      "caption": "Ảnh tư liệu TQ3, trang PDF 22, hình 3",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-22-4.svg",
+      "source": "TQ3",
+      "pdf": 22,
+      "bbox": [
+        315.35,
+        386.93,
+        541.45,
+        534.32
+      ],
+      "caption": "Ảnh tư liệu TQ3, trang PDF 22, hình 4",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-28-1.svg",
+      "source": "HG3",
+      "pdf": 28,
+      "bbox": [
+        41.78,
+        120.56,
+        278.76,
+        281.8
+      ],
+      "caption": "Ảnh tư liệu HG3, trang PDF 28, hình 1",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-28-2.svg",
+      "source": "HG3",
+      "pdf": 28,
+      "bbox": [
+        304.06,
+        120.85,
+        478.25,
+        380.74
+      ],
+      "caption": "Ảnh tư liệu HG3, trang PDF 28, hình 2",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-28-3.svg",
+      "source": "HG3",
+      "pdf": 28,
+      "bbox": [
+        40.84,
+        446.87,
+        497.32,
+        693.11
+      ],
+      "caption": "Ảnh tư liệu HG3, trang PDF 28, hình 3",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-29-1.svg",
+      "source": "HG3",
+      "pdf": 29,
+      "bbox": [
+        109.34,
+        165.04,
+        426.08,
+        373.82
+      ],
+      "caption": "Ảnh tư liệu HG3, trang PDF 29, hình 1",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-29-2.svg",
+      "source": "HG3",
+      "pdf": 29,
+      "bbox": [
+        109.34,
+        415.04,
+        426.08,
+        623.8
+      ],
+      "caption": "Ảnh tư liệu HG3, trang PDF 29, hình 2",
+      "method": "reviewed_photo_crop"
+    }
+  ]
+}

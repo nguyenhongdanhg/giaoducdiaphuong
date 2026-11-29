@@ -1,0 +1,252 @@
+{
+  "lesson": "l3-trang-phuc",
+  "images": [
+    {
+      "path": "assets/hg3-19-1.svg",
+      "source": "HG3",
+      "pdf": 19,
+      "bbox": [
+        33.41,
+        425.13,
+        267.15,
+        688.57
+      ],
+      "caption": "Ảnh tư liệu HG3, trang PDF 19, hình 1",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-19-2.svg",
+      "source": "HG3",
+      "pdf": 19,
+      "bbox": [
+        273.33,
+        425.02,
+        507.12,
+        688.65
+      ],
+      "caption": "Ảnh tư liệu HG3, trang PDF 19, hình 2",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-20-1.svg",
+      "source": "HG3",
+      "pdf": 20,
+      "bbox": [
+        63.98,
+        97.14,
+        480.33,
+        357.36
+      ],
+      "caption": "Ảnh tư liệu HG3, trang PDF 20, hình 1",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-23-1.svg",
+      "source": "HG3",
+      "pdf": 23,
+      "bbox": [
+        129.21,
+        308.14,
+        416.06,
+        488.34
+      ],
+      "caption": "Ảnh tư liệu HG3, trang PDF 23, hình 1",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-25-1.svg",
+      "source": "HG3",
+      "pdf": 25,
+      "bbox": [
+        41.92,
+        533.88,
+        267.28,
+        679.25
+      ],
+      "caption": "Ảnh tư liệu HG3, trang PDF 25, hình 1",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-25-2.svg",
+      "source": "HG3",
+      "pdf": 25,
+      "bbox": [
+        272.95,
+        533.82,
+        496.25,
+        678.91
+      ],
+      "caption": "Ảnh tư liệu HG3, trang PDF 25, hình 2",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-36-1.svg",
+      "source": "TQ3",
+      "pdf": 36,
+      "bbox": [
+        172.55,
+        421.23,
+        446.25,
+        583.81
+      ],
+      "caption": "Ảnh tư liệu TQ3, trang PDF 36, hình 1",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-37-1.svg",
+      "source": "TQ3",
+      "pdf": 37,
+      "bbox": [
+        127.92,
+        98.96,
+        404.6,
+        267.55
+      ],
+      "caption": "Ảnh tư liệu TQ3, trang PDF 37, hình 1",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-37-2.svg",
+      "source": "TQ3",
+      "pdf": 37,
+      "bbox": [
+        92.22,
+        311.52,
+        446.25,
+        549.75
+      ],
+      "caption": "Ảnh tư liệu TQ3, trang PDF 37, hình 2",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-38-1.svg",
+      "source": "TQ3",
+      "pdf": 38,
+      "bbox": [
+        83.3,
+        103.46,
+        306.43,
+        262.34
+      ],
+      "caption": "Ảnh tư liệu TQ3, trang PDF 38, hình 1",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-38-2.svg",
+      "source": "TQ3",
+      "pdf": 38,
+      "bbox": [
+        315.35,
+        103.46,
+        538.48,
+        262.34
+      ],
+      "caption": "Ảnh tư liệu TQ3, trang PDF 38, hình 2",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-38-3.svg",
+      "source": "TQ3",
+      "pdf": 38,
+      "bbox": [
+        83.3,
+        325.16,
+        306.43,
+        480.35
+      ],
+      "caption": "Ảnh tư liệu TQ3, trang PDF 38, hình 3",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-38-4.svg",
+      "source": "TQ3",
+      "pdf": 38,
+      "bbox": [
+        315.35,
+        325.16,
+        538.48,
+        480.35
+      ],
+      "caption": "Ảnh tư liệu TQ3, trang PDF 38, hình 4",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-39-1.svg",
+      "source": "TQ3",
+      "pdf": 39,
+      "bbox": [
+        62.47,
+        164.93,
+        523.6,
+        538.75
+      ],
+      "caption": "Ảnh tư liệu TQ3, trang PDF 39, hình 1",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-40-1.svg",
+      "source": "TQ3",
+      "pdf": 40,
+      "bbox": [
+        83.3,
+        96.07,
+        306.43,
+        262.34
+      ],
+      "caption": "Ảnh tư liệu TQ3, trang PDF 40, hình 1",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-40-2.svg",
+      "source": "TQ3",
+      "pdf": 40,
+      "bbox": [
+        315.35,
+        96.07,
+        538.48,
+        262.34
+      ],
+      "caption": "Ảnh tư liệu TQ3, trang PDF 40, hình 2",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-40-3.svg",
+      "source": "TQ3",
+      "pdf": 40,
+      "bbox": [
+        119.0,
+        306.69,
+        508.72,
+        557.95
+      ],
+      "caption": "Ảnh tư liệu TQ3, trang PDF 40, hình 3",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-42-1.svg",
+      "source": "TQ3",
+      "pdf": 42,
+      "bbox": [
+        76.16,
+        346.86,
+        299.29,
+        494.46
+      ],
+      "caption": "Mặc trang phục truyền thống đến trường",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-42-2.svg",
+      "source": "TQ3",
+      "pdf": 42,
+      "bbox": [
+        312.38,
+        346.86,
+        535.5,
+        494.46
+      ],
+      "caption": "Thêu trang phục truyền thống",
+      "method": "reviewed_photo_crop"
+    }
+  ]
+}

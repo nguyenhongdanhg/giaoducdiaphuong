@@ -1,0 +1,41 @@
+{
+  "questions": [
+    {
+      "id": "nguon-tin-tot",
+      "type": "multiple",
+      "q": "Chọn các cách thu thập thông tin được sách gợi ý.",
+      "options": [
+        "Hỏi người lớn",
+        "Tra sách báo",
+        "Tra tài liệu Internet",
+        "Tự bịa khi không tìm được"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG3, tr. 40; TQ3, trang in 44",
+      "explain": "Các nguồn cần được ghi lại và kiểm tra."
+    },
+    {
+      "id": "tien-trinh",
+      "type": "order",
+      "q": "Sắp xếp hành trình tìm hiểu.",
+      "items": [
+        "Đặt câu hỏi và phân công",
+        "Thu thập thông tin",
+        "Tổng hợp và chia sẻ",
+        "Nêu cảm nhận"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "source": "HG3, tr. 39–40; TQ3, trang in 43–44",
+      "explain": "Kế hoạch đi trước thu thập và tổng hợp."
+    }
+  ]
+}

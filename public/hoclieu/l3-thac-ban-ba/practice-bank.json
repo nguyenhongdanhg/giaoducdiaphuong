@@ -1,0 +1,32 @@
+{
+  "questions": [
+    {
+      "id": "tang-thac",
+      "type": "single",
+      "q": "Ba tầng thác chính gồm những tên nào?",
+      "options": [
+        "Tát Củm, Tát Cao, Tát Gió",
+        "Nà Nưa, Tân Trào, Hồng Thái",
+        "Pải Lủng, Pả Vi, Sà Phìn"
+      ],
+      "answer": 0,
+      "source": "TQ3, trang in 13",
+      "explain": "Tài liệu nêu ba tên tầng thác này."
+    },
+    {
+      "id": "giu-canh",
+      "type": "tf",
+      "q": "Chọn đúng hoặc sai.",
+      "items": [
+        "Quan sát và tìm hiểu đời sống bản làng là hoạt động được gợi ý.",
+        "Bẻ cành, bỏ rác cạnh thác giúp giữ cảnh đẹp."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "TQ3, trang in 16",
+      "explain": "Tìm hiểu cảnh quan đi cùng việc gìn giữ môi trường."
+    }
+  ]
+}

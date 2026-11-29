@@ -1,0 +1,423 @@
+{
+  "schema": 2,
+  "key": "l3-trai-nghiem-le-hoi",
+  "grade": 3,
+  "title": "Trải nghiệm lễ hội truyền thống quê hương",
+  "topic_id": "L3-trai-nghiem",
+  "category": "",
+  "subtitle": "Đặt câu hỏi, tìm nguồn và chia sẻ trải nghiệm có căn cứ.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG3",
+      "unit": "HG3.8",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 3",
+      "pages": "38–40",
+      "pdf": [
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "id": "TQ3",
+      "unit": "TQ3.7",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 3",
+      "pages": "42–44",
+      "pdf": [
+        43,
+        44,
+        45
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "Khởi động",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "le-hoi-hg",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg3-38-1.svg",
+              "source": "HG3",
+              "pdf": 38,
+              "bbox": [
+                41.49,
+                169.88,
+                261.82,
+                316.19
+              ],
+              "caption": "Lễ hội Bàn Vương của người Dao",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-38-2.svg",
+              "source": "HG3",
+              "pdf": 38,
+              "bbox": [
+                277.8,
+                224.23,
+                496.06,
+                368.8
+              ],
+              "caption": "Nghi lễ Cấp sắc của người Dao Đỏ",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-38-3.svg",
+              "source": "HG3",
+              "pdf": 38,
+              "bbox": [
+                43.32,
+                384.06,
+                259.99,
+                528.5
+              ],
+              "caption": "Lễ hội Nàng Hai của người Tày Ngạn",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-38-4.svg",
+              "source": "HG3",
+              "pdf": 38,
+              "bbox": [
+                276.77,
+                467.38,
+                497.08,
+                609.43
+              ],
+              "caption": "Lễ hội Gầu tào của người Mông",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-40-1.svg",
+              "source": "HG3",
+              "pdf": 40,
+              "bbox": [
+                41.47,
+                397.5,
+                261.84,
+                544.0
+              ],
+              "caption": "Múa trống đồng của người Lô Lô",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-40-2.svg",
+              "source": "HG3",
+              "pdf": 40,
+              "bbox": [
+                275.79,
+                397.46,
+                496.18,
+                544.01
+              ],
+              "caption": "Lễ hội Lồng tông của người Tày",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        },
+        {
+          "id": "le-hoi-tq",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq3-43-1.svg",
+              "source": "TQ3",
+              "pdf": 43,
+              "bbox": [
+                38.68,
+                234.56,
+                261.8,
+                392.16
+              ],
+              "caption": "Lễ hội Thành Tuyên",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-43-2.svg",
+              "source": "TQ3",
+              "pdf": 43,
+              "bbox": [
+                273.7,
+                234.56,
+                499.8,
+                392.16
+              ],
+              "caption": "Lễ hội đền Hạ, đền Thượng, đền Ỷ La",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-43-3.svg",
+              "source": "TQ3",
+              "pdf": 43,
+              "bbox": [
+                38.68,
+                469.12,
+                261.8,
+                626.72
+              ],
+              "caption": "Lễ hội Cầu mùa",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-43-4.svg",
+              "source": "TQ3",
+              "pdf": 43,
+              "bbox": [
+                273.7,
+                469.12,
+                499.8,
+                626.72
+              ],
+              "caption": "Lễ hội Lồng tông",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        },
+        {
+          "id": "chia-se",
+          "type": "question",
+          "text": "Chia sẻ về một lễ hội truyền thống ở địa phương mà em biết.",
+          "source": "HG3, hoạt động 1 tr. 38; TQ3, hoạt động 1 trang in 42"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "cau-hoi",
+          "type": "p",
+          "text": "Để tìm hiểu lễ hội, đặt câu hỏi theo sáu hướng: Vì sao? Ai? Ở đâu? Khi nào? Có gì? Diễn ra thế nào?",
+          "source": "HG3, hoạt động 2a tr. 39; TQ3, hoạt động 2 trang in 43"
+        },
+        {
+          "id": "vi-du",
+          "type": "table",
+          "head": [
+            "Mảng",
+            "Lễ hội Cầu mưa của người Lô Lô",
+            "Lễ hội đền Hạ, đền Thượng, đền Ỷ La"
+          ],
+          "rows": [
+            [
+              "Vì sao?",
+              "Vì sao cộng đồng tổ chức lễ hội?",
+              "Vì sao có lễ hội?"
+            ],
+            [
+              "Ai?",
+              "Ai thực hiện nghi thức?",
+              "Lễ hội tưởng nhớ, tri ân ai?"
+            ],
+            [
+              "Ở đâu, khi nào?",
+              "Tổ chức ở đâu và khi nào?",
+              "Tổ chức ở đâu và khi nào?"
+            ],
+            [
+              "Nội dung, cách diễn ra",
+              "Có gì đặc biệt; các hoạt động diễn ra thế nào?",
+              "Có gì đặc biệt; các hoạt động diễn ra thế nào?"
+            ]
+          ],
+          "source": "HG3, tr. 39; TQ3, trang in 43"
+        },
+        {
+          "id": "nguon-tin",
+          "type": "p",
+          "text": "Phân công nhiệm vụ, chọn nguồn thông tin, ghi người thực hiện. Có thể hỏi người lớn; tra sách, báo, tài liệu hoặc Internet; ghi lại nguồn và điều chưa xác nhận.",
+          "source": "HG3, hoạt động 2b tr. 40; TQ3, hoạt động 2 trang in 44"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "lap-ke-hoach",
+          "type": "question",
+          "text": "Lập kế hoạch theo bảng: nhiệm vụ/câu hỏi – nguồn thông tin – người thực hiện. Giữ hai ví dụ khác nhau của hai sách để tham khảo, không trộn lễ Cầu mưa với lễ hội các đền.",
+          "source": "HG3, hoạt động 2 tr. 39–40; TQ3, hoạt động 2 trang in 43–44"
+        },
+        {
+          "id": "tong-hop",
+          "type": "question",
+          "text": "Tổng hợp thông tin nhóm, phân biệt thông tin đã có nguồn với điều cần hỏi thêm; chia sẻ trước lớp.",
+          "source": "HG3, hoạt động 3 tr. 40; TQ3, hoạt động 3 trang in 44"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "Vận dụng ở địa phương",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "tham-gia",
+          "type": "question",
+          "text": "Cùng thầy cô hoặc người thân tham gia một hoạt động lễ hội phù hợp. Nếu chưa có dịp tham dự, trao đổi kế hoạch tìm hiểu với giáo viên thay vì bịa trải nghiệm.",
+          "source": "HG3, hoạt động 4 tr. 40; TQ3, hoạt động 4 trang in 44"
+        },
+        {
+          "id": "cam-nhan",
+          "type": "question",
+          "text": "Nêu suy nghĩ và cảm nhận sau khi tìm hiểu hoặc tham gia; nói rõ điều em trực tiếp trải nghiệm và điều em biết qua tài liệu.",
+          "source": "HG3, hoạt động 5 tr. 40; TQ3, hoạt động 5 trang in 44"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "nguon-tin-tot",
+      "type": "multiple",
+      "q": "Chọn các cách thu thập thông tin được sách gợi ý.",
+      "options": [
+        "Hỏi người lớn",
+        "Tra sách báo",
+        "Tra tài liệu Internet",
+        "Tự bịa khi không tìm được"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG3, tr. 40; TQ3, trang in 44",
+      "explain": "Các nguồn cần được ghi lại và kiểm tra."
+    },
+    {
+      "id": "tien-trinh",
+      "type": "order",
+      "q": "Sắp xếp hành trình tìm hiểu.",
+      "items": [
+        "Đặt câu hỏi và phân công",
+        "Thu thập thông tin",
+        "Tổng hợp và chia sẻ",
+        "Nêu cảm nhận"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "source": "HG3, tr. 39–40; TQ3, trang in 43–44",
+      "explain": "Kế hoạch đi trước thu thập và tổng hợp."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ tìm hiểu một lễ hội",
+    "prompt": "Nộp kế hoạch, thông tin đã tìm được, nguồn, điều còn cần hỏi và cảm nhận. Nếu đã dự lễ hội, kể một hoạt động trực tiếp trải nghiệm.",
+    "source": "HG3, tr. 38–40; TQ3, tr. 42–44",
+    "rubric": "Câu hỏi đủ mảng; phân công rõ; nguồn kiểm tra được; không bịa trải nghiệm; cảm nhận riêng."
+  },
+  "hero": {
+    "path": "assets/tq3-43-1.svg",
+    "source": "TQ3",
+    "pdf": 43,
+    "bbox": [
+      38.68,
+      234.56,
+      261.8,
+      392.16
+    ],
+    "caption": "Lễ hội Thành Tuyên",
+    "method": "reviewed_photo_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG3.8",
+      "source_activity": "1",
+      "target": "chia-se",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.8",
+      "source_activity": "2a",
+      "target": "cau-hoi",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.8",
+      "source_activity": "2b",
+      "target": "lap-ke-hoach",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.8",
+      "source_activity": "3",
+      "target": "tong-hop",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.8",
+      "source_activity": "4",
+      "target": "tham-gia",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.8",
+      "source_activity": "5",
+      "target": "cam-nhan",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.7",
+      "source_activity": "1",
+      "target": "chia-se",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.7",
+      "source_activity": "2 đặt câu hỏi",
+      "target": "cau-hoi",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.7",
+      "source_activity": "2 lập kế hoạch",
+      "target": "lap-ke-hoach",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.7",
+      "source_activity": "3",
+      "target": "tong-hop",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.7",
+      "source_activity": "4",
+      "target": "tham-gia",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.7",
+      "source_activity": "5",
+      "target": "cam-nhan",
+      "treatment": "integrated"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập để kiểm thử; chưa thay thế nghiệm thu chuyên môn.",
+    "Đối chiếu trang PDF trực quan, không xuất bản nguyên OCR.",
+    "Câu hỏi mở, sản phẩm và bài nộp do giáo viên nhận xét; không chấm bằng từ khóa."
+  ]
+}

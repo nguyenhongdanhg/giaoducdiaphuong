@@ -1,0 +1,48 @@
+{
+  "questions": [
+    {
+      "id": "quiz-hinh-thuc",
+      "type": "single",
+      "q": "Hai hình thức được sách Tuyên Quang cũ giới thiệu là gì?",
+      "options": [
+        "Then quạt và then tính",
+        "Then múa và then chèo",
+        "Then rap và then rock"
+      ],
+      "answer": 0,
+      "source": "TQ3, trang in 17",
+      "explain": "Sách phân biệt then quạt và then tính."
+    },
+    {
+      "id": "nhac-cu",
+      "type": "multiple",
+      "q": "Chọn nhạc cụ được giới thiệu cùng hát then.",
+      "options": [
+        "Tính tẩu",
+        "Chùm xóc nhạc",
+        "Đàn piano"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG3, tr. 26–28; TQ3, trang in 20",
+      "explain": "Hai nguồn đều giới thiệu tính tẩu và chùm xóc nhạc."
+    },
+    {
+      "id": "hai-nhom",
+      "type": "tf",
+      "q": "Chọn đúng hoặc sai.",
+      "items": [
+        "Then có nhóm nội dung kì yên và lễ hội.",
+        "Mọi cây tính tẩu ở mọi nơi đều chỉ có hai dây."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "TQ3, trang in 17–18",
+      "explain": "Cần giữ sự khác biệt về nhạc cụ giữa các vùng, không khái quát sai."
+    }
+  ]
+}

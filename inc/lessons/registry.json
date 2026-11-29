@@ -346,6 +346,171 @@
       ],
       "review_status": "pilot_test",
       "enabled": true
+    },
+    {
+      "key": "l3-ma-pi-leng",
+      "grade": 3,
+      "group": "L3-canhdep",
+      "title": "Danh lam thắng cảnh Mã Pì Lèng",
+      "asset_path": "/hoclieu/l3-ma-pi-leng/",
+      "renderer": "structured",
+      "replace_title_pattern": "Danh lam thắng cảnh Mã Pì Lèng",
+      "source_units": [
+        "HG3.2"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L3-canhdep",
+      "order": 1
+    },
+    {
+      "key": "l3-thac-ban-ba",
+      "grade": 3,
+      "group": "L3-canhdep",
+      "title": "Thắng cảnh thác Bản Ba",
+      "asset_path": "/hoclieu/l3-thac-ban-ba/",
+      "renderer": "structured",
+      "replace_title_pattern": "Thắng cảnh thác Bản Ba",
+      "source_units": [
+        "TQ3.2"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L3-canhdep",
+      "order": 2
+    },
+    {
+      "key": "l3-nha-vuong",
+      "grade": 3,
+      "group": "L3-ditich",
+      "title": "Di tích kiến trúc nghệ thuật Khu nhà Vương",
+      "asset_path": "/hoclieu/l3-nha-vuong/",
+      "renderer": "structured",
+      "replace_title_pattern": "Di tích kiến trúc nghệ thuật Khu nhà Vương",
+      "source_units": [
+        "HG3.3"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L3-ditich",
+      "order": 3
+    },
+    {
+      "key": "l3-then-tinh",
+      "grade": 3,
+      "group": "L3-hatthen",
+      "title": "Hát then và tính tẩu",
+      "asset_path": "/hoclieu/l3-then-tinh/",
+      "renderer": "structured",
+      "replace_title_pattern": "Hát then và tính tẩu",
+      "source_units": [
+        "HG3.5",
+        "TQ3.3"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L3-nghe-thuat",
+      "order": 4
+    },
+    {
+      "key": "l3-det-lanh",
+      "grade": 3,
+      "group": "L3-nghe",
+      "title": "Nghề dệt vải lanh của người Mông",
+      "asset_path": "/hoclieu/l3-det-lanh/",
+      "renderer": "structured",
+      "replace_title_pattern": "Nghề dệt vải lanh của người Mông",
+      "source_units": [
+        "HG3.6"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L3-lang-nghe",
+      "order": 5
+    },
+    {
+      "key": "l3-bun-kho",
+      "grade": 3,
+      "group": "L3-nghe",
+      "title": "Nghề làm bún khô Đà Vị",
+      "asset_path": "/hoclieu/l3-bun-kho/",
+      "renderer": "structured",
+      "replace_title_pattern": "Nghề làm bún khô Đà Vị",
+      "source_units": [
+        "TQ3.4"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L3-lang-nghe",
+      "order": 6
+    },
+    {
+      "key": "l3-trang-phuc",
+      "grade": 3,
+      "group": "L3-trangphuc",
+      "title": "Trang phục truyền thống của một số dân tộc",
+      "asset_path": "/hoclieu/l3-trang-phuc/",
+      "renderer": "structured",
+      "replace_title_pattern": "Trang phục truyền thống của một số dân tộc",
+      "source_units": [
+        "HG3.4",
+        "TQ3.6"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L3-trangphuc",
+      "order": 7
+    },
+    {
+      "key": "l3-le-hoi",
+      "grade": 3,
+      "group": "L3-lehoi",
+      "title": "Lễ hội năm mới của người Giáy và lễ hội Cầu mùa",
+      "asset_path": "/hoclieu/l3-le-hoi/",
+      "renderer": "structured",
+      "replace_title_pattern": "Lễ hội năm mới của người Giáy và lễ hội Cầu mùa",
+      "source_units": [
+        "HG3.7",
+        "TQ3.5"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L3-lehoi",
+      "order": 8
+    },
+    {
+      "key": "l3-trai-nghiem-le-hoi",
+      "grade": 3,
+      "group": "L3-trainghiemlehoi",
+      "title": "Trải nghiệm lễ hội truyền thống quê hương",
+      "asset_path": "/hoclieu/l3-trai-nghiem-le-hoi/",
+      "renderer": "structured",
+      "replace_title_pattern": "Trải nghiệm lễ hội truyền thống quê hương",
+      "source_units": [
+        "HG3.8",
+        "TQ3.7"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L3-trai-nghiem",
+      "order": 9
+    },
+    {
+      "key": "l3-que-huong",
+      "grade": 3,
+      "group": "L3-quehuong",
+      "title": "Tìm hiểu quê hương và nơi em sống",
+      "asset_path": "/hoclieu/l3-que-huong/",
+      "renderer": "structured",
+      "replace_title_pattern": "Tìm hiểu quê hương và nơi em sống",
+      "source_units": [
+        "HG3.1",
+        "TQ3.1"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L3-quehuong",
+      "order": 10
     }
   ]
 }

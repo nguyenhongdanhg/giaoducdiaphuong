@@ -1,0 +1,49 @@
+{
+  "grade": 3,
+  "status": "pilot_test",
+  "checked_at": "2026-11-29",
+  "lessons": [
+    "l3-ma-pi-leng",
+    "l3-thac-ban-ba",
+    "l3-nha-vuong",
+    "l3-then-tinh",
+    "l3-det-lanh",
+    "l3-bun-kho",
+    "l3-trang-phuc",
+    "l3-le-hoi",
+    "l3-trai-nghiem-le-hoi",
+    "l3-que-huong"
+  ],
+  "source_units": [
+    "HG3.2",
+    "TQ3.2",
+    "HG3.3",
+    "HG3.5",
+    "TQ3.3",
+    "HG3.6",
+    "TQ3.4",
+    "HG3.4",
+    "TQ3.6",
+    "HG3.7",
+    "TQ3.5",
+    "HG3.8",
+    "TQ3.7",
+    "HG3.1",
+    "TQ3.1"
+  ],
+  "sources": [
+    {
+      "id": "HG3",
+      "sha256": "3525ebede53adb37505f0662d2fd2253141dc3ac2759446b7b970131891312fc"
+    },
+    {
+      "id": "TQ3",
+      "sha256": "47b55c439cb5eabfb13927d99a2cfb5958083f0a0a8218c23042278e713a9c7f"
+    }
+  ],
+  "limitations": [
+    "Chưa nghiệm thu chuyên môn; cần giáo viên duyệt nội dung và câu hỏi mở.",
+    "Không xuất bản toàn văn OCR hoặc PDF nguồn trong đợt cập nhật này.",
+    "Chưa xác nhận triển khai cPanel hoặc lưu bài nộp trên cơ sở dữ liệu production."
+  ]
+}

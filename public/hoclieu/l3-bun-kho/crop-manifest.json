@@ -1,0 +1,239 @@
+{
+  "lesson": "l3-bun-kho",
+  "images": [
+    {
+      "path": "assets/tq3-23-1.svg",
+      "source": "TQ3",
+      "pdf": 23,
+      "bbox": [
+        38.68,
+        304.19,
+        261.8,
+        447.13
+      ],
+      "caption": "Ảnh tư liệu TQ3, trang PDF 23, hình 1",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-23-2.svg",
+      "source": "TQ3",
+      "pdf": 23,
+      "bbox": [
+        273.7,
+        304.19,
+        499.8,
+        447.13
+      ],
+      "caption": "Ảnh tư liệu TQ3, trang PDF 23, hình 2",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-23-3.svg",
+      "source": "TQ3",
+      "pdf": 23,
+      "bbox": [
+        38.68,
+        483.78,
+        261.8,
+        626.72
+      ],
+      "caption": "Ảnh tư liệu TQ3, trang PDF 23, hình 3",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-23-4.svg",
+      "source": "TQ3",
+      "pdf": 23,
+      "bbox": [
+        273.7,
+        483.78,
+        499.8,
+        626.72
+      ],
+      "caption": "Ảnh tư liệu TQ3, trang PDF 23, hình 4",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-24-1.svg",
+      "source": "TQ3",
+      "pdf": 24,
+      "bbox": [
+        190.4,
+        173.19,
+        446.25,
+        335.34
+      ],
+      "caption": "Bún khô nhiều màu",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-24-2.svg",
+      "source": "TQ3",
+      "pdf": 24,
+      "bbox": [
+        190.4,
+        438.51,
+        446.25,
+        604.34
+      ],
+      "caption": "Sợi bún khô",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-25-1.svg",
+      "source": "TQ3",
+      "pdf": 25,
+      "bbox": [
+        240.98,
+        73.4,
+        511.7,
+        260.57
+      ],
+      "caption": "Làm bún kết hợp máy móc",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-25-2.svg",
+      "source": "TQ3",
+      "pdf": 25,
+      "bbox": [
+        139.82,
+        300.94,
+        425.42,
+        495.45
+      ],
+      "caption": "Sản phẩm bún khô",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-26-1.svg",
+      "source": "TQ3",
+      "pdf": 26,
+      "bbox": [
+        86.27,
+        110.7,
+        309.4,
+        261.99
+      ],
+      "caption": "Ngâm và vo gạo",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-26-2.svg",
+      "source": "TQ3",
+      "pdf": 26,
+      "bbox": [
+        321.3,
+        110.7,
+        544.43,
+        261.99
+      ],
+      "caption": "Nghiền gạo thành bột",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-26-3.svg",
+      "source": "TQ3",
+      "pdf": 26,
+      "bbox": [
+        86.27,
+        298.89,
+        309.4,
+        450.18
+      ],
+      "caption": "Nhào bột",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-26-4.svg",
+      "source": "TQ3",
+      "pdf": 26,
+      "bbox": [
+        321.3,
+        298.89,
+        544.43,
+        450.18
+      ],
+      "caption": "Ép và cắt sợi bún",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-26-5.svg",
+      "source": "TQ3",
+      "pdf": 26,
+      "bbox": [
+        86.27,
+        490.77,
+        309.4,
+        634.68
+      ],
+      "caption": "Phơi bún",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-26-6.svg",
+      "source": "TQ3",
+      "pdf": 26,
+      "bbox": [
+        321.3,
+        490.77,
+        544.43,
+        634.68
+      ],
+      "caption": "Đóng gói sản phẩm",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-28-1.svg",
+      "source": "TQ3",
+      "pdf": 28,
+      "bbox": [
+        86.27,
+        66.51,
+        309.4,
+        210.61
+      ],
+      "caption": "Lá chùm ngây",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-28-2.svg",
+      "source": "TQ3",
+      "pdf": 28,
+      "bbox": [
+        321.3,
+        66.51,
+        544.43,
+        210.61
+      ],
+      "caption": "Lá cơm tím",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-28-3.svg",
+      "source": "TQ3",
+      "pdf": 28,
+      "bbox": [
+        86.27,
+        254.95,
+        309.4,
+        399.06
+      ],
+      "caption": "Lá cơm đỏ",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-28-4.svg",
+      "source": "TQ3",
+      "pdf": 28,
+      "bbox": [
+        321.3,
+        254.95,
+        544.43,
+        399.06
+      ],
+      "caption": "Củ nghệ",
+      "method": "reviewed_photo_crop"
+    }
+  ]
+}

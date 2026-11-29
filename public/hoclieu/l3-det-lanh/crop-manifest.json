@@ -1,0 +1,174 @@
+{
+  "lesson": "l3-det-lanh",
+  "images": [
+    {
+      "path": "assets/hg3-30-1.svg",
+      "source": "HG3",
+      "pdf": 30,
+      "bbox": [
+        277.89,
+        328.11,
+        495.97,
+        472.55
+      ],
+      "caption": "Ảnh tư liệu HG3, trang PDF 30, hình 1",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-30-2.svg",
+      "source": "HG3",
+      "pdf": 30,
+      "bbox": [
+        276.76,
+        486.65,
+        497.1,
+        633.15
+      ],
+      "caption": "Ảnh tư liệu HG3, trang PDF 30, hình 2",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-31-1.svg",
+      "source": "HG3",
+      "pdf": 31,
+      "bbox": [
+        31.62,
+        163.56,
+        266.98,
+        321.37
+      ],
+      "caption": "Khung quay sợi lanh",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-31-2.svg",
+      "source": "HG3",
+      "pdf": 31,
+      "bbox": [
+        272.62,
+        163.56,
+        507.98,
+        321.37
+      ],
+      "caption": "Sản phẩm nghề dệt lanh",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-32-1.svg",
+      "source": "HG3",
+      "pdf": 32,
+      "bbox": [
+        41.38,
+        152.75,
+        261.92,
+        304.71
+      ],
+      "caption": "Thu hoạch cây lanh",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-32-2.svg",
+      "source": "HG3",
+      "pdf": 32,
+      "bbox": [
+        277.8,
+        152.74,
+        496.06,
+        304.58
+      ],
+      "caption": "Tước vỏ cây lanh sau khi phơi",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-32-3.svg",
+      "source": "HG3",
+      "pdf": 32,
+      "bbox": [
+        41.52,
+        332.8,
+        261.79,
+        484.76
+      ],
+      "caption": "Xe lanh",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-32-4.svg",
+      "source": "HG3",
+      "pdf": 32,
+      "bbox": [
+        311.85,
+        332.85,
+        460.64,
+        484.54
+      ],
+      "caption": "Dệt lanh",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-32-5.svg",
+      "source": "HG3",
+      "pdf": 32,
+      "bbox": [
+        81.85,
+        512.79,
+        230.64,
+        664.58
+      ],
+      "caption": "Làm mềm vải lanh",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-32-6.svg",
+      "source": "HG3",
+      "pdf": 32,
+      "bbox": [
+        277.8,
+        514.48,
+        496.06,
+        664.64
+      ],
+      "caption": "Nhuộm vải lanh",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-33-1.svg",
+      "source": "HG3",
+      "pdf": 33,
+      "bbox": [
+        162.52,
+        350.15,
+        380.79,
+        496.94
+      ],
+      "caption": "Vẽ hoạ tiết bằng sáp ong",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-33-2.svg",
+      "source": "HG3",
+      "pdf": 33,
+      "bbox": [
+        42.52,
+        526.1,
+        260.79,
+        669.86
+      ],
+      "caption": "Thêu hoạ tiết trang trí",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-33-3.svg",
+      "source": "HG3",
+      "pdf": 33,
+      "bbox": [
+        277.8,
+        526.06,
+        496.06,
+        669.9
+      ],
+      "caption": "Túi vải",
+      "method": "reviewed_photo_crop"
+    }
+  ]
+}

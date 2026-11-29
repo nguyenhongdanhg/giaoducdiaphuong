@@ -1,0 +1,135 @@
+{
+  "lesson": "l3-trai-nghiem-le-hoi",
+  "images": [
+    {
+      "path": "assets/hg3-38-1.svg",
+      "source": "HG3",
+      "pdf": 38,
+      "bbox": [
+        41.49,
+        169.88,
+        261.82,
+        316.19
+      ],
+      "caption": "Lễ hội Bàn Vương của người Dao",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-38-2.svg",
+      "source": "HG3",
+      "pdf": 38,
+      "bbox": [
+        277.8,
+        224.23,
+        496.06,
+        368.8
+      ],
+      "caption": "Nghi lễ Cấp sắc của người Dao Đỏ",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-38-3.svg",
+      "source": "HG3",
+      "pdf": 38,
+      "bbox": [
+        43.32,
+        384.06,
+        259.99,
+        528.5
+      ],
+      "caption": "Lễ hội Nàng Hai của người Tày Ngạn",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-38-4.svg",
+      "source": "HG3",
+      "pdf": 38,
+      "bbox": [
+        276.77,
+        467.38,
+        497.08,
+        609.43
+      ],
+      "caption": "Lễ hội Gầu tào của người Mông",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-40-1.svg",
+      "source": "HG3",
+      "pdf": 40,
+      "bbox": [
+        41.47,
+        397.5,
+        261.84,
+        544.0
+      ],
+      "caption": "Múa trống đồng của người Lô Lô",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-40-2.svg",
+      "source": "HG3",
+      "pdf": 40,
+      "bbox": [
+        275.79,
+        397.46,
+        496.18,
+        544.01
+      ],
+      "caption": "Lễ hội Lồng tông của người Tày",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-43-1.svg",
+      "source": "TQ3",
+      "pdf": 43,
+      "bbox": [
+        38.68,
+        234.56,
+        261.8,
+        392.16
+      ],
+      "caption": "Lễ hội Thành Tuyên",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-43-2.svg",
+      "source": "TQ3",
+      "pdf": 43,
+      "bbox": [
+        273.7,
+        234.56,
+        499.8,
+        392.16
+      ],
+      "caption": "Lễ hội đền Hạ, đền Thượng, đền Ỷ La",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-43-3.svg",
+      "source": "TQ3",
+      "pdf": 43,
+      "bbox": [
+        38.68,
+        469.12,
+        261.8,
+        626.72
+      ],
+      "caption": "Lễ hội Cầu mùa",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-43-4.svg",
+      "source": "TQ3",
+      "pdf": 43,
+      "bbox": [
+        273.7,
+        469.12,
+        499.8,
+        626.72
+      ],
+      "caption": "Lễ hội Lồng tông",
+      "method": "reviewed_photo_crop"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "lesson": "l3-thac-ban-ba",
+  "images": [
+    {
+      "path": "assets/tq3-13-1.svg",
+      "source": "TQ3",
+      "pdf": 13,
+      "bbox": [
+        59.5,
+        238.22,
+        285.6,
+        381.16
+      ],
+      "caption": "Núi Thượng Lâm",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-13-2.svg",
+      "source": "TQ3",
+      "pdf": 13,
+      "bbox": [
+        297.5,
+        230.9,
+        523.6,
+        373.83
+      ],
+      "caption": "Sông Năng",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-13-3.svg",
+      "source": "TQ3",
+      "pdf": 13,
+      "bbox": [
+        59.5,
+        476.45,
+        285.6,
+        615.72
+      ],
+      "caption": "Đồi chè",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-13-4.svg",
+      "source": "TQ3",
+      "pdf": 13,
+      "bbox": [
+        297.5,
+        476.45,
+        523.6,
+        615.72
+      ],
+      "caption": "Thung lũng Cao Đường",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-14-1.svg",
+      "source": "TQ3",
+      "pdf": 14,
+      "bbox": [
+        151.72,
+        191.62,
+        470.05,
+        383.24
+      ],
+      "caption": "Thác Bản Ba",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-14-2.svg",
+      "source": "TQ3",
+      "pdf": 14,
+      "bbox": [
+        321.3,
+        493.79,
+        541.45,
+        670.67
+      ],
+      "caption": "Một tầng thác nhỏ",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-15-1.svg",
+      "source": "TQ3",
+      "pdf": 15,
+      "bbox": [
+        154.7,
+        76.97,
+        434.35,
+        260.21
+      ],
+      "caption": "Dòng thác giữa rừng",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-15-2.svg",
+      "source": "TQ3",
+      "pdf": 15,
+      "bbox": [
+        154.7,
+        370.17,
+        434.35,
+        546.09
+      ],
+      "caption": "Vẻ đẹp thác Bản Ba",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-16-1.svg",
+      "source": "TQ3",
+      "pdf": 16,
+      "bbox": [
+        151.72,
+        162.36,
+        470.05,
+        357.93
+      ],
+      "caption": "Dòng thác bốn mùa tung bọt trắng",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-16-2.svg",
+      "source": "TQ3",
+      "pdf": 16,
+      "bbox": [
+        151.72,
+        428.04,
+        470.05,
+        619.92
+      ],
+      "caption": "Dòng thác mùa mưa",
+      "method": "reviewed_photo_crop"
+    }
+  ]
+}

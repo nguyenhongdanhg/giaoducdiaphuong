@@ -1,0 +1,528 @@
+{
+  "schema": 2,
+  "key": "l3-bun-kho",
+  "grade": 3,
+  "title": "Nghề làm bún khô Đà Vị",
+  "topic_id": "L3-lang-nghe",
+  "category": "",
+  "subtitle": "Tìm hiểu nguyên liệu, quy trình và màu sắc của bún khô Đà Vị.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ3",
+      "unit": "TQ3.4",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 3",
+      "pages": "22–27",
+      "pdf": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "Khởi động",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "chon-nghe",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq3-23-1.svg",
+              "source": "TQ3",
+              "pdf": 23,
+              "bbox": [
+                38.68,
+                304.19,
+                261.8,
+                447.13
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 23, hình 1",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-23-2.svg",
+              "source": "TQ3",
+              "pdf": 23,
+              "bbox": [
+                273.7,
+                304.19,
+                499.8,
+                447.13
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 23, hình 2",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-23-3.svg",
+              "source": "TQ3",
+              "pdf": 23,
+              "bbox": [
+                38.68,
+                483.78,
+                261.8,
+                626.72
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 23, hình 3",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-23-4.svg",
+              "source": "TQ3",
+              "pdf": 23,
+              "bbox": [
+                273.7,
+                483.78,
+                499.8,
+                626.72
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 23, hình 4",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        },
+        {
+          "id": "nhan-nghe",
+          "type": "question",
+          "text": "Chọn tên nghề phù hợp với ảnh: chạm bạc, dệt thổ cẩm, làm bún khô, đan lát. Chia sẻ hiểu biết về bún khô.",
+          "source": "TQ3, mở đầu trang in 22"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "bun-da-vi",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq3-24-1.svg",
+              "source": "TQ3",
+              "pdf": 24,
+              "bbox": [
+                190.4,
+                173.19,
+                446.25,
+                335.34
+              ],
+              "caption": "Bún khô nhiều màu",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-24-2.svg",
+              "source": "TQ3",
+              "pdf": 24,
+              "bbox": [
+                190.4,
+                438.51,
+                446.25,
+                604.34
+              ],
+              "caption": "Sợi bún khô",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-25-1.svg",
+              "source": "TQ3",
+              "pdf": 25,
+              "bbox": [
+                240.98,
+                73.4,
+                511.7,
+                260.57
+              ],
+              "caption": "Làm bún kết hợp máy móc",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-25-2.svg",
+              "source": "TQ3",
+              "pdf": 25,
+              "bbox": [
+                139.82,
+                300.94,
+                425.42,
+                495.45
+              ],
+              "caption": "Sản phẩm bún khô",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        },
+        {
+          "id": "nguyen-lieu",
+          "type": "p",
+          "text": "Bún khô Đà Vị mang tên địa danh của làng nghề. Người làm nghề dùng gạo Bao Thai để tạo sợi bún to, dai và ngon theo mô tả của tài liệu. Việc sản xuất kết hợp thủ công và máy móc, cần công thức, kinh nghiệm và sự khéo léo.",
+          "source": "TQ3, trang in 23–24"
+        },
+        {
+          "id": "dia-danh",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Địa bàn xã Đà Vị trong sách nay thuộc xã Hồng Thái sau khi sắp xếp Đà Vị, Sơn Phú và Hồng Thái. Tên sản phẩm bún khô Đà Vị vẫn giữ nguyên.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, khoản 8",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "mau-sac",
+          "type": "p",
+          "text": "Ngoài màu trắng ngà tự nhiên của gạo, bún còn có màu xanh, đỏ, tím, vàng. Những màu được giới thiệu trong bài được tạo từ nguyên liệu thực vật.",
+          "source": "TQ3, trang in 24"
+        },
+        {
+          "id": "doc-hieu",
+          "type": "question",
+          "text": "Tài liệu đặt nghề bún khô Đà Vị ở địa bàn nào trước sắp xếp, nay thuộc xã nào? Người dân dùng loại gạo nào?",
+          "source": "TQ3, hoạt động 1 trang in 23–24"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "quy-trinh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq3-26-1.svg",
+              "source": "TQ3",
+              "pdf": 26,
+              "bbox": [
+                86.27,
+                110.7,
+                309.4,
+                261.99
+              ],
+              "caption": "Ngâm và vo gạo",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-26-2.svg",
+              "source": "TQ3",
+              "pdf": 26,
+              "bbox": [
+                321.3,
+                110.7,
+                544.43,
+                261.99
+              ],
+              "caption": "Nghiền gạo thành bột",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-26-3.svg",
+              "source": "TQ3",
+              "pdf": 26,
+              "bbox": [
+                86.27,
+                298.89,
+                309.4,
+                450.18
+              ],
+              "caption": "Nhào bột",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-26-4.svg",
+              "source": "TQ3",
+              "pdf": 26,
+              "bbox": [
+                321.3,
+                298.89,
+                544.43,
+                450.18
+              ],
+              "caption": "Ép và cắt sợi bún",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-26-5.svg",
+              "source": "TQ3",
+              "pdf": 26,
+              "bbox": [
+                86.27,
+                490.77,
+                309.4,
+                634.68
+              ],
+              "caption": "Phơi bún",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-26-6.svg",
+              "source": "TQ3",
+              "pdf": 26,
+              "bbox": [
+                321.3,
+                490.77,
+                544.43,
+                634.68
+              ],
+              "caption": "Đóng gói sản phẩm",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        },
+        {
+          "id": "ke-quy-trinh",
+          "type": "question",
+          "text": "Kể lại các bước làm bún: ngâm và vo gạo; nghiền; nhào bột; ép, cắt sợi; phơi; đóng gói.",
+          "source": "TQ3, hoạt động 2a trang in 25"
+        },
+        {
+          "id": "nguyen-lieu-mau",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq3-28-1.svg",
+              "source": "TQ3",
+              "pdf": 28,
+              "bbox": [
+                86.27,
+                66.51,
+                309.4,
+                210.61
+              ],
+              "caption": "Lá chùm ngây",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-28-2.svg",
+              "source": "TQ3",
+              "pdf": 28,
+              "bbox": [
+                321.3,
+                66.51,
+                544.43,
+                210.61
+              ],
+              "caption": "Lá cơm tím",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-28-3.svg",
+              "source": "TQ3",
+              "pdf": 28,
+              "bbox": [
+                86.27,
+                254.95,
+                309.4,
+                399.06
+              ],
+              "caption": "Lá cơm đỏ",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-28-4.svg",
+              "source": "TQ3",
+              "pdf": 28,
+              "bbox": [
+                321.3,
+                254.95,
+                544.43,
+                399.06
+              ],
+              "caption": "Củ nghệ",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        },
+        {
+          "id": "tao-mau",
+          "type": "p",
+          "text": "Lá cơm tím hoặc cơm đỏ được rửa, đun lấy nước, để nguội và dùng ngâm gạo 6–8 giờ theo sách. Màu vàng lấy từ nghệ tươi nghiền, lọc nước để ngâm gạo. Màu xanh dùng lá chùm ngây rửa sạch, phơi khô, nghiền bột, trộn với bột gạo. Đây là kiến thức tìm hiểu nghề, không phải nhiệm vụ tự chế biến khi thiếu người lớn hướng dẫn.",
+          "source": "TQ3, hoạt động 2b trang in 26"
+        },
+        {
+          "id": "thu-nghe",
+          "type": "question",
+          "text": "Ghép nguyên liệu với màu bún: cơm đỏ, nghệ, cơm tím, chùm ngây. Trao đổi câu hỏi của sách: có nên dùng phẩm màu hoá học không, vì sao? Khi trao đổi cần phân biệt chất màu thực phẩm được phép với hoá chất không rõ nguồn gốc.",
+          "source": "TQ3, hoạt động 3 trang in 26–27"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "Vận dụng ở địa phương",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "mon-an",
+          "type": "question",
+          "text": "Kể tên các món ăn làm từ bún khô.",
+          "source": "TQ3, hoạt động 4 trang in 27"
+        },
+        {
+          "id": "gioi-thieu",
+          "type": "question",
+          "text": "Giới thiệu nghề theo gợi ý: tên nghề, địa điểm, nguyên liệu, cách làm, các món ăn từ bún.",
+          "source": "TQ3, hoạt động 5 trang in 27"
+        },
+        {
+          "id": "giu-nghe",
+          "type": "question",
+          "text": "Chia sẻ việc nên làm để duy trì, phát triển nghề và giữ vệ sinh trong sản xuất.",
+          "source": "TQ3, hoạt động 6 trang in 27"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "gao",
+      "type": "single",
+      "q": "Loại gạo được bài giới thiệu là gì?",
+      "options": [
+        "Bao Thai",
+        "Nếp cẩm",
+        "Ngô"
+      ],
+      "answer": 0,
+      "source": "TQ3, trang in 23",
+      "explain": "Bài đọc nêu gạo Bao Thai."
+    },
+    {
+      "id": "ghep-mau",
+      "type": "match",
+      "q": "Ghép nguyên liệu với màu bún.",
+      "items": [
+        "Lá cơm đỏ",
+        "Củ nghệ",
+        "Lá cơm tím",
+        "Lá chùm ngây"
+      ],
+      "choices": [
+        "Đỏ",
+        "Vàng",
+        "Tím",
+        "Xanh"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "source": "TQ3, trang in 26–27",
+      "explain": "Các màu được tạo bằng nguyên liệu thực vật được nêu trong bài."
+    },
+    {
+      "id": "buoc-bun",
+      "type": "order",
+      "q": "Sắp xếp quy trình.",
+      "items": [
+        "Ngâm, vo gạo",
+        "Nghiền thành bột",
+        "Nhào bột",
+        "Ép và cắt sợi",
+        "Phơi bún",
+        "Đóng gói"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "source": "TQ3, trang in 25",
+      "explain": "Thứ tự theo bộ ảnh nguồn."
+    }
+  ],
+  "assignment": {
+    "title": "Giới thiệu nghề làm bún khô",
+    "prompt": "Nộp bài giới thiệu ngắn về nguyên liệu, các bước làm, cách tạo màu thực vật và một việc gìn giữ nghề.",
+    "source": "TQ3, tr. 22–27",
+    "rubric": "Đúng quy trình và cặp nguyên liệu–màu; giữ tên sản phẩm; địa chỉ được đối chiếu; biết trân trọng lao động."
+  },
+  "hero": {
+    "path": "assets/tq3-24-1.svg",
+    "source": "TQ3",
+    "pdf": 24,
+    "bbox": [
+      190.4,
+      173.19,
+      446.25,
+      335.34
+    ],
+    "caption": "Bún khô nhiều màu",
+    "method": "reviewed_photo_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ3.4",
+      "source_activity": "Mở đầu",
+      "target": "nhan-nghe",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.4",
+      "source_activity": "1",
+      "target": "doc-hieu",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.4",
+      "source_activity": "2a",
+      "target": "ke-quy-trinh",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.4",
+      "source_activity": "2b",
+      "target": "tao-mau",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.4",
+      "source_activity": "3",
+      "target": "thu-nghe",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.4",
+      "source_activity": "4",
+      "target": "mon-an",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.4",
+      "source_activity": "5",
+      "target": "gioi-thieu",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.4",
+      "source_activity": "6",
+      "target": "giu-nghe",
+      "treatment": "integrated"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập để kiểm thử; chưa thay thế nghiệm thu chuyên môn.",
+    "Đối chiếu trang PDF trực quan, không xuất bản nguyên OCR.",
+    "Câu hỏi mở, sản phẩm và bài nộp do giáo viên nhận xét; không chấm bằng từ khóa."
+  ]
+}

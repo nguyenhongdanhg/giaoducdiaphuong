@@ -1,0 +1,65 @@
+{
+  "questions": [
+    {
+      "id": "gao",
+      "type": "single",
+      "q": "Loại gạo được bài giới thiệu là gì?",
+      "options": [
+        "Bao Thai",
+        "Nếp cẩm",
+        "Ngô"
+      ],
+      "answer": 0,
+      "source": "TQ3, trang in 23",
+      "explain": "Bài đọc nêu gạo Bao Thai."
+    },
+    {
+      "id": "ghep-mau",
+      "type": "match",
+      "q": "Ghép nguyên liệu với màu bún.",
+      "items": [
+        "Lá cơm đỏ",
+        "Củ nghệ",
+        "Lá cơm tím",
+        "Lá chùm ngây"
+      ],
+      "choices": [
+        "Đỏ",
+        "Vàng",
+        "Tím",
+        "Xanh"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "source": "TQ3, trang in 26–27",
+      "explain": "Các màu được tạo bằng nguyên liệu thực vật được nêu trong bài."
+    },
+    {
+      "id": "buoc-bun",
+      "type": "order",
+      "q": "Sắp xếp quy trình.",
+      "items": [
+        "Ngâm, vo gạo",
+        "Nghiền thành bột",
+        "Nhào bột",
+        "Ép và cắt sợi",
+        "Phơi bún",
+        "Đóng gói"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "source": "TQ3, trang in 25",
+      "explain": "Thứ tự theo bộ ảnh nguồn."
+    }
+  ]
+}

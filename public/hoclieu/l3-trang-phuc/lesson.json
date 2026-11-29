@@ -1,0 +1,566 @@
+{
+  "schema": 2,
+  "key": "l3-trang-phuc",
+  "grade": 3,
+  "title": "Trang phục truyền thống của một số dân tộc",
+  "topic_id": "L3-trangphuc",
+  "category": "",
+  "subtitle": "Nhận biết vẻ đẹp và sự đa dạng trong trang phục truyền thống.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG3",
+      "unit": "HG3.4",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 3",
+      "pages": "19–25",
+      "pdf": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "id": "TQ3",
+      "unit": "TQ3.6",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 3",
+      "pages": "35–41",
+      "pdf": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "Khởi động",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "dan-toc",
+          "type": "discussion",
+          "text": "Chia sẻ tên một dân tộc và hiểu biết về nhà ở, trang phục hoặc lễ hội của dân tộc đó.",
+          "source": "HG3, mở đầu tr. 19; TQ3, mở đầu trang in 35"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "ban-sac",
+          "type": "p",
+          "text": "Trang phục truyền thống thể hiện bản sắc văn hoá. Các nhóm trong cùng một dân tộc có thể khác nhau về kiểu dáng, chất liệu, màu và hoa văn; không lấy một ảnh làm mẫu duy nhất cho toàn dân tộc.",
+          "source": "HG3, tr. 19–24; TQ3, trang in 35–39"
+        },
+        {
+          "id": "anh-hg",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg3-19-1.svg",
+              "source": "HG3",
+              "pdf": 19,
+              "bbox": [
+                33.41,
+                425.13,
+                267.15,
+                688.57
+              ],
+              "caption": "Ảnh tư liệu HG3, trang PDF 19, hình 1",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-19-2.svg",
+              "source": "HG3",
+              "pdf": 19,
+              "bbox": [
+                273.33,
+                425.02,
+                507.12,
+                688.65
+              ],
+              "caption": "Ảnh tư liệu HG3, trang PDF 19, hình 2",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-20-1.svg",
+              "source": "HG3",
+              "pdf": 20,
+              "bbox": [
+                63.98,
+                97.14,
+                480.33,
+                357.36
+              ],
+              "caption": "Ảnh tư liệu HG3, trang PDF 20, hình 1",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-23-1.svg",
+              "source": "HG3",
+              "pdf": 23,
+              "bbox": [
+                129.21,
+                308.14,
+                416.06,
+                488.34
+              ],
+              "caption": "Ảnh tư liệu HG3, trang PDF 23, hình 1",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-25-1.svg",
+              "source": "HG3",
+              "pdf": 25,
+              "bbox": [
+                41.92,
+                533.88,
+                267.28,
+                679.25
+              ],
+              "caption": "Ảnh tư liệu HG3, trang PDF 25, hình 1",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-25-2.svg",
+              "source": "HG3",
+              "pdf": 25,
+              "bbox": [
+                272.95,
+                533.82,
+                496.25,
+                678.91
+              ],
+              "caption": "Ảnh tư liệu HG3, trang PDF 25, hình 2",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        },
+        {
+          "id": "mong",
+          "type": "p",
+          "text": "Trang phục nữ người Mông được mô tả gồm khăn quấn đầu, váy, tấm che váy trước, thắt lưng, mảnh vải che lưng, xà cạp; dùng vải lanh hoặc bông tuỳ nhóm. Các cách đáp, ghép vải và thêu tạo hoa văn con ốc, hình vuông, quả trám, chữ thập. Trang phục nam có mũ nồi hoặc khăn, áo xẻ ngực, quần, thường màu đen hoặc chàm. Tư liệu Tuyên Quang còn giới thiệu hoa văn chữ nhật, xoáy ốc, chỉ nhiều màu và trang sức bạc.",
+          "source": "HG3, tr. 20; TQ3, trang in 39"
+        },
+        {
+          "id": "tay",
+          "type": "p",
+          "text": "Trang phục người Tày giản dị, màu chàm hoặc đen; dùng vải bông, tư liệu Tuyên Quang có nêu cả lụa. Các bộ phận gồm khăn, áo ngắn hoặc áo dài, thắt lưng, váy, quần, giày; điểm nhấn là trang sức bạc như vòng cổ, vòng tay, xà tích. Nam giới mặc áo ngắn, quần, khăn đen hoặc mũ.",
+          "source": "HG3, tr. 21; TQ3, trang in 35"
+        },
+        {
+          "id": "nung",
+          "type": "p",
+          "text": "Trang phục Nùng nhuộm chàm; hai nguồn mô tả vải thô và vải bông tự dệt theo phạm vi riêng. Trang phục nữ gồm khăn, áo ngắn hoặc dài, váy, xà cạp, giày và trang sức bạc. Các nhóm khác nhau ở phối màu cổ áo, tay áo, phần ngực và dáng áo. Nam giới mặc áo ngắn, quần, khăn hoặc mũ.",
+          "source": "HG3, tr. 22; TQ3, trang in 36"
+        },
+        {
+          "id": "dao",
+          "type": "p",
+          "text": "Trang phục Dao đa dạng giữa các nhóm: khăn, áo, yếm, quần hoặc váy, dây lưng, xà cạp và trang sức bạc. Hoa văn có cây cỏ, chim, người, động vật, vật dụng. Tư liệu Tuyên Quang giới thiệu nhóm Dao Tiền dùng sáp ong vẽ hoạ tiết rồi nhuộm chàm trước khi thêu; khăn nữ Dao Thanh Y có chữ Nôm Dao.",
+          "source": "HG3, tr. 23; TQ3, trang in 37–38"
+        },
+        {
+          "id": "pa-then",
+          "type": "p",
+          "text": "Nữ phục Pà Thẻn có khăn, áo, thắt lưng, váy, yếm; nền đỏ, hoa văn chữ A, hình thoi, núi, sao, mắt cua, chân gà. Trang phục nam dùng bông nhuộm chàm hoặc đen bằng tro nếp theo sách, kèm khăn hoặc mũ. Nam và nữ đều dùng trang sức; nữ thường dùng nhiều hơn.",
+          "source": "HG3, tr. 24"
+        },
+        {
+          "id": "cao-lan",
+          "type": "p",
+          "text": "Trang phục Cao Lan được tư liệu giới thiệu gồm khăn, áo, váy, xà cạp, hai màu chủ đạo đen và đỏ; thắt lưng dệt phối màu xen kẽ. Phụ nữ dùng nhẫn, vòng tay, trâm, xà tích, vòng cổ, hoa tai bằng bạc.",
+          "source": "TQ3, trang in 38"
+        },
+        {
+          "id": "anh-tq",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq3-36-1.svg",
+              "source": "TQ3",
+              "pdf": 36,
+              "bbox": [
+                172.55,
+                421.23,
+                446.25,
+                583.81
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 36, hình 1",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-37-1.svg",
+              "source": "TQ3",
+              "pdf": 37,
+              "bbox": [
+                127.92,
+                98.96,
+                404.6,
+                267.55
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 37, hình 1",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-37-2.svg",
+              "source": "TQ3",
+              "pdf": 37,
+              "bbox": [
+                92.22,
+                311.52,
+                446.25,
+                549.75
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 37, hình 2",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-38-1.svg",
+              "source": "TQ3",
+              "pdf": 38,
+              "bbox": [
+                83.3,
+                103.46,
+                306.43,
+                262.34
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 38, hình 1",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-38-2.svg",
+              "source": "TQ3",
+              "pdf": 38,
+              "bbox": [
+                315.35,
+                103.46,
+                538.48,
+                262.34
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 38, hình 2",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-38-3.svg",
+              "source": "TQ3",
+              "pdf": 38,
+              "bbox": [
+                83.3,
+                325.16,
+                306.43,
+                480.35
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 38, hình 3",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-38-4.svg",
+              "source": "TQ3",
+              "pdf": 38,
+              "bbox": [
+                315.35,
+                325.16,
+                538.48,
+                480.35
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 38, hình 4",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-39-1.svg",
+              "source": "TQ3",
+              "pdf": 39,
+              "bbox": [
+                62.47,
+                164.93,
+                523.6,
+                538.75
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 39, hình 1",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-40-1.svg",
+              "source": "TQ3",
+              "pdf": 40,
+              "bbox": [
+                83.3,
+                96.07,
+                306.43,
+                262.34
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 40, hình 1",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-40-2.svg",
+              "source": "TQ3",
+              "pdf": 40,
+              "bbox": [
+                315.35,
+                96.07,
+                538.48,
+                262.34
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 40, hình 2",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-40-3.svg",
+              "source": "TQ3",
+              "pdf": 40,
+              "bbox": [
+                119.0,
+                306.69,
+                508.72,
+                557.95
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 40, hình 3",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-hieu",
+          "type": "question",
+          "text": "So sánh trang phục Mông, Tày, Nùng, Dao, Pà Thẻn, Cao Lan theo bộ phận, màu, hoa văn, chất liệu và phụ kiện. Nêu riêng điểm khác giữa các nhóm; không biến mô tả của một nguồn thành quy định cho mọi người.",
+          "source": "HG3, hoạt động 1 tr. 19–24; TQ3, hoạt động 1 trang in 35–40"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "gioi-thieu",
+          "type": "question",
+          "text": "Chọn một dân tộc để giới thiệu trang phục theo ba mảng: bộ phận; màu/hoa văn; trang sức/phụ kiện.",
+          "source": "HG3, hoạt động 2 tr. 25; TQ3, hoạt động 2 trang in 40"
+        },
+        {
+          "id": "tap-san",
+          "type": "question",
+          "text": "Làm tập san: sưu tầm ảnh, bài viết hoặc tự vẽ, cắt dán; ghi nguồn; gắn sản phẩm và giới thiệu. Có thể tìm hiểu trang phục địa phương rồi làm một chi tiết đơn giản như khăn, túi lưu niệm hoặc dây nơ.",
+          "source": "HG3, hoạt động 3 tr. 25; TQ3, hoạt động 3 trang in 41"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "Vận dụng ở địa phương",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "giu-gin-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq3-42-1.svg",
+              "source": "TQ3",
+              "pdf": 42,
+              "bbox": [
+                76.16,
+                346.86,
+                299.29,
+                494.46
+              ],
+              "caption": "Mặc trang phục truyền thống đến trường",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-42-2.svg",
+              "source": "TQ3",
+              "pdf": 42,
+              "bbox": [
+                312.38,
+                346.86,
+                535.5,
+                494.46
+              ],
+              "caption": "Thêu trang phục truyền thống",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        },
+        {
+          "id": "giu-gin",
+          "type": "question",
+          "text": "Chia sẻ việc giữ gìn trang phục truyền thống: tìm hiểu, trân trọng, sử dụng phù hợp, học một chi tiết thủ công với hướng dẫn của người lớn.",
+          "source": "TQ3, hoạt động 4 trang in 41"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "tay-mau",
+      "type": "single",
+      "q": "Màu chủ đạo của trang phục Tày trong tư liệu là gì?",
+      "options": [
+        "Chàm, đen",
+        "Trắng, vàng",
+        "Đỏ, hồng"
+      ],
+      "answer": 0,
+      "source": "TQ3, trang in 40",
+      "explain": "Đáp án theo tư liệu là màu chàm, đen."
+    },
+    {
+      "id": "dao-sap",
+      "type": "single",
+      "q": "Nhóm được tư liệu giới thiệu dùng sáp ong vẽ hoạ tiết là nhóm nào?",
+      "options": [
+        "Dao Tiền",
+        "Dao Đỏ",
+        "Dao Quần Trắng"
+      ],
+      "answer": 0,
+      "source": "TQ3, trang in 37,40",
+      "explain": "Tư liệu nêu nhóm Dao Tiền."
+    },
+    {
+      "id": "cao-lan-mau",
+      "type": "single",
+      "q": "Đen và đỏ là hai màu chủ đạo được giới thiệu của trang phục nào?",
+      "options": [
+        "Cao Lan",
+        "Tày",
+        "Mông Trắng"
+      ],
+      "answer": 0,
+      "source": "TQ3, trang in 38,40",
+      "explain": "Mô tả này thuộc phần Cao Lan."
+    },
+    {
+      "id": "pa-then-mau",
+      "type": "single",
+      "q": "Màu nền chủ đạo của nữ phục Pà Thẻn trong ảnh và tư liệu?",
+      "options": [
+        "Đỏ",
+        "Đen",
+        "Trắng"
+      ],
+      "answer": 0,
+      "source": "HG3, tr. 24",
+      "explain": "Tư liệu mô tả nền vải đỏ."
+    },
+    {
+      "id": "khac-biet",
+      "type": "tf",
+      "q": "Chọn đúng hoặc sai.",
+      "items": [
+        "Trang phục các nhóm Dao có thể khác màu và kiểu dáng.",
+        "Mọi nhóm người Mông mặc hoàn toàn giống nhau."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "HG3, tr. 19–24",
+      "explain": "Cần giữ sự đa dạng của các nhóm dân tộc."
+    }
+  ],
+  "assignment": {
+    "title": "Giới thiệu trang phục em tìm hiểu",
+    "prompt": "Nộp đoạn mô tả của tập san: dân tộc/nhóm, bộ phận, màu, hoa văn, phụ kiện; ghi nguồn ảnh và việc gìn giữ.",
+    "source": "HG3, tr. 19–25; TQ3, tr. 35–41",
+    "rubric": "Mô tả đúng hình; không khái quát sai nhóm dân tộc; trình bày đủ ba mảng; có nguồn."
+  },
+  "hero": {
+    "path": "assets/hg3-19-1.svg",
+    "source": "HG3",
+    "pdf": 19,
+    "bbox": [
+      33.41,
+      425.13,
+      267.15,
+      688.57
+    ],
+    "caption": "Ảnh tư liệu HG3, trang PDF 19, hình 1",
+    "method": "reviewed_photo_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG3.4",
+      "source_activity": "Mở đầu",
+      "target": "dan-toc",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.4",
+      "source_activity": "1",
+      "target": "doc-hieu",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.4",
+      "source_activity": "2",
+      "target": "gioi-thieu",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.4",
+      "source_activity": "3",
+      "target": "tap-san",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.6",
+      "source_activity": "Mở đầu",
+      "target": "dan-toc",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.6",
+      "source_activity": "1",
+      "target": "doc-hieu",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.6",
+      "source_activity": "2",
+      "target": "gioi-thieu",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.6",
+      "source_activity": "3",
+      "target": "tap-san",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.6",
+      "source_activity": "4",
+      "target": "giu-gin",
+      "treatment": "integrated"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập để kiểm thử; chưa thay thế nghiệm thu chuyên môn.",
+    "Đối chiếu trang PDF trực quan, không xuất bản nguyên OCR.",
+    "Câu hỏi mở, sản phẩm và bài nộp do giáo viên nhận xét; không chấm bằng từ khóa.",
+    "Giữ riêng cách mô tả vải thô/vải bông/vải lụa của từng nguồn; không sửa thành một chất liệu duy nhất."
+  ]
+}

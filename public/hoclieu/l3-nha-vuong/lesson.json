@@ -1,0 +1,296 @@
+{
+  "schema": 2,
+  "key": "l3-nha-vuong",
+  "grade": 3,
+  "title": "Di tích kiến trúc nghệ thuật Khu nhà Vương",
+  "topic_id": "L3-ditich",
+  "category": "",
+  "subtitle": "Tìm hiểu một công trình kiến trúc và cách trân trọng di tích.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG3",
+      "unit": "HG3.3",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 3",
+      "pages": "15–18",
+      "pdf": [
+        15,
+        16,
+        17,
+        18
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "Khởi động",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "di-tich-em-biet",
+          "type": "discussion",
+          "text": "Chia sẻ về một di tích lịch sử – văn hoá mà em biết.",
+          "source": "HG3, mở đầu tr. 15"
+        },
+        {
+          "id": "loi-vao",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg3-15-1.svg",
+              "source": "HG3",
+              "pdf": 15,
+              "bbox": [
+                142.87,
+                496.07,
+                395.62,
+                685.58
+              ],
+              "caption": "Lối dẫn vào Khu nhà Vương",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "kien-truc",
+          "type": "p",
+          "text": "Khu nhà Vương ở xã Sà Phìn, tỉnh Tuyên Quang, được xây dựng vào những năm đầu thế kỉ XX. Công trình kết hợp kiến trúc Hoa, Pháp và cách xây dựng của người Mông; có bốn dãy nhà ngang, sáu dãy nhà dọc. Bên ngoài trình tường đất; bên trong dùng gỗ thông đá, mái lợp ngói máng địa phương.",
+          "source": "HG3, tr. 15"
+        },
+        {
+          "id": "cong-nang",
+          "type": "p",
+          "text": "Công trình từng là pháo đài phòng thủ, đồng thời là nơi ở và làm việc của dòng họ Vương. Sách ghi công trình được xếp hạng di tích kiến trúc nghệ thuật quốc gia năm 1993.",
+          "source": "HG3, tr. 15"
+        },
+        {
+          "id": "dia-danh",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Địa bàn Sà Phìn trong sách nay thuộc xã Sà Phìn sau sắp xếp cùng Sủng Là, Sính Lủng và Sảng Tủng. Tên Sà Phìn tiếp tục được sử dụng.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, khoản 46",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "doc-hieu",
+          "type": "question",
+          "text": "Ghép câu hỏi với thông tin đúng: địa điểm; thời gian xây dựng; công dụng trước đây; năm xếp hạng di tích.",
+          "source": "HG3, hoạt động 1 tr. 15–16"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "ba-khu",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg3-17-1.svg",
+              "source": "HG3",
+              "pdf": 17,
+              "bbox": [
+                270.47,
+                153.97,
+                479.65,
+                288.65
+              ],
+              "caption": "Khu tiền dinh",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-17-2.svg",
+              "source": "HG3",
+              "pdf": 17,
+              "bbox": [
+                270.89,
+                305.62,
+                478.6,
+                437.04
+              ],
+              "caption": "Khu trung dinh",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-17-3.svg",
+              "source": "HG3",
+              "pdf": 17,
+              "bbox": [
+                269.29,
+                453.44,
+                477.0,
+                591.02
+              ],
+              "caption": "Khu hậu dinh",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        },
+        {
+          "id": "khong-gian",
+          "type": "p",
+          "text": "Nhà được chia thành tiền dinh, trung dinh và hậu dinh, gồm 64 phòng theo tư liệu. Các vật liệu chính là gỗ, đất và đá.",
+          "source": "HG3, tr. 17"
+        },
+        {
+          "id": "vat-dung",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg3-18-1.svg",
+              "source": "HG3",
+              "pdf": 18,
+              "bbox": [
+                151.48,
+                288.43,
+                376.87,
+                457.95
+              ],
+              "caption": "Bàn ghế",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        },
+        {
+          "id": "bao-quan",
+          "type": "p",
+          "text": "Một số vật dụng như bàn ghế, ang đựng nước được lưu giữ cẩn thận.",
+          "source": "HG3, tr. 18"
+        },
+        {
+          "id": "huong-dan",
+          "type": "question",
+          "text": "Đóng vai hướng dẫn viên: giới thiệu ba khu nhà, vật liệu và một vật dụng quan sát được.",
+          "source": "HG3, hoạt động 2 tr. 17–18"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "Vận dụng ở địa phương",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "suu-tam",
+          "type": "question",
+          "text": "Sưu tầm tranh, ảnh hoặc viết một đoạn văn ngắn giới thiệu Khu nhà Vương.",
+          "source": "HG3, hoạt động 3 tr. 18"
+        },
+        {
+          "id": "bao-ve",
+          "type": "question",
+          "text": "Chia sẻ việc nên làm và không nên làm để bảo vệ di tích.",
+          "source": "HG3, hoạt động 4 tr. 18"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "thoi-gian",
+      "type": "single",
+      "q": "Công trình được xây dựng vào giai đoạn nào?",
+      "options": [
+        "Đầu thế kỉ XX",
+        "Đầu thế kỉ XV",
+        "Cuối thế kỉ XXI"
+      ],
+      "answer": 0,
+      "source": "HG3, tr. 15",
+      "explain": "Thông tin nguồn ghi những năm đầu thế kỉ XX."
+    },
+    {
+      "id": "vat-lieu",
+      "type": "multiple",
+      "q": "Chọn các vật liệu chính được giới thiệu.",
+      "options": [
+        "Gỗ",
+        "Đất",
+        "Đá",
+        "Băng tuyết"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG3, tr. 17",
+      "explain": "Sách nêu gỗ, đất, đá."
+    }
+  ],
+  "assignment": {
+    "title": "Em làm hướng dẫn viên",
+    "prompt": "Nộp đoạn giới thiệu Khu nhà Vương, nêu ba khu nhà, một vật dụng và việc bảo vệ di tích.",
+    "source": "HG3, tr. 15–18",
+    "rubric": "Đúng chi tiết; giới thiệu có thứ tự; phân biệt kiến thức nguồn và quan sát; việc làm phù hợp."
+  },
+  "hero": {
+    "path": "assets/hg3-15-1.svg",
+    "source": "HG3",
+    "pdf": 15,
+    "bbox": [
+      142.87,
+      496.07,
+      395.62,
+      685.58
+    ],
+    "caption": "Lối dẫn vào Khu nhà Vương",
+    "method": "reviewed_photo_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG3.3",
+      "source_activity": "Mở đầu",
+      "target": "di-tich-em-biet",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.3",
+      "source_activity": "1",
+      "target": "doc-hieu",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.3",
+      "source_activity": "2",
+      "target": "huong-dan",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.3",
+      "source_activity": "3",
+      "target": "suu-tam",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.3",
+      "source_activity": "4",
+      "target": "bao-ve",
+      "treatment": "integrated"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập để kiểm thử; chưa thay thế nghiệm thu chuyên môn.",
+    "Đối chiếu trang PDF trực quan, không xuất bản nguyên OCR.",
+    "Câu hỏi mở, sản phẩm và bài nộp do giáo viên nhận xét; không chấm bằng từ khóa."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "questions": [
+    {
+      "id": "thoi-gian",
+      "type": "single",
+      "q": "Công trình được xây dựng vào giai đoạn nào?",
+      "options": [
+        "Đầu thế kỉ XX",
+        "Đầu thế kỉ XV",
+        "Cuối thế kỉ XXI"
+      ],
+      "answer": 0,
+      "source": "HG3, tr. 15",
+      "explain": "Thông tin nguồn ghi những năm đầu thế kỉ XX."
+    },
+    {
+      "id": "vat-lieu",
+      "type": "multiple",
+      "q": "Chọn các vật liệu chính được giới thiệu.",
+      "options": [
+        "Gỗ",
+        "Đất",
+        "Đá",
+        "Băng tuyết"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG3, tr. 17",
+      "explain": "Sách nêu gỗ, đất, đá."
+    }
+  ]
+}

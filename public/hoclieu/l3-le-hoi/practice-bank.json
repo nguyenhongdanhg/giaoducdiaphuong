@@ -1,0 +1,53 @@
+{
+  "questions": [
+    {
+      "id": "dan-toc",
+      "type": "single",
+      "q": "Lễ hội năm mới trong phần thứ nhất gắn với dân tộc nào?",
+      "options": [
+        "Giáy",
+        "Dao",
+        "Mông"
+      ],
+      "answer": 0,
+      "source": "HG3, tr. 35–36",
+      "explain": "Tư liệu nói về người Giáy."
+    },
+    {
+      "id": "kien-truc",
+      "type": "single",
+      "q": "Đình Tân Trào được mô tả có kiến trúc nào?",
+      "options": [
+        "Nhà sàn, mái lá cọ",
+        "Nhà kính cao tầng",
+        "Lều băng"
+      ],
+      "answer": 0,
+      "source": "TQ3, trang in 29",
+      "explain": "Tư liệu mô tả nhà sàn, mái lá cọ."
+    },
+    {
+      "id": "ghep-hoat-dong",
+      "type": "match",
+      "q": "Ghép hoạt động với phần lễ hoặc phần hội của Cầu mùa.",
+      "items": [
+        "Làm lễ tại đình",
+        "Kéo co",
+        "Tung còn",
+        "Rước kiệu Thành hoàng"
+      ],
+      "choices": [
+        "Phần lễ",
+        "Phần hội"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "1",
+        "0"
+      ],
+      "source": "TQ3, trang in 31–33",
+      "explain": "Các hoạt động nghi lễ khác với trò chơi của phần hội."
+    }
+  ]
+}

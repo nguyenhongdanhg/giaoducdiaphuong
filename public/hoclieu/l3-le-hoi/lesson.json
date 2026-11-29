@@ -1,0 +1,517 @@
+{
+  "schema": 2,
+  "key": "l3-le-hoi",
+  "grade": 3,
+  "title": "Lễ hội năm mới của người Giáy và lễ hội Cầu mùa",
+  "topic_id": "L3-lehoi",
+  "category": "",
+  "subtitle": "Tìm hiểu ý nghĩa lễ hội và cách tham dự văn minh.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG3",
+      "unit": "HG3.7",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 3",
+      "pages": "35–37",
+      "pdf": [
+        35,
+        36,
+        37
+      ]
+    },
+    {
+      "id": "TQ3",
+      "unit": "TQ3.5",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 3",
+      "pages": "28–34",
+      "pdf": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "Khởi động",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "mua-hat",
+          "type": "discussion",
+          "text": "Cùng múa hát một bài về mùa xuân hoặc lễ hội.",
+          "source": "HG3, mở đầu tr. 35; TQ3, mở đầu trang in 28"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "nguoi-giay",
+          "type": "p",
+          "text": "Lễ hội năm mới của người Giáy là sinh hoạt văn hoá truyền thống. Tư liệu mô tả lễ hội từ sáng mùng Một Tết đến hết tháng Giêng, nhằm cầu năm mới mùa màng bội thu, ấm no, hạnh phúc.",
+          "source": "HG3, tr. 35"
+        },
+        {
+          "id": "hoat-dong-giay",
+          "type": "p",
+          "text": "Lễ hội có nghi thức cúng, rước trống từ miếu Bà đến miếu Ông, múa trống; sau đó có nhảy múa, hát đối, hát giao duyên, đánh đáo, đánh yến, tung còn. Sách ghi lễ hội được công nhận là di sản văn hoá phi vật thể quốc gia năm 2014.",
+          "source": "HG3, tr. 35–37"
+        },
+        {
+          "id": "anh-giay",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg3-35-1.svg",
+              "source": "HG3",
+              "pdf": 35,
+              "bbox": [
+                135.15,
+                515.78,
+                409.0,
+                669.64
+              ],
+              "caption": "Ảnh tư liệu HG3, trang PDF 35, hình 1",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-36-1.svg",
+              "source": "HG3",
+              "pdf": 36,
+              "bbox": [
+                119.16,
+                467.79,
+                434.55,
+                690.24
+              ],
+              "caption": "Ảnh tư liệu HG3, trang PDF 36, hình 1",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-37-1.svg",
+              "source": "HG3",
+              "pdf": 37,
+              "bbox": [
+                39.61,
+                115.05,
+                260.45,
+                270.55
+              ],
+              "caption": "Ảnh tư liệu HG3, trang PDF 37, hình 1",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-37-2.svg",
+              "source": "HG3",
+              "pdf": 37,
+              "bbox": [
+                277.91,
+                115.31,
+                497.34,
+                270.62
+              ],
+              "caption": "Ảnh tư liệu HG3, trang PDF 37, hình 2",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-37-3.svg",
+              "source": "HG3",
+              "pdf": 37,
+              "bbox": [
+                40.91,
+                295.55,
+                260.2,
+                450.57
+              ],
+              "caption": "Ảnh tư liệu HG3, trang PDF 37, hình 3",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-37-4.svg",
+              "source": "HG3",
+              "pdf": 37,
+              "bbox": [
+                276.87,
+                295.42,
+                497.2,
+                450.56
+              ],
+              "caption": "Ảnh tư liệu HG3, trang PDF 37, hình 4",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        },
+        {
+          "id": "cau-mua",
+          "type": "p",
+          "text": "Lễ hội Cầu mùa đình Tân Trào gắn với cộng đồng Tày, diễn ra trong tháng Giêng tại đình Tân Trào, xã Tân Trào, tỉnh Tuyên Quang. Đình có kiến trúc nhà sàn ba gian, hai trái, mái cọ, sàn ván và xung quanh để trống.",
+          "source": "TQ3, trang in 28–29"
+        },
+        {
+          "id": "kim-long",
+          "type": "source_note",
+          "text": "Tư liệu mô tả đình thờ Thành hoàng và các vị sơn thần quanh làng Kim Long, ghi tương ứng các thôn Tân Lập, Mỏ Ché, Lũng Búng theo thời điểm biên soạn. Sách nêu ba ngày lễ hằng năm, trong đó Cầu mùa là lễ chính. Giữ đây là mô tả của nguồn, không coi danh sách thôn là dữ liệu hành chính mới.",
+          "source": "TQ3, trang in 29"
+        },
+        {
+          "id": "y-nghia",
+          "type": "p",
+          "text": "Lễ hội bày tỏ lòng biết ơn, cầu mưa thuận gió hoà, mùa màng bội thu; gợi nhớ cội nguồn cách mạng và nhắc con cháu giữ gìn giá trị văn hoá.",
+          "source": "TQ3, trang in 29–30"
+        },
+        {
+          "id": "anh-cau-mua",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq3-29-1.svg",
+              "source": "TQ3",
+              "pdf": 29,
+              "bbox": [
+                154.7,
+                381.68,
+                440.3,
+                609.22
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 29, hình 1",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-30-1.svg",
+              "source": "TQ3",
+              "pdf": 30,
+              "bbox": [
+                166.6,
+                96.2,
+                452.2,
+                296.0
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 30, hình 1",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-30-2.svg",
+              "source": "TQ3",
+              "pdf": 30,
+              "bbox": [
+                166.6,
+                392.2,
+                452.2,
+                599.4
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 30, hình 2",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-31-1.svg",
+              "source": "TQ3",
+              "pdf": 31,
+              "bbox": [
+                151.72,
+                73.6,
+                434.35,
+                279.68
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 31, hình 1",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-32-1.svg",
+              "source": "TQ3",
+              "pdf": 32,
+              "bbox": [
+                83.3,
+                121.94,
+                368.9,
+                332.55
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 32, hình 1",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-32-2.svg",
+              "source": "TQ3",
+              "pdf": 32,
+              "bbox": [
+                169.57,
+                384.28,
+                455.18,
+                591.2
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 32, hình 2",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-33-1.svg",
+              "source": "TQ3",
+              "pdf": 33,
+              "bbox": [
+                86.27,
+                77.07,
+                499.8,
+                378.01
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 33, hình 1",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-33-2.svg",
+              "source": "TQ3",
+              "pdf": 33,
+              "bbox": [
+                62.47,
+                480.77,
+                285.6,
+                623.9
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 33, hình 2",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-33-3.svg",
+              "source": "TQ3",
+              "pdf": 33,
+              "bbox": [
+                297.5,
+                480.77,
+                520.62,
+                623.9
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 33, hình 3",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-34-1.svg",
+              "source": "TQ3",
+              "pdf": 34,
+              "bbox": [
+                83.3,
+                81.29,
+                304.64,
+                228.35
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 34, hình 1",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-34-2.svg",
+              "source": "TQ3",
+              "pdf": 34,
+              "bbox": [
+                315.35,
+                81.29,
+                536.1,
+                228.35
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 34, hình 2",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        },
+        {
+          "id": "le-hoi",
+          "type": "p",
+          "text": "Phần lễ trang nghiêm ở đình: sách mô tả tám mâm cỗ do tám thanh niên đội vào, nghi thức khi trống vang; tiếp đó rước kiệu Thành hoàng ra quảng trường. Phần hội có văn nghệ, kéo co, tung còn, leo cầu vồng, hoạt cảnh xuống đồng và sinh hoạt nông nghiệp. Đây là hoạt động quan sát, tìm hiểu, không yêu cầu học sinh thực hiện nghi thức tín ngưỡng.",
+          "source": "TQ3, trang in 31–33"
+        },
+        {
+          "id": "doc-hieu",
+          "type": "question",
+          "text": "Nêu dân tộc gắn với từng lễ hội, thời gian, mục đích; phân biệt phần lễ và hội; mô tả kiến trúc đình Tân Trào.",
+          "source": "HG3, hoạt động 1 tr. 35–36; TQ3, hoạt động 1 trang in 28–30"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "huong-dan",
+          "type": "question",
+          "text": "Đóng vai hướng dẫn viên giới thiệu một trong hai lễ hội. Với lễ hội người Giáy, dùng ảnh rước trống, làm lễ bên trống, múa trống, múa kiếm. Với Cầu mùa, phân biệt hoạt động phần lễ và phần hội.",
+          "source": "HG3, hoạt động 3 tr. 37; TQ3, hoạt động 2–3 trang in 31–33"
+        },
+        {
+          "id": "ung-xu",
+          "type": "question",
+          "text": "Trao đổi những việc nên làm và không nên làm khi tham gia lễ hội.",
+          "source": "HG3, hoạt động 2 tr. 36; TQ3, hoạt động 4 trang in 33"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "Vận dụng ở địa phương",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "buu-thiep",
+          "type": "p",
+          "text": "Có thể làm bưu thiếp với bìa, bút màu, kéo, hồ và ảnh: dán ảnh; viết thông tin; ghi lời chúc; trang trí. Hoặc viết đoạn văn nêu tên lễ hội, thời gian, địa điểm, sự chuẩn bị, mục đích, hoạt động và cảm xúc.",
+          "source": "HG3, hoạt động 5 tr. 37; TQ3, hoạt động 5 trang in 34"
+        },
+        {
+          "id": "san-pham",
+          "type": "question",
+          "text": "Chọn một hình thức trên, trình bày và chia sẻ sản phẩm với lớp.",
+          "source": "HG3, tr. 37; TQ3, trang in 34"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "dan-toc",
+      "type": "single",
+      "q": "Lễ hội năm mới trong phần thứ nhất gắn với dân tộc nào?",
+      "options": [
+        "Giáy",
+        "Dao",
+        "Mông"
+      ],
+      "answer": 0,
+      "source": "HG3, tr. 35–36",
+      "explain": "Tư liệu nói về người Giáy."
+    },
+    {
+      "id": "kien-truc",
+      "type": "single",
+      "q": "Đình Tân Trào được mô tả có kiến trúc nào?",
+      "options": [
+        "Nhà sàn, mái lá cọ",
+        "Nhà kính cao tầng",
+        "Lều băng"
+      ],
+      "answer": 0,
+      "source": "TQ3, trang in 29",
+      "explain": "Tư liệu mô tả nhà sàn, mái lá cọ."
+    },
+    {
+      "id": "ghep-hoat-dong",
+      "type": "match",
+      "q": "Ghép hoạt động với phần lễ hoặc phần hội của Cầu mùa.",
+      "items": [
+        "Làm lễ tại đình",
+        "Kéo co",
+        "Tung còn",
+        "Rước kiệu Thành hoàng"
+      ],
+      "choices": [
+        "Phần lễ",
+        "Phần hội"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "1",
+        "0"
+      ],
+      "source": "TQ3, trang in 31–33",
+      "explain": "Các hoạt động nghi lễ khác với trò chơi của phần hội."
+    }
+  ],
+  "assignment": {
+    "title": "Giới thiệu lễ hội quê em",
+    "prompt": "Nộp lời giới thiệu hoặc nội dung bưu thiếp, nêu thời gian, địa điểm, ý nghĩa, hoạt động và cảm xúc.",
+    "source": "HG3, tr. 35–37; TQ3, tr. 28–34",
+    "rubric": "Phân biệt hai lễ hội; đúng hoạt động và ý nghĩa; biết ứng xử tôn trọng, phù hợp."
+  },
+  "hero": {
+    "path": "assets/hg3-35-1.svg",
+    "source": "HG3",
+    "pdf": 35,
+    "bbox": [
+      135.15,
+      515.78,
+      409.0,
+      669.64
+    ],
+    "caption": "Ảnh tư liệu HG3, trang PDF 35, hình 1",
+    "method": "reviewed_photo_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG3.7",
+      "source_activity": "Mở đầu",
+      "target": "mua-hat",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.7",
+      "source_activity": "1",
+      "target": "doc-hieu",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.7",
+      "source_activity": "2",
+      "target": "ung-xu",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.7",
+      "source_activity": "3",
+      "target": "huong-dan",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.7",
+      "source_activity": "5 (nguồn không đánh số 4)",
+      "target": "buu-thiep",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.5",
+      "source_activity": "Mở đầu",
+      "target": "mua-hat",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.5",
+      "source_activity": "1",
+      "target": "doc-hieu",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.5",
+      "source_activity": "2–3",
+      "target": "huong-dan",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.5",
+      "source_activity": "4",
+      "target": "ung-xu",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.5",
+      "source_activity": "5",
+      "target": "buu-thiep",
+      "treatment": "integrated"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập để kiểm thử; chưa thay thế nghiệm thu chuyên môn.",
+    "Đối chiếu trang PDF trực quan, không xuất bản nguyên OCR.",
+    "Câu hỏi mở, sản phẩm và bài nộp do giáo viên nhận xét; không chấm bằng từ khóa.",
+    "HG3 tr.37 đánh số hoạt động viết là 5, không tự thêm hoạt động 4."
+  ]
+}

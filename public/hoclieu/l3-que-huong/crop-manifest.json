@@ -1,0 +1,161 @@
+{
+  "lesson": "l3-que-huong",
+  "images": [
+    {
+      "path": "assets/hg3-8-1.svg",
+      "source": "HG3",
+      "pdf": 8,
+      "bbox": [
+        42.52,
+        110.52,
+        248.07,
+        258.26
+      ],
+      "caption": "Nhà sàn của người Nùng",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-8-2.svg",
+      "source": "HG3",
+      "pdf": 8,
+      "bbox": [
+        353.18,
+        110.39,
+        497.22,
+        307.75
+      ],
+      "caption": "Trang phục Mông Hoa",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-8-3.svg",
+      "source": "HG3",
+      "pdf": 8,
+      "bbox": [
+        42.52,
+        539.86,
+        248.07,
+        679.29
+      ],
+      "caption": "Lễ hội Đình Mường – Khuôn Lùng",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-8-4.svg",
+      "source": "HG3",
+      "pdf": 8,
+      "bbox": [
+        290.51,
+        540.94,
+        496.06,
+        679.16
+      ],
+      "caption": "Trang phục của người Nùng",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-9-1.svg",
+      "source": "HG3",
+      "pdf": 9,
+      "bbox": [
+        260.22,
+        387.33,
+        474.34,
+        531.19
+      ],
+      "caption": "Ảnh tư liệu HG3, trang PDF 9, hình 1",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-11-1.svg",
+      "source": "TQ3",
+      "pdf": 11,
+      "bbox": [
+        62.47,
+        216.23,
+        285.6,
+        359.17
+      ],
+      "caption": "Lán Nà Nưa",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-11-2.svg",
+      "source": "TQ3",
+      "pdf": 11,
+      "bbox": [
+        297.5,
+        216.23,
+        517.65,
+        359.17
+      ],
+      "caption": "Nhà tưởng niệm các vị tiền bối cách mạng",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/hg3-10-1.svg",
+      "source": "HG3",
+      "pdf": 10,
+      "bbox": [
+        84.51,
+        343.81,
+        454.5,
+        590.47
+      ],
+      "caption": "Trồng cây bảo vệ môi trường",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-12-1.svg",
+      "source": "TQ3",
+      "pdf": 12,
+      "bbox": [
+        71.4,
+        235.52,
+        297.5,
+        382.72
+      ],
+      "caption": "Trồng dưa chuột theo hướng bảo vệ môi trường",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-12-2.svg",
+      "source": "TQ3",
+      "pdf": 12,
+      "bbox": [
+        309.4,
+        235.52,
+        535.5,
+        382.72
+      ],
+      "caption": "Hạn chế túi ni lông",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-12-3.svg",
+      "source": "TQ3",
+      "pdf": 12,
+      "bbox": [
+        71.4,
+        500.48,
+        297.5,
+        640.32
+      ],
+      "caption": "Đổi chai nhựa lấy cây xanh",
+      "method": "reviewed_photo_crop"
+    },
+    {
+      "path": "assets/tq3-12-4.svg",
+      "source": "TQ3",
+      "pdf": 12,
+      "bbox": [
+        309.4,
+        500.48,
+        535.5,
+        640.32
+      ],
+      "caption": "Trồng cây xanh",
+      "method": "reviewed_photo_crop"
+    }
+  ]
+}

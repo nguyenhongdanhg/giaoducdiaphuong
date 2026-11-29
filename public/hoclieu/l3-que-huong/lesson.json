@@ -1,0 +1,524 @@
+{
+  "schema": 2,
+  "key": "l3-que-huong",
+  "grade": 3,
+  "title": "Tìm hiểu quê hương và nơi em sống",
+  "topic_id": "L3-quehuong",
+  "category": "",
+  "subtitle": "Hỏi, tìm nguồn và làm việc nhóm để hiểu nơi em sống.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG3",
+      "unit": "HG3.1",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 3",
+      "pages": "5–10",
+      "pdf": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "TQ3",
+      "unit": "TQ3.1",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 3",
+      "pages": "5–11",
+      "pdf": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "Khởi động",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "bai-hat",
+          "type": "discussion",
+          "text": "Hát và vận động theo một bài hát về quê hương em.",
+          "source": "HG3, mở đầu tr. 5; TQ3, mở đầu trang in 5"
+        },
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Em tập đặt câu hỏi, lập phiếu và phân công, thu thập thông tin có nguồn, giới thiệu địa phương và thực hiện việc bảo vệ môi trường.",
+          "source": "HG3, tr. 5–10; TQ3, trang in 5–11"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "bon-mang",
+          "type": "p",
+          "text": "Tìm hiểu theo bốn mảng: vị trí địa lí; các dân tộc và đời sống văn hoá; hoạt động sản xuất; di tích lịch sử – văn hoá và danh lam thắng cảnh. Khi viết địa chỉ hiện nay, dùng xã/phường và tỉnh Tuyên Quang đã được đối chiếu.",
+          "source": "HG3, hoạt động 1 tr. 5–6; TQ3, hoạt động 1 trang in 5–6"
+        },
+        {
+          "id": "phieu",
+          "type": "table",
+          "head": [
+            "Mảng",
+            "Thông tin cần thu thập"
+          ],
+          "rows": [
+            [
+              "Vị trí địa lí",
+              "Tên xã/phường hiện nay; vị trí; địa phương lân cận; nguồn tra cứu"
+            ],
+            [
+              "Dân tộc",
+              "Tên dân tộc; trang phục; nhà ở; lễ hội"
+            ],
+            [
+              "Sản xuất",
+              "Hoạt động; sản phẩm; ích lợi; sử dụng sản phẩm và bảo vệ môi trường"
+            ],
+            [
+              "Di tích, cảnh đẹp",
+              "Tên; địa điểm; ý nghĩa; đề xuất gìn giữ"
+            ]
+          ],
+          "source": "HG3, tr. 6; TQ3, trang in 6"
+        },
+        {
+          "id": "vi-du-hanh-chinh",
+          "type": "source_note",
+          "text": "Ví dụ Xín Mần trong HG3 mô tả huyện ở phía tây bắc tỉnh Hà Giang cũ, có 18 xã và một thị trấn, giáp các huyện Quang Bình, Hoàng Su Phì, Si Ma Cai, Bắc Hà, Bảo Yên. Ví dụ Sơn Dương trong TQ3 mô tả huyện ở phía nam tỉnh Tuyên Quang cũ, có 31 xã/thị trấn, giáp Yên Sơn, thành phố Tuyên Quang, Đại Từ, Đoan Hùng, Phù Ninh, Lập Thạch, Sông Lô, Tam Đảo theo thời điểm sách. Đây là ví dụ địa bàn và số lượng đơn vị cũ trước sắp xếp; không chuyển các con số thành dữ liệu xã Xín Mần hay xã Sơn Dương hiện nay.",
+          "source": "HG3, tr. 7; TQ3, trang in 7"
+        },
+        {
+          "id": "doi-song",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg3-8-1.svg",
+              "source": "HG3",
+              "pdf": 8,
+              "bbox": [
+                42.52,
+                110.52,
+                248.07,
+                258.26
+              ],
+              "caption": "Nhà sàn của người Nùng",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-8-2.svg",
+              "source": "HG3",
+              "pdf": 8,
+              "bbox": [
+                353.18,
+                110.39,
+                497.22,
+                307.75
+              ],
+              "caption": "Trang phục Mông Hoa",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-8-3.svg",
+              "source": "HG3",
+              "pdf": 8,
+              "bbox": [
+                42.52,
+                539.86,
+                248.07,
+                679.29
+              ],
+              "caption": "Lễ hội Đình Mường – Khuôn Lùng",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-8-4.svg",
+              "source": "HG3",
+              "pdf": 8,
+              "bbox": [
+                290.51,
+                540.94,
+                496.06,
+                679.16
+              ],
+              "caption": "Trang phục của người Nùng",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-9-1.svg",
+              "source": "HG3",
+              "pdf": 9,
+              "bbox": [
+                260.22,
+                387.33,
+                474.34,
+                531.19
+              ],
+              "caption": "Ảnh tư liệu HG3, trang PDF 9, hình 1",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        },
+        {
+          "id": "vi-du-dan-toc",
+          "type": "p",
+          "text": "Ví dụ địa bàn Xín Mần trong tư liệu có các dân tộc Nùng, Tày, Mông, Kinh; minh hoạ nhà sàn Nùng, trang phục Mông Hoa, lễ hội Đình Mường – Khuôn Lùng. Ví dụ địa bàn Sơn Dương có Kinh, Tày, Dao; mô tả trang phục Dao Quần Chẹt gồm áo dài, yếm, quần, dây lưng, xà cạp, khăn và trang sức; minh hoạ nhà sàn Tày, lễ hội đình Tân Trào.",
+          "source": "HG3, tr. 8; TQ3, trang in 8"
+        },
+        {
+          "id": "vi-du-san-xuat",
+          "type": "table",
+          "head": [
+            "Hoạt động/sản phẩm",
+            "Ích lợi được nêu",
+            "Việc làm gợi ý"
+          ],
+          "rows": [
+            [
+              "Trồng lúa: thóc, gạo",
+              "Cung cấp lương thực",
+              "Ăn hết cơm, không lãng phí"
+            ],
+            [
+              "Chăn nuôi trâu",
+              "Cung cấp thực phẩm theo ví dụ HG3",
+              "Thu gom phân, vệ sinh chuồng trại"
+            ],
+            [
+              "Trồng dưa chuột",
+              "Cung cấp thực phẩm, xuất khẩu theo ví dụ TQ3",
+              "Sử dụng sản phẩm địa phương phù hợp"
+            ],
+            [
+              "Chăn nuôi bò",
+              "Cung cấp thịt, sức kéo theo ví dụ TQ3",
+              "Thu gom phân, giữ vệ sinh chuồng trại"
+            ]
+          ],
+          "source": "HG3, tr. 9; TQ3, trang in 9"
+        },
+        {
+          "id": "nam-dan",
+          "type": "p",
+          "text": "Tư liệu giới thiệu bãi đá cổ Nấm Dẩn có niên đại trên 1.000 năm; gồm hai di tích cự thạch, năm tảng đá khoét lỗ vũm và một tảng có hình khắc. Tảng khắc được gọi “Nà Lai Shứ”, nghĩa là ruộng/cánh đồng nhiều chữ; có hình tròn, vuông, chữ nhật và bộ phận con người. Sách ghi năm 2008 bãi đá được xếp hạng di tích khảo cổ quốc gia.",
+          "source": "HG3, tr. 9"
+        },
+        {
+          "id": "tan-trao",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq3-11-1.svg",
+              "source": "TQ3",
+              "pdf": 11,
+              "bbox": [
+                62.47,
+                216.23,
+                285.6,
+                359.17
+              ],
+              "caption": "Lán Nà Nưa",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-11-2.svg",
+              "source": "TQ3",
+              "pdf": 11,
+              "bbox": [
+                297.5,
+                216.23,
+                517.65,
+                359.17
+              ],
+              "caption": "Nhà tưởng niệm các vị tiền bối cách mạng",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        },
+        {
+          "id": "di-tich-tan-trao",
+          "type": "p",
+          "text": "Tư liệu giới thiệu lán Nà Nưa (Nà Lừa), cây đa và đình Tân Trào, đình Hồng Thái, lán Hang Bòng, Đồng Man – Lũng Tẩu, Khấu Lấu – Vực Hồ, Thác Rẵng Lập Binh, ATK – Kim Quan, Nhà tưởng niệm các vị tiền bối cách mạng. Khi tham quan cần bỏ rác đúng nơi, không bẻ cành, ngắt hoa và tôn trọng quy định.",
+          "source": "TQ3, trang in 10"
+        },
+        {
+          "id": "pham-vi-tan-trao",
+          "type": "source_note",
+          "text": "Sách mô tả khu di tích trên 11 xã ATK thuộc hai huyện Yên Sơn và Sơn Dương, đồng thời nêu quyết định phê duyệt quy hoạch phát triển khu du lịch đến năm 2030 ngày 22/12/2017. Đây là phạm vi và thông tin quy hoạch của tư liệu, không được coi là danh sách đơn vị hành chính hiện hành.",
+          "source": "TQ3, trang in 10"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "lap-ke-hoach",
+          "type": "question",
+          "text": "Chọn một mảng để tìm hiểu; xây dựng phiếu; phân công nhiệm vụ, người thực hiện và nguồn. Đề xuất câu hỏi cụ thể trước khi đi thu thập.",
+          "source": "HG3, hoạt động 1 tr. 5–7; TQ3, hoạt động 1 trang in 5–6"
+        },
+        {
+          "id": "thu-thap",
+          "type": "question",
+          "text": "Hỏi người thân; đọc sách, báo; tìm hiểu qua ti vi hoặc Internet. Ghi nguồn và thời điểm; không tự đi khảo sát khi thiếu hướng dẫn.",
+          "source": "HG3, hoạt động 2 tr. 7; TQ3, hoạt động 2 trang in 7"
+        },
+        {
+          "id": "tong-hop",
+          "type": "question",
+          "text": "Từng thành viên chia sẻ thông tin; nhóm đối chiếu, tổng hợp vào phiếu. Trình bày kết quả trước lớp theo bốn mảng.",
+          "source": "HG3, hoạt động 3–4 tr. 7–9; TQ3, hoạt động 3–4 trang in 7–10"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "Vận dụng ở địa phương",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "bao-ve-moi-truong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg3-10-1.svg",
+              "source": "HG3",
+              "pdf": 10,
+              "bbox": [
+                84.51,
+                343.81,
+                454.5,
+                590.47
+              ],
+              "caption": "Trồng cây bảo vệ môi trường",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-12-1.svg",
+              "source": "TQ3",
+              "pdf": 12,
+              "bbox": [
+                71.4,
+                235.52,
+                297.5,
+                382.72
+              ],
+              "caption": "Trồng dưa chuột theo hướng bảo vệ môi trường",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-12-2.svg",
+              "source": "TQ3",
+              "pdf": 12,
+              "bbox": [
+                309.4,
+                235.52,
+                535.5,
+                382.72
+              ],
+              "caption": "Hạn chế túi ni lông",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-12-3.svg",
+              "source": "TQ3",
+              "pdf": 12,
+              "bbox": [
+                71.4,
+                500.48,
+                297.5,
+                640.32
+              ],
+              "caption": "Đổi chai nhựa lấy cây xanh",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-12-4.svg",
+              "source": "TQ3",
+              "pdf": 12,
+              "bbox": [
+                309.4,
+                500.48,
+                535.5,
+                640.32
+              ],
+              "caption": "Trồng cây xanh",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        },
+        {
+          "id": "cam-nghi",
+          "type": "question",
+          "text": "Chia sẻ cảm nghĩ sau hoạt động tìm hiểu nơi em sống.",
+          "source": "HG3, hoạt động 5 tr. 10; TQ3, hoạt động 5 trang in 11"
+        },
+        {
+          "id": "viec-lam",
+          "type": "question",
+          "text": "Tìm hiểu và cùng người thân tham gia việc bảo vệ môi trường: vệ sinh quanh nhà/chuồng trại, trồng và bảo vệ cây, tuyên truyền ở làng nghề, giảm túi ni lông, thu gom chai nhựa; tham khảo mô hình trồng trọt an toàn trong ảnh. Chọn việc phù hợp và kể kết quả.",
+          "source": "HG3, hoạt động 6 tr. 10; TQ3, hoạt động 6–7 trang in 11"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "mang-thong-tin",
+      "type": "multiple",
+      "q": "Chọn các mảng tìm hiểu có trong hai sách.",
+      "options": [
+        "Vị trí địa lí",
+        "Dân tộc và văn hoá",
+        "Sản xuất",
+        "Di tích và cảnh đẹp",
+        "Mật khẩu tài khoản của người dân"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "source": "HG3, tr. 5–6; TQ3, trang in 5–6",
+      "explain": "Hai nguồn có bốn mảng tìm hiểu này."
+    },
+    {
+      "id": "du-lieu-cu",
+      "type": "tf",
+      "q": "Chọn đúng hoặc sai.",
+      "items": [
+        "Số đơn vị của huyện cũ có thể dùng nguyên làm số đơn vị của xã hiện nay.",
+        "Cần ghi nguồn và kiểm tra địa danh khi giới thiệu địa phương."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "HG3, tr. 7; TQ3, trang in 7; Nghị quyết 1684/NQ-UBTVQH15",
+      "explain": "Phải phân biệt dữ liệu theo thời điểm, phạm vi."
+    }
+  ],
+  "assignment": {
+    "title": "Phiếu tìm hiểu địa phương",
+    "prompt": "Nộp kết quả một mảng tìm hiểu: câu hỏi, thông tin, nguồn, người thực hiện, cảm nhận và việc bảo vệ môi trường.",
+    "source": "HG3, tr. 5–10; TQ3, tr. 5–11",
+    "rubric": "Có câu hỏi và nguồn; phân công rõ; không dùng số liệu huyện cũ làm số liệu hiện hành; có việc làm cụ thể."
+  },
+  "hero": {
+    "path": "assets/tq3-11-1.svg",
+    "source": "TQ3",
+    "pdf": 11,
+    "bbox": [
+      62.47,
+      216.23,
+      285.6,
+      359.17
+    ],
+    "caption": "Lán Nà Nưa",
+    "method": "reviewed_photo_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG3.1",
+      "source_activity": "Mở đầu",
+      "target": "bai-hat",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.1",
+      "source_activity": "1a–d",
+      "target": "lap-ke-hoach",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.1",
+      "source_activity": "2",
+      "target": "thu-thap",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.1",
+      "source_activity": "3–4",
+      "target": "tong-hop",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.1",
+      "source_activity": "5",
+      "target": "cam-nghi",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.1",
+      "source_activity": "6",
+      "target": "viec-lam",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.1",
+      "source_activity": "Mở đầu",
+      "target": "bai-hat",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.1",
+      "source_activity": "1a–d",
+      "target": "lap-ke-hoach",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.1",
+      "source_activity": "2",
+      "target": "thu-thap",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.1",
+      "source_activity": "3–4",
+      "target": "tong-hop",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.1",
+      "source_activity": "5",
+      "target": "cam-nghi",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.1",
+      "source_activity": "6–7",
+      "target": "viec-lam",
+      "treatment": "integrated"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập để kiểm thử; chưa thay thế nghiệm thu chuyên môn.",
+    "Đối chiếu trang PDF trực quan, không xuất bản nguyên OCR.",
+    "Câu hỏi mở, sản phẩm và bài nộp do giáo viên nhận xét; không chấm bằng từ khóa."
+  ]
+}

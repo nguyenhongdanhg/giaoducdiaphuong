@@ -1,0 +1,54 @@
+{
+  "questions": [
+    {
+      "id": "nguyen-lieu",
+      "type": "single",
+      "q": "Nguyên liệu chính dệt vải lanh là gì?",
+      "options": [
+        "Sợi lanh",
+        "Dây thép",
+        "Bột gạo"
+      ],
+      "answer": 0,
+      "source": "HG3, tr. 31",
+      "explain": "Tấm vải được dệt từ sợi lanh."
+    },
+    {
+      "id": "thu-tu",
+      "type": "order",
+      "q": "Sắp xếp bốn bước đầu.",
+      "items": [
+        "Thu hoạch lanh",
+        "Tước vỏ sau khi phơi",
+        "Xe lanh",
+        "Dệt lanh"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "source": "HG3, tr. 32",
+      "explain": "Thứ tự dựa vào các ảnh quy trình."
+    },
+    {
+      "id": "do-vai",
+      "type": "multiple",
+      "q": "Chọn các sản phẩm được giới thiệu.",
+      "options": [
+        "Túi vải",
+        "Ví đeo vai",
+        "Ví cầm tay",
+        "Nồi nhôm"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG3, tr. 33",
+      "explain": "Ba sản phẩm được giới thiệu bằng ảnh."
+    }
+  ]
+}

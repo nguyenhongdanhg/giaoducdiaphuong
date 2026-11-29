@@ -1,0 +1,359 @@
+{
+  "schema": 2,
+  "key": "l3-thac-ban-ba",
+  "grade": 3,
+  "title": "Thắng cảnh thác Bản Ba",
+  "topic_id": "L3-canhdep",
+  "category": "",
+  "subtitle": "Khám phá ba tầng thác giữa cảnh quan rừng xanh.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ3",
+      "unit": "TQ3.2",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 3",
+      "pages": "12–16",
+      "pdf": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "Khởi động",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "canh-dep",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq3-13-1.svg",
+              "source": "TQ3",
+              "pdf": 13,
+              "bbox": [
+                59.5,
+                238.22,
+                285.6,
+                381.16
+              ],
+              "caption": "Núi Thượng Lâm",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-13-2.svg",
+              "source": "TQ3",
+              "pdf": 13,
+              "bbox": [
+                297.5,
+                230.9,
+                523.6,
+                373.83
+              ],
+              "caption": "Sông Năng",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-13-3.svg",
+              "source": "TQ3",
+              "pdf": 13,
+              "bbox": [
+                59.5,
+                476.45,
+                285.6,
+                615.72
+              ],
+              "caption": "Đồi chè",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-13-4.svg",
+              "source": "TQ3",
+              "pdf": 13,
+              "bbox": [
+                297.5,
+                476.45,
+                523.6,
+                615.72
+              ],
+              "caption": "Thung lũng Cao Đường",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        },
+        {
+          "id": "an-tuong",
+          "type": "discussion",
+          "text": "Chia sẻ về một cảnh đẹp quê hương em.",
+          "source": "TQ3, mở đầu trang in 12"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "thac-ban-ba",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq3-14-1.svg",
+              "source": "TQ3",
+              "pdf": 14,
+              "bbox": [
+                151.72,
+                191.62,
+                470.05,
+                383.24
+              ],
+              "caption": "Thác Bản Ba",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-14-2.svg",
+              "source": "TQ3",
+              "pdf": 14,
+              "bbox": [
+                321.3,
+                493.79,
+                541.45,
+                670.67
+              ],
+              "caption": "Một tầng thác nhỏ",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-15-1.svg",
+              "source": "TQ3",
+              "pdf": 15,
+              "bbox": [
+                154.7,
+                76.97,
+                434.35,
+                260.21
+              ],
+              "caption": "Dòng thác giữa rừng",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-15-2.svg",
+              "source": "TQ3",
+              "pdf": 15,
+              "bbox": [
+                154.7,
+                370.17,
+                434.35,
+                546.09
+              ],
+              "caption": "Vẻ đẹp thác Bản Ba",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        },
+        {
+          "id": "ba-tang",
+          "type": "p",
+          "text": "Thác Bản Ba nằm bên triền núi Phiêng Khàng, xã Trung Hà, tỉnh Tuyên Quang. Ba tầng thác chính có tên Tát Củm, Tát Cao và Tát Gió. Giữa các tầng lớn có những tầng nhỏ cao khoảng 5–7 m, khe nước và vực nước trong xanh.",
+          "source": "TQ3, trang in 13"
+        },
+        {
+          "id": "canh-quan",
+          "type": "p",
+          "text": "Hai bên thác có rừng xanh, cây cổ thụ và thảm thực vật phong phú, tạo nên cảnh quan nguyên sơ. Tư liệu ghi thác được xếp hạng di tích quốc gia năm 2007.",
+          "source": "TQ3, trang in 14"
+        },
+        {
+          "id": "dia-danh",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Trung Hà là xã không thực hiện sắp xếp trong Nghị quyết 1684/NQ-UBTVQH15; không thêm chú thích đổi tên cho xã này.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, khoản 112",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "doc-hieu",
+          "type": "question",
+          "text": "Thác ở xã nào? Có mấy tầng thác chính, tên gì? Em nhận xét thế nào về cảnh quan?",
+          "source": "TQ3, hoạt động 1 trang in 13–14"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "dong-thac",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq3-16-1.svg",
+              "source": "TQ3",
+              "pdf": 16,
+              "bbox": [
+                151.72,
+                162.36,
+                470.05,
+                357.93
+              ],
+              "caption": "Dòng thác bốn mùa tung bọt trắng",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-16-2.svg",
+              "source": "TQ3",
+              "pdf": 16,
+              "bbox": [
+                151.72,
+                428.04,
+                470.05,
+                619.92
+              ],
+              "caption": "Dòng thác mùa mưa",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        },
+        {
+          "id": "huong-dan",
+          "type": "question",
+          "text": "Đóng vai người dân địa phương giới thiệu thác Bản Ba. Quan sát sự khác nhau của dòng thác trong các ảnh.",
+          "source": "TQ3, hoạt động 2 trang in 15"
+        },
+        {
+          "id": "hoat-dong",
+          "type": "question",
+          "text": "Chia sẻ về ngắm cảnh thác, tham quan bản làng và tìm hiểu hoạt động của người dân.",
+          "source": "TQ3, hoạt động 3 trang in 16"
+        },
+        {
+          "id": "phong-vien",
+          "type": "question",
+          "text": "Phỏng vấn bạn: điều ấn tượng nhất và cảm nghĩ về thác Bản Ba.",
+          "source": "TQ3, hoạt động 4 trang in 16"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "Vận dụng ở địa phương",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "viet-doan",
+          "type": "question",
+          "text": "Viết đoạn văn về thác Bản Ba hoặc một cảnh đẹp: tên, vị trí, hình dáng, màu sắc; quan sát từ ngoài vào trong hoặc theo thời gian; điều em thích và việc bảo vệ cảnh đẹp. Chia sẻ bài viết trước lớp.",
+          "source": "TQ3, hoạt động 5–6 trang in 16"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "tang-thac",
+      "type": "single",
+      "q": "Ba tầng thác chính gồm những tên nào?",
+      "options": [
+        "Tát Củm, Tát Cao, Tát Gió",
+        "Nà Nưa, Tân Trào, Hồng Thái",
+        "Pải Lủng, Pả Vi, Sà Phìn"
+      ],
+      "answer": 0,
+      "source": "TQ3, trang in 13",
+      "explain": "Tài liệu nêu ba tên tầng thác này."
+    },
+    {
+      "id": "giu-canh",
+      "type": "tf",
+      "q": "Chọn đúng hoặc sai.",
+      "items": [
+        "Quan sát và tìm hiểu đời sống bản làng là hoạt động được gợi ý.",
+        "Bẻ cành, bỏ rác cạnh thác giúp giữ cảnh đẹp."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "TQ3, trang in 16",
+      "explain": "Tìm hiểu cảnh quan đi cùng việc gìn giữ môi trường."
+    }
+  ],
+  "assignment": {
+    "title": "Giới thiệu một cảnh đẹp",
+    "prompt": "Nộp đoạn văn giới thiệu thác Bản Ba hoặc cảnh đẹp em biết, nêu cảm nhận và việc bảo vệ.",
+    "source": "TQ3, tr. 12–16",
+    "rubric": "Đúng chi tiết trong ảnh và tư liệu; trình bày có trình tự; có cảm nhận riêng."
+  },
+  "hero": {
+    "path": "assets/tq3-14-1.svg",
+    "source": "TQ3",
+    "pdf": 14,
+    "bbox": [
+      151.72,
+      191.62,
+      470.05,
+      383.24
+    ],
+    "caption": "Thác Bản Ba",
+    "method": "reviewed_photo_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ3.2",
+      "source_activity": "Mở đầu",
+      "target": "an-tuong",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.2",
+      "source_activity": "1",
+      "target": "doc-hieu",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.2",
+      "source_activity": "2",
+      "target": "huong-dan",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.2",
+      "source_activity": "3",
+      "target": "hoat-dong",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.2",
+      "source_activity": "4",
+      "target": "phong-vien",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.2",
+      "source_activity": "5–6",
+      "target": "viet-doan",
+      "treatment": "integrated"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập để kiểm thử; chưa thay thế nghiệm thu chuyên môn.",
+    "Đối chiếu trang PDF trực quan, không xuất bản nguyên OCR.",
+    "Câu hỏi mở, sản phẩm và bài nộp do giáo viên nhận xét; không chấm bằng từ khóa."
+  ]
+}

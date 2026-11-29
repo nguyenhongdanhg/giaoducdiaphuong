@@ -1,0 +1,433 @@
+{
+  "schema": 2,
+  "key": "l3-det-lanh",
+  "grade": 3,
+  "title": "Nghề dệt vải lanh của người Mông",
+  "topic_id": "L3-lang-nghe",
+  "category": "",
+  "subtitle": "Từ cây lanh đến tấm vải và sản phẩm thủ công.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG3",
+      "unit": "HG3.6",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 3",
+      "pages": "30–34",
+      "pdf": [
+        30,
+        31,
+        32,
+        33,
+        34
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "Khởi động",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "chon-nghe",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg3-30-1.svg",
+              "source": "HG3",
+              "pdf": 30,
+              "bbox": [
+                277.89,
+                328.11,
+                495.97,
+                472.55
+              ],
+              "caption": "Ảnh tư liệu HG3, trang PDF 30, hình 1",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-30-2.svg",
+              "source": "HG3",
+              "pdf": 30,
+              "bbox": [
+                276.76,
+                486.65,
+                497.1,
+                633.15
+              ],
+              "caption": "Ảnh tư liệu HG3, trang PDF 30, hình 2",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        },
+        {
+          "id": "nhan-nghe",
+          "type": "question",
+          "text": "Chọn tên nghề phù hợp với ảnh: chạm bạc, dệt vải lanh, làm giấy bản, đan lát. Em biết gì về nghề dệt vải lanh?",
+          "source": "HG3, mở đầu tr. 30"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "nghe-lanh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg3-31-1.svg",
+              "source": "HG3",
+              "pdf": 31,
+              "bbox": [
+                31.62,
+                163.56,
+                266.98,
+                321.37
+              ],
+              "caption": "Khung quay sợi lanh",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-31-2.svg",
+              "source": "HG3",
+              "pdf": 31,
+              "bbox": [
+                272.62,
+                163.56,
+                507.98,
+                321.37
+              ],
+              "caption": "Sản phẩm nghề dệt lanh",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        },
+        {
+          "id": "lang-nghe",
+          "type": "p",
+          "text": "Dệt vải lanh là nghề truyền thống của người Mông. Tư liệu giới thiệu thôn Hợp Tiến, xã Lùng Tám. Người làm nghề trồng lanh, thu hoạch, phơi, tách vỏ, xe sợi rồi dệt bằng phương pháp thủ công. Sợi lanh là nguyên liệu chính tạo nên tấm vải.",
+          "source": "HG3, tr. 31"
+        },
+        {
+          "id": "gia-tri",
+          "type": "p",
+          "text": "Ngoài áo, váy, vải lanh còn làm đồ lưu niệm. Nghề vừa tạo thu nhập vừa gìn giữ, lưu truyền giá trị văn hoá của người Mông.",
+          "source": "HG3, tr. 31"
+        },
+        {
+          "id": "dia-danh",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Xã Lùng Tám hiện được hình thành từ Thái An, Đông Hà và Lùng Tám. Địa chỉ theo cấp xã hiện nay là xã Lùng Tám, tỉnh Tuyên Quang.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, khoản 61",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "doc-hieu",
+          "type": "question",
+          "text": "Bài giới thiệu nghề của dân tộc nào, ở đâu? Nguyên liệu chính làm vải là gì?",
+          "source": "HG3, hoạt động 1 tr. 31"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "quy-trinh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg3-32-1.svg",
+              "source": "HG3",
+              "pdf": 32,
+              "bbox": [
+                41.38,
+                152.75,
+                261.92,
+                304.71
+              ],
+              "caption": "Thu hoạch cây lanh",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-32-2.svg",
+              "source": "HG3",
+              "pdf": 32,
+              "bbox": [
+                277.8,
+                152.74,
+                496.06,
+                304.58
+              ],
+              "caption": "Tước vỏ cây lanh sau khi phơi",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-32-3.svg",
+              "source": "HG3",
+              "pdf": 32,
+              "bbox": [
+                41.52,
+                332.8,
+                261.79,
+                484.76
+              ],
+              "caption": "Xe lanh",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-32-4.svg",
+              "source": "HG3",
+              "pdf": 32,
+              "bbox": [
+                311.85,
+                332.85,
+                460.64,
+                484.54
+              ],
+              "caption": "Dệt lanh",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-32-5.svg",
+              "source": "HG3",
+              "pdf": 32,
+              "bbox": [
+                81.85,
+                512.79,
+                230.64,
+                664.58
+              ],
+              "caption": "Làm mềm vải lanh",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-32-6.svg",
+              "source": "HG3",
+              "pdf": 32,
+              "bbox": [
+                277.8,
+                514.48,
+                496.06,
+                664.64
+              ],
+              "caption": "Nhuộm vải lanh",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        },
+        {
+          "id": "cac-buoc",
+          "type": "p",
+          "text": "Các ảnh nguồn giới thiệu: thu hoạch cây lanh; tước vỏ sau khi phơi; xe lanh; dệt; làm mềm; nhuộm; vẽ hoạ tiết bằng sáp ong; thêu trang trí.",
+          "source": "HG3, tr. 32–33"
+        },
+        {
+          "id": "san-pham",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg3-33-1.svg",
+              "source": "HG3",
+              "pdf": 33,
+              "bbox": [
+                162.52,
+                350.15,
+                380.79,
+                496.94
+              ],
+              "caption": "Vẽ hoạ tiết bằng sáp ong",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-33-2.svg",
+              "source": "HG3",
+              "pdf": 33,
+              "bbox": [
+                42.52,
+                526.1,
+                260.79,
+                669.86
+              ],
+              "caption": "Thêu hoạ tiết trang trí",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-33-3.svg",
+              "source": "HG3",
+              "pdf": 33,
+              "bbox": [
+                277.8,
+                526.06,
+                496.06,
+                669.9
+              ],
+              "caption": "Túi vải",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        },
+        {
+          "id": "ke-buoc",
+          "type": "question",
+          "text": "Kể lại các bước chính qua ảnh. Giới thiệu tên và công dụng của túi vải, ví đeo vai, ví cầm tay.",
+          "source": "HG3, hoạt động 2–3 tr. 32–33"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "Vận dụng ở địa phương",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "lam-the",
+          "type": "p",
+          "text": "Chuẩn bị bìa cứng, bút màu, ảnh và thông tin. Mặt trước ghi tên nghề, dán ảnh; mặt sau ghi thời gian hình thành, nơi sản xuất, nguyên liệu, sản phẩm và cách làm.",
+          "source": "HG3, hoạt động 4 tr. 34"
+        },
+        {
+          "id": "gioi-thieu",
+          "type": "question",
+          "text": "Giới thiệu thẻ nghề/làng nghề đã tìm hiểu với bạn.",
+          "source": "HG3, hoạt động 5 tr. 34"
+        },
+        {
+          "id": "giu-nghe",
+          "type": "question",
+          "text": "Chia sẻ việc nên làm để gìn giữ và phát triển nghề truyền thống.",
+          "source": "HG3, hoạt động 6 tr. 34"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "nguyen-lieu",
+      "type": "single",
+      "q": "Nguyên liệu chính dệt vải lanh là gì?",
+      "options": [
+        "Sợi lanh",
+        "Dây thép",
+        "Bột gạo"
+      ],
+      "answer": 0,
+      "source": "HG3, tr. 31",
+      "explain": "Tấm vải được dệt từ sợi lanh."
+    },
+    {
+      "id": "thu-tu",
+      "type": "order",
+      "q": "Sắp xếp bốn bước đầu.",
+      "items": [
+        "Thu hoạch lanh",
+        "Tước vỏ sau khi phơi",
+        "Xe lanh",
+        "Dệt lanh"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "source": "HG3, tr. 32",
+      "explain": "Thứ tự dựa vào các ảnh quy trình."
+    },
+    {
+      "id": "do-vai",
+      "type": "multiple",
+      "q": "Chọn các sản phẩm được giới thiệu.",
+      "options": [
+        "Túi vải",
+        "Ví đeo vai",
+        "Ví cầm tay",
+        "Nồi nhôm"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG3, tr. 33",
+      "explain": "Ba sản phẩm được giới thiệu bằng ảnh."
+    }
+  ],
+  "assignment": {
+    "title": "Thẻ giới thiệu nghề dệt lanh",
+    "prompt": "Nộp phần thông tin của thẻ giới thiệu nghề, nêu nguyên liệu, cách làm, sản phẩm và việc gìn giữ nghề.",
+    "source": "HG3, tr. 30–34",
+    "rubric": "Thông tin đủ hai mặt; thứ tự hợp lí; đúng nguồn và địa danh; trân trọng người làm nghề."
+  },
+  "hero": {
+    "path": "assets/hg3-31-1.svg",
+    "source": "HG3",
+    "pdf": 31,
+    "bbox": [
+      31.62,
+      163.56,
+      266.98,
+      321.37
+    ],
+    "caption": "Khung quay sợi lanh",
+    "method": "reviewed_photo_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG3.6",
+      "source_activity": "Mở đầu",
+      "target": "nhan-nghe",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.6",
+      "source_activity": "1",
+      "target": "doc-hieu",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.6",
+      "source_activity": "2–3",
+      "target": "ke-buoc",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.6",
+      "source_activity": "4",
+      "target": "lam-the",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.6",
+      "source_activity": "5",
+      "target": "gioi-thieu",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.6",
+      "source_activity": "6",
+      "target": "giu-nghe",
+      "treatment": "integrated"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập để kiểm thử; chưa thay thế nghiệm thu chuyên môn.",
+    "Đối chiếu trang PDF trực quan, không xuất bản nguyên OCR.",
+    "Câu hỏi mở, sản phẩm và bài nộp do giáo viên nhận xét; không chấm bằng từ khóa."
+  ]
+}

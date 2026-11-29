@@ -1,0 +1,530 @@
+{
+  "schema": 2,
+  "key": "l3-then-tinh",
+  "grade": 3,
+  "title": "Hát then và tính tẩu",
+  "topic_id": "L3-nghe-thuat",
+  "category": "",
+  "subtitle": "Nhận biết lời then, tính tẩu và các cách gìn giữ di sản.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG3",
+      "unit": "HG3.5",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 3",
+      "pages": "26–29",
+      "pdf": [
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "id": "TQ3",
+      "unit": "TQ3.3",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 3",
+      "pages": "17–21",
+      "pdf": [
+        18,
+        19,
+        20,
+        21,
+        22
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "Khởi động",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "khoi-dong",
+          "type": "discussion",
+          "text": "Hát, vận động theo một bài dân ca hoặc bài hát về quê hương. Cùng thầy cô chọn một đoạn hát then để nghe, xem và chia sẻ cảm nhận.",
+          "source": "HG3, mở đầu tr. 26; TQ3, mở đầu trang in 17"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "then",
+          "type": "p",
+          "text": "Hát then là nghệ thuật truyền thống của người Tày, Nùng, Thái. Lời then mộc mạc, gần gũi, thể hiện tình yêu thiên nhiên và ước mong con người mạnh khoẻ, mùa màng tươi tốt. Tính tẩu và chùm xóc nhạc là những nhạc cụ được giới thiệu cùng hát then.",
+          "source": "HG3, tr. 26"
+        },
+        {
+          "id": "bieu-dien-hg",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg3-26-1.svg",
+              "source": "HG3",
+              "pdf": 26,
+              "bbox": [
+                114.35,
+                501.84,
+                435.8,
+                696.13
+              ],
+              "caption": "Ảnh tư liệu HG3, trang PDF 26, hình 1",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-27-1.svg",
+              "source": "HG3",
+              "pdf": 27,
+              "bbox": [
+                81.43,
+                150.61,
+                476.41,
+                378.38
+              ],
+              "caption": "Ảnh tư liệu HG3, trang PDF 27, hình 1",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-27-2.svg",
+              "source": "HG3",
+              "pdf": 27,
+              "bbox": [
+                82.52,
+                424.3,
+                475.4,
+                660.84
+              ],
+              "caption": "Ảnh tư liệu HG3, trang PDF 27, hình 2",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        },
+        {
+          "id": "hinh-thuc",
+          "type": "p",
+          "text": "Then quạt và then tính là hai hình thức được sách giới thiệu. Khi thực hành then quạt, người hát dùng quạt; then tính có thêm tính tẩu và chùm xóc nhạc đệm. Tư liệu Tuyên Quang mô tả tính tẩu hai dây, trong khi một số vùng khác có ba dây; đây là đặc điểm được mô tả theo phạm vi tài liệu, không đồng nhất tất cả cây đàn.",
+          "source": "TQ3, trang in 17"
+        },
+        {
+          "id": "noi-dung",
+          "type": "p",
+          "text": "Nội dung then gồm then kì yên và then lễ hội. Then kì yên dùng trong cầu an, cầu chúc; then lễ hội gắn với Lồng tông, Cầu mùa, Cấp sắc, Cốm, Vào nhà mới. Hát then còn có trong hội diễn và đời sống hằng ngày. Sách ghi các bài then ở địa bàn Tuyên Quang cũ thường mở đầu bằng “ới la”.",
+          "source": "TQ3, trang in 18"
+        },
+        {
+          "id": "pham-vi",
+          "type": "source_note",
+          "text": "Tư liệu nêu Chiêm Hoá, Na Hang, Lâm Bình là những huyện duy trì, phát triển hát then theo địa bàn trước sắp xếp. Không dùng danh sách huyện này để mô tả cơ cấu hành chính hiện hành.",
+          "source": "TQ3, trang in 17"
+        },
+        {
+          "id": "di-san",
+          "type": "p",
+          "text": "Sách ghi năm 2019 Thực hành then của người Tày, Nùng, Thái ở Việt Nam được UNESCO ghi danh vào Danh sách Di sản văn hoá phi vật thể đại diện của nhân loại.",
+          "source": "HG3, tr. 26"
+        },
+        {
+          "id": "doc-hieu",
+          "type": "question",
+          "text": "Hát then gắn với các dân tộc nào? Được biểu diễn trong những dịp nào? Kể tên nhạc cụ và hai hình thức thể hiện. Phân biệt hai nhóm nội dung then.",
+          "source": "HG3, hoạt động 1 tr. 26–28; TQ3, hoạt động 1 trang in 17–20"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "then-tq",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq3-18-1.svg",
+              "source": "TQ3",
+              "pdf": 18,
+              "bbox": [
+                80.33,
+                360.64,
+                303.45,
+                504.16
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 18, hình 1",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-18-2.svg",
+              "source": "TQ3",
+              "pdf": 18,
+              "bbox": [
+                315.35,
+                360.64,
+                541.45,
+                504.16
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 18, hình 2",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-19-1.svg",
+              "source": "TQ3",
+              "pdf": 19,
+              "bbox": [
+                163.62,
+                65.97,
+                422.45,
+                238.22
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 19, hình 1",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-19-2.svg",
+              "source": "TQ3",
+              "pdf": 19,
+              "bbox": [
+                163.62,
+                274.88,
+                422.45,
+                443.46
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 19, hình 2",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-21-1.svg",
+              "source": "TQ3",
+              "pdf": 21,
+              "bbox": [
+                119.0,
+                113.92,
+                267.75,
+                312.38
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 21, hình 1",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-21-2.svg",
+              "source": "TQ3",
+              "pdf": 21,
+              "bbox": [
+                303.45,
+                113.92,
+                422.45,
+                312.38
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 21, hình 2",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-22-1.svg",
+              "source": "TQ3",
+              "pdf": 22,
+              "bbox": [
+                83.3,
+                165.83,
+                303.45,
+                313.22
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 22, hình 1",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-22-2.svg",
+              "source": "TQ3",
+              "pdf": 22,
+              "bbox": [
+                315.35,
+                165.83,
+                541.45,
+                313.22
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 22, hình 2",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-22-3.svg",
+              "source": "TQ3",
+              "pdf": 22,
+              "bbox": [
+                83.3,
+                386.93,
+                303.45,
+                534.32
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 22, hình 3",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-22-4.svg",
+              "source": "TQ3",
+              "pdf": 22,
+              "bbox": [
+                315.35,
+                386.93,
+                541.45,
+                534.32
+              ],
+              "caption": "Ảnh tư liệu TQ3, trang PDF 22, hình 4",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-dap",
+          "type": "question",
+          "text": "Chơi Hỏi nhanh, đáp đúng: chia đội hỏi và đội đáp, bốc thăm vai. Đội hỏi chọn câu về hình thức, nhạc cụ, nhóm nội dung, dịp biểu diễn hoặc lời mở đầu; đáp đúng được một điểm, hết lượt đổi vai. Với ví dụ huyện trong sách, nói rõ đó là địa danh nguồn cũ.",
+          "source": "TQ3, hoạt động 1a trang in 19"
+        },
+        {
+          "id": "gioi-thieu",
+          "type": "question",
+          "text": "Giới thiệu nghệ thuật then theo bốn mảng: dân tộc/địa bàn tư liệu; mục đích, nội dung; nhạc cụ; những dịp biểu diễn.",
+          "source": "HG3, hoạt động 2 tr. 28; TQ3, hoạt động 2 trang in 20"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "Vận dụng ở địa phương",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "giu-di-san",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg3-28-1.svg",
+              "source": "HG3",
+              "pdf": 28,
+              "bbox": [
+                41.78,
+                120.56,
+                278.76,
+                281.8
+              ],
+              "caption": "Ảnh tư liệu HG3, trang PDF 28, hình 1",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-28-2.svg",
+              "source": "HG3",
+              "pdf": 28,
+              "bbox": [
+                304.06,
+                120.85,
+                478.25,
+                380.74
+              ],
+              "caption": "Ảnh tư liệu HG3, trang PDF 28, hình 2",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-28-3.svg",
+              "source": "HG3",
+              "pdf": 28,
+              "bbox": [
+                40.84,
+                446.87,
+                497.32,
+                693.11
+              ],
+              "caption": "Ảnh tư liệu HG3, trang PDF 28, hình 3",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-29-1.svg",
+              "source": "HG3",
+              "pdf": 29,
+              "bbox": [
+                109.34,
+                165.04,
+                426.08,
+                373.82
+              ],
+              "caption": "Ảnh tư liệu HG3, trang PDF 29, hình 1",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-29-2.svg",
+              "source": "HG3",
+              "pdf": 29,
+              "bbox": [
+                109.34,
+                415.04,
+                426.08,
+                623.8
+              ],
+              "caption": "Ảnh tư liệu HG3, trang PDF 29, hình 2",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        },
+        {
+          "id": "giu-gin",
+          "type": "question",
+          "text": "Chia sẻ việc nên làm để giữ gìn nghệ thuật then; quan sát hoạt động câu lạc bộ, học và biểu diễn then của học sinh.",
+          "source": "HG3, hoạt động 3 tr. 29; TQ3, hoạt động 3 trang in 21"
+        },
+        {
+          "id": "nghe-tap",
+          "type": "question",
+          "text": "Cùng thầy cô, bạn hoặc người thân nghe, tìm hiểu và tập một bài hát then hay dân ca của dân tộc em. Không cần có sẵn bản thu để hoàn thành phần trao đổi trên lớp.",
+          "source": "HG3, hoạt động 4 tr. 29; TQ3, hoạt động 4 trang in 21"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-hinh-thuc",
+      "type": "single",
+      "q": "Hai hình thức được sách Tuyên Quang cũ giới thiệu là gì?",
+      "options": [
+        "Then quạt và then tính",
+        "Then múa và then chèo",
+        "Then rap và then rock"
+      ],
+      "answer": 0,
+      "source": "TQ3, trang in 17",
+      "explain": "Sách phân biệt then quạt và then tính."
+    },
+    {
+      "id": "nhac-cu",
+      "type": "multiple",
+      "q": "Chọn nhạc cụ được giới thiệu cùng hát then.",
+      "options": [
+        "Tính tẩu",
+        "Chùm xóc nhạc",
+        "Đàn piano"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG3, tr. 26–28; TQ3, trang in 20",
+      "explain": "Hai nguồn đều giới thiệu tính tẩu và chùm xóc nhạc."
+    },
+    {
+      "id": "hai-nhom",
+      "type": "tf",
+      "q": "Chọn đúng hoặc sai.",
+      "items": [
+        "Then có nhóm nội dung kì yên và lễ hội.",
+        "Mọi cây tính tẩu ở mọi nơi đều chỉ có hai dây."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "TQ3, trang in 17–18",
+      "explain": "Cần giữ sự khác biệt về nhạc cụ giữa các vùng, không khái quát sai."
+    }
+  ],
+  "assignment": {
+    "title": "Em giới thiệu nghệ thuật then",
+    "prompt": "Nộp bài giới thiệu ngắn theo bốn mảng và một việc em có thể làm để gìn giữ di sản. Có thể trình bày miệng hoặc biểu diễn tại lớp theo hướng dẫn giáo viên.",
+    "source": "HG3, tr. 26–29; TQ3, tr. 17–21",
+    "rubric": "Đúng dân tộc, nhạc cụ và dịp biểu diễn; không đồng nhất khác biệt vùng; có đề xuất phù hợp."
+  },
+  "hero": {
+    "path": "assets/hg3-26-1.svg",
+    "source": "HG3",
+    "pdf": 26,
+    "bbox": [
+      114.35,
+      501.84,
+      435.8,
+      696.13
+    ],
+    "caption": "Ảnh tư liệu HG3, trang PDF 26, hình 1",
+    "method": "reviewed_photo_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG3.5",
+      "source_activity": "Mở đầu",
+      "target": "khoi-dong",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.5",
+      "source_activity": "1",
+      "target": "doc-hieu",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.5",
+      "source_activity": "2",
+      "target": "gioi-thieu",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.5",
+      "source_activity": "3",
+      "target": "giu-gin",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "HG3.5",
+      "source_activity": "4",
+      "target": "nghe-tap",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.3",
+      "source_activity": "Mở đầu",
+      "target": "khoi-dong",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.3",
+      "source_activity": "1a",
+      "target": "hoi-dap",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.3",
+      "source_activity": "1b",
+      "target": "doc-hieu",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.3",
+      "source_activity": "2",
+      "target": "gioi-thieu",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.3",
+      "source_activity": "3",
+      "target": "giu-gin",
+      "treatment": "integrated"
+    },
+    {
+      "unit": "TQ3.3",
+      "source_activity": "4",
+      "target": "nghe-tap",
+      "treatment": "integrated"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập để kiểm thử; chưa thay thế nghiệm thu chuyên môn.",
+    "Đối chiếu trang PDF trực quan, không xuất bản nguyên OCR.",
+    "Câu hỏi mở, sản phẩm và bài nộp do giáo viên nhận xét; không chấm bằng từ khóa."
+  ]
+}
