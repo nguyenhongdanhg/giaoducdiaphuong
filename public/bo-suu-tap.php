@@ -3,15 +3,16 @@ require_once is_file(__DIR__.'/inc/site_ui.php')?__DIR__.'/inc/site_ui.php':dirn
 
 require file_exists(__DIR__.'/config/config.php') ? __DIR__.'/config/config.php' : dirname(__DIR__).'/config/config.php';
 
+$kind=(string)($_GET['loai']??'image');if(!in_array($kind,['image','video','audio'],true))$kind='image';$kindLabel=['image'=>'Hình ảnh','video'=>'Video','audio'=>'Âm thanh'][$kind];
 $grade = isset($_GET['lop']) ? (int)$_GET['lop'] : 0;
 $bookId = isset($_GET['book']) ? (int)$_GET['book'] : 0;
 
 // Gom toàn bộ ảnh nằm trong nội dung các bài (khối image + gallery) và ảnh tải lên ở thư viện media
-$sql = "SELECT p.id, p.book_id, p.page_no, p.content, b.title AS book_title, b.source_type, b.grade_id, g.name AS grade_name
+$sql = "SELECT p.id, p.book_id, p.page_no, p.title AS topic_title, p.content, b.title AS book_title, b.source_type, b.grade_id, g.name AS grade_name
         FROM pages p
         JOIN books b ON b.id = p.book_id
         LEFT JOIN grades g ON g.id = b.grade_id
-        WHERE b.status IN ('da_duyet','da_xuat_ban')";
+        WHERE b.status IN ('da_duyet','da_xuat_ban') AND COALESCE(p.needs_review,0)=0";
 $params = [];
 if ($grade) { $sql .= " AND b.grade_id = ?"; $params[] = $grade; }
 if ($bookId) { $sql .= " AND p.book_id = ?"; $params[] = $bookId; }
@@ -25,11 +26,11 @@ foreach ($rows as $r) {
     if (!is_array($blocks)) continue;
     foreach ($blocks as $b) {
         $type = $b['type'] ?? '';
-        if ($type === 'image' && trim((string)($b['url'] ?? '')) !== '') {
+        if ($type === $kind && trim((string)($b['url'] ?? '')) !== '') {
             $items[] = ['url' => $b['url'], 'caption' => $b['caption'] ?? '', 'page' => $r];
-        } elseif ($type === 'gallery') {
+        } elseif ($type === 'gallery' || $type === 'media_row') {
             foreach ((array)($b['items'] ?? []) as $it) {
-                if (trim((string)($it['url'] ?? '')) === '') continue;
+                if (($it['type']??'image')!==$kind || trim((string)($it['url'] ?? '')) === '') continue;
                 $items[] = ['url' => $it['url'], 'caption' => $it['caption'] ?? ($b['caption'] ?? ''), 'page' => $r];
             }
         }
@@ -38,7 +39,7 @@ foreach ($rows as $r) {
 
 $uploaded = [];
 try {
-    $uploaded = db()->query("SELECT url, caption FROM media WHERE type='image' ORDER BY id DESC LIMIT 200")->fetchAll();
+    if($kind==='image'&&!$grade&&!$bookId)$uploaded = db()->query("SELECT url, caption FROM media WHERE type='image' ORDER BY id DESC LIMIT 200")->fetchAll();
 } catch (PDOException $ex) {}
 
 $books = db()->query("SELECT id, title, source_type, grade_id FROM books WHERE status IN ('da_duyet','da_xuat_ban') ORDER BY grade_id, title")->fetchAll();
@@ -75,33 +76,33 @@ $grades = db()->query("SELECT id, name FROM grades ORDER BY id")->fetchAll();
 <?php gddp_header(""); ?>
 
 <section class="gal-hero"><div class="wrap">
-  <h1>Bộ sưu tập hình ảnh</h1>
-  <p>Toàn bộ ảnh minh hoạ, bản đồ và ảnh tư liệu đang dùng trong các bài học — bấm vào ảnh để xem lớn, bấm tên bài để mở đúng trang sách.</p>
+  <h1>Bộ sưu tập <?= e($kindLabel) ?></h1>
+  <p>Tư liệu đa phương tiện từ các bài học đã duyệt, sắp xếp theo lớp và chủ đề.</p>
 </div></section>
 
 <main class="wrap">
-  <div class="gal-bar">
-    <a href="?" class="<?= !$grade && !$bookId ? 'on' : '' ?>">Tất cả</a>
+  <div class="gal-bar"><?php foreach(["image"=>"Hình ảnh","video"=>"Video","audio"=>"Âm thanh"] as $k=>$label):?><a class="<?= $kind===$k?'on':'' ?>" href="?loai=<?= e($k) ?>"><?= e($label) ?></a><?php endforeach;?></div><div class="gal-bar">
+    <a href="?loai=<?= e($kind) ?>" class="<?= !$grade && !$bookId ? 'on' : '' ?>">Tất cả</a>
     <?php foreach ($grades as $g): ?>
-      <a href="?lop=<?= (int)$g['id'] ?>" class="<?= $grade === (int)$g['id'] && !$bookId ? 'on' : '' ?>"><?= e($g['name']) ?></a>
+      <a href="?loai=<?= e($kind) ?>&amp;lop=<?= (int)$g['id'] ?>" class="<?= $grade === (int)$g['id'] && !$bookId ? 'on' : '' ?>"><?= e($g['name']) ?></a>
     <?php endforeach; ?>
   </div>
   <?php if ($bookId): ?>
-    <p style="margin:10px 0 0;color:var(--muted);font-size:.9rem">Đang lọc theo một sách — <a href="?lop=<?= $grade ?>" style="color:var(--blue)">bỏ lọc sách</a></p>
+    <p style="margin:10px 0 0;color:var(--muted);font-size:.9rem">Đang lọc theo một sách — <a href="?loai=<?= e($kind) ?>&amp;lop=<?= $grade ?>" style="color:var(--blue)">bỏ lọc sách</a></p>
   <?php endif; ?>
 
   <?php if (!$items && !$uploaded): ?>
-    <div class="gal-empty">Chưa có ảnh nào trong phạm vi này.</div>
+    <div class="gal-empty">Chưa có tư liệu nào trong phạm vi này.</div>
   <?php endif; ?>
 
   <div class="gal-grid">
-    <?php foreach ($items as $it): $pg = $it['page']; ?>
+    <?php foreach ($items as $it): $pg = $it['page']; if(!preg_match('~^(https?://|/(?!/))~i',(string)$it['url']))continue; ?>
       <figure class="gal-card">
-        <img class="media-zoom" src="<?= e($it['url']) ?>" alt="<?= e($it['caption']) ?>" loading="lazy"
-             data-caption="<?= e($it['caption']) ?>" data-full="<?= e($it['url']) ?>">
+        <?php if($kind==='audio'):?><audio controls preload="none" src="<?= e($it['url']) ?>"></audio><?php elseif($kind==='video'):?><?php if(preg_match('~\\.(mp4|webm)(?:[?#]|$)~i',$it['url'])):?><video controls preload="none" style="width:100%" src="<?= e($it['url']) ?>"></video><?php elseif(preg_match('~^https?://~i',$it['url'])):?><a href="<?= e($it['url']) ?>" target="_blank" rel="noopener noreferrer">Xem video nguồn</a><?php endif;?><?php else:?><img class="media-zoom" src="<?= e($it['url']) ?>" alt="<?= e($it['caption']) ?>" loading="lazy"
+             data-caption="<?= e($it['caption']) ?>" data-full="<?= e($it['url']) ?>"><?php endif;?>
         <figcaption class="gal-meta">
           <b><?= e($it['caption'] !== '' ? $it['caption'] : 'Hình minh hoạ') ?></b>
-          <a href="/doc.php?book=<?= (int)$pg['book_id'] ?>&p=<?= (int)$pg['page_no'] ?>"><?= e($pg['grade_name'] ?: 'Lớp ?') ?> · <?= e($pg['book_title']) ?> — bài <?= (int)$pg['page_no'] ?></a>
+          <a href="/doc.php?book=<?= (int)$pg['book_id'] ?>&p=<?= (int)$pg['page_no'] ?>"><?= e($pg['grade_name'] ?: 'Lớp ?') ?> · <?= e($pg['book_title']) ?> — <?= e($pg['topic_title']) ?></a>
         </figcaption>
       </figure>
     <?php endforeach; ?>
