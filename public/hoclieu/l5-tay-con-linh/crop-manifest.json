@@ -1,0 +1,135 @@
+{
+  "lesson": "l5-tay-con-linh",
+  "images": [
+    {
+      "path": "assets/hg5-48-1.svg",
+      "caption": "Bình minh trên đỉnh Tây Côn Lĩnh",
+      "source": "HG5",
+      "pdf": 48,
+      "bbox": [
+        42.0,
+        203.0,
+        238.0,
+        338.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-48-2.svg",
+      "caption": "Rừng nguyên sinh",
+      "source": "HG5",
+      "pdf": 48,
+      "bbox": [
+        41.0,
+        379.0,
+        239.0,
+        514.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-48-3.svg",
+      "caption": "Hoa đỗ quyên cổ thụ trong tư liệu",
+      "source": "HG5",
+      "pdf": 48,
+      "bbox": [
+        279.0,
+        202.0,
+        497.0,
+        511.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-49-1.svg",
+      "caption": "Lược đồ vị trí khu bảo tồn theo phạm vi Hà Giang cũ",
+      "source": "HG5",
+      "pdf": 49,
+      "bbox": [
+        45.71,
+        72.13,
+        500.53,
+        469.74
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-50-1.svg",
+      "caption": "Không gian rừng nhìn từ Tây Côn Lĩnh",
+      "source": "HG5",
+      "pdf": 50,
+      "bbox": [
+        42.16,
+        159.83,
+        496.42,
+        366.66
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-51-1.svg",
+      "caption": "Ruộng bậc thang trong khu vực Tây Côn Lĩnh",
+      "source": "HG5",
+      "pdf": 51,
+      "bbox": [
+        42.16,
+        442.21,
+        496.42,
+        675.99
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-53-1.svg",
+      "caption": "Tranh bảo vệ các loài chim",
+      "source": "HG5",
+      "pdf": 53,
+      "bbox": [
+        41.62,
+        246.46,
+        257.74,
+        431.22
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-53-2.svg",
+      "caption": "Tranh nhắc không chặt phá rừng",
+      "source": "HG5",
+      "pdf": 53,
+      "bbox": [
+        280.61,
+        246.48,
+        496.71,
+        431.23
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-53-3.svg",
+      "caption": "Rác nhựa trong rừng",
+      "source": "HG5",
+      "pdf": 53,
+      "bbox": [
+        41.61,
+        476.61,
+        257.62,
+        661.12
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-53-4.svg",
+      "caption": "Phối hợp phòng cháy, chữa cháy rừng trong tư liệu",
+      "source": "HG5",
+      "pdf": 53,
+      "bbox": [
+        280.53,
+        476.64,
+        496.64,
+        661.07
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

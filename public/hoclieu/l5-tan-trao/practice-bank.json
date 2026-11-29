@@ -1,0 +1,41 @@
+{
+  "questions": [
+    {
+      "id": "quiz-ghep-tan-trao",
+      "type": "match",
+      "q": "Ghép địa điểm với sự kiện được bài giới thiệu.",
+      "items": [
+        "Lán Nà Nưa",
+        "Cây đa Tân Trào",
+        "Đình Tân Trào"
+      ],
+      "choices": [
+        "Quốc dân Đại hội",
+        "Lễ xuất quân ngày 16/8/1945",
+        "Nơi Bác Hồ ở, làm việc năm 1945"
+      ],
+      "answer": [
+        "2",
+        "1",
+        "0"
+      ],
+      "source": "TQ5, tr. 38–39",
+      "explain": "Mỗi điểm di tích gắn với dấu mốc riêng."
+    },
+    {
+      "id": "quiz-pham-vi",
+      "type": "tf",
+      "q": "Nhận xét phạm vi địa danh.",
+      "items": [
+        "Xã Tân Trào hiện nay và toàn bộ khu di tích ATK không phải một khái niệm.",
+        "Có thể đổi mọi huyện trong tư liệu thành xã cùng tên."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "TQ5, tr. 36–37; Nghị quyết 1684, khoản 34",
+      "explain": "Cần tách phạm vi di tích và địa giới hành chính."
+    }
+  ]
+}

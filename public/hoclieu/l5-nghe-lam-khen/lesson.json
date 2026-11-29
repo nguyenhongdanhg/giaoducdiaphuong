@@ -1,0 +1,360 @@
+{
+  "schema": 2,
+  "key": "l5-nghe-lam-khen",
+  "grade": 5,
+  "title": "Nghề làm khèn của người Mông",
+  "topic_id": "L5-lang-nghe",
+  "category": "",
+  "subtitle": "Khám phá tri thức và sự khéo léo phía sau tiếng khèn.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG5",
+      "unit": "HG5.7",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 5",
+      "pages": "43–47",
+      "pdf": [
+        43,
+        44,
+        45,
+        46,
+        47
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận diện vật liệu, công đoạn và sự khéo léo của người làm khèn; nêu giá trị văn hoá, kinh tế, cộng đồng.",
+          "source": "HG5, tr. 43–47"
+        },
+        {
+          "id": "khen-khoi-dong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg5-43-1.svg",
+              "caption": "Khèn Mông",
+              "source": "HG5",
+              "pdf": 43,
+              "bbox": [
+                41.72,
+                216.84,
+                263.8,
+                383.41
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-43-2.svg",
+              "caption": "Trình diễn khèn trong tư liệu",
+              "source": "HG5",
+              "pdf": 43,
+              "bbox": [
+                275.28,
+                216.97,
+                497.37,
+                383.25
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Nhận ra nhạc cụ trong ảnh; kể điều em biết về âm thanh, dịp sử dụng và nghề làm khèn.",
+          "source": "HG5, tr. 43"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "vai-tro",
+          "type": "p",
+          "text": "Khèn gắn với đời sống văn hoá, sinh hoạt và nghi lễ của người Mông. Người làm cần kiên trì, khéo tay, cảm âm và kinh nghiệm. Quan niệm truyền thống trong nguồn về tài nghệ của nam giới là tư liệu văn hoá, không phải điều kiện bắt buộc với mọi học sinh.",
+          "source": "HG5, tr. 43"
+        },
+        {
+          "id": "dung-cu",
+          "type": "p",
+          "text": "Dụng cụ được sách giới thiệu có dao, đục, khoan dài, búa, đe, kìm, kéo, đá mài và đồ làm lá khèn. Vật liệu gồm gỗ như pơ-mu, măng dê, vỏ đào, đồng và tre nứa. Đây là nhận diện nghề, không phải hướng dẫn học sinh tự dùng dụng cụ sắc, nóng.",
+          "source": "HG5, tr. 44"
+        },
+        {
+          "id": "dung-cu-go",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg5-44-1.svg",
+              "caption": "Dụng cụ chế tác khèn",
+              "source": "HG5",
+              "pdf": 44,
+              "bbox": [
+                282.22,
+                209.38,
+                496.1,
+                370.13
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-44-2.svg",
+              "caption": "Chọn gỗ làm khèn",
+              "source": "HG5",
+              "pdf": 44,
+              "bbox": [
+                282.22,
+                517.17,
+                496.1,
+                677.58
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "cong-doan",
+          "type": "table",
+          "head": [
+            "Phần việc",
+            "Tri thức nghề cần quan sát"
+          ],
+          "rows": [
+            [
+              "Thân khèn",
+              "Chọn gỗ, tạo phần thân, khoét lòng, ghép và làm nhẵn."
+            ],
+            [
+              "Lỗ và đai",
+              "Tạo vị trí lắp sáu ống; dùng vỏ cây làm đai giữ."
+            ],
+            [
+              "Lá khèn",
+              "Chế tác lá đồng, thử và chỉnh tiếng theo kinh nghiệm."
+            ],
+            [
+              "Ống và hoàn thiện",
+              "Làm ống nứa phù hợp, lắp với thân, kiểm tra để các âm phối hợp."
+            ]
+          ],
+          "source": "HG5, tr. 44–46"
+        },
+        {
+          "id": "che-tac",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg5-45-1.svg",
+              "caption": "Làm thân khèn",
+              "source": "HG5",
+              "pdf": 45,
+              "bbox": [
+                282.22,
+                92.69,
+                496.1,
+                235.28
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-45-2.svg",
+              "caption": "Tạo lỗ thoát âm",
+              "source": "HG5",
+              "pdf": 45,
+              "bbox": [
+                282.22,
+                279.45,
+                496.1,
+                421.82
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-45-3.svg",
+              "caption": "Làm đai khèn",
+              "source": "HG5",
+              "pdf": 45,
+              "bbox": [
+                282.22,
+                483.84,
+                496.1,
+                626.2
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-46-1.svg",
+              "caption": "Chế tác lá khèn",
+              "source": "HG5",
+              "pdf": 46,
+              "bbox": [
+                281.14,
+                91.59,
+                497.15,
+                275.83
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-46-2.svg",
+              "caption": "Các bộ phận thân và ống khèn",
+              "source": "HG5",
+              "pdf": 46,
+              "bbox": [
+                105.51,
+                477.47,
+                433.08,
+                666.16
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "trinh-tu",
+          "type": "source_note",
+          "text": "Nguồn đánh số ba bước đầu: thân, lỗ, đai; phần lá khèn và ống được mô tả tiếp nhưng không đánh số. Bảng trên gom theo bộ phận để học, không thay thành một quy trình sản xuất chuẩn mới.",
+          "source": "HG5, tr. 44–46"
+        },
+        {
+          "id": "gia-tri",
+          "type": "p",
+          "text": "Nghề lưu giữ tri thức, thẩm mĩ, âm nhạc và bản sắc; tạo việc làm, thu nhập và sản phẩm giới thiệu địa phương. Việc truyền nghề, giao lưu và giáo dục giúp cộng đồng gắn kết, phát huy văn hoá. Những cơ hội thị trường được nguồn nêu là tiềm năng, không phải doanh số hay kết quả xuất khẩu đã cập nhật.",
+          "source": "HG5, tr. 47"
+        },
+        {
+          "id": "doc-hieu",
+          "type": "question",
+          "text": "Kể dụng cụ, vật liệu, các phần việc. Vì sao chỉnh lá và ống khèn đòi hỏi kinh nghiệm? Tìm ví dụ cho ba nhóm giá trị văn hoá, kinh tế, xã hội.",
+          "source": "HG5, tr. 44–47"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "tim-hieu-nghe",
+          "type": "question",
+          "text": "Chọn nghề hoặc làng nghề em biết: vị trí hiện tại, lịch sử theo nguồn, sản phẩm, nguyên liệu, công đoạn và giá trị; nêu điều cần hỏi nghệ nhân.",
+          "source": "HG5, tr. 47"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "doan-van",
+          "type": "question",
+          "text": "Viết đoạn giới thiệu một nghề tại quê hương, ghi người cung cấp thông tin hoặc tài liệu, kèm việc học sinh có thể góp phần gìn giữ.",
+          "source": "HG5, tr. 47"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-vat-lieu",
+      "type": "single",
+      "q": "Lá tạo âm của khèn trong bài gắn vật liệu nào?",
+      "options": [
+        "Đồng",
+        "Giấy viết",
+        "Cát"
+      ],
+      "answer": 0,
+      "source": "HG5, tr. 46",
+      "explain": "Nguồn mô tả chế tác lá đồng."
+    },
+    {
+      "id": "quiz-gia-tri",
+      "type": "multiple",
+      "q": "Giá trị nghề làm khèn gồm những mặt nào?",
+      "options": [
+        "Văn hoá",
+        "Kinh tế",
+        "Gắn kết cộng đồng"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG5, tr. 47",
+      "explain": "Cần nhìn nghề ở nhiều mặt liên hệ nhau."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ nghề truyền thống",
+    "prompt": "Nộp đoạn giới thiệu nghề hoặc làng nghề, có nguồn, sản phẩm, công đoạn và ý nghĩa; không yêu cầu thao tác nghề nguy hiểm.",
+    "source": "HG5, tr. 43–47",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg5-43-1.svg",
+    "caption": "Khèn Mông",
+    "source": "HG5",
+    "pdf": 43,
+    "bbox": [
+      41.72,
+      216.84,
+      263.8,
+      383.41
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG5.7",
+      "source_activity": "HG5, tr. 43 · Nhận ra nhạc cụ trong ảnh; kể điều em biết về âm thanh, dịp sử dụng và nghề làm ",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.7",
+      "source_activity": "HG5, tr. 44–47 · Kể dụng cụ, vật liệu, các phần việc. Vì sao chỉnh lá và ống khèn đòi hỏi kinh ng",
+      "target": "doc-hieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.7",
+      "source_activity": "HG5, tr. 47 · Chọn nghề hoặc làng nghề em biết: vị trí hiện tại, lịch sử theo nguồn, sản phẩm,",
+      "target": "tim-hieu-nghe",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.7",
+      "source_activity": "HG5, tr. 47 · Viết đoạn giới thiệu một nghề tại quê hương, ghi người cung cấp thông tin hoặc t",
+      "target": "doan-van",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ]
+}

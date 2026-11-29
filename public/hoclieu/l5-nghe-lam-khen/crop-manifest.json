@@ -1,0 +1,122 @@
+{
+  "lesson": "l5-nghe-lam-khen",
+  "images": [
+    {
+      "path": "assets/hg5-43-1.svg",
+      "caption": "Khèn Mông",
+      "source": "HG5",
+      "pdf": 43,
+      "bbox": [
+        41.72,
+        216.84,
+        263.8,
+        383.41
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-43-2.svg",
+      "caption": "Trình diễn khèn trong tư liệu",
+      "source": "HG5",
+      "pdf": 43,
+      "bbox": [
+        275.28,
+        216.97,
+        497.37,
+        383.25
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-44-1.svg",
+      "caption": "Dụng cụ chế tác khèn",
+      "source": "HG5",
+      "pdf": 44,
+      "bbox": [
+        282.22,
+        209.38,
+        496.1,
+        370.13
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-44-2.svg",
+      "caption": "Chọn gỗ làm khèn",
+      "source": "HG5",
+      "pdf": 44,
+      "bbox": [
+        282.22,
+        517.17,
+        496.1,
+        677.58
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-45-1.svg",
+      "caption": "Làm thân khèn",
+      "source": "HG5",
+      "pdf": 45,
+      "bbox": [
+        282.22,
+        92.69,
+        496.1,
+        235.28
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-45-2.svg",
+      "caption": "Tạo lỗ thoát âm",
+      "source": "HG5",
+      "pdf": 45,
+      "bbox": [
+        282.22,
+        279.45,
+        496.1,
+        421.82
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-45-3.svg",
+      "caption": "Làm đai khèn",
+      "source": "HG5",
+      "pdf": 45,
+      "bbox": [
+        282.22,
+        483.84,
+        496.1,
+        626.2
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-46-1.svg",
+      "caption": "Chế tác lá khèn",
+      "source": "HG5",
+      "pdf": 46,
+      "bbox": [
+        281.14,
+        91.59,
+        497.15,
+        275.83
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-46-2.svg",
+      "caption": "Các bộ phận thân và ống khèn",
+      "source": "HG5",
+      "pdf": 46,
+      "bbox": [
+        105.51,
+        477.47,
+        433.08,
+        666.16
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

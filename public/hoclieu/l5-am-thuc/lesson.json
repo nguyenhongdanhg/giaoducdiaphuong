@@ -1,0 +1,423 @@
+{
+  "schema": 2,
+  "key": "l5-am-thuc",
+  "grade": 5,
+  "title": "Món ăn truyền thống và trải nghiệm an toàn",
+  "topic_id": "L5-amthuc",
+  "category": "",
+  "subtitle": "Cảm nhận bản sắc món ăn và lựa chọn cách trải nghiệm phù hợp.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG5",
+      "unit": "HG5.6",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 5",
+      "pages": "37–42",
+      "pdf": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận diện một số món ăn, nguyên liệu và ý nghĩa văn hoá; giới thiệu ẩm thực bằng thông tin có nguồn và lựa chọn trải nghiệm phù hợp.",
+          "source": "HG5, tr. 37–42"
+        },
+        {
+          "id": "nam-mon",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg5-37-1.svg",
+              "caption": "Thắng dền",
+              "source": "HG5",
+              "pdf": 37,
+              "bbox": [
+                42.72,
+                187.44,
+                261.74,
+                343.86
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-37-2.svg",
+              "caption": "Bánh tam giác mạch",
+              "source": "HG5",
+              "pdf": 37,
+              "bbox": [
+                275.35,
+                188.84,
+                497.17,
+                343.85
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-37-3.svg",
+              "caption": "Phở chua",
+              "source": "HG5",
+              "pdf": 37,
+              "bbox": [
+                41.51,
+                366.66,
+                263.02,
+                524.23
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-37-4.svg",
+              "caption": "Cháo ấu tẩu trong tư liệu",
+              "source": "HG5",
+              "pdf": 37,
+              "bbox": [
+                276.93,
+                366.5,
+                497.21,
+                524.26
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-37-5.svg",
+              "caption": "Xôi ngũ sắc",
+              "source": "HG5",
+              "pdf": 37,
+              "bbox": [
+                161.13,
+                546.24,
+                383.02,
+                704.22
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Kể tên món ăn trong ảnh và một món đặc trưng nơi em sống; em nhận biết qua hình dáng hay nguyên liệu nào?",
+          "source": "HG5, tr. 37"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "thang-den",
+          "type": "p",
+          "text": "Thắng dền làm từ bột nếp, viên nhỏ, có loại không nhân và loại nhân đỗ xanh. Món dùng cùng nước đường gừng, có thể thêm vừng, lạc, dừa; thường được thưởng thức nóng khi trời lạnh. Khi tìm hiểu, phân biệt phần viên bánh, nhân và nước dùng.",
+          "source": "HG5, tr. 38"
+        },
+        {
+          "id": "vien-banh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg5-38-1.svg",
+              "caption": "Những viên thắng dền nhiều màu",
+              "source": "HG5",
+              "pdf": 38,
+              "bbox": [
+                285.03,
+                259.54,
+                496.34,
+                409.79
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "banh-tam-giac-mach",
+          "type": "p",
+          "text": "Hạt tam giác mạch được nghiền thành bột làm bánh; sách mô tả bánh mềm hấp chín, có thể nướng, và sản phẩm bánh giòn được chế biến, đóng gói. Hình thức khác nhau cho thấy tri thức ẩm thực có thể gắn với cách giới thiệu sản phẩm mới.",
+          "source": "HG5, tr. 38–39"
+        },
+        {
+          "id": "banh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg5-38-2.svg",
+              "caption": "Bánh tam giác mạch hấp chín",
+              "source": "HG5",
+              "pdf": 38,
+              "bbox": [
+                285.23,
+                522.55,
+                496.23,
+                673.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-39-1.svg",
+              "caption": "Dây chuyền sản xuất bánh tam giác mạch giòn",
+              "source": "HG5",
+              "pdf": 39,
+              "bbox": [
+                285.0,
+                78.0,
+                496.0,
+                229.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "pho-chua",
+          "type": "p",
+          "text": "Phở chua dùng bánh phở tươi, thịt xá xíu, lạp xưởng cùng lạc, rau thơm và các thành phần khác tuỳ cách làm. Nước trộn có vị chua ngọt; nguồn kể nước xương và bột để tạo độ sánh. Hương vị là sự kết hợp nhiều nguyên liệu, không suy ra công thức duy nhất cho mọi nơi.",
+          "source": "HG5, tr. 39"
+        },
+        {
+          "id": "pho-chua-nguyen-lieu",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg5-39-2.svg",
+              "caption": "Nguyên liệu minh hoạ phở chua",
+              "source": "HG5",
+              "pdf": 39,
+              "bbox": [
+                41.0,
+                436.0,
+                261.0,
+                587.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-39-3.svg",
+              "caption": "Nguyên liệu minh hoạ phở chua",
+              "source": "HG5",
+              "pdf": 39,
+              "bbox": [
+                277.0,
+                437.0,
+                497.0,
+                587.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "au-tau-tu-lieu",
+          "type": "p",
+          "text": "Cháo ấu tẩu được sách giới thiệu như một nét ẩm thực của người Mông. Củ ấu tẩu có độc; bài học chỉ nhận diện và tìm hiểu văn hoá, không hướng dẫn tự chế biến. Nhiệm vụ sắp xếp quy trình nấu trong sách được chuyển sang nhận biết rủi ro và tìm thông tin an toàn.",
+          "source": "HG5, tr. 40–42"
+        },
+        {
+          "id": "au-tau-nhan-dien",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg5-40-1.svg",
+              "caption": "Củ ấu tẩu – chỉ nhận diện tư liệu, không tự chế biến",
+              "source": "HG5",
+              "pdf": 40,
+              "bbox": [
+                285.08,
+                114.27,
+                496.37,
+                265.16
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "nguon-an-toan",
+          "type": "updated_evidence",
+          "title": "🩺 Thông tin cần biết khi tìm hiểu ẩm thực",
+          "text": "Bệnh viện Bãi Cháy cảnh báo củ ấu tàu chứa độc chất và đã gây ngộ độc sau khi dùng làm thức ăn. Học sinh không tự chế biến, sử dụng loại củ này; khi nghi ngộ độc cần đến cơ sở y tế ngay, không tự chữa theo mẹo dân gian.",
+          "source_url": "https://benhvienbaichay.vn/news/tin-tuc-su-kien/benh-vien-bai-chay-canh-bao-ngo-doc-cu-au-tau.html",
+          "source_name": "Bệnh viện Bãi Cháy – cảnh báo ngày 30/6/2023",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "xoi-ngu-sac",
+          "type": "p",
+          "text": "Xôi ngũ sắc xuất hiện trong sinh hoạt, lễ tết của nhiều cộng đồng, trong đó có Tày, Nùng, Dao. Những màu quen thuộc được tạo từ gấc, lá cẩm, nghệ và các loại lá dùng làm thực phẩm; phần trắng giữ màu gạo. Màu sắc gửi gắm quan niệm hài hoà, ước vọng no đủ và gắn bó thiên nhiên; cách làm thay đổi theo cộng đồng.",
+          "source": "HG5, tr. 41–42"
+        },
+        {
+          "id": "xoi",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg5-41-1.svg",
+              "caption": "Xôi ngũ sắc trong ngày lễ của người Tày",
+              "source": "HG5",
+              "pdf": 41,
+              "bbox": [
+                284.58,
+                344.53,
+                495.66,
+                494.75
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-hieu",
+          "type": "question",
+          "text": "Liệt kê nguyên liệu thắng dền, phở chua; kể các dạng bánh tam giác mạch; xôi ngũ sắc có những màu nào và ý nghĩa gì? Không dùng mẹo thử vị để xác định thực phẩm có độc hay không.",
+          "source": "HG5, tr. 38–42"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "thu-che-bien",
+          "type": "question",
+          "text": "Chọn thắng dền hoặc xôi dùng nguyên liệu thực phẩm đã được người lớn xác định. Vẽ sơ đồ nguyên liệu, thiết kế thẻ giới thiệu cách làm, viết 3–4 câu mô tả. Nếu trải nghiệm chế biến cần người lớn hướng dẫn; không thực hành với ấu tẩu.",
+          "source": "HG5, tr. 42"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "gioi-thieu",
+          "type": "question",
+          "text": "Chọn đóng vai hướng dẫn viên giới thiệu món ăn hoặc làm áp phích phòng tránh ngộ độc thực phẩm. Ghi nguồn, phân biệt thông tin văn hoá với hướng dẫn sức khoẻ.",
+          "source": "HG5, tr. 42"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-thang-den",
+      "type": "single",
+      "q": "Nguyên liệu chính làm viên thắng dền trong bài là gì?",
+      "options": [
+        "Bột nếp",
+        "Đá vôi",
+        "Hạt cà phê"
+      ],
+      "answer": 0,
+      "source": "HG5, tr. 38",
+      "explain": "Viên thắng dền làm bằng bột nếp."
+    },
+    {
+      "id": "quiz-an-toan",
+      "type": "tf",
+      "q": "Lựa chọn hoạt động phù hợp.",
+      "items": [
+        "Có thể tìm hiểu ấu tẩu qua tư liệu.",
+        "Học sinh nên tự thử nấu ấu tẩu theo mẹo dân gian."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "HG5, tr. 42; Bệnh viện Bãi Cháy, 30/6/2023",
+      "explain": "Chỉ tìm hiểu tư liệu; không tự chế biến củ độc."
+    },
+    {
+      "id": "quiz-nhan-dien-xoi",
+      "type": "single",
+      "q": "Ảnh tư liệu giới thiệu món nào?",
+      "image": "assets/hg5-37-5.svg",
+      "alt": "Các phần xôi có nhiều màu trên mâm",
+      "options": [
+        "Xôi ngũ sắc",
+        "Phở chua",
+        "Thắng dền"
+      ],
+      "answer": 0,
+      "source": "HG5, tr. 37, hình 6.5",
+      "explain": "Ảnh có các phần xôi màu khác nhau."
+    }
+  ],
+  "assignment": {
+    "title": "Thẻ giới thiệu món ăn",
+    "prompt": "Nộp thẻ món ăn hoặc áp phích; ghi nguyên liệu, ý nghĩa, nguồn và lưu ý an toàn; không nộp công thức tự chế biến củ độc.",
+    "source": "HG5, tr. 37–42",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg5-37-5.svg",
+    "caption": "Xôi ngũ sắc",
+    "source": "HG5",
+    "pdf": 37,
+    "bbox": [
+      161.13,
+      546.24,
+      383.02,
+      704.22
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG5.6",
+      "source_activity": "HG5, tr. 37 · Kể tên món ăn trong ảnh và một món đặc trưng nơi em sống; em nhận biết qua hình ",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.6",
+      "source_activity": "HG5, tr. 38–42 · Liệt kê nguyên liệu thắng dền, phở chua; kể các dạng bánh tam giác mạch; xôi ngũ",
+      "target": "doc-hieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.6",
+      "source_activity": "HG5, tr. 42 · Chọn thắng dền hoặc xôi dùng nguyên liệu thực phẩm đã được người lớn xác định. V",
+      "target": "thu-che-bien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.6",
+      "source_activity": "HG5, tr. 42 · Chọn đóng vai hướng dẫn viên giới thiệu món ăn hoặc làm áp phích phòng tránh ngộ",
+      "target": "gioi-thieu",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Chuyển bài tập sắp xếp nấu ấu tẩu thành nhận biết rủi ro; giữ sách gốc làm đối chiếu."
+  ]
+}

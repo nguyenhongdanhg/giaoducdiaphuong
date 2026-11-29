@@ -1,0 +1,343 @@
+{
+  "schema": 2,
+  "key": "l5-tan-trao",
+  "grade": 5,
+  "title": "Tân Trào – địa chỉ lịch sử cách mạng",
+  "topic_id": "L5-ditich",
+  "category": "",
+  "subtitle": "Kết nối địa điểm với sự kiện để hiểu giá trị lịch sử.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ5",
+      "unit": "TQ5.6",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 5",
+      "pages": "36–41",
+      "pdf": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận biết các địa điểm, sự kiện tiêu biểu; giải thích ý nghĩa lịch sử và trách nhiệm giữ gìn khu di tích.",
+          "source": "TQ5, tr. 36–41"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Đọc đoạn thơ Việt Bắc của Tố Hữu ở trang 36 trong sách đối chiếu; các địa danh gợi em nhớ sự kiện lịch sử nào?",
+          "source": "TQ5, tr. 36"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "pham-vi-lich-su",
+          "type": "source_note",
+          "text": "Sách mô tả khu di tích ATK trên địa bàn 11 xã thuộc các huyện Sơn Dương, Yên Sơn (theo địa danh cũ trước sáp nhập), khoảng 530,9 km² và 177 điểm theo phạm vi thống kê nguồn. Không hiểu mọi điểm đều có cùng loại xếp hạng, hoặc toàn bộ khu di tích chỉ nằm trong xã Tân Trào hiện nay.",
+          "source": "TQ5, tr. 36–37"
+        },
+        {
+          "id": "xa-tan-trao",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Kim Quan, Trung Yên và Tân Trào hợp thành xã Tân Trào, tỉnh Tuyên Quang. Đây là đối chiếu tên xã; phạm vi khu di tích lịch sử ATK phải đọc theo hồ sơ di tích riêng.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, khoản 34",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "so-do",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq5-38-1.svg",
+              "caption": "Sơ đồ Khu di tích lịch sử ATK Tân Trào theo phạm vi nguồn",
+              "source": "TQ5",
+              "pdf": 38,
+              "bbox": [
+                140.76,
+                114.24,
+                581.4,
+                577.32
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "vai-tro",
+          "type": "p",
+          "text": "Tân Trào là trung tâm lãnh đạo cách mạng trong thời kì tiền khởi nghĩa tháng Tám năm 1945, gắn với tên gọi Thủ đô Khu giải phóng. Trong kháng chiến chống thực dân Pháp 1947–1954, vùng ATK là nơi làm việc của các cơ quan lãnh đạo, gắn với Thủ đô Kháng chiến. Hai tên gọi phản ánh vai trò lịch sử qua từng thời kì.",
+          "source": "TQ5, tr. 36, 40"
+        },
+        {
+          "id": "na-nua",
+          "type": "p",
+          "text": "Lán Nà Nưa là nơi Chủ tịch Hồ Chí Minh ở và làm việc từ cuối tháng 5 đến cuối tháng 8/1945 theo sách. Kiến trúc nhỏ, vật liệu tre, nứa, gỗ gắn với điều kiện hoạt động bí mật; nơi đây lưu dấu quyết tâm giành độc lập.",
+          "source": "TQ5, tr. 38"
+        },
+        {
+          "id": "lan",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq5-39-1.svg",
+              "caption": "Lán Nà Nưa",
+              "source": "TQ5",
+              "pdf": 39,
+              "bbox": [
+                250.92,
+                230.52,
+                465.12,
+                373.32
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "cay-da",
+          "type": "p",
+          "text": "Dưới cây đa Tân Trào ngày 16/8/1945 diễn ra lễ xuất quân của Việt Nam Giải phóng quân; Võ Nguyên Giáp đọc Quân lệnh số 1 theo nội dung nguồn. Điểm di tích gợi không khí chuẩn bị Tổng khởi nghĩa.",
+          "source": "TQ5, tr. 38"
+        },
+        {
+          "id": "anh-cay-da",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq5-39-2.svg",
+              "caption": "Cây đa Tân Trào",
+              "source": "TQ5",
+              "pdf": 39,
+              "bbox": [
+                373.32,
+                510.0,
+                548.76,
+                663.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "dinh-tan-trao",
+          "type": "p",
+          "text": "Đình Tân Trào được sách ghi dựng năm 1853, tu sửa năm 1923. Ngày 16–17/8/1945, Quốc dân Đại hội họp tại đây, tán thành chủ trương Tổng khởi nghĩa, thông qua những chính sách lớn, cử Uỷ ban Dân tộc giải phóng Việt Nam; các quyết định về quốc kì, quốc ca gắn với giai đoạn lịch sử này.",
+          "source": "TQ5, tr. 39"
+        },
+        {
+          "id": "hong-thai",
+          "type": "p",
+          "text": "Đình Hồng Thái là nơi Bác Hồ dừng chân ngày 21/5/1945 khi từ Pác Bó về Tân Trào theo sách; có vai trò đón tiếp đại biểu, liên lạc trong hoạt động cách mạng. Cần phân biệt đình Hồng Thái với địa danh Hồng Thái khác trong tỉnh.",
+          "source": "TQ5, tr. 39"
+        },
+        {
+          "id": "hai-dinh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq5-40-1.svg",
+              "caption": "Đình Tân Trào",
+              "source": "TQ5",
+              "pdf": 40,
+              "bbox": [
+                228.48,
+                273.36,
+                473.28,
+                387.6
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-40-2.svg",
+              "caption": "Đình Hồng Thái",
+              "source": "TQ5",
+              "pdf": 40,
+              "bbox": [
+                228.48,
+                534.48,
+                479.4,
+                650.76
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "bao-ton",
+          "type": "p",
+          "text": "Nguồn nêu xếp hạng di tích quốc gia đặc biệt theo Quyết định 548/QĐ-TTg ngày 10/5/2012. Việc nghiên cứu, tu bổ, sưu tầm, trưng bày và giáo dục truyền thống cần đi cùng giữ tính xác thực, cảnh quan, hiện vật.",
+          "source": "TQ5, tr. 40"
+        },
+        {
+          "id": "hien-vat",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq5-41-1.svg",
+              "caption": "Giới thiệu hiện vật liên quan lán Nà Nưa",
+              "source": "TQ5",
+              "pdf": 41,
+              "bbox": [
+                416.16,
+                505.92,
+                567.12,
+                660.96
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-hieu",
+          "type": "question",
+          "text": "Xác định địa điểm tiêu biểu và sự kiện gắn với mỗi nơi. Vì sao gọi Tân Trào là Thủ đô Khu giải phóng, Thủ đô Kháng chiến? Nêu việc phát huy giá trị khu di tích.",
+          "source": "TQ5, tr. 40–41"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "the-di-tich",
+          "type": "question",
+          "text": "Thiết kế poster hoặc thẻ giới thiệu một điểm: tên, thời gian, sự kiện, ý nghĩa, ảnh có nguồn và địa danh hiện tại đã tra cứu.",
+          "source": "TQ5, tr. 41"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "tham-quan",
+          "type": "question",
+          "text": "Cùng bạn, người thân tìm hiểu hoặc theo kế hoạch trường tham quan di tích; ghi câu hỏi, điều quan sát, nguồn và việc giữ gìn. Không tự gọi việc đọc trên mạng là khảo sát thực địa.",
+          "source": "TQ5, tr. 41"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-ghep-tan-trao",
+      "type": "match",
+      "q": "Ghép địa điểm với sự kiện được bài giới thiệu.",
+      "items": [
+        "Lán Nà Nưa",
+        "Cây đa Tân Trào",
+        "Đình Tân Trào"
+      ],
+      "choices": [
+        "Quốc dân Đại hội",
+        "Lễ xuất quân ngày 16/8/1945",
+        "Nơi Bác Hồ ở, làm việc năm 1945"
+      ],
+      "answer": [
+        "2",
+        "1",
+        "0"
+      ],
+      "source": "TQ5, tr. 38–39",
+      "explain": "Mỗi điểm di tích gắn với dấu mốc riêng."
+    },
+    {
+      "id": "quiz-pham-vi",
+      "type": "tf",
+      "q": "Nhận xét phạm vi địa danh.",
+      "items": [
+        "Xã Tân Trào hiện nay và toàn bộ khu di tích ATK không phải một khái niệm.",
+        "Có thể đổi mọi huyện trong tư liệu thành xã cùng tên."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "TQ5, tr. 36–37; Nghị quyết 1684, khoản 34",
+      "explain": "Cần tách phạm vi di tích và địa giới hành chính."
+    }
+  ],
+  "assignment": {
+    "title": "Thẻ địa chỉ lịch sử",
+    "prompt": "Nộp thẻ một điểm di tích kèm nguồn, sự kiện, ý nghĩa và hành động giữ gìn; tách phạm vi di tích khỏi địa giới xã.",
+    "source": "TQ5, tr. 36–41",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq5-40-1.svg",
+    "caption": "Đình Tân Trào",
+    "source": "TQ5",
+    "pdf": 40,
+    "bbox": [
+      228.48,
+      273.36,
+      473.28,
+      387.6
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ5.6",
+      "source_activity": "TQ5, tr. 36 · Đọc đoạn thơ Việt Bắc của Tố Hữu ở trang 36 trong sách đối chiếu; các địa danh g",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.6",
+      "source_activity": "TQ5, tr. 40–41 · Xác định địa điểm tiêu biểu và sự kiện gắn với mỗi nơi. Vì sao gọi Tân Trào là T",
+      "target": "doc-hieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.6",
+      "source_activity": "TQ5, tr. 41 · Thiết kế poster hoặc thẻ giới thiệu một điểm: tên, thời gian, sự kiện, ý nghĩa, ",
+      "target": "the-di-tich",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.6",
+      "source_activity": "TQ5, tr. 41 · Cùng bạn, người thân tìm hiểu hoặc theo kế hoạch trường tham quan di tích; ghi c",
+      "target": "tham-quan",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ]
+}

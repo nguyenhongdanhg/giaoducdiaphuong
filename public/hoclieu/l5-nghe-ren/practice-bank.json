@@ -1,0 +1,41 @@
+{
+  "questions": [
+    {
+      "id": "quiz-cong-doan",
+      "type": "order",
+      "q": "Sắp xếp các phần việc theo trình tự trình bày của sách.",
+      "items": [
+        "Chặt phôi",
+        "Tôi",
+        "Làm phẳng",
+        "Làm chuôi",
+        "Mài"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "source": "TQ5, tr. 26–28",
+      "explain": "Đây là trình tự trình bày trong nguồn để đọc hiểu, không phải quy trình tự thực hành."
+    },
+    {
+      "id": "quiz-pham-chat",
+      "type": "multiple",
+      "q": "Phẩm chất nào hỗ trợ người thợ?",
+      "options": [
+        "Kiên trì",
+        "Cẩn thận",
+        "Chủ quan khi dùng máy"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ5, tr. 24–29",
+      "explain": "Tri thức và sự cẩn trọng cần đi cùng kĩ năng."
+    }
+  ]
+}

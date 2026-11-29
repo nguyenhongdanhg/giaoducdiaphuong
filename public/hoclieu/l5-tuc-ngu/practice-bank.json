@@ -1,0 +1,33 @@
+{
+  "questions": [
+    {
+      "id": "quiz-dac-diem",
+      "type": "single",
+      "q": "Đặc điểm nào phù hợp với tục ngữ?",
+      "options": [
+        "Ngắn gọn, đúc kết kinh nghiệm",
+        "Luôn là bản tin thời tiết mới nhất",
+        "Chỉ dùng trong sách khoa học"
+      ],
+      "answer": 0,
+      "source": "HG5, tr. 6",
+      "explain": "Tục ngữ đúc kết kinh nghiệm dân gian, thường ngắn gọn, giàu hình ảnh."
+    },
+    {
+      "id": "quiz-ngai-lao-dong",
+      "type": "multiple",
+      "q": "Câu tục ngữ phê bình người ngại nắng, ngại bùn gợi lời khuyên nào?",
+      "options": [
+        "Chăm chỉ lao động",
+        "Phê bình lười biếng",
+        "Muốn có của cải chỉ cần chờ đợi"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG5, tr. 9",
+      "explain": "Cần lao động để có thành quả; không khuyến khích thụ động."
+    }
+  ]
+}

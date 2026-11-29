@@ -1,0 +1,34 @@
+{
+  "questions": [
+    {
+      "id": "quiz-vat-lieu",
+      "type": "single",
+      "q": "Lá tạo âm của khèn trong bài gắn vật liệu nào?",
+      "options": [
+        "Đồng",
+        "Giấy viết",
+        "Cát"
+      ],
+      "answer": 0,
+      "source": "HG5, tr. 46",
+      "explain": "Nguồn mô tả chế tác lá đồng."
+    },
+    {
+      "id": "quiz-gia-tri",
+      "type": "multiple",
+      "q": "Giá trị nghề làm khèn gồm những mặt nào?",
+      "options": [
+        "Văn hoá",
+        "Kinh tế",
+        "Gắn kết cộng đồng"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG5, tr. 47",
+      "explain": "Cần nhìn nghề ở nhiều mặt liên hệ nhau."
+    }
+  ]
+}

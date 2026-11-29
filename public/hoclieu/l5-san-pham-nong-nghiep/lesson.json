@@ -1,0 +1,558 @@
+{
+  "schema": 2,
+  "key": "l5-san-pham-nong-nghiep",
+  "grade": 5,
+  "title": "Sản phẩm nông nghiệp quê hương",
+  "topic_id": "L5-nongnghiep",
+  "category": "",
+  "subtitle": "Từ đồng ruộng đến nhãn sản phẩm có nguồn gốc rõ ràng.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG5",
+      "unit": "HG5.5",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 5",
+      "pages": "30–36",
+      "pdf": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận biết sản phẩm, đặc điểm, nơi sản xuất và giá trị; biết ghi nguồn, thời điểm khi khảo sát sản phẩm.",
+          "source": "HG5, tr. 30–36"
+        },
+        {
+          "id": "san-pham-khoi-dong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg5-30-1.svg",
+              "caption": "Một sản phẩm nông nghiệp trong ảnh mở đầu",
+              "source": "HG5",
+              "pdf": 30,
+              "bbox": [
+                42.52,
+                183.6,
+                259.95,
+                332.96
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-30-2.svg",
+              "caption": "Một sản phẩm nông nghiệp trong ảnh mở đầu",
+              "source": "HG5",
+              "pdf": 30,
+              "bbox": [
+                278.63,
+                183.6,
+                496.06,
+                332.74
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-30-3.svg",
+              "caption": "Một sản phẩm nông nghiệp trong ảnh mở đầu",
+              "source": "HG5",
+              "pdf": 30,
+              "bbox": [
+                42.52,
+                362.52,
+                259.95,
+                512.77
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-30-4.svg",
+              "caption": "Một sản phẩm nông nghiệp trong ảnh mở đầu",
+              "source": "HG5",
+              "pdf": 30,
+              "bbox": [
+                278.63,
+                362.48,
+                496.06,
+                510.42
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-30-5.svg",
+              "caption": "Một sản phẩm nông nghiệp trong ảnh mở đầu",
+              "source": "HG5",
+              "pdf": 30,
+              "bbox": [
+                41.41,
+                542.05,
+                261.46,
+                693.14
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-30-6.svg",
+              "caption": "Hoa tam giác mạch",
+              "source": "HG5",
+              "pdf": 30,
+              "bbox": [
+                277.6,
+                542.59,
+                497.12,
+                692.79
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Nhận diện các sản phẩm trong ảnh; kể một sản phẩm nổi tiếng nơi em sống, điều em đã biết và cần tìm hiểu.",
+          "source": "HG5, tr. 30"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "cam-sanh",
+          "type": "p",
+          "text": "Cam sành có quả tròn hơi dẹt, vỏ sần, cùi tương đối dày, tép mọng nước, vị ngọt pha chua. Nguồn mô tả thời gian chín từ tháng 12 đến tháng 2 năm sau; mùa thu hoạch thực tế cần hỏi cơ sở sản xuất. Quan sát để phân biệt với cam Vinh, không kết luận giống chỉ từ màu ảnh.",
+          "source": "HG5, tr. 31"
+        },
+        {
+          "id": "cam",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg5-31-1.svg",
+              "caption": "Vườn cam sành trong tư liệu",
+              "source": "HG5",
+              "pdf": 31,
+              "bbox": [
+                120.48,
+                163.84,
+                423.1,
+                393.76
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-31-2.svg",
+              "caption": "Cam Vinh dùng so sánh với cam sành",
+              "source": "HG5",
+              "pdf": 31,
+              "bbox": [
+                326.93,
+                538.45,
+                496.35,
+                653.89
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "shan-tuyet",
+          "type": "p",
+          "text": "Chè Shan tuyết gắn với vùng núi cao, nhiều cây lâu năm. Búp có lớp lông tơ trắng như tuyết nên có tên gọi đặc trưng; nguồn giải thích “Shan” gắn với núi. Chè có thể được chế biến thành nhiều loại, mỗi loại có cách làm, màu nước và hương vị khác nhau. Thứ hạng diện tích và danh sách huyện trong nguồn phản ánh thời điểm biên soạn, không dùng như bảng xếp hạng hiện nay.",
+          "source": "HG5, tr. 32"
+        },
+        {
+          "id": "che",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg5-32-1.svg",
+              "caption": "Thu hái chè Shan tuyết",
+              "source": "HG5",
+              "pdf": 32,
+              "bbox": [
+                41.21,
+                82.52,
+                261.13,
+                232.99
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-32-2.svg",
+              "caption": "Cây chè Shan tuyết cổ thụ",
+              "source": "HG5",
+              "pdf": 32,
+              "bbox": [
+                278.63,
+                82.51,
+                496.06,
+                232.85
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-32-3.svg",
+              "caption": "Búp chè có lớp lông trắng",
+              "source": "HG5",
+              "pdf": 32,
+              "bbox": [
+                285.29,
+                377.36,
+                496.26,
+                527.75
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "vung-che",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Cao Bồ là xã không thực hiện sắp xếp theo khoản 112. Nậm Ty trong nguồn nay thuộc xã Nậm Dịch; Hồ Thầu sau sắp xếp cùng Nam Sơn và Nậm Khòa thành xã Hồ Thầu. Tên vùng chè lịch sử và phạm vi huyện cũ không thay cho địa giới xã mới.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, khoản 93, 94, 112",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "kham-pha-che",
+          "type": "question",
+          "text": "Tìm sản phẩm chè theo cách chế biến; nêu tên, vùng sản xuất và nguồn. Tra địa danh trên bản đồ; phân biệt tên thương hiệu, vùng chè và đơn vị hành chính.",
+          "source": "HG5, tr. 32"
+        },
+        {
+          "id": "gia-dui",
+          "type": "p",
+          "text": "Gạo Già Dui có hạt ngắn, phần bụng trắng; cơm dẻo, thơm theo mô tả của sách. Nguồn giới thiệu giống lúa bản địa gắn với Thèn Phàng, thôn Lủng Cháng, điều kiện đất, nước và kinh nghiệm canh tác; không suy ra mọi gói gạo cùng tên có chất lượng giống nhau.",
+          "source": "HG5, tr. 33"
+        },
+        {
+          "id": "gao",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg5-33-1.svg",
+              "caption": "Nơi trồng lúa Già Dui",
+              "source": "HG5",
+              "pdf": 33,
+              "bbox": [
+                41.02,
+                82.52,
+                260.62,
+                232.82
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-33-2.svg",
+              "caption": "Gạo Già Dui",
+              "source": "HG5",
+              "pdf": 33,
+              "bbox": [
+                276.95,
+                82.39,
+                496.73,
+                232.74
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-33-3.svg",
+              "caption": "Thu hoạch lúa Già Dui tại Thèn Phàng, nay thuộc xã Xín Mần",
+              "source": "HG5",
+              "pdf": 33,
+              "bbox": [
+                277.17,
+                358.45,
+                496.99,
+                509.01
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "then-phang",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Thèn Phàng cùng Nàn Xỉn, Bản Díu, Chí Cà và Xín Mần hợp thành xã Xín Mần. Khi giới thiệu nơi trồng trong ảnh, có thể ghi Thèn Phàng, nay thuộc xã Xín Mần, tỉnh Tuyên Quang.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, khoản 100",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "tim-hieu-gao",
+          "type": "question",
+          "text": "Già Dui được nguồn giới thiệu trồng ở đâu, có đặc điểm gì? Khi kể giá trị sản phẩm, tách mô tả hạt, cách dùng khỏi lời quảng cáo chưa kiểm chứng.",
+          "source": "HG5, tr. 33"
+        },
+        {
+          "id": "tam-giac-mach",
+          "type": "p",
+          "text": "Hoa tam giác mạch tạo cảnh quan; hạt được làm bột, bánh hoặc thức ăn trong đời sống. Nguồn còn kể việc dùng lá non, phục vụ chăn nuôi và giá trị du lịch, sinh kế. Các lời kể về chữa bệnh không được chuyển thành hướng dẫn dùng thuốc hay đáp án kiến thức sức khoẻ.",
+          "source": "HG5, tr. 34"
+        },
+        {
+          "id": "tam-giac-mach-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg5-34-1.svg",
+              "caption": "Vẻ đẹp hoa tam giác mạch",
+              "source": "HG5",
+              "pdf": 34,
+              "bbox": [
+                41.44,
+                82.36,
+                261.04,
+                232.84
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-34-2.svg",
+              "caption": "Lá cây tam giác mạch",
+              "source": "HG5",
+              "pdf": 34,
+              "bbox": [
+                277.45,
+                82.45,
+                497.16,
+                232.86
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-34-3.svg",
+              "caption": "Hạt tam giác mạch",
+              "source": "HG5",
+              "pdf": 34,
+              "bbox": [
+                285.14,
+                397.5,
+                494.12,
+                548.08
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "banh-va-san-pham",
+          "type": "question",
+          "text": "Kể sản phẩm chế biến từ tam giác mạch; sưu tầm hình và giới thiệu cách sử dụng làm thực phẩm từ nguồn tin cậy.",
+          "source": "HG5, tr. 34"
+        },
+        {
+          "id": "nhan-san-pham",
+          "type": "p",
+          "text": "VietGAP gắn với thực hành sản xuất nông nghiệp tốt; OCOP là chương trình mỗi xã một sản phẩm. Hai dấu hiệu có mục đích khác nhau, không phải mọi sản phẩm địa phương đều tự động đạt chứng nhận hay hạng OCOP. Khi tra cứu, đọc đúng tên sản phẩm, cơ sở, thông tin ghi trên nhãn và hiệu lực hồ sơ nếu có.",
+          "source": "HG5, tr. 35–36"
+        },
+        {
+          "id": "nhan-va-logo",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg5-36-1.svg",
+              "caption": "Logo VietGAP trong tư liệu",
+              "source": "HG5",
+              "pdf": 36,
+              "bbox": [
+                41.0,
+                140.0,
+                258.0,
+                249.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-36-2.svg",
+              "caption": "Logo OCOP trong tư liệu",
+              "source": "HG5",
+              "pdf": 36,
+              "bbox": [
+                307.0,
+                162.0,
+                468.0,
+                245.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-36-3.svg",
+              "caption": "Ví dụ nhãn và thông tin sản phẩm",
+              "source": "HG5",
+              "pdf": 36,
+              "bbox": [
+                86.0,
+                503.0,
+                470.0,
+                688.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "bang-khao-sat",
+          "type": "question",
+          "text": "Sưu tầm mật ong bạc hà, hồng không hạt và sản phẩm đã học; lập bảng tên – địa điểm – vùng sản xuất – mùa thu hoạch – giá bán – nguồn và ngày ghi nhận. Cột giá phải từ khảo sát có thời điểm, không tự điền giá hiện tại.",
+          "source": "HG5, tr. 35"
+        },
+        {
+          "id": "doc-nhan",
+          "type": "question",
+          "text": "Tìm một sản phẩm có dấu VietGAP hoặc thông tin OCOP; đọc nhãn, tên nguồn gốc, cơ sở sản xuất, không chỉ nhìn logo.",
+          "source": "HG5, tr. 35–36"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "trai-nghiem",
+          "type": "question",
+          "text": "Theo kế hoạch của thầy cô và gia đình, tìm hiểu vườn cam, vườn chè, lúa tam giác mạch hoặc cơ sở chế biến phù hợp. Ghi việc quan sát, người cung cấp thông tin và điều học được; làm giới thiệu sản phẩm có nguồn.",
+          "source": "HG5, tr. 36"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-shan",
+      "type": "single",
+      "q": "Tên “tuyết” của chè Shan tuyết gắn đặc điểm nào?",
+      "options": [
+        "Lớp lông trắng ở búp chè",
+        "Trộn tuyết vào trà",
+        "Búp chè luôn mọc dưới băng"
+      ],
+      "answer": 0,
+      "source": "HG5, tr. 32",
+      "explain": "Nguồn dùng hình ảnh tuyết để mô tả lớp lông trắng."
+    },
+    {
+      "id": "quiz-khao-sat",
+      "type": "multiple",
+      "q": "Khi ghi giá bán khảo sát, cần ghi gì?",
+      "options": [
+        "Thời điểm",
+        "Nguồn hoặc nơi bán",
+        "Tự đoán một con số"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG5, tr. 35–36",
+      "explain": "Giá biến đổi; cần nguồn và thời điểm để hiểu đúng."
+    }
+  ],
+  "assignment": {
+    "title": "Phiếu sản phẩm quê hương",
+    "prompt": "Nộp phiếu một sản phẩm: đặc điểm, nơi sản xuất hiện tại, nguồn, thời điểm, ảnh nhãn nếu có; không tự ghi chứng nhận hoặc giá chưa tra cứu.",
+    "source": "HG5, tr. 30–36",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg5-31-1.svg",
+    "caption": "Vườn cam sành trong tư liệu",
+    "source": "HG5",
+    "pdf": 31,
+    "bbox": [
+      120.48,
+      163.84,
+      423.1,
+      393.76
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG5.5",
+      "source_activity": "HG5, tr. 30 · Nhận diện các sản phẩm trong ảnh; kể một sản phẩm nổi tiếng nơi em sống, điều em",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.5",
+      "source_activity": "HG5, tr. 32 · Tìm sản phẩm chè theo cách chế biến; nêu tên, vùng sản xuất và nguồn. Tra địa da",
+      "target": "kham-pha-che",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.5",
+      "source_activity": "HG5, tr. 33 · Già Dui được nguồn giới thiệu trồng ở đâu, có đặc điểm gì? Khi kể giá trị sản ph",
+      "target": "tim-hieu-gao",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.5",
+      "source_activity": "HG5, tr. 34 · Kể sản phẩm chế biến từ tam giác mạch; sưu tầm hình và giới thiệu cách sử dụng l",
+      "target": "banh-va-san-pham",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.5",
+      "source_activity": "HG5, tr. 35 · Sưu tầm mật ong bạc hà, hồng không hạt và sản phẩm đã học; lập bảng tên – địa đi",
+      "target": "bang-khao-sat",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.5",
+      "source_activity": "HG5, tr. 35–36 · Tìm một sản phẩm có dấu VietGAP hoặc thông tin OCOP; đọc nhãn, tên nguồn gốc, cơ",
+      "target": "doc-nhan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.5",
+      "source_activity": "HG5, tr. 36 · Theo kế hoạch của thầy cô và gia đình, tìm hiểu vườn cam, vườn chè, lúa tam giác",
+      "target": "trai-nghiem",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ]
+}

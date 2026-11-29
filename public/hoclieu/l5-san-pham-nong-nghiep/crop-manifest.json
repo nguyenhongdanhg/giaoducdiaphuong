@@ -1,0 +1,265 @@
+{
+  "lesson": "l5-san-pham-nong-nghiep",
+  "images": [
+    {
+      "path": "assets/hg5-30-1.svg",
+      "caption": "Một sản phẩm nông nghiệp trong ảnh mở đầu",
+      "source": "HG5",
+      "pdf": 30,
+      "bbox": [
+        42.52,
+        183.6,
+        259.95,
+        332.96
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-30-2.svg",
+      "caption": "Một sản phẩm nông nghiệp trong ảnh mở đầu",
+      "source": "HG5",
+      "pdf": 30,
+      "bbox": [
+        278.63,
+        183.6,
+        496.06,
+        332.74
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-30-3.svg",
+      "caption": "Một sản phẩm nông nghiệp trong ảnh mở đầu",
+      "source": "HG5",
+      "pdf": 30,
+      "bbox": [
+        42.52,
+        362.52,
+        259.95,
+        512.77
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-30-4.svg",
+      "caption": "Một sản phẩm nông nghiệp trong ảnh mở đầu",
+      "source": "HG5",
+      "pdf": 30,
+      "bbox": [
+        278.63,
+        362.48,
+        496.06,
+        510.42
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-30-5.svg",
+      "caption": "Một sản phẩm nông nghiệp trong ảnh mở đầu",
+      "source": "HG5",
+      "pdf": 30,
+      "bbox": [
+        41.41,
+        542.05,
+        261.46,
+        693.14
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-30-6.svg",
+      "caption": "Hoa tam giác mạch",
+      "source": "HG5",
+      "pdf": 30,
+      "bbox": [
+        277.6,
+        542.59,
+        497.12,
+        692.79
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-31-1.svg",
+      "caption": "Vườn cam sành trong tư liệu",
+      "source": "HG5",
+      "pdf": 31,
+      "bbox": [
+        120.48,
+        163.84,
+        423.1,
+        393.76
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-31-2.svg",
+      "caption": "Cam Vinh dùng so sánh với cam sành",
+      "source": "HG5",
+      "pdf": 31,
+      "bbox": [
+        326.93,
+        538.45,
+        496.35,
+        653.89
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-32-1.svg",
+      "caption": "Thu hái chè Shan tuyết",
+      "source": "HG5",
+      "pdf": 32,
+      "bbox": [
+        41.21,
+        82.52,
+        261.13,
+        232.99
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-32-2.svg",
+      "caption": "Cây chè Shan tuyết cổ thụ",
+      "source": "HG5",
+      "pdf": 32,
+      "bbox": [
+        278.63,
+        82.51,
+        496.06,
+        232.85
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-32-3.svg",
+      "caption": "Búp chè có lớp lông trắng",
+      "source": "HG5",
+      "pdf": 32,
+      "bbox": [
+        285.29,
+        377.36,
+        496.26,
+        527.75
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-33-1.svg",
+      "caption": "Nơi trồng lúa Già Dui",
+      "source": "HG5",
+      "pdf": 33,
+      "bbox": [
+        41.02,
+        82.52,
+        260.62,
+        232.82
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-33-2.svg",
+      "caption": "Gạo Già Dui",
+      "source": "HG5",
+      "pdf": 33,
+      "bbox": [
+        276.95,
+        82.39,
+        496.73,
+        232.74
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-33-3.svg",
+      "caption": "Thu hoạch lúa Già Dui tại Thèn Phàng, nay thuộc xã Xín Mần",
+      "source": "HG5",
+      "pdf": 33,
+      "bbox": [
+        277.17,
+        358.45,
+        496.99,
+        509.01
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-34-1.svg",
+      "caption": "Vẻ đẹp hoa tam giác mạch",
+      "source": "HG5",
+      "pdf": 34,
+      "bbox": [
+        41.44,
+        82.36,
+        261.04,
+        232.84
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-34-2.svg",
+      "caption": "Lá cây tam giác mạch",
+      "source": "HG5",
+      "pdf": 34,
+      "bbox": [
+        277.45,
+        82.45,
+        497.16,
+        232.86
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-34-3.svg",
+      "caption": "Hạt tam giác mạch",
+      "source": "HG5",
+      "pdf": 34,
+      "bbox": [
+        285.14,
+        397.5,
+        494.12,
+        548.08
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-36-1.svg",
+      "caption": "Logo VietGAP trong tư liệu",
+      "source": "HG5",
+      "pdf": 36,
+      "bbox": [
+        41.0,
+        140.0,
+        258.0,
+        249.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-36-2.svg",
+      "caption": "Logo OCOP trong tư liệu",
+      "source": "HG5",
+      "pdf": 36,
+      "bbox": [
+        307.0,
+        162.0,
+        468.0,
+        245.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-36-3.svg",
+      "caption": "Ví dụ nhãn và thông tin sản phẩm",
+      "source": "HG5",
+      "pdf": 36,
+      "bbox": [
+        86.0,
+        503.0,
+        470.0,
+        688.0
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

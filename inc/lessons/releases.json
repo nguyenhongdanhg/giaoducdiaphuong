@@ -63,6 +63,25 @@
         "l4-soong-co",
         "l4-am-thuc"
       ]
+    },
+    "5": {
+      "status": "pilot_test",
+      "lessons": [
+        "l5-tuc-ngu",
+        "l5-tet-ca",
+        "l5-cang-bac-me",
+        "l5-cao-nguyen-da",
+        "l5-san-pham-nong-nghiep",
+        "l5-am-thuc",
+        "l5-nghe-lam-khen",
+        "l5-tay-con-linh",
+        "l5-tu-hao-que-huong",
+        "l5-na-hang-lam-binh",
+        "l5-sinh-ca",
+        "l5-nghe-ren",
+        "l5-le-hoi-den",
+        "l5-tan-trao"
+      ]
     }
   }
 }

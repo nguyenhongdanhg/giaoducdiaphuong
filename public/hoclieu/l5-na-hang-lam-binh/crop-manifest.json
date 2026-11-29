@@ -1,0 +1,122 @@
+{
+  "lesson": "l5-na-hang-lam-binh",
+  "images": [
+    {
+      "path": "assets/tq5-11-1.svg",
+      "caption": "Hồ và núi trong không gian Na Hang – Lâm Bình",
+      "source": "TQ5",
+      "pdf": 11,
+      "bbox": [
+        228.48,
+        550.8,
+        477.36,
+        687.48
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-12-1.svg",
+      "caption": "Rừng nguyên sinh ở Na Hang – Lâm Bình",
+      "source": "TQ5",
+      "pdf": 12,
+      "bbox": [
+        228.48,
+        159.12,
+        495.72,
+        326.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-12-2.svg",
+      "caption": "Voọc mũi hếch trong tư liệu",
+      "source": "TQ5",
+      "pdf": 12,
+      "bbox": [
+        226.44,
+        518.16,
+        495.72,
+        693.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-13-1.svg",
+      "caption": "Hồ và núi trong khu vực Na Hang – Lâm Bình",
+      "source": "TQ5",
+      "pdf": 13,
+      "bbox": [
+        165.24,
+        265.2,
+        526.32,
+        483.48
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-14-1.svg",
+      "caption": "Thắng cảnh Cọc Vài",
+      "source": "TQ5",
+      "pdf": 14,
+      "bbox": [
+        167.28,
+        106.08,
+        569.16,
+        352.92
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-14-2.svg",
+      "caption": "Thác Khuổi Nhi",
+      "source": "TQ5",
+      "pdf": 14,
+      "bbox": [
+        167.28,
+        420.24,
+        569.16,
+        679.32
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-15-1.svg",
+      "caption": "Hang động trong tư liệu",
+      "source": "TQ5",
+      "pdf": 15,
+      "bbox": [
+        344.76,
+        102.0,
+        548.76,
+        389.64
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-15-2.svg",
+      "caption": "Bản làng người Dao Tiền ở Hồng Thái trong tư liệu",
+      "source": "TQ5",
+      "pdf": 15,
+      "bbox": [
+        201.96,
+        471.24,
+        503.88,
+        628.32
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-16-1.svg",
+      "caption": "Đền Pác Tạ trong tư liệu",
+      "source": "TQ5",
+      "pdf": 16,
+      "bbox": [
+        255.0,
+        102.0,
+        497.76,
+        271.32
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

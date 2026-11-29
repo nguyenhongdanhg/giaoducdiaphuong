@@ -1,0 +1,33 @@
+{
+  "questions": [
+    {
+      "id": "quiz-ho-so",
+      "type": "multiple",
+      "q": "Phiếu giới thiệu nên có gì?",
+      "options": [
+        "Tên, đặc điểm",
+        "Nguồn và thời điểm",
+        "Suy đoán thay thông tin chưa biết"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ5, tr. 9",
+      "explain": "Cần căn cứ cho nội dung giới thiệu."
+    },
+    {
+      "id": "quiz-thoi-diem",
+      "type": "single",
+      "q": "Ảnh lễ hội khinh khí cầu năm 2024 dùng để làm gì?",
+      "options": [
+        "Minh hoạ hoạt động ở thời điểm được ghi",
+        "Xác nhận lịch lễ hội năm nay",
+        "Chứng minh mọi ảnh trong sách đều mới"
+      ],
+      "answer": 0,
+      "source": "TQ5, tr. 8",
+      "explain": "Ảnh có thời điểm cụ thể."
+    }
+  ]
+}

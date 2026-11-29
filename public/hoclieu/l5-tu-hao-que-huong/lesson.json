@@ -1,0 +1,457 @@
+{
+  "schema": 2,
+  "key": "l5-tu-hao-que-huong",
+  "grade": 5,
+  "title": "Tự hào và giới thiệu quê hương",
+  "topic_id": "L5-quehuong",
+  "category": "",
+  "subtitle": "Chọn những dẫn chứng gần gũi để kể câu chuyện quê hương.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ5",
+      "unit": "TQ5.1",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 5",
+      "pages": "5–9",
+      "pdf": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Giới thiệu cảnh đẹp, di tích, hoạt động kinh tế và văn hoá qua tư liệu; lập sản phẩm thể hiện tình yêu quê hương.",
+          "source": "TQ5, tr. 5–9"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Hát hoặc nghe một bài về quê hương do thầy cô lựa chọn; nói điều khiến em tự hào.",
+          "source": "TQ5, tr. 5"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "di-tich-canh-dep",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq5-6-1.svg",
+              "caption": "Thành Tuyên Quang",
+              "source": "TQ5",
+              "pdf": 6,
+              "bbox": [
+                140.76,
+                538.56,
+                344.76,
+                685.44
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-6-2.svg",
+              "caption": "Đình Tân Trào",
+              "source": "TQ5",
+              "pdf": 6,
+              "bbox": [
+                367.2,
+                538.56,
+                569.16,
+                685.44
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-7-1.svg",
+              "caption": "Quảng trường Nguyễn Tất Thành",
+              "source": "TQ5",
+              "pdf": 7,
+              "bbox": [
+                136.68,
+                112.2,
+                336.6,
+                257.04
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-7-2.svg",
+              "caption": "Bảo tàng tỉnh Tuyên Quang trong tư liệu",
+              "source": "TQ5",
+              "pdf": 7,
+              "bbox": [
+                363.12,
+                112.2,
+                563.04,
+                257.04
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-7-3.svg",
+              "caption": "Đền Hạ",
+              "source": "TQ5",
+              "pdf": 7,
+              "bbox": [
+                136.68,
+                326.4,
+                336.6,
+                469.2
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-7-4.svg",
+              "caption": "Thác Nặm Me",
+              "source": "TQ5",
+              "pdf": 7,
+              "bbox": [
+                363.12,
+                326.4,
+                563.04,
+                469.2
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-7-5.svg",
+              "caption": "Đền Pác Tạ",
+              "source": "TQ5",
+              "pdf": 7,
+              "bbox": [
+                136.68,
+                534.48,
+                336.6,
+                681.36
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-7-6.svg",
+              "caption": "Cánh đồng Hoàng Khai, nay thuộc phường An Tường",
+              "source": "TQ5",
+              "pdf": 7,
+              "bbox": [
+                363.12,
+                534.48,
+                563.04,
+                681.36
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-8-1.svg",
+              "caption": "Khu du lịch sinh thái Na Hang",
+              "source": "TQ5",
+              "pdf": 8,
+              "bbox": [
+                134.64,
+                112.2,
+                336.6,
+                238.68
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-8-2.svg",
+              "caption": "Động Tiên",
+              "source": "TQ5",
+              "pdf": 8,
+              "bbox": [
+                363.12,
+                112.2,
+                565.08,
+                238.68
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "nhan-dien-dia-diem",
+          "type": "question",
+          "text": "Gọi tên các địa điểm trong ảnh, điều em đã biết hoặc muốn tìm hiểu; em cần làm gì để giữ gìn và phát triển giá trị của nơi đó?",
+          "source": "TQ5, tr. 5–7"
+        },
+        {
+          "id": "dia-danh-hoang-khai",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Hoàng Khai trong chú thích ảnh mùa gặt nay thuộc phường An Tường theo phương án hợp nhất Hưng Thành, An Tường, Lưỡng Vượng, An Khang, Hoàng Khai. Đền Hạ tại Tân Quang trước đây nay thuộc phường Minh Xuân.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, khoản 106, 108",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "san-xuat-doi-song",
+          "type": "p",
+          "text": "Ảnh giới thiệu cam sành, chè, đan nón, nghề chế biến sản vật; các hoạt động giúp nhận biết lao động và tri thức địa phương. Cảnh sản xuất rượu là tư liệu nghề, không phải hoạt động sử dụng đồ uống dành cho học sinh.",
+          "source": "TQ5, tr. 7–8"
+        },
+        {
+          "id": "kinh-te-van-hoa",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq5-8-3.svg",
+              "caption": "Cam sành",
+              "source": "TQ5",
+              "pdf": 8,
+              "bbox": [
+                134.64,
+                536.52,
+                336.6,
+                665.04
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-8-4.svg",
+              "caption": "Vùng nguyên liệu chè",
+              "source": "TQ5",
+              "pdf": 8,
+              "bbox": [
+                363.12,
+                536.52,
+                565.08,
+                665.04
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-9-1.svg",
+              "caption": "Nghề đan nón của người Tày ở Minh Quang trong tư liệu",
+              "source": "TQ5",
+              "pdf": 9,
+              "bbox": [
+                136.68,
+                120.36,
+                336.6,
+                250.92
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-9-2.svg",
+              "caption": "Nghề nấu rượu ngô của người Dao Đỏ – tư liệu văn hoá",
+              "source": "TQ5",
+              "pdf": 9,
+              "bbox": [
+                363.12,
+                120.36,
+                565.08,
+                250.92
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-9-3.svg",
+              "caption": "Múa chim gâu của người Cao Lan",
+              "source": "TQ5",
+              "pdf": 9,
+              "bbox": [
+                136.68,
+                332.52,
+                336.6,
+                463.08
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-9-4.svg",
+              "caption": "Lễ hội Thành Tuyên",
+              "source": "TQ5",
+              "pdf": 9,
+              "bbox": [
+                363.12,
+                332.52,
+                565.08,
+                463.08
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-9-5.svg",
+              "caption": "Cao tốc Tuyên Quang – Phú Thọ trong tư liệu",
+              "source": "TQ5",
+              "pdf": 9,
+              "bbox": [
+                136.68,
+                565.08,
+                336.6,
+                695.64
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-9-6.svg",
+              "caption": "Lễ hội khinh khí cầu quốc tế năm 2024",
+              "source": "TQ5",
+              "pdf": 9,
+              "bbox": [
+                363.12,
+                565.08,
+                565.08,
+                695.64
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "van-hoa-phat-trien",
+          "type": "p",
+          "text": "Múa chim gâu, lễ hội Thành Tuyên, hoạt động khinh khí cầu và đường cao tốc là các góc nhìn khác nhau về quê hương. Ảnh khinh khí cầu ghi năm 2024; ảnh trong sách không thay thông tin lịch lễ hội hay tình hình giao thông mới.",
+          "source": "TQ5, tr. 8"
+        },
+        {
+          "id": "thong-tin-kinh-te",
+          "type": "question",
+          "text": "Chọn một hoạt động kinh tế hoặc văn hoá, giới thiệu nét nổi bật và đề xuất việc góp phần giữ gìn, phát huy. Phân biệt quan sát ảnh với điều đã kiểm tra từ nguồn mới.",
+          "source": "TQ5, tr. 7–8"
+        },
+        {
+          "id": "logo-lich-su",
+          "type": "source_note",
+          "text": "Khung “Em có biết” ở tr. 9 giới thiệu logo do Trần Hoài Đức sáng tác năm 2012 cho tỉnh Tuyên Quang trước hợp nhất. Chỉ đọc như tư liệu lịch sử biểu trưng, không dùng để khẳng định logo chính thức của tỉnh mới.",
+          "source": "TQ5, tr. 9"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "ho-so-dia-phuong",
+          "type": "question",
+          "text": "Sưu tầm tranh, bài viết, video về quê hương. Lập phiếu tên địa điểm hoặc nét văn hoá, đặc điểm, ý nghĩa, nguồn, nhận xét và hành động của em; có thể phỏng vấn gia đình, tìm ở sách hoặc nguồn chính thống.",
+          "source": "TQ5, tr. 9"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "san-pham",
+          "type": "question",
+          "text": "Chọn làm album, tấm thẻ, video, sơ đồ tư duy, góc trưng bày hoặc bài thuyết trình. Cùng người thân tìm thêm thơ, bài hát, tranh; ghi tác giả, nguồn, không tự gán tác phẩm của người khác là của em.",
+          "source": "TQ5, tr. 9"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-ho-so",
+      "type": "multiple",
+      "q": "Phiếu giới thiệu nên có gì?",
+      "options": [
+        "Tên, đặc điểm",
+        "Nguồn và thời điểm",
+        "Suy đoán thay thông tin chưa biết"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ5, tr. 9",
+      "explain": "Cần căn cứ cho nội dung giới thiệu."
+    },
+    {
+      "id": "quiz-thoi-diem",
+      "type": "single",
+      "q": "Ảnh lễ hội khinh khí cầu năm 2024 dùng để làm gì?",
+      "options": [
+        "Minh hoạ hoạt động ở thời điểm được ghi",
+        "Xác nhận lịch lễ hội năm nay",
+        "Chứng minh mọi ảnh trong sách đều mới"
+      ],
+      "answer": 0,
+      "source": "TQ5, tr. 8",
+      "explain": "Ảnh có thời điểm cụ thể."
+    }
+  ],
+  "assignment": {
+    "title": "Góc tự hào quê hương",
+    "prompt": "Nộp sản phẩm và phiếu nguồn; có một địa điểm hoặc nét văn hoá, ý nghĩa và việc em có thể làm.",
+    "source": "TQ5, tr. 5–9",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq5-6-2.svg",
+    "caption": "Đình Tân Trào",
+    "source": "TQ5",
+    "pdf": 6,
+    "bbox": [
+      367.2,
+      538.56,
+      569.16,
+      685.44
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ5.1",
+      "source_activity": "TQ5, tr. 5 · Hát hoặc nghe một bài về quê hương do thầy cô lựa chọn; nói điều khiến em tự hào",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.1",
+      "source_activity": "TQ5, tr. 5–7 · Gọi tên các địa điểm trong ảnh, điều em đã biết hoặc muốn tìm hiểu; em cần làm g",
+      "target": "nhan-dien-dia-diem",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.1",
+      "source_activity": "TQ5, tr. 7–8 · Chọn một hoạt động kinh tế hoặc văn hoá, giới thiệu nét nổi bật và đề xuất việc ",
+      "target": "thong-tin-kinh-te",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.1",
+      "source_activity": "TQ5, tr. 9 · Sưu tầm tranh, bài viết, video về quê hương. Lập phiếu tên địa điểm hoặc nét văn",
+      "target": "ho-so-dia-phuong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.1",
+      "source_activity": "TQ5, tr. 9 · Chọn làm album, tấm thẻ, video, sơ đồ tư duy, góc trưng bày hoặc bài thuyết trìn",
+      "target": "san-pham",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ]
+}

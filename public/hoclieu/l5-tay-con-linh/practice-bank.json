@@ -1,0 +1,35 @@
+{
+  "questions": [
+    {
+      "id": "quiz-vai-tro",
+      "type": "multiple",
+      "q": "Rừng góp phần gì?",
+      "options": [
+        "Giữ nước đầu nguồn",
+        "Bảo vệ nơi sống",
+        "Làm mất mọi loài sinh vật"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG5, tr. 50–51",
+      "explain": "Vai trò sinh thái gắn bảo vệ nước, đất và nơi sống."
+    },
+    {
+      "id": "quiz-du-lieu",
+      "type": "tf",
+      "q": "Đọc số liệu nguồn.",
+      "items": [
+        "Cần ghi thời điểm, nguồn khi dùng số loài.",
+        "Có thể gọi số liệu Sách đỏ 2007 là khảo sát năm 2026."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "HG5, tr. 50",
+      "explain": "Không thay thời điểm của dữ kiện."
+    }
+  ]
+}

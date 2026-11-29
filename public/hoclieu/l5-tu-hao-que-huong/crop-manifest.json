@@ -1,0 +1,239 @@
+{
+  "lesson": "l5-tu-hao-que-huong",
+  "images": [
+    {
+      "path": "assets/tq5-6-1.svg",
+      "caption": "Thành Tuyên Quang",
+      "source": "TQ5",
+      "pdf": 6,
+      "bbox": [
+        140.76,
+        538.56,
+        344.76,
+        685.44
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-6-2.svg",
+      "caption": "Đình Tân Trào",
+      "source": "TQ5",
+      "pdf": 6,
+      "bbox": [
+        367.2,
+        538.56,
+        569.16,
+        685.44
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-7-1.svg",
+      "caption": "Quảng trường Nguyễn Tất Thành",
+      "source": "TQ5",
+      "pdf": 7,
+      "bbox": [
+        136.68,
+        112.2,
+        336.6,
+        257.04
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-7-2.svg",
+      "caption": "Bảo tàng tỉnh Tuyên Quang trong tư liệu",
+      "source": "TQ5",
+      "pdf": 7,
+      "bbox": [
+        363.12,
+        112.2,
+        563.04,
+        257.04
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-7-3.svg",
+      "caption": "Đền Hạ",
+      "source": "TQ5",
+      "pdf": 7,
+      "bbox": [
+        136.68,
+        326.4,
+        336.6,
+        469.2
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-7-4.svg",
+      "caption": "Thác Nặm Me",
+      "source": "TQ5",
+      "pdf": 7,
+      "bbox": [
+        363.12,
+        326.4,
+        563.04,
+        469.2
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-7-5.svg",
+      "caption": "Đền Pác Tạ",
+      "source": "TQ5",
+      "pdf": 7,
+      "bbox": [
+        136.68,
+        534.48,
+        336.6,
+        681.36
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-7-6.svg",
+      "caption": "Cánh đồng Hoàng Khai, nay thuộc phường An Tường",
+      "source": "TQ5",
+      "pdf": 7,
+      "bbox": [
+        363.12,
+        534.48,
+        563.04,
+        681.36
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-8-1.svg",
+      "caption": "Khu du lịch sinh thái Na Hang",
+      "source": "TQ5",
+      "pdf": 8,
+      "bbox": [
+        134.64,
+        112.2,
+        336.6,
+        238.68
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-8-2.svg",
+      "caption": "Động Tiên",
+      "source": "TQ5",
+      "pdf": 8,
+      "bbox": [
+        363.12,
+        112.2,
+        565.08,
+        238.68
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-8-3.svg",
+      "caption": "Cam sành",
+      "source": "TQ5",
+      "pdf": 8,
+      "bbox": [
+        134.64,
+        536.52,
+        336.6,
+        665.04
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-8-4.svg",
+      "caption": "Vùng nguyên liệu chè",
+      "source": "TQ5",
+      "pdf": 8,
+      "bbox": [
+        363.12,
+        536.52,
+        565.08,
+        665.04
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-9-1.svg",
+      "caption": "Nghề đan nón của người Tày ở Minh Quang trong tư liệu",
+      "source": "TQ5",
+      "pdf": 9,
+      "bbox": [
+        136.68,
+        120.36,
+        336.6,
+        250.92
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-9-2.svg",
+      "caption": "Nghề nấu rượu ngô của người Dao Đỏ – tư liệu văn hoá",
+      "source": "TQ5",
+      "pdf": 9,
+      "bbox": [
+        363.12,
+        120.36,
+        565.08,
+        250.92
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-9-3.svg",
+      "caption": "Múa chim gâu của người Cao Lan",
+      "source": "TQ5",
+      "pdf": 9,
+      "bbox": [
+        136.68,
+        332.52,
+        336.6,
+        463.08
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-9-4.svg",
+      "caption": "Lễ hội Thành Tuyên",
+      "source": "TQ5",
+      "pdf": 9,
+      "bbox": [
+        363.12,
+        332.52,
+        565.08,
+        463.08
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-9-5.svg",
+      "caption": "Cao tốc Tuyên Quang – Phú Thọ trong tư liệu",
+      "source": "TQ5",
+      "pdf": 9,
+      "bbox": [
+        136.68,
+        565.08,
+        336.6,
+        695.64
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-9-6.svg",
+      "caption": "Lễ hội khinh khí cầu quốc tế năm 2024",
+      "source": "TQ5",
+      "pdf": 9,
+      "bbox": [
+        363.12,
+        565.08,
+        565.08,
+        695.64
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

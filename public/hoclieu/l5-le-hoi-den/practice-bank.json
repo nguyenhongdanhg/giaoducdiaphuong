@@ -1,0 +1,33 @@
+{
+  "questions": [
+    {
+      "id": "quiz-lich",
+      "type": "single",
+      "q": "Thời gian truyền thống trong nguồn là gì?",
+      "options": [
+        "12–16 tháng 2 âm lịch",
+        "12–16 tháng 2 dương lịch",
+        "Bất cứ ngày nào cũng là lịch chính thức"
+      ],
+      "answer": 0,
+      "source": "TQ5, tr. 32",
+      "explain": "Nguồn dùng lịch âm; lịch năm cụ thể cần tra cứu."
+    },
+    {
+      "id": "quiz-ung-xu",
+      "type": "multiple",
+      "q": "Hành vi nào phù hợp?",
+      "options": [
+        "Giữ vệ sinh",
+        "Tôn trọng người thực hành nghi lễ",
+        "Tự viết lên hiện vật"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ5, tr. 35",
+      "explain": "Bảo vệ di tích và văn hoá cộng đồng."
+    }
+  ]
+}

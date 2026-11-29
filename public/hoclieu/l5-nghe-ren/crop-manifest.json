@@ -1,0 +1,148 @@
+{
+  "lesson": "l5-nghe-ren",
+  "images": [
+    {
+      "path": "assets/tq5-24-1.svg",
+      "caption": "Xưởng mài dao",
+      "source": "TQ5",
+      "pdf": 24,
+      "bbox": [
+        234.6,
+        532.44,
+        491.64,
+        687.48
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-25-1.svg",
+      "caption": "Các loại dao",
+      "source": "TQ5",
+      "pdf": 25,
+      "bbox": [
+        201.96,
+        173.4,
+        491.64,
+        381.48
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-25-2.svg",
+      "caption": "Dập phôi bằng máy",
+      "source": "TQ5",
+      "pdf": 25,
+      "bbox": [
+        201.96,
+        477.36,
+        491.64,
+        685.44
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-26-1.svg",
+      "caption": "Nông cụ trong tư liệu",
+      "source": "TQ5",
+      "pdf": 26,
+      "bbox": [
+        191.76,
+        193.8,
+        548.76,
+        448.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-27-1.svg",
+      "caption": "Chặt phôi",
+      "source": "TQ5",
+      "pdf": 27,
+      "bbox": [
+        222.36,
+        216.24,
+        456.96,
+        361.08
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-27-2.svg",
+      "caption": "Tôi dao trong tư liệu",
+      "source": "TQ5",
+      "pdf": 27,
+      "bbox": [
+        222.36,
+        569.16,
+        456.96,
+        714.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-28-1.svg",
+      "caption": "Kiểm tra độ phẳng sản phẩm",
+      "source": "TQ5",
+      "pdf": 28,
+      "bbox": [
+        244.8,
+        240.72,
+        479.4,
+        391.68
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-28-2.svg",
+      "caption": "Làm chuôi dao",
+      "source": "TQ5",
+      "pdf": 28,
+      "bbox": [
+        244.8,
+        510.0,
+        479.4,
+        652.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-29-1.svg",
+      "caption": "Mài thô bằng máy",
+      "source": "TQ5",
+      "pdf": 29,
+      "bbox": [
+        228.48,
+        140.76,
+        459.0,
+        287.64
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-29-2.svg",
+      "caption": "Mài tinh",
+      "source": "TQ5",
+      "pdf": 29,
+      "bbox": [
+        228.48,
+        365.16,
+        459.0,
+        510.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-30-1.svg",
+      "caption": "Phơi đồ dùng có chuôi",
+      "source": "TQ5",
+      "pdf": 30,
+      "bbox": [
+        218.28,
+        365.16,
+        473.28,
+        544.68
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

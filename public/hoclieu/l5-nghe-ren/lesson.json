@@ -1,0 +1,393 @@
+{
+  "schema": 2,
+  "key": "l5-nghe-ren",
+  "grade": 5,
+  "title": "Nghề rèn và người thợ quê hương",
+  "topic_id": "L5-lang-nghe",
+  "category": "",
+  "subtitle": "Tìm hiểu giá trị lao động và tri thức của người thợ rèn.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ5",
+      "unit": "TQ5.4",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 5",
+      "pages": "23–29",
+      "pdf": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận biết sản phẩm, các phần việc và phẩm chất người thợ; tìm cách giữ gìn nghề gắn với môi trường.",
+          "source": "TQ5, tr. 23–29"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Đọc đoạn thơ “Thợ rèn” của Khánh Nguyên ở trang 23 trong sách đối chiếu, nói điều em cảm nhận về công việc người thợ.",
+          "source": "TQ5, tr. 23"
+        },
+        {
+          "id": "xuong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq5-24-1.svg",
+              "caption": "Xưởng mài dao",
+              "source": "TQ5",
+              "pdf": 24,
+              "bbox": [
+                234.6,
+                532.44,
+                491.64,
+                687.48
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "san-pham",
+          "type": "p",
+          "text": "Nghề rèn truyền thống tạo dao, cuốc, xẻng, liềm và nông cụ phục vụ lao động, sinh hoạt. Nguồn kể nghề ở địa bàn các huyện Hàm Yên, Yên Sơn, Sơn Dương (theo địa danh cũ trước sáp nhập), nhấn mạnh nghề rèn ở Hàm Yên; không đổi những vùng huyện này thành các xã cùng tên.",
+          "source": "TQ5, tr. 23–25"
+        },
+        {
+          "id": "nong-cu",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq5-25-1.svg",
+              "caption": "Các loại dao",
+              "source": "TQ5",
+              "pdf": 25,
+              "bbox": [
+                201.96,
+                173.4,
+                491.64,
+                381.48
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-25-2.svg",
+              "caption": "Dập phôi bằng máy",
+              "source": "TQ5",
+              "pdf": 25,
+              "bbox": [
+                201.96,
+                477.36,
+                491.64,
+                685.44
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-26-1.svg",
+              "caption": "Nông cụ trong tư liệu",
+              "source": "TQ5",
+              "pdf": 26,
+              "bbox": [
+                191.76,
+                193.8,
+                548.76,
+                448.8
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "nguoi-tho",
+          "type": "p",
+          "text": "Người thợ cần kinh nghiệm, sức khoẻ, sự kiên trì và chính xác; chọn vật liệu, điều chỉnh quá trình, kiểm tra sản phẩm theo mục đích sử dụng. Dụng cụ máy móc mới giúp giảm một số việc nặng, nhưng tri thức nghề vẫn quan trọng.",
+          "source": "TQ5, tr. 24–25"
+        },
+        {
+          "id": "phan-viec",
+          "type": "table",
+          "head": [
+            "Phần việc trong sách",
+            "Điều học sinh tìm hiểu"
+          ],
+          "rows": [
+            [
+              "Chặt phôi",
+              "Tạo phôi thép phù hợp sản phẩm."
+            ],
+            [
+              "Tôi",
+              "Xử lí nhiệt theo kinh nghiệm nghề."
+            ],
+            [
+              "Làm phẳng",
+              "Kiểm tra và chỉnh độ phẳng."
+            ],
+            [
+              "Làm chuôi",
+              "Ghép phần cầm cho công cụ."
+            ],
+            [
+              "Mài",
+              "Mài thô bằng máy, hoàn thiện mài tinh."
+            ]
+          ],
+          "source": "TQ5, tr. 26–28"
+        },
+        {
+          "id": "cac-phan-viec",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq5-27-1.svg",
+              "caption": "Chặt phôi",
+              "source": "TQ5",
+              "pdf": 27,
+              "bbox": [
+                222.36,
+                216.24,
+                456.96,
+                361.08
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-27-2.svg",
+              "caption": "Tôi dao trong tư liệu",
+              "source": "TQ5",
+              "pdf": 27,
+              "bbox": [
+                222.36,
+                569.16,
+                456.96,
+                714.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-28-1.svg",
+              "caption": "Kiểm tra độ phẳng sản phẩm",
+              "source": "TQ5",
+              "pdf": 28,
+              "bbox": [
+                244.8,
+                240.72,
+                479.4,
+                391.68
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-28-2.svg",
+              "caption": "Làm chuôi dao",
+              "source": "TQ5",
+              "pdf": 28,
+              "bbox": [
+                244.8,
+                510.0,
+                479.4,
+                652.8
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-29-1.svg",
+              "caption": "Mài thô bằng máy",
+              "source": "TQ5",
+              "pdf": 29,
+              "bbox": [
+                228.48,
+                140.76,
+                459.0,
+                287.64
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-29-2.svg",
+              "caption": "Mài tinh",
+              "source": "TQ5",
+              "pdf": 29,
+              "bbox": [
+                228.48,
+                365.16,
+                459.0,
+                510.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-30-1.svg",
+              "caption": "Phơi đồ dùng có chuôi",
+              "source": "TQ5",
+              "pdf": 30,
+              "bbox": [
+                218.28,
+                365.16,
+                473.28,
+                544.68
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "quan-sat-nghe",
+          "type": "source_note",
+          "text": "Bảng giữ thứ tự các phần việc theo sách để đọc hiểu, không phải hướng dẫn kĩ thuật luyện kim hoặc tự vận hành lò, búa, máy mài. Những cách tôi dân gian trong nguồn chỉ quan sát qua tư liệu, học sinh không tự thử.",
+          "source": "TQ5, tr. 26–28"
+        },
+        {
+          "id": "doc-hieu",
+          "type": "question",
+          "text": "Kể tên sản phẩm; địa bàn nghề được sách giới thiệu có phạm vi thời gian nào? Trình bày các phần việc và phẩm chất cần có của người thợ.",
+          "source": "TQ5, tr. 25–28"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "gioi-thieu-nghe",
+          "type": "question",
+          "text": "Thiết kế bài giới thiệu nghề rèn bằng tranh, trình chiếu, bài viết hoặc video có nguồn; trình bày sản phẩm, công việc, tri thức người thợ, không yêu cầu ghi hình ở vị trí nguy hiểm.",
+          "source": "TQ5, tr. 29"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "giu-nghe",
+          "type": "question",
+          "text": "Chia sẻ phẩm chất nghề truyền thống góp phần hình thành; học sinh cần làm gì để giữ nghề? Nêu một ý tưởng bảo vệ môi trường làng nghề, có người phối hợp và cách đánh giá kết quả.",
+          "source": "TQ5, tr. 29"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-cong-doan",
+      "type": "order",
+      "q": "Sắp xếp các phần việc theo trình tự trình bày của sách.",
+      "items": [
+        "Chặt phôi",
+        "Tôi",
+        "Làm phẳng",
+        "Làm chuôi",
+        "Mài"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "source": "TQ5, tr. 26–28",
+      "explain": "Đây là trình tự trình bày trong nguồn để đọc hiểu, không phải quy trình tự thực hành."
+    },
+    {
+      "id": "quiz-pham-chat",
+      "type": "multiple",
+      "q": "Phẩm chất nào hỗ trợ người thợ?",
+      "options": [
+        "Kiên trì",
+        "Cẩn thận",
+        "Chủ quan khi dùng máy"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ5, tr. 24–29",
+      "explain": "Tri thức và sự cẩn trọng cần đi cùng kĩ năng."
+    }
+  ],
+  "assignment": {
+    "title": "Bài giới thiệu nghề rèn",
+    "prompt": "Nộp sản phẩm giới thiệu có nguồn, các phần việc và đề xuất giữ nghề, bảo vệ môi trường; không nộp thao tác nghề nguy hiểm.",
+    "source": "TQ5, tr. 23–29",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq5-25-1.svg",
+    "caption": "Các loại dao",
+    "source": "TQ5",
+    "pdf": 25,
+    "bbox": [
+      201.96,
+      173.4,
+      491.64,
+      381.48
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ5.4",
+      "source_activity": "TQ5, tr. 23 · Đọc đoạn thơ “Thợ rèn” của Khánh Nguyên ở trang 23 trong sách đối chiếu, nói điề",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.4",
+      "source_activity": "TQ5, tr. 25–28 · Kể tên sản phẩm; địa bàn nghề được sách giới thiệu có phạm vi thời gian nào? Trì",
+      "target": "doc-hieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.4",
+      "source_activity": "TQ5, tr. 29 · Thiết kế bài giới thiệu nghề rèn bằng tranh, trình chiếu, bài viết hoặc video có",
+      "target": "gioi-thieu-nghe",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.4",
+      "source_activity": "TQ5, tr. 29 · Chia sẻ phẩm chất nghề truyền thống góp phần hình thành; học sinh cần làm gì để ",
+      "target": "giu-nghe",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ]
+}

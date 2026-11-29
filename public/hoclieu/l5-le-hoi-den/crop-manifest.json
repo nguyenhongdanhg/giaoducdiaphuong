@@ -1,0 +1,122 @@
+{
+  "lesson": "l5-le-hoi-den",
+  "images": [
+    {
+      "path": "assets/tq5-31-1.svg",
+      "caption": "Đền Hạ, hiện thuộc phường Minh Xuân",
+      "source": "TQ5",
+      "pdf": 31,
+      "bbox": [
+        206.04,
+        477.36,
+        497.76,
+        679.32
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-32-1.svg",
+      "caption": "Đền Thượng, hiện thuộc phường Nông Tiến",
+      "source": "TQ5",
+      "pdf": 32,
+      "bbox": [
+        222.36,
+        201.96,
+        499.8,
+        381.48
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-32-2.svg",
+      "caption": "Đền Ỷ La, hiện thuộc phường Minh Xuân",
+      "source": "TQ5",
+      "pdf": 32,
+      "bbox": [
+        320.28,
+        444.72,
+        569.16,
+        618.12
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-33-1.svg",
+      "caption": "Lễ hội đền Hạ, đền Thượng, đền Ỷ La",
+      "source": "TQ5",
+      "pdf": 33,
+      "bbox": [
+        199.92,
+        267.24,
+        512.04,
+        481.44
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-34-1.svg",
+      "caption": "Lễ rước Mẫu trong tư liệu",
+      "source": "TQ5",
+      "pdf": 34,
+      "bbox": [
+        144.84,
+        426.36,
+        352.92,
+        550.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-34-2.svg",
+      "caption": "Hoạt động văn hoá trong lễ hội",
+      "source": "TQ5",
+      "pdf": 34,
+      "bbox": [
+        377.4,
+        426.36,
+        583.44,
+        550.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-35-1.svg",
+      "caption": "Sản vật và trang trí lễ hội",
+      "source": "TQ5",
+      "pdf": 35,
+      "bbox": [
+        134.64,
+        102.0,
+        332.52,
+        248.88
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-35-2.svg",
+      "caption": "Sản vật và trang trí lễ hội",
+      "source": "TQ5",
+      "pdf": 35,
+      "bbox": [
+        359.04,
+        102.0,
+        556.92,
+        248.88
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-36-1.svg",
+      "caption": "Lễ rước Mẫu trong tư liệu",
+      "source": "TQ5",
+      "pdf": 36,
+      "bbox": [
+        204.0,
+        408.0,
+        518.16,
+        607.92
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

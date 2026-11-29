@@ -1,0 +1,195 @@
+{
+  "grade": 5,
+  "status": "pilot_test",
+  "checked_at": "2026-11-29",
+  "source_folder": "https://drive.google.com/drive/folders/15kt5YhWqe7fYYJehL-V2TMpJkoW-iNcb",
+  "sources": [
+    {
+      "id": "HG5",
+      "sha256": "c00e1d17d75b3e787a692465630c6fe33dec86fee6dd59ba07ef342c9d186251"
+    },
+    {
+      "id": "TQ5",
+      "sha256": "bb79fda27f06b6c13d45592e632cf8411641de02f47d699a915d77ac815dbe26"
+    }
+  ],
+  "lessons": [
+    {
+      "key": "l5-tuc-ngu",
+      "source_units": [
+        "HG5.1"
+      ]
+    },
+    {
+      "key": "l5-tet-ca",
+      "source_units": [
+        "HG5.2"
+      ]
+    },
+    {
+      "key": "l5-cang-bac-me",
+      "source_units": [
+        "HG5.3"
+      ]
+    },
+    {
+      "key": "l5-cao-nguyen-da",
+      "source_units": [
+        "HG5.4"
+      ]
+    },
+    {
+      "key": "l5-san-pham-nong-nghiep",
+      "source_units": [
+        "HG5.5"
+      ]
+    },
+    {
+      "key": "l5-am-thuc",
+      "source_units": [
+        "HG5.6"
+      ]
+    },
+    {
+      "key": "l5-nghe-lam-khen",
+      "source_units": [
+        "HG5.7"
+      ]
+    },
+    {
+      "key": "l5-tay-con-linh",
+      "source_units": [
+        "HG5.8"
+      ]
+    },
+    {
+      "key": "l5-tu-hao-que-huong",
+      "source_units": [
+        "TQ5.1"
+      ]
+    },
+    {
+      "key": "l5-na-hang-lam-binh",
+      "source_units": [
+        "TQ5.2"
+      ]
+    },
+    {
+      "key": "l5-sinh-ca",
+      "source_units": [
+        "TQ5.3"
+      ]
+    },
+    {
+      "key": "l5-nghe-ren",
+      "source_units": [
+        "TQ5.4"
+      ]
+    },
+    {
+      "key": "l5-le-hoi-den",
+      "source_units": [
+        "TQ5.5"
+      ]
+    },
+    {
+      "key": "l5-tan-trao",
+      "source_units": [
+        "TQ5.6"
+      ]
+    }
+  ],
+  "source_page_ranges": {
+    "HG5.1": [
+      5,
+      11
+    ],
+    "HG5.2": [
+      12,
+      18
+    ],
+    "HG5.3": [
+      19,
+      23
+    ],
+    "HG5.4": [
+      24,
+      29
+    ],
+    "HG5.5": [
+      30,
+      36
+    ],
+    "HG5.6": [
+      37,
+      42
+    ],
+    "HG5.7": [
+      43,
+      47
+    ],
+    "HG5.8": [
+      48,
+      54
+    ],
+    "TQ5.1": [
+      6,
+      10
+    ],
+    "TQ5.2": [
+      11,
+      16
+    ],
+    "TQ5.3": [
+      17,
+      23
+    ],
+    "TQ5.4": [
+      24,
+      30
+    ],
+    "TQ5.5": [
+      31,
+      36
+    ],
+    "TQ5.6": [
+      37,
+      42
+    ]
+  },
+  "boundary_corrections": [
+    "HG5 chapter starts corrected from chapter 2 onward; last body page54, credits excluded.",
+    "TQ5 last body page42; glossary and credits excluded."
+  ],
+  "editorial_resolutions": [
+    {
+      "source": "HG5 p21",
+      "resolution": "Relief is figure3.3, not3.2 as source question says."
+    },
+    {
+      "source": "HG5 p25; UNESCO",
+      "resolution": "Limestone proportion differs; explicit source comparison, not graded."
+    },
+    {
+      "source": "HG5 p40–42",
+      "resolution": "Unsafe aconite preparation exercise replaced by risk recognition; primary hospital source linked."
+    },
+    {
+      "source": "HG5 p53",
+      "resolution": "Kim Liên photo locality unresolved; no inferred current commune or coordinates."
+    },
+    {
+      "source": "TQ5 p11–15",
+      "resolution": "Separate landscape designation from forest-management statistics; no automatic area quiz."
+    },
+    {
+      "source": "TQ5 p31",
+      "resolution": "1743 is source date of royal recognition, not invented construction year."
+    }
+  ],
+  "limitations": [
+    "Technical pilot, not professional acceptance.",
+    "Production deployment and MySQL submission flow not verified.",
+    "No raw PDF or OCR corpus published."
+  ]
+}

@@ -1,0 +1,384 @@
+{
+  "schema": 2,
+  "key": "l5-le-hoi-den",
+  "grade": 5,
+  "title": "Lễ hội đền Hạ, đền Thượng, đền Ỷ La",
+  "topic_id": "L5-lehoi",
+  "category": "",
+  "subtitle": "Kết nối ba ngôi đền trong một không gian văn hoá.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ5",
+      "unit": "TQ5.5",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 5",
+      "pages": "30–35",
+      "pdf": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận diện ba ngôi đền, tìm hiểu câu chuyện, nghi lễ và sinh hoạt lễ hội; lựa chọn hành vi tôn trọng văn hoá.",
+          "source": "TQ5, tr. 30–35"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Kể tên lễ hội em biết; điều gì giúp phân biệt một lễ hội với một địa điểm thờ tự?",
+          "source": "TQ5, tr. 30"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "dia-diem-hien-tai",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Đền Hạ tại Tân Quang trước đây và đền Ỷ La tại Ỷ La trước đây nay thuộc phường Minh Xuân. Đền Thượng tại Tràng Đà trước đây nay thuộc phường Nông Tiến. Tên các đền và lễ hội được giữ nguyên.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, khoản 106, 107",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "ba-den",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq5-31-1.svg",
+              "caption": "Đền Hạ, hiện thuộc phường Minh Xuân",
+              "source": "TQ5",
+              "pdf": 31,
+              "bbox": [
+                206.04,
+                477.36,
+                497.76,
+                679.32
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-32-1.svg",
+              "caption": "Đền Thượng, hiện thuộc phường Nông Tiến",
+              "source": "TQ5",
+              "pdf": 32,
+              "bbox": [
+                222.36,
+                201.96,
+                499.8,
+                381.48
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-32-2.svg",
+              "caption": "Đền Ỷ La, hiện thuộc phường Minh Xuân",
+              "source": "TQ5",
+              "pdf": 32,
+              "bbox": [
+                320.28,
+                444.72,
+                569.16,
+                618.12
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "di-tich",
+          "type": "table",
+          "head": [
+            "Ngôi đền",
+            "Thông tin lịch sử theo sách"
+          ],
+          "rows": [
+            [
+              "Đền Hạ",
+              "Còn gọi Tam Cờ, thờ Mẫu; sách ghi xây năm 1738, trùng tu năm 1878."
+            ],
+            [
+              "Đền Thượng",
+              "Thờ Mẫu, sách ghi mốc sắc phong năm 1743; nằm bên sông Lô."
+            ],
+            [
+              "Đền Ỷ La",
+              "Thờ Mẫu, sách nêu xây dựng đầu thế kỉ XIX."
+            ]
+          ],
+          "source": "TQ5, tr. 30–31"
+        },
+        {
+          "id": "truyen-thuyet",
+          "type": "source_note",
+          "text": "Câu chuyện về các công chúa thời Hùng Vương, việc lập đền và mối liên hệ các đền là truyền thuyết, tín ngưỡng dân gian. Khi kể, dùng cách dẫn “theo truyền thuyết”; không coi đó là chứng cứ niên đại lịch sử đã xác minh.",
+          "source": "TQ5, tr. 32–33"
+        },
+        {
+          "id": "thoi-gian",
+          "type": "p",
+          "text": "Nguồn nêu lễ hội thường diễn ra từ ngày 12 đến 16 tháng 2 âm lịch, gắn ba ngôi đền, được đưa vào danh mục di sản văn hoá phi vật thể quốc gia tháng 1/2017. Lịch cụ thể từng năm cần theo thông báo tổ chức.",
+          "source": "TQ5, tr. 32"
+        },
+        {
+          "id": "le-hoi",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq5-33-1.svg",
+              "caption": "Lễ hội đền Hạ, đền Thượng, đền Ỷ La",
+              "source": "TQ5",
+              "pdf": 33,
+              "bbox": [
+                199.92,
+                267.24,
+                512.04,
+                481.44
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "phan-le",
+          "type": "p",
+          "text": "Đoàn rước từ đền Ỷ La về đền Hạ, đoàn từ đền Thượng qua sông Lô đến đền Hạ, cùng các nghi thức tế, dâng lễ, cầu bình an. Tục thờ Mẫu biểu đạt tình cảm, ước vọng cộng đồng; tìm hiểu tín ngưỡng không biến thành yêu cầu học sinh tham gia nghi lễ.",
+          "source": "TQ5, tr. 33"
+        },
+        {
+          "id": "ruoc-va-van-hoa",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq5-34-1.svg",
+              "caption": "Lễ rước Mẫu trong tư liệu",
+              "source": "TQ5",
+              "pdf": 34,
+              "bbox": [
+                144.84,
+                426.36,
+                352.92,
+                550.8
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-34-2.svg",
+              "caption": "Hoạt động văn hoá trong lễ hội",
+              "source": "TQ5",
+              "pdf": 34,
+              "bbox": [
+                377.4,
+                426.36,
+                583.44,
+                550.8
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "phan-hoi",
+          "type": "p",
+          "text": "Hoạt động hội có trò chơi, thể thao dân gian, giao lưu văn hoá, giới thiệu sản vật và ẩm thực. Lễ hội gắn đời sống tinh thần, đoàn kết, giao lưu và quảng bá quê hương; cần bảo vệ di tích, môi trường, giữ sự trang trọng.",
+          "source": "TQ5, tr. 33–34"
+        },
+        {
+          "id": "san-vat",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq5-35-1.svg",
+              "caption": "Sản vật và trang trí lễ hội",
+              "source": "TQ5",
+              "pdf": 35,
+              "bbox": [
+                134.64,
+                102.0,
+                332.52,
+                248.88
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-35-2.svg",
+              "caption": "Sản vật và trang trí lễ hội",
+              "source": "TQ5",
+              "pdf": 35,
+              "bbox": [
+                359.04,
+                102.0,
+                556.92,
+                248.88
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-36-1.svg",
+              "caption": "Lễ rước Mẫu trong tư liệu",
+              "source": "TQ5",
+              "pdf": 36,
+              "bbox": [
+                204.0,
+                408.0,
+                518.16,
+                607.92
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-hieu",
+          "type": "question",
+          "text": "Lễ hội tổ chức khi nào, liên quan những ngôi đền nào? Kể phần lễ, phần hội, sản vật và ý nghĩa; xác định mốc ghi danh theo nguồn.",
+          "source": "TQ5, tr. 34"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "tap-lam-huong-dan",
+          "type": "question",
+          "text": "Chọn hoạt động phù hợp để giới thiệu như trò chơi dân gian, trưng bày sản vật, nghệ thuật; chuẩn bị thẻ thông tin. Không diễn lại nghi lễ theo cách gây thiếu tôn trọng.",
+          "source": "TQ5, tr. 34–35"
+        },
+        {
+          "id": "phong-van",
+          "type": "question",
+          "text": "Đóng vai phóng viên hỏi về thời gian, nét nổi bật, ý nghĩa và việc nên, không nên làm khi dự hội; câu trả lời phải phân biệt điều có nguồn và cảm nhận cá nhân.",
+          "source": "TQ5, tr. 35"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "gia-dinh-cong-dong",
+          "type": "question",
+          "text": "Cùng người thân tìm hiểu một lễ hội địa phương, ghi nguồn, lịch âm, địa danh hiện tại, điều cần gìn giữ và việc em làm được.",
+          "source": "TQ5, tr. 35"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-lich",
+      "type": "single",
+      "q": "Thời gian truyền thống trong nguồn là gì?",
+      "options": [
+        "12–16 tháng 2 âm lịch",
+        "12–16 tháng 2 dương lịch",
+        "Bất cứ ngày nào cũng là lịch chính thức"
+      ],
+      "answer": 0,
+      "source": "TQ5, tr. 32",
+      "explain": "Nguồn dùng lịch âm; lịch năm cụ thể cần tra cứu."
+    },
+    {
+      "id": "quiz-ung-xu",
+      "type": "multiple",
+      "q": "Hành vi nào phù hợp?",
+      "options": [
+        "Giữ vệ sinh",
+        "Tôn trọng người thực hành nghi lễ",
+        "Tự viết lên hiện vật"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ5, tr. 35",
+      "explain": "Bảo vệ di tích và văn hoá cộng đồng."
+    }
+  ],
+  "assignment": {
+    "title": "Thẻ lễ hội và phỏng vấn",
+    "prompt": "Nộp thẻ giới thiệu hoặc kịch bản phỏng vấn; có lịch truyền thống, địa danh đã đối chiếu, ý nghĩa, nguồn và việc giữ gìn.",
+    "source": "TQ5, tr. 30–35",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq5-31-1.svg",
+    "caption": "Đền Hạ, hiện thuộc phường Minh Xuân",
+    "source": "TQ5",
+    "pdf": 31,
+    "bbox": [
+      206.04,
+      477.36,
+      497.76,
+      679.32
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ5.5",
+      "source_activity": "TQ5, tr. 30 · Kể tên lễ hội em biết; điều gì giúp phân biệt một lễ hội với một địa điểm thờ tự",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.5",
+      "source_activity": "TQ5, tr. 34 · Lễ hội tổ chức khi nào, liên quan những ngôi đền nào? Kể phần lễ, phần hội, sản ",
+      "target": "doc-hieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.5",
+      "source_activity": "TQ5, tr. 34–35 · Chọn hoạt động phù hợp để giới thiệu như trò chơi dân gian, trưng bày sản vật, n",
+      "target": "tap-lam-huong-dan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.5",
+      "source_activity": "TQ5, tr. 35 · Đóng vai phóng viên hỏi về thời gian, nét nổi bật, ý nghĩa và việc nên, không nê",
+      "target": "phong-van",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.5",
+      "source_activity": "TQ5, tr. 35 · Cùng người thân tìm hiểu một lễ hội địa phương, ghi nguồn, lịch âm, địa danh hiệ",
+      "target": "gia-dinh-cong-dong",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ]
+}

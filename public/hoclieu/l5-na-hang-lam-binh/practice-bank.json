@@ -1,0 +1,33 @@
+{
+  "questions": [
+    {
+      "id": "quiz-canh-quan",
+      "type": "multiple",
+      "q": "Cảnh quan nào có trong bài?",
+      "options": [
+        "Cọc Vài",
+        "Thác Khuổi Nhi",
+        "Đồng bằng sông Cửu Long"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ5, tr. 13",
+      "explain": "Hai cảnh quan được ảnh và nội dung giới thiệu."
+    },
+    {
+      "id": "quiz-so-loai",
+      "type": "single",
+      "q": "Vì sao không cộng riêng số dơi vào số thú của cùng bảng?",
+      "options": [
+        "Dơi thuộc nhóm thú, có thể đã tính trong tổng",
+        "Dơi là đá",
+        "Mọi số trong bảng luôn tách biệt"
+      ],
+      "answer": 0,
+      "source": "TQ5, tr. 12",
+      "explain": "Cần hiểu quan hệ giữa nhóm trước khi tính tổng."
+    }
+  ]
+}

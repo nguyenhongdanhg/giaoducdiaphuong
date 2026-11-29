@@ -1,0 +1,31 @@
+{
+  "lesson": "l5-tuc-ngu",
+  "images": [
+    {
+      "path": "assets/hg5-6-1.svg",
+      "caption": "Minh hoạ kinh nghiệm dân gian về thời tiết",
+      "source": "HG5",
+      "pdf": 6,
+      "bbox": [
+        41.01,
+        314.61,
+        497.7,
+        552.55
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-11-1.svg",
+      "caption": "Minh hoạ tình cảm gia đình",
+      "source": "HG5",
+      "pdf": 11,
+      "bbox": [
+        66.84,
+        330.36,
+        491.64,
+        603.96
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

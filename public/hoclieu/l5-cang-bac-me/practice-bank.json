@@ -1,0 +1,33 @@
+{
+  "questions": [
+    {
+      "id": "quiz-vai-tro",
+      "type": "single",
+      "q": "Giai đoạn 1939–1942 trong bài gắn với việc gì?",
+      "options": [
+        "Giam giữ tù chính trị",
+        "Khởi công mọi công trình hiện nay",
+        "Thành lập xã Bắc Mê mới"
+      ],
+      "answer": 0,
+      "source": "HG5, tr. 21",
+      "explain": "Đây là giai đoạn lịch sử, khác thời điểm xây đồn và sắp xếp hành chính."
+    },
+    {
+      "id": "quiz-bao-ton",
+      "type": "multiple",
+      "q": "Việc làm nào góp phần phát huy giá trị di tích?",
+      "options": [
+        "Tìm hiểu tư liệu",
+        "Giữ gìn hiện vật",
+        "Viết, khắc lên tường"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG5, tr. 22–23",
+      "explain": "Giữ di tích và học lịch sử có căn cứ."
+    }
+  ]
+}

@@ -720,6 +720,230 @@
       "enabled": true,
       "topic_id": "L4-amthuc",
       "order": 13
+    },
+    {
+      "key": "l5-tuc-ngu",
+      "grade": 5,
+      "group": "L5-vanhoc",
+      "title": "Tục ngữ trong đời sống quê hương",
+      "asset_path": "/hoclieu/l5-tuc-ngu/",
+      "renderer": "structured",
+      "replace_title_pattern": "Tục ngữ trong đời sống quê hương",
+      "source_units": [
+        "HG5.1"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L5-vanhoc",
+      "order": 1
+    },
+    {
+      "key": "l5-tet-ca",
+      "grade": 5,
+      "group": "L5-lehoi",
+      "title": "Tết cá của người Tày",
+      "asset_path": "/hoclieu/l5-tet-ca/",
+      "renderer": "structured",
+      "replace_title_pattern": "Tết cá của người Tày",
+      "source_units": [
+        "HG5.2"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L5-lehoi",
+      "order": 2
+    },
+    {
+      "key": "l5-cang-bac-me",
+      "grade": 5,
+      "group": "L5-ditich",
+      "title": "Di tích lịch sử Căng Bắc Mê",
+      "asset_path": "/hoclieu/l5-cang-bac-me/",
+      "renderer": "structured",
+      "replace_title_pattern": "Di tích lịch sử Căng Bắc Mê",
+      "source_units": [
+        "HG5.3"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L5-ditich",
+      "order": 3
+    },
+    {
+      "key": "l5-cao-nguyen-da",
+      "grade": 5,
+      "group": "L5-canhdep",
+      "title": "Cao nguyên đá Đồng Văn – di sản và cuộc sống",
+      "asset_path": "/hoclieu/l5-cao-nguyen-da/",
+      "renderer": "structured",
+      "replace_title_pattern": "Cao nguyên đá Đồng Văn – di sản và cuộc sống",
+      "source_units": [
+        "HG5.4"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L5-canhdep",
+      "order": 4
+    },
+    {
+      "key": "l5-san-pham-nong-nghiep",
+      "grade": 5,
+      "group": "L5-nongnghiep",
+      "title": "Sản phẩm nông nghiệp quê hương",
+      "asset_path": "/hoclieu/l5-san-pham-nong-nghiep/",
+      "renderer": "structured",
+      "replace_title_pattern": "Sản phẩm nông nghiệp quê hương",
+      "source_units": [
+        "HG5.5"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L5-nongnghiep",
+      "order": 5
+    },
+    {
+      "key": "l5-am-thuc",
+      "grade": 5,
+      "group": "L5-amthuc",
+      "title": "Món ăn truyền thống và trải nghiệm an toàn",
+      "asset_path": "/hoclieu/l5-am-thuc/",
+      "renderer": "structured",
+      "replace_title_pattern": "Món ăn truyền thống và trải nghiệm an toàn",
+      "source_units": [
+        "HG5.6"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L5-amthuc",
+      "order": 6
+    },
+    {
+      "key": "l5-nghe-lam-khen",
+      "grade": 5,
+      "group": "L5-nghe",
+      "title": "Nghề làm khèn của người Mông",
+      "asset_path": "/hoclieu/l5-nghe-lam-khen/",
+      "renderer": "structured",
+      "replace_title_pattern": "Nghề làm khèn của người Mông",
+      "source_units": [
+        "HG5.7"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L5-lang-nghe",
+      "order": 7
+    },
+    {
+      "key": "l5-tay-con-linh",
+      "grade": 5,
+      "group": "L5-baoton",
+      "title": "Tây Côn Lĩnh – giữ rừng và đa dạng sinh học",
+      "asset_path": "/hoclieu/l5-tay-con-linh/",
+      "renderer": "structured",
+      "replace_title_pattern": "Tây Côn Lĩnh – giữ rừng và đa dạng sinh học",
+      "source_units": [
+        "HG5.8"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L5-baoton",
+      "order": 8
+    },
+    {
+      "key": "l5-tu-hao-que-huong",
+      "grade": 5,
+      "group": "L5-quehuong",
+      "title": "Tự hào và giới thiệu quê hương",
+      "asset_path": "/hoclieu/l5-tu-hao-que-huong/",
+      "renderer": "structured",
+      "replace_title_pattern": "Tự hào và giới thiệu quê hương",
+      "source_units": [
+        "TQ5.1"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L5-quehuong",
+      "order": 9
+    },
+    {
+      "key": "l5-na-hang-lam-binh",
+      "grade": 5,
+      "group": "L5-baoton",
+      "title": "Na Hang – Lâm Bình: thiên nhiên và bảo tồn",
+      "asset_path": "/hoclieu/l5-na-hang-lam-binh/",
+      "renderer": "structured",
+      "replace_title_pattern": "Na Hang – Lâm Bình: thiên nhiên và bảo tồn",
+      "source_units": [
+        "TQ5.2"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L5-baoton",
+      "order": 10
+    },
+    {
+      "key": "l5-sinh-ca",
+      "grade": 5,
+      "group": "L5-nghethuat",
+      "title": "Tìm hiểu Sình ca của người Cao Lan",
+      "asset_path": "/hoclieu/l5-sinh-ca/",
+      "renderer": "structured",
+      "replace_title_pattern": "Tìm hiểu Sình ca của người Cao Lan",
+      "source_units": [
+        "TQ5.3"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L5-nghe-thuat",
+      "order": 11
+    },
+    {
+      "key": "l5-nghe-ren",
+      "grade": 5,
+      "group": "L5-nghe",
+      "title": "Nghề rèn và người thợ quê hương",
+      "asset_path": "/hoclieu/l5-nghe-ren/",
+      "renderer": "structured",
+      "replace_title_pattern": "Nghề rèn và người thợ quê hương",
+      "source_units": [
+        "TQ5.4"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L5-lang-nghe",
+      "order": 12
+    },
+    {
+      "key": "l5-le-hoi-den",
+      "grade": 5,
+      "group": "L5-lehoi",
+      "title": "Lễ hội đền Hạ, đền Thượng, đền Ỷ La",
+      "asset_path": "/hoclieu/l5-le-hoi-den/",
+      "renderer": "structured",
+      "replace_title_pattern": "Lễ hội đền Hạ, đền Thượng, đền Ỷ La",
+      "source_units": [
+        "TQ5.5"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L5-lehoi",
+      "order": 13
+    },
+    {
+      "key": "l5-tan-trao",
+      "grade": 5,
+      "group": "L5-ditich",
+      "title": "Tân Trào – địa chỉ lịch sử cách mạng",
+      "asset_path": "/hoclieu/l5-tan-trao/",
+      "renderer": "structured",
+      "replace_title_pattern": "Tân Trào – địa chỉ lịch sử cách mạng",
+      "source_units": [
+        "TQ5.6"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L5-ditich",
+      "order": 14
     }
   ]
 }

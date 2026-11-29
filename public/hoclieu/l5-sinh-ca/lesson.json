@@ -1,0 +1,366 @@
+{
+  "schema": 2,
+  "key": "l5-sinh-ca",
+  "grade": 5,
+  "title": "Tìm hiểu Sình ca của người Cao Lan",
+  "topic_id": "L5-nghe-thuat",
+  "category": "",
+  "subtitle": "Hiểu lời ca, người hát và không gian văn hoá.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ5",
+      "unit": "TQ5.3",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 5",
+      "pages": "16–22",
+      "pdf": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận biết nội dung, thể loại, hình thức, nhạc cụ và môi trường diễn xướng; góp phần giữ gìn dân ca.",
+          "source": "TQ5, tr. 16–22"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Kể một làn điệu dân ca em biết; khi có bản trình diễn được thầy cô lựa chọn, nghe và nêu cảm nhận. Không dùng giọng đọc văn bản thay giọng hát dân ca.",
+          "source": "TQ5, tr. 16"
+        },
+        {
+          "id": "giao-luu",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq5-17-1.svg",
+              "caption": "Giao lưu hát Sình ca",
+              "source": "TQ5",
+              "pdf": 17,
+              "bbox": [
+                220.32,
+                512.04,
+                479.4,
+                685.44
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "noi-dung",
+          "type": "p",
+          "text": "Sình ca là hình thức diễn xướng dân gian của người Cao Lan, gắn với thơ ca, truyện kể và đời sống. Nội dung có thiên nhiên, quê hương, lao động, tình cảm, tình yêu, kinh nghiệm ứng xử, lời ca về Đảng, Bác Hồ. Lời hát có thể giàu hình ảnh, cách nói kín đáo, sâu sắc.",
+          "source": "TQ5, tr. 16–17"
+        },
+        {
+          "id": "the-loai",
+          "type": "p",
+          "text": "Nguồn chia theo nội dung thành mừng năm mới, giao duyên, đám cưới, hát đố. Cách chia theo thời gian có Sình ca ban ngày và ban đêm; hai tiêu chí phân loại không loại trừ nhau. Tên gọi phiên âm ở sách cần nghe nghệ nhân khi tập phát âm, không đọc máy suy đoán.",
+          "source": "TQ5, tr. 17"
+        },
+        {
+          "id": "giao-duyen",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq5-18-1.svg",
+              "caption": "Sình ca Thsao bao trong tư liệu",
+              "source": "TQ5",
+              "pdf": 18,
+              "bbox": [
+                218.28,
+                518.16,
+                481.44,
+                614.04
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "bo-cuc",
+          "type": "p",
+          "text": "Bài thường có thơ bảy chữ, khổ bốn câu; có trường hợp mở bằng câu ít chữ và sử dụng tiếng đệm, luyến láy. Cụm hát có những bài đối nhau, lời mở, kết có thể gần nhau nhưng phần giữa thay đổi. Không coi mọi bài là một khuôn cứng giống nhau.",
+          "source": "TQ5, tr. 18"
+        },
+        {
+          "id": "nhac-cu",
+          "type": "p",
+          "text": "Sình ca có thể gắn với sáo và trống tang sành. Khi tìm hiểu, cần phân biệt nhạc cụ, giọng hát và bối cảnh, không kết luận mọi buổi hát đều có đủ mọi nhạc cụ.",
+          "source": "TQ5, tr. 18"
+        },
+        {
+          "id": "trong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq5-19-1.svg",
+              "caption": "Trống tang sành",
+              "source": "TQ5",
+              "pdf": 19,
+              "bbox": [
+                212.16,
+                401.88,
+                514.08,
+                585.48
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "moi-truong",
+          "type": "p",
+          "text": "Hát vào ngày xuân, đám cưới, mừng nhà mới, lao động và giao lưu; không gian có sân đình, nhà văn hoá, nhà dân, nơi sinh hoạt cộng đồng. Cách đối đáp, lời hát và người tham gia thay đổi theo dịp.",
+          "source": "TQ5, tr. 19"
+        },
+        {
+          "id": "bao-ton",
+          "type": "p",
+          "text": "Câu lạc bộ, nghệ nhân, gia đình, trường học sưu tầm, ghi chép, truyền dạy, tập hát và giao lưu. Muốn phát huy cần hiểu tiếng nói, ý nghĩa lời ca, tôn trọng người thực hành, ghi nguồn bản thu và được đồng ý khi ghi hình.",
+          "source": "TQ5, tr. 19–20"
+        },
+        {
+          "id": "cau-lac-bo-truyen-day",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq5-20-1.svg",
+              "caption": "Sinh hoạt câu lạc bộ Sình ca",
+              "source": "TQ5",
+              "pdf": 20,
+              "bbox": [
+                212.16,
+                471.24,
+                499.8,
+                683.4
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-21-1.svg",
+              "caption": "Truyền dạy hát Sình ca",
+              "source": "TQ5",
+              "pdf": 21,
+              "bbox": [
+                359.04,
+                95.88,
+                558.96,
+                240.72
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-hieu",
+          "type": "question",
+          "text": "Kể nội dung, các cách phân loại, đặc điểm thơ và nhạc cụ; người Cao Lan hát trong hoàn cảnh nào? Nêu việc giữ gìn, phát huy.",
+          "source": "TQ5, tr. 17–20"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "so-do",
+          "type": "question",
+          "text": "Vẽ sơ đồ tên gọi, nội dung, thể loại, bố cục, nhạc cụ, thời gian và không gian; sưu tầm, giới thiệu hoặc tập hát dưới sự hướng dẫn. Đọc phần lời ở tr. 21 trong sách đối chiếu nếu cần, không tự gọi bản đọc là bản trình diễn.",
+          "source": "TQ5, tr. 20–21"
+        },
+        {
+          "id": "van-hoa-ket-noi",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq5-22-1.svg",
+              "caption": "Múa giã cốm",
+              "source": "TQ5",
+              "pdf": 22,
+              "bbox": [
+                157.08,
+                542.64,
+                357.0,
+                691.56
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-22-2.svg",
+              "caption": "Múa chim gâu",
+              "source": "TQ5",
+              "pdf": 22,
+              "bbox": [
+                381.48,
+                542.64,
+                581.4,
+                691.56
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-23-1.svg",
+              "caption": "Hát ru con",
+              "source": "TQ5",
+              "pdf": 23,
+              "bbox": [
+                142.8,
+                120.36,
+                338.64,
+                265.2
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-23-2.svg",
+              "caption": "Múa xúc tép",
+              "source": "TQ5",
+              "pdf": 23,
+              "bbox": [
+                369.24,
+                120.36,
+                567.12,
+                265.2
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "truyen-thong",
+          "type": "question",
+          "text": "Tìm thêm hát ru, múa giã cốm, múa chim gâu, múa xúc tép và các sinh hoạt Cao Lan. Chọn biện pháp bảo tồn, lập kế hoạch nhỏ với người thực hiện và nguồn tư liệu.",
+          "source": "TQ5, tr. 21–22"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-dan-toc",
+      "type": "single",
+      "q": "Sình ca trong bài gắn với cộng đồng nào?",
+      "options": [
+        "Cao Lan",
+        "Mông",
+        "Dao"
+      ],
+      "answer": 0,
+      "source": "TQ5, tr. 16",
+      "explain": "Nguồn giới thiệu dân ca của người Cao Lan."
+    },
+    {
+      "id": "quiz-ghep-sinh-ca",
+      "type": "match",
+      "q": "Ghép yếu tố với ví dụ phù hợp.",
+      "items": [
+        "Nhạc cụ",
+        "Tiêu chí thời gian",
+        "Hoạt động bảo tồn"
+      ],
+      "choices": [
+        "Truyền dạy",
+        "Trống tang sành",
+        "Ban ngày, ban đêm"
+      ],
+      "answer": [
+        "1",
+        "2",
+        "0"
+      ],
+      "source": "TQ5, tr. 17–20",
+      "explain": "Phân biệt nhạc cụ, cách phân loại và việc gìn giữ."
+    }
+  ],
+  "assignment": {
+    "title": "Sơ đồ Sình ca",
+    "prompt": "Nộp sơ đồ, một dẫn chứng có nguồn và kế hoạch gìn giữ; nếu ghi âm thực hành, ghi người hát, bài hát, người hướng dẫn.",
+    "source": "TQ5, tr. 16–22",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq5-17-1.svg",
+    "caption": "Giao lưu hát Sình ca",
+    "source": "TQ5",
+    "pdf": 17,
+    "bbox": [
+      220.32,
+      512.04,
+      479.4,
+      685.44
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ5.3",
+      "source_activity": "TQ5, tr. 16 · Kể một làn điệu dân ca em biết; khi có bản trình diễn được thầy cô lựa chọn, ngh",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.3",
+      "source_activity": "TQ5, tr. 17–20 · Kể nội dung, các cách phân loại, đặc điểm thơ và nhạc cụ; người Cao Lan hát tron",
+      "target": "doc-hieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.3",
+      "source_activity": "TQ5, tr. 20–21 · Vẽ sơ đồ tên gọi, nội dung, thể loại, bố cục, nhạc cụ, thời gian và không gian; ",
+      "target": "so-do",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.3",
+      "source_activity": "TQ5, tr. 21–22 · Tìm thêm hát ru, múa giã cốm, múa chim gâu, múa xúc tép và các sinh hoạt Cao Lan",
+      "target": "truyen-thong",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ]
+}

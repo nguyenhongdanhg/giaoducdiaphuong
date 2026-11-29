@@ -1,0 +1,33 @@
+{
+  "questions": [
+    {
+      "id": "quiz-lich",
+      "type": "single",
+      "q": "Tết cá trong nguồn gắn với ngày nào?",
+      "options": [
+        "9 tháng 9 âm lịch",
+        "9 tháng 9 dương lịch",
+        "Ngày cố định của tháng 1 dương lịch"
+      ],
+      "answer": 0,
+      "source": "HG5, tr. 13",
+      "explain": "Nguồn dùng âm lịch; lịch tổ chức từng năm cần thông báo riêng."
+    },
+    {
+      "id": "quiz-gia-tri",
+      "type": "multiple",
+      "q": "Giá trị nào được bài nhấn mạnh?",
+      "options": [
+        "Biết ơn tổ tiên",
+        "Gắn với nghề lúa và cá",
+        "Xả rác xuống ruộng"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG5, tr. 17",
+      "explain": "Văn hoá gắn với cộng đồng và môi trường."
+    }
+  ]
+}

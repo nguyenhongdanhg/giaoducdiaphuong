@@ -1,0 +1,350 @@
+{
+  "schema": 2,
+  "key": "l5-na-hang-lam-binh",
+  "grade": 5,
+  "title": "Na Hang – Lâm Bình: thiên nhiên và bảo tồn",
+  "topic_id": "L5-baoton",
+  "category": "",
+  "subtitle": "Khám phá rừng, hồ và văn hoá bằng cách tham quan có trách nhiệm.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ5",
+      "unit": "TQ5.2",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 5",
+      "pages": "10–15",
+      "pdf": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận biết cảnh quan, sinh vật và văn hoá; giải thích ý nghĩa bảo tồn, du lịch có trách nhiệm.",
+          "source": "TQ5, tr. 10–15"
+        },
+        {
+          "id": "ho-nui",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq5-11-1.svg",
+              "caption": "Hồ và núi trong không gian Na Hang – Lâm Bình",
+              "source": "TQ5",
+              "pdf": 11,
+              "bbox": [
+                228.48,
+                550.8,
+                477.36,
+                687.48
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Đọc các tên Na Hang, Lâm Bình, Động Tiên, Núi Pác Tạ, thác Bản Ba trong hoạt động mở đầu; tên nào là cảnh quan, tên nào còn chỉ địa bàn lịch sử? Không dùng bài ghép huyện cũ để mô tả cơ cấu hành chính hiện nay.",
+          "source": "TQ5, tr. 10"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "khong-gian",
+          "type": "p",
+          "text": "Na Hang – Lâm Bình được nguồn giới thiệu với rừng nguyên sinh, hệ thống sông, hồ, núi đá, thác, hang và bản làng. Các số 16 xã, 61.349,11 ha, trên 21.000 ha rừng đặc dụng là phạm vi, chỉ tiêu khác nhau trong sách; chưa dùng chúng làm diện tích hay cơ cấu xã hiện tại.",
+          "source": "TQ5, tr. 11–12"
+        },
+        {
+          "id": "rung-sinh-vat",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq5-12-1.svg",
+              "caption": "Rừng nguyên sinh ở Na Hang – Lâm Bình",
+              "source": "TQ5",
+              "pdf": 12,
+              "bbox": [
+                228.48,
+                159.12,
+                495.72,
+                326.4
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-12-2.svg",
+              "caption": "Voọc mũi hếch trong tư liệu",
+              "source": "TQ5",
+              "pdf": 12,
+              "bbox": [
+                226.44,
+                518.16,
+                495.72,
+                693.6
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "sinh-hoc",
+          "type": "p",
+          "text": "Thảm rừng tạo nơi sống cho nhiều loài, nguồn giới thiệu voọc mũi hếch và các loài cần bảo vệ. Số loài thú, chim, bò sát, lưỡng cư, bướm, dơi được nêu là dữ liệu nguồn, các nhóm có thể bao hàm nhau; không cộng số dơi vào số thú để tạo tổng mới.",
+          "source": "TQ5, tr. 11–12"
+        },
+        {
+          "id": "ho-thac-hang",
+          "type": "p",
+          "text": "Hồ trong không gian hợp lưu sông Gâm, sông Năng gắn với núi và mặt nước; nguồn nêu dung tích khoảng hai tỉ m³ như số liệu tư liệu. Cọc Vài, thác Khuổi Nhi, Nặm Me, Khuổi Súng, hang Song Long, Phia Vài, Khuổi Pín, Nậm Thuổm là những ví dụ được giới thiệu. Khi lập hành trình cần tra địa điểm và điều kiện tham quan hiện tại.",
+          "source": "TQ5, tr. 12–14"
+        },
+        {
+          "id": "canh-quan-noi-bat",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq5-13-1.svg",
+              "caption": "Hồ và núi trong khu vực Na Hang – Lâm Bình",
+              "source": "TQ5",
+              "pdf": 13,
+              "bbox": [
+                165.24,
+                265.2,
+                526.32,
+                483.48
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-14-1.svg",
+              "caption": "Thắng cảnh Cọc Vài",
+              "source": "TQ5",
+              "pdf": 14,
+              "bbox": [
+                167.28,
+                106.08,
+                569.16,
+                352.92
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-14-2.svg",
+              "caption": "Thác Khuổi Nhi",
+              "source": "TQ5",
+              "pdf": 14,
+              "bbox": [
+                167.28,
+                420.24,
+                569.16,
+                679.32
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "van-hoa",
+          "type": "p",
+          "text": "Nguồn kể nơi cư trú của nhiều dân tộc, trong đó có Tày, Dao, Mông, Pà Thẻn, với bản làng, trang phục, tri thức sinh kế, nghi lễ và di tích. Bảo tồn thiên nhiên cần tôn trọng cả văn hoá, không gian sống, sinh kế người dân.",
+          "source": "TQ5, tr. 14"
+        },
+        {
+          "id": "hang-ban-lang-den",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq5-15-1.svg",
+              "caption": "Hang động trong tư liệu",
+              "source": "TQ5",
+              "pdf": 15,
+              "bbox": [
+                344.76,
+                102.0,
+                548.76,
+                389.64
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-15-2.svg",
+              "caption": "Bản làng người Dao Tiền ở Hồng Thái trong tư liệu",
+              "source": "TQ5",
+              "pdf": 15,
+              "bbox": [
+                201.96,
+                471.24,
+                503.88,
+                628.32
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq5-16-1.svg",
+              "caption": "Đền Pác Tạ trong tư liệu",
+              "source": "TQ5",
+              "pdf": 16,
+              "bbox": [
+                255.0,
+                102.0,
+                497.76,
+                271.32
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "xep-hang-di-san",
+          "type": "updated_evidence",
+          "title": "🏛️ Đối chiếu loại hình di sản",
+          "text": "Danh mục của Cục Di sản văn hoá xếp “Khu Bảo tồn thiên nhiên Na Hang – Lâm Bình” vào loại danh lam thắng cảnh, di tích quốc gia đặc biệt, theo Quyết định 1820/QĐ-TTg ngày 24/12/2018. Cần phân biệt hồ sơ xếp hạng danh thắng với chỉ tiêu quản lí rừng hoặc khu bảo tồn; không đồng nhất mọi số diện tích trong sách.",
+          "source_url": "https://dsvh.gov.vn/danh-muc-di-tich-quoc-gia-dac-biet-1752",
+          "source_name": "Cục Di sản văn hoá – Danh mục di tích quốc gia đặc biệt, mục 107",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "doc-hieu",
+          "type": "question",
+          "text": "Nêu điểm nổi bật của rừng, hồ, thác, hang và bản làng. Kể tên cảnh quan, giải thích một hành động bảo tồn thiên nhiên có liên quan đến đời sống cộng đồng.",
+          "source": "TQ5, tr. 14–15"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "so-do-duy",
+          "type": "question",
+          "text": "Vẽ sơ đồ thiên nhiên – sinh vật – văn hoá – bảo tồn. Thảo luận những việc phù hợp khi tham quan; hỏi người quản lí về tuyến, thời tiết, bảo hộ, không tự bơi hay vào hang.",
+          "source": "TQ5, tr. 15"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "quang-ba",
+          "type": "question",
+          "text": "Sưu tầm tài liệu và viết bài giới thiệu một cảnh đẹp; chia sẻ ý tưởng quảng bá du lịch đi cùng giữ môi trường. Cùng bạn, người thân thực hiện một việc bảo vệ môi trường nơi sống, ghi lại kết quả.",
+          "source": "TQ5, tr. 15"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-canh-quan",
+      "type": "multiple",
+      "q": "Cảnh quan nào có trong bài?",
+      "options": [
+        "Cọc Vài",
+        "Thác Khuổi Nhi",
+        "Đồng bằng sông Cửu Long"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ5, tr. 13",
+      "explain": "Hai cảnh quan được ảnh và nội dung giới thiệu."
+    },
+    {
+      "id": "quiz-so-loai",
+      "type": "single",
+      "q": "Vì sao không cộng riêng số dơi vào số thú của cùng bảng?",
+      "options": [
+        "Dơi thuộc nhóm thú, có thể đã tính trong tổng",
+        "Dơi là đá",
+        "Mọi số trong bảng luôn tách biệt"
+      ],
+      "answer": 0,
+      "source": "TQ5, tr. 12",
+      "explain": "Cần hiểu quan hệ giữa nhóm trước khi tính tổng."
+    }
+  ],
+  "assignment": {
+    "title": "Sơ đồ và bài giới thiệu cảnh đẹp",
+    "prompt": "Nộp sơ đồ hoặc bài viết kèm nguồn, địa danh đã tra cứu, điều chưa rõ và đề xuất bảo tồn.",
+    "source": "TQ5, tr. 10–15",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq5-14-1.svg",
+    "caption": "Thắng cảnh Cọc Vài",
+    "source": "TQ5",
+    "pdf": 14,
+    "bbox": [
+      167.28,
+      106.08,
+      569.16,
+      352.92
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ5.2",
+      "source_activity": "TQ5, tr. 10 · Đọc các tên Na Hang, Lâm Bình, Động Tiên, Núi Pác Tạ, thác Bản Ba trong hoạt độn",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.2",
+      "source_activity": "TQ5, tr. 14–15 · Nêu điểm nổi bật của rừng, hồ, thác, hang và bản làng. Kể tên cảnh quan, giải th",
+      "target": "doc-hieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.2",
+      "source_activity": "TQ5, tr. 15 · Vẽ sơ đồ thiên nhiên – sinh vật – văn hoá – bảo tồn. Thảo luận những việc phù hợ",
+      "target": "so-do-duy",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.2",
+      "source_activity": "TQ5, tr. 15 · Sưu tầm tài liệu và viết bài giới thiệu một cảnh đẹp; chia sẻ ý tưởng quảng bá d",
+      "target": "quang-ba",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Diện tích, phạm vi khu bảo tồn và danh thắng cần đối chiếu hồ sơ riêng; không chấm số diện tích chưa thống nhất."
+  ]
+}

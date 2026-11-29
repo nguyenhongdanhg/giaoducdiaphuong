@@ -1,0 +1,39 @@
+{
+  "questions": [
+    {
+      "id": "quiz-dan-toc",
+      "type": "single",
+      "q": "Sình ca trong bài gắn với cộng đồng nào?",
+      "options": [
+        "Cao Lan",
+        "Mông",
+        "Dao"
+      ],
+      "answer": 0,
+      "source": "TQ5, tr. 16",
+      "explain": "Nguồn giới thiệu dân ca của người Cao Lan."
+    },
+    {
+      "id": "quiz-ghep-sinh-ca",
+      "type": "match",
+      "q": "Ghép yếu tố với ví dụ phù hợp.",
+      "items": [
+        "Nhạc cụ",
+        "Tiêu chí thời gian",
+        "Hoạt động bảo tồn"
+      ],
+      "choices": [
+        "Truyền dạy",
+        "Trống tang sành",
+        "Ban ngày, ban đêm"
+      ],
+      "answer": [
+        "1",
+        "2",
+        "0"
+      ],
+      "source": "TQ5, tr. 17–20",
+      "explain": "Phân biệt nhạc cụ, cách phân loại và việc gìn giữ."
+    }
+  ]
+}

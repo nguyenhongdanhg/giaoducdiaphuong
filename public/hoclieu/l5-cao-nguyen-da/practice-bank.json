@@ -1,0 +1,37 @@
+{
+  "questions": [
+    {
+      "id": "quiz-gia-tri",
+      "type": "multiple",
+      "q": "Giá trị nào được bài giới thiệu?",
+      "options": [
+        "Địa chất",
+        "Văn hoá",
+        "Sinh thái",
+        "Chỉ có giá trị mua bán"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG5, tr. 28",
+      "explain": "Di sản có nhiều giá trị liên kết, còn có khảo cổ."
+    },
+    {
+      "id": "quiz-bao-ve",
+      "type": "tf",
+      "q": "Nhận xét về bảo tồn di sản.",
+      "items": [
+        "Được ghi danh thì vẫn cần bảo vệ.",
+        "Có thể lấy đá và viết lên vách để lưu niệm."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "HG5, tr. 29",
+      "explain": "Bảo tồn cần hành động có trách nhiệm."
+    }
+  ]
+}

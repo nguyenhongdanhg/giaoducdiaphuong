@@ -1,0 +1,323 @@
+{
+  "schema": 2,
+  "key": "l5-cao-nguyen-da",
+  "grade": 5,
+  "title": "Cao nguyên đá Đồng Văn – di sản và cuộc sống",
+  "topic_id": "L5-canhdep",
+  "category": "",
+  "subtitle": "Đọc đá, hiểu thiên nhiên và văn hoá cùng tạo nên di sản.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG5",
+      "unit": "HG5.4",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 5",
+      "pages": "24–29",
+      "pdf": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận biết đặc điểm địa hình, giá trị di sản và mối quan hệ giữa bảo tồn với đời sống cộng đồng; tập giới thiệu cảnh đẹp.",
+          "source": "HG5, tr. 24–29"
+        },
+        {
+          "id": "khoi-dong-canh-quan",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg5-24-1.svg",
+              "caption": "Cảnh quan cao nguyên đá trong ảnh mở đầu",
+              "source": "HG5",
+              "pdf": 24,
+              "bbox": [
+                42.52,
+                293.6,
+                259.95,
+                442.91
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-24-2.svg",
+              "caption": "Thung lũng và núi đá",
+              "source": "HG5",
+              "pdf": 24,
+              "bbox": [
+                278.63,
+                293.6,
+                496.06,
+                442.91
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-24-3.svg",
+              "caption": "Một cảnh quan đá trong nguồn",
+              "source": "HG5",
+              "pdf": 24,
+              "bbox": [
+                149.29,
+                484.88,
+                389.29,
+                644.96
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Mô tả núi, đá và thung lũng trong ảnh; em biết địa danh hay câu chuyện nào gắn với cao nguyên?",
+          "source": "HG5, tr. 24"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "pham-vi",
+          "type": "source_note",
+          "text": "Phạm vi trong sách trải trên bốn huyện Đồng Văn, Mèo Vạc, Yên Minh, Quản Bạ (theo địa danh cũ trước sáp nhập). Không coi toàn bộ phạm vi đó là bốn xã hiện nay cùng tên.",
+          "source": "HG5, tr. 25"
+        },
+        {
+          "id": "dia-hinh",
+          "type": "p",
+          "text": "Sách giới thiệu diện tích 2.345 km², độ cao trung bình khoảng 800–1.200 m, với địa hình đá vôi, vườn đá, rừng đá, hang động, đứt gãy và nếp uốn. Địa hình hiểm trở gắn với lịch sử địa chất lâu dài; khe núi và sông tạo những cảnh quan nổi bật.",
+          "source": "HG5, tr. 25–26"
+        },
+        {
+          "id": "dia-chat",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg5-25-1.svg",
+              "caption": "Đá vôi Cao nguyên đá Đồng Văn",
+              "source": "HG5",
+              "pdf": 25,
+              "bbox": [
+                42.0,
+                340.0,
+                261.0,
+                491.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-25-2.svg",
+              "caption": "Hoa trên cao nguyên đá",
+              "source": "HG5",
+              "pdf": 25,
+              "bbox": [
+                278.0,
+                340.0,
+                496.0,
+                491.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-25-3.svg",
+              "caption": "Hẻm Tu Sản và sông Nho Quế",
+              "source": "HG5",
+              "pdf": 25,
+              "bbox": [
+                149.0,
+                532.0,
+                389.0,
+                674.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doi-chieu-unesco",
+          "type": "updated_evidence",
+          "title": "🔎 Đối chiếu thông tin UNESCO",
+          "text": "Trang UNESCO giới thiệu lịch sử địa chất hơn 550 triệu năm, diện tích 234.500 ha và hẻm Tu Sản sâu khoảng 700–800 m, thuộc nhóm hẻm sâu ở Đông Nam Á. Trang này nêu đá vôi khoảng 60%, khác mức hơn 90% trong HG5; chưa dùng tỉ lệ đá vôi làm câu hỏi chấm tự động. Mốc 2010 trong sách nói về gia nhập mạng lưới công viên địa chất; trang UNESCO ghi 2015 ở mục Designation date, hai mốc cần phân biệt.",
+          "source_url": "https://www.unesco.org/en/iggp/dong-van-karst-plateau-unesco-global-geopark",
+          "source_name": "UNESCO – Dong Van Karst Plateau UNESCO Global Geopark",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "canh-quan-sinh-vat",
+          "type": "p",
+          "text": "Nguồn kể các vườn đá ở Khâu Vai, Lũng Pù, nếp uốn Cán Tỷ, đứt gãy Lao Và Chải, hang Rồng, Khố Mỷ, hang Én; những địa danh cụ thể cần tra cứu theo xã hiện tại khi lập hành trình. Sự khác biệt độ cao, khí hậu tạo nơi sống cho thực vật, thú, chim, bò sát và lưỡng cư; cảnh quan còn thay đổi theo mùa hoa, mùa sản xuất.",
+          "source": "HG5, tr. 26–27"
+        },
+        {
+          "id": "bon-gia-tri",
+          "type": "table",
+          "head": [
+            "Giá trị",
+            "Dẫn chứng để tìm hiểu"
+          ],
+          "rows": [
+            [
+              "Địa chất",
+              "Đá, địa tầng, hoá thạch phản ánh lịch sử Trái Đất."
+            ],
+            [
+              "Khảo cổ",
+              "Dấu tích cư trú, công cụ và di vật cho thấy con người sinh sống qua nhiều thời kì."
+            ],
+            [
+              "Sinh thái",
+              "Nơi lưu giữ nguồn gen, sinh cảnh và những loài cần bảo vệ."
+            ],
+            [
+              "Văn hoá",
+              "Đời sống của nhiều cộng đồng dân tộc, tri thức, lễ hội, tiếng nói, nghề và nghệ thuật."
+            ]
+          ],
+          "source": "HG5, tr. 28"
+        },
+        {
+          "id": "doc-hieu",
+          "type": "question",
+          "text": "Tìm ví dụ cho bốn giá trị. Cảnh quan ảnh hưởng sản xuất, đời sống, du lịch như thế nào? Chia sẻ cảm nhận, kể một truyền thuyết có nguồn nếu biết; phân biệt truyền thuyết với giải thích địa chất.",
+          "source": "HG5, tr. 27–29"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "ket-noi-di-san",
+          "type": "question",
+          "text": "Kể một địa danh của công viên, thu thập thông tin và chỉ ra giá trị. Trao đổi ý kiến: được ghi danh di sản rồi có còn phải bảo vệ không? Giải thích bằng việc làm cụ thể.",
+          "source": "HG5, tr. 29"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "huong-dan-vien",
+          "type": "question",
+          "text": "Chọn thuyết minh một nét đặc sắc hoặc viết 5–7 câu về việc em, bạn hay người thân có thể làm để bảo tồn; ghi nguồn ảnh, số liệu và địa danh đã đối chiếu.",
+          "source": "HG5, tr. 29"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-gia-tri",
+      "type": "multiple",
+      "q": "Giá trị nào được bài giới thiệu?",
+      "options": [
+        "Địa chất",
+        "Văn hoá",
+        "Sinh thái",
+        "Chỉ có giá trị mua bán"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG5, tr. 28",
+      "explain": "Di sản có nhiều giá trị liên kết, còn có khảo cổ."
+    },
+    {
+      "id": "quiz-bao-ve",
+      "type": "tf",
+      "q": "Nhận xét về bảo tồn di sản.",
+      "items": [
+        "Được ghi danh thì vẫn cần bảo vệ.",
+        "Có thể lấy đá và viết lên vách để lưu niệm."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "HG5, tr. 29",
+      "explain": "Bảo tồn cần hành động có trách nhiệm."
+    }
+  ],
+  "assignment": {
+    "title": "Thuyết minh di sản",
+    "prompt": "Nộp bài giới thiệu hoặc đoạn văn 5–7 câu, kèm nguồn và việc làm bảo tồn; không khẳng định số liệu đang mâu thuẫn.",
+    "source": "HG5, tr. 24–29",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg5-25-3.svg",
+    "caption": "Hẻm Tu Sản và sông Nho Quế",
+    "source": "HG5",
+    "pdf": 25,
+    "bbox": [
+      149.0,
+      532.0,
+      389.0,
+      674.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG5.4",
+      "source_activity": "HG5, tr. 24 · Mô tả núi, đá và thung lũng trong ảnh; em biết địa danh hay câu chuyện nào gắn v",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.4",
+      "source_activity": "HG5, tr. 27–29 · Tìm ví dụ cho bốn giá trị. Cảnh quan ảnh hưởng sản xuất, đời sống, du lịch như t",
+      "target": "doc-hieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.4",
+      "source_activity": "HG5, tr. 29 · Kể một địa danh của công viên, thu thập thông tin và chỉ ra giá trị. Trao đổi ý ",
+      "target": "ket-noi-di-san",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.4",
+      "source_activity": "HG5, tr. 29 · Chọn thuyết minh một nét đặc sắc hoặc viết 5–7 câu về việc em, bạn hay người thâ",
+      "target": "huong-dan-vien",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Tỉ lệ đá vôi HG5 và trang UNESCO khác nhau; không chấm tỉ lệ.",
+    "Không chuyển các huyện cũ thành xã cùng tên; không dùng số loài trong nguồn như điều tra hiện tại."
+  ]
+}

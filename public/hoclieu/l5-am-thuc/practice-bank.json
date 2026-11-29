@@ -1,0 +1,47 @@
+{
+  "questions": [
+    {
+      "id": "quiz-thang-den",
+      "type": "single",
+      "q": "Nguyên liệu chính làm viên thắng dền trong bài là gì?",
+      "options": [
+        "Bột nếp",
+        "Đá vôi",
+        "Hạt cà phê"
+      ],
+      "answer": 0,
+      "source": "HG5, tr. 38",
+      "explain": "Viên thắng dền làm bằng bột nếp."
+    },
+    {
+      "id": "quiz-an-toan",
+      "type": "tf",
+      "q": "Lựa chọn hoạt động phù hợp.",
+      "items": [
+        "Có thể tìm hiểu ấu tẩu qua tư liệu.",
+        "Học sinh nên tự thử nấu ấu tẩu theo mẹo dân gian."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "HG5, tr. 42; Bệnh viện Bãi Cháy, 30/6/2023",
+      "explain": "Chỉ tìm hiểu tư liệu; không tự chế biến củ độc."
+    },
+    {
+      "id": "quiz-nhan-dien-xoi",
+      "type": "single",
+      "q": "Ảnh tư liệu giới thiệu món nào?",
+      "image": "assets/hg5-37-5.svg",
+      "alt": "Các phần xôi có nhiều màu trên mâm",
+      "options": [
+        "Xôi ngũ sắc",
+        "Phở chua",
+        "Thắng dền"
+      ],
+      "answer": 0,
+      "source": "HG5, tr. 37, hình 6.5",
+      "explain": "Ảnh có các phần xôi màu khác nhau."
+    }
+  ]
+}

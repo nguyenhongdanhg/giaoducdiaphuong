@@ -1,0 +1,148 @@
+{
+  "lesson": "l5-tet-ca",
+  "images": [
+    {
+      "path": "assets/hg5-12-1.svg",
+      "caption": "Bắt cá chép ruộng trong Tết cá",
+      "source": "HG5",
+      "pdf": 12,
+      "bbox": [
+        41.51,
+        288.44,
+        263.07,
+        446.04
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-12-2.svg",
+      "caption": "Nghi lễ trong tư liệu",
+      "source": "HG5",
+      "pdf": 12,
+      "bbox": [
+        275.6,
+        288.52,
+        497.1,
+        446.06
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-12-3.svg",
+      "caption": "Cấp sắc của người Dao — ảnh so sánh mở đầu",
+      "source": "HG5",
+      "pdf": 12,
+      "bbox": [
+        41.34,
+        500.1,
+        263.13,
+        656.41
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-12-4.svg",
+      "caption": "Rước đàn trong lễ Khu Cù Tê của người La Chí — ảnh so sánh",
+      "source": "HG5",
+      "pdf": 12,
+      "bbox": [
+        275.49,
+        500.1,
+        497.06,
+        657.19
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-13-1.svg",
+      "caption": "Bắt cá chép ruộng trong Tết cá",
+      "source": "HG5",
+      "pdf": 13,
+      "bbox": [
+        148.13,
+        531.75,
+        384.7,
+        689.99
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-14-1.svg",
+      "caption": "Mâm cơm trong Tết cá",
+      "source": "HG5",
+      "pdf": 14,
+      "bbox": [
+        295.72,
+        511.2,
+        497.1,
+        668.49
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-16-1.svg",
+      "caption": "Thi đua cá",
+      "source": "HG5",
+      "pdf": 16,
+      "bbox": [
+        295.79,
+        74.57,
+        497.11,
+        232.87
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-16-2.svg",
+      "caption": "Thi gói bánh chưng nhân cá chép",
+      "source": "HG5",
+      "pdf": 16,
+      "bbox": [
+        41.51,
+        318.44,
+        263.07,
+        476.04
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-16-3.svg",
+      "caption": "Thi nướng cá chép ruộng",
+      "source": "HG5",
+      "pdf": 16,
+      "bbox": [
+        275.45,
+        318.45,
+        497.25,
+        476.13
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-16-4.svg",
+      "caption": "Hoạt động chế biến sản vật trong tư liệu",
+      "source": "HG5",
+      "pdf": 16,
+      "bbox": [
+        161.51,
+        518.44,
+        383.07,
+        676.04
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-18-1.svg",
+      "caption": "Gói bánh chưng nhân cá chép",
+      "source": "HG5",
+      "pdf": 18,
+      "bbox": [
+        292.64,
+        309.16,
+        500.59,
+        466.52
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

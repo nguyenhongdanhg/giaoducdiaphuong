@@ -1,0 +1,122 @@
+{
+  "lesson": "l5-sinh-ca",
+  "images": [
+    {
+      "path": "assets/tq5-17-1.svg",
+      "caption": "Giao lưu hát Sình ca",
+      "source": "TQ5",
+      "pdf": 17,
+      "bbox": [
+        220.32,
+        512.04,
+        479.4,
+        685.44
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-18-1.svg",
+      "caption": "Sình ca Thsao bao trong tư liệu",
+      "source": "TQ5",
+      "pdf": 18,
+      "bbox": [
+        218.28,
+        518.16,
+        481.44,
+        614.04
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-19-1.svg",
+      "caption": "Trống tang sành",
+      "source": "TQ5",
+      "pdf": 19,
+      "bbox": [
+        212.16,
+        401.88,
+        514.08,
+        585.48
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-20-1.svg",
+      "caption": "Sinh hoạt câu lạc bộ Sình ca",
+      "source": "TQ5",
+      "pdf": 20,
+      "bbox": [
+        212.16,
+        471.24,
+        499.8,
+        683.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-21-1.svg",
+      "caption": "Truyền dạy hát Sình ca",
+      "source": "TQ5",
+      "pdf": 21,
+      "bbox": [
+        359.04,
+        95.88,
+        558.96,
+        240.72
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-22-1.svg",
+      "caption": "Múa giã cốm",
+      "source": "TQ5",
+      "pdf": 22,
+      "bbox": [
+        157.08,
+        542.64,
+        357.0,
+        691.56
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-22-2.svg",
+      "caption": "Múa chim gâu",
+      "source": "TQ5",
+      "pdf": 22,
+      "bbox": [
+        381.48,
+        542.64,
+        581.4,
+        691.56
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-23-1.svg",
+      "caption": "Hát ru con",
+      "source": "TQ5",
+      "pdf": 23,
+      "bbox": [
+        142.8,
+        120.36,
+        338.64,
+        265.2
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq5-23-2.svg",
+      "caption": "Múa xúc tép",
+      "source": "TQ5",
+      "pdf": 23,
+      "bbox": [
+        369.24,
+        120.36,
+        567.12,
+        265.2
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "lesson": "l5-am-thuc",
+  "images": [
+    {
+      "path": "assets/hg5-37-1.svg",
+      "caption": "Thắng dền",
+      "source": "HG5",
+      "pdf": 37,
+      "bbox": [
+        42.72,
+        187.44,
+        261.74,
+        343.86
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-37-2.svg",
+      "caption": "Bánh tam giác mạch",
+      "source": "HG5",
+      "pdf": 37,
+      "bbox": [
+        275.35,
+        188.84,
+        497.17,
+        343.85
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-37-3.svg",
+      "caption": "Phở chua",
+      "source": "HG5",
+      "pdf": 37,
+      "bbox": [
+        41.51,
+        366.66,
+        263.02,
+        524.23
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-37-4.svg",
+      "caption": "Cháo ấu tẩu trong tư liệu",
+      "source": "HG5",
+      "pdf": 37,
+      "bbox": [
+        276.93,
+        366.5,
+        497.21,
+        524.26
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-37-5.svg",
+      "caption": "Xôi ngũ sắc",
+      "source": "HG5",
+      "pdf": 37,
+      "bbox": [
+        161.13,
+        546.24,
+        383.02,
+        704.22
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-38-1.svg",
+      "caption": "Những viên thắng dền nhiều màu",
+      "source": "HG5",
+      "pdf": 38,
+      "bbox": [
+        285.03,
+        259.54,
+        496.34,
+        409.79
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-38-2.svg",
+      "caption": "Bánh tam giác mạch hấp chín",
+      "source": "HG5",
+      "pdf": 38,
+      "bbox": [
+        285.23,
+        522.55,
+        496.23,
+        673.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-39-1.svg",
+      "caption": "Dây chuyền sản xuất bánh tam giác mạch giòn",
+      "source": "HG5",
+      "pdf": 39,
+      "bbox": [
+        285.0,
+        78.0,
+        496.0,
+        229.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-39-2.svg",
+      "caption": "Nguyên liệu minh hoạ phở chua",
+      "source": "HG5",
+      "pdf": 39,
+      "bbox": [
+        41.0,
+        436.0,
+        261.0,
+        587.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-39-3.svg",
+      "caption": "Nguyên liệu minh hoạ phở chua",
+      "source": "HG5",
+      "pdf": 39,
+      "bbox": [
+        277.0,
+        437.0,
+        497.0,
+        587.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-40-1.svg",
+      "caption": "Củ ấu tẩu – chỉ nhận diện tư liệu, không tự chế biến",
+      "source": "HG5",
+      "pdf": 40,
+      "bbox": [
+        285.08,
+        114.27,
+        496.37,
+        265.16
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-41-1.svg",
+      "caption": "Xôi ngũ sắc trong ngày lễ của người Tày",
+      "source": "HG5",
+      "pdf": 41,
+      "bbox": [
+        284.58,
+        344.53,
+        495.66,
+        494.75
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

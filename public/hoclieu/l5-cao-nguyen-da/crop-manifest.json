@@ -1,0 +1,83 @@
+{
+  "lesson": "l5-cao-nguyen-da",
+  "images": [
+    {
+      "path": "assets/hg5-24-1.svg",
+      "caption": "Cảnh quan cao nguyên đá trong ảnh mở đầu",
+      "source": "HG5",
+      "pdf": 24,
+      "bbox": [
+        42.52,
+        293.6,
+        259.95,
+        442.91
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-24-2.svg",
+      "caption": "Thung lũng và núi đá",
+      "source": "HG5",
+      "pdf": 24,
+      "bbox": [
+        278.63,
+        293.6,
+        496.06,
+        442.91
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-24-3.svg",
+      "caption": "Một cảnh quan đá trong nguồn",
+      "source": "HG5",
+      "pdf": 24,
+      "bbox": [
+        149.29,
+        484.88,
+        389.29,
+        644.96
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-25-1.svg",
+      "caption": "Đá vôi Cao nguyên đá Đồng Văn",
+      "source": "HG5",
+      "pdf": 25,
+      "bbox": [
+        42.0,
+        340.0,
+        261.0,
+        491.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-25-2.svg",
+      "caption": "Hoa trên cao nguyên đá",
+      "source": "HG5",
+      "pdf": 25,
+      "bbox": [
+        278.0,
+        340.0,
+        496.0,
+        491.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-25-3.svg",
+      "caption": "Hẻm Tu Sản và sông Nho Quế",
+      "source": "HG5",
+      "pdf": 25,
+      "bbox": [
+        149.0,
+        532.0,
+        389.0,
+        674.0
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

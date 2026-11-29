@@ -1,0 +1,33 @@
+{
+  "questions": [
+    {
+      "id": "quiz-shan",
+      "type": "single",
+      "q": "Tên “tuyết” của chè Shan tuyết gắn đặc điểm nào?",
+      "options": [
+        "Lớp lông trắng ở búp chè",
+        "Trộn tuyết vào trà",
+        "Búp chè luôn mọc dưới băng"
+      ],
+      "answer": 0,
+      "source": "HG5, tr. 32",
+      "explain": "Nguồn dùng hình ảnh tuyết để mô tả lớp lông trắng."
+    },
+    {
+      "id": "quiz-khao-sat",
+      "type": "multiple",
+      "q": "Khi ghi giá bán khảo sát, cần ghi gì?",
+      "options": [
+        "Thời điểm",
+        "Nguồn hoặc nơi bán",
+        "Tự đoán một con số"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG5, tr. 35–36",
+      "explain": "Giá biến đổi; cần nguồn và thời điểm để hiểu đúng."
+    }
+  ]
+}

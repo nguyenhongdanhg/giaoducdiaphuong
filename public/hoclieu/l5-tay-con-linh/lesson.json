@@ -1,0 +1,390 @@
+{
+  "schema": 2,
+  "key": "l5-tay-con-linh",
+  "grade": 5,
+  "title": "Tây Côn Lĩnh – giữ rừng và đa dạng sinh học",
+  "topic_id": "L5-baoton",
+  "category": "",
+  "subtitle": "Hiểu giá trị rừng, chọn việc làm bảo vệ thiên nhiên.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG5",
+      "unit": "HG5.8",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 5",
+      "pages": "48–54",
+      "pdf": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Tìm hiểu địa hình, hệ sinh thái, vai trò bảo vệ môi trường và sinh kế; lựa chọn hành vi bảo tồn.",
+          "source": "HG5, tr. 48–54"
+        },
+        {
+          "id": "canh-quan",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg5-48-1.svg",
+              "caption": "Bình minh trên đỉnh Tây Côn Lĩnh",
+              "source": "HG5",
+              "pdf": 48,
+              "bbox": [
+                42.0,
+                203.0,
+                238.0,
+                338.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-48-2.svg",
+              "caption": "Rừng nguyên sinh",
+              "source": "HG5",
+              "pdf": 48,
+              "bbox": [
+                41.0,
+                379.0,
+                239.0,
+                514.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-48-3.svg",
+              "caption": "Hoa đỗ quyên cổ thụ trong tư liệu",
+              "source": "HG5",
+              "pdf": 48,
+              "bbox": [
+                279.0,
+                202.0,
+                497.0,
+                511.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Em hiểu thế nào là khu bảo tồn thiên nhiên? Qua ảnh, em muốn tìm hiểu điều gì về Tây Côn Lĩnh?",
+          "source": "HG5, tr. 48"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "vi-tri-tu-nhien",
+          "type": "p",
+          "text": "Nguồn giới thiệu Tây Côn Lĩnh ở phía Bắc địa bàn Hà Giang cũ, diện tích khoảng 15.000 ha, đỉnh cao khoảng 2.428 m, địa hình núi cao, chia cắt mạnh, khí hậu mát và nhiều mưa. Phạm vi được sách mô tả trên địa bàn mười xã thuộc thành phố Hà Giang và các huyện Vị Xuyên, Hoàng Su Phì (theo địa danh cũ trước sáp nhập), không tương đương ba xã hiện nay cùng tên.",
+          "source": "HG5, tr. 49"
+        },
+        {
+          "id": "luoc-do-va-rung",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg5-49-1.svg",
+              "caption": "Lược đồ vị trí khu bảo tồn theo phạm vi Hà Giang cũ",
+              "source": "HG5",
+              "pdf": 49,
+              "bbox": [
+                45.71,
+                72.13,
+                500.53,
+                469.74
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-50-1.svg",
+              "caption": "Không gian rừng nhìn từ Tây Côn Lĩnh",
+              "source": "HG5",
+              "pdf": 50,
+              "bbox": [
+                42.16,
+                159.83,
+                496.42,
+                366.66
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "sinh-hoc",
+          "type": "p",
+          "text": "Rừng nguyên sinh và các sinh cảnh tạo nơi sống cho nhiều loài, gồm thực vật gỗ quý như pơ-mu, nghiến, động vật như gấu, voọc và tê tê được nguồn kể. Đa dạng sinh học cần được xem ở loài, nơi sống và quan hệ giữa sinh vật; không chỉ nhìn số lượng.",
+          "source": "HG5, tr. 50"
+        },
+        {
+          "id": "so-lieu-nguon",
+          "type": "source_note",
+          "text": "Sách nêu 796 loài thực vật, 54 loài quý hiếm, 49 loài trong Sách đỏ Việt Nam và 213 loài động vật; trong đó 36 loài quý hiếm, 24 loài được dẫn theo Sách đỏ Việt Nam 2007. Đây là số liệu trong nguồn, không phải điều tra năm 2026; không tự cộng các nhóm chồng lấn hoặc đổi phân hạng sang IUCN.",
+          "source": "HG5, tr. 50"
+        },
+        {
+          "id": "moi-truong",
+          "type": "p",
+          "text": "Rừng giữ nước đầu nguồn, hạn chế xói mòn, góp phần điều hoà khí hậu và bảo vệ nơi sống. Nguồn giới thiệu cộng đồng Dao, Tày, các giá trị văn hoá ở Lùng Tao, Cao Bồ và tiềm năng du lịch sinh thái gắn rừng, thác, chè cổ thụ, ruộng bậc thang. Phát triển du lịch cần đi cùng gìn giữ hệ sinh thái và đời sống người dân.",
+          "source": "HG5, tr. 50–51"
+        },
+        {
+          "id": "cao-bo",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Cao Bồ là một trong các xã không thực hiện sắp xếp được liệt kê ở khoản 112; có thể dùng tên xã Cao Bồ, tỉnh Tuyên Quang. Không dùng tên huyện Vị Xuyên trong nguồn như một cấp hành chính hiện nay.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, khoản 112",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "ruong-bac-thang",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg5-51-1.svg",
+              "caption": "Ruộng bậc thang trong khu vực Tây Côn Lĩnh",
+              "source": "HG5",
+              "pdf": 51,
+              "bbox": [
+                42.16,
+                442.21,
+                496.42,
+                675.99
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khao-sat",
+          "type": "question",
+          "text": "Theo tư liệu, hoàn thành phiếu: thực vật, động vật, số loài quý hiếm và nguồn thống kê; đánh dấu vai trò bảo vệ môi trường, duy trì loài, nơi sống và nguồn gen. Viết nhận xét, không gọi đây là kết quả khảo sát thực địa của em.",
+          "source": "HG5, tr. 52"
+        },
+        {
+          "id": "bao-ve",
+          "type": "p",
+          "text": "Săn bắt, khai thác trái phép, chặt phá, cháy rừng và rác gây nguy cơ cho rừng. Người dân, cơ quan và du khách cùng có trách nhiệm; học sinh tham gia tuyên truyền, không lấy mẫu sinh vật, không xả rác và báo người lớn khi thấy nguy cơ.",
+          "source": "HG5, tr. 53"
+        },
+        {
+          "id": "bao-ve-rung",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg5-53-1.svg",
+              "caption": "Tranh bảo vệ các loài chim",
+              "source": "HG5",
+              "pdf": 53,
+              "bbox": [
+                41.62,
+                246.46,
+                257.74,
+                431.22
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-53-2.svg",
+              "caption": "Tranh nhắc không chặt phá rừng",
+              "source": "HG5",
+              "pdf": 53,
+              "bbox": [
+                280.61,
+                246.48,
+                496.71,
+                431.23
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-53-3.svg",
+              "caption": "Rác nhựa trong rừng",
+              "source": "HG5",
+              "pdf": 53,
+              "bbox": [
+                41.61,
+                476.61,
+                257.62,
+                661.12
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-53-4.svg",
+              "caption": "Phối hợp phòng cháy, chữa cháy rừng trong tư liệu",
+              "source": "HG5",
+              "pdf": 53,
+              "bbox": [
+                280.53,
+                476.64,
+                496.64,
+                661.07
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "chu-thich-anh",
+          "type": "source_note",
+          "text": "Địa chỉ cuộc diễn tập ở hình 8.10 của HG5 tr. 53 ghi “Kim Liên”, chưa thống nhất với danh mục địa danh đã đối chiếu. Giữ ảnh làm tư liệu hoạt động phòng cháy, chưa khẳng định xã hiện nay của ảnh.",
+          "source": "HG5, tr. 53"
+        },
+        {
+          "id": "doc-hieu",
+          "type": "question",
+          "text": "Vị trí, địa hình ảnh hưởng đến thiên nhiên như thế nào? Nêu vai trò sinh học, môi trường, văn hoá và sinh kế; chỉ ra hành vi bảo vệ rừng trong ảnh.",
+          "source": "HG5, tr. 49–53"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "huong-dan-vien",
+          "type": "question",
+          "text": "Đóng vai hướng dẫn viên giới thiệu khu vực, nhắc việc du khách cần làm để không gây hại rừng.",
+          "source": "HG5, tr. 54"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "hanh-dong",
+          "type": "question",
+          "text": "Chọn tranh hoặc đoạn văn “Tây Côn Lĩnh trong mắt em”, áp phích bảo vệ rừng, hoặc việc bảo vệ môi trường nơi em sống; nêu đối tượng, cách làm và cách ghi nhận kết quả.",
+          "source": "HG5, tr. 54"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-vai-tro",
+      "type": "multiple",
+      "q": "Rừng góp phần gì?",
+      "options": [
+        "Giữ nước đầu nguồn",
+        "Bảo vệ nơi sống",
+        "Làm mất mọi loài sinh vật"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG5, tr. 50–51",
+      "explain": "Vai trò sinh thái gắn bảo vệ nước, đất và nơi sống."
+    },
+    {
+      "id": "quiz-du-lieu",
+      "type": "tf",
+      "q": "Đọc số liệu nguồn.",
+      "items": [
+        "Cần ghi thời điểm, nguồn khi dùng số loài.",
+        "Có thể gọi số liệu Sách đỏ 2007 là khảo sát năm 2026."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "HG5, tr. 50",
+      "explain": "Không thay thời điểm của dữ kiện."
+    }
+  ],
+  "assignment": {
+    "title": "Sản phẩm bảo vệ rừng",
+    "prompt": "Nộp phiếu đọc tư liệu và một sản phẩm truyền thông; ghi nguồn, thời điểm số liệu và hành vi phù hợp.",
+    "source": "HG5, tr. 48–54",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg5-48-2.svg",
+    "caption": "Rừng nguyên sinh",
+    "source": "HG5",
+    "pdf": 48,
+    "bbox": [
+      41.0,
+      379.0,
+      239.0,
+      514.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG5.8",
+      "source_activity": "HG5, tr. 48 · Em hiểu thế nào là khu bảo tồn thiên nhiên? Qua ảnh, em muốn tìm hiểu điều gì về",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.8",
+      "source_activity": "HG5, tr. 52 · Theo tư liệu, hoàn thành phiếu: thực vật, động vật, số loài quý hiếm và nguồn th",
+      "target": "khao-sat",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.8",
+      "source_activity": "HG5, tr. 49–53 · Vị trí, địa hình ảnh hưởng đến thiên nhiên như thế nào? Nêu vai trò sinh học, mô",
+      "target": "doc-hieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.8",
+      "source_activity": "HG5, tr. 54 · Đóng vai hướng dẫn viên giới thiệu khu vực, nhắc việc du khách cần làm để không ",
+      "target": "huong-dan-vien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.8",
+      "source_activity": "HG5, tr. 54 · Chọn tranh hoặc đoạn văn “Tây Côn Lĩnh trong mắt em”, áp phích bảo vệ rừng, hoặc",
+      "target": "hanh-dong",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Chưa xác minh địa danh Kim Liên trong chú thích hình 8.10; không gắn tọa độ suy đoán."
+  ]
+}

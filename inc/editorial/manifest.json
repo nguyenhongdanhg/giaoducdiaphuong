@@ -4073,7 +4073,7 @@
           "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "checked-against-source-chapter-openings-and-body-end",
       "checks": {
         "text": false,
         "media": false,
@@ -4116,13 +4116,9 @@
         {
           "pdf": 18,
           "side": ""
-        },
-        {
-          "pdf": 19,
-          "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "checked-against-source-chapter-openings-and-body-end",
       "checks": {
         "text": false,
         "media": false,
@@ -4139,6 +4135,10 @@
       "group": "L5-ditich",
       "segments": [
         {
+          "pdf": 19,
+          "side": ""
+        },
+        {
           "pdf": 20,
           "side": ""
         },
@@ -4153,17 +4153,9 @@
         {
           "pdf": 23,
           "side": ""
-        },
-        {
-          "pdf": 24,
-          "side": ""
-        },
-        {
-          "pdf": 25,
-          "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "checked-against-source-chapter-openings-and-body-end",
       "checks": {
         "text": false,
         "media": false,
@@ -4180,6 +4172,14 @@
       "group": "L5-canhdep",
       "segments": [
         {
+          "pdf": 24,
+          "side": ""
+        },
+        {
+          "pdf": 25,
+          "side": ""
+        },
+        {
           "pdf": 26,
           "side": ""
         },
@@ -4194,17 +4194,9 @@
         {
           "pdf": 29,
           "side": ""
-        },
-        {
-          "pdf": 30,
-          "side": ""
-        },
-        {
-          "pdf": 31,
-          "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "checked-against-source-chapter-openings-and-body-end",
       "checks": {
         "text": false,
         "media": false,
@@ -4220,6 +4212,14 @@
       "grade": 5,
       "group": "L5-nongnghiep",
       "segments": [
+        {
+          "pdf": 30,
+          "side": ""
+        },
+        {
+          "pdf": 31,
+          "side": ""
+        },
         {
           "pdf": 32,
           "side": ""
@@ -4239,17 +4239,9 @@
         {
           "pdf": 36,
           "side": ""
-        },
-        {
-          "pdf": 37,
-          "side": ""
-        },
-        {
-          "pdf": 38,
-          "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "checked-against-source-chapter-openings-and-body-end",
       "checks": {
         "text": false,
         "media": false,
@@ -4266,6 +4258,14 @@
       "group": "L5-amthuc",
       "segments": [
         {
+          "pdf": 37,
+          "side": ""
+        },
+        {
+          "pdf": 38,
+          "side": ""
+        },
+        {
           "pdf": 39,
           "side": ""
         },
@@ -4280,17 +4280,9 @@
         {
           "pdf": 42,
           "side": ""
-        },
-        {
-          "pdf": 43,
-          "side": ""
-        },
-        {
-          "pdf": 44,
-          "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "checked-against-source-chapter-openings-and-body-end",
       "checks": {
         "text": false,
         "media": false,
@@ -4307,6 +4299,14 @@
       "group": "L5-nghe",
       "segments": [
         {
+          "pdf": 43,
+          "side": ""
+        },
+        {
+          "pdf": 44,
+          "side": ""
+        },
+        {
           "pdf": 45,
           "side": ""
         },
@@ -4317,17 +4317,9 @@
         {
           "pdf": 47,
           "side": ""
-        },
-        {
-          "pdf": 48,
-          "side": ""
-        },
-        {
-          "pdf": 49,
-          "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "checked-against-source-chapter-openings-and-body-end",
       "checks": {
         "text": false,
         "media": false,
@@ -4343,6 +4335,14 @@
       "grade": 5,
       "group": "L5-baoton",
       "segments": [
+        {
+          "pdf": 48,
+          "side": ""
+        },
+        {
+          "pdf": 49,
+          "side": ""
+        },
         {
           "pdf": 50,
           "side": ""
@@ -4362,13 +4362,9 @@
         {
           "pdf": 54,
           "side": ""
-        },
-        {
-          "pdf": 55,
-          "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "checked-against-source-chapter-openings-and-body-end",
       "checks": {
         "text": false,
         "media": false,
@@ -4405,7 +4401,7 @@
           "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "checked-against-source-chapter-openings-and-body-end",
       "checks": {
         "text": false,
         "media": false,
@@ -4446,7 +4442,7 @@
           "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "checked-against-source-chapter-openings-and-body-end",
       "checks": {
         "text": false,
         "media": false,
@@ -4491,7 +4487,7 @@
           "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "checked-against-source-chapter-openings-and-body-end",
       "checks": {
         "text": false,
         "media": false,
@@ -4536,7 +4532,7 @@
           "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "checked-against-source-chapter-openings-and-body-end",
       "checks": {
         "text": false,
         "media": false,
@@ -4577,7 +4573,7 @@
           "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "checked-against-source-chapter-openings-and-body-end",
       "checks": {
         "text": false,
         "media": false,
@@ -4616,25 +4612,9 @@
         {
           "pdf": 42,
           "side": ""
-        },
-        {
-          "pdf": 43,
-          "side": ""
-        },
-        {
-          "pdf": 44,
-          "side": ""
-        },
-        {
-          "pdf": 45,
-          "side": ""
-        },
-        {
-          "pdf": 46,
-          "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "checked-against-source-chapter-openings-and-body-end",
       "checks": {
         "text": false,
         "media": false,

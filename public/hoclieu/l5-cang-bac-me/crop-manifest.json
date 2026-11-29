@@ -1,0 +1,57 @@
+{
+  "lesson": "l5-cang-bac-me",
+  "images": [
+    {
+      "path": "assets/hg5-19-1.svg",
+      "caption": "Cổng di tích Căng Bắc Mê",
+      "source": "HG5",
+      "pdf": 19,
+      "bbox": [
+        41.44,
+        191.26,
+        497.18,
+        465.33
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-20-1.svg",
+      "caption": "Vị trí di tích trên lược đồ Hà Giang trước sáp nhập",
+      "source": "HG5",
+      "pdf": 20,
+      "bbox": [
+        40.28,
+        82.38,
+        497.9,
+        477.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-21-1.svg",
+      "caption": "Phù điêu tưởng niệm tại Căng Bắc Mê",
+      "source": "HG5",
+      "pdf": 21,
+      "bbox": [
+        162.14,
+        392.08,
+        389.25,
+        553.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg5-22-1.svg",
+      "caption": "Sơ đồ cấu trúc Căng Bắc Mê trong nguồn",
+      "source": "HG5",
+      "pdf": 22,
+      "bbox": [
+        295.94,
+        197.47,
+        497.69,
+        354.71
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

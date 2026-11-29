@@ -1,0 +1,382 @@
+{
+  "schema": 2,
+  "key": "l5-tet-ca",
+  "grade": 5,
+  "title": "Tết cá của người Tày",
+  "topic_id": "L5-lehoi",
+  "category": "",
+  "subtitle": "Tìm hiểu lễ tết qua câu chuyện, ruộng lúa và tình thân.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG5",
+      "unit": "HG5.2",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 5",
+      "pages": "12–18",
+      "pdf": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Tìm hiểu thời gian, câu chuyện, hoạt động và ý nghĩa Tết cá; đề xuất cách giữ gìn văn hoá gắn với môi trường.",
+          "source": "HG5, tr. 12–18"
+        },
+        {
+          "id": "phong-tuc-khoi-dong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg5-12-1.svg",
+              "caption": "Bắt cá chép ruộng trong Tết cá",
+              "source": "HG5",
+              "pdf": 12,
+              "bbox": [
+                41.51,
+                288.44,
+                263.07,
+                446.04
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-12-2.svg",
+              "caption": "Nghi lễ trong tư liệu",
+              "source": "HG5",
+              "pdf": 12,
+              "bbox": [
+                275.6,
+                288.52,
+                497.1,
+                446.06
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-12-3.svg",
+              "caption": "Cấp sắc của người Dao — ảnh so sánh mở đầu",
+              "source": "HG5",
+              "pdf": 12,
+              "bbox": [
+                41.34,
+                500.1,
+                263.13,
+                656.41
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-12-4.svg",
+              "caption": "Rước đàn trong lễ Khu Cù Tê của người La Chí — ảnh so sánh",
+              "source": "HG5",
+              "pdf": 12,
+              "bbox": [
+                275.49,
+                500.1,
+                497.06,
+                657.19
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Nhận diện các phong tục trong ảnh mở đầu, kể một phong tục mà em biết. Những hoạt động nào đã có chú thích, điều nào cần tìm hiểu thêm?",
+          "source": "HG5, tr. 12"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "mau-due",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Mậu Duệ hiện là xã thuộc tỉnh Tuyên Quang. Khoản 58 quy định hợp nhất Ngam La, Mậu Long và Mậu Duệ thành xã Mậu Duệ. Phạm vi xã mới rộng hơn địa bàn Mậu Duệ được sách mô tả.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, khoản 58",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "thoi-gian-ten-goi",
+          "type": "p",
+          "text": "Tết cá còn gọi là Khẩu Ràng, nghĩa là cơm mới, gắn với cộng đồng Tày ở Mậu Duệ, vào ngày 9 tháng 9 âm lịch trong lịch truyền thống. Sách kể hai anh em Nguyễn Viễn Rịch và Nguyễn Viễn Quang dẫn người Tày đến khai phá, trồng lúa, nuôi cá chép; đây là câu chuyện nguồn gốc lễ tết được truyền lại.",
+          "source": "HG5, tr. 13"
+        },
+        {
+          "id": "ca-chep",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg5-13-1.svg",
+              "caption": "Bắt cá chép ruộng trong Tết cá",
+              "source": "HG5",
+              "pdf": 13,
+              "bbox": [
+                148.13,
+                531.75,
+                384.7,
+                689.99
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "nghi-le",
+          "type": "p",
+          "text": "Gia đình dâng cơm mới, sản vật và món cá để tưởng nhớ tổ tiên, cảm tạ các lực lượng tự nhiên theo tín ngưỡng cộng đồng, cầu sức khoẻ, mùa màng và vật nuôi phát triển. Sách mô tả mâm cúng thường có năm bát, năm đôi đũa, năm chén; người làm lễ khấn bằng tiếng Tày. Cách thực hiện khác nhau theo gia đình; tìm hiểu văn hoá không đồng nghĩa học sinh phải thực hành nghi lễ.",
+          "source": "HG5, tr. 14–15"
+        },
+        {
+          "id": "mam-com",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg5-14-1.svg",
+              "caption": "Mâm cơm trong Tết cá",
+              "source": "HG5",
+              "pdf": 14,
+              "bbox": [
+                295.72,
+                511.2,
+                497.1,
+                668.49
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "sinh-hoat",
+          "type": "p",
+          "text": "Cùng với lễ cúng là thăm hỏi, sum họp và hát Cọi. Hoạt động cộng đồng trong ảnh gồm đua cá, bắt cá ruộng, gói bánh chưng nhân cá, nướng cá và giới thiệu sản vật. Các mục đồ uống có cồn hoặc món cá sống trong nguồn chỉ là tư liệu về sinh hoạt, không đưa thành nhiệm vụ sử dụng, chế biến cho học sinh.",
+          "source": "HG5, tr. 15–16"
+        },
+        {
+          "id": "hoat-dong-cong-dong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg5-16-1.svg",
+              "caption": "Thi đua cá",
+              "source": "HG5",
+              "pdf": 16,
+              "bbox": [
+                295.79,
+                74.57,
+                497.11,
+                232.87
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-16-2.svg",
+              "caption": "Thi gói bánh chưng nhân cá chép",
+              "source": "HG5",
+              "pdf": 16,
+              "bbox": [
+                41.51,
+                318.44,
+                263.07,
+                476.04
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-16-3.svg",
+              "caption": "Thi nướng cá chép ruộng",
+              "source": "HG5",
+              "pdf": 16,
+              "bbox": [
+                275.45,
+                318.45,
+                497.25,
+                476.13
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-16-4.svg",
+              "caption": "Hoạt động chế biến sản vật trong tư liệu",
+              "source": "HG5",
+              "pdf": 16,
+              "bbox": [
+                161.51,
+                518.44,
+                383.07,
+                676.04
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg5-18-1.svg",
+              "caption": "Gói bánh chưng nhân cá chép",
+              "source": "HG5",
+              "pdf": 18,
+              "bbox": [
+                292.64,
+                309.16,
+                500.59,
+                466.52
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "moc-di-san",
+          "type": "source_note",
+          "text": "Nguồn ghi Tết cá được đưa vào Danh mục di sản văn hoá phi vật thể quốc gia theo Quyết định 3247/QĐ-BVHTTDL ngày 16/9/2016. Chi tiết trước năm 2023 tổ chức theo xã, từ năm 2023 theo quy mô huyện Yên Minh phản ánh cơ cấu trước sắp xếp, không phải tên cấp tổ chức hiện hành.",
+          "source": "HG5, tr. 14, 16"
+        },
+        {
+          "id": "gia-tri",
+          "type": "p",
+          "text": "Tết cá gắn với lịch sử khai phá, nghề trồng lúa và nuôi cá, tình cảm gia đình và gắn kết cộng đồng. Giữ văn hoá đồng thời bảo vệ ruộng nước, rừng và nguồn nước, điều kiện sinh sống của cá và các sinh vật.",
+          "source": "HG5, tr. 17"
+        },
+        {
+          "id": "doc-hieu",
+          "type": "question",
+          "text": "Tết cá còn có tên gì, diễn ra theo lịch nào? Phân biệt phần nghi lễ và sinh hoạt cộng đồng; giải thích ý nghĩa, những giá trị cần gìn giữ.",
+          "source": "HG5, tr. 13–17"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "so-do",
+          "type": "question",
+          "text": "Lập sơ đồ các hoạt động Tết cá. Chọn hoạt động em quan tâm, nêu nội dung, người tham gia, ý nghĩa và điều thú vị; không biến mô tả công cụ đua cá hoặc chế biến thành hướng dẫn tự làm.",
+          "source": "HG5, tr. 18"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "gioi-thieu",
+          "type": "question",
+          "text": "Chọn sưu tầm hình, bài viết, video có nguồn về một phong tục; hoặc làm hướng dẫn viên giới thiệu Tết cá. Kèm một việc bảo vệ môi trường, tôn trọng văn hoá, giữ an toàn khi tham quan.",
+          "source": "HG5, tr. 17–18"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-lich",
+      "type": "single",
+      "q": "Tết cá trong nguồn gắn với ngày nào?",
+      "options": [
+        "9 tháng 9 âm lịch",
+        "9 tháng 9 dương lịch",
+        "Ngày cố định của tháng 1 dương lịch"
+      ],
+      "answer": 0,
+      "source": "HG5, tr. 13",
+      "explain": "Nguồn dùng âm lịch; lịch tổ chức từng năm cần thông báo riêng."
+    },
+    {
+      "id": "quiz-gia-tri",
+      "type": "multiple",
+      "q": "Giá trị nào được bài nhấn mạnh?",
+      "options": [
+        "Biết ơn tổ tiên",
+        "Gắn với nghề lúa và cá",
+        "Xả rác xuống ruộng"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG5, tr. 17",
+      "explain": "Văn hoá gắn với cộng đồng và môi trường."
+    }
+  ],
+  "assignment": {
+    "title": "Giới thiệu Tết cá",
+    "prompt": "Nộp sơ đồ hoặc bài giới thiệu có nguồn; nêu hoạt động và ý nghĩa, một việc góp phần bảo tồn.",
+    "source": "HG5, tr. 12–18",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg5-13-1.svg",
+    "caption": "Bắt cá chép ruộng trong Tết cá",
+    "source": "HG5",
+    "pdf": 13,
+    "bbox": [
+      148.13,
+      531.75,
+      384.7,
+      689.99
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG5.2",
+      "source_activity": "HG5, tr. 12 · Nhận diện các phong tục trong ảnh mở đầu, kể một phong tục mà em biết. Những hoạ",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.2",
+      "source_activity": "HG5, tr. 13–17 · Tết cá còn có tên gì, diễn ra theo lịch nào? Phân biệt phần nghi lễ và sinh hoạt",
+      "target": "doc-hieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.2",
+      "source_activity": "HG5, tr. 18 · Lập sơ đồ các hoạt động Tết cá. Chọn hoạt động em quan tâm, nêu nội dung, người ",
+      "target": "so-do",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.2",
+      "source_activity": "HG5, tr. 17–18 · Chọn sưu tầm hình, bài viết, video có nguồn về một phong tục; hoặc làm hướng dẫn",
+      "target": "gioi-thieu",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ]
+}
