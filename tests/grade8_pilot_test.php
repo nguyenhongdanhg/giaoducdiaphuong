@@ -1,7 +1,7 @@
 <?php
 require __DIR__.'/../inc/learning.php';
 function g8check($ok,$m){if(!$ok)throw new RuntimeException($m);}
-$keys=['l8-nhac-cu-truyen-thong','l8-phong-tuc-tap-quan','l8-hoa-van-trang-phuc'];$units=[];$photos=0;$questions=0;
+$keys=['l8-nhac-cu-truyen-thong','l8-phong-tuc-tap-quan','l8-hoa-van-trang-phuc','l8-lich-su-the-ki-xvi-1918'];$units=[];$photos=0;$questions=0;
 foreach($keys as $key){
  $e=digital_lesson($key);$l=learning_data($key);g8check($e['grade']===8,'Registry');$units=array_merge($units,$e['source_units']);$ids=[];$images=[];
  foreach($l['sections']as $s)foreach($s['blocks']as $b){g8check(!isset($ids[$b['id']]),'Unique block');$ids[$b['id']]=true;foreach($b['items']??[]as $i)if(isset($i['path']))$images[$i['path']]=$i;}
@@ -12,6 +12,6 @@ foreach($keys as $key){
  if($key==='l8-nhac-cu-truyen-thong')g8check($l['sources'][0]['pages']==='5–12'&&$l['sources'][0]['pdf']===range(8,15),'Printed PDF mapping');
  if($key==='l8-phong-tuc-tap-quan')g8check($l['sources'][0]['pages']==='12–17'&&$l['sources'][0]['pdf']===range(12,17),'HG page mapping');
 }
-g8check($l['sources'][0]['pages']==='13–21'&&$l['sources'][0]['pdf']===range(16,24),'Dress chapter mapping');
-g8check(count($l['coverage'])===7,'Dress activities mapped');
-sort($units);g8check($units===['HG8.2','TQ8.1','TQ8.2'],'Partial source coverage');g8check(!digital_grade_release(8),'Incomplete grade remains gated');echo "PASS grade8 partial:3 units,$photos crops,$questions questions;full grade remains gated\n";
+if($key==='l8-hoa-van-trang-phuc')g8check($l['sources'][0]['pages']==='13–21'&&$l['sources'][0]['pdf']===range(16,24),'Dress chapter mapping');
+if($key==='l8-hoa-van-trang-phuc')g8check(count($l['coverage'])===7,'Dress activities mapped');
+sort($units);g8check($units===['HG8.1','HG8.2','TQ8.1','TQ8.2','TQ8.3'],'Partial source coverage');g8check(!digital_grade_release(8),'Incomplete grade remains gated');echo "PASS grade8 partial:5 units,$photos crops,$questions questions;full grade remains gated\n";

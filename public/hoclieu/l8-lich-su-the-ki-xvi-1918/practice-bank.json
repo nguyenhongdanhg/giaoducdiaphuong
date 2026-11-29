@@ -1,0 +1,73 @@
+{
+  "questions": [
+    {
+      "id": "quiz-con-nuoc",
+      "type": "single",
+      "q": "Theo tư liệu cọn nước, vì sao bánh xe hữu ích?",
+      "options": [
+        "Nâng nước suối lên máng tưới ruộng cao",
+        "Tạo ra khoáng sản",
+        "Xác định ranh giới tỉnh"
+      ],
+      "answer": 0,
+      "source": "TQ8, tr. 25–26 (PDF28–29)",
+      "explain": "Sức nước làm quay bánh xe, đưa ống nước lên cao."
+    },
+    {
+      "id": "quiz-so-lieu",
+      "type": "tf",
+      "q": "Đánh giá cách dùng dữ liệu.",
+      "items": [
+        "Có thể cộng8 và43 đồn điền thành hiện trạng tỉnh mới.",
+        "Số liệu phải giữ mốc, phạm vi và nguồn."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "HG8, tr. 9; TQ8, tr. 25 (PDF28)",
+      "explain": "Khác phạm vi thống kê và thời kì, không cộng cơ học."
+    },
+    {
+      "id": "quiz-su-lieu",
+      "type": "multiple",
+      "q": "Chọn việc phù hợp khi làm hồ sơ lịch sử.",
+      "options": [
+        "Giữ tên đơn vị theo thời kì",
+        "Đánh dấu mốc mâu thuẫn chờ kiểm tra",
+        "Đổi huyện xưa thành xã cùng tên để đồng bộ"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG8, tr. 6–11; TQ8, tr. 23–31 (PDF26–34)",
+      "explain": "Cần phân biệt phạm vi lịch sử và hành chính hiện nay."
+    },
+    {
+      "id": "quiz-ghep-nguon",
+      "type": "match",
+      "q": "Ghép loại tư liệu với cách khai thác phù hợp.",
+      "items": [
+        "Lược đồ thời Nguyễn",
+        "Hồi kí Vừ Mí Kẻ",
+        "Sơ đồ khởi nghĩa",
+        "Bảng luyện tập"
+      ],
+      "choices": [
+        "So sánh các mặt qua hai giai đoạn",
+        "Đọc địa giới trong bối cảnh lịch sử",
+        "Xếp mốc, lãnh đạo, địa bàn theo nguồn",
+        "Đọc trải nghiệm được kể, không coi là tổng điều tra"
+      ],
+      "answer": [
+        "1",
+        "3",
+        "2",
+        "0"
+      ],
+      "source": "HG8, tr. 9–11; TQ8, tr. 23,30 (PDF26,33)",
+      "explain": "Mỗi loại tư liệu có khả năng và giới hạn riêng."
+    }
+  ]
+}

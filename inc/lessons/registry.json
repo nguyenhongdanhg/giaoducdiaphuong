@@ -1495,6 +1495,23 @@
       "enabled": true,
       "topic_id": "L8-trangphuc",
       "order": 3
+    },
+    {
+      "key": "l8-lich-su-the-ki-xvi-1918",
+      "grade": 8,
+      "group": "L8-lichsu",
+      "title": "Quê hương từ thế kỉ XVI đến đầu thế kỉ XX",
+      "asset_path": "/hoclieu/l8-lich-su-the-ki-xvi-1918/",
+      "renderer": "structured",
+      "replace_title_pattern": "Quê hương từ thế kỉ XVI đến đầu thế kỉ XX",
+      "source_units": [
+        "HG8.1",
+        "TQ8.3"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L8-lichsu",
+      "order": 4
     }
   ]
 }

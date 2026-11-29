@@ -5,12 +5,15 @@
   "completed_lessons": [
     "l8-nhac-cu-truyen-thong",
     "l8-phong-tuc-tap-quan",
-    "l8-hoa-van-trang-phuc"
+    "l8-hoa-van-trang-phuc",
+    "l8-lich-su-the-ki-xvi-1918"
   ],
   "completed_source_units": [
     "TQ8.1",
     "HG8.2",
-    "TQ8.2"
+    "TQ8.2",
+    "HG8.1",
+    "TQ8.3"
   ],
   "total_source_units": 20,
   "sources": [
@@ -31,17 +34,22 @@
     "Marriage activity compared with official Gazette Law52/2014 Article5,8,9; four-or-more generations not blanket prohibited. No personal legal conclusions auto-graded.",
     "Rituals treated as contextual descriptions, no mandatory participation or medical claims copied.",
     "TQ8 PDF16–24 OCR fully read; chapter contact sheet and individual PDF18–21,23 inspected, plus PDF16 for corrected opening crops. All21 illustration crops visually reviewed in contact sheet.",
-    "Five community examples retain techniques, placement, meanings, comparison, writing, inquiry, preservation and group presentation activities. Source2019 heritage claim awaits original decision; not an automatic quiz answer."
+    "Five community examples retain techniques, placement, meanings, comparison, writing, inquiry, preservation and group presentation activities. Source2019 heritage claim awaits original decision; not an automatic quiz answer.",
+    "HG8 PDF5–11 and TQ8 PDF25–34 OCR fully read; both complete chapter contact sheets inspected. Individual scans HG8 PDF8,10,11 and TQ8 PDF25,26,28,30,33 checked for diagrams, map, tables, captions and OCR corrections. Eight selected figure crops reviewed visually.",
+    "Merged parallel nineteenth-century themes, preserving HG-only XVI–XVIII extension, all four HG documentary extracts as attributed summaries, source tables, diagram chronology, and separate regional examples.",
+    "Unresolved historical statements retained in source notes, excluded from scored questions: military administrative chronology, prison century,1831/1835, treaty sequence, Nho education claim, Tuấn Đạt/Tuần Dật."
   ],
   "page_mapping": {
     "TQ8.1": "PDF8–15 correspond printed5–12, offset3; OCR footers unreliable.",
-    "TQ8.2": "PDF16–24 = printed13–21, verified scan footers; next chapter begins PDF25."
+    "TQ8.2": "PDF16–24 = printed13–21, verified scan footers; next chapter begins PDF25.",
+    "HG8.1": "PDF5–11 = printed5–11, chapter2 starts PDF12.",
+    "TQ8.3": "PDF25–34 = printed22–31; chapter4 starts PDF35."
   },
   "limitations": [
     "No audio files fabricated; listening requires teacher-selected verified recordings.",
     "Source ritual statements and dimension examples not universal prescriptions. No automatic scoring of open responses.",
     "No full-grade release, no professional acceptance, no hosting deployment verified."
   ],
-  "next_step": "Read HG8.1 PDF5–11 and TQ8.3 PDF25–34 for history, preserving distinct periods and checking chapter boundaries. Remaining17 grade8 source units, grades9–11 and remaining grade12 pending.",
+  "next_step": "Read TQ8.4 PDF35–43 historical figures, then HG8.3 PDF18–24 songs. Remaining15 grade8 units, grades9–11 and remaining grade12 pending.",
   "legal_source": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-52-2014-qh13-6127-7343?format=pdf"
 }

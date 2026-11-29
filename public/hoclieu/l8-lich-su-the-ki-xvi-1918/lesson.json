@@ -1,0 +1,844 @@
+{
+  "schema": 2,
+  "key": "l8-lich-su-the-ki-xvi-1918",
+  "grade": 8,
+  "title": "Quê hương từ thế kỉ XVI đến đầu thế kỉ XX",
+  "topic_id": "L8-lichsu",
+  "category": "",
+  "subtitle": "Đọc lịch sử theo thời kì, so sánh hai địa bàn và giữ căn cứ của từng tư liệu.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG8",
+      "unit": "HG8.1",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 8",
+      "pages": "5–11",
+      "pdf": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "TQ8",
+      "unit": "TQ8.3",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 8",
+      "pages": "22–31",
+      "pdf": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Khái quát vùng Hà Giang từ thế kỉ XVI đến nửa đầu XIX; tìm hiểu chính trị, kinh tế, văn hoá, xã hội và phong trào chống Pháp cuối XIX – đầu XX ở hai địa bàn trong sách. Biết lập bảng, trục thời gian, khai thác tư liệu và sưu tầm có nguồn; trân trọng truyền thống yêu nước.",
+          "source": "HG8, tr. 5; TQ8, tr. 22 (PDF25)"
+        },
+        {
+          "id": "pham-vi",
+          "type": "source_note",
+          "text": "Hà Giang, Tuyên Quang và các phủ, châu, huyện dưới đây chỉ phạm vi, tên gọi ở từng thời kì hoặc trong hai tài liệu cũ. Ranh giới thay đổi theo thời gian; không quy đổi cả huyện thành xã cùng tên, không cộng số liệu hai sách thành hiện trạng tỉnh mới. Phần XVI–XVIII là nội dung riêng HG8; phần XIX–đầu XX đặt cạnh nhau để so sánh.",
+          "source": "HG8, tr. 5–11; TQ8, tr. 22–31 (PDF25–34)"
+        },
+        {
+          "id": "anh-mo-dau",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-25-1.svg",
+              "caption": "Cổng phía Nam thành cổ Tuyên Quang – hình 3.1; sửa OCR nhầm “Nghe” theo chú thích scan",
+              "source": "TQ8",
+              "pdf": 25,
+              "bbox": [
+                240.0,
+                399.0,
+                511.0,
+                596.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Em biết gì về diện mạo vùng đất Hà Giang từ thế kỉ XVI đến đầu XX, việc giữ biên cương và chống Pháp? Chia sẻ sự kiện ở Tuyên Quang từ đầu XIX đến 1918 mà em thấy đáng chú ý; nêu lí do và nguồn, phân biệt dự đoán với điều đã kiểm chứng.",
+          "source": "HG8, tr. 5; TQ8, tr. 22 (PDF25)"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "hanh-chinh-som",
+          "type": "p",
+          "text": "Nguồn HG8 mô tả đầu thế kỉ XVI vùng đất Hà Giang thuộc xứ Tuyên Quang, thời Lê Tương Dực có tên trấn Minh Thuận; dưới Gia Long thuộc trấn Tuyên Quang. Sau cải cách 1831, vùng này chủ yếu thuộc châu Vị Xuyên và Bảo Lạc trong tỉnh Tuyên Quang. Phạm vi các châu lịch sử không trùng các đơn vị cùng tên hiện nay.",
+          "source": "HG8, tr. 5–6"
+        },
+        {
+          "id": "chuong-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-6-1.svg",
+              "caption": "Chuông chùa Sùng Khánh – ảnh Nguyễn Trọng Quý, hình 1",
+              "source": "HG8",
+              "pdf": 6,
+              "bbox": [
+                271.0,
+                43.0,
+                451.0,
+                285.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "chuong-tu-lieu",
+          "type": "p",
+          "text": "Chùa Sùng Khánh được sách ghi xây năm 1356; chuông đúc1705. Bài minh được nguồn dẫn nhắc đồn Hà Giang, xứ Tuyên Quang, người hưng công Nguyễn Văn Trân, quê Phương Độ, châu Vị Xuyên. Địa chỉ Đạo Đức, huyện Vị Xuyên là cách ghi của sách cũ. Khẳng định “lần đầu tiên” xuất hiện tên Hà Giang cần khảo chứng rộng hơn, không dùng làm đáp án chắc chắn.",
+          "source": "HG8, tr. 5–6"
+        },
+        {
+          "id": "tu-lieu-1",
+          "type": "p",
+          "text": "Tư liệu1 trong HG8 dẫn Đào Duy Anh, Đất nước Việt Nam qua các đời (2005), tr.218: năm 1842 Tuyên Quang chia ba hạt Hà Giang, Bắc Quang, Tuyên Quang; hạt Hà Giang có phủ Tương Yên với Vị Xuyên, Vĩnh Tuy, Vĩnh Điện, Để Định. Giữ nguyên tên và niên đại tư liệu lịch sử.",
+          "source": "HG8, tr. 6"
+        },
+        {
+          "id": "doc-tu-lieu-1",
+          "type": "question",
+          "text": "Khai thác tư liệu1 và đoạn đọc để vẽ diễn biến thay đổi đơn vị quản lí vùng Hà Giang; chú thích thời kì, không vẽ ranh giới hiện nay bằng suy đoán.",
+          "source": "HG8, tr. 6"
+        },
+        {
+          "id": "chinh-tri-som",
+          "type": "p",
+          "text": "Triều đình thực hiện chính sách ki mi: ràng buộc tương đối lỏng ở vùng xa, thổ quan trực tiếp quản lí và nộp thuế. Đầu XIX có lúc đưa quan triều đình lên quản lí chặt hơn, sau đó một số hạt vẫn đặt thổ quan. Sách nêu xâm lấn đất, mùa màng, mỏ từ phía quan lại nhà Thanh; tư liệu2 dẫn các vụ1676,1721 và việc trả đất1726,1728 ở Vị Xuyên, Bảo Lạc, Thuỷ Vĩ. Đây là địa bàn lịch sử, không diễn giải thành quan hệ dân cư hiện tại.",
+          "source": "HG8, tr. 6–7; tư liệu2 dẫn Hà Giang 110 năm đấu tranh, xây dựng và phát triển (2001), tr.51"
+        },
+        {
+          "id": "kinh-te-som",
+          "type": "p",
+          "text": "Cư dân trồng lúa, ngô, khoai; tư liệu3 dẫn Lê Quý Đôn toàn tập (1977), tr.333,337, mô tả làm ruộng, giã gạo, dùng cọn lấy nước, làm nương, nhà sàn. Nguồn kể mỏ bạc, đồng ở Tụ Long, Na Ngọ; vàng, sắt ở Bình Di, Linh Hồ; bạc ở Sinh Khí và lâm sản như lim, vàng tâm, sa nhân, phục linh. Đây là hoạt động lịch sử, không khuyến khích đốt rừng hoặc khai thác hiện nay.",
+          "source": "HG8, tr. 7"
+        },
+        {
+          "id": "xa-hoi-som",
+          "type": "p",
+          "text": "Nội chiến, đói khổ, phiêu tán, nhũng nhiễu và thay đổi quyền lực giữa triều đình – thổ quan gây bất ổn. Khởi nghĩa Nông Văn Vân1833–1835 ở Bảo Lạc thu hút Ma Sĩ Vinh, Ma Doãn Cao, Ma Trọng Đại, Nguyễn Thế Nga, Ma Trường An; nguồn nêu có lúc khoảng 6000 người. Tư liệu4 mô tả triều đình huy động binh, tiền, súng, voi từ nhiều nơi để đàn áp; không biến quân số từng trận thành tổng lực lượng.",
+          "source": "HG8, tr. 7–8; tư liệu4 dẫn Hà Giang 110 năm… (2001), tr.84"
+        },
+        {
+          "id": "doc-tu-lieu-234",
+          "type": "question",
+          "text": "Dựa tư liệu2,3,4, khái quát chính trị, kinh tế, xã hội; mỗi nhận xét cần chỉ rõ chứng cứ, phân biệt miêu tả tư liệu với giải thích của em.",
+          "source": "HG8, tr. 8"
+        },
+        {
+          "id": "tq-hanh-chinh",
+          "type": "p",
+          "text": "Đầu XIX, Tuyên Quang là một trong 11 trấn Bắc thành do Trấn thủ đứng đầu. Nguồn TQ8 nêu cải cách 1831, việc đặt lưu quan1835 đồng thời sử dụng thổ quan tin cậy tại vùng cao. Các tên phủ Yên Bình, huyện Hàm Yên, châu Chiêm Hoá, Lục Yên, Thu Vật, Vị Xuyên, Bảo Lạc phải đọc trong phạm vi thời Nguyễn; không coi các chú thích “ngày nay” trong sách cũ là địa giới hiện hành.",
+          "source": "TQ8, tr. 23–24 (PDF26–27)"
+        },
+        {
+          "id": "luoc-do-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-26-1.svg",
+              "caption": "Lược đồ hành chính Việt Nam thời Nguyễn trong nguồn – hình 3.2; bản đồ lịch sử, không dùng xác định ranh giới hiện hành",
+              "source": "TQ8",
+              "pdf": 26,
+              "bbox": [
+                221.0,
+                207.0,
+                508.0,
+                601.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hanh-chinh-can-doi-chieu",
+          "type": "source_note",
+          "text": "TQ8 vừa nêu cải cách 1831 vừa dùng mốc1835 để viết “từ đây… chính thức trở thành tỉnh”, trong khi HG8 ghi đổi tỉnh sau cải cách 1831. Giữ hai mốc để phân biệt cải cách và việc đặt lưu quan; chưa dùng câu này để chốt năm thành lập tỉnh khi chưa đối chiếu văn bản lịch sử.",
+          "source": "HG8, tr. 6; TQ8, tr. 23 (PDF26)"
+        },
+        {
+          "id": "doc-tq-chinh-tri",
+          "type": "question",
+          "text": "Trình bày chính trị từ đầu XIX đến 1918; quan sát hình3.2 xác định vùng Tuyên Quang trên lược đồ lịch sử. Nêu giới hạn của bản đồ này khi so với hành chính hiện nay.",
+          "source": "TQ8, tr. 24 (PDF27)"
+        },
+        {
+          "id": "xam-luoc-so-do",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-8-1.svg",
+              "caption": "Sơ đồ diễn biến đánh chiếm, tổ chức cai trị trong nguồn HG8 – hình 2; đọc theo thứ tự từ dưới lên",
+              "source": "HG8",
+              "pdf": 8,
+              "bbox": [
+                74.0,
+                447.0,
+                504.0,
+                716.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "moc-hg",
+          "type": "table",
+          "head": [
+            "Mốc trong HG8",
+            "Diễn biến theo sơ đồ nguồn"
+          ],
+          "rows": [
+            [
+              "Sau1882–1883",
+              "Pháp cho tuần tiếu lên thượng lưu sông Lô, khu vực Bắc Quang."
+            ],
+            [
+              "1884–1886",
+              "Nhân dân chống trả các đợt tiến công, buộc quân Pháp rút lui."
+            ],
+            [
+              "1887",
+              "Quân Pháp đóng đồn bờ trái sông Lô, đặt chế độ quân quản."
+            ],
+            [
+              "20/8/1891",
+              "Sơ đồ ghi thành lập tỉnh Hà Giang gồm phủ Tương Yên và Vĩnh Tuy."
+            ],
+            [
+              "28/4/1904",
+              "Sơ đồ ghi sáp nhập Bắc Quang và Hà Giang thành Đạo quan binh số 3."
+            ]
+          ],
+          "source": "HG8, tr. 8,10"
+        },
+        {
+          "id": "quan-binh-can-doi-chieu",
+          "type": "source_note",
+          "text": "Sơ đồ HG8 gắn Đạo quan binh số 3 với 1887 và mốc tổ chức1904; trình tự, tên đơn vị cần kiểm tra hồ sơ hành chính gốc. Sơ đồ được giữ để đối chiếu, không tự sửa mốc hoặc chấm tự động các điểm đang nghi vấn.",
+          "source": "HG8, tr. 8"
+        },
+        {
+          "id": "tq-xam-luoc",
+          "type": "p",
+          "text": "TQ8 ghi quân Pháp do Đuy-sen-nơ chỉ huy đánh thành ngày31/5/1884; từ cuối1884–đầu1885 quân dân thực hiện vườn không nhà trống, phối hợp các lực lượng vây thành. Nguồn nhắc liên quân triều đình, quân Thanh, quân Cờ Đen Lưu Vĩnh Phúc, sự rút quân và việc Pháp chiếm giữ từ tháng 5/1885. Sách nêu50 quân Pháp chết,224 bị thương; giữ số liệu gắn trận và nguồn, không cộng với chiến sự Hà Giang.",
+          "source": "TQ8, tr. 24,29 (PDF27,32)"
+        },
+        {
+          "id": "nien-dai-hiep-uoc",
+          "type": "source_note",
+          "text": "Đoạn TQ8 nối cuộc vây thành1884–1885 với Hiệp ước Pa-tơ-nốt và Hoà ước Thiên Tân bằng từ “giữa lúc đó”; trình tự và quan hệ nhân quả cần đối chiếu tư liệu gốc, không dùng cách nối này làm đáp án thứ tự niên đại.",
+          "source": "TQ8, tr. 29 (PDF32)"
+        },
+        {
+          "id": "hg-cai-tri",
+          "type": "p",
+          "text": "Sau chiếm đóng, chính quyền thực dân dùng thổ ti thu thuế, bắt phu, kiểm soát địa phương; lập quân đội, đồn bốt từ trung tâm đến biên giới, cơ sở giam giữ người chống đối. Nguồn nêu nhà tù Hà Giang, Căng Bắc Mê. Dòng “đầu thế kỉ XIX” trong đoạn văn không phù hợp bối cảnh, trong khi chú thích hình3 ghi đầu XX; không âm thầm chọn một niên đại, giữ chờ xác minh.",
+          "source": "HG8, tr. 9"
+        },
+        {
+          "id": "cang-bac-me-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-9-1.svg",
+              "caption": "Căng Bắc Mê – ảnh Nguyễn Quang Chung, hình 3; niên đại trong đoạn văn cần đối chiếu",
+              "source": "HG8",
+              "pdf": 9,
+              "bbox": [
+                107.0,
+                285.0,
+                444.0,
+                458.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hg-kinh-te-thuoc-dia",
+          "type": "p",
+          "text": "Thực dân khai khoáng, chiếm đất lập đồn điền, khai thác cửa khẩu; nguồn nêu đến 1918 có 8 đồn điền,2946 ha ở phạm vi Hà Giang trong sách, có hoạt động nhập diêm qua Thanh Thuỷ để thu thuế. Không cộng với 43 đồn điền của TQ8 vì khác cách kiểm kê, thời gian và địa bàn.",
+          "source": "HG8, tr. 9"
+        },
+        {
+          "id": "hg-giao-duc-xa-hoi",
+          "type": "p",
+          "text": "HG8 mô tả đầu XX chỉ một trường tiểu học với vài trăm học sinh, chủ yếu con gia đình giàu, thổ ti; trên95% dân mù chữ, hai cơ sở khám chữa bệnh chủ yếu phục vụ bộ máy thực dân. Đây là số liệu lịch sử nguồn nêu, không đại diện hiện trạng. Hồi kí Vừ Mí Kẻ được sách dùng làm chứng cứ đời sống thiếu muối, dầu, trồng thuốc phiện và áp bức của thổ ti; đó là trải nghiệm được dẫn, không phải số liệu thống kê toàn tỉnh.",
+          "source": "HG8, tr. 9–10"
+        },
+        {
+          "id": "hg-doc-cai-tri",
+          "type": "question",
+          "text": "Lập trục thời gian quá trình xâm lược, bộ máy cai trị và đánh dấu mốc còn cần kiểm tra. Nêu tác động chính sách tới kinh tế, văn hoá, xã hội bằng chứng cứ; phân biệt hồi kí và thống kê.",
+          "source": "HG8, tr. 10"
+        },
+        {
+          "id": "tq-nong-nghiep",
+          "type": "p",
+          "text": "Nông nghiệp chủ đạo, lúa nước ở cánh đồng, thung lũng, ruộng bậc thang; ngô, sắn trên nương, thêm hoa màu, cây ăn quả. Nguồn nêu Ỷ La, Kim Phú, thung lũng sông Gâm, Phó Đáy; tên huyện Chiêm Hoá, Sơn Dương kèm trong sách thuộc bối cảnh cũ. Canh tác thường một vụ, phụ thuộc tự nhiên; dùng trâu bò kéo, đập, mương, cọn nước đưa nước lên ruộng cao. Khai thác lâm sản khi ấy được nguồn mô tả chủ yếu cho sinh hoạt, mở đất.",
+          "source": "TQ8, tr. 24–26 (PDF27–29)"
+        },
+        {
+          "id": "con-nuoc-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-28-1.svg",
+              "caption": "Cọn nước ở khu vực Lâm Bình theo ảnh nguồn – hình 3.3; không xác định xã hiện nay từ ảnh",
+              "source": "TQ8",
+              "pdf": 28,
+              "bbox": [
+                295.0,
+                52.0,
+                511.0,
+                185.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "tq-con-don-dien",
+          "type": "p",
+          "text": "Tư liệu dẫn Địa chí Tuyên Quang (2019), tr.609 giải thích ống bương gắn bánh xe, nước làm quay, nâng nước lên máng dẫn vào ruộng. Tư liệu tr.300 nêu43 đồn điền trong 1884–1918; ví dụ Girod Auguste năm 1915 có 5 đồn điền,650 ha nhượng tạm thời; Ramond có đồn điền1895, nhượng vĩnh viễn1903. Các đồn điền sử dụng nhân công địa phương và người từ đồng bằng, trong đó có giáo dân; không suy thành đặc điểm mọi người theo tôn giáo.",
+          "source": "TQ8, tr. 25 (PDF28)"
+        },
+        {
+          "id": "tq-mo-thu-cong",
+          "type": "p",
+          "text": "Nguồn nêu21 mỏ khai thác trong 1802–1851 dưới quản lí triều đình, người Hoa, người Việt, thổ tù; quản lí lỏng, hiệu quả hạn chế. Thời Pháp khai thác kẽm Tràng Đà, Đầm Hồng, đồng Tụ Long, than ven sông Lô cho trong nước và xuất khẩu. Tụ Long là địa danh lịch sử nhạy về phạm vi, không tự đặt điểm hiện nay. Mộc, rèn, đan lát, dệt, thổ cẩm, chế biến lâm sản, dược liệu, thêu, nhuộm tiếp tục tồn tại.",
+          "source": "TQ8, tr. 26 (PDF29)"
+        },
+        {
+          "id": "tq-thuong-nghiep",
+          "type": "p",
+          "text": "Trao đổi xuôi – ngược phát triển, chợ Tam Cờ sầm uất, chợ phủ/châu/huyện họp phiên; gạo, muối, mắm đổi gỗ, mật ong, nấm, trâu bò; sản phẩm thủ công Chiêm Hoá lưu thông ra vùng lân cận. Thời thuộc địa, thương mại phục vụ nhu cầu, xuất khẩu của bộ máy tư bản; nhiều thuế đinh, điền, trâu bò, ngựa thồ, độc quyền muối, rượu, thuốc phiện tạo áp lực bóc lột.",
+          "source": "TQ8, tr. 26 (PDF29)"
+        },
+        {
+          "id": "tq-doc-kinh-te",
+          "type": "question",
+          "text": "Khái quát nông nghiệp, mỏ, thủ công, thương nghiệp và thay đổi dưới thuộc địa. Vì sao có cọn nước? Dựa hình3.3 và tư liệu giải thích cơ chế, lợi ích, điều kiện sử dụng, không coi ảnh hiện đại là ảnh chụp thế kỉ XIX.",
+          "source": "TQ8, tr. 26 (PDF29)"
+        },
+        {
+          "id": "tq-van-hoa",
+          "type": "p",
+          "text": "Nguồn giới thiệu thờ tổ tiên, Thành hoàng, Mẫu; đền Hạ/Tam Cờ, đình Xã Tắc. Đình Xã Tắc được ghi xây1833, nơi sinh hoạt tín ngưỡng, văn hoá, hành chính. Đạo Phật tiếp tục được duy trì; sách nhắc Nho giáo, Thiên Chúa giáo và sự truyền bá thời thuộc địa. Câu “đến thời Nguyễn xuất hiện thêm Nho giáo” cần đối chiếu lịch sử, không diễn giải rằng Nho giáo bắt đầu vào Việt Nam ở thời Nguyễn. Địa chỉ phường Tân Quang, thành phố Tuyên Quang trong nguồn là địa danh trước sáp nhập, chưa quy đổi địa chỉ di tích nếu chưa xác minh.",
+          "source": "TQ8, tr. 27 (PDF30)"
+        },
+        {
+          "id": "hoanh-phi-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-30-1.svg",
+              "caption": "Bức hoành phi đình Xã Tắc – hình 3.4",
+              "source": "TQ8",
+              "pdf": 30,
+              "bbox": [
+                285.0,
+                162.0,
+                491.0,
+                269.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "tq-giao-duc",
+          "type": "p",
+          "text": "Tư liệu sách dẫn Cao Xuân Dục, Quốc triều Hương khoa lục (1993):1844 đặt chức Giáo thụ,1855 chọn mỗi tỉnh biên giới3–6 học trò đủ điều kiện, miễn lính/tạp dịch, có chế độ khảo hạch, lương bổng. Sách nêu5232 người đỗ Cử nhân/Hương cống cả nước trong 1807–1918 nhưng không có người quê Tuyên Quang; giữ giới hạn thống kê, địa giới và kì thi, không kết luận không có người học giỏi hoặc không ai biết chữ. Thời thuộc địa, nguồn kể một trường người Pháp, một trường bản xứ ở tỉnh lị, sáu trường cấpI ở thị trấn, nội dung phục vụ chính quyền thực dân. Không gộp với trường trong HG8 thành tổng tỉnh mới.",
+          "source": "TQ8, tr. 27 (PDF30)"
+        },
+        {
+          "id": "tq-doc-van-hoa",
+          "type": "question",
+          "text": "Nêu nét nổi bật về tín ngưỡng, tôn giáo, giáo dục; phân biệt thông tin tư liệu và câu cần xác minh. Hình hoành phi cho biết điều gì, điều gì không thể suy chỉ từ ảnh?",
+          "source": "TQ8, tr. 28 (PDF31)"
+        },
+        {
+          "id": "tq-xa-hoi",
+          "type": "p",
+          "text": "TQ8 nêu bãi lệ thổ ti thế tập1829 ảnh hưởng quyền lợi các thủ lĩnh; khởi nghĩa Nông Văn Vân là ví dụ lớn. Thời thuộc địa, ngoài địa chủ và nông dân có công nhân mỏ, đồn điền; công chức, viên chức, binh lính, sĩ quan trong bộ máy thực dân; một số linh mục chủ đồn điền và giáo dân di cư làm việc. Chính sách bóc lột làm phân hoá và tăng mâu thuẫn; không đồng nhất mọi người trong một cộng đồng với vai trò của một số cá nhân.",
+          "source": "TQ8, tr. 28 (PDF31)"
+        },
+        {
+          "id": "tq-doc-xa-hoi",
+          "type": "question",
+          "text": "Cho biết xã hội dưới Nguyễn; kể giai cấp, tầng lớp thời thuộc địa và đặc điểm trong nguồn. So sánh với HG8, không đồng nhất mốc bãi lệ với việc mất ngay mọi hình thức thổ quan.",
+          "source": "TQ8, tr. 28 (PDF31)"
+        },
+        {
+          "id": "khoi-nghia-so-do",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-10-1.svg",
+              "caption": "Sơ đồ các cuộc đấu tranh trong nguồn HG8 – hình 4; đọc theo thứ tự từ dưới lên",
+              "source": "HG8",
+              "pdf": 10,
+              "bbox": [
+                77.0,
+                385.0,
+                470.0,
+                703.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khoi-nghia-hg",
+          "type": "table",
+          "head": [
+            "Mốc",
+            "Lãnh đạo, địa bàn theo HG8",
+            "Diễn biến/kết quả nguồn nêu"
+          ],
+          "rows": [
+            [
+              "1894–1896",
+              "Vàng Chính Pang; người Mông ở Đường Thượng, Đồng Văn",
+              "Tổ chức đánh đồn Đồng Văn, gây thiệt hại cho Pháp."
+            ],
+            [
+              "1901",
+              "Sùng Mí Chảng; Đồng Văn",
+              "Thắng nhiều trận; thủ lĩnh sau đó bị đầu độc, hi sinh ở núi Tu Sản."
+            ],
+            [
+              "1905",
+              "Triệu Tài Lộc; các dân tộc Dao, Tày, Nùng",
+              "Tấn công quân Pháp ở Hoàng Su Phì."
+            ],
+            [
+              "1911",
+              "Triệu Tiến Kiên, Triệu Tài Lộc; Khe Đỏ, Vĩ Thượng, Bắc Quang trong nguồn",
+              "Tấn công đồn, mở hoạt động sang Lục Yên, Bắc Hà; sơ đồ chú thích Vĩ Thượng thuộc Quang Bình ở thời sách, không phải địa chỉ hiện nay."
+            ],
+            [
+              "1911–1912",
+              "Hà Quốc Thượng; đồng bào Mông Hà Giang",
+              "Đứng dậy khởi nghĩa, gây nhiều thiệt hại cho quân Pháp."
+            ]
+          ],
+          "source": "HG8, tr. 10, hình4"
+        },
+        {
+          "id": "y-nghia-hg",
+          "type": "p",
+          "text": "Các cuộc đấu tranh thu hút nhân dân, gây tổn thất cho thực dân nhưng cuối cùng bị đàn áp; nguồn giải thích do lực lượng Pháp mạnh và phong trào liên kết chưa chặt. Truyền thống yêu nước, kiên cường tạo cơ sở cho phong trào cách mạng sau này, không đồng nghĩa mọi cuộc khởi nghĩa đã thành công quân sự.",
+          "source": "HG8, tr. 11"
+        },
+        {
+          "id": "doc-khoi-nghia-hg",
+          "type": "question",
+          "text": "Kể các cuộc khởi nghĩa theo hình4: lãnh đạo, thời gian, địa bàn, kết quả. Vì sao phong trào mạnh nhưng chưa thắng lợi? Phân biệt kết quả trước mắt với ý nghĩa lâu dài.",
+          "source": "HG8, tr. 11"
+        },
+        {
+          "id": "khoi-nghia-tq",
+          "type": "table",
+          "head": [
+            "Mốc",
+            "Hoạt động theo TQ8"
+          ],
+          "rows": [
+            [
+              "Cuối1884–đầu1885",
+              "Vây thành Tuyên Quang; phối hợp quân dân và các lực lượng trong bối cảnh kháng Pháp."
+            ],
+            [
+              "Tháng7/1885",
+              "Chiếu Cần Vương ở Tân Sở, Quảng Trị; nhân dân hưởng ứng phong trào."
+            ],
+            [
+              "1890–1891",
+              "Chiêm Hoá tham gia nghĩa quân Hoàng Cầu, Sơn Dương tham gia Tuấn Đạt; đoạn khái quát còn nhắc Lương Tam Kỳ."
+            ],
+            [
+              "1894–1896",
+              "Nhân dân Chiêm Hoá theo Cao Tài, Lò Sét đánh Bắc Mục, Yên Mục, Ngòi La."
+            ],
+            [
+              "1896",
+              "Phong trào bị đàn áp, các thủ lĩnh rút dần sang Trung Quốc theo nguồn."
+            ],
+            [
+              "ĐầuXX,1906",
+              "Nhân dân tiếp tục giúp, che giấu nghĩa quân Đề Thám; Sơn Dương được nêu trong mốc1906."
+            ],
+            [
+              "Tháng3/1913",
+              "Công nhân Nà Đồn, Đài Thị đấu tranh đòi trả đủ lương, không bớt xén."
+            ],
+            [
+              "1913–1914",
+              "Nhân dân phủ Yên Bình tham gia phong trào Giáp Dần; nguồn nhắc Triệu Tiến Kiên, Triệu Tài Lộc."
+            ]
+          ],
+          "source": "TQ8, tr. 24,29–30 (PDF27,32–33)"
+        },
+        {
+          "id": "thu-linh-tq",
+          "type": "p",
+          "text": "TQ8 còn nêu Quản Tha, Tuần Dật, Đèo Văn Trì, Nông Văn Quang, Cầm Văn Thanh trong hoạt động của các thủ lĩnh địa phương; không tự gán cùng một cuộc khởi nghĩa, năm hoặc vai trò khi nguồn chưa nói rõ. “Tuấn Đạt” và “Tuần Dật” xuất hiện khác nhau ở các đoạn, cần kiểm tra tư liệu trước khi đồng nhất tên. Các mốc Triệu Tiến Kiên, Triệu Tài Lộc ở hai sách gắn địa bàn và năm khác nhau, không ép thành một sự kiện.",
+          "source": "TQ8, tr. 29–30 (PDF32–33); HG8, tr. 10"
+        },
+        {
+          "id": "doc-khoi-nghia-tq",
+          "type": "question",
+          "text": "Chọn một cuộc đấu tranh ở TQ8, trình bày bối cảnh, người tham gia, diễn biến, kết quả và nguồn. Chỉ rõ thông tin nguồn có và phần chưa đủ căn cứ.",
+          "source": "TQ8, tr. 30 (PDF33)"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "so-do-hg",
+          "type": "question",
+          "text": "Vẽ sơ đồ tư duy chính trị, kinh tế, xã hội vùng Hà Giang từ XVI đến nửa đầu XIX theo ý tưởng của em; gắn tư liệu1–4 cho từng ý.",
+          "source": "HG8, tr. 11"
+        },
+        {
+          "id": "bang-hg",
+          "type": "question",
+          "text": "Lập bảng các cuộc khởi nghĩa chống Pháp vùng Hà Giang: lãnh đạo – thời gian – địa bàn – kết quả; trình bày ý nghĩa phong trào cuối XIX–đầu XX.",
+          "source": "HG8, tr. 11"
+        },
+        {
+          "id": "bang-tq-thuc-hanh",
+          "type": "table",
+          "head": [
+            "Giai đoạn",
+            "Chính trị",
+            "Kinh tế",
+            "Văn hoá",
+            "Xã hội"
+          ],
+          "rows": [
+            [
+              "ĐầuXIX–1883",
+              "Em điền có căn cứ",
+              "Em điền có căn cứ",
+              "Em điền có căn cứ",
+              "Em điền có căn cứ"
+            ],
+            [
+              "1884–1918",
+              "Em điền có căn cứ",
+              "Em điền có căn cứ",
+              "Em điền có căn cứ",
+              "Em điền có căn cứ"
+            ]
+          ],
+          "source": "TQ8, tr. 30 (PDF33)"
+        },
+        {
+          "id": "bang-tq",
+          "type": "question",
+          "text": "Hoàn thành bảng giai đoạn ở trên. Mỗi ô ghi trang và phạm vi; việc bắt đầu giai đoạn1884 không có nghĩa mọi địa bàn cùng bị chiếm trong một ngày.",
+          "source": "TQ8, tr. 30 (PDF33)"
+        },
+        {
+          "id": "truc-tq",
+          "type": "question",
+          "text": "Lập trục thời gian các cuộc chống Pháp tiêu biểu của nhân dân Tuyên Quang; đặt mốc HG8 và TQ8 trên hai dải song song khi so sánh. Đánh dấu điểm mâu thuẫn, không xoá nguồn để làm trục trông thống nhất.",
+          "source": "TQ8, tr. 30 (PDF33)"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "di-tich-hg",
+          "type": "question",
+          "text": "Tìm di tích, địa danh liên quan nhân vật trong bài trên địa bàn nguồn Hà Giang. Ghi nguồn chính thức, ngày kiểm tra, địa chỉ hiện nay chỉ khi đối chiếu đúng vị trí; không đoán toạ độ từ tên.",
+          "source": "HG8, tr. 11"
+        },
+        {
+          "id": "cam-xuc-hg",
+          "type": "question",
+          "text": "Viết10–15 câu nêu suy nghĩ, cảm xúc về truyền thống bất khuất sau bài học; có dẫn chứng, phân biệt cảm nhận với dữ kiện.",
+          "source": "HG8, tr. 11"
+        },
+        {
+          "id": "suu-tam-tq",
+          "type": "question",
+          "text": "Lựa chọn, sưu tầm tư liệu giới thiệu kinh tế, văn hoá, xã hội Tuyên Quang từ XIX đến 1918; ghi tác giả, thời gian, phạm vi và điều chưa kiểm chứng. Không lấy ảnh hiện nay làm ảnh lịch sử nếu không chú thích.",
+          "source": "TQ8, tr. 31 (PDF34)"
+        },
+        {
+          "id": "nhan-to-tq",
+          "type": "question",
+          "text": "Phân tích thay đổi cơ cấu xã hội cuối XIX–đầu XX, nhất là sự xuất hiện công nhân, và liên hệ tiền đề cho đấu tranh dưới sự lãnh đạo của Đảng từ 1930. Giải thích bằng chứng cứ, không suy rằng mọi tầng lớp có cùng vai trò. Giáo viên nhận xét câu mở.",
+          "source": "TQ8, tr. 31 (PDF34)"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-con-nuoc",
+      "type": "single",
+      "q": "Theo tư liệu cọn nước, vì sao bánh xe hữu ích?",
+      "options": [
+        "Nâng nước suối lên máng tưới ruộng cao",
+        "Tạo ra khoáng sản",
+        "Xác định ranh giới tỉnh"
+      ],
+      "answer": 0,
+      "source": "TQ8, tr. 25–26 (PDF28–29)",
+      "explain": "Sức nước làm quay bánh xe, đưa ống nước lên cao."
+    },
+    {
+      "id": "quiz-so-lieu",
+      "type": "tf",
+      "q": "Đánh giá cách dùng dữ liệu.",
+      "items": [
+        "Có thể cộng8 và43 đồn điền thành hiện trạng tỉnh mới.",
+        "Số liệu phải giữ mốc, phạm vi và nguồn."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "HG8, tr. 9; TQ8, tr. 25 (PDF28)",
+      "explain": "Khác phạm vi thống kê và thời kì, không cộng cơ học."
+    },
+    {
+      "id": "quiz-su-lieu",
+      "type": "multiple",
+      "q": "Chọn việc phù hợp khi làm hồ sơ lịch sử.",
+      "options": [
+        "Giữ tên đơn vị theo thời kì",
+        "Đánh dấu mốc mâu thuẫn chờ kiểm tra",
+        "Đổi huyện xưa thành xã cùng tên để đồng bộ"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG8, tr. 6–11; TQ8, tr. 23–31 (PDF26–34)",
+      "explain": "Cần phân biệt phạm vi lịch sử và hành chính hiện nay."
+    },
+    {
+      "id": "quiz-ghep-nguon",
+      "type": "match",
+      "q": "Ghép loại tư liệu với cách khai thác phù hợp.",
+      "items": [
+        "Lược đồ thời Nguyễn",
+        "Hồi kí Vừ Mí Kẻ",
+        "Sơ đồ khởi nghĩa",
+        "Bảng luyện tập"
+      ],
+      "choices": [
+        "So sánh các mặt qua hai giai đoạn",
+        "Đọc địa giới trong bối cảnh lịch sử",
+        "Xếp mốc, lãnh đạo, địa bàn theo nguồn",
+        "Đọc trải nghiệm được kể, không coi là tổng điều tra"
+      ],
+      "answer": [
+        "1",
+        "3",
+        "2",
+        "0"
+      ],
+      "source": "HG8, tr. 9–11; TQ8, tr. 23,30 (PDF26,33)",
+      "explain": "Mỗi loại tư liệu có khả năng và giới hạn riêng."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ lịch sử quê hương",
+    "prompt": "Nộp sơ đồ giai đoạn XVI–nửa đầu XIX, bảng hai giai đoạn TQ8, bảng khởi nghĩa và trục so sánh có nguồn. Chọn một sản phẩm vận dụng: bài cảm nhận10–15 câu hoặc hồ sơ di tích/tư liệu; đánh dấu dữ kiện cần kiểm chứng. Giáo viên đánh giá nội dung, lập luận và nguồn, không AI tự chấm câu mở.",
+    "source": "HG8, tr. 5–11; TQ8, tr. 22–31",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq8-25-1.svg",
+    "caption": "Cổng phía Nam thành cổ Tuyên Quang – hình 3.1; sửa OCR nhầm “Nghe” theo chú thích scan",
+    "source": "TQ8",
+    "pdf": 25,
+    "bbox": [
+      240.0,
+      399.0,
+      511.0,
+      596.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG8.1",
+      "source_activity": "HG8, tr. 5; TQ8, tr. 22 (PDF25) · Em biết gì về diện mạo vùng đất Hà Giang từ thế kỉ XVI đến đầu XX, việc giữ biên",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.1",
+      "source_activity": "HG8, tr. 6 · Khai thác tư liệu1 và đoạn đọc để vẽ diễn biến thay đổi đơn vị quản lí vùng Hà G",
+      "target": "doc-tu-lieu-1",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.1",
+      "source_activity": "HG8, tr. 8 · Dựa tư liệu2,3,4, khái quát chính trị, kinh tế, xã hội; mỗi nhận xét cần chỉ rõ ",
+      "target": "doc-tu-lieu-234",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.3",
+      "source_activity": "TQ8, tr. 24 (PDF27) · Trình bày chính trị từ đầu XIX đến 1918; quan sát hình3.2 xác định vùng Tuyên Qua",
+      "target": "doc-tq-chinh-tri",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.1",
+      "source_activity": "HG8, tr. 10 · Lập trục thời gian quá trình xâm lược, bộ máy cai trị và đánh dấu mốc còn cần ki",
+      "target": "hg-doc-cai-tri",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.3",
+      "source_activity": "TQ8, tr. 26 (PDF29) · Khái quát nông nghiệp, mỏ, thủ công, thương nghiệp và thay đổi dưới thuộc địa. V",
+      "target": "tq-doc-kinh-te",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.3",
+      "source_activity": "TQ8, tr. 28 (PDF31) · Nêu nét nổi bật về tín ngưỡng, tôn giáo, giáo dục; phân biệt thông tin tư liệu v",
+      "target": "tq-doc-van-hoa",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.3",
+      "source_activity": "TQ8, tr. 28 (PDF31) · Cho biết xã hội dưới Nguyễn; kể giai cấp, tầng lớp thời thuộc địa và đặc điểm tr",
+      "target": "tq-doc-xa-hoi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.1",
+      "source_activity": "HG8, tr. 11 · Kể các cuộc khởi nghĩa theo hình4: lãnh đạo, thời gian, địa bàn, kết quả. Vì sao",
+      "target": "doc-khoi-nghia-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.3",
+      "source_activity": "TQ8, tr. 30 (PDF33) · Chọn một cuộc đấu tranh ở TQ8, trình bày bối cảnh, người tham gia, diễn biến, kế",
+      "target": "doc-khoi-nghia-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.1",
+      "source_activity": "HG8, tr. 11 · Vẽ sơ đồ tư duy chính trị, kinh tế, xã hội vùng Hà Giang từ XVI đến nửa đầu XIX th",
+      "target": "so-do-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.1",
+      "source_activity": "HG8, tr. 11 · Lập bảng các cuộc khởi nghĩa chống Pháp vùng Hà Giang: lãnh đạo – thời gian – đị",
+      "target": "bang-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.3",
+      "source_activity": "TQ8, tr. 30 (PDF33) · Hoàn thành bảng giai đoạn ở trên. Mỗi ô ghi trang và phạm vi; việc bắt đầu giai ",
+      "target": "bang-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.3",
+      "source_activity": "TQ8, tr. 30 (PDF33) · Lập trục thời gian các cuộc chống Pháp tiêu biểu của nhân dân Tuyên Quang; đặt m",
+      "target": "truc-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.1",
+      "source_activity": "HG8, tr. 11 · Tìm di tích, địa danh liên quan nhân vật trong bài trên địa bàn nguồn Hà Giang. ",
+      "target": "di-tich-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.1",
+      "source_activity": "HG8, tr. 11 · Viết10–15 câu nêu suy nghĩ, cảm xúc về truyền thống bất khuất sau bài học; có dẫ",
+      "target": "cam-xuc-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.3",
+      "source_activity": "TQ8, tr. 31 (PDF34) · Lựa chọn, sưu tầm tư liệu giới thiệu kinh tế, văn hoá, xã hội Tuyên Quang từ XIX ",
+      "target": "suu-tam-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.3",
+      "source_activity": "TQ8, tr. 31 (PDF34) · Phân tích thay đổi cơ cấu xã hội cuối XIX–đầu XX, nhất là sự xuất hiện công nhân, ",
+      "target": "nhan-to-tq",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Đọc OCR toàn17 trang; đối chiếu hai contact sheet và scan riêng các sơ đồ, lược đồ, bảng, ảnh. Mốc chưa chắc chắn không là đáp án tự động.",
+    "Các đoạn tư liệu dài được biên tập tóm ý, giữ tác giả/trang và mở bản scan trong đối chiếu.",
+    "Mâu thuẫn cần xác minh: tổ chức Đạo quan binh; niên đại nhà tù/Căng Bắc Mê;1831–1835; trình tự hiệp ước; câu về Nho giáo;Tuấn Đạt/Tuần Dật."
+  ]
+}

@@ -13,7 +13,7 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 5 | 14 | 14 | 14 | Đủ phạm vi kiểm thử |
 | 6 | 16 | 19 | 19 | Đủ phạm vi kiểm thử |
 | 7 | 15 | 19 | 19 | Đủ phạm vi kiểm thử |
-| 8 | 3 | 3 | 20 | Đang biên tập kiểm thử |
+| 8 | 4 | 5 | 20 | Đang biên tập kiểm thử |
 | 9 | 0 | 0 | 17 | Chưa hoàn thành biên tập |
 | 10 | 0 | 0 | 15 | Chưa hoàn thành biên tập |
 | 11 | 0 | 0 | 13 | Chưa hoàn thành biên tập |
@@ -56,3 +56,10 @@ Tiếp theo: TQ8.2 PDF16–24 về hoa văn trang phục, chưa đọc/biên t�
 TQ8.2 PDF16–24 (số in13–21): giữ năm nhóm ví dụ, kĩ thuật, vị trí, ý nghĩa, toàn bộ hoạt động đọc/thực hành/vận dụng;21 ảnh cắt riêng,4 câu tương tác. Đã đối chiếu scan và xem toàn bộ ảnh crop. Mốc ghi danh2019 giữ chờ quyết định gốc, không đưa vào đáp án. Tổng lớp8:3/20 đơn vị,3 bài,38 ảnh,11 câu; chưa mở phát hành cả lớp. Bảng đầu trang được đồng bộ trạng thái lớp7–8.
 
 Tiếp theo đọc HG8.1 PDF5–11 và TQ8.3 PDF25–34 lịch sử, giữ phạm vi thời kì riêng. Lớp9–11 và phần còn lại lớp12 chưa hoàn tất; chưa kiểm chứng hosting.
+
+
+### Lớp8: hợp nhất lịch sử
+
+HG8.1 PDF5–11 và TQ8.3 PDF25–34 được đọc, đối chiếu sơ đồ/lược đồ/bảng và biên tập trong một bài lịch sử. Giữ phần riêng XVI–XVIII, chứng cứ từng vùng, các mốc lịch sử,8 ảnh/lược đồ/sơ đồ cắt riêng,4 câu luyện tập; hoạt động mở có tiêu chí giáo viên đánh giá. Các mâu thuẫn ghi chờ đối chiếu, không chấm tự động. Tổng hiện tại4 bài,5/20 đơn vị,46 hình,15 câu. Chưa kích hoạt cả lớp, chưa nghiệm thu chuyên môn, chưa kiểm chứng hosting.
+
+Tiếp theo TQ8.4 PDF35–43 nhân vật lịch sử, HG8.3 PDF18–24 dân ca. Tác vụ theo giờ đã tắt theo yêu cầu; tiếp tục trực tiếp trong phiên làm việc.
