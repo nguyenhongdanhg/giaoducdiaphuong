@@ -1884,6 +1884,22 @@
       "enabled": true,
       "topic_id": "L9-kinhte",
       "order": 11
+    },
+    {
+      "key": "l9-van-hoc-hien-dai",
+      "grade": 9,
+      "group": "L9-vanhoc",
+      "title": "Văn học hiện đại: tiếng nói từ cao nguyên đá",
+      "asset_path": "/hoclieu/l9-van-hoc-hien-dai/",
+      "renderer": "structured",
+      "replace_title_pattern": "Văn học hiện đại: tiếng nói từ cao nguyên đá",
+      "source_units": [
+        "HG9.3"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L9-vanhoc",
+      "order": 12
     }
   ]
 }

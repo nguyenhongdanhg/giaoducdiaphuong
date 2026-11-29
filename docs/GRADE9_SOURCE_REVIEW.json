@@ -13,7 +13,8 @@
     "l9-phong-chong-mua-ban-nguoi",
     "l9-bao-ve-moi-truong",
     "l9-dan-cu-lao-dong-do-thi",
-    "l9-dia-li-kinh-te"
+    "l9-dia-li-kinh-te",
+    "l9-van-hoc-hien-dai"
   ],
   "completed_source_units": [
     "TQ9.1",
@@ -27,7 +28,8 @@
     "HG9.8",
     "TQ9.9",
     "HG9.4",
-    "HG9.5"
+    "HG9.5",
+    "HG9.3"
   ],
   "total_source_units": 17,
   "sources": [
@@ -63,7 +65,10 @@
     "Mông/Tày sourceprofiles retain allthemes with explicit historical/generalization limits; fixedgenderroles,marriagerules,festivaldates,languageclassification not presented as universal current norms. No ethnicity inferred from individualappearance or unsafefirepractice.",
     "HG9.5 PDF52–65 fully read, wholecontact and individual53/55–61 tables/chart inspected. Ten source tables retained as text with complete locality rows;14 sourceactivities plus synthesis/application.15figurecrops=chart,map,13photos reviewed. Map964x1364 retainslegend, chart all4components.",
     "Scan corrections: maize total54,802.4/53,713.6/54,730.5 and all11localities; forestnew2015=15,073.4; forestproductsbamboo5,412.9thousand; aquaculture2,246.4ha/2,182.2t; firediron2015=152,562t. Tea table sum87,443.7checked.",
-    "Powerparagraph2,101versustable2,336; chart2019labelsabsent/2020sum99.5% recordedas unresolved not silentlyfilled. Distinguish output/capacity,pricebasis,GRDPversusproductionvalue,income andadminscope. No unsupported productGI,rank,allhouseholdpower/waterquality,currentborderclassification orcurrentbusinessstatus claims."
+    "Powerparagraph2,101versustable2,336; chart2019labelsabsent/2020sum99.5% recordedas unresolved not silentlyfilled. Distinguish output/capacity,pricebasis,GRDPversusproductionvalue,income andadminscope. No unsupported productGI,rank,allhouseholdpower/waterquality,currentborderclassification orcurrentbusinessstatus claims.",
+    "HG9.3 PDF24–40 read in full; completechaptercontact and individual28/33/36/37/40 reviewed, bothfigurecrops inspected. Preserved author/title inventories, themes, forms,achievements and all5story/6poem/4additionalreading tasks pluswriting/discussion/readingdiary/familysharing. Originalworks remain atsourcepages30–33/34–36/37–40, notuploaded aswholeOCR.",
+    "Corrected scan titles Nhữngchúkhỉ/TrốngSoHia and preservedChúađất versusChủđất distinctauthorentries. Trướcđá repeated underdifferentgenrecontexts flaggedforbibliography; sourceawards/counts/offices historical notcurrent. Poems imagery and footnotedgeology notclimate/chronostratigraphicmeasurements.",
+    "Readingadditionalstorycritically: no student reproduction ofslingshot intimidation,violence oran assumptionvictimmustsolvebullying; openinterpretations teacherreviewed, no keyword/AIjudgment."
   ],
   "page_mapping": {
     "TQ9.1": "PDF6–14=printed5–13;nextchapterstartsPDF15.",
@@ -77,11 +82,12 @@
     "HG9.8": "PDF79–82=printed79–82;83references84publishing excluded.",
     "TQ9.9": "PDF77–84=printed76–83;85–86glossary87–89credits90–91end excluded.",
     "HG9.4": "PDF41–51=printed41–51;nextchapterPDF52.",
-    "HG9.5": "PDF52–65=printed52–65;nextunitPDF66."
+    "HG9.5": "PDF52–65=printed52–65;nextunitPDF66.",
+    "HG9.3": "PDF24–40=printed24–40;nextunitPDF41."
   },
   "unresolved": [
     "Detailed phonetics,dialect count,inscription scope for NômDao inlanguageunit.",
     "Ritual ages vary and are not legal adulthood;ngọcphả attribution chronology not scored."
   ],
-  "next_step": "Grade9 12/17units;5remain: historyHG9.1PDF5–16/HG9.2PDF17–23 andTQ9.3PDF22–32/TQ9.4PDF33–43;literatureHG9.3PDF24–40. Read allchapters and scan dates/figures before merge. Grades10–11 and remaining12 pending."
+  "next_step": "Grade9 13/17units;fourhistoryunitsremain:HG9.1PDF5–16/HG9.2PDF17–23,TQ9.3PDF22–32/TQ9.4PDF33–43. Readallsourceperiods,mergewithoutlosinglocalityspecificchronology andsourceactivities. Grades10–11 and remaining12 pending."
 }

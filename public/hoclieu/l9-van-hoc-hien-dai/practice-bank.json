@@ -1,0 +1,65 @@
+{
+  "questions": [
+    {
+      "id": "quiz-tac-gia",
+      "type": "single",
+      "q": "Trích truyện Ước mơ trên cao nguyên đá trong bài ghi tác giả nào?",
+      "options": [
+        "Lục Mạnh Cường",
+        "Nguyễn Trần Bé",
+        "Tuyết Minh"
+      ],
+      "answer": 0,
+      "source": "HG9,tr.30",
+      "explain": "Nguyễn Trần Bé là tác giả truyện đọc thêm; Tuyết Minh ghi ở bài thơ."
+    },
+    {
+      "id": "quiz-phan-tich",
+      "type": "multiple",
+      "q": "Một bài nghị luận phân tích tác phẩm cần gì?",
+      "options": [
+        "Luận điểm về nội dung/nghệ thuật",
+        "Dẫn chứng đúng bản nguồn",
+        "Chỉ chép tóm tắt mà không lí giải",
+        "Phân tích tác dụng chi tiết/ngôn ngữ"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "source": "HG9,tr.24,33,36–37",
+      "explain": "Phân tích kết nối chứng cứ và ý nghĩa,không chỉ kể lại."
+    },
+    {
+      "id": "quiz-doc-co-phe-binh",
+      "type": "tf",
+      "q": "Đọc với căn cứ.",
+      "items": [
+        "Hình ảnh trong thơ tự là số liệu khí hậu đã đo.",
+        "Chi tiết dùng súng cao su trong truyện là việc học sinh nên tái hiện.",
+        "Có thể chia bố cục khác nếu có lí giải từ văn bản."
+      ],
+      "answer": [
+        "false",
+        "false",
+        "true"
+      ],
+      "source": "HG9,tr.34–36,40",
+      "explain": "Phân biệt hình tượng,phản biện cách ứng xử và lập luận đọc hiểu."
+    },
+    {
+      "id": "quiz-nhat-ki",
+      "type": "single",
+      "q": "Nhật kí đọc sách nên có gì?",
+      "options": [
+        "Nhan đề,tác giả,nguồn,nội dung và chi tiết/nhận xét",
+        "Chỉ tên người đọc",
+        "Tự thay tên tác phẩm cho hợp địa danh mới"
+      ],
+      "answer": 0,
+      "source": "HG9,tr.37",
+      "explain": "Giữ đúng tác phẩm và hồ sơ nguồn,ghi cảm nhận riêng."
+    }
+  ]
+}

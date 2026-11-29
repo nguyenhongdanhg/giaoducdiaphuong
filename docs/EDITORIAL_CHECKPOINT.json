@@ -62,10 +62,10 @@
     11
   ],
   "remaining_grade12": true,
-  "next_step": "Grade9 12/17units;5remain: historyHG9.1PDF5–16/HG9.2PDF17–23 andTQ9.3PDF22–32/TQ9.4PDF33–43;literatureHG9.3PDF24–40. Read allchapters and scan dates/figures before merge. Grades10–11 and remaining12 pending.",
+  "next_step": "Grade9 13/17units;fourhistoryunitsremain:HG9.1PDF5–16/HG9.2PDF17–23,TQ9.3PDF22–32/TQ9.4PDF33–43. Readallsourceperiods,mergewithoutlosinglocalityspecificchronology andsourceactivities. Grades10–11 and remaining12 pending.",
   "production_deployment_verified": false,
   "source_access": "Source books and local work are currently in /workspace/scratch/c87f1cab3502; if unavailable, recover authorized Drive sources, not raw OCR in GitHub.",
-  "base_commit": "acb6810706fd0aaf318305a3f507961bc6372f66",
+  "base_commit": "99db66e2393a85464181f75771a3c9f4abac911b",
   "grade9": {
     "status": "partial_pilot_test",
     "completed_source_units": [
@@ -80,7 +80,8 @@
       "HG9.8",
       "TQ9.9",
       "HG9.4",
-      "HG9.5"
+      "HG9.5",
+      "HG9.3"
     ],
     "lessons": [
       "l9-ngon-ngu-dan-toc",
@@ -93,9 +94,10 @@
       "l9-phong-chong-mua-ban-nguoi",
       "l9-bao-ve-moi-truong",
       "l9-dan-cu-lao-dong-do-thi",
-      "l9-dia-li-kinh-te"
+      "l9-dia-li-kinh-te",
+      "l9-van-hoc-hien-dai"
     ],
-    "figures": 97,
-    "questions": 44
+    "figures": 99,
+    "questions": 48
   }
 }

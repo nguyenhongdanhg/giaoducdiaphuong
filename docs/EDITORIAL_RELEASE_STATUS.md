@@ -14,7 +14,7 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 6 | 16 | 19 | 19 | Đủ phạm vi kiểm thử |
 | 7 | 15 | 19 | 19 | Đủ phạm vi kiểm thử |
 | 8 | 16 | 20 | 20 | Đủ phạm vi kiểm thử |
-| 9 | 11 | 12 | 17 | Đang biên tập kiểm thử |
+| 9 | 12 | 13 | 17 | Đang biên tập kiểm thử |
 | 10 | 0 | 0 | 15 | Chưa hoàn thành biên tập |
 | 11 | 0 | 0 | 13 | Chưa hoàn thành biên tập |
 | 12 | 1 bài mẫu | 2 | 14 | Giữ mẫu bố cục; chưa đủ toàn khối |
@@ -156,3 +156,10 @@ Lớp9 hiện10 bài,11/17 đơn vị,82 hình,40 câu luyện tập; chưa mở
 HG9.5 PDF52–65 giữ đủ10 bảng, biểu đồ cơ cấu, bản đồ và13 ảnh; câu hỏi hộp màu được đối chiếu scan. Phân biệt năng lực/công suất với sản lượng, giá trị sản xuất với GRDP, năm/phạm vi cũ với địa giới mới. Các số ngô, chè, rừng, lâm sản, thuỷ sản và khoáng sản đọc lại từ bản in; điện đoạn văn/bảng khác nhau, nhãn2019 thiếu và tổng biểu đồ2020 chưa khớp được ghi rõ, không tự điền.
 
 Lớp9 hiện11 bài,12/17 đơn vị,97 hình,44 câu luyện tập; chưa mở toàn khối, chưa nghiệm thu chuyên môn hoặc kiểm chứng hosting. Còn bốn đơn vị lịch sử và một đơn vị văn học; giữ thay đổi bộ sưu tập đồng thời trên GitHub.
+
+
+### Lớp 9: văn học hiện đại
+
+HG9.3 PDF24–40 giữ tổng quan thơ/văn xuôi, tác giả/tác phẩm, nội dung/nghệ thuật/thành tựu; ba bản đồ đọc và đủ15 câu đọc hiểu, luyện viết, thảo luận, nhật kí/chia sẻ;2 ảnh riêng. Nguyên tác đọc tại sách đối chiếu, không đẩy toàn văn/OCR lên GitHub. Thể loại có điểm chưa nhất quán và thông tin chức danh/giải/số tập theo thời điểm nguồn được ghi rõ.
+
+Câu mở cần dẫn chứng, do giáo viên đánh giá; không coi thơ là dữ liệu khí hậu hoặc tái hiện súng cao su để giải quyết bắt nạt. Lớp9 hiện12 bài,13/17 đơn vị,99 hình,48 câu luyện tập; còn bốn đơn vị lịch sử. Chưa nghiệm thu chuyên môn hoặc kiểm chứng hosting.

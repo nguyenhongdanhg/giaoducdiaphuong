@@ -1,0 +1,628 @@
+{
+  "schema": 2,
+  "key": "l9-van-hoc-hien-dai",
+  "grade": 9,
+  "title": "Văn học hiện đại: tiếng nói từ cao nguyên đá",
+  "topic_id": "L9-vanhoc",
+  "category": "",
+  "subtitle": "Đọc truyện,thơ và văn bản thêm trong nguồn; phân tích bằng chứng,chia sẻ suy nghĩ.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG9",
+      "unit": "HG9.3",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 9",
+      "pages": "24–40",
+      "pdf": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận biết, phân tích chủ đề, nhân vật, chi tiết truyện hiện đại; hình thức thơ qua bố cục, ngôn ngữ, tu từ; viết nghị luận về nội dung/nghệ thuật, thảo luận vấn đề đời sống phù hợp và trân trọng văn học quê hương.",
+          "source": "HG9,tr.24"
+        },
+        {
+          "id": "gioi-thieu",
+          "type": "question",
+          "text": "Giới thiệu một bài thơ/câu chuyện về đất và người Hà Giang em đã đọc; nêu tác giả, tác phẩm và điều ấn tượng, phân biệt hiểu biết thực tế với thế giới nghệ thuật.",
+          "source": "HG9,tr.24"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "khai-quat",
+          "type": "p",
+          "text": "1. Bức tranh văn học hiện đại. Tiểu dẫn nguồn nhấn mạnh sự phát triển sau khi Hội Văn học Nghệ thuật tỉnh Hà Giang thành lập 1992; nhiều tác giả đem sắc thái thiên nhiên, đời sống vùng cao vào văn học. Các nhận định, giải thưởng, chức danh và số tập thuộc thời điểm sách, không xác nhận danh sách/chức vụ hiện tại sau sáp nhập.",
+          "source": "HG9,tr.24–29"
+        },
+        {
+          "id": "tac-gia-tho",
+          "type": "table",
+          "head": [
+            "Tác giả được nguồn giới thiệu",
+            "Tác phẩm/dấu ấn trong nguồn"
+          ],
+          "rows": [
+            [
+              "Hùng Đình Quý",
+              "Người Mông nhớ Bác Hồ; Hoa nở trên đá."
+            ],
+            [
+              "Cao Xuân Thái",
+              "Trước đá(1997); Gió qua vườn; Tiếng đêm; Ngôi nhà cổ tích; Như hoa tàn hoa nở để ta tin. Nguồn gọi “nhà thơ của đá”."
+            ],
+            [
+              "Huyền Minh",
+              "Điều giản dị(2006); Viết trên cổng trời; Vũ khúc; Tam giác mạch mùa thơm. Nguồn nhắc hình ảnh “sinh ra từ đá”."
+            ],
+            [
+              "Đặng Quang Vượng",
+              "Cây sa mu; Con đường máu và hoa."
+            ]
+          ],
+          "source": "HG9,tr.25"
+        },
+        {
+          "id": "doi-ngu",
+          "type": "p",
+          "text": "Nguồn còn nêu Nguyễn Trần Bé, Vũ Thị Thành, Nguyễn Quang, Triệu Đức Thanh, Nguyễn Hữu Ninh, Hoàng Ngọc Thân, Hoàng Trung Luyến; lớp tác giả thơ từ 2000: Phạm Văn Thành, Phạm Văn Tự, Vũ Hồng Thanh, Nguyễn Xuân Tư, Đỗ Ngọc Kim, Chu Thị Minh Huệ, Dương Thanh Hiền, Bàn Thị Ba, Quế Lâm, Cao Thanh Trà, Vừ Thị Mai Hương, Nguyễn Thị Thanh Phương, Bàn Thị Liên, Xuân Hương, Phạm Hải Yến… Danh mục minh hoạ, không đầy đủ mọi người viết.",
+          "source": "HG9,tr.24–25"
+        },
+        {
+          "id": "chu-de-tho",
+          "type": "table",
+          "head": [
+            "Mảng nội dung",
+            "Ví dụ để đọc đối chiếu"
+          ],
+          "rows": [
+            [
+              "Thiên nhiên, đời sống và sức bền vùng cao",
+              "Trước đá(Cao Xuân Thái), Điều giản dị(Huyền Minh); hình ảnh đá, lao động, sinh hoạt và khát vọng."
+            ],
+            [
+              "Đá/cao nguyên trong nhan đề",
+              "Hoa nở trên đá(Hùng Đình Quý), Mắt đá(Đặng Quang Vượng), Giọt sương trên đá(Phạm Văn Thành), Hoa trên đá(Nguyễn Thế Cự), Đá(Dương Thanh Hiền), Mùa đông cao nguyên(Vũ Đình Giáp), Xuân cao nguyên(Đặng Thanh Hằng), Lửa cao nguyên(Phương Hồng)."
+            ],
+            [
+              "Tự hào và đổi mới quê hương",
+              "Cung đàn mùa xuân(Triệu Đức Thanh) gợi thanh niên mở đường Hạnh Phúc; Dưới tượng đài Bác Hồ, Nơi ấy có lá cờ Tổ quốc(Nguyễn Quang); Mùa xuân về bản(Nguyễn Hữu Ninh)."
+            ],
+            [
+              "Tri ân, đoàn kết",
+              "Ca cứu nước(song ngữ Dao–Việt), Hà Giang nhớ Bác(Triệu Đức Thanh); Người Mông nhớ Bác Hồ(song ngữ Mông–Việt,Hùng Đình Quý); Hoa cực Bắc(nhiều tác giả)."
+            ],
+            [
+              "Những đề tài khác",
+              "Gia đình, mái trường, tình yêu lứa đôi…"
+            ]
+          ],
+          "source": "HG9,tr.25–26; đọc nguyên văn các đoạn thơ tại sách đối chiếu"
+        },
+        {
+          "id": "nghe-thuat-tho",
+          "type": "p",
+          "text": "Nguồn nhận xét thơ tự do là hình thức chủ yếu, bên cạnh lục bát và Đường luật; liên tưởng bất ngờ, nhân hoá, ẩn dụ, hoán dụ, so sánh. Lũng Cú,Cổng trời Quản Bạ,Khâu Vai,tam giác mạch,mèn mén,ngô,đường,bể nước… có thể trở thành hình tượng/biểu tượng. Cần phân tích trong từng văn bản, không mặc nhiên mọi hình ảnh đều là biểu tượng hay mọi bài cùng thủ pháp. Ví dụ Điều giản dị đối sánh hai thế hệ; Chiều Đồng Văn(Nguyên Bình) gợi cảnh chiều qua cách diễn đạt giàu cảm giác.",
+          "source": "HG9,tr.26–27"
+        },
+        {
+          "id": "thanh-tuu-tho",
+          "type": "p",
+          "text": "Nguồn nêu giải Tây Côn Lĩnh,giải chuyên ngành Trung ương/khu vực, tác phẩm được tuyển trong thơ Việt Bắc/Hội Nhà văn,học liệu Đại học Sư phạm Thái Nguyên,chương trình Tiếng thơVOV 2; trên 60 tập cá nhân theo thời điểm nguồn. Tập chung Hoa cực Bắc,Xuống chợ tìm nhau; các tuyển 1994–1998,1991–2000,2000–2005,2005–2010,2010–2015,2015–2020 phản ánh các chặng đường. Không biến số 60 thành tổng hiện nay.",
+          "source": "HG9,tr.27"
+        },
+        {
+          "id": "doi-ngu-van-xuoi",
+          "type": "table",
+          "head": [
+            "Mảng",
+            "Tác giả/tác phẩm nguồn nêu"
+          ],
+          "rows": [
+            [
+              "Tiểu thuyết",
+              "Nguyễn Trần Bé, Nguyễn Kim Chung, Nguyễn Quang, Chu Thị Minh Huệ."
+            ],
+            [
+              "Truyện ngắn",
+              "Giai đoạn đầu: Nguyễn Khắc Đãi,Nguyễn Chính,Phùng Đức Thuấn. Giai đoạn 2010–2020: Nguyễn Trần Bé(Em và tôi,Cõi nhân dị biệt,Cười để sống); Bàn Thị Ba(Xuống núi); Chu Thị Minh Huệ(Bông dẻ đẫm sương,Mười hai tầng trời); Đỗ Bích Thuý(Tiếng đàn môi sau bờ rào đá,Ngải đắng ở trên núi,Sau những mùa trăng,Đêm cá nổi,Chúa đất,Bóng của cây sồi)."
+            ],
+            [
+              "Viết cho thiếu nhi",
+              "Hoàng Thị Cấp(Thác chuột đỏ,Những chú khỉ); Nguyễn Trần Bé(Gọi bạn,Ngày hè lên núi,Bí mật trong cặp sách); Nguyên Bình(Chia tay với đá,Mí Sình đi chợ,Trống So Hia); Lục Mạnh Cường(Cây pác pết,Quà tặng ngày biết ơn)."
+            ],
+            [
+              "Bút kí,tản văn",
+              "Cao Xuân Thái,Nguyễn Trần Bé,Đặng Quang Vượng,Nguyễn Kim Chung,Huyền Minh,Chu Thị Minh Huệ,Lục Mạnh Cường,Nguyên Bình."
+            ]
+          ],
+          "source": "HG9,tr.27–28; nhan đề đọc lại scan28"
+        },
+        {
+          "id": "chu-de-van-xuoi",
+          "type": "table",
+          "head": [
+            "Chủ đề theo cách giới thiệu của sách",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Lịch sử và số phận",
+              "Thạch trụ huyết(Nguyễn Trần Bé); Thời hoa lửa(Nguyễn Kim Chung); Ánh trăng trong rừng trúc(Nguyễn Quang); Chủ đất(Chu Thị Minh Huệ)."
+            ],
+            [
+              "Quê hương",
+              "Phong vị nơi đại ngàn đá xám(Huyền Minh); Trước đá(Cao Xuân Thái); Mùa măng đắng vùng cao(Nguyễn Văn Toan). Cách đặt ví dụ thể loại trong sách còn cần đối chiếu thư mục."
+            ],
+            [
+              "Ước mơ",
+              "Ước mơ trên cao nguyên đá,Vị thần hạnh phúc(Lục Mạnh Cường); Niềm vui của Pó(Nguyễn Trần Bé); Niềm vui của em(Nguyễn Thị Nhung)."
+            ],
+            [
+              "Lao động/phong tục",
+              "Những chuyện lạ nhà ông Cả Lược(Nguyễn Trần Bé); Giọt mật ngọt ngào,Sợi lanh dài(Chu Thị Minh Huệ); Thằng Khẻo(Hoàng Ngọc Thân)."
+            ],
+            [
+              "Gia đình",
+              "Bố tôi(Minh Anh); Tình anh em(Nguyễn Trần Bé); Thằng Sình(Vừ Thị Mai Hương)."
+            ],
+            [
+              "Nhân ái",
+              "Thằng Đen(Nguyễn Trần Bé); Yêu thương ở lại(Lục Mạnh Cường)."
+            ],
+            [
+              "Bài học đời sống",
+              "Nghé con(Vũ Thị Thành); Đồng tiền bay lượn,Chuyện của chổi chít(Nguyễn Trần Bé); Người hoá vượn(Hoàng Ngọc Thân)."
+            ],
+            [
+              "Môi trường",
+              "Chập chờn tiếng hoẵng(Kiều Duy Khánh)."
+            ]
+          ],
+          "source": "HG9,tr.28"
+        },
+        {
+          "id": "thu-muc",
+          "type": "source_note",
+          "text": "Trước đá vừa được giới thiệu là tập thơ vừa nằm trong ví dụ phần truyện ngắn; một số nhan đề có thể là tập gồm nhiều thể loại. Giữ như danh mục nguồn, chưa dùng các ví dụ này để chấm phân loại thể loại khi chưa có thư mục/tác phẩm gốc. Phân biệt Chúa đất(Đỗ Bích Thuý) và Chủ đất(Chu Thị Minh Huệ) theo bản in, không tự đồng nhất.",
+          "source": "HG9,tr.25,28"
+        },
+        {
+          "id": "nghe-thuat-van-xuoi",
+          "type": "p",
+          "text": "Nguồn nêu cốt truyện,tình huống,tâm lí,cách giải quyết nút thắt; truyện ngắn là lát cắt đời sống,nhân vật và chi tiết khắc hoạ chủ đề. Tên nhân vật trong nhan đề,ngôn ngữ giản dị gần sinh hoạt tạo sắc thái vùng miền. Đây là định hướng đọc; từng nhận xét cần dẫn chứng, không khẳng định mọi tác phẩm đều thành công như nhau.",
+          "source": "HG9,tr.28–29"
+        },
+        {
+          "id": "thanh-tuu-van-xuoi",
+          "type": "p",
+          "text": "Nguồn nêu Thạch trụ huyết đạt giải Ba cuộc thi tiểu thuyết Hội Nhà văn lần 4(2012–2015),giảiA Hội VHNT các dân tộc thiểu số Việt Nam 2016; văn xuôi đăng trên Văn nghệ,Văn nghệ Quân đội,Văn nghệ Công an,Nhà văn và tác phẩm… Hơn 60 tập cá nhân ở thời điểm nguồn; tuyển 1991–2000,2000–2005,2005–2010,2010–2015,2015–2020. Các thành tựu này là thông tin sách, chưa phải danh sách giải/tổng xuất bản cập nhật.",
+          "source": "HG9,tr.29"
+        },
+        {
+          "id": "tong-hop-the-loai",
+          "type": "question",
+          "text": "Lập bảng Thơ/Văn xuôi với nội dung,hình thức,thành tựu; em thích đặc điểm nào nhất,vì sao? Chọn ví dụ đã đọc,không chỉ lặp nhận định khái quát.",
+          "source": "HG9,tr.29"
+        },
+        {
+          "id": "doc-truyen",
+          "type": "p",
+          "text": "2. Đọc Ước mơ trên cao nguyên đá(trích), Lục Mạnh Cường. Mở bản nguồn tr.30–33 để đọc đầy đủ trước phân tích. Các mốc sau là bản đồ đọc đã biên tập, không thay văn bản tác phẩm. Câu chuyện hư cấu không là hồ sơ mọi gia đình vùng cao.",
+          "source": "HG9,tr.30–33"
+        },
+        {
+          "id": "anh-truyen",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-30-1.svg",
+              "caption": "Hình 1. Cô và trò trong lớp học, minh hoạ truyện; không xác nhận người trong ảnh là nhân vật. Nguồn: baohagiang.vn được sách dẫn.",
+              "source": "HG9",
+              "pdf": 30,
+              "bbox": [
+                150.9,
+                171.1,
+                397.6,
+                327.1
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "mach-truyen",
+          "type": "table",
+          "head": [
+            "Phần nguồn",
+            "Diễn biến và điểm để tìm dẫn chứng"
+          ],
+          "rows": [
+            [
+              "1",
+              "Mỷ viết nhật kí theo gợi ý cô Thuỳ; thương mẹ làm nhiều việc, sợ bố say rượu/chửi mắng, muốn giúp mẹ. Đọc Cá chuối con,Cô bé bán diêm làm em suy nghĩ về tình thương và cảnh đời."
+            ],
+            [
+              "2",
+              "Sách mở rộng hiểu biết,niềm tin; em bớt sợ đến trường,dám hỏi thầy cô và cố gắng học."
+            ],
+            [
+              "3",
+              "Ở thư viện,cô Thuỳ giúp chọn Hai làng Tà Pình và Động Hía; cô kể ước mơ làm giáo viên vùng cao và ý nghĩa sống. Mỷ muốn làm cô giáo."
+            ],
+            [
+              "4",
+              "Cô đến nhà báo tiến bộ học tập,khích lệ khả năng của em,trao đổi để bố tạo điều kiện. Phần thưởng Mỷ muốn là bố ngừng uống rượu; bố hứa."
+            ],
+            [
+              "5",
+              "Ly vui vì giải cuộc thi hướng dẫn viên nhí,muốn giới thiệu cao nguyên; Mỷ nói ước mơ làm giáo viên. Cô xúc động,tin các ước mơ lớn lên."
+            ]
+          ],
+          "source": "HG9,tr.30–33"
+        },
+        {
+          "id": "chu-thich-truyen",
+          "type": "source_note",
+          "text": "Hai làng Tà Pình và Động Hía của Bắc Thôn được chú thích là truyện tình bạn hai cậu bé giúp hoá giải hiềm khích hai làng; Triệu Đại Mã là một nhân vật. Tên tộc người trong chú thích giữ bối cảnh văn bản, không dùng làm tên gọi áp đặt hiện nay. “Học sinh tiên tiến” là chi tiết truyện,không tự chuyển thành quy định xếp loại hiện hành.",
+          "source": "HG9,tr.31–32"
+        },
+        {
+          "id": "hoi-truyen-1",
+          "type": "question",
+          "text": "Nêu nội dung từng phần; phân tích Mỷ theo hoàn cảnh,lời nói/hành động,suy nghĩ/ước mơ,tiến bộ học tập,phẩm chất. Tìm chi tiết từ văn bản nguồn,chỉ ra tác dụng nhật kí/đối thoại thay vì kể lại toàn truyện.",
+          "source": "HG9,tr.33,câu1–2"
+        },
+        {
+          "id": "hoi-truyen-2",
+          "type": "question",
+          "text": "Em nghĩ gì về phần thưởng Mỷ mong nhận? Chọn 1–2 chi tiết gợi đời sống chân thực và lí giải; nêu thông điệp truyện. Không quy trách nhiệm giải quyết bạo lực cho trẻ hoặc yêu cầu chia sẻ hoàn cảnh riêng trước lớp.",
+          "source": "HG9,tr.33,câu3–5"
+        },
+        {
+          "id": "doc-tho",
+          "type": "p",
+          "text": "3. Đọc Cao nguyên đá khát, Tuyết Minh(bút danh Đặng Quang Vượng). Mở tr.34–36 đọc đủ văn bản, xác định khổ/nhịp/từ ngữ trong nguyên tác. Nguồn chú thích các chức danh tác giả ở thời điểm sách,không xác nhận chức vụ hiện nay.",
+          "source": "HG9,tr.34–36"
+        },
+        {
+          "id": "anh-cao-nguyen",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-34-1.svg",
+              "caption": "Hình 2. Cao nguyên đá trong tư liệu. Ảnh: Trần Văn Tân.",
+              "source": "HG9",
+              "pdf": 34,
+              "bbox": [
+                117.6,
+                131.0,
+                477.9,
+                365.3
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "mach-tho",
+          "type": "table",
+          "head": [
+            "Mảng gợi ý",
+            "Định hướng đọc,không là đáp án duy nhất"
+          ],
+          "rows": [
+            [
+              "Cảnh quan/lịch sử tự nhiên",
+              "Đá,trập trùng,khô hạn,dấu tích biển;các tên kỉ địa chất gợi chiều sâu thời gian."
+            ],
+            [
+              "Sự vật và sinh kế gắn bó",
+              "Nương,nhà/rào đá,ngô,khèn,mèn mén,con đường… tạo không gian đời sống."
+            ],
+            [
+              "Con người và khát vọng",
+              "Người mẹ lao động,đôi chân vượt núi,tình yêu/sức bền,trẻ em tới trường và khao khát cuộc sống."
+            ]
+          ],
+          "source": "HG9,tr.34–36"
+        },
+        {
+          "id": "tho-khoa-hoc",
+          "type": "source_note",
+          "text": "Số ngày khô hạn,so sánh nước/mồ hôi và hình ảnh vượt núi thuộc biểu đạt thơ,không là dữ liệu quan trắc. Chú thích Cambri/Trias trong sách là gợi đọc cần đối chiếu chuyên môn; không coi Cambri là khởi đầu mọi lịch sử địa chất hoặc dùng niên đại chú thích làm đáp án khoa học hiện hành.",
+          "source": "HG9,tr.34–36"
+        },
+        {
+          "id": "hoi-tho-1",
+          "type": "question",
+          "text": "Chia bài theo ý nghĩa,mỗi phần gồm khổ nào? Tìm khổ tương ứng ba mảng: hình thành/điều kiện tự nhiên; sự vật gắn bó; gian khó và khát vọng sống. Có thể khác cách chia nếu lí giải bằng văn bản.",
+          "source": "HG9,tr.36,câu1–2"
+        },
+        {
+          "id": "hoi-tho-2",
+          "type": "question",
+          "text": "Phân tích nét độc đáo qua thể thơ,từ ngữ,tu từ; làm rõ giá trị các biện pháp trong hai khổ cuối. Dẫn đúng vị trí/từ ngữ từ bản nguồn,không chỉ gọi tên biện pháp.",
+          "source": "HG9,tr.36,câu3–4"
+        },
+        {
+          "id": "hoi-tho-3",
+          "type": "question",
+          "text": "Các hình ảnh ít nước,nhiều mồ hôi,đôi chân tới lớp gợi thiên nhiên khắc nghiệt và con người ra sao? Nhan đề gợi điều gì; thử đặt tên khác,có lí giải ý nghĩa và sắc thái thay đổi.",
+          "source": "HG9,tr.36,câu5–6"
+        },
+        {
+          "id": "doc-them",
+          "type": "p",
+          "text": "4. Đọc thêm Bạn xấu,bạn tốt, Nguyễn Trần Bé,tr.37–40. Thò mới chuyển lớp,gia đình khó khăn,bố bệnh,em nhút nhát; Vư cùng nhóm trêu giấu đồ,ép mang quà và đánh/đe doạ không được báo. Lả phát hiện khi Thò định mang súng cao su,ban đầu khuyên báo cô rồi gợi một cách đối thoại; truyện sau đó để Thò biểu diễn tài bắn quả khiến Vư nể,biết hoàn cảnh bạn và tỏ ân hận,hai bạn làm hoà. Đọc nguyên văn để phân tích chuyển biến,không tái hiện dụng cụ/bạo lực.",
+          "source": "HG9,tr.37–40"
+        },
+        {
+          "id": "hoi-doc-them",
+          "type": "question",
+          "text": "Nêu chủ đề; Thò gặp chuyện gì,ban đầu ứng xử ra sao? Thò làm gì để Vư đổi cách đối xử,chi tiết nào báo hiệu tình bạn? Phân biệt dấu hiệu hối lỗi với bằng chứng hành vi đã thay đổi lâu dài.",
+          "source": "HG9,tr.40,câu1–3"
+        },
+        {
+          "id": "phan-bien-bat-nat",
+          "type": "question",
+          "text": "Khi thấy bắt nạt,em khuyên thế nào? Em đồng ý/không đồng ý điểm nào trong cách Lả,Thò xử lí? Không coi tài dùng súng cao su hoặc đe doạ trả đũa là giải pháp để làm theo; tìm người lớn tin cậy,giáo viên/người phụ trách hỗ trợ,không ép nạn nhân tự đối mặt nhóm gây hại. Không tự chấm một cách diễn giải văn học bằng từ khoá.",
+          "source": "HG9,tr.40,câu4"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "viet-nghi-luan",
+          "type": "question",
+          "text": "Chọn một: phân tích gắn bó cô–trò trong Ước mơ trên cao nguyên đá; hoặc sức sống Cao nguyên đá Đồng Văn trong Cao nguyên đá khát. Xây luận điểm,dẫn chứng từ bản nguồn,phân tích nghệ thuật và hiệu quả thẩm mĩ,không chỉ tóm tắt hay đồng nhất nhân vật/tác giả.",
+          "source": "HG9,tr.37,câu1"
+        },
+        {
+          "id": "trao-doi-doc-sach",
+          "type": "question",
+          "text": "Sách/truyện tác động tình cảm,suy nghĩ của Mỷ thế nào; đọc sách có vai trò gì với em? Trao đổi một khó khăn cha ông được bài thơ gợi,ước mơ của em cho cuộc sống nơi đây; có thể nói từ góc nhìn bạn đọc,không buộc kể trải nghiệm riêng.",
+          "source": "HG9,tr.37,câu2–3"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "nhat-ki",
+          "type": "table",
+          "head": [
+            "Nhan đề",
+            "Tác giả/nguồn",
+            "Nội dung",
+            "Hình ảnh/chi tiết ấn tượng",
+            "Nhận xét/câu hỏi"
+          ],
+          "rows": [
+            [
+              "Tác phẩm em đọc thêm",
+              "Ghi bản in/trang hoặc nguồn đã kiểm tra",
+              "Tóm tắt bằng lời em",
+              "Dẫn ngắn đúng nguyên văn nếu cần,ghi trang",
+              "Điều học được,điều muốn trao đổi"
+            ]
+          ],
+          "source": "HG9,tr.37"
+        },
+        {
+          "id": "chia-se",
+          "type": "question",
+          "text": "Tìm đọc thêm thơ,truyện quê hương,ghi nhật kí; chia sẻ với người thân một tác phẩm ấn tượng. Giữ tên tác phẩm/tác giả theo bối cảnh,không thay địa danh trong nhan đề hoặc câu văn nghệ thuật bằng tên hành chính mới.",
+          "source": "HG9,tr.37"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-tac-gia",
+      "type": "single",
+      "q": "Trích truyện Ước mơ trên cao nguyên đá trong bài ghi tác giả nào?",
+      "options": [
+        "Lục Mạnh Cường",
+        "Nguyễn Trần Bé",
+        "Tuyết Minh"
+      ],
+      "answer": 0,
+      "source": "HG9,tr.30",
+      "explain": "Nguyễn Trần Bé là tác giả truyện đọc thêm; Tuyết Minh ghi ở bài thơ."
+    },
+    {
+      "id": "quiz-phan-tich",
+      "type": "multiple",
+      "q": "Một bài nghị luận phân tích tác phẩm cần gì?",
+      "options": [
+        "Luận điểm về nội dung/nghệ thuật",
+        "Dẫn chứng đúng bản nguồn",
+        "Chỉ chép tóm tắt mà không lí giải",
+        "Phân tích tác dụng chi tiết/ngôn ngữ"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "source": "HG9,tr.24,33,36–37",
+      "explain": "Phân tích kết nối chứng cứ và ý nghĩa,không chỉ kể lại."
+    },
+    {
+      "id": "quiz-doc-co-phe-binh",
+      "type": "tf",
+      "q": "Đọc với căn cứ.",
+      "items": [
+        "Hình ảnh trong thơ tự là số liệu khí hậu đã đo.",
+        "Chi tiết dùng súng cao su trong truyện là việc học sinh nên tái hiện.",
+        "Có thể chia bố cục khác nếu có lí giải từ văn bản."
+      ],
+      "answer": [
+        "false",
+        "false",
+        "true"
+      ],
+      "source": "HG9,tr.34–36,40",
+      "explain": "Phân biệt hình tượng,phản biện cách ứng xử và lập luận đọc hiểu."
+    },
+    {
+      "id": "quiz-nhat-ki",
+      "type": "single",
+      "q": "Nhật kí đọc sách nên có gì?",
+      "options": [
+        "Nhan đề,tác giả,nguồn,nội dung và chi tiết/nhận xét",
+        "Chỉ tên người đọc",
+        "Tự thay tên tác phẩm cho hợp địa danh mới"
+      ],
+      "answer": 0,
+      "source": "HG9,tr.37",
+      "explain": "Giữ đúng tác phẩm và hồ sơ nguồn,ghi cảm nhận riêng."
+    }
+  ],
+  "assignment": {
+    "title": "Bài nghị luận và nhật kí đọc sách",
+    "prompt": "Nộp bài nghị luận đã chọn,dẫn chứng đúng tác phẩm/nguồn,trình bày nội dung/nghệ thuật; kèm nhật kí và ý kiến về vấn đề đời sống. Giáo viên đánh giá lập luận,chứng cứ,cách hiểu có căn cứ và diễn đạt; không AI tự chấm câu mở.",
+    "source": "HG9, tr. 24–40",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg9-34-1.svg",
+    "caption": "Hình 2. Cao nguyên đá trong tư liệu. Ảnh: Trần Văn Tân.",
+    "source": "HG9",
+    "pdf": 34,
+    "bbox": [
+      117.6,
+      131.0,
+      477.9,
+      365.3
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG9.3",
+      "source_activity": "HG 9,tr.24 · Giới thiệu một bài thơ/câu chuyện về đất và người Hà Giang em đã đọc; nêu tác gi",
+      "target": "gioi-thieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.3",
+      "source_activity": "HG 9,tr.29 · Lập bảng Thơ/Văn xuôi với nội dung,hình thức,thành tựu; em thích đặc điểm nào nh",
+      "target": "tong-hop-the-loai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.3",
+      "source_activity": "HG 9,tr.33,câu 1–2 · Nêu nội dung từng phần; phân tích Mỷ theo hoàn cảnh,lời nói/hành động,suy nghĩ/ư",
+      "target": "hoi-truyen-1",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.3",
+      "source_activity": "HG 9,tr.33,câu 3–5 · Em nghĩ gì về phần thưởng Mỷ mong nhận? Chọn 1–2 chi tiết gợi đời sống chân thực v",
+      "target": "hoi-truyen-2",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.3",
+      "source_activity": "HG 9,tr.36,câu 1–2 · Chia bài theo ý nghĩa,mỗi phần gồm khổ nào? Tìm khổ tương ứng ba mảng: hình thàn",
+      "target": "hoi-tho-1",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.3",
+      "source_activity": "HG 9,tr.36,câu 3–4 · Phân tích nét độc đáo qua thể thơ,từ ngữ,tu từ; làm rõ giá trị các biện pháp tro",
+      "target": "hoi-tho-2",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.3",
+      "source_activity": "HG 9,tr.36,câu 5–6 · Các hình ảnh ít nước,nhiều mồ hôi,đôi chân tới lớp gợi thiên nhiên khắc nghiệt v",
+      "target": "hoi-tho-3",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.3",
+      "source_activity": "HG 9,tr.40,câu 1–3 · Nêu chủ đề; Thò gặp chuyện gì,ban đầu ứng xử ra sao? Thò làm gì để Vư đổi cách đ",
+      "target": "hoi-doc-them",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.3",
+      "source_activity": "HG 9,tr.40,câu 4 · Khi thấy bắt nạt,em khuyên thế nào? Em đồng ý/không đồng ý điểm nào trong cách L",
+      "target": "phan-bien-bat-nat",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.3",
+      "source_activity": "HG 9,tr.37,câu 1 · Chọn một: phân tích gắn bó cô–trò trong Ước mơ trên cao nguyên đá; hoặc sức sống",
+      "target": "viet-nghi-luan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.3",
+      "source_activity": "HG 9,tr.37,câu 2–3 · Sách/truyện tác động tình cảm,suy nghĩ của Mỷ thế nào; đọc sách có vai trò gì vớ",
+      "target": "trao-doi-doc-sach",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.3",
+      "source_activity": "HG 9,tr.37 · Tìm đọc thêm thơ,truyện quê hương,ghi nhật kí; chia sẻ với người thân một tác ph",
+      "target": "chia-se",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "HG 9.3 PDF 24–40 đã đọc trọn; nguyên tác mở tại sách đối chiếu,trang 30–33,34–36,37–40; không đưa toàn văn/OCR lênGitHub.",
+    "Giữ đủ tổng quan,tác giả/tác phẩm,nội dung/nghệ thuật/thành tựu,5 câuđọctruyện 6 câuđọcthơ 4 câuđọcthêm,luyệnviết/thảoluận/nhậtkí/chiasẻ.",
+    "Không biến thơ thành số quantrắc hoặc giải quyết bắt nạt bằng bạo lực; tên/chức danh nguồn không là hiện trạng."
+  ]
+}
