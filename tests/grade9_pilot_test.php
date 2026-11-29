@@ -1,7 +1,7 @@
 <?php
 require __DIR__.'/../inc/learning.php';
 function g9check($ok,$m){if(!$ok)throw new RuntimeException($m);}
-$keys=['l9-ngon-ngu-dan-toc','l9-di-san-phi-vat-the','l9-thuong-mai-giao-thong-du-lich','l9-cong-nghiep-che-bien-go','l9-co-so-dao-tao-huong-nghiep','l9-doan-ket-doi-song-van-hoa','l9-tri-an-nguoi-co-cong','l9-phong-chong-mua-ban-nguoi','l9-bao-ve-moi-truong','l9-dan-cu-lao-dong-do-thi','l9-dia-li-kinh-te','l9-van-hoc-hien-dai'];$units=[];$photos=0;$questions=0;
+$keys=['l9-ngon-ngu-dan-toc','l9-di-san-phi-vat-the','l9-thuong-mai-giao-thong-du-lich','l9-cong-nghiep-che-bien-go','l9-co-so-dao-tao-huong-nghiep','l9-doan-ket-doi-song-van-hoa','l9-tri-an-nguoi-co-cong','l9-phong-chong-mua-ban-nguoi','l9-bao-ve-moi-truong','l9-dan-cu-lao-dong-do-thi','l9-dia-li-kinh-te','l9-van-hoc-hien-dai','l9-lich-su-que-huong'];$units=[];$photos=0;$questions=0;
 foreach($keys as $key){
  $e=digital_lesson($key);$l=learning_data($key);g9check($e&&$e['grade']===9,'Registry grade');$units=array_merge($units,$e['source_units']);$ids=[];$images=[];
  foreach($l['sections']as $s)foreach($s['blocks']as $b){g9check(!isset($ids[$b['id']]),'Unique block');$ids[$b['id']]=true;foreach($b['items']??[]as $i)if(isset($i['path']))$images[$i['path']]=$i;}
@@ -47,4 +47,4 @@ foreach($keys as $key){
  }
 
 }
-sort($units);g9check($units===['HG9.3','HG9.4','HG9.5','HG9.6','HG9.7','HG9.8','TQ9.1','TQ9.2','TQ9.5','TQ9.6','TQ9.7','TQ9.8','TQ9.9'],'Partial coverage exact');g9check($photos===99&&$questions===48,'Selected media and question inventory');g9check(!digital_grade_release(9),'Incomplete grade stays gated');echo "PASS grade9 partial:13 units,99 crops,48 questions;full grade remains gated\n";
+$expected=array_merge(array_map(fn($i)=>'HG9.'.$i,range(1,8)),array_map(fn($i)=>'TQ9.'.$i,range(1,9)));sort($units);sort($expected);g9check($units===$expected,'All17 source units exactly once');g9check($photos===139&&$questions===56,'Media and question inventory');g9check(digital_grade_release(9)&&!digital_grade_release(10),'Only complete grade released');$h=learning_data('l9-lich-su-que-huong');g9check($h['sources'][2]['pdf']===range(22,35)&&$h['sources'][3]['pdf']===range(36,43),'Actual history boundaries include final application pages');g9check(count($h['coverage'])===30,'History activity trace');echo "PASS grade9 technical pilot:17 units,139 crops,56 questions;grade10 remains gated\n";

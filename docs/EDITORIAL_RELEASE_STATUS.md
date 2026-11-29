@@ -14,7 +14,7 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 6 | 16 | 19 | 19 | Đủ phạm vi kiểm thử |
 | 7 | 15 | 19 | 19 | Đủ phạm vi kiểm thử |
 | 8 | 16 | 20 | 20 | Đủ phạm vi kiểm thử |
-| 9 | 12 | 13 | 17 | Đang biên tập kiểm thử |
+| 9 | 13 | 17 | 17 | Đủ phạm vi kiểm thử |
 | 10 | 0 | 0 | 15 | Chưa hoàn thành biên tập |
 | 11 | 0 | 0 | 13 | Chưa hoàn thành biên tập |
 | 12 | 1 bài mẫu | 2 | 14 | Giữ mẫu bố cục; chưa đủ toàn khối |
@@ -163,3 +163,12 @@ Lớp9 hiện11 bài,12/17 đơn vị,97 hình,44 câu luyện tập; chưa mở
 HG9.3 PDF24–40 giữ tổng quan thơ/văn xuôi, tác giả/tác phẩm, nội dung/nghệ thuật/thành tựu; ba bản đồ đọc và đủ15 câu đọc hiểu, luyện viết, thảo luận, nhật kí/chia sẻ;2 ảnh riêng. Nguyên tác đọc tại sách đối chiếu, không đẩy toàn văn/OCR lên GitHub. Thể loại có điểm chưa nhất quán và thông tin chức danh/giải/số tập theo thời điểm nguồn được ghi rõ.
 
 Câu mở cần dẫn chứng, do giáo viên đánh giá; không coi thơ là dữ liệu khí hậu hoặc tái hiện súng cao su để giải quyết bắt nạt. Lớp9 hiện12 bài,13/17 đơn vị,99 hình,48 câu luyện tập; còn bốn đơn vị lịch sử. Chưa nghiệm thu chuyên môn hoặc kiểm chứng hosting.
+
+
+### Lớp 9: hoàn tất phạm vi kiểm thử
+
+Bốn đơn vị lịch sử HG9.1–2/TQ9.3–4 hợp nhất theo sáu chặng, giữ dẫn chứng riêng; giai đoạn Hà Tuyên chỉ trình bày một lần. TQ9.3 thực tế PDF22–35, TQ9.4 PDF36–43, đã giữ câu hỏi/vận dụng cuối chương.40 hình riêng, ba bản đồ đủ chú giải; tranh/ảnh phân biệt.30 dòng truy vết hoạt động,8 câu luyện tập mới.
+
+Mốc hành trình Hồ Chí Minh được đọc đối chiếu Bảo tàng Hồ Chí Minh và Cổng Đảng bộ tỉnh; địa danh đối chiếu NQ1684, không đổi phạm vi sự kiện. Số diện tích/kim ngạch bất thường, mốc hội nghị, tuyến phòng thủ và đối tượng khen thưởng chưa đủ căn cứ được ghi rõ, không dùng làm đáp án tự động.
+
+Lớp9 đủ17/17 đơn vị nguồn,13 bài,139 hình,56 câu; chỉ là technical pilot, chưa nghiệm thu chuyên môn. Giữ sách scan/HTML, bài mẫu12, tài khoản và lịch sử bài nộp. Hosting chưa kiểm chứng. Tiếp lớp10–11 và phần12 còn lại; lịch tự động vẫn tắt.

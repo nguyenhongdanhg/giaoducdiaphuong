@@ -1106,8 +1106,7 @@
       "color": "orange",
       "icon": "🏛",
       "groups": [
-        "L9-lichsu1",
-        "L9-lichsu2"
+        "L9-lichsu1"
       ],
       "legacy_aliases": []
     },
@@ -2581,24 +2580,19 @@
     {
       "group": "L9-lichsu1",
       "topic_id": "L9-lichsu",
-      "proposed_lesson_title": "Lịch sử địa phương từ sau Chiến tranh thế giới thứ nhất",
+      "proposed_lesson_title": "Lịch sử quê hương: đấu tranh, xây dựng và bảo vệ",
       "source_units": [
         "HG9.1",
-        "TQ9.3"
-      ],
-      "status": "awaiting_editorial_review",
-      "allow_additional_lessons": true
-    },
-    {
-      "group": "L9-lichsu2",
-      "topic_id": "L9-lichsu",
-      "proposed_lesson_title": "Xây dựng và bảo vệ quê hương qua các giai đoạn",
-      "source_units": [
+        "TQ9.3",
         "HG9.2",
         "TQ9.4"
       ],
       "status": "awaiting_editorial_review",
-      "allow_additional_lessons": true
+      "allow_additional_lessons": true,
+      "merged_groups": [
+        "L9-lichsu1",
+        "L9-lichsu2"
+      ]
     },
     {
       "group": "L9-vanhoc",

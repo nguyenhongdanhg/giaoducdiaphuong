@@ -1,6 +1,6 @@
 {
   "grade": 9,
-  "status": "partial_pilot_test",
+  "status": "pilot_test",
   "checked_at": "2026-11-29",
   "completed_lessons": [
     "l9-ngon-ngu-dan-toc",
@@ -14,7 +14,8 @@
     "l9-bao-ve-moi-truong",
     "l9-dan-cu-lao-dong-do-thi",
     "l9-dia-li-kinh-te",
-    "l9-van-hoc-hien-dai"
+    "l9-van-hoc-hien-dai",
+    "l9-lich-su-que-huong"
   ],
   "completed_source_units": [
     "TQ9.1",
@@ -29,7 +30,11 @@
     "TQ9.9",
     "HG9.4",
     "HG9.5",
-    "HG9.3"
+    "HG9.3",
+    "HG9.1",
+    "HG9.2",
+    "TQ9.3",
+    "TQ9.4"
   ],
   "total_source_units": 17,
   "sources": [
@@ -68,7 +73,10 @@
     "Powerparagraph2,101versustable2,336; chart2019labelsabsent/2020sum99.5% recordedas unresolved not silentlyfilled. Distinguish output/capacity,pricebasis,GRDPversusproductionvalue,income andadminscope. No unsupported productGI,rank,allhouseholdpower/waterquality,currentborderclassification orcurrentbusinessstatus claims.",
     "HG9.3 PDF24–40 read in full; completechaptercontact and individual28/33/36/37/40 reviewed, bothfigurecrops inspected. Preserved author/title inventories, themes, forms,achievements and all5story/6poem/4additionalreading tasks pluswriting/discussion/readingdiary/familysharing. Originalworks remain atsourcepages30–33/34–36/37–40, notuploaded aswholeOCR.",
     "Corrected scan titles Nhữngchúkhỉ/TrốngSoHia and preservedChúađất versusChủđất distinctauthorentries. Trướcđá repeated underdifferentgenrecontexts flaggedforbibliography; sourceawards/counts/offices historical notcurrent. Poems imagery and footnotedgeology notclimate/chronostratigraphicmeasurements.",
-    "Readingadditionalstorycritically: no student reproduction ofslingshot intimidation,violence oran assumptionvictimmustsolvebullying; openinterpretations teacherreviewed, no keyword/AIjudgment."
+    "Readingadditionalstorycritically: no student reproduction ofslingshot intimidation,violence oran assumptionvictimmustsolvebullying; openinterpretations teacherreviewed, no keyword/AIjudgment.",
+    "Read all four history units and reviewed full scan contacts plus individual HG11/14/16/21/22 and TQ27/33/34/38/40/41; reviewed all40 selected crops. Three historical maps retain legends; the ThacVe illustration is explicitly a painting. Duplicate figure3.8 retained with distinct captions. All historical statistics retain periods, geography and units; common HaTuyen period appears once.",
+    "Merged L9-lichsu1/L9-lichsu2 with explicit merged_groups trace; six chronological knowledge sections, tables, source-specific questions and writing/application. Thirty activity trace rows include shared opening tasks and original synthesis tables. Eight practice questions exclude unresolved numbers/dates. Teacher rubric for open submissions; original source works and scans unchanged.",
+    "Primary comparison read: HoChiMinhMuseum21May1945 biographical entry and provincialPartyPortal22Apr2024 distinguish departure4May from arrival21May. Conference13–15/14–15August discrepancy left explicit. NQ1684 clauses34/81/105 used only for locality comparison, never rewriting historical territorial statistics."
   ],
   "page_mapping": {
     "TQ9.1": "PDF6–14=printed5–13;nextchapterstartsPDF15.",
@@ -83,11 +91,17 @@
     "TQ9.9": "PDF77–84=printed76–83;85–86glossary87–89credits90–91end excluded.",
     "HG9.4": "PDF41–51=printed41–51;nextchapterPDF52.",
     "HG9.5": "PDF52–65=printed52–65;nextunitPDF66.",
-    "HG9.3": "PDF24–40=printed24–40;nextunitPDF41."
+    "HG9.3": "PDF24–40=printed24–40;nextunitPDF41.",
+    "HG9.1": "PDF5–16=printed5–16",
+    "HG9.2": "PDF17–23=printed17–23",
+    "TQ9.3": "PDF22–35=printed21–34; actual heading and final activities, not erroneous TOC boundary",
+    "TQ9.4": "PDF36–43=printed35–42; ends before next service chapterPDF44"
   },
   "unresolved": [
     "Detailed phonetics,dialect count,inscription scope for NômDao inlanguageunit.",
-    "Ritual ages vary and are not legal adulthood;ngọcphả attribution chronology not scored."
+    "Ritual ages vary and are not legal adulthood;ngọcphả attribution chronology not scored.",
+    "HG9 history:445.11ha1960 and5388billionUSD2016–2020 printed values need original statistical verification; martyr1932 total lacks closingdate; not used for automatic answers.",
+    "TQ9 history: border defence list calls seven borderdistricts but includes NaHang/town; date windows and1985award objects need primary records; CoC/VietGAP and16%industry comparison incomplete. No current administrative or economic claim inferred."
   ],
-  "next_step": "Grade9 13/17units;fourhistoryunitsremain:HG9.1PDF5–16/HG9.2PDF17–23,TQ9.3PDF22–32/TQ9.4PDF33–43. Readallsourceperiods,mergewithoutlosinglocalityspecificchronology andsourceactivities. Grades10–11 and remaining12 pending."
+  "next_step": "Grade9 technicalpilot coverage17/17,13lessons139figures56questions; professional review remains. Continue grade10 then11 and remaining12; preserve l12-bdkh ID/renderer/history. Hosting unverified."
 }

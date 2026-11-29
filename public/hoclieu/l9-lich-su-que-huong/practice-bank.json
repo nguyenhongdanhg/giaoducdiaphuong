@@ -1,0 +1,121 @@
+{
+  "questions": [
+    {
+      "id": "quiz-moc-dia-ban",
+      "type": "single",
+      "q": "Cặp mốc nào đúng theo tư liệu giành chính quyền tỉnh lị?",
+      "options": [
+        "Tuyên Quang 21/8/1945; thị xã Hà Giang 8/12/1945",
+        "Cả hai tỉnh lị đều 21/8/1945",
+        "Tỉnh lị Hà Giang 25/12, chỉ vì đó là mốc toàn tỉnh"
+      ],
+      "answer": 0,
+      "source": "HG9,tr.11;TQ9,tr.28(PDF29)",
+      "explain": "Giữ địa bàn và phân biệt tỉnh lị/toàn tỉnh."
+    },
+    {
+      "id": "quiz-pham-vi-lich-su",
+      "type": "tf",
+      "q": "Đọc phạm vi lịch sử.",
+      "items": [
+        "Số liệu Hà Tuyên 1976–1991 có thể cộng hai lần cho hai tỉnh cũ.",
+        "Tranh mít tinh là ảnh chụp trực tiếp.",
+        "Tên tỉnh/huyện trong sự kiện cần giữ theo thời điểm."
+      ],
+      "answer": [
+        "false",
+        "false",
+        "true"
+      ],
+      "source": "HG9,tr.9,17–23;TQ9,tr.38–42",
+      "explain": "Không đếm trùng, không nhầm loại tư liệu."
+    },
+    {
+      "id": "quiz-can-cu",
+      "type": "multiple",
+      "q": "Khi lập hồ sơ sự kiện cần gì?",
+      "options": [
+        "Thời gian, địa bàn",
+        "Nguồn/loại tư liệu",
+        "Tự đổi tên trong văn bản lịch sử",
+        "Phân biệt dữ kiện với nhận xét"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "source": "HG9,tr.16,23;TQ9,tr.34,42",
+      "explain": "Đối chiếu lịch sử giữ căn cứ và giới hạn."
+    },
+    {
+      "id": "quiz-hanh-trinh",
+      "type": "single",
+      "q": "Nguồn Bảo tàng đối chiếu xác nhận 21/5/1945 là mốc nào?",
+      "options": [
+        "Hồ Chí Minh tới Tân Trào",
+        "Rời Pác Bó",
+        "Kết thúc kháng chiến chống Pháp"
+      ],
+      "answer": 0,
+      "source": "Bảo tàngHồChíMinh,Biênniên21/5/1945",
+      "explain": "Phân biệt ngày khởi hành 4/5 theo nguồn Đảng bộ tỉnh với ngày đến."
+    },
+    {
+      "id": "quiz-thanh-tuu",
+      "type": "single",
+      "q": "Tổng 824 cơ sở giáo dục trong bảng thuộc kì nào?",
+      "options": [
+        "Năm học 2019–2020 theo nguồn Hà Giang",
+        "Toàn tỉnh Tuyên Quang mới năm 2026",
+        "Tỉnh Hà Tuyên năm 1976"
+      ],
+      "answer": 0,
+      "source": "HG9,tr.22,Tưliệu4",
+      "explain": "Không chuyển thống kê lịch sử thành hiện trạng."
+    },
+    {
+      "id": "quiz-phan-biet-so",
+      "type": "tf",
+      "q": "Đọc số liệu đóng góp.",
+      "items": [
+        "Số đơn tình nguyện không tự bằng số người riêng biệt.",
+        "Ngày công và lượt dân công là cùng một đơn vị.",
+        "Có thể cộng hai con số gạo khi chưa rõ chồng lấn."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "false"
+      ],
+      "source": "HG9,tr.13,15;TQ9,tr.33,39",
+      "explain": "Giữ đại lượng và kiểm tra quan hệ tổng/bộ phận trước cộng."
+    },
+    {
+      "id": "quiz-viet-gap",
+      "type": "single",
+      "q": "Bài giới thiệu nông trại nên xác nhận đạt chuẩn khi nào?",
+      "options": [
+        "Có hồ sơ/nguồn chứng nhận tương ứng, còn hiệu lực và đúng phạm vi",
+        "Thấy đẹp ở trong ảnh",
+        "Có ghi CoC ở bất kì nơi nào"
+      ],
+      "answer": 0,
+      "source": "TQ9,tr.42(PDF43),nhiệmvụ2",
+      "explain": "Nhãn trong bài nguồn không thay chứng chỉ của cơ sở."
+    },
+    {
+      "id": "quiz-viet-bac",
+      "type": "single",
+      "q": "Khu giải phóng Việt Bắc 1945 nên đọc như thế nào?",
+      "options": [
+        "Không gian lịch sử liên nhiều tỉnh, có tư liệu bản đồ",
+        "Một đơn vị hành chính hiện nay",
+        "Chỉ gồm tỉnh Tuyên Quang mới"
+      ],
+      "answer": 0,
+      "source": "HG9,tr.8;TQ9,tr.26",
+      "explain": "Không áp địa giới 2025 vào khu lịch sử 1945."
+    }
+  ]
+}

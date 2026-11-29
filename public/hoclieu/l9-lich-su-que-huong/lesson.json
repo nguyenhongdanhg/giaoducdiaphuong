@@ -1,0 +1,2028 @@
+{
+  "schema": 2,
+  "key": "l9-lich-su-que-huong",
+  "grade": 9,
+  "title": "Lịch sử quê hương: đấu tranh, xây dựng và bảo vệ",
+  "topic_id": "L9-lichsu",
+  "category": "",
+  "subtitle": "Theo dòng thời gian hai địa bàn, giữ chứng cứ riêng và phần Hà Tuyên chung.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG9",
+      "unit": "HG9.1",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 9",
+      "pages": "5–16",
+      "pdf": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "id": "HG9",
+      "unit": "HG9.2",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 9",
+      "pages": "17–23",
+      "pdf": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "id": "TQ9",
+      "unit": "TQ9.3",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 9",
+      "pages": "21–34",
+      "pdf": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "TQ9",
+      "unit": "TQ9.4",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 9",
+      "pages": "35–42",
+      "pdf": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận biết các giai đoạn đấu tranh, giành chính quyền, kháng chiến, xây dựng và bảo vệ quê hương từ 1919 đến các mốc cuối nguồn; phân tích đóng góp, ý nghĩa, liên hệ hiện nay có căn cứ. Đọc lịch sử hai địa bàn cùng khối, giữ sự kiện riêng và phần Hà Tuyên chung.",
+          "source": "HG9,tr.5,17; TQ9,tr.21,35(PDF22,36)"
+        },
+        {
+          "id": "mo-dau-hg",
+          "type": "question",
+          "text": "Chia sẻ điều biết về giành chính quyền 1945, hai cuộc kháng chiến và thành tựu đổi mới tại địa bàn Hà Giang trong nguồn; ghi câu hỏi cần tìm hiểu.",
+          "source": "HG9,tr.5,17"
+        },
+        {
+          "id": "mo-dau-tq",
+          "type": "question",
+          "text": "Quan sát các tư liệu Tân Trào, Bình Ca 2, Páo dung; nêu sự kiện 1919–1954 hoặc từ 1954 em biết, ý nghĩa và cơ hội/thách thức xây dựng kinh tế, văn hoá hiện nay. Phân biệt ảnh minh hoạ với chứng cứ trực tiếp sự kiện.",
+          "source": "TQ9,tr.21–22,36(PDF22–23,37)"
+        },
+        {
+          "id": "doc-pham-vi",
+          "type": "p",
+          "text": "Địa danh tỉnh, huyện, thị xã và tên cơ quan trong sự kiện/số liệu giữ đúng thời kì. Hà Tuyên 1976–1991 là phạm vi chung, không cộng hai lần. “Đến nay” ở nhan đề sách dừng tại mốc tư liệu (chủ yếu 2019–2023), không mặc nhiên là 2026. Địa danh mới để đối chiếu đặt riêng, không sửa nhan đề/văn bản lịch sử.",
+          "source": "HG9,tr.5–23;TQ9,tr.21–42"
+        }
+      ]
+    },
+    {
+      "id": "lich-su-1",
+      "title": "2. Cơ sở cách mạng",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "truoc-1930",
+          "type": "p",
+          "text": "Từ sau Chiến tranh thế giới thứ nhất đến cơ sở cách mạng. Tại Hà Giang, nguồn ghi đấu tranh chống Pháp trước 1930 chưa thành công; sau Đảng Cộng sản Việt Nam ra đời 2/1930, cán bộ tìm cách gây dựng cơ sở trong điều kiện giao thông, dân cư khó khăn. Tại Tuyên Quang, đồn điền/hầm mỏ và công nhân cùng các tầng lớp mới tạo biến đổi xã hội; từ 1937 ảnh hưởng của tổ chức Đảng được nguồn nhấn mạnh.",
+          "source": "HG9,tr.6;TQ9,tr.22–24(PDF23–25)"
+        },
+        {
+          "id": "don-dien",
+          "type": "table",
+          "head": [
+            "Nhóm theo nguồn 1914–1945",
+            "Số đồn điền",
+            "Diện tích (ha)"
+          ],
+          "rows": [
+            [
+              "Chủ Pháp, nhóm 0–50 ha",
+              "4",
+              "58,22"
+            ],
+            [
+              "Chủ Việt, nhóm 0–50 ha",
+              "6",
+              "53,58"
+            ],
+            [
+              "Chủ Pháp, trên 50 ha",
+              "6",
+              "1.728,02"
+            ],
+            [
+              "Chủ Việt, trên 50 ha",
+              "8",
+              "1.229,60"
+            ]
+          ],
+          "source": "TQ9,tr.22(PDF23),Tư liệu1,Địa chí2019tr.400;diện tích là tổng mỗi nhóm"
+        },
+        {
+          "id": "mo-than",
+          "type": "p",
+          "text": "Nguồn nêu Công ti vô danh than Tuyên Quang vốn ban đầu 800 nghìn franc; mỏ đồng, kẽm, chì, sắt, thiếc và than. Lược đồ 1930 cho thấy bến sông Lô dùng cần cẩu, gợi công nghệ khai thác du nhập; không chuyển vốn lịch sử sang giá trị tiền hiện nay hoặc suy toàn nền kinh tế công nghiệp hoá.",
+          "source": "TQ9,tr.23(PDF24),Tư liệu2"
+        },
+        {
+          "id": "anh-dau-ky",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-5-1.svg",
+              "caption": "Hình 1. Tiễn tân binh trong tư liệu Hà Giang. Nguồn: Bảo tàng tỉnh được sách dẫn.",
+              "source": "HG9",
+              "pdf": 5,
+              "bbox": [
+                257.8,
+                518.4,
+                499.8,
+                679.5
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg9-6-1.svg",
+              "caption": "Hình 2. Khu giam tại di tích Căng Bắc Mê. Ảnh: Nguyễn Quang Chung.",
+              "source": "HG9",
+              "pdf": 6,
+              "bbox": [
+                218.3,
+                501.9,
+                501.7,
+                690.7
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-22-1.svg",
+              "caption": "Hình 3.1. Địa điểm Cứu quốc quân III tại Khuổi Kịch, Tân Trào trong nguồn.",
+              "source": "TQ9",
+              "pdf": 22,
+              "bbox": [
+                270.9,
+                477.3,
+                478.2,
+                633.8
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-23-1.svg",
+              "caption": "Hình 3.2. Hội trường Đại hội II tại Kim Bình trong tư liệu.",
+              "source": "TQ9",
+              "pdf": 23,
+              "bbox": [
+                138.9,
+                63.9,
+                419.3,
+                251.1
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-24-1.svg",
+              "caption": "Hình 3.3. Lược đồ mỏ than 1930; chú giải/đường bờ và địa danh lịch sử, không dùng tra cứu mỏ hiện nay.",
+              "source": "TQ9",
+              "pdf": 24,
+              "bbox": [
+                60.7,
+                276.9,
+                484.2,
+                576.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "co-so-hg",
+          "type": "table",
+          "head": [
+            "Mốc",
+            "Sự kiện ở địa bàn Hà Giang theo nguồn"
+          ],
+          "rows": [
+            [
+              "1932–1939",
+              "Hồ Xanh, Lê Đình Tuyển, Nguyễn Ngọc Thanh…được cử gây dựng nhưng bị phát hiện, trục xuất."
+            ],
+            [
+              "10/1939",
+              "Phạm Trung Ngũ tới thôn Linh, Bằng Hành, Bắc Quang trong địa giới nguồn."
+            ],
+            [
+              "1939–1941",
+              "Căng Bắc Mê giam cán bộ như Xuân Thuỷ, Hoàng Bắc Dũng, Trần Cung, Nguyên Hồng; tuyên truyền, vận động trong/ngoài căng."
+            ],
+            [
+              "2/1943",
+              "Khuổi Nghè, Vĩnh Hảo: Ban Việt Minh 5 người, đội tự vệ 22 người theo Tư liệu 1."
+            ],
+            [
+              "9/1944",
+              "Ban Việt Minh tổng Đường Thượng, lập căn cứ phía Bắc."
+            ],
+            [
+              "10/1944",
+              "Gia nhập Liên châu Thường Kiệt, nối với căn cứ Cao Bằng."
+            ]
+          ],
+          "source": "HG9,tr.6–7;Hà Giang110năm,tr.129được sách dẫn"
+        },
+        {
+          "id": "mang-luoi-hg",
+          "type": "p",
+          "text": "Nguồn kể các xóm Việt Minh tại Đường Âm, Yên Phú; Đường Thượng, Ngam La, Ngọc Long; Thái An, Đông Hà, Nghĩa Thuận. Những chú thích “nay là huyện…” trong sách là so sánh với địa giới lúc biên soạn, trước 2025; không dùng như địa danh hành chính hiện hành. Liên châu Thường Kiệt là vùng cơ sở Cao Bằng–Bắc Kạn–Hà Giang theo nguồn.",
+          "source": "HG9,tr.7"
+        },
+        {
+          "id": "co-so-tq",
+          "type": "table",
+          "head": [
+            "Mốc",
+            "Sự kiện theo nguồn"
+          ],
+          "rows": [
+            [
+              "20/3/1940",
+              "Chi bộ Mỏ than thành lập."
+            ],
+            [
+              "1941–1943",
+              "Cứu quốc quân phát triển tại Chiêm Hoá, Sơn Dương, Yên Sơn trong địa giới nguồn."
+            ],
+            [
+              "25/2/1944",
+              "Trung đội Cứu quốc quân III thành lập tại Khuổi Kịch, Tân Trào."
+            ],
+            [
+              "1944",
+              "12 tù chính trị vượt ngục Chợ Chu, bổ sung cán bộ cho phong trào."
+            ],
+            [
+              "12/1944",
+              "Hội nghị chiến khu Hoàng Hoa Thám chọn Thanh La–Ao Búc làm trung tâm; đội 32 võ trang tuyên truyền được nguồn giới thiệu."
+            ]
+          ],
+          "source": "TQ9,tr.24–25(PDF25–26)"
+        },
+        {
+          "id": "co-so-khac-nhau",
+          "type": "source_note",
+          "text": "Cơ sở cách mạng, Ban Việt Minh, đội tự vệ và chi bộ Đảng là các tổ chức khác nhau. Không dùng mốc Ban Việt Minh 1943 để khẳng định đó là chi bộ Đảng đầu tiên Hà Giang. Phần sau nguồn ghi Đảng bộ tỉnh thành lập cuối 12/1945.",
+          "source": "HG9,tr.5–7,12;TQ9,tr.24"
+        },
+        {
+          "id": "hoi-co-so-hg",
+          "type": "question",
+          "text": "Trình bày quá trình ra đời các cơ sở 1930–1945 và tác động với phong trào Hà Giang; phân biệt loại tổ chức.",
+          "source": "HG9,tr.7"
+        },
+        {
+          "id": "hoi-khai-quat-tq",
+          "type": "question",
+          "text": "Từ mục 1, lược đồ mỏ than và sơ đồ nguồn, khái quát 1919–1939, 1940–1945, 1946–1954; nêu quan hệ kinh tế/xã hội với phong trào, không đồng nhất các giai đoạn.",
+          "source": "TQ9,tr.24(PDF25)"
+        }
+      ]
+    },
+    {
+      "id": "lich-su-2",
+      "title": "3. Giành chính quyền 1945",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "nhat-phap",
+          "type": "p",
+          "text": "Giành chính quyền 1945. Nhật đảo chính Pháp 9/3 tạo biến chuyển; mỗi địa bàn có chuẩn bị, thời điểm và diễn biến riêng. Không gộp ngày thắng lợi Tuyên Quang với ngày hoàn tất tại Hà Giang.",
+          "source": "HG9,tr.7–11;TQ9,tr.25–28(PDF26–29)"
+        },
+        {
+          "id": "tq-khoi-nghia-tung-phan",
+          "type": "table",
+          "head": [
+            "Mốc nguồn",
+            "Diễn biến"
+          ],
+          "rows": [
+            [
+              "Từ 10/3/1945",
+              "Thanh La giành chính quyền; nguồn nêu vị trí sớm của chính quyền cấp xã."
+            ],
+            [
+              "11–16/3",
+              "Đánh đồn Đăng Châu; 16/3 thành lập châu Tự Do và uỷ ban lâm thời."
+            ],
+            [
+              "9/4–cuối 4",
+              "Thắng tại Kim Bình, Ngọc Hội, Đài Thị; châu Khánh Thiện; 18/4 phủ Quyết Thắng."
+            ],
+            [
+              "Đầu 5–đầu 6",
+              "Hàm Yên, một phần Yên Bình; 15/5 phủ Toàn Thắng; Sơn Dương/châu Kháng Địch, Na Hang/châu Xuân Trường theo sơ đồ."
+            ],
+            [
+              "Đến 6 và 7/1945",
+              "Nhiều châu/phủ thành lập (Tự Do, Kháng Địch, Khánh Thiện, Xuân Trường, Hồng Thái, Toàn Thắng, Quyết Thắng); 7/1945 Tỉnh uỷ lâm thời."
+            ]
+          ],
+          "source": "TQ9,tr.25–27(PDF26–28),sơ đồ2;nhận định “đầu tiên cả nước”cần phân biệt cấp,không chấm xếp hạng"
+        },
+        {
+          "id": "anh-co-so-tq",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-26-1.svg",
+              "caption": "Hình 3.4. Ao Búc, địa bàn Trung Yên trong nguồn, nay thuộc xã Tân Trào.",
+              "source": "TQ9",
+              "pdf": 26,
+              "bbox": [
+                51.3,
+                344.7,
+                469.8,
+                588.4
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-28-1.svg",
+              "caption": "Hình 3.5. Lán Nà Nưa, Tân Trào trong tư liệu.",
+              "source": "TQ9",
+              "pdf": 28,
+              "bbox": [
+                104.5,
+                418.8,
+                436.7,
+                605.5
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "tan-trao",
+          "type": "p",
+          "text": "Tân Trào trở thành trung tâm lãnh đạo; 4/6/1945 Khu giải phóng Việt Bắc gồm sáu tỉnh Cao Bằng, Bắc Kạn, Lạng Sơn, Tuyên Quang, Hà Giang, Thái Nguyên và vùng phụ cận. Lược đồ lịch sử cho thấy không gian liên kết, không là tỉnh mới hoặc ranh giới hiện nay.",
+          "source": "HG9,tr.8;TQ9,tr.26(PDF27)"
+        },
+        {
+          "id": "doi-chieu-hanh-trinh",
+          "type": "updated_evidence",
+          "title": "📘 Mốc hành trình đã đối chiếu",
+          "text": "Biên niên Bảo tàng Hồ Chí Minh ghi 21/5/1945 Người tới Hồng Thái rồi Tân Trào. Cổng thông tin điện tử Đảng bộ tỉnh 22/4/2024 nêu khởi hành Pác Bó 4/5, về tới 21/5. Vì vậy không diễn đạt 21/5 là ngày rời Pác Bó như câu nguồn dễ gây hiểu nhầm.",
+          "source_url": "https://baotanghochiminh.vn/bien-nien-tieu-su/p-689.htm",
+          "source_name": "Bảo tàng Hồ Chí Minh, Biên niên 21/5/1945; đối chiếu Cổng thông tin điện tử Đảng bộ tỉnh 22/4/2024",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "link-doi-chieu",
+          "type": "p",
+          "text": "Nguồn đối chiếu thứ hai: Cổng thông tin điện tử Đảng bộ tỉnh, bài ngày 22/4/2024, “Tân Trào, nơi diễn ra nhiều sự kiện quan trọng của cách mạng Việt Nam”. Hai nguồn cùng xác nhận ngày đến 21/5/1945. Mốc Hội nghị toàn quốc có cách ghi 13–15 hoặc 14–15/8 khác nhau; cần phân biệt thời gian chuẩn bị và họp khi đối chiếu, không tự xoá sai khác.",
+          "source": "https://tuyenquang.dcs.vn/tin/dat-va-nguoi-tuyen-quang/tan-trao-noi-dien-ra-nhieu-su-kien-quan-trong-cua-cach-mang-viet-nam ; TQ9, tr.27 (PDF28)"
+        },
+        {
+          "id": "hg-khoi-nghia-dau1945",
+          "type": "table",
+          "head": [
+            "Mốc",
+            "Diễn biến theo nguồn"
+          ],
+          "rows": [
+            [
+              "13/3",
+              "Du kích Quản Bạ 11 người chặn cuộc càn tại Lùng Cúng, Pố Lố Phìn."
+            ],
+            [
+              "16/3",
+              "Đánh đồn Đường Thượng, chia lương thực, kiểm soát khu vực."
+            ],
+            [
+              "28/3",
+              "Giải phóng đồn Bắc Mê, mở hướng về tỉnh lị."
+            ],
+            [
+              "Đêm 30/4–rạng 1/5",
+              "Đánh Nhật tại Tráng Kìm."
+            ],
+            [
+              "1/6",
+              "Đội vũ trang tuyên truyền 54 chiến sĩ lên Bắc Quang."
+            ],
+            [
+              "14/6",
+              "Bằng Hành, Liên Hiệp, Vô Điếm, Kim Ngọc, Hữu Sản bầu uỷ ban, đội tự vệ; Tiểu khu Trọng Con."
+            ],
+            [
+              "24/6",
+              "Mít tinh Thác Vệ, lập Uỷ ban hành chính/Mặt trận Việt Minh tổng Bằng Hành, phong trào lan rộng."
+            ]
+          ],
+          "source": "HG9,tr.7–9"
+        },
+        {
+          "id": "anh-khoi-nghia-hg",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-8-1.svg",
+              "caption": "Hình 3. Lược đồ Khu giải phóng Việt Bắc; địa danh, biên giới/địa giới theo tư liệu lịch sử, không là bản đồ hiện hành.",
+              "source": "HG9",
+              "pdf": 8,
+              "bbox": [
+                46.8,
+                306.8,
+                501.7,
+                661.9
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg9-9-1.svg",
+              "caption": "Hình 4. Thác Vệ, địa điểm gắn Tiểu khu Trọng Con. Ảnh: Bùi Đức Tân.",
+              "source": "HG9",
+              "pdf": 9,
+              "bbox": [
+                44.3,
+                171.0,
+                274.0,
+                323.8
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg9-9-2.svg",
+              "caption": "Hình 5. Bia di tích Trọng Con tại thôn Thác, Bằng Hành trong nguồn. Ảnh: Bùi Đức Tân.",
+              "source": "HG9",
+              "pdf": 9,
+              "bbox": [
+                280.2,
+                169.8,
+                501.5,
+                322.4
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg9-9-3.svg",
+              "caption": "Hình 6. Mít tinh Thác Vệ 24/6/1945: tranh hoạ sĩ Đình Vượng, không phải ảnh chụp sự kiện.",
+              "source": "HG9",
+              "pdf": 9,
+              "bbox": [
+                243.8,
+                393.9,
+                501.5,
+                597.8
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-tung-phan",
+          "type": "question",
+          "text": "Nêu nét chính Hà Giang 3–8/1945; tóm tắt Tuyên Quang 3–trước 8/1945 theo mục/sơ đồ/ảnh. So sánh nguồn, không lấy bản đồ hiện hành để sửa địa giới sự kiện.",
+          "source": "HG9,tr.9;TQ9,tr.27(PDF28)"
+        },
+        {
+          "id": "tq-thang-tam",
+          "type": "table",
+          "head": [
+            "Mốc",
+            "Sự kiện theo nguồn"
+          ],
+          "rows": [
+            [
+              "13–15/8",
+              "Hội nghị toàn quốc của Đảng trong nguồn; 23 giờ 13/8 Quân lệnh 1."
+            ],
+            [
+              "16–17/8",
+              "Quốc dân Đại hội tại đình Tân Trào, tán thành tổng khởi nghĩa, 10 chính sách, cử Uỷ ban Dân tộc giải phóng do Hồ Chí Minh đứng đầu."
+            ],
+            [
+              "Chiều 16/8",
+              "Võ Nguyên Giáp đọc Quân lệnh 1, xuất quân tại cây đa Tân Trào."
+            ],
+            [
+              "16/8",
+              "Lập Uỷ ban khởi nghĩa tỉnh; đêm lực lượng từ Sơn Dương, Chiêm Hoá, du kích Dao Hùng Lợi, tự vệ thị xã tập kết Ỷ La."
+            ],
+            [
+              "17/8",
+              "Tiến công tỉnh lị; chiếm các công sở, trại Nhật trong thành còn chống trả."
+            ],
+            [
+              "20–21/8",
+              "Mít tinh/điều đình; 21/8 tiếp nhận đầu hàng, quân Nhật rút, tỉnh lị giải phóng."
+            ]
+          ],
+          "source": "TQ9,tr.27–28(PDF28–29),Tư liệu3Địa chítr.435"
+        },
+        {
+          "id": "y-nghia-tq",
+          "type": "p",
+          "text": "Quốc dân Đại hội và Uỷ ban Dân tộc giải phóng gắn tiền thân Quốc hội, Chính phủ theo tư liệu. Nguồn lí giải vai trò Thủ đô Khu giải phóng bằng địa thế, cơ sở, đoàn kết và lãnh đạo; không chỉ một sự kiện đơn lẻ.",
+          "source": "TQ9,tr.28(PDF29)"
+        },
+        {
+          "id": "hoi-thang-tam-tq",
+          "type": "question",
+          "text": "Nêu sự kiện quan trọng tháng 8 và giải thích vai trò Tân Trào/Tuyên Quang; phân biệt hội nghị Đảng, Quốc dân Đại hội và giành chính quyền tỉnh lị.",
+          "source": "TQ9,tr.28(PDF29)"
+        },
+        {
+          "id": "hg-cuoi1945",
+          "type": "table",
+          "head": [
+            "Mốc",
+            "Diễn biến theo nguồn"
+          ],
+          "rows": [
+            [
+              "29–30/8",
+              "Nhật rút; quân Trung Hoa Dân quốc và lực lượng chống Việt Minh chiếm tỉnh lị, một số nơi. Khó liên lạc/chuẩn bị khiến chưa giành ngay chính quyền."
+            ],
+            [
+              "10/9",
+              "Giải phóng Yên Minh."
+            ],
+            [
+              "4–5/11",
+              "Giải phóng Bắc Quang; 13/11 huyện lị Hoàng Su Phì."
+            ],
+            [
+              "14/11",
+              "Cốc Pài, Bản Máy."
+            ],
+            [
+              "21/11",
+              "Quản Bạ."
+            ],
+            [
+              "8/12",
+              "Thị xã Hà Giang."
+            ],
+            [
+              "25/12",
+              "Nguồn ghi toàn tỉnh giải phóng, Uỷ ban hành chính lâm thời thành lập."
+            ]
+          ],
+          "source": "HG9,tr.10–11,sơ đồ đọc lại từ scan"
+        },
+        {
+          "id": "anh-cuoi1945",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-10-1.svg",
+              "caption": "Hình 7. Lược đồ giành chính quyền 1945; địa giới lịch sử, giữ đủ chú giải.",
+              "source": "HG9",
+              "pdf": 10,
+              "bbox": [
+                71.7,
+                168.9,
+                476.8,
+                565.6
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg9-11-1.svg",
+              "caption": "Hình 8. Con dấu Uỷ ban Kháng chiến kiêm Hành chính tỉnh trong tư liệu; hiện vật thuộc thời kì được chú thích, không tự gán là con dấu ngày 25/12/1945. Nguồn: Bảo tàng tỉnh.",
+              "source": "HG9",
+              "pdf": 11,
+              "bbox": [
+                361.5,
+                53.9,
+                489.8,
+                284.1
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-cuoi1945",
+          "type": "question",
+          "text": "Nêu diễn biến 8–12/1945, nguyên nhân và ý nghĩa thành công tại Hà Giang; vì sao thời điểm khác tình hình chung cả nước? Phân biệt ngày tỉnh lị với toàn tỉnh và vai trò nhân dân/các cơ sở.",
+          "source": "HG9,tr.11"
+        }
+      ]
+    },
+    {
+      "id": "lich-su-3",
+      "title": "4. Kháng chiến 1945–1954",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "khang-chien",
+          "type": "p",
+          "text": "Kháng chiến chống Pháp 1945–1954. Hà Giang sau giành chính quyền đối mặt đói, mù chữ, kinh tế và chống phá; cuối 12/1945 Đảng bộ tỉnh thành lập, lãnh đạo củng cố chính quyền, cứu đói, hũ gạo, Tuần lễ vàng, bình dân học vụ, xây lực lượng. Tại Tuyên Quang, 19/12/1946 toàn quốc kháng chiến; 3/1947 cơ quan Trung ương lên Việt Bắc, 2/4/1947 Hồ Chí Minh tới Làng Sảo, Hợp Thành trong nguồn.",
+          "source": "HG9,tr.11–12;TQ9,tr.29–30(PDF30–31)"
+        },
+        {
+          "id": "hoi-chuan-bi-hg",
+          "type": "question",
+          "text": "Nhân dân Hà Giang khắc phục khó khăn sau 1945 như thế nào, liên hệ chuẩn bị kháng chiến?",
+          "source": "HG9,tr.12"
+        },
+        {
+          "id": "an-toan-khu",
+          "type": "p",
+          "text": "Tuyên Quang chuẩn bị sơ tán, lương thực, tiêu thổ, bảo vệ bí mật/an toàn; Văn phòng Trung ương, Chủ tịch phủ–Thủ tướng phủ, Quốc hội, Mặt trận, Bộ Tài chính, Giáo dục, Y tế, Canh nông…đứng chân tại Sơn Dương, Yên Sơn, Chiêm Hoá theo địa giới lịch sử.17/4/1947 lập tỉnh đội; có Trung đoàn Vệ quốc sông Lô, Đại đội Cảnh vệ, dân quân/du kích, xưởng quân giới. Lán/hầm Kim Quan trong ảnh gắn cuối 1953–8/1954 theo chú thích, không mặc nhiên là nơi làm việc mọi năm.",
+          "source": "TQ9,tr.29–30(PDF30–31)"
+        },
+        {
+          "id": "anh-atk",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-30-1.svg",
+              "caption": "Hình 3.6. Lán/hầm an toàn tại Khuôn Điển, Kim Quan trong nguồn, nay thuộc xã Tân Trào.",
+              "source": "TQ9",
+              "pdf": 30,
+              "bbox": [
+                244.9,
+                391.6,
+                496.7,
+                533.2
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-31-1.svg",
+              "caption": "Hình 3.7. Di tích Cầu Cả trong tư liệu.",
+              "source": "TQ9",
+              "pdf": 31,
+              "bbox": [
+                87.4,
+                356.6,
+                456.1,
+                555.3
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-chuan-bi-tq",
+          "type": "question",
+          "text": "Khái quát chuẩn bị kháng chiến từ mục 3 a và ảnh liên quan; giải thích gắn sản xuất, sơ tán, bảo vệ cơ quan với lực lượng.",
+          "source": "TQ9,tr.30(PDF31)"
+        },
+        {
+          "id": "chien-dich",
+          "type": "table",
+          "head": [
+            "Địa bàn/kì",
+            "Diễn biến/kết quả nguồn nêu"
+          ],
+          "rows": [
+            [
+              "Hà Giang 1946–1954",
+              "Tiêu thổ tại tỉnh lị, Vĩnh Tuy; chiến dịch Yên Bình 1/2(1948), Lào–Hà 3/1949, Lào–Hà–Yên 11/1949, Lê Hồng Phong 1950, Đông–Tây tập đoàn 10/1952."
+            ],
+            [
+              "Tuyên Quang, Việt Bắc 1947",
+              "Pháp tiến công 7 và 9/10; phối hợp lực lượng tại Bình Ca, Khe Lau, Cầu Cả, Km 7, sông Lô/sông Gâm–Đài Thị; buộc rút. Nguồn ghi 48 trận (30 độc lập, 18 phối hợp), góp phần loại khỏi chiến đấu 1.300 địch, 10 tàu/ca nô cháy/hỏng, 1 máy bay."
+            ],
+            [
+              "Km 7, 22/10/1947",
+              "Tư liệu ghi phục kích, 72 địch bị tiêu diệt; trên đường rút Km 5 thêm 30. Giữ đây là mô tả lịch sử, không tái hiện chế tạo/bố trí chất nổ."
+            ],
+            [
+              "Tuyên Quang, Pô-môn 5/1949",
+              "Kế hoạch Rơ-ve, địch đánh Phú Thọ/Tuyên Quang; phòng thủ QL 2, truy kích trên đường/sông Lô; nguồn ghi 25 trận, 200 địch bị tiêu diệt."
+            ]
+          ],
+          "source": "HG9,tr.12;TQ9,tr.30–31(PDF31–32),Tư liệu5"
+        },
+        {
+          "id": "anh-khang-chien",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-12-1.svg",
+              "caption": "Hình 9. Hiện vật súng hoả mai, súng kíp trong tư liệu kháng chiến 1948. Nguồn: Bảo tàng tỉnh. Chỉ quan sát, không tái tạo/vận hành.",
+              "source": "HG9",
+              "pdf": 12,
+              "bbox": [
+                69.8,
+                617.4,
+                478.7,
+                689.4
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-32-1.svg",
+              "caption": "Hình 3.8(trang 31). Học sinh tại di tích Khe Lau trong tư liệu; khác ảnh cùng số ở trang 32.",
+              "source": "TQ9",
+              "pdf": 32,
+              "bbox": [
+                241.6,
+                253.0,
+                485.4,
+                423.5
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-33-1.svg",
+              "caption": "Hình 3.8(trang 32). Tự vệ thị xã Tuyên Quang trong tư liệu; sách in trùng số 3.8.",
+              "source": "TQ9",
+              "pdf": 33,
+              "bbox": [
+                242.7,
+                168.1,
+                489.9,
+                353.2
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-33-2.svg",
+              "caption": "Hình 3.9. Hội trường Đại hội thi đua 1952 tại Kim Bình trong tư liệu.",
+              "source": "TQ9",
+              "pdf": 33,
+              "bbox": [
+                64.0,
+                428.0,
+                264.9,
+                606.8
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-33-3.svg",
+              "caption": "Hình 3.10. Đón đại biểu Đại hội thi đua 1952 tại Kim Bình trong tư liệu.",
+              "source": "TQ9",
+              "pdf": 33,
+              "bbox": [
+                288.0,
+                446.0,
+                483.1,
+                604.6
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-chien-dau-tq",
+          "type": "question",
+          "text": "Nêu thắng lợi quân sự tiêu biểu 1946–1954, phân biệt tác chiến độc lập và phối hợp; không cộng số kết quả một trận vào toàn chiến dịch hai lần.",
+          "source": "TQ9,tr.31(PDF32)"
+        },
+        {
+          "id": "hau-phuong",
+          "type": "table",
+          "head": [
+            "Nguồn/phạm vi",
+            "Đóng góp theo tư liệu"
+          ],
+          "rows": [
+            [
+              "Hà Giang, 6 tháng đầu 1951",
+              "208 tấn thóc, 1.104.932 đồng quyên góp."
+            ],
+            [
+              "Hà Giang, 6 tháng đầu 1954",
+              "23.647 dân công theo yêu cầu Liên khu/Trung ương; ngoài ra 8.932 dân công, trên 243.084 ngày công cầu đường theo đoạn. Người, lượt và ngày công không tự quy đổi."
+            ],
+            [
+              "Tuyên Quang, đông xuân 1953–1954",
+              "6.486.955 kg gạo; 52.770 kg thịt trâu; 914 kg bò; 41.657 kg lợn; 10.890 kg lạc; 11.282 kg đỗ xanh; hàng trăm tấn rau; 1.881.322 kg gạo cho chiến dịch cầu đường theo Tư liệu 8. Chưa rõ phần gạo cầu đường có thuộc tổng trước hay không, không cộng."
+            ]
+          ],
+          "source": "HG9,tr.13,Tư liệu2;TQ9,tr.33(PDF34),Địa chítr.462"
+        },
+        {
+          "id": "su-kien-chinh-tri",
+          "type": "p",
+          "text": "Tuyên Quang bảo vệ ATK, vòng ngoài cơ quan; Đại hội II của Đảng 2/1951 tại Kim Bình, Đại hội thống nhất Việt Minh–Liên Việt 3/1951, Hội nghị liên minh Việt–Miên–Lào 3/1951, Đại hội Anh hùng/chiến sĩ thi đua/cán bộ gương mẫu 5/1952 suy tôn 7 anh hùng. Làng Ngòi–Đá Bàn gắn lực lượng kháng chiến Lào, Cay-xỏn Phôm-vi-hản, Xu-pha-nu-vông. Không đưa tên nhà nước Lào thành lập 1975 vào chính phủ kháng chiến 1950–1951 như thể cùng thời điểm; chú thích sách còn cần đối chiếu.",
+          "source": "TQ9,tr.32–33(PDF33–34)"
+        },
+        {
+          "id": "anh-lang-ngoi",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-34-1.svg",
+              "caption": "Hình 3.11. Bia Làng Ngòi–Đá Bàn, Mỹ Bằng trong nguồn, nay thuộc phường Mỹ Lâm.",
+              "source": "TQ9",
+              "pdf": 34,
+              "bbox": [
+                51.8,
+                276.7,
+                254.5,
+                472.5
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "dien-bien-phu",
+          "type": "p",
+          "text": "Đầu 1953 Hội đồng cung cấp tiền phương Tuyên Quang tổ chức chi viện; nguồn ghi 5 đại đội làm nhiệm vụ tù binh/biệt kích ngày 7/5 trong chiến dịch 1954. Tuyên Quang được cờ thi đua, Huân chương Kháng chiến hạng 3 theo sách. Hà Giang bảo vệ hậu phương biên giới, chi viện cùng cả nước; Điện Biên Phủ 7/5/1954 là thắng lợi quyết định, tiến tới kết thúc kháng chiến, không đồng nhất mọi thủ tục chính trị kết thúc ngay ngày đó.",
+          "source": "HG9,tr.13;TQ9,tr.34(PDF35)"
+        },
+        {
+          "id": "hoi-hau-phuong-hg",
+          "type": "question",
+          "text": "Trình bày đóng góp Hà Giang trong kháng chiến chống Pháp, bằng mốc/trích bảng; không đổi tiền/lương thực lịch sử thành hiện trạng.",
+          "source": "HG9,tr.13"
+        },
+        {
+          "id": "hoi-hau-phuong-tq",
+          "type": "question",
+          "text": "Nêu thành tựu bảo vệ hậu phương, ATK, chi viện; giải thích đoàn kết và vai trò Thủ đô kháng chiến bằng chứng cứ.",
+          "source": "TQ9,tr.34(PDF35)"
+        }
+      ]
+    },
+    {
+      "id": "lich-su-4",
+      "title": "5. Hậu phương 1954–1975",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "chong-my",
+          "type": "p",
+          "text": "Xây dựng hậu phương, kháng chiến 1954–1975. Hai địa bàn tăng gia, phát triển giáo dục/y tế, chuẩn bị lực lượng, chi viện miền Nam và chống phá hoại; giữ dữ kiện riêng, không cộng các thống kê khác đơn vị/kì.",
+          "source": "HG9,tr.13–16;TQ9,tr.35–38(PDF36–39)"
+        },
+        {
+          "id": "hau-phuong-hg",
+          "type": "table",
+          "head": [
+            "Mảng/mốc",
+            "Tư liệu Hà Giang"
+          ],
+          "rows": [
+            [
+              "Giao thông 1958–1965",
+              "Sửa QL 2, Bắc Quang–Hoàng Su Phì, tỉnh lị–Thanh Thuỷ; 1963 được cờ luân lưu giao thông nông thôn theo nguồn; đường Hạnh Phúc 185 km, hoàn thành 3/1965, nối bốn huyện vùng cao."
+            ],
+            [
+              "Sản xuất 1966–1967",
+              "1966 thóc 43.410 tấn, tăng 2.700 so 1965; hoa màu/khoai sắn 171%so 1965; nguồn ghi diện tích lương thực 445, 11 ha 1960→57.700 ha 1967, con số đầu bất thường cần gốc; 31, 98 tạ/ha 1964→35, 75 năm 1967."
+            ],
+            [
+              "Chuyển thời chiến",
+              "Sản xuất, văn hoá, giáo dục, y tế chuyển hướng; Ngày thứ Bảy vì miền Nam; xây dân quân, bộ đội địa phương, chống biệt kích/Vĩnh Tuy, Việt Vinh trong nguồn."
+            ],
+            [
+              "Giữ an ninh",
+              "Hoàng Su Phì, Đồng Văn; Na Khê, Bạch Đích, Cán Tỷ, Phố Bảng, Mã Sồ…kết hợp chiến đấu, vận động; đầu 1960 cơ bản thắng lợi theo nguồn. “Tiễu phỉ” là thuật ngữ lịch sử của sách, không gán nhãn cho cộng đồng hiện nay."
+            ],
+            [
+              "Chi viện",
+              "1965–1966 có 27.582 đơn tình nguyện nhập/tái ngũ (không tự thành số người khác nhau); 11/1967 Tiểu đoàn Lâm Đồng 1, sau đó vào Sư đoàn 304 theo sách; hàng vạn thanh niên lên đường."
+            ]
+          ],
+          "source": "HG9,tr.13–16,Tư liệu3"
+        },
+        {
+          "id": "anh-hg-chong-my",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-13-1.svg",
+              "caption": "Hình 10. Thông đường tại dốc Nậm Ty. Nguồn: Bảo tàng tỉnh.",
+              "source": "HG9",
+              "pdf": 13,
+              "bbox": [
+                129.0,
+                505.6,
+                416.6,
+                698.8
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg9-14-1.svg",
+              "caption": "Hình 11. Thông xe đường Hạnh Phúc 1965. Nguồn: Bảo tàng tỉnh.",
+              "source": "HG9",
+              "pdf": 14,
+              "bbox": [
+                312.8,
+                108.3,
+                502.3,
+                319.8
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg9-15-1.svg",
+              "caption": "Hình 12. Tư liệu phiên toà 1959 tại Đồng Văn theo chú thích sách. Nguồn: Bảo tàng tỉnh.",
+              "source": "HG9",
+              "pdf": 15,
+              "bbox": [
+                304.2,
+                133.3,
+                501.3,
+                302.4
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg9-15-2.svg",
+              "caption": "Hình 13. Thanh niên lên đường giai đoạn 1968–1971. Nguồn: Bảo tàng tỉnh.",
+              "source": "HG9",
+              "pdf": 15,
+              "bbox": [
+                304.2,
+                491.6,
+                501.5,
+                678.8
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "du-lieu-hg-chong-my",
+          "type": "source_note",
+          "text": "Diện tích 445, 11 ha 1960 trong Tư liệu 3 chưa rõ lỗi in/đơn vị; không tự thêm số 0 hoặc làm bài tăng trưởng. Hộp tr.16 ghi 1.932 liệt sĩ qua các cuộc kháng chiến và bảo vệ biên giới, không rõ ngày chốt; không xem là số riêng thời chống Mỹ hoặc tổng hiện nay. Phần đường Hạnh Phúc gắn du lịch là liên hệ nguồn, không xác nhận tình trạng tuyến hiện tại.",
+          "source": "HG9,tr.14,16"
+        },
+        {
+          "id": "hoi-hg-chong-my",
+          "type": "question",
+          "text": "Dùng Tư liệu 3 nêu thành tích xây dựng/bảo vệ hậu phương; trình bày công tác giữ an ninh và chi viện miền Nam. Nêu giới hạn số liệu, không kết luận từ số đơn thành số quân.",
+          "source": "HG9,tr.15–16"
+        },
+        {
+          "id": "tq-hau-phuong",
+          "type": "p",
+          "text": "Tuyên Quang 1954–1965 tăng gia, ổn định kinh tế/văn hoá; xây hậu phương.1965–1975 vừa sản xuất, vừa chiến đấu, thực hiện nghĩa vụ lương thực, quân; nguồn nêu Lương Sơn Tuyết, Hoàng Thế Cao, Triệu Tiến Xuân lập công.1970–1971 bốn đợt nghĩa vụ; 1972 tuyển vượt 4, 5%, 101/128 xã, 92/101 cơ quan hoàn thành huấn luyện theo Tư liệu 1.",
+          "source": "TQ9,tr.36–37(PDF37–38)"
+        },
+        {
+          "id": "anh-tq-chong-my",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-37-1.svg",
+              "caption": "Hình 4.1. Thành lập Tiểu đoàn Bình Ca 2 năm 1972 trong tư liệu.",
+              "source": "TQ9",
+              "pdf": 37,
+              "bbox": [
+                62.8,
+                68.4,
+                270.0,
+                212.7
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-37-2.svg",
+              "caption": "Hình 4.2. Páo dung của người Dao trong tư liệu.",
+              "source": "TQ9",
+              "pdf": 37,
+              "bbox": [
+                275.2,
+                70.2,
+                486.7,
+                211.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-38-1.svg",
+              "caption": "Hình 4.3. Thanh niên lên đường năm 1972 trong tư liệu.",
+              "source": "TQ9",
+              "pdf": 38,
+              "bbox": [
+                304.6,
+                65.5,
+                483.6,
+                199.7
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-39-1.svg",
+              "caption": "Hình 4.4. Pháo cao xạ trong tư liệu; chỉ học lịch sử, không tái hiện sử dụng vũ khí.",
+              "source": "TQ9",
+              "pdf": 39,
+              "bbox": [
+                52.0,
+                64.5,
+                251.0,
+                235.1
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-39-2.svg",
+              "caption": "Hình 4.5. Bảo đảm giao thông trong tư liệu.",
+              "source": "TQ9",
+              "pdf": 39,
+              "bbox": [
+                282.0,
+                64.5,
+                495.6,
+                235.5
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "tq-pha-hoai",
+          "type": "table",
+          "head": [
+            "Đợt nguồn",
+            "Tác động và đóng góp được sách ghi"
+          ],
+          "rows": [
+            [
+              "24/7/1965–31/3/1968 trong nguồn",
+              "5.840 lượt máy bay, 342 trận, 1.114 tấn bom đạn, 251 người chết; 207 trận độc lập/phối hợp, 19.295 công đào trận địa, 312 công tháo gỡ; góp bắn rơi 16 máy bay (trong đó 3 độc lập)."
+            ],
+            [
+              "4–12/1972",
+              "595 lần máy bay, 776 quả bom (178 tấn); 312 dân quân/tự vệ trực chiến, 70 tổ tay cày/tay súng, tay búa/tay súng, 53 trận địa; trên 20 trận độc lập, phối hợp bắn rơi 5 máy bay."
+            ]
+          ],
+          "source": "TQ9,tr.37(PDF38),sơ đồ1;đây là mốc/đếm địa phương trong nguồn,không thay mốc toàn miềnBắc"
+        },
+        {
+          "id": "ghi-nhan-tq",
+          "type": "p",
+          "text": "Nguồn nhấn mạnh giữ QL 2, làng chiến đấu, giao thông/hậu cần, chi viện; được 5 Huân chương Lao động, 5 Kháng chiến, 85 Bảng vàng danh dự, 3 bằng khen, 1.106 bảng Gia đình vẻ vang theo kì kháng chiến. Các danh mục khác nhau, không cộng thành số người được khen.",
+          "source": "TQ9,tr.37–38(PDF38–39)"
+        },
+        {
+          "id": "hoi-tq-chong-my",
+          "type": "question",
+          "text": "Nêu đóng góp 1954–1975 và sự ghi nhận, từ mục 1, Tư liệu 1, sơ đồ/ảnh; phân biệt số trận, lượt, công và thành tích phối hợp.",
+          "source": "TQ9,tr.38(PDF39)"
+        }
+      ]
+    },
+    {
+      "id": "lich-su-5",
+      "title": "6. Hà Tuyên 1976–1991",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "ha-tuyen",
+          "type": "p",
+          "text": "Hà Tuyên 1976–1991: xây dựng và bảo vệ. Sau 1975 khôi phục kinh tế; nguồn ghi 4/1976 hợp nhất Hà Giang–Tuyên Quang thành Hà Tuyên. Tư liệu Tuyên Quang dẫn quyết định 27/12/1975, diện tích 13.689 km²; đây là tổ chức hành chính lịch sử, không phải sáp nhập 2025.",
+          "source": "HG9,tr.17–20;TQ9,tr.38–40(PDF39–41)"
+        },
+        {
+          "id": "khoi-phuc",
+          "type": "table",
+          "head": [
+            "Mảng/kì chung Hà Tuyên",
+            "Kết quả nguồn"
+          ],
+          "rows": [
+            [
+              "1976 so 1975",
+              "Rừng trồng tăng 5, 8%; giá trị sản lượng công nghiệp tăng 15, 4%."
+            ],
+            [
+              "1981–1985",
+              "Thâm canh lương thực, lạc, đậu tương, mía, chè, bông, sơn; 1985 rừng trồng tập trung 5.700 ha; công nghiệp/thủ công khắc phục thiếu năng lượng/vật tư."
+            ],
+            [
+              "Công nghiệp 1985",
+              "Tư liệu 1 nêu tăng hằng năm 5%, đạt 102%kế hoạch; xi măng, công cụ, bột kẽm, đường mía có sản phẩm gấp 2 năm 1984; mặt hàng mới cót ép, máy tuốt, vải xô, màn."
+            ],
+            [
+              "1987–1989",
+              "Tăng hơn 2 vạn tấn lương thực; chè, đỗ trọng, sả, dược liệu; giống/khoa học thâm canh; 14.529 ha rừng, gần 60 triệu cây phân tán."
+            ],
+            [
+              "Đổi mới 1986–1991",
+              "Chè, sả, dược liệu, khoáng sản xuất khẩu; trường nội trú Sủng Thài, trường chuyên/lớp chọn, xoá mù/phổ cập; tiêm chủng, phòng sốt rét, chăm sóc sức khoẻ theo nguồn."
+            ]
+          ],
+          "source": "HG9,tr.17–20,Tư liệu1/3;TQ9,tr.40(PDF41)"
+        },
+        {
+          "id": "hoi-khoi-phuc",
+          "type": "question",
+          "text": "Từ Tư liệu 1 nêu thành tựu khôi phục 1975–1986; từ Tư liệu 3 nêu thành tựu đầu đổi mới 1986–1991. Đọc phạm vi Hà Tuyên, không gán riêng một tỉnh cũ.",
+          "source": "HG9,tr.18,20"
+        },
+        {
+          "id": "bien-gioi",
+          "type": "p",
+          "text": "Ngày 17/2/1979 quân Trung Quốc tiến công biên giới phía Bắc; nguồn Hà Giang nêu các khu vực Mèo Vạc, Đồng Văn, Yên Minh, Quản Bạ, Vị Xuyên, Hoàng Su Phì, Xín Mần. Quân/dân chiến đấu, bảo vệ quê hương. Sau tuyên bố rút, tình hình tiếp tục căng thẳng 1980–1982 tại Xín Mần, Lao Chải, Thanh Thuỷ, Thanh Đức; nguồn nêu Vị Xuyên 6/1985–12/1986 chống lấn chiếm. Không coi các mốc đoạn trích là toàn bộ thời gian cuộc chiến trên mọi mặt trận.",
+          "source": "HG9,tr.18–19;TQ9,tr.38–39(PDF39–40)"
+        },
+        {
+          "id": "anh-bien-gioi",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-19-1.svg",
+              "caption": "Hình 1(chương 2). Pháo binh mặt trận Hà Tuyên trong tư liệu. Nguồn: Bảo tàng tỉnh.",
+              "source": "HG9",
+              "pdf": 19,
+              "bbox": [
+                102.0,
+                199.7,
+                457.8,
+                450.3
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-40-1.svg",
+              "caption": "Hình 4.6. Người lính trẻ tại mặt trận Vị Xuyên trong tư liệu.",
+              "source": "TQ9",
+              "pdf": 40,
+              "bbox": [
+                271.3,
+                227.2,
+                485.1,
+                367.9
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "dong-gop-bien-gioi",
+          "type": "table",
+          "head": [
+            "Nguồn/kì",
+            "Dẫn chứng"
+          ],
+          "rows": [
+            [
+              "HG 9, 17/2–15/3/1979",
+              "Tư liệu 2 nêu hơn 2.300 địch bị tiêu diệt theo sách; không cộng với số TQ cùng kì."
+            ],
+            [
+              "TQ 9, 17/2–20/3/1979",
+              "Nguồn ghi 61 trận, làm thiệt hại 1 tiểu đoàn, nhiều phương tiện; đoạn về ngày/rút có các mốc 6/3, 18/3, 20/3 khác nhau, cần đối chiếu phạm vi."
+            ],
+            [
+              "TQ 9, 6 tháng đầu 1979",
+              "54.700 lượt dân công tuyến sau, gần 2 triệu ngày công; di chuyển 4 vạn dân về sau theo tư liệu."
+            ],
+            [
+              "TQ 9, tư liệu về ghi nhận",
+              "29/8/1985 Hội đồng Nhà nước phong Anh hùng LLVTND, tặng Huân chương Sao Vàng/Hồ Chí Minh cho quân, dân Hà Tuyên theo đoạn, cần hồ sơ quyết định để đối chiếu đối tượng cụ thể."
+            ]
+          ],
+          "source": "HG9,tr.18–19;TQ9,tr.39(PDF40)"
+        },
+        {
+          "id": "tuyen-phong-thu",
+          "type": "source_note",
+          "text": "TQ 9 liệt kê tuyến 1 gồm Na Hang, Bắc Quang, Vị Xuyên, Mèo Vạc, Quản Bạ, Hoàng Su Phì, thị xã Hà Giang và gọi là bảy huyện biên giới; danh sách/loại đơn vị không khớp cách gọi, khác danh mục trong HG 9. Giữ như điểm cần hồ sơ quân sự/địa giới 1976 đối chiếu, không dùng làm bản đồ biên giới hiện hành hoặc đáp án thuộc lòng. Tuyến 2 nguồn nêu Chiêm Hoá, Hàm Yên, Yên Sơn, Sơn Dương, thị xã Tuyên Quang.",
+          "source": "TQ9,tr.39(PDF40)"
+        },
+        {
+          "id": "hoi-bien-gioi-hg",
+          "type": "question",
+          "text": "Nêu thành tích bảo vệ biên giới 1975–1986 từ Tư liệu 2 và mục liên quan; phân biệt thời điểm và phạm vi.",
+          "source": "HG9,tr.19"
+        },
+        {
+          "id": "hoi-bien-gioi-tq",
+          "type": "question",
+          "text": "Nêu nét chính chiến đấu/phục vụ biên giới Hà Tuyên từ mục 2, Tư liệu 2, ảnh 4.6; không cộng các thống kê trùng kì hoặc biến ngày công thành số người.",
+          "source": "TQ9,tr.39(PDF40)"
+        }
+      ]
+    },
+    {
+      "id": "lich-su-6",
+      "title": "7. Đổi mới sau 1991",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "tai-lap",
+          "type": "p",
+          "text": "Hai tỉnh tái lập và đổi mới từ 1991 đến mốc nguồn. Hà Giang tái lập 10/1991 theo sách, có 7.831 km², 461.839 người, thị xã Hà Giang và 9 huyện Đồng Văn, Mèo Vạc, Yên Minh, Quản Bạ, Vị Xuyên, Xín Mần, Hoàng Su Phì, Bắc Quang, Bắc Mê. Tuyên Quang chính thức hoạt động 1/10/1991, xuất phát khó khăn, tiếp tục đổi mới/công nghiệp hoá. Không dùng địa giới/tổng dân 1991 làm thông tin 2026.",
+          "source": "HG9,tr.21;TQ9,tr.40(PDF41)"
+        },
+        {
+          "id": "hg-doi-moi",
+          "type": "table",
+          "head": [
+            "Lĩnh vực",
+            "Thành tựu nguồn và giới hạn"
+          ],
+          "rows": [
+            [
+              "Nông–lâm–thuỷ sản",
+              "2019 giá trị trên 7.200 tỉ đồng; cam Bắc Quang, mận Hoàng Su Phì/Xín Mần, rau Quản Bạ, xoài Yên Minh, chè Shan, hồng không hạt, mật ong bạc hà; trồng mới hơn 6 nghìn ha, che phủ 57, 2%; thuỷ sản trên 2 nghìn tấn, cá lồng hồ."
+            ],
+            [
+              "Công nghiệp/thương mại",
+              "Điện, chế biến thực phẩm/đồ uống, gỗ/tre/nứa; ngoại thương mở rộng. Nguồn 2016–2020 ghi“5.388 tỉ USD”, thu 872 tỉ đồng; đơn vị kim ngạch bất thường, cần gốc, không tự sửa."
+            ],
+            [
+              "Hạ tầng",
+              "Giao thông, bưu chính/viễn thông nâng cấp; ảnh cầu Cốc Pài mang nhận định lớn nhất tại thời nguồn, chưa kiểm chứng hiện nay."
+            ],
+            [
+              "Văn hoá/giáo dục",
+              "Thư viện, bảo tàng, trung tâm huyện, phong trào cơ sở; 2019–2020 có 824 cơ sở theo bảng chi tiết."
+            ],
+            [
+              "Y tế",
+              "Nguồn 2010 ghi 200 trạm y tế xã đạt chuẩn; 2019 có 195/195 đơn vị có bác sĩ, bình quân 6 cán bộ/trạm. Khác năm/phạm vi, không tự đồng nhất."
+            ],
+            [
+              "Quốc phòng/an ninh",
+              "Bảo vệ chủ quyền, an ninh biên giới theo nhận định nguồn; không có thống kê hiện trạng để mở rộng."
+            ]
+          ],
+          "source": "HG9,tr.21–23"
+        },
+        {
+          "id": "giao-duc-hg",
+          "type": "table",
+          "head": [
+            "Loại cơ sở 2019–2020",
+            "Số lượng nguồn"
+          ],
+          "rows": [
+            [
+              "Mầm non",
+              "213"
+            ],
+            [
+              "Tiểu học",
+              "174"
+            ],
+            [
+              "THCS",
+              "154"
+            ],
+            [
+              "Tiểu học–THCS",
+              "45"
+            ],
+            [
+              "Cấp 2–3",
+              "10"
+            ],
+            [
+              "THPT",
+              "22"
+            ],
+            [
+              "GDNN–GDTX huyện",
+              "9"
+            ],
+            [
+              "GDTX hướng nghiệp tỉnh",
+              "1"
+            ],
+            [
+              "Cao đẳng Sư phạm",
+              "1"
+            ],
+            [
+              "Trung tâm học tập cộng đồng",
+              "195"
+            ],
+            [
+              "Tổng",
+              "824"
+            ]
+          ],
+          "source": "HG9,tr.22,Tư liệu4;Niên giám2019được sách dẫn"
+        },
+        {
+          "id": "cua-khau-2003",
+          "type": "p",
+          "text": "Hộp nguồn nêu 2003 triển khai Khu KT cửa khẩu Thanh Thuỷ, quy hoạch 11, 2 nghìn ha, dân số 30 nghìn, trải Phương Tiến/Thanh Thuỷ trong địa giới cũ. Đây là quy hoạch thời nguồn, không tự xác nhận phạm vi/quy chế hiện nay.",
+          "source": "HG9,tr.21"
+        },
+        {
+          "id": "anh-hg-doi-moi",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-20-1.svg",
+              "caption": "Hình 2(chương 2). Thu hoạch chè Shan tuyết trong tư liệu. Nguồn: baohagiang.vn.",
+              "source": "HG9",
+              "pdf": 20,
+              "bbox": [
+                111.5,
+                278.1,
+                437.1,
+                479.1
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg9-21-1.svg",
+              "caption": "Hình 3(chương 2). Hoạt động cửa khẩu Thanh Thuỷ 2023. Ảnh: Văn Bính, Nguyễn Tâm.",
+              "source": "HG9",
+              "pdf": 21,
+              "bbox": [
+                44.3,
+                524.2,
+                324.9,
+                668.3
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg9-22-1.svg",
+              "caption": "Hình 4(chương 2). Cầu Cốc Pài trong tư liệu; nhận định lớn nhất của nguồn chưa được đối chiếu hiện tại. Nguồn: baohagiang.vn.",
+              "source": "HG9",
+              "pdf": 22,
+              "bbox": [
+                274.8,
+                52.8,
+                501.7,
+                190.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg9-22-2.svg",
+              "caption": "Hình 5(chương 2). Nội soi tại bệnh viện khu vực Hoàng Su Phì trong tư liệu. Nguồn: Sở Y tế Hà Giang được sách dẫn.",
+              "source": "HG9",
+              "pdf": 22,
+              "bbox": [
+                148.8,
+                534.0,
+                399.7,
+                701.2
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "tq-doi-moi",
+          "type": "table",
+          "head": [
+            "Chặng/mảng",
+            "Nội dung nguồn"
+          ],
+          "rows": [
+            [
+              "1976–1979; 1979–1991",
+              "Hợp nhất Hà Tuyên, phục vụ biên giới; khôi phục nông/lâm, khoán sản phẩm, giữ an ninh/quốc phòng."
+            ],
+            [
+              "1991–2010",
+              "Nông/lâm hàng hoá, chế biến, hạ tầng, văn hoá/giáo dục, cải cách hành chính, nếp sống văn hoá."
+            ],
+            [
+              "2010–2022",
+              "Nhân dân làm/Nhà nước hỗ trợ, nông thôn mới, ứng dụng công nghệ; nguồn“công nghiệp tăng 16%so với 2010”không rõ năm chốt/loại giá, không tự dùng là tốc độ tăng hằng năm."
+            ],
+            [
+              "Nông–lâm nghiệp",
+              "Thâm canh/chế biến chè; cam/quýt Hàm Yên, Chiêm Hoá; nhãn/vải/hồng/na ven Lô/Đáy, Yên Sơn, Sơn Dương, tỉnh lị trong địa giới cũ; quản lí/bảo vệ/tái sinh và kinh doanh nghề rừng."
+            ],
+            [
+              "Công, thương, hạ tầng",
+              "Sắp xếp doanh nghiệp, các chủ thể kinh tế, xi măng/gạch tuynel/đá xẻ/khoáng sản; đường bộ/thuỷ, Chương trình 135, Nhà nước và nhân dân cùng làm theo bối cảnh nguồn."
+            ],
+            [
+              "Xã hội/hành chính",
+              "Giáo dục, y tế, một cửa; nguồn nêu vị trí tỉnh miền núi đầu tiên/tỉnh thứ 9 phổ cập tiểu học/chống mù, chưa kèm mốc/quyết định, không chấm xếp hạng."
+            ]
+          ],
+          "source": "TQ9,tr.40–41(PDF41–42)"
+        },
+        {
+          "id": "anh-tq-doi-moi",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-42-1.svg",
+              "caption": "Hình 4.7. Chè tại Đội 23 Quyết Thắng, Công ti chè Mỹ Lâm trong tư liệu.",
+              "source": "TQ9",
+              "pdf": 42,
+              "bbox": [
+                48.6,
+                507.9,
+                265.0,
+                650.9
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-42-2.svg",
+              "caption": "Hình 4.8. Bò sữa Công ti Phú Lâm, khu vực huyện Yên Sơn trước sáp nhập.",
+              "source": "TQ9",
+              "pdf": 42,
+              "bbox": [
+                279.3,
+                509.4,
+                500.0,
+                653.8
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-43-1.svg",
+              "caption": "Hình 4.9. Cao tốc Tuyên Quang–Phú Thọ trong tư liệu; không xác nhận tiến độ/tuyến hiện nay.",
+              "source": "TQ9",
+              "pdf": 43,
+              "bbox": [
+                50.1,
+                45.2,
+                260.0,
+                185.6
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-43-2.svg",
+              "caption": "Hình 4.10. Đường ở Thái Bình, khu vực huyện Yên Sơn trước sáp nhập; chưa định vị phần xã chia tách để gán phường/xã mới.",
+              "source": "TQ9",
+              "pdf": 43,
+              "bbox": [
+                280.0,
+                44.9,
+                502.8,
+                189.7
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "coc-vietgap",
+          "type": "source_note",
+          "text": "Sơ đồ và bài tập nguồn dùng VietGap/CoC nhưng chưa chỉ rõ bộ tiêu chuẩn, phiên bản, chứng chỉ cụ thể. Không tự coi CoC là một chứng nhận trồng cây ăn quả thay cho VietGAP; khi giới thiệu cơ sở cần kiểm tra hồ sơ và chứng nhận tương ứng.",
+          "source": "TQ9,tr.40,42(PDF41,43)"
+        },
+        {
+          "id": "doi-chieu-dia-danh",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Địa bàn Trung Yên và Kim Quan trong ảnh ATK nay thuộc xã Tân Trào; Mỹ Bằng trong ảnh Làng Ngòi–Đá Bàn nay thuộc phường Mỹ Lâm; Bằng Hành trong di tích Trọng Con giữ tên xã sau sắp xếp nhưng phạm vi rộng hơn. Không đổi phạm vi tỉnh/huyện của sự kiện hoặc số liệu lịch sử.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH 15, khoản 34, 105, 81",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "hoi-doi-moi-hg",
+          "type": "question",
+          "text": "Nêu thành tựu từ Tư liệu 4 và mục liên quan, cảm nhận thành tựu địa phương; chọn thông tin có ngày/phạm vi và giữ điểm chờ xác minh.",
+          "source": "HG9,tr.23"
+        },
+        {
+          "id": "hoi-doi-moi-tq",
+          "type": "question",
+          "text": "Từ mục 3, sơ đồ 2 và ảnh 4.7–4.10 khái quát phát triển từ 1975 đến mốc nguồn; thành tựu chứng tỏ điều gì, với căn cứ nào?",
+          "source": "TQ9,tr.42(PDF43)"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "8. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "truc-thoi-gian-hg",
+          "type": "question",
+          "text": "Lập trục sự kiện Hà Giang từ sau Chiến tranh thế giới thứ nhất đến 1975; bảng STT–Thời gian–Sự kiện/Kết quả giành chính quyền 1945, so với cả nước. Không đổi ngày toàn tỉnh thành ngày tỉnh lị.",
+          "source": "HG9,tr.16"
+        },
+        {
+          "id": "he-thong-tq-truoc1954",
+          "type": "table",
+          "head": [
+            "Tiêu chí",
+            "1919–1940 theo bài tập",
+            "1940–1945",
+            "1946–1954"
+          ],
+          "rows": [
+            [
+              "Hoàn cảnh",
+              "Ghi có nguồn",
+              "Ghi có nguồn",
+              "Ghi có nguồn"
+            ],
+            [
+              "Sự kiện",
+              "Ghi mốc",
+              "Ghi mốc",
+              "Ghi mốc"
+            ],
+            [
+              "Kết quả",
+              "Phân biệt địa bàn",
+              "Phân biệt địa bàn",
+              "Phân biệt địa bàn"
+            ],
+            [
+              "Ý nghĩa",
+              "Giải thích căn cứ",
+              "Giải thích căn cứ",
+              "Giải thích căn cứ"
+            ]
+          ],
+          "source": "TQ9,tr.34(PDF35);sơđồmục1dùng1919–1939,còn bảngbàitập1919–1940,giữphânbiệt"
+        },
+        {
+          "id": "doan-ket-lich-su",
+          "type": "question",
+          "text": "Tinh thần đoàn kết có ý nghĩa gì với lịch sử Tuyên Quang 1919–1954? Dẫn chứng, không chỉ nêu khẩu hiệu.",
+          "source": "TQ9,tr.34(PDF35)"
+        },
+        {
+          "id": "bang-thanh-tuu-hg",
+          "type": "table",
+          "head": [
+            "STT",
+            "Lĩnh vực",
+            "Thành tựu sau 1991 theo nguồn/năm",
+            "Giới hạn cần kiểm tra"
+          ],
+          "rows": [
+            [
+              "1",
+              "Kinh tế",
+              "Tự chọn có nguồn",
+              "Phạm vi/đơn vị"
+            ],
+            [
+              "2",
+              "Văn hoá/giáo dục/y tế",
+              "Tự chọn có nguồn",
+              "Ngày chốt"
+            ],
+            [
+              "3",
+              "Quốc phòng/an ninh",
+              "Tự chọn có nguồn",
+              "Không tự thêm số"
+            ]
+          ],
+          "source": "HG9,tr.23"
+        },
+        {
+          "id": "he-thong-tq-sau1954",
+          "type": "table",
+          "head": [
+            "Giai đoạn nguồn",
+            "Sự kiện nổi bật, căn cứ"
+          ],
+          "rows": [
+            [
+              "1954–1975",
+              "Ghi có nguồn"
+            ],
+            [
+              "1976–1979",
+              "Ghi có nguồn"
+            ],
+            [
+              "1979–1991",
+              "Ghi có nguồn"
+            ],
+            [
+              "1991–2010",
+              "Ghi có nguồn"
+            ],
+            [
+              "2010–2022",
+              "Ghi có nguồn"
+            ]
+          ],
+          "source": "TQ9,tr.42(PDF43)"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "9. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "doan-van-hg-truoc1975",
+          "type": "question",
+          "text": "Viết khoảng 15 câu giới thiệu sự kiện/nhân vật Hà Giang 1930–1975 qua sách, báo, nguồn đã đọc. Giữ địa danh lịch sử và chú thích đối chiếu có căn cứ, không dùng ảnh minh hoạ thay chứng cứ.",
+          "source": "HG9,tr.16"
+        },
+        {
+          "id": "doan-van-hg-doi-moi",
+          "type": "question",
+          "text": "Sưu tầm ảnh/bài và viết khoảng 15 câu về một thành tựu đổi mới nơi sống/học. Có thời gian, phạm vi, nguồn, không tự biến nhận định cũ thành hiện trạng.",
+          "source": "HG9,tr.23"
+        },
+        {
+          "id": "su-kien-tq-truoc1954",
+          "type": "question",
+          "text": "Sưu tầm, giới thiệu sự kiện địa phương 1940–1954, có nguồn, giải thích vai trò với quê hương.",
+          "source": "TQ9,tr.34(PDF35)"
+        },
+        {
+          "id": "su-kien-tq-sau1954",
+          "type": "question",
+          "text": "Giới thiệu sự kiện từ 1954 thể hiện yêu nước tại nơi sống; hoặc tìm hiểu nông trại/cây ăn quả theo tiêu chuẩn cụ thể. Kiểm tra giấy chứng nhận/phạm vi/hiệu lực nếu có nói đạt chuẩn; không tự gán VietGAP/CoC.",
+          "source": "TQ9,tr.42(PDF43)"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-moc-dia-ban",
+      "type": "single",
+      "q": "Cặp mốc nào đúng theo tư liệu giành chính quyền tỉnh lị?",
+      "options": [
+        "Tuyên Quang 21/8/1945; thị xã Hà Giang 8/12/1945",
+        "Cả hai tỉnh lị đều 21/8/1945",
+        "Tỉnh lị Hà Giang 25/12, chỉ vì đó là mốc toàn tỉnh"
+      ],
+      "answer": 0,
+      "source": "HG9,tr.11;TQ9,tr.28(PDF29)",
+      "explain": "Giữ địa bàn và phân biệt tỉnh lị/toàn tỉnh."
+    },
+    {
+      "id": "quiz-pham-vi-lich-su",
+      "type": "tf",
+      "q": "Đọc phạm vi lịch sử.",
+      "items": [
+        "Số liệu Hà Tuyên 1976–1991 có thể cộng hai lần cho hai tỉnh cũ.",
+        "Tranh mít tinh là ảnh chụp trực tiếp.",
+        "Tên tỉnh/huyện trong sự kiện cần giữ theo thời điểm."
+      ],
+      "answer": [
+        "false",
+        "false",
+        "true"
+      ],
+      "source": "HG9,tr.9,17–23;TQ9,tr.38–42",
+      "explain": "Không đếm trùng, không nhầm loại tư liệu."
+    },
+    {
+      "id": "quiz-can-cu",
+      "type": "multiple",
+      "q": "Khi lập hồ sơ sự kiện cần gì?",
+      "options": [
+        "Thời gian, địa bàn",
+        "Nguồn/loại tư liệu",
+        "Tự đổi tên trong văn bản lịch sử",
+        "Phân biệt dữ kiện với nhận xét"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "source": "HG9,tr.16,23;TQ9,tr.34,42",
+      "explain": "Đối chiếu lịch sử giữ căn cứ và giới hạn."
+    },
+    {
+      "id": "quiz-hanh-trinh",
+      "type": "single",
+      "q": "Nguồn Bảo tàng đối chiếu xác nhận 21/5/1945 là mốc nào?",
+      "options": [
+        "Hồ Chí Minh tới Tân Trào",
+        "Rời Pác Bó",
+        "Kết thúc kháng chiến chống Pháp"
+      ],
+      "answer": 0,
+      "source": "Bảo tàngHồChíMinh,Biênniên21/5/1945",
+      "explain": "Phân biệt ngày khởi hành 4/5 theo nguồn Đảng bộ tỉnh với ngày đến."
+    },
+    {
+      "id": "quiz-thanh-tuu",
+      "type": "single",
+      "q": "Tổng 824 cơ sở giáo dục trong bảng thuộc kì nào?",
+      "options": [
+        "Năm học 2019–2020 theo nguồn Hà Giang",
+        "Toàn tỉnh Tuyên Quang mới năm 2026",
+        "Tỉnh Hà Tuyên năm 1976"
+      ],
+      "answer": 0,
+      "source": "HG9,tr.22,Tưliệu4",
+      "explain": "Không chuyển thống kê lịch sử thành hiện trạng."
+    },
+    {
+      "id": "quiz-phan-biet-so",
+      "type": "tf",
+      "q": "Đọc số liệu đóng góp.",
+      "items": [
+        "Số đơn tình nguyện không tự bằng số người riêng biệt.",
+        "Ngày công và lượt dân công là cùng một đơn vị.",
+        "Có thể cộng hai con số gạo khi chưa rõ chồng lấn."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "false"
+      ],
+      "source": "HG9,tr.13,15;TQ9,tr.33,39",
+      "explain": "Giữ đại lượng và kiểm tra quan hệ tổng/bộ phận trước cộng."
+    },
+    {
+      "id": "quiz-viet-gap",
+      "type": "single",
+      "q": "Bài giới thiệu nông trại nên xác nhận đạt chuẩn khi nào?",
+      "options": [
+        "Có hồ sơ/nguồn chứng nhận tương ứng, còn hiệu lực và đúng phạm vi",
+        "Thấy đẹp ở trong ảnh",
+        "Có ghi CoC ở bất kì nơi nào"
+      ],
+      "answer": 0,
+      "source": "TQ9,tr.42(PDF43),nhiệmvụ2",
+      "explain": "Nhãn trong bài nguồn không thay chứng chỉ của cơ sở."
+    },
+    {
+      "id": "quiz-viet-bac",
+      "type": "single",
+      "q": "Khu giải phóng Việt Bắc 1945 nên đọc như thế nào?",
+      "options": [
+        "Không gian lịch sử liên nhiều tỉnh, có tư liệu bản đồ",
+        "Một đơn vị hành chính hiện nay",
+        "Chỉ gồm tỉnh Tuyên Quang mới"
+      ],
+      "answer": 0,
+      "source": "HG9,tr.8;TQ9,tr.26",
+      "explain": "Không áp địa giới 2025 vào khu lịch sử 1945."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ lịch sử có đối chiếu",
+    "prompt": "Nộp trục/bảng theo các giai đoạn, đoạn giới thiệu đã chọn, có nguồn, năm, địa bàn và nhận xét ý nghĩa; đánh dấu dữ kiện cần xác minh. Giáo viên đánh giá căn cứ, lập luận, trình bày; không AI tự chấm câu mở.",
+    "source": "HG9, tr. 5–16; HG9, tr. 17–23; TQ9, tr. 21–34; TQ9, tr. 35–42",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq9-28-1.svg",
+    "caption": "Hình 3.5. Lán Nà Nưa, Tân Trào trong tư liệu.",
+    "source": "TQ9",
+    "pdf": 28,
+    "bbox": [
+      104.5,
+      418.8,
+      436.7,
+      605.5
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG9.2",
+      "source_activity": "HG9,tr.5,17 · Chia sẻ điều biết về giành chính quyền 1945, hai cuộc kháng chiến và thành tựu đổi mới tại địa bàn Hà Giang trong nguồn; ghi câu hỏi cần tìm hiểu.",
+      "target": "mo-dau-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.3",
+      "source_activity": "TQ9,tr.21–22,36(PDF22–23,37) · Quan sát các tư liệu Tân Trào, Bình Ca 2, Páo dung; nêu sự kiện 1919–1954 hoặc từ 1954 em biết, ý nghĩa và cơ hội/thách thức xây dựng kinh tế, văn hoá hiện nay. Phân biệt ảnh minh hoạ với chứng cứ trực tiếp sự kiện.",
+      "target": "mo-dau-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.1",
+      "source_activity": "HG9,tr.7 · Trình bày quá trình ra đời các cơ sở 1930–1945 và tác động với phong trào Hà Giang; phân biệt loại tổ chức.",
+      "target": "hoi-co-so-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.3",
+      "source_activity": "TQ9,tr.24(PDF25) · Từ mục 1, lược đồ mỏ than và sơ đồ nguồn, khái quát 1919–1939, 1940–1945, 1946–1954; nêu quan hệ kinh tế/xã hội với phong trào, không đồng nhất các giai đoạn.",
+      "target": "hoi-khai-quat-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.1",
+      "source_activity": "HG9,tr.9;TQ9,tr.27(PDF28) · Nêu nét chính Hà Giang 3–8/1945; tóm tắt Tuyên Quang 3–trước 8/1945 theo mục/sơ đồ/ảnh. So sánh nguồn, không lấy bản đồ hiện hành để sửa địa giới sự kiện.",
+      "target": "hoi-tung-phan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.3",
+      "source_activity": "TQ9,tr.28(PDF29) · Nêu sự kiện quan trọng tháng 8 và giải thích vai trò Tân Trào/Tuyên Quang; phân biệt hội nghị Đảng, Quốc dân Đại hội và giành chính quyền tỉnh lị.",
+      "target": "hoi-thang-tam-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.1",
+      "source_activity": "HG9,tr.11 · Nêu diễn biến 8–12/1945, nguyên nhân và ý nghĩa thành công tại Hà Giang; vì sao thời điểm khác tình hình chung cả nước? Phân biệt ngày tỉnh lị với toàn tỉnh và vai trò nhân dân/các cơ sở.",
+      "target": "hoi-cuoi1945",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.1",
+      "source_activity": "HG9,tr.12 · Nhân dân Hà Giang khắc phục khó khăn sau 1945 như thế nào, liên hệ chuẩn bị kháng chiến?",
+      "target": "hoi-chuan-bi-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.3",
+      "source_activity": "TQ9,tr.30(PDF31) · Khái quát chuẩn bị kháng chiến từ mục 3 a và ảnh liên quan; giải thích gắn sản xuất, sơ tán, bảo vệ cơ quan với lực lượng.",
+      "target": "hoi-chuan-bi-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.3",
+      "source_activity": "TQ9,tr.31(PDF32) · Nêu thắng lợi quân sự tiêu biểu 1946–1954, phân biệt tác chiến độc lập và phối hợp; không cộng số kết quả một trận vào toàn chiến dịch hai lần.",
+      "target": "hoi-chien-dau-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.1",
+      "source_activity": "HG9,tr.13 · Trình bày đóng góp Hà Giang trong kháng chiến chống Pháp, bằng mốc/trích bảng; không đổi tiền/lương thực lịch sử thành hiện trạng.",
+      "target": "hoi-hau-phuong-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.3",
+      "source_activity": "TQ9,tr.34(PDF35) · Nêu thành tựu bảo vệ hậu phương, ATK, chi viện; giải thích đoàn kết và vai trò Thủ đô kháng chiến bằng chứng cứ.",
+      "target": "hoi-hau-phuong-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.1",
+      "source_activity": "HG9,tr.15–16 · Dùng Tư liệu 3 nêu thành tích xây dựng/bảo vệ hậu phương; trình bày công tác giữ an ninh và chi viện miền Nam. Nêu giới hạn số liệu, không kết luận từ số đơn thành số quân.",
+      "target": "hoi-hg-chong-my",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.4",
+      "source_activity": "TQ9,tr.38(PDF39) · Nêu đóng góp 1954–1975 và sự ghi nhận, từ mục 1, Tư liệu 1, sơ đồ/ảnh; phân biệt số trận, lượt, công và thành tích phối hợp.",
+      "target": "hoi-tq-chong-my",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.2",
+      "source_activity": "HG9,tr.18,20 · Từ Tư liệu 1 nêu thành tựu khôi phục 1975–1986; từ Tư liệu 3 nêu thành tựu đầu đổi mới 1986–1991. Đọc phạm vi Hà Tuyên, không gán riêng một tỉnh cũ.",
+      "target": "hoi-khoi-phuc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.2",
+      "source_activity": "HG9,tr.19 · Nêu thành tích bảo vệ biên giới 1975–1986 từ Tư liệu 2 và mục liên quan; phân biệt thời điểm và phạm vi.",
+      "target": "hoi-bien-gioi-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.4",
+      "source_activity": "TQ9,tr.39(PDF40) · Nêu nét chính chiến đấu/phục vụ biên giới Hà Tuyên từ mục 2, Tư liệu 2, ảnh 4.6; không cộng các thống kê trùng kì hoặc biến ngày công thành số người.",
+      "target": "hoi-bien-gioi-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.2",
+      "source_activity": "HG9,tr.23 · Nêu thành tựu từ Tư liệu 4 và mục liên quan, cảm nhận thành tựu địa phương; chọn thông tin có ngày/phạm vi và giữ điểm chờ xác minh.",
+      "target": "hoi-doi-moi-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.4",
+      "source_activity": "TQ9,tr.42(PDF43) · Từ mục 3, sơ đồ 2 và ảnh 4.7–4.10 khái quát phát triển từ 1975 đến mốc nguồn; thành tựu chứng tỏ điều gì, với căn cứ nào?",
+      "target": "hoi-doi-moi-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.1",
+      "source_activity": "HG9,tr.16 · Lập trục sự kiện Hà Giang từ sau Chiến tranh thế giới thứ nhất đến 1975; bảng STT–Thời gian–Sự kiện/Kết quả giành chính quyền 1945, so với cả nước. Không đổi ngày toàn tỉnh thành ngày tỉnh lị.",
+      "target": "truc-thoi-gian-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.3",
+      "source_activity": "TQ9,tr.34(PDF35) · Tinh thần đoàn kết có ý nghĩa gì với lịch sử Tuyên Quang 1919–1954? Dẫn chứng, không chỉ nêu khẩu hiệu.",
+      "target": "doan-ket-lich-su",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.1",
+      "source_activity": "HG9,tr.16 · Viết khoảng 15 câu giới thiệu sự kiện/nhân vật Hà Giang 1930–1975 qua sách, báo, nguồn đã đọc. Giữ địa danh lịch sử và chú thích đối chiếu có căn cứ, không dùng ảnh minh hoạ thay chứng cứ.",
+      "target": "doan-van-hg-truoc1975",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.2",
+      "source_activity": "HG9,tr.23 · Sưu tầm ảnh/bài và viết khoảng 15 câu về một thành tựu đổi mới nơi sống/học. Có thời gian, phạm vi, nguồn, không tự biến nhận định cũ thành hiện trạng.",
+      "target": "doan-van-hg-doi-moi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.3",
+      "source_activity": "TQ9,tr.34(PDF35) · Sưu tầm, giới thiệu sự kiện địa phương 1940–1954, có nguồn, giải thích vai trò với quê hương.",
+      "target": "su-kien-tq-truoc1954",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.4",
+      "source_activity": "TQ9,tr.42(PDF43) · Giới thiệu sự kiện từ 1954 thể hiện yêu nước tại nơi sống; hoặc tìm hiểu nông trại/cây ăn quả theo tiêu chuẩn cụ thể. Kiểm tra giấy chứng nhận/phạm vi/hiệu lực nếu có nói đạt chuẩn; không tự gán VietGAP/CoC.",
+      "target": "su-kien-tq-sau1954",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.1",
+      "target": "mo-dau-hg",
+      "source_activity": "HG9, tr.5 · Hoạt động hệ thống hoá/khởi động được giữ trong khối tương ứng.",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.4",
+      "target": "mo-dau-tq",
+      "source_activity": "TQ9, tr.36 (PDF37) · Hoạt động hệ thống hoá/khởi động được giữ trong khối tương ứng.",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.3",
+      "target": "he-thong-tq-truoc1954",
+      "source_activity": "TQ9, tr.34 (PDF35) · Hoạt động hệ thống hoá/khởi động được giữ trong khối tương ứng.",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.2",
+      "target": "bang-thanh-tuu-hg",
+      "source_activity": "HG9, tr.23 · Hoạt động hệ thống hoá/khởi động được giữ trong khối tương ứng.",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.4",
+      "target": "he-thong-tq-sau1954",
+      "source_activity": "TQ9, tr.42 (PDF43) · Hoạt động hệ thống hoá/khởi động được giữ trong khối tương ứng.",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Hợp nhất 4 đơn vị cùng khối để liền mạch 1919–2023; phần Hà Tuyên chỉ trình bày một lần, giữ dẫn chứng riêng.",
+    "TQ 9.3 thực PDF 22–35; TQ 9.4 PDF 36–43, mục lục chỉ mốc khác, đã đọc giới hạn chương.",
+    "40 hình=HG 18, TQ 22; 3 lược đồ giữ chú giải; tranh Thác Vệ ghi rõ tranh, sơ đồ chuyển thành bảng văn bản.",
+    "Mốc Hồ Chí Minh đã đối chiếu nguồn chính thức; diện tích 445, 11 ha, 5.388 tỉ USD, tuyến phòng thủ, mốc ngày/giải thưởng cần đối chiếu không tự sửa."
+  ]
+}

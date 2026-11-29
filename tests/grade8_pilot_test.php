@@ -50,4 +50,4 @@ if($key==='l8-hoa-van-trang-phuc')g8check(count($l['coverage'])===7,'Dress activ
 }
 g8check($photos===151&&$questions===59,'Exact selected media and question inventory');
 
-$expected=array_merge(array_map(fn($i)=>'HG8.'.$i,range(1,10)),array_map(fn($i)=>'TQ8.'.$i,range(1,10)));sort($units);sort($expected);g8check($units===$expected,'Exact20 source units once');g8check(digital_grade_release(8)&&!digital_grade_release(9),'Release completeness');echo "PASS grade8 technical pilot:20 units,$photos crops,$questions questions;grade9 remains gated\n";
+$expected=array_merge(array_map(fn($i)=>'HG8.'.$i,range(1,10)),array_map(fn($i)=>'TQ8.'.$i,range(1,10)));sort($units);sort($expected);g8check($units===$expected,'Exact20 source units once');g8check(digital_grade_release(8)&&!digital_grade_release(10),'Release completeness');echo "PASS grade8 technical pilot:20 units,$photos crops,$questions questions;grade10 remains gated\n";

@@ -1,0 +1,525 @@
+{
+  "lesson": "l9-lich-su-que-huong",
+  "images": [
+    {
+      "path": "assets/hg9-5-1.svg",
+      "caption": "Hình1. Tiễn tân binh trong tư liệu Hà Giang. Nguồn: Bảo tàng tỉnh được sách dẫn.",
+      "source": "HG9",
+      "pdf": 5,
+      "bbox": [
+        257.8,
+        518.4,
+        499.8,
+        679.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-6-1.svg",
+      "caption": "Hình2. Khu giam tại di tích Căng Bắc Mê. Ảnh: Nguyễn Quang Chung.",
+      "source": "HG9",
+      "pdf": 6,
+      "bbox": [
+        218.3,
+        501.9,
+        501.7,
+        690.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-22-1.svg",
+      "caption": "Hình3.1. Địa điểm Cứu quốc quânIII tại Khuổi Kịch,Tân Trào trong nguồn.",
+      "source": "TQ9",
+      "pdf": 22,
+      "bbox": [
+        270.9,
+        477.3,
+        478.2,
+        633.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-23-1.svg",
+      "caption": "Hình3.2. Hội trường Đại hộiII tại Kim Bình trong tư liệu.",
+      "source": "TQ9",
+      "pdf": 23,
+      "bbox": [
+        138.9,
+        63.9,
+        419.3,
+        251.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-24-1.svg",
+      "caption": "Hình3.3. Lược đồ mỏ than1930; chú giải/đường bờ và địa danh lịch sử,không dùng tra cứu mỏ hiện nay.",
+      "source": "TQ9",
+      "pdf": 24,
+      "bbox": [
+        60.7,
+        276.9,
+        484.2,
+        576.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-26-1.svg",
+      "caption": "Hình3.4. Ao Búc,địa bàn Trung Yên trong nguồn,nay thuộc xã Tân Trào.",
+      "source": "TQ9",
+      "pdf": 26,
+      "bbox": [
+        51.3,
+        344.7,
+        469.8,
+        588.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-28-1.svg",
+      "caption": "Hình3.5. Lán Nà Nưa,Tân Trào trong tư liệu.",
+      "source": "TQ9",
+      "pdf": 28,
+      "bbox": [
+        104.5,
+        418.8,
+        436.7,
+        605.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-8-1.svg",
+      "caption": "Hình3. Lược đồ Khu giải phóng Việt Bắc; địa danh,biên giới/địa giới theo tư liệu lịch sử,không là bản đồ hiện hành.",
+      "source": "HG9",
+      "pdf": 8,
+      "bbox": [
+        46.8,
+        306.8,
+        501.7,
+        661.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-9-1.svg",
+      "caption": "Hình4. Thác Vệ,địa điểm gắn Tiểu khu Trọng Con. Ảnh: Bùi Đức Tân.",
+      "source": "HG9",
+      "pdf": 9,
+      "bbox": [
+        44.3,
+        171.0,
+        274.0,
+        323.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-9-2.svg",
+      "caption": "Hình5. Bia di tích Trọng Con tại thôn Thác,Bằng Hành trong nguồn. Ảnh: Bùi Đức Tân.",
+      "source": "HG9",
+      "pdf": 9,
+      "bbox": [
+        280.2,
+        169.8,
+        501.5,
+        322.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-9-3.svg",
+      "caption": "Hình6. Mít tinh Thác Vệ24/6/1945: tranh hoạ sĩ Đình Vượng,không phải ảnh chụp sự kiện.",
+      "source": "HG9",
+      "pdf": 9,
+      "bbox": [
+        243.8,
+        393.9,
+        501.5,
+        597.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-10-1.svg",
+      "caption": "Hình7. Lược đồ giành chính quyền1945; địa giới lịch sử,giữ đủ chú giải.",
+      "source": "HG9",
+      "pdf": 10,
+      "bbox": [
+        71.7,
+        168.9,
+        476.8,
+        565.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-11-1.svg",
+      "caption": "Hình8. Con dấu Uỷ ban Kháng chiến kiêm Hành chính tỉnh trong tư liệu; hiện vật thuộc thời kì được chú thích,không tự gán là con dấu ngày25/12/1945. Nguồn: Bảo tàng tỉnh.",
+      "source": "HG9",
+      "pdf": 11,
+      "bbox": [
+        361.5,
+        53.9,
+        489.8,
+        284.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-30-1.svg",
+      "caption": "Hình3.6. Lán/hầm an toàn tại Khuôn Điển,Kim Quan trong nguồn,nay thuộc xã Tân Trào.",
+      "source": "TQ9",
+      "pdf": 30,
+      "bbox": [
+        244.9,
+        391.6,
+        496.7,
+        533.2
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-31-1.svg",
+      "caption": "Hình3.7. Di tích Cầu Cả trong tư liệu.",
+      "source": "TQ9",
+      "pdf": 31,
+      "bbox": [
+        87.4,
+        356.6,
+        456.1,
+        555.3
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-12-1.svg",
+      "caption": "Hình9. Hiện vật súng hoả mai,súng kíp trong tư liệu kháng chiến1948. Nguồn: Bảo tàng tỉnh. Chỉ quan sát,không tái tạo/vận hành.",
+      "source": "HG9",
+      "pdf": 12,
+      "bbox": [
+        69.8,
+        617.4,
+        478.7,
+        689.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-32-1.svg",
+      "caption": "Hình3.8(trang31). Học sinh tại di tích Khe Lau trong tư liệu; khác ảnh cùng số ở trang32.",
+      "source": "TQ9",
+      "pdf": 32,
+      "bbox": [
+        241.6,
+        253.0,
+        485.4,
+        423.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-33-1.svg",
+      "caption": "Hình3.8(trang32). Tự vệ thị xã Tuyên Quang trong tư liệu; sách in trùng số3.8.",
+      "source": "TQ9",
+      "pdf": 33,
+      "bbox": [
+        242.7,
+        168.1,
+        489.9,
+        353.2
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-33-2.svg",
+      "caption": "Hình3.9. Hội trường Đại hội thi đua1952 tại Kim Bình trong tư liệu.",
+      "source": "TQ9",
+      "pdf": 33,
+      "bbox": [
+        64.0,
+        428.0,
+        264.9,
+        606.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-33-3.svg",
+      "caption": "Hình3.10. Đón đại biểu Đại hội thi đua1952 tại Kim Bình trong tư liệu.",
+      "source": "TQ9",
+      "pdf": 33,
+      "bbox": [
+        288.0,
+        446.0,
+        483.1,
+        604.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-34-1.svg",
+      "caption": "Hình3.11. Bia Làng Ngòi–Đá Bàn,Mỹ Bằng trong nguồn,nay thuộc phường Mỹ Lâm.",
+      "source": "TQ9",
+      "pdf": 34,
+      "bbox": [
+        51.8,
+        276.7,
+        254.5,
+        472.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-13-1.svg",
+      "caption": "Hình10. Thông đường tại dốc Nậm Ty. Nguồn: Bảo tàng tỉnh.",
+      "source": "HG9",
+      "pdf": 13,
+      "bbox": [
+        129.0,
+        505.6,
+        416.6,
+        698.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-14-1.svg",
+      "caption": "Hình11. Thông xe đường Hạnh Phúc1965. Nguồn: Bảo tàng tỉnh.",
+      "source": "HG9",
+      "pdf": 14,
+      "bbox": [
+        312.8,
+        108.3,
+        502.3,
+        319.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-15-1.svg",
+      "caption": "Hình12. Tư liệu phiên toà1959 tại Đồng Văn theo chú thích sách. Nguồn: Bảo tàng tỉnh.",
+      "source": "HG9",
+      "pdf": 15,
+      "bbox": [
+        304.2,
+        133.3,
+        501.3,
+        302.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-15-2.svg",
+      "caption": "Hình13. Thanh niên lên đường giai đoạn1968–1971. Nguồn: Bảo tàng tỉnh.",
+      "source": "HG9",
+      "pdf": 15,
+      "bbox": [
+        304.2,
+        491.6,
+        501.5,
+        678.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-37-1.svg",
+      "caption": "Hình4.1. Thành lập Tiểu đoàn Bình Ca2 năm1972 trong tư liệu.",
+      "source": "TQ9",
+      "pdf": 37,
+      "bbox": [
+        62.8,
+        68.4,
+        270.0,
+        212.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-37-2.svg",
+      "caption": "Hình4.2. Páo dung của người Dao trong tư liệu.",
+      "source": "TQ9",
+      "pdf": 37,
+      "bbox": [
+        275.2,
+        70.2,
+        486.7,
+        211.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-38-1.svg",
+      "caption": "Hình4.3. Thanh niên lên đường năm1972 trong tư liệu.",
+      "source": "TQ9",
+      "pdf": 38,
+      "bbox": [
+        304.6,
+        65.5,
+        483.6,
+        199.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-39-1.svg",
+      "caption": "Hình4.4. Pháo cao xạ trong tư liệu; chỉ học lịch sử,không tái hiện sử dụng vũ khí.",
+      "source": "TQ9",
+      "pdf": 39,
+      "bbox": [
+        52.0,
+        64.5,
+        251.0,
+        235.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-39-2.svg",
+      "caption": "Hình4.5. Bảo đảm giao thông trong tư liệu.",
+      "source": "TQ9",
+      "pdf": 39,
+      "bbox": [
+        282.0,
+        64.5,
+        495.6,
+        235.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-19-1.svg",
+      "caption": "Hình1(chương2). Pháo binh mặt trận Hà Tuyên trong tư liệu. Nguồn: Bảo tàng tỉnh.",
+      "source": "HG9",
+      "pdf": 19,
+      "bbox": [
+        102.0,
+        199.7,
+        457.8,
+        450.3
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-40-1.svg",
+      "caption": "Hình4.6. Người lính trẻ tại mặt trận Vị Xuyên trong tư liệu.",
+      "source": "TQ9",
+      "pdf": 40,
+      "bbox": [
+        271.3,
+        227.2,
+        485.1,
+        367.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-20-1.svg",
+      "caption": "Hình2(chương2). Thu hoạch chè Shan tuyết trong tư liệu. Nguồn: baohagiang.vn.",
+      "source": "HG9",
+      "pdf": 20,
+      "bbox": [
+        111.5,
+        278.1,
+        437.1,
+        479.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-21-1.svg",
+      "caption": "Hình3(chương2). Hoạt động cửa khẩu Thanh Thuỷ2023. Ảnh: Văn Bính,Nguyễn Tâm.",
+      "source": "HG9",
+      "pdf": 21,
+      "bbox": [
+        44.3,
+        524.2,
+        324.9,
+        668.3
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-22-1.svg",
+      "caption": "Hình4(chương2). Cầu Cốc Pài trong tư liệu; nhận định lớn nhất của nguồn chưa được đối chiếu hiện tại. Nguồn: baohagiang.vn.",
+      "source": "HG9",
+      "pdf": 22,
+      "bbox": [
+        274.8,
+        52.8,
+        501.7,
+        190.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-22-2.svg",
+      "caption": "Hình5(chương2). Nội soi tại bệnh viện khu vực Hoàng Su Phì trong tư liệu. Nguồn: Sở Y tế Hà Giang được sách dẫn.",
+      "source": "HG9",
+      "pdf": 22,
+      "bbox": [
+        148.8,
+        534.0,
+        399.7,
+        701.2
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-42-1.svg",
+      "caption": "Hình4.7. Chè tại Đội23Quyết Thắng,Công ti chè Mỹ Lâm trong tư liệu.",
+      "source": "TQ9",
+      "pdf": 42,
+      "bbox": [
+        48.6,
+        507.9,
+        265.0,
+        650.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-42-2.svg",
+      "caption": "Hình4.8. Bò sữa Công ti Phú Lâm,khu vực huyện Yên Sơn trước sáp nhập.",
+      "source": "TQ9",
+      "pdf": 42,
+      "bbox": [
+        279.3,
+        509.4,
+        500.0,
+        653.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-43-1.svg",
+      "caption": "Hình4.9. Cao tốc Tuyên Quang–Phú Thọ trong tư liệu; không xác nhận tiến độ/tuyến hiện nay.",
+      "source": "TQ9",
+      "pdf": 43,
+      "bbox": [
+        50.1,
+        45.2,
+        260.0,
+        185.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-43-2.svg",
+      "caption": "Hình4.10. Đường ở Thái Bình,khu vực huyện Yên Sơn trước sáp nhập; chưa định vị phần xã chia tách để gán phường/xã mới.",
+      "source": "TQ9",
+      "pdf": 43,
+      "bbox": [
+        280.0,
+        44.9,
+        502.8,
+        189.7
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

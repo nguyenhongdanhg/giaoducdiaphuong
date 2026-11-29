@@ -1900,6 +1900,25 @@
       "enabled": true,
       "topic_id": "L9-vanhoc",
       "order": 12
+    },
+    {
+      "key": "l9-lich-su-que-huong",
+      "grade": 9,
+      "group": "L9-lichsu1",
+      "title": "Lịch sử quê hương: đấu tranh, xây dựng và bảo vệ",
+      "asset_path": "/hoclieu/l9-lich-su-que-huong/",
+      "renderer": "structured",
+      "replace_title_pattern": "Lịch sử quê hương: đấu tranh, xây dựng và bảo vệ",
+      "source_units": [
+        "HG9.1",
+        "HG9.2",
+        "TQ9.3",
+        "TQ9.4"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L9-lichsu",
+      "order": 1
     }
   ]
 }
