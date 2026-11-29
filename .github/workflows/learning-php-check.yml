@@ -1,0 +1,17 @@
+name: Learning PHP checks
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check PHP syntax
+        run: |
+          php --version
+          git ls-files -z '*.php' | xargs -0 -r -n 1 php -l
+      - name: Run offline assistant regression tests
+        run: php tests/ai-assistant-smoke.php
