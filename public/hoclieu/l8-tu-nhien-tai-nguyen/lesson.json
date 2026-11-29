@@ -1,0 +1,709 @@
+{
+  "schema": 2,
+  "key": "l8-tu-nhien-tai-nguyen",
+  "grade": 8,
+  "title": "Tự nhiên và tài nguyên vùng Hà Giang trong tư liệu địa phương",
+  "topic_id": "L8-thiennhien",
+  "category": "",
+  "subtitle": "Đọc bản đồ và số liệu theo phạm vi, hiểu thuận lợi, khó khăn và trách nhiệm với tự nhiên.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG8",
+      "unit": "HG8.4",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 8",
+      "pages": "25–35",
+      "pdf": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Trình bày địa hình, khí hậu, sông ngòi, đất, sinh vật, khoáng sản và tác động tới đời sống, sản xuất; đọc bản đồ, bảng, biểu đồ có giới hạn nguồn; sưu tầm đặc điểm tự nhiên nơi sống.",
+          "source": "HG8, tr. 25"
+        },
+        {
+          "id": "pham-vi",
+          "type": "source_note",
+          "text": "Bài khai thác phạm vi Hà Giang trước sáp nhập trong sách. Số liệu không có kì quan trắc chưa dùng như chuẩn khí hậu hiện nay; bản đồ giữ ranh giới nguồn để tham khảo. Các huyện/thành phố dưới đây là đơn vị trong bối cảnh sách, không đổi thành xã cùng tên.",
+          "source": "HG8, tr. 25–35"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Địa phương em có đặc điểm tự nhiên gì, thuận lợi và khó khăn nào cho sản xuất, đời sống? Nêu quan sát có thời điểm; phân biệt trải nghiệm một ngày với khí hậu dài hạn.",
+          "source": "HG8, tr. 25"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "dia-hinh-chung",
+          "type": "p",
+          "text": "Địa hình đa dạng, núi chiếm ưu thế, bị sông suối chia cắt, phần lớn thấp từ bắc – tây bắc xuống nam – đông nam. Núi đá, núi đất chuyển tiếp sang đồi và trũng giữa núi. Nguồn nêu Tây Côn Lĩnh2419 m, Kiều Liêu Ti2402 m, Pu Tha La2276 m; diện tích dốc từ 25° chiếm72,48%. Đây là trị số nguồn, chưa đối chiếu đo đạc, không làm trắc nghiệm số chính xác.",
+          "source": "HG8, tr. 26"
+        },
+        {
+          "id": "ban-do-tu-nhien",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-27-1.svg",
+              "caption": "Bản đồ tự nhiên Hà Giang trong nguồn – hình 1; ranh giới, kí hiệu thuộc thời điểm sách, không phải bản đồ hành chính hiện hành",
+              "source": "HG8",
+              "pdf": 27,
+              "bbox": [
+                24.0,
+                52.0,
+                517.0,
+                705.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "cao-do-can-doi-chieu",
+          "type": "source_note",
+          "text": "Câu “độ cao dao động1000 m đến trên 2000 m” ở tr.26 không bao quát vùng thấp200–600 m ở tr.28, trong khi chú giải bản đồ có đai dưới 500 m. Bản đồ và chữ còn có số độ cao đỉnh khác nhau. Giữ các nguồn để đối chiếu, không diễn giải rằng toàn địa bàn đều trên 1000 m.",
+          "source": "HG8, tr. 26–28"
+        },
+        {
+          "id": "doc-dia-hinh",
+          "type": "question",
+          "text": "Dựa hình 1 và đoạn đọc, nêu dạng địa hình chủ yếu, sự phân hoá, độ dốc. Đọc chú giải, hướng bắc, thang độ cao trước khi giải thích màu, không dùng bản đồ này đo ranh giới mới.",
+          "source": "HG8, tr. 26"
+        },
+        {
+          "id": "vung-dia-hinh",
+          "type": "table",
+          "head": [
+            "Khu vực nguồn",
+            "Địa bàn, đặc điểm",
+            "Thuận lợi và khó khăn"
+          ],
+          "rows": [
+            [
+              "Núi thấp, đồi",
+              "Bắc Quang, Vị Xuyên, Bắc Mê, thành phố Hà Giang; nguồn ghi200–600 m trung bình.",
+              "Lúa, cam, quýt, chè, đậu tương; gia súc, dân cư, đô thị; có nguy cơ trượt lở khi mưa lớn."
+            ],
+            [
+              "Vùng cao núi đất",
+              "Hoàng Su Phì, Xín Mần; chia cắt mạnh, dốc lớn, nước chảy xiết.",
+              "Chè, đậu tương, đại gia súc, ong; đi lại, canh tác, phòng thiên tai cần tính địa hình."
+            ],
+            [
+              "Vùng cao núi đá",
+              "Đồng Văn, Mèo Vạc, Quản Bạ, Yên Minh; đá vôi, các-xtơ, nguồn nêu600–2400 m.",
+              "Cây á nhiệt đới, ôn đới và gia súc; hang động, cảnh quan cho du lịch; hạn chế đất canh tác, tập trung dân cư."
+            ]
+          ],
+          "source": "HG8, tr. 28–29"
+        },
+        {
+          "id": "vung-dia-hinh-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-28-1.svg",
+              "caption": "Núi đất cao ở khu vực Hoàng Su Phì – Nguyễn Quang Chung, hình 2",
+              "source": "HG8",
+              "pdf": 28,
+              "bbox": [
+                76.0,
+                315.0,
+                473.0,
+                537.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg8-29-1.svg",
+              "caption": "Núi đá ở khu vực Đồng Văn – Nguyễn Quang Chung, hình 3",
+              "source": "HG8",
+              "pdf": 29,
+              "bbox": [
+                123.0,
+                53.0,
+                424.0,
+                240.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "dem-dia-ban",
+          "type": "source_note",
+          "text": "Mục núi thấp ghi “4 huyện… và thành phố” nhưng liệt kê ba huyện Bắc Quang, Vị Xuyên, Bắc Mê và một thành phố. Bảng biên tập giữ đúng danh sách, không gọi thành bốn huyện. Các khả năng sản xuất là ví dụ nguồn, không phải khuyến cáo lựa chọn cây trồng cho mọi hộ hiện nay.",
+          "source": "HG8, tr. 28"
+        },
+        {
+          "id": "doc-vung",
+          "type": "question",
+          "text": "Xác định ba khu vực trên bản đồ nguồn. Nơi em sống thuộc dạng nào, ảnh hưởng ra sao? Dùng xã/phường hiện tại theo địa chỉ đã biết và quan sát, không ép phạm vi huyện cũ thành một xã.",
+          "source": "HG8, tr. 29"
+        },
+        {
+          "id": "khi-hau",
+          "type": "p",
+          "text": "Khí hậu nhiệt đới, chịu gió mùa đông bắc trong mùa đông, phân hoá theo cao độ; càng cao thường càng lạnh. Sách nêu nhiệt trung bình năm 18–23°C, biên độ năm 11,7–12,5°C, mức thấp ghi nhận−0,1°C ở Bắc Mê, Hoàng Su Phì. Thiếu năm/trạm/kì nên không coi là kỉ lục hiện hành hoặc nhiệt độ dự báo.",
+          "source": "HG8, tr. 29"
+        },
+        {
+          "id": "mua-am",
+          "type": "p",
+          "text": "Nguồn nêu lượng mưa năm 1400–4000mm, Bắc Quang xấp xỉ4000mm; đoạn sau kể vùng ít mưa1300–1400mm ở Đồng Văn, Xín Mần, Thanh Thuỷ, Yên Minh. Độ ẩm trung bình80–86%, sương mù17–60 ngày/năm, có sương muối, dông lốc, mưa đá. Các khoảng trị số và ví dụ không cùng đầy đủ kì đo, không khẳng định cùng năm hoặc toàn địa bàn cùng một lượng mưa.",
+          "source": "HG8, tr. 29–30"
+        },
+        {
+          "id": "mua-kho",
+          "type": "source_note",
+          "text": "Nguồn mô tả mưa từ tháng5–9, ít mưa từ tháng10–4 năm sau nhưng gọi cả mùa ít mưa là5 tháng. Dải tháng sau gồm 7 tháng; giữ lịch mô tả và nêu sai khác số đếm, chưa chốt độ dài mùa khí hậu bằng tính máy móc khi chưa có chuỗi trạm.",
+          "source": "HG8, tr. 29"
+        },
+        {
+          "id": "doc-khi-hau",
+          "type": "question",
+          "text": "Nêu chế độ nhiệt, mưa, ẩm; giải thích khác nhau giữa trung bình, biên độ và cực trị. Đánh dấu số liệu thiếu kì, không dùng một lần rét hoặc mưa để kết luận khí hậu dài hạn.",
+          "source": "HG8, tr. 30"
+        },
+        {
+          "id": "song-dac-diem",
+          "type": "p",
+          "text": "Sông Lô, Gâm, Chảy thuộc lưu vực hệ thống sông Hồng; mạng sông suối dốc, nhiều ghềnh thác, lòng thường hẹp. Nguồn tả mùa lũ tháng 5–9 có 75–80% lượng nước năm, mùa cạn tháng 10–4 có 20–25%. Đây là cách mô tả nguồn chưa nêu trạm/kì; không thay dự báo lũ cụ thể.",
+          "source": "HG8, tr. 30"
+        },
+        {
+          "id": "cac-song",
+          "type": "table",
+          "head": [
+            "Sông",
+            "Đặc điểm, phạm vi theo sách",
+            "Vai trò và giới hạn"
+          ],
+          "rows": [
+            [
+              "Lô",
+              "Dòng chính từ Trung Quốc, tên Bàn Long; vào tại Thanh Thuỷ, hướng tây bắc–đông nam rồi bắc–nam qua đô thị Hà Giang, nhập sông Hồng tại Việt Trì; đoạn trong Hà Giang nguồn ghi97 km.",
+              "Cấp nước vùng trung tâm trong phạm vi sách; không hiểu97 km là toàn chiều dài sông."
+            ],
+            [
+              "Gâm",
+              "Hẹp, dốc, nhiều ghềnh thác; hạ lưu dốc giảm, lòng rộng hơn.",
+              "Cấp nước, tiềm năng sử dụng gắn lưu vực; cần giữ môi trường và an toàn."
+            ],
+            [
+              "Chảy",
+              "Nguồn mô tả phụ lưu lớn sau Gâm của hệ Lô; đoạn qua Hà Giang44 km, lưu vực816km².",
+              "Nguồn cấp nước phía tây; phạm vi lưu vực, chiều dài cần đối chiếu trước dùng hiện trạng."
+            ],
+            [
+              "Nho Quế",
+              "Nguồn kể bắt đầu ở vùng núi giáp Trung Quốc, qua khu vực Lũng Cú, Đồng Văn, Mèo Vạc, nhập Nhiệm sang Cao Bằng; khoảng 58 km, lưu vực700km².",
+              "Cấp nước phía đông; khai thác nông nghiệp hạn chế do địa hình, có tiềm năng thuỷ điện. Tuyến, lưu vực và phạm vi số liệu cần đối chiếu bản đồ lưu vực."
+            ]
+          ],
+          "source": "HG8, tr. 30–31"
+        },
+        {
+          "id": "song-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-30-1.svg",
+              "caption": "Sông Lô qua khu vực đô thị Hà Giang theo ảnh nguồn – hình 4, nguồn sách ghi wikipedia.org; chưa xác định tác giả gốc",
+              "source": "HG8",
+              "pdf": 30,
+              "bbox": [
+                96.0,
+                491.0,
+                454.0,
+                699.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg8-31-1.svg",
+              "caption": "Sông Nho Quế – Nguyễn Công Dũng, hình 5",
+              "source": "HG8",
+              "pdf": 31,
+              "bbox": [
+                60.0,
+                309.0,
+                486.0,
+                519.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "song-khac",
+          "type": "p",
+          "text": "Nguồn còn nêu Nhiệm, Miện, Con, Bạc, Sảo; sông ngắn, nhiều nước mùa mưa và có thể gây lũ trên địa hình dốc, ít nước mùa khô. Không suy ảnh sông là đúng điểm lấy nước hoặc điểm thiên tai; không yêu cầu học sinh xuống suối khảo sát khi nguy hiểm.",
+          "source": "HG8, tr. 31"
+        },
+        {
+          "id": "doc-song",
+          "type": "question",
+          "text": "Nêu đặc điểm chung và vai trò của sông chảy qua nơi em sống. So sánh nguồn nước, sản xuất, cảnh quan, nguy cơ theo quan sát/tư liệu có nguồn; hình 4,5 chỉ minh hoạ, không xác nhận chất lượng nước.",
+          "source": "HG8, tr. 31"
+        },
+        {
+          "id": "dat-nhom",
+          "type": "p",
+          "text": "Nguồn chia bảy nhóm đất. Phù sa và thung lũng được giới thiệu cho lương thực, hoa màu, cây công nghiệp hàng năm; đen, đỏ vàng, mùn vàng đỏ, mùn núi cao cho cây ăn quả, cây lâu năm, rừng. Nhóm lầy/than bùn diện tích nhỏ. Việc phù hợp cây cần xem thổ nhưỡng, độ dốc, khí hậu, quy hoạch; không coi bài là hướng dẫn tự khai thác than bùn hoặc chuyển rừng thành đất sản xuất.",
+          "source": "HG8, tr. 32"
+        },
+        {
+          "id": "dat-bang",
+          "type": "table",
+          "head": [
+            "Loại đất trong bảng nguồn",
+            "Diện tích(ha)",
+            "Tỉ lệ(%)"
+          ],
+          "rows": [
+            [
+              "Phù sa",
+              "14 433,80",
+              "1,82"
+            ],
+            [
+              "Lầy và than bùn",
+              "38,80",
+              "0,00"
+            ],
+            [
+              "Đen",
+              "1 028,70",
+              "0,13"
+            ],
+            [
+              "Đỏ vàng",
+              "479 771,20",
+              "60,62"
+            ],
+            [
+              "Mùn vàng đỏ núi cao900–1800 m",
+              "208 684,00",
+              "26,37"
+            ],
+            [
+              "Mùn núi cao trên 1800 m",
+              "6 903,30",
+              "0,87"
+            ],
+            [
+              "Thung lũng",
+              "7 847,20",
+              "0,99"
+            ],
+            [
+              "Tổng diện tích các loại đất",
+              "718 707,00",
+              "90,80"
+            ],
+            [
+              "Đất khác(núi đá,sông,hồ…)",
+              "72 781,92",
+              "9,20"
+            ],
+            [
+              "Tổng tự nhiên",
+              "791 488,92",
+              "100,00"
+            ]
+          ],
+          "source": "HG8, tr. 32; bảng chưa nêu năm"
+        },
+        {
+          "id": "dat-mau-thuan",
+          "type": "source_note",
+          "text": "Đoạn văn ghi phù sa+thung lũng22281 ha,2,81%; nhóm đen+đỏ vàng+các nhóm mùn696387,2 ha,88,33%, trong khi bảng cho số tổng hợp không hoàn toàn khớp. Các hàng tỉ lệ cũng có làm tròn; không dùng bảng/đoạn để tự tạo đáp án tính cộng khi chưa đối chiếu thống kê gốc. Nguồn nêu tiềm năng lâm nghiệp trên 520 nghìnha nhưng thiếu kì kiểm kê, không chuyển thành diện tích rừng hiện có.",
+          "source": "HG8, tr. 32"
+        },
+        {
+          "id": "dat-bieu-do",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-33-1.svg",
+              "caption": "Cơ cấu sử dụng đất Hà Giang năm 2021 – hình 6, đơn vị%; không phải hiện trạng tỉnh mới",
+              "source": "HG8",
+              "pdf": 33,
+              "bbox": [
+                61.0,
+                18.0,
+                500.0,
+                287.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "dat-2021",
+          "type": "table",
+          "head": [
+            "Mục sử dụng đất",
+            "Tỉ trọng2021(%)"
+          ],
+          "rows": [
+            [
+              "Sản xuất nông nghiệp và thuỷ sản",
+              "25,29"
+            ],
+            [
+              "Lâm nghiệp",
+              "59,44"
+            ],
+            [
+              "Phi nông nghiệp",
+              "5,63"
+            ],
+            [
+              "Chưa sử dụng",
+              "9,64"
+            ]
+          ],
+          "source": "HG8, tr. 33, hình6"
+        },
+        {
+          "id": "doc-dat",
+          "type": "question",
+          "text": "Kể tên nhóm đất chính, cây phù hợp theo nguồn; đọc biểu đồ2021, phân biệt nhóm đất tự nhiên với mục đích sử dụng đất. Không dùng biểu đồ2021 để khẳng định hiện trạng năm nay.",
+          "source": "HG8, tr. 33"
+        },
+        {
+          "id": "thuc-vat",
+          "type": "p",
+          "text": "Nguồn giới thiệu rừng núi đá vôi, thường xanh nguyên sinh ở thung lũng/chân núi; rừng thứ sinh trên núi đất đá, rừng phục hồi, hỗn giao lá rộng–tre nứa, trảng cây bụi; thêm rừng trồng, rừng đặc dụng. Thực vật từ nhiệt đới đến cận nhiệt, ôn đới; ví dụ nghiến, sến mật, vù hương, lát hoa, thiết đinh, kim giao, chò chỉ, trầm, pơ mu; cây tinh dầu, nhuộm, dược liệu như hà thủ ô, hoàng liên, ba kích, lạc tiên, ngũ gia bì gai, “bổ cốt toái” (tên ghi trong sách). Các tên cần định danh khoa học trước khai thác, không hướng dẫn tự dùng thuốc.",
+          "source": "HG8, tr. 33–34"
+        },
+        {
+          "id": "rung-vai-tro",
+          "type": "p",
+          "text": "Rừng góp phòng hộ, giữ môi trường, đa dạng sinh học và nguyên liệu được quản lí; nhiều loài nguồn nêu trong Sách đỏ cần bảo vệ. Rừng trồng được sách mô tả chủ yếu bồ đề, mỡ, bạch đàn, keo, tràm cho giấy sợi, ván; không coi danh sách là kiểm kê hiện nay, không suy mọi rừng phòng hộ, đặc dụng được khai thác như rừng sản xuất. Nguồn còn kể cây cảnh vạn tuế, mào gà, muồng, đỗ quyên, lộc vừng.",
+          "source": "HG8, tr. 33–34"
+        },
+        {
+          "id": "rung-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-34-1.svg",
+              "caption": "Rừng sa mộc Lũng Hồ theo nguồn – hình 7, sách ghi baohagiang.vn",
+              "source": "HG8",
+              "pdf": 34,
+              "bbox": [
+                117.0,
+                187.0,
+                433.0,
+                392.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "dong-vat",
+          "type": "p",
+          "text": "Nguồn liệt kê dơi lá quạt, cu li, khỉ mặt đỏ, khỉ vàng, khỉ mốc, voọc mũi hếch, voọc má trắng, voọc xám, vượn đen, gấu ngựa, gấu chó, cầy mực, cầy hương, tê tê vàng, sóc bay lông tai. Đây là danh sách trong tài liệu, chưa xác minh hiện diện hiện nay hoặc danh pháp từng loài, không tự đánh dấu điểm phân bố. Sách cảnh báo mất rừng, săn bắt khiến chim thú quý hiếm ít gặp; học sinh tìm biện pháp bảo vệ, không coi cụm “khai thác hạn chế” trong nguồn là giấy phép săn bắt.",
+          "source": "HG8, tr. 34"
+        },
+        {
+          "id": "doc-sinh-vat",
+          "type": "question",
+          "text": "Trình bày đa dạng thực vật, động vật; tìm hiểu loài hoang dã địa phương bằng tài liệu/cơ quan chuyên môn, không đi bắt hoặc tiếp cận tổ. Đề xuất bảo vệ sinh cảnh, tránh săn bắt, buôn bán, không công khai vị trí loài quý hiếm nếu gây nguy cơ.",
+          "source": "HG8, tr. 34"
+        },
+        {
+          "id": "khoang-san",
+          "type": "p",
+          "text": "Nguồn kể sắt, mangan, bôxit, antimon, thuỷ ngân, vàng, urani, cao lanh, thạch anh, mica, đôlômit, đá vôi, sét xi măng, sét gạch ngói; nhìn chung nguồn đánh giá trữ lượng nhỏ, hàm lượng thấp. Đây là thông tin điều tra nguồn, không phải danh mục mỏ đang được khai thác hoặc trữ lượng kiểm chứng hiện nay. Không tự vào mỏ, lấy mẫu quặng hay tiếp xúc vật liệu lạ.",
+          "source": "HG8, tr. 35"
+        },
+        {
+          "id": "mo-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-35-1.svg",
+              "caption": "Mỏ antimon Mậu Duệ theo nguồn – hình 8, sách ghi baohagiang.vn",
+              "source": "HG8",
+              "pdf": 35,
+              "bbox": [
+                132.0,
+                234.0,
+                413.0,
+                445.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-khoang-san",
+          "type": "question",
+          "text": "Dựa kí hiệu bản đồ hình 1, kể tên và xác định tương đối một số khoáng sản; phân biệt kí hiệu điểm mỏ với ranh giới mỏ, giấy phép và hoạt động thực tế.",
+          "source": "HG8, tr. 35"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "khung-dia-hinh",
+          "type": "table",
+          "head": [
+            "STT",
+            "Tên khu vực",
+            "Phân bố theo nguồn",
+            "Thuận lợi",
+            "Khó khăn"
+          ],
+          "rows": [
+            [
+              "1",
+              "Em điền",
+              "Em điền",
+              "Em điền",
+              "Em điền"
+            ],
+            [
+              "2",
+              "Em điền",
+              "Em điền",
+              "Em điền",
+              "Em điền"
+            ],
+            [
+              "3",
+              "Em điền",
+              "Em điền",
+              "Em điền",
+              "Em điền"
+            ]
+          ],
+          "source": "HG8, tr. 35"
+        },
+        {
+          "id": "lap-bang",
+          "type": "question",
+          "text": "Lập bảng ba khu vực địa hình theo mẫu; nêu chứng cứ từ bản đồ/ảnh và giới hạn địa bàn sách.",
+          "source": "HG8, tr. 35"
+        },
+        {
+          "id": "chon-van-de",
+          "type": "question",
+          "text": "Chọn một vấn đề khí hậu, sông ngòi, đất, sinh vật hoặc khoáng sản để trình bày; ghi dữ liệu có kì và chỗ chưa kiểm chứng, không dùng mâu thuẫn nguồn để chấm tự động.",
+          "source": "HG8, tr. 35"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "bao-cao",
+          "type": "question",
+          "text": "Sưu tầm thông tin, viết báo cáo khoảng một trang A4 về tự nhiên nơi em sống. Ghi xã/phường hiện nay khi xác định được, phân biệt với huyện/thành phố trong nguồn cũ; dẫn tác giả/cơ quan, ngày/kì, trang hoặc link, ảnh có phép. Không tự điều tra ở sông lũ, sườn dốc hay mỏ.",
+          "source": "HG8, tr. 35"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-ghep",
+      "type": "match",
+      "q": "Ghép nội dung với cách đọc phù hợp.",
+      "items": [
+        "Màu trên bản đồ địa hình",
+        "Biểu đồ sử dụng đất2021",
+        "Ảnh con sông",
+        "Danh sách loài trong sách"
+      ],
+      "choices": [
+        "Cần kiểm tra chú giải đai cao",
+        "Không tự xác nhận chất lượng nước",
+        "Cần định danh và xác minh hiện diện",
+        "Giữ mốc2021 và phạm vi cũ"
+      ],
+      "answer": [
+        "0",
+        "3",
+        "1",
+        "2"
+      ],
+      "source": "HG8, tr. 27,30–34",
+      "explain": "Các tư liệu khác loại, không thay thế việc kiểm chứng."
+    },
+    {
+      "id": "quiz-dat",
+      "type": "tf",
+      "q": "Đánh giá cách dùng số liệu đất.",
+      "items": [
+        "Nhóm đất và mục đích sử dụng đất là cùng một khái niệm.",
+        "Tỉ trọng2021 không tự thành hiện trạng tỉnh mới."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "HG8, tr. 32–33",
+      "explain": "Cần giữ loại biến, thời gian, phạm vi."
+    },
+    {
+      "id": "quiz-bao-ton",
+      "type": "multiple",
+      "q": "Chọn việc phù hợp khi tìm hiểu tự nhiên.",
+      "options": [
+        "Đọc tư liệu có nguồn, thời gian",
+        "Bảo vệ sinh cảnh, không bắt mẫu thú",
+        "Tự vào mỏ để lấy quặng"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG8, tr. 34–35, hoạt động vận dụng",
+      "explain": "Học tập cần căn cứ và quan sát phù hợp, không tự tiếp cận nơi nguy hiểm."
+    }
+  ],
+  "assignment": {
+    "title": "Báo cáo tự nhiên địa phương",
+    "prompt": "Nộp bảng địa hình, phiếu một vấn đề tự chọn và báo cáo một trang A4 có nguồn, mốc dữ liệu, chú thích ảnh. Tách dữ kiện nguồn cũ, cập nhật đã xác minh và điều chưa rõ. Giáo viên đánh giá, không chấm tự động phần điều tra/câu mở.",
+    "source": "HG8, tr. 25–35",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg8-28-1.svg",
+    "caption": "Núi đất cao ở khu vực Hoàng Su Phì – Nguyễn Quang Chung, hình 2",
+    "source": "HG8",
+    "pdf": 28,
+    "bbox": [
+      76.0,
+      315.0,
+      473.0,
+      537.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG8.4",
+      "source_activity": "HG8, tr. 25 · Địa phương em có đặc điểm tự nhiên gì, thuận lợi và khó khăn nào cho sản xuất, đ",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.4",
+      "source_activity": "HG8, tr. 26 · Dựa hình 1 và đoạn đọc, nêu dạng địa hình chủ yếu, sự phân hoá, độ dốc. Đọc chú g",
+      "target": "doc-dia-hinh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.4",
+      "source_activity": "HG8, tr. 29 · Xác định ba khu vực trên bản đồ nguồn. Nơi em sống thuộc dạng nào, ảnh hưởng ra ",
+      "target": "doc-vung",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.4",
+      "source_activity": "HG8, tr. 30 · Nêu chế độ nhiệt, mưa, ẩm; giải thích khác nhau giữa trung bình, biên độ và cực ",
+      "target": "doc-khi-hau",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.4",
+      "source_activity": "HG8, tr. 31 · Nêu đặc điểm chung và vai trò của sông chảy qua nơi em sống. So sánh nguồn nước,",
+      "target": "doc-song",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.4",
+      "source_activity": "HG8, tr. 33 · Kể tên nhóm đất chính, cây phù hợp theo nguồn; đọc biểu đồ2021, phân biệt nhóm đ",
+      "target": "doc-dat",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.4",
+      "source_activity": "HG8, tr. 34 · Trình bày đa dạng thực vật, động vật; tìm hiểu loài hoang dã địa phương bằng tài",
+      "target": "doc-sinh-vat",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.4",
+      "source_activity": "HG8, tr. 35 · Dựa kí hiệu bản đồ hình 1, kể tên và xác định tương đối một số khoáng sản; phân b",
+      "target": "doc-khoang-san",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.4",
+      "source_activity": "HG8, tr. 35 · Lập bảng ba khu vực địa hình theo mẫu; nêu chứng cứ từ bản đồ/ảnh và giới hạn đị",
+      "target": "lap-bang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.4",
+      "source_activity": "HG8, tr. 35 · Chọn một vấn đề khí hậu, sông ngòi, đất, sinh vật hoặc khoáng sản để trình bày; ",
+      "target": "chon-van-de",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.4",
+      "source_activity": "HG8, tr. 35 · Sưu tầm thông tin, viết báo cáo khoảng một trang A4 về tự nhiên nơi em sống. Ghi ",
+      "target": "bao-cao",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Đọc OCR25–35, contact toàn chương và scan riêng26–35; giữ đầy đủ bản đồ/biểu đồ, bảng số liệu và hoạt động.",
+    "Mâu thuẫn độ cao, số đơn vị, mùa khô, số nhóm đất được ghi rõ; không tự biến bảng thiếu năm thành thống kê mới.",
+    "Danh sách sinh vật cần định danh và kiểm chứng hiện diện; không coi sách là giấy phép khai thác."
+  ]
+}

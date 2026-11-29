@@ -1,0 +1,60 @@
+{
+  "questions": [
+    {
+      "id": "quiz-ghep",
+      "type": "match",
+      "q": "Ghép nội dung với cách đọc phù hợp.",
+      "items": [
+        "Màu trên bản đồ địa hình",
+        "Biểu đồ sử dụng đất2021",
+        "Ảnh con sông",
+        "Danh sách loài trong sách"
+      ],
+      "choices": [
+        "Cần kiểm tra chú giải đai cao",
+        "Không tự xác nhận chất lượng nước",
+        "Cần định danh và xác minh hiện diện",
+        "Giữ mốc2021 và phạm vi cũ"
+      ],
+      "answer": [
+        "0",
+        "3",
+        "1",
+        "2"
+      ],
+      "source": "HG8, tr. 27,30–34",
+      "explain": "Các tư liệu khác loại, không thay thế việc kiểm chứng."
+    },
+    {
+      "id": "quiz-dat",
+      "type": "tf",
+      "q": "Đánh giá cách dùng số liệu đất.",
+      "items": [
+        "Nhóm đất và mục đích sử dụng đất là cùng một khái niệm.",
+        "Tỉ trọng2021 không tự thành hiện trạng tỉnh mới."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "HG8, tr. 32–33",
+      "explain": "Cần giữ loại biến, thời gian, phạm vi."
+    },
+    {
+      "id": "quiz-bao-ton",
+      "type": "multiple",
+      "q": "Chọn việc phù hợp khi tìm hiểu tự nhiên.",
+      "options": [
+        "Đọc tư liệu có nguồn, thời gian",
+        "Bảo vệ sinh cảnh, không bắt mẫu thú",
+        "Tự vào mỏ để lấy quặng"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG8, tr. 34–35, hoạt động vận dụng",
+      "explain": "Học tập cần căn cứ và quan sát phù hợp, không tự tiếp cận nơi nguy hiểm."
+    }
+  ]
+}

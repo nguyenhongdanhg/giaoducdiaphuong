@@ -13,7 +13,7 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 5 | 14 | 14 | 14 | Đủ phạm vi kiểm thử |
 | 6 | 16 | 19 | 19 | Đủ phạm vi kiểm thử |
 | 7 | 15 | 19 | 19 | Đủ phạm vi kiểm thử |
-| 8 | 6 | 7 | 20 | Đang biên tập kiểm thử |
+| 8 | 7 | 8 | 20 | Đang biên tập kiểm thử |
 | 9 | 0 | 0 | 17 | Chưa hoàn thành biên tập |
 | 10 | 0 | 0 | 15 | Chưa hoàn thành biên tập |
 | 11 | 0 | 0 | 13 | Chưa hoàn thành biên tập |
@@ -70,3 +70,10 @@ Tiếp theo TQ8.4 PDF35–43 nhân vật lịch sử, HG8.3 PDF18–24 dân ca. 
 Thêm TQ8.4 (PDF35–43, số in32–40) với sáu hồ sơ nhân vật,7 ảnh,3 câu luyện tập; HG8.3 (PDF18–24) về tám ca khúc,6 ảnh,3 câu luyện tập. Đã đọc nguồn, xem scan, đối chiếu chú thích và ảnh crop. Các câu hỏi nguồn, bảng so sánh, nghe/hát, trình diễn, nghiên cứu di tích giữ theo điều kiện học liệu. Bản nhạc/lời ca đầy đủ giữ ở sách scan đối chiếu; không giả tệp nghe. Các mốc/tên gọi chưa chắc ghi chờ xác minh, không chấm tự động.
 
 Hiện lớp8 có6 bài,7/20 đơn vị nguồn,59 ảnh,21 câu. Chưa mở phát hành cả lớp; chưa nghiệm thu chuyên môn hoặc kiểm chứng hosting. Tiếp theo HG8.4 về tự nhiên/tài nguyên và TQ8.5 nông–lâm–thuỷ sản; các lớp9–11 và bài12 còn lại tiếp tục chờ biên tập.
+
+
+### Lớp8: tự nhiên và tài nguyên
+
+HG8.4 PDF25–35 giữ ba vùng địa hình, khí hậu, các sông, bảy nhóm đất và toàn bảng, biểu đồ2021, sinh vật, khoáng sản cùng câu hỏi/báo cáo.8 hình cắt riêng gồm bản đồ đủ chú giải ở986×1306;3 câu luyện tập. Sai khác nội bộ nguồn và dữ liệu thiếu kì được ghi rõ, không làm đáp án tính toán. Tổng7 bài,8/20 đơn vị,67 hình,24 câu. Kiểm thử kĩ thuật không thay nghiệm thu chuyên môn; chưa kiểm chứng hosting.
+
+Tiếp theo TQ8.5 PDF44–55, HG8.5 PDF36–41. Lịch theo giờ vẫn tắt theo yêu cầu.
