@@ -29,3 +29,8 @@ Ngày cập nhật: 28/11/2026.
 - Ba địa danh bài lớp 12 gắn với các xã thành phần cũ theo nội dung đối chiếu đã có. Matching theo cả NAME_3 và NAME_2 (chuẩn hóa dấu/khoảng trắng); chỉ nhận tên duy nhất. Yên Thành làm nổi Bản Rịa và Yên Thành thuộc Quang Bình; Bình Ca làm nổi Thượng Ấm, Cấp Tiến, Vĩnh Lợi thuộc Sơn Dương; Niêm Sơn làm nổi Niêm Sơn, Niêm Tòng thuộc Mèo Vạc. Giao diện ghi rõ đây là phạm vi nguồn cũ, không suy diễn polygon hiện hành.
 - Khi thiếu geometry: thông báo thiếu; không tạo đường bao từ bounding box của geocoder. Giới hạn việc dùng bbox quá rộng khi chuyển sang kết quả tìm kiếm.
 - Kiểm thử với dữ liệu thật: 336 feature; chọn đúng hai vùng Yên Thành/Bản Rịa; không khớp sai huyện; giữ geometry và visibility sau đổi style. Chưa xác nhận bản sửa này đã deploy trên host.
+
+
+## Thử nhúng Google Maps — 29/11/2026
+
+Khung bài học có lựa chọn Google Maps (thử nhúng), dùng query của địa danh hiện chọn qua maps.google.com/maps với output=embed, kèm mở Google Maps riêng. Không lấy hoặc sao chép geometry Google, không khẳng định iframe sẽ hiển thị đường bao như giao diện Google đầy đủ. Khi bật Google, lớp dữ liệu của dự án và các công tắc tương ứng được ẩn; khi trở lại 2D/3D, giải phóng iframe và khôi phục bản đồ. Không thêm API key hoặc gói dịch vụ mới. Link thử trực tiếp: `/ban-do-bai-hoc.php?lesson=l12-bdkh&place=niemson&mode=google`. Việc Google hiện đường bao cần quan sát thực tế sau deploy.
