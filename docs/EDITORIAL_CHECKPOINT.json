@@ -20,7 +20,10 @@
       "HG8.3",
       "HG8.4",
       "HG8.5",
-      "TQ8.5"
+      "TQ8.5",
+      "TQ8.6",
+      "HG8.6",
+      "TQ8.7"
     ],
     "expected_units": 20,
     "lessons": [
@@ -32,11 +35,13 @@
       "l8-ca-khuc-que-huong",
       "l8-tu-nhien-tai-nguyen",
       "l8-truyen-thong-du-lich",
-      "l8-nong-lam-thuy-san"
+      "l8-nong-lam-thuy-san",
+      "l8-cong-nghiep",
+      "l8-cay-lau-nam-trai-nghiem"
     ],
     "status": "partial_pilot_test",
-    "figures": 84,
-    "questions": 31
+    "figures": 106,
+    "questions": 38
   },
   "pending_grades": [
     8,
@@ -45,8 +50,8 @@
     11
   ],
   "remaining_grade12": true,
-  "next_step": "Read TQ8.6 PDF56–62 industry; HG8.6 PDF42–48 fruit cultivation with TQ8.7 PDF63–70 perennial crops. None read yet. Grade8 only10/20 units,9lessons, fullgrade disabled. Hourly automation remains paused.",
+  "next_step": "Read TQ8.8 PDF71–77 and HG8.7 PDF49–54; neither read yet. Grade8 only13/20 units,11lessons; fullgrade stays disabled. Hourly automation remains paused.",
   "production_deployment_verified": false,
   "source_access": "Source books and local work are currently in /workspace/scratch/c87f1cab3502; if unavailable, recover authorized Drive sources, not raw OCR in GitHub.",
-  "base_commit": "3d2fcb81bc993833cb4a2eff3c8ecd38a3d2bf40"
+  "base_commit": "adbc5aec742226fd29bbbd53c1173afe2628ca23"
 }

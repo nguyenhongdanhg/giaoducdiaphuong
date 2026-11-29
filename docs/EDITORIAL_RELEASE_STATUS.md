@@ -13,7 +13,7 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 5 | 14 | 14 | 14 | Đủ phạm vi kiểm thử |
 | 6 | 16 | 19 | 19 | Đủ phạm vi kiểm thử |
 | 7 | 15 | 19 | 19 | Đủ phạm vi kiểm thử |
-| 8 | 9 | 10 | 20 | Đang biên tập kiểm thử |
+| 8 | 11 | 13 | 20 | Đang biên tập kiểm thử |
 | 9 | 0 | 0 | 17 | Chưa hoàn thành biên tập |
 | 10 | 0 | 0 | 15 | Chưa hoàn thành biên tập |
 | 11 | 0 | 0 | 13 | Chưa hoàn thành biên tập |
@@ -84,3 +84,10 @@ Tiếp theo TQ8.5 PDF44–55, HG8.5 PDF36–41. Lịch theo giờ vẫn tắt th
 HG8.5 PDF36–41:7 hình, danh mục31 điểm, bài viết, tờ gấp/video/hành trình mẫu, đóng vai và phiếu6 tiêu chí. Địa chỉ/danh hiệu trong nguồn không biến thành hiện trạng; lịch tour chỉ để học thiết kế. TQ8.5 PDF44–55:10 hình,3 bảng và3 chuỗi biểu đồ được đọc lại từ scan, bản đồ giữ đủ chú giải; phân biệt OCOP đề nghị và đã công nhận, dữ liệu cũ và hiện trạng.7 câu luyện tập mới, bài nộp riêng có giáo viên đánh giá.
 
 Tổng lớp8:9 bài,10/20 đơn vị,84 hình,31 câu; cổng phát hành toàn lớp vẫn đóng. Kiểm thử nội dung, ảnh, payload đáp án và bố cục chung đạt; chưa nghiệm thu chuyên môn, chưa xác nhận hosting. Tiếp theo TQ8.6 công nghiệp và HG8.6/TQ8.7 cây trồng.
+
+
+### Lớp8: công nghiệp và cây lâu năm/trải nghiệm nghề
+
+TQ8.6 PDF56–62:6 hình, bảng GRDP giá hiện hành/cơ cấu/sản phẩm, ghép điều kiện nhiều đáp án hợp lí. HG8.6 PDF42–48 vàTQ8.7 PDF63–70: hợp nhất kiến thức chung, giữ riêng giống cây, nghề cam, bảng chè/cam/bưởi, thực hành và báo cáo;16 hình. Tham chiếu bảng chè và số bưởi2019 sửa theo scan; đơn vị điện, chứng nhận và giải thích sinh học chưa chắc không chấm tự động.
+
+Hiện11 bài,13/20 đơn vị,106 hình,38 câu luyện tập. Kiểm thử kĩ thuật đạt, chưa mở toàn lớp hoặc nghiệm thu chuyên môn; chưa xác nhận hosting. Tiếp TQ8.8 lao động/đào tạo vàHG8.7 phòng tránh tệ nạn.

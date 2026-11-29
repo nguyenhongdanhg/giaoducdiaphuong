@@ -1,0 +1,213 @@
+{
+  "lesson": "l8-cay-lau-nam-trai-nghiem",
+  "images": [
+    {
+      "path": "assets/hg8-42-1.svg",
+      "caption": "Cam sành – hình1, sách ghi baohagiang.vn",
+      "source": "HG8",
+      "pdf": 42,
+      "bbox": [
+        46.0,
+        414.0,
+        267.0,
+        543.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-65-1.svg",
+      "caption": "Vùng chè Mỹ Lâm theo địa danh nguồn – hình7.1",
+      "source": "TQ8",
+      "pdf": 65,
+      "bbox": [
+        288.0,
+        473.0,
+        499.0,
+        615.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-66-1.svg",
+      "caption": "Thu hoạch chè Hồng Thái theo địa danh nguồn – hình7.2",
+      "source": "TQ8",
+      "pdf": 66,
+      "bbox": [
+        260.0,
+        61.0,
+        517.0,
+        251.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-67-1.svg",
+      "caption": "Cam sành Hàm Yên theo địa danh nguồn – hình7.3",
+      "source": "TQ8",
+      "pdf": 67,
+      "bbox": [
+        265.0,
+        60.0,
+        517.0,
+        208.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-67-2.svg",
+      "caption": "Bưởi Xuân Vân dán tem trong ảnh nguồn – hình7.4",
+      "source": "TQ8",
+      "pdf": 67,
+      "bbox": [
+        67.0,
+        517.0,
+        276.0,
+        650.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-67-3.svg",
+      "caption": "Thu hoạch bưởi Soi Hà theo địa danh nguồn – hình7.5",
+      "source": "TQ8",
+      "pdf": 67,
+      "bbox": [
+        291.0,
+        517.0,
+        499.0,
+        650.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-43-1.svg",
+      "caption": "Hồng không hạt Quản Bạ – hình2, sách ghi baohagiang.vn",
+      "source": "HG8",
+      "pdf": 43,
+      "bbox": [
+        316.0,
+        582.0,
+        502.0,
+        692.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-44-1.svg",
+      "caption": "Lê đường – hình3, sách ghi hagiangtv.vn",
+      "source": "HG8",
+      "pdf": 44,
+      "bbox": [
+        314.0,
+        52.0,
+        503.0,
+        156.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-44-2.svg",
+      "caption": "Quýt vỏ giòn – hình4, sách ghi baohagiang.vn",
+      "source": "HG8",
+      "pdf": 44,
+      "bbox": [
+        312.0,
+        219.0,
+        503.0,
+        351.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-44-3.svg",
+      "caption": "Mận đỏ trên cây – hình5, sách ghi baohagiang.vn",
+      "source": "HG8",
+      "pdf": 44,
+      "bbox": [
+        45.0,
+        491.0,
+        264.0,
+        671.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-44-4.svg",
+      "caption": "Quả mận đỏ – hình5, sách ghi baohagiang.vn",
+      "source": "HG8",
+      "pdf": 44,
+      "bbox": [
+        287.0,
+        491.0,
+        504.0,
+        671.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-45-1.svg",
+      "caption": "Mận hậu Nàn Ma – hình6, Nguyễn Thị Hồng Minh",
+      "source": "HG8",
+      "pdf": 45,
+      "bbox": [
+        300.0,
+        52.0,
+        502.0,
+        193.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-45-2.svg",
+      "caption": "Ổi lê Đài Loan – hình7, sách ghi hagiangtv.vn",
+      "source": "HG8",
+      "pdf": 45,
+      "bbox": [
+        301.0,
+        242.0,
+        502.0,
+        373.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg8-45-3.svg",
+      "caption": "Xoài Yên Minh – hình8, sách ghi hagiangtv.vn",
+      "source": "HG8",
+      "pdf": 45,
+      "bbox": [
+        301.0,
+        426.0,
+        502.0,
+        543.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-68-1.svg",
+      "caption": "Khôi nhung Hùng Mỹ theo nguồn – hình7.6",
+      "source": "TQ8",
+      "pdf": 68,
+      "bbox": [
+        87.0,
+        286.0,
+        297.0,
+        423.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-68-2.svg",
+      "caption": "Thảo quả Lâm Bình theo nguồn – hình7.7",
+      "source": "TQ8",
+      "pdf": 68,
+      "bbox": [
+        309.0,
+        286.0,
+        519.0,
+        423.0
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

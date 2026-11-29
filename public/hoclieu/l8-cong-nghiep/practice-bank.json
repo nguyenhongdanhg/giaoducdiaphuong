@@ -1,0 +1,48 @@
+{
+  "questions": [
+    {
+      "id": "quiz-grdp",
+      "type": "single",
+      "q": "Biểu đồ ghi GRDP giá hiện hành. Cách đọc nào phù hợp?",
+      "options": [
+        "Trị giá theo giá từng năm, chưa tự suy ra tăng trưởng thực",
+        "Chắc chắn mọi tăng là do sản lượng thực",
+        "Là số việc làm trong nhà máy"
+      ],
+      "answer": 0,
+      "source": "TQ8, tr. 55 (PDF58), hình6.1",
+      "explain": "Giá hiện hành chịu cả biến động giá và lượng."
+    },
+    {
+      "id": "quiz-co-cau",
+      "type": "tf",
+      "q": "Đọc cơ cấu2015–2021.",
+      "items": [
+        "Khai thác tăng tỉ trọng theo hình 6.2.",
+        "Chế biến tăng tỉ trọng theo hình 6.2."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "TQ8, tr. 55 (PDF58)",
+      "explain": "Khai thác17,3→3,9%; chế biến43,8→52,2%."
+    },
+    {
+      "id": "quiz-che-bien",
+      "type": "multiple",
+      "q": "Những điều kiện nào có thể hỗ trợ chế biến nông/lâm sản theo bài?",
+      "options": [
+        "Nguyên liệu nông nghiệp, thuỷ sản",
+        "Nguồn rừng/gỗ được quản lí",
+        "Chỉ cần màu kí hiệu trên bản đồ"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ8, tr. 59 (PDF62), bảng ghép A/B",
+      "explain": "Một ngành có thể gắn nhiều điều kiện, cần giải thích phạm vi."
+    }
+  ]
+}

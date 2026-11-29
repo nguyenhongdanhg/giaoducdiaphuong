@@ -11,7 +11,9 @@
     "l8-ca-khuc-que-huong",
     "l8-tu-nhien-tai-nguyen",
     "l8-truyen-thong-du-lich",
-    "l8-nong-lam-thuy-san"
+    "l8-nong-lam-thuy-san",
+    "l8-cong-nghiep",
+    "l8-cay-lau-nam-trai-nghiem"
   ],
   "completed_source_units": [
     "TQ8.1",
@@ -23,7 +25,10 @@
     "HG8.3",
     "HG8.4",
     "HG8.5",
-    "TQ8.5"
+    "TQ8.5",
+    "TQ8.6",
+    "HG8.6",
+    "TQ8.7"
   ],
   "total_source_units": 20,
   "sources": [
@@ -56,7 +61,10 @@
     "Flagged internal inconsistencies: general elevation versus lowland; stated number of districts; dry-season month count; soil grouped values; missing observation periods. Not used as numeric quiz answers. Species list remains source description, not verified present occurrence or permission to harvest.",
     "HG8.5 PDF36–41 OCR read, full contact and individual36,37,40,41 reviewed; seven figure crops reviewed. Complete31-entry directory retained with legacy-address column, uncertain locations flagged. Writing, leaflet/video/tour design, roleplay and six-criterion peer review all mapped. Source tour is a planning example, not current service.",
     "TQ8.5 PDF44–55 OCR read, full contact and individual47–54 inspected. Reconstructed all three tables and all three chart series with scan-verified numbers, correcting OCR especially2018 cereal area62.3 and cattle2017=33.5. Ten figure crops checked, map retained higher resolution.",
-    "OCOP2022 pending five-star assessment is not awarded five stars. FSC36ha and wood volume discrepancy retained as unresolved; historical plans not present results. No current certifications or locations invented."
+    "OCOP2022 pending five-star assessment is not awarded five stars. FSC36ha and wood volume discrepancy retained as unresolved; historical plans not present results. No current certifications or locations invented.",
+    "TQ8.6 PDF56–62 OCR read, complete contact and individual58–62 inspected; six figure crops checked, map kept higher resolution. GRDP/current-price series, composition, product table retained. Ambiguous electrical-unit label left for original-yearbook review, not silently changed or scored.",
+    "HG8.6 PDF42–48 and TQ8.7 PDF63–70 read; both contacts, individualHG42–45,48 andTQ65–70 checked. Sixteen figure crops reviewed. Merged actual overlap while retaining HG career/practical work and TQ tea/medicinal/timber/landscape sections.",
+    "Tea and citrus tables fully retained; pomelo2019 area=1.9 per scan, not OCR1.8. Source activity wrong reference6.1 corrected to7.1. Harvest-calendar example not converted into planting-calendar guidance. Medicinal plant text does not claim treatment or automatic purity."
   ],
   "page_mapping": {
     "TQ8.1": "PDF8–15 correspond printed5–12, offset3; OCR footers unreliable.",
@@ -67,13 +75,16 @@
     "HG8.3": "PDF18–24 = printed18–24; following chapter startsPDF25.",
     "HG8.4": "PDF25–35 = printed25–35; next chapter beginsPDF36.",
     "HG8.5": "PDF36–41 = printed36–41, appendix directory part of practice chapter; chapter6 startsPDF42.",
-    "TQ8.5": "PDF44–55 = printed41–52, mapPDF54, chapter6 startsPDF56."
+    "TQ8.5": "PDF44–55 = printed41–52, mapPDF54, chapter6 startsPDF56.",
+    "TQ8.6": "PDF56–62 = printed53–59; chapter7 beginsPDF63.",
+    "HG8.6": "PDF42–48 = printed42–48; chapter7 beginsPDF49.",
+    "TQ8.7": "PDF63–70 = printed60–67; chapter8 beginsPDF71."
   },
   "limitations": [
     "No audio files fabricated; listening requires teacher-selected verified recordings.",
     "Source ritual statements and dimension examples not universal prescriptions. No automatic scoring of open responses.",
     "No full-grade release, no professional acceptance, no hosting deployment verified."
   ],
-  "next_step": "Read TQ8.6 PDF56–62 industry and HG8.6 PDF42–48 fruit cultivation; then TQ8.7 PDF63–70 perennial crops for actual overlap. Remaining10 grade8 units,9–11 and remaining12 pending.",
+  "next_step": "Read TQ8.8 PDF71–77 labour/training and HG8.7 PDF49–54 social evils; remaining7 grade8 units. Grades9–11 and remaining12 pending.",
   "legal_source": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-52-2014-qh13-6127-7343?format=pdf"
 }

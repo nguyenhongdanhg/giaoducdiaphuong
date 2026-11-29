@@ -1,0 +1,73 @@
+{
+  "questions": [
+    {
+      "id": "quiz-bang-che",
+      "type": "tf",
+      "q": "Đọc bảng chè2020/2021.",
+      "items": [
+        "Mọi địa bàn đều tăng sản lượng.",
+        "Yên Sơn có sản lượng2021 thấp hơn2020 trong bảng."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "TQ8, tr. 62 (PDF65), bảng7.1",
+      "explain": "Yên Sơn23958→23689 tấn, nên không khái quát tất cả tăng."
+    },
+    {
+      "id": "quiz-tham-chieu",
+      "type": "single",
+      "q": "Để vẽ chè bốn huyện trong hoạt động này cần dùng bảng nào?",
+      "options": [
+        "Bảng7.1 chè2020/2021",
+        "Bảng6.1 sản phẩm công nghiệp",
+        "Bảng không có đơn vị"
+      ],
+      "answer": 0,
+      "source": "TQ8, tr. 62,67 (PDF65,70)",
+      "explain": "Câu nguồn dẫn6.1 nhầm; đối chiếu tiêu đề và biến số để dùng7.1."
+    },
+    {
+      "id": "quiz-trai-nghiem",
+      "type": "multiple",
+      "q": "Chọn việc phù hợp trong hồ sơ trải nghiệm.",
+      "options": [
+        "Ghi việc thực tế đã làm và nguồn",
+        "Nêu kĩ thuật do người hướng dẫn chọn",
+        "Tự gọi kế hoạch chưa thực hiện là đã hoàn tất"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG8, tr. 47–48; TQ8, tr. 67 (PDF70)",
+      "explain": "Phân biệt kế hoạch, quan sát và thực hành có chứng cứ."
+    },
+    {
+      "id": "quiz-ghep",
+      "type": "match",
+      "q": "Ghép mảng hồ sơ với nội dung.",
+      "items": [
+        "Ngoại cảnh",
+        "Công việc nghề",
+        "Chuỗi giá trị",
+        "Báo cáo trải nghiệm"
+      ],
+      "choices": [
+        "Trồng, chăm sóc, thu hoạch",
+        "Đất, nước, ánh sáng, khí hậu",
+        "Việc thực tế, kết quả, cảm nhận",
+        "Vùng trồng, chế biến, tiêu thụ"
+      ],
+      "answer": [
+        "1",
+        "0",
+        "3",
+        "2"
+      ],
+      "source": "HG8, tr. 46–48; TQ8, tr. 66 (PDF69)",
+      "explain": "Đọc đúng mảng giúp trình bày liền mạch mà không lẫn nội dung."
+    }
+  ]
+}

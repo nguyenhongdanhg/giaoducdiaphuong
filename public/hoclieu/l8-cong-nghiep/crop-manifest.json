@@ -1,0 +1,83 @@
+{
+  "lesson": "l8-cong-nghiep",
+  "images": [
+    {
+      "path": "assets/tq8-58-1.svg",
+      "caption": "GRDP công nghiệp theo giá hiện hành2015–2021 – hình6.1, Niên giám thống kê Tuyên Quang2021",
+      "source": "TQ8",
+      "pdf": 58,
+      "bbox": [
+        106.0,
+        114.0,
+        496.0,
+        316.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-58-2.svg",
+      "caption": "Cơ cấu nhóm ngành công nghiệp2015/2021 – hình6.2, nguồn Niên giám thống kê Tuyên Quang",
+      "source": "TQ8",
+      "pdf": 58,
+      "bbox": [
+        90.0,
+        453.0,
+        518.0,
+        638.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-59-1.svg",
+      "caption": "Nhà máy chế biến gỗ Woodsland theo ảnh nguồn – hình6.3",
+      "source": "TQ8",
+      "pdf": 59,
+      "bbox": [
+        151.0,
+        54.0,
+        417.0,
+        233.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-60-1.svg",
+      "caption": "Dây chuyền Công ti Cổ phần Giấy An Hoà theo nguồn – hình6.4",
+      "source": "TQ8",
+      "pdf": 60,
+      "bbox": [
+        203.0,
+        132.0,
+        407.0,
+        275.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-60-2.svg",
+      "caption": "Dây chuyền Công ti Giày da Phúc Sinh theo nguồn – hình6.5",
+      "source": "TQ8",
+      "pdf": 60,
+      "bbox": [
+        203.0,
+        322.0,
+        407.0,
+        465.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq8-61-1.svg",
+      "caption": "Bản đồ công nghiệp Tuyên Quang trong sách – hình6.6; ranh giới, cơ sở theo thời điểm nguồn",
+      "source": "TQ8",
+      "pdf": 61,
+      "bbox": [
+        53.0,
+        84.0,
+        513.0,
+        679.0
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

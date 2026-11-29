@@ -1,0 +1,972 @@
+{
+  "schema": 2,
+  "key": "l8-cay-lau-nam-trai-nghiem",
+  "grade": 8,
+  "title": "Cây lâu năm và trải nghiệm nghề trồng cây ăn quả",
+  "topic_id": "L8-trongcay",
+  "category": "",
+  "subtitle": "Từ cây và vùng sản xuất đến chuỗi giá trị, nghề nghiệp và trải nghiệm có hướng dẫn.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG8",
+      "unit": "HG8.6",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 8",
+      "pages": "42–48",
+      "pdf": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ]
+    },
+    {
+      "id": "TQ8",
+      "unit": "TQ8.7",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 8",
+      "pages": "60–67",
+      "pdf": [
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nêu vai trò, phát triển, phân bố và giải pháp bền vững cây lâu năm; nhận biết một số cây ăn quả, mô tả nghề trồng cam; lập kế hoạch, thực hành phù hợp và báo cáo trải nghiệm; giới thiệu mô hình có nguồn, trân trọng lao động.",
+          "source": "HG8, tr. 42; TQ8, tr. 60 (PDF63)"
+        },
+        {
+          "id": "pham-vi",
+          "type": "source_note",
+          "text": "Bài giữ hai địa bàn nguồn cũ, các huyện/thành phố là phạm vi trước sáp nhập. Số liệu khác niên vụ, đơn vị, địa bàn không cộng thành hiện trạng tỉnh mới. Địa chỉ cơ sở, chứng nhận và chương trình trong sách chưa tự có hiệu lực hiện nay; chỉ ghi địa danh mới khi xác minh đúng nơi.",
+          "source": "HG8, tr. 42–48; TQ8, tr. 60–67 (PDF63–70)"
+        },
+        {
+          "id": "anh-mo-dau",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-42-1.svg",
+              "caption": "Cam sành – hình 1, sách ghi baohagiang.vn",
+              "source": "HG8",
+              "pdf": 42,
+              "bbox": [
+                46.0,
+                414.0,
+                267.0,
+                543.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-65-1.svg",
+              "caption": "Vùng chè Mỹ Lâm theo địa danh nguồn – hình 7.1",
+              "source": "TQ8",
+              "pdf": 65,
+              "bbox": [
+                288.0,
+                473.0,
+                499.0,
+                615.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Kể cây lâu năm em biết và cây ăn quả phổ biến ở nơi sống; nghề này có vai trò, triển vọng gì? Phân biệt cây em nhìn thấy với mô tả từ sách, nêu căn cứ.",
+          "source": "HG8, tr. 42; TQ8, tr. 60 (PDF63)"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "vai-tro",
+          "type": "p",
+          "text": "Cây lâu năm gồm cây công nghiệp, ăn quả, dược liệu, lấy gỗ, bóng mát/cảnh quan trong cách phân nhóm nguồn. Cây ăn quả cung cấp thực phẩm; các nhóm tạo nguyên liệu, hàng hoá, việc làm, thu nhập, chuỗi chế biến và xuất khẩu. Cây phủ đất phù hợp có thể giúp giữ đất, nước, cải thiện môi trường; không hiểu mọi loài hoặc mọi cách trồng đều ngăn sạt lở hay bảo đảm thu nhập.",
+          "source": "TQ8, tr. 61 (PDF64); HG8, tr. 42–43"
+        },
+        {
+          "id": "hg-vai-tro",
+          "type": "p",
+          "text": "HG8 nhấn phát triển cây có múi, chương trình phục hồi cam sành từ 2012 và nâng giá trị/VietGAP. Năng suất nguồn ghi52 tạ/ha năm 2012,110 tạ/ha niên vụ2019–2020, một số vườn trên 130 tạ/ha; đây là các ví dụ khác phạm vi, không coi vườn cá biệt là bình quân. Niên vụ2018–2019 gần9150 ha cam,79% cam sành,21% nhóm khác;2022 gần8000 hộ trồng cam, gần3000 hộ theo VietGAP theo sách. Không biến số hộ thành diện tích, hoặc quy chứng nhận cho mọi vườn.",
+          "source": "HG8, tr. 43"
+        },
+        {
+          "id": "doc-vai-tro",
+          "type": "question",
+          "text": "Nêu vai trò kinh tế, đời sống, môi trường và triển vọng của nghề; dẫn một ví dụ mỗi nguồn, giữ đúng mốc và phạm vi.",
+          "source": "HG8, tr. 43; TQ8, tr. 61 (PDF64)"
+        },
+        {
+          "id": "che",
+          "type": "p",
+          "text": "TQ8 giới thiệu chè là cây công nghiệp lâu năm chính, chiếm26,5% tổng đất cây lâu năm theo nguồn chưa nêu kì tỉ lệ; trồng nhiều ở Yên Sơn, Hàm Yên, Sơn Dương, Na Hang. Hướng phát triển: chọn giống phù hợp, công nghệ, vùng nguyên liệu, liên kết người trồng–cơ sở chế biến–thị trường, quản lí chất lượng, mô hình hữu cơ có căn cứ. Không suy dùng một đầu vào hữu cơ là đã được chứng nhận hữu cơ.",
+          "source": "TQ8, tr. 61–62 (PDF64–65)"
+        },
+        {
+          "id": "bang-che",
+          "type": "table",
+          "head": [
+            "Địa bàn nguồn cũ",
+            "Diện tích2020(ha)",
+            "2021(ha)",
+            "Sản lượng2020(tấn)",
+            "2021(tấn)"
+          ],
+          "rows": [
+            [
+              "Tổng",
+              "8 468",
+              "8 370",
+              "67 514",
+              "68 253"
+            ],
+            [
+              "Thành phố Tuyên Quang",
+              "559",
+              "529",
+              "4 337",
+              "4 464"
+            ],
+            [
+              "Na Hang",
+              "1 106",
+              "1 071",
+              "4 898",
+              "5 085"
+            ],
+            [
+              "Chiêm Hoá",
+              "67",
+              "71",
+              "492",
+              "512"
+            ],
+            [
+              "Hàm Yên",
+              "2 141",
+              "2 192",
+              "17 142",
+              "17 438"
+            ],
+            [
+              "Yên Sơn",
+              "2 470",
+              "2 354",
+              "23 958",
+              "23 689"
+            ],
+            [
+              "Sơn Dương",
+              "1 878",
+              "1 871",
+              "15 281",
+              "15 637"
+            ],
+            [
+              "Lâm Bình",
+              "247",
+              "282",
+              "1 406",
+              "1 428"
+            ]
+          ],
+          "source": "TQ8, tr. 62 (PDF65), bảng7.1, Niên giám thống kê Tuyên Quang2021"
+        },
+        {
+          "id": "che-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-65-1.svg",
+              "caption": "Vùng chè Mỹ Lâm theo địa danh nguồn – hình 7.1",
+              "source": "TQ8",
+              "pdf": 65,
+              "bbox": [
+                288.0,
+                473.0,
+                499.0,
+                615.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-66-1.svg",
+              "caption": "Thu hoạch chè Hồng Thái theo địa danh nguồn – hình 7.2",
+              "source": "TQ8",
+              "pdf": 66,
+              "bbox": [
+                260.0,
+                61.0,
+                517.0,
+                251.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "che-vi-du",
+          "type": "p",
+          "text": "Ví dụ nguồn: chè làng Bát ở Tân Thành/Hàm Yên, shan tuyết Hồng Thái/Na Hang, Vĩnh Tân ở Tân Trào/Sơn Dương, Kim Tuyên và Ngọc Thuý ở Phú Lâm; ảnh vùng nguyên liệu Mỹ Lâm ghi thuộc Yên Sơn theo thời sách. Nguồn ghi shan tuyết Na Hang đăng kí chỉ dẫn địa lí2021, tem truy xuất, hợp tác xã, VietGAP/OCOP; chưa đối chiếu văn bằng, danh sách hiện hành, không kết luận mọi sản phẩm cùng tên đều đạt chứng nhận.",
+          "source": "TQ8, tr. 62–63 (PDF65–66)"
+        },
+        {
+          "id": "cam-tq",
+          "type": "p",
+          "text": "TQ8 nêu cam, bưởi là cây quả chủ lực; thêm chanh, hồng, lê, mận, nhãn. Diện tích cam7243 ha năm 2015 lên8240 ha năm 2021, Hàm Yên chiếm82,7% theo đoạn nguồn; mở ở Yên Sơn, Chiêm Hoá, Na Hang. Chọn giống, kĩ thuật và VietGAP là hướng nâng giá trị, không bảo đảm tăng mọi năm hay mọi hộ.",
+          "source": "TQ8, tr. 63 (PDF66)"
+        },
+        {
+          "id": "bang-cam",
+          "type": "table",
+          "head": [
+            "Sản lượng(nghìn tấn)",
+            "2015",
+            "2017",
+            "2018",
+            "2020",
+            "2021"
+          ],
+          "rows": [
+            [
+              "Tuyên Quang theo phạm vi sách",
+              "47,9",
+              "67,8",
+              "81,1",
+              "95,5",
+              "108,4"
+            ],
+            [
+              "Hàm Yên theo huyện cũ",
+              "45,5",
+              "63,6",
+              "75,2",
+              "86,0",
+              "97,0"
+            ]
+          ],
+          "source": "TQ8, tr. 63 (PDF66), bảng7.2, Niên giám thống kê Tuyên Quang2021"
+        },
+        {
+          "id": "buoi",
+          "type": "p",
+          "text": "Bưởi tăng diện tích ở Yên Sơn, Hàm Yên, Chiêm Hoá trong nguồn; tên Soi Hà, Xuân Vân, Diễn, Da xanh, Đường được giới thiệu. Chọn giống, chăm sóc, truy xuất được nhấn; câu “đều dán tem” trong đoạn không đủ chứng minh toàn bộ bưởi bán hiện nay có truy xuất đúng hoặc an toàn.",
+          "source": "TQ8, tr. 64 (PDF67)"
+        },
+        {
+          "id": "bang-buoi",
+          "type": "table",
+          "head": [
+            "Chỉ tiêu",
+            "2018",
+            "2019",
+            "2020",
+            "2021"
+          ],
+          "rows": [
+            [
+              "Diện tích(nghìn ha)",
+              "0,7",
+              "1,9",
+              "2,8",
+              "4,2"
+            ],
+            [
+              "Sản lượng(nghìn tấn)",
+              "6,1",
+              "19,0",
+              "30,8",
+              "45,7"
+            ]
+          ],
+          "source": "TQ8, tr. 64 (PDF67), bảng7.3, số2019 đọc theo scan, không dùng OCR1,8"
+        },
+        {
+          "id": "cam-buoi-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-67-1.svg",
+              "caption": "Cam sành Hàm Yên theo địa danh nguồn – hình 7.3",
+              "source": "TQ8",
+              "pdf": 67,
+              "bbox": [
+                265.0,
+                60.0,
+                517.0,
+                208.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-67-2.svg",
+              "caption": "Bưởi Xuân Vân dán tem trong ảnh nguồn – hình 7.4",
+              "source": "TQ8",
+              "pdf": 67,
+              "bbox": [
+                67.0,
+                517.0,
+                276.0,
+                650.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-67-3.svg",
+              "caption": "Thu hoạch bưởi Soi Hà theo địa danh nguồn – hình 7.5",
+              "source": "TQ8",
+              "pdf": 67,
+              "bbox": [
+                291.0,
+                517.0,
+                499.0,
+                650.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "buoi-chung-nhan",
+          "type": "source_note",
+          "text": "Hộp nguồn nêu bưởi Soi Hà được bình chọn2017 và chỉ dẫn địa lí2021. Chưa đọc quyết định/văn bằng gốc, giữ thông tin như tư liệu cần đối chiếu, không xác nhận hạng sao, quyền dùng nhãn hoặc chứng nhận hiện tại.",
+          "source": "TQ8, tr. 65 (PDF68)"
+        },
+        {
+          "id": "cay-qua-hg",
+          "type": "table",
+          "head": [
+            "Cây/giống trong nguồn",
+            "Địa bàn, đặc điểm được mô tả"
+          ],
+          "rows": [
+            [
+              "Cam sành và cam khác",
+              "Bắc Quang, Quang Bình, Vị Xuyên; giá trị hàng hoá, có mô hìnhVietGAP theo thời nguồn."
+            ],
+            [
+              "Hồng không hạt",
+              "Nghĩa Thuận/Quản Bạ; nguồn tả ngọt, giòn; không dùng lời so sánh để chứng minh hơn mọi nơi."
+            ],
+            [
+              "Lê đường",
+              "Đồng Văn, vùng cao mát; vỏ xanh/vàng nhẹ, thịt trắng, giòn theo mô tả nguồn; không khẳng định chỉ một nơi trồng được."
+            ],
+            [
+              "Quýt chum",
+              "Nguồn kể phát hiện ở Bắc Quang cuối1970, thu cuối năm tới tháng 1–2;2022 khoảng 3–5% diện tích cây có múi."
+            ],
+            [
+              "Quýt vỏ giòn/quýt giấy",
+              "Nguồn giới thiệu thơm, giá trị kinh tế; không tự suy giống từ ảnh."
+            ],
+            [
+              "Mận đỏ/mận máu",
+              "Hoàng Su Phì, vỏ/ruột đỏ, thu muộn khoảng cuối6 theo nguồn, không phải lịch năm nay."
+            ],
+            [
+              "Mận hậu Nàn Ma",
+              "Nàn Lý, Lùng Sán, La Chí Chải trong xã/huyện cũ; nguồn nhắc hồ sơ thương hiệu2008, không đồng nhất bản quyền, giống và nhãn hiệu."
+            ],
+            [
+              "Ổi lê Đài Loan",
+              "Quang Bình trong nguồn, phát triển kinh tế hộ; việc có quả quanh năm phụ thuộc điều kiện."
+            ],
+            [
+              "Xoài Yên Minh",
+              "Hữu Vinh, Mậu Duệ, Bạch Đích; nguồn nhắc quy hoạch vùng1000 ha, hộ0,5–trên 1 ha, không coi mục tiêu là diện tích đã hoàn tất."
+            ],
+            [
+              "Lê Đài Loan, đào Vân Nam",
+              "Trung tâm Phó Bảng khảo nghiệm đào từ 1993, lê từ 2001; nhân ở Yên Minh, Đồng Văn, Mèo Vạc theo nguồn."
+            ]
+          ],
+          "source": "HG8, tr. 43–45"
+        },
+        {
+          "id": "hong-le-quyt",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-43-1.svg",
+              "caption": "Hồng không hạt Quản Bạ – hình 2, sách ghi baohagiang.vn",
+              "source": "HG8",
+              "pdf": 43,
+              "bbox": [
+                316.0,
+                582.0,
+                502.0,
+                692.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg8-44-1.svg",
+              "caption": "Lê đường – hình 3, sách ghi hagiangtv.vn",
+              "source": "HG8",
+              "pdf": 44,
+              "bbox": [
+                314.0,
+                52.0,
+                503.0,
+                156.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg8-44-2.svg",
+              "caption": "Quýt vỏ giòn – hình 4, sách ghi baohagiang.vn",
+              "source": "HG8",
+              "pdf": 44,
+              "bbox": [
+                312.0,
+                219.0,
+                503.0,
+                351.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "man-va-cay-qua",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg8-44-3.svg",
+              "caption": "Mận đỏ trên cây – hình 5, sách ghi baohagiang.vn",
+              "source": "HG8",
+              "pdf": 44,
+              "bbox": [
+                45.0,
+                491.0,
+                264.0,
+                671.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg8-44-4.svg",
+              "caption": "Quả mận đỏ – hình 5, sách ghi baohagiang.vn",
+              "source": "HG8",
+              "pdf": 44,
+              "bbox": [
+                287.0,
+                491.0,
+                504.0,
+                671.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg8-45-1.svg",
+              "caption": "Mận hậu Nàn Ma – hình 6, Nguyễn Thị Hồng Minh",
+              "source": "HG8",
+              "pdf": 45,
+              "bbox": [
+                300.0,
+                52.0,
+                502.0,
+                193.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg8-45-2.svg",
+              "caption": "Ổi lê Đài Loan – hình 7, sách ghi hagiangtv.vn",
+              "source": "HG8",
+              "pdf": 45,
+              "bbox": [
+                301.0,
+                242.0,
+                502.0,
+                373.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg8-45-3.svg",
+              "caption": "Xoài Yên Minh – hình 8, sách ghi hagiangtv.vn",
+              "source": "HG8",
+              "pdf": 45,
+              "bbox": [
+                301.0,
+                426.0,
+                502.0,
+                543.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-cay-dia-phuong",
+          "type": "question",
+          "text": "Kể cây quả địa phương và loại trồng nhiều, có giá trị kinh tế; ghi nguồn/kì nếu so sánh diện tích, thu nhập, phân biệt quy hoạch với kết quả.",
+          "source": "HG8, tr. 46"
+        },
+        {
+          "id": "duoc-lieu",
+          "type": "p",
+          "text": "TQ8 nêu2016–2020 có 1200 ha dược liệu dưới tán rừng, chủ yếu Lâm Bình, Sơn Dương; bình vôi, bảy lá một hoa, lá khôi, hà thủ ô, ba kích, tam thất, đinh lăng, ảnh khôi nhung Hùng Mỹ và thảo quả. Mô tả không dùng hoá chất trong một cách sản xuất không tự chứng minh mọi dược liệu sạch hoặc chữa được bệnh. Chỉ học nhận biết, kinh tế, chuỗi giống–kĩ thuật–thu hoạch–bao tiêu, không tự dùng cây làm thuốc.",
+          "source": "TQ8, tr. 65 (PDF68)"
+        },
+        {
+          "id": "duoc-lieu-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-68-1.svg",
+              "caption": "Khôi nhung Hùng Mỹ theo nguồn – hình 7.6",
+              "source": "TQ8",
+              "pdf": 68,
+              "bbox": [
+                87.0,
+                286.0,
+                297.0,
+                423.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-68-2.svg",
+              "caption": "Thảo quả Lâm Bình theo nguồn – hình 7.7",
+              "source": "TQ8",
+              "pdf": 68,
+              "bbox": [
+                309.0,
+                286.0,
+                519.0,
+                423.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "go-canh-quan",
+          "type": "p",
+          "text": "Cây gỗ trong nguồn gồm chò chỉ, keo, bạch đàn, bồ đề, mỡ, lát, xoan; bóng mát/cảnh quan có muồng hoàng yến, bằng lăng, hoa ban, bàng Đài Loan. Cây chọn theo sinh thái, mục đích và quản lí phù hợp, không coi mọi cây là giống thích hợp cho mọi khuôn viên.",
+          "source": "TQ8, tr. 65 (PDF68)"
+        },
+        {
+          "id": "doc-phan-bo",
+          "type": "question",
+          "text": "Trình bày phát triển, phân bố chè, cây quả, dược liệu, gỗ/cảnh quan; dùng bảng, ảnh và phạm vi từng nguồn, không gộp địa giới hai thời kì.",
+          "source": "TQ8, tr. 66 (PDF69)"
+        },
+        {
+          "id": "nghe-cam",
+          "type": "p",
+          "text": "Nghề cam sành trong HG8 tập trung Vị Xuyên, Bắc Quang, Quang Bình, Bắc Quang được nêu nhiều nhất; có ví dụ thâm canh/cải tạo đất dốc ở Vĩnh Hảo. Nguồn nhắc thương hiệu Cam sành Bắc Quang và chỉ dẫn địa lí cam Hà Giang2016; chưa đối chiếu văn bằng nên không tự gán mọi vườn/nhãn đều đủ điều kiện.",
+          "source": "HG8, tr. 46"
+        },
+        {
+          "id": "ho-so-nghe",
+          "type": "table",
+          "head": [
+            "Yếu tố",
+            "Nội dung theo nguồn"
+          ],
+          "rows": [
+            [
+              "Đối tượng, sản phẩm",
+              "Cây cam sành lâu năm; sản phẩm là quả."
+            ],
+            [
+              "Công việc",
+              "Nhân giống bằng chiết/ghép có hướng dẫn, làm đất, trồng, chăm sóc, thu hoạch, bảo quản."
+            ],
+            [
+              "Điều kiện",
+              "Ngoài trời, chịu thời tiết; bố trí công việc phù hợp sức khoẻ và khả năng."
+            ],
+            [
+              "Yêu cầu",
+              "Kiến thức, kĩ năng nông nghiệp, cần cù, học hỏi, trách nhiệm."
+            ]
+          ],
+          "source": "HG8, tr. 46–47"
+        },
+        {
+          "id": "ngoai-canh",
+          "type": "p",
+          "text": "HG8 mô tả cam cần ánh sáng, đất đủ ẩm, thoáng, tránh hạn/ngập, dinh dưỡng cân đối; nguồn nêu sinh trưởng12–39°C, phù hợp23–27°C. Đặc điểm rễ còn phụ thuộc giống/gốc ghép; câu giải thích ngập “do rễ cộng sinh với nấm” chưa đủ căn cứ sinh học, không dạy như nguyên nhân duy nhất hay dùng làm đáp án. Các khoảng nhiệt là nguồn mô tả, không thay hướng dẫn kĩ thuật cho vườn cụ thể.",
+          "source": "HG8, tr. 47"
+        },
+        {
+          "id": "thoi-vu",
+          "type": "source_note",
+          "text": "Mục “thời vụ trồng và chăm sóc” thực tế nêu mùa thu hoạch tháng 11–cuối2 âm lịch và ví dụ khai vụ20/12/2020–đóng30/3/2021. Không đổi thành lịch trồng cây hoặc khai vụ năm nay. Mô tả Bắc Quang mưa nhiều không đồng nghĩa mưa luôn đều và không có khô hạn.",
+          "source": "HG8, tr. 47"
+        },
+        {
+          "id": "doc-nghe-cam",
+          "type": "question",
+          "text": "Mô tả nghề trồng cam, điều kiện khí hậu/đất thuận lợi và khó khăn. Lấy ví dụ nghề phát triển; theo em chỉ dẫn địa lí có ý nghĩa gì? Phân biệt tên gọi nguồn, chất lượng và quyền dùng chứng nhận cần hồ sơ riêng.",
+          "source": "HG8, tr. 47"
+        },
+        {
+          "id": "giai-phap",
+          "type": "table",
+          "head": [
+            "Mảng",
+            "Giải pháp theo nguồn"
+          ],
+          "rows": [
+            [
+              "Sau thu hoạch",
+              "Gắn vùng trồng với bảo quản, chế biến."
+            ],
+            [
+              "Chuỗi liên kết",
+              "Kết nối trồng–chế biến–tiêu thụ, phối hợp các chủ thể."
+            ],
+            [
+              "Kĩ thuật",
+              "Giống, công nghệ sản xuất/bảo quản thích ứng khí hậu; không áp một công thức cho mọi cây."
+            ],
+            [
+              "Du lịch",
+              "Liên kết tiêu thụ và trải nghiệm có tổ chức."
+            ],
+            [
+              "Thương hiệu",
+              "Nhãn hiệu, chỉ dẫn địa lí có căn cứ, quản lí chất lượng."
+            ],
+            [
+              "Thị trường",
+              "Mở rộng trong/ngoài địa phương, xuất khẩu phù hợp điều kiện."
+            ]
+          ],
+          "source": "TQ8, tr. 66 (PDF69)"
+        },
+        {
+          "id": "doc-giai-phap",
+          "type": "question",
+          "text": "Nêu một số giải pháp bền vững, chọn ví dụ phù hợp cây và điều kiện địa phương; phân biệt đề xuất với việc đã có kết quả.",
+          "source": "TQ8, tr. 67 (PDF70)"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "bieu-do-che",
+          "type": "question",
+          "text": "Dùng đúng bảng7.1 để vẽ sản lượng chè Yên Sơn, Hàm Yên, Sơn Dương, Na Hang2020/2021, nhận xét kèm đơn vị. Câu nguồn dẫn “bảng6.1” là sai tham chiếu; không dùng bảng sản phẩm công nghiệp bài trước.",
+          "source": "TQ8, tr. 67 (PDF70)"
+        },
+        {
+          "id": "ke-hoach",
+          "type": "table",
+          "head": [
+            "Mô hình/cây",
+            "Địa điểm",
+            "Thời gian",
+            "Thành viên/người hướng dẫn",
+            "Nội dung/cách thực hiện",
+            "Sản phẩm"
+          ],
+          "rows": [
+            [
+              "Em chọn",
+              "Nơi gần trường, đã được phép",
+              "Em dự kiến",
+              "Em phân công",
+              "Quan sát, hỏi, việc thực hành phù hợp",
+              "Phiếu, ảnh có phép, báo cáo"
+            ]
+          ],
+          "source": "HG8, tr. 47–48; TQ8, tr. 67 (PDF70)"
+        },
+        {
+          "id": "lap-ke-hoach",
+          "type": "question",
+          "text": "Tìm vườn trường hoặc nơi gần, thống nhất địa điểm, thời gian, số người, dụng cụ và nội dung. Tìm loại cây, thời vụ/khoảng cách, hố/bón lót; làm cỏ, tưới, vun, dinh dưỡng, tỉa, phòng sâu; thu hoạch/bảo quản và hiệu quả kinh tế. Việc kĩ thuật cụ thể do người hướng dẫn lựa chọn, không tự dùng thuốc, máy cắt hoặc leo cây.",
+          "source": "HG8, tr. 47–48"
+        },
+        {
+          "id": "thuc-hien",
+          "type": "question",
+          "text": "Thực hiện phần nhân giống, trồng hoặc chăm sóc phù hợp cây, địa điểm, thời gian và người hướng dẫn. Ghi việc thực tế đã làm, yêu cầu kĩ thuật, quan sát, điều chưa làm; nếu chưa tổ chức được thì nộp kế hoạch, không báo đã trải nghiệm.",
+          "source": "HG8, tr. 48"
+        },
+        {
+          "id": "phieu-bao-cao",
+          "type": "table",
+          "head": [
+            "Mục",
+            "Kết quả có căn cứ"
+          ],
+          "rows": [
+            [
+              "Địa điểm, thời gian, người tham gia",
+              "Em ghi thực tế"
+            ],
+            [
+              "Loại cây",
+              "Tên xác định với người hướng dẫn"
+            ],
+            [
+              "Kĩ thuật trồng, chăm sóc",
+              "Yêu cầu và việc quan sát/thực hành"
+            ],
+            [
+              "Thu hoạch, bảo quản",
+              "Thông tin người hướng dẫn và nguồn"
+            ],
+            [
+              "Kĩ thuật đã làm",
+              "Cách làm, yêu cầu, kết quả"
+            ],
+            [
+              "Hiệu quả kinh tế",
+              "Kì, chi phí/doanh thu nếu được cung cấp; không suy lợi nhuận từ giá bán"
+            ],
+            [
+              "Cảm nhận",
+              "Điều học được, khó khăn, trách nhiệm"
+            ]
+          ],
+          "source": "HG8, tr. 48"
+        },
+        {
+          "id": "trinh-bay",
+          "type": "question",
+          "text": "Viết và trình bày báo cáo theo phiếu, phân biệt quan sát, lời người cung cấp và nhận xét. Tự đánh giá nỗ lực, kĩ năng, tôn trọng lao động, không so sánh phẩm chất bằng năng suất vườn.",
+          "source": "HG8, tr. 48"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "quang-ba",
+          "type": "question",
+          "text": "Giới thiệu mô hình cây lâu năm đã tham quan cho bạn/người thân với nguồn và sự đồng ý. Ghi địa chỉ hiện hành chỉ khi đúng vị trí, thời điểm, tình trạng chứng nhận đã kiểm chứng, không phóng đại công dụng dược liệu.",
+          "source": "TQ8, tr. 67 (PDF70)"
+        },
+        {
+          "id": "thuan-loi-kho-khan",
+          "type": "question",
+          "text": "Tìm một cây quả phổ biến nơi sống, viết ngắn thuận lợi, khó khăn của nghề; đề xuất việc phù hợp, nêu điều cần tìm hiểu thêm.",
+          "source": "HG8, tr. 48"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-bang-che",
+      "type": "tf",
+      "q": "Đọc bảng chè2020/2021.",
+      "items": [
+        "Mọi địa bàn đều tăng sản lượng.",
+        "Yên Sơn có sản lượng2021 thấp hơn2020 trong bảng."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "TQ8, tr. 62 (PDF65), bảng7.1",
+      "explain": "Yên Sơn23958→23689 tấn, nên không khái quát tất cả tăng."
+    },
+    {
+      "id": "quiz-tham-chieu",
+      "type": "single",
+      "q": "Để vẽ chè bốn huyện trong hoạt động này cần dùng bảng nào?",
+      "options": [
+        "Bảng7.1 chè2020/2021",
+        "Bảng6.1 sản phẩm công nghiệp",
+        "Bảng không có đơn vị"
+      ],
+      "answer": 0,
+      "source": "TQ8, tr. 62,67 (PDF65,70)",
+      "explain": "Câu nguồn dẫn6.1 nhầm; đối chiếu tiêu đề và biến số để dùng7.1."
+    },
+    {
+      "id": "quiz-trai-nghiem",
+      "type": "multiple",
+      "q": "Chọn việc phù hợp trong hồ sơ trải nghiệm.",
+      "options": [
+        "Ghi việc thực tế đã làm và nguồn",
+        "Nêu kĩ thuật do người hướng dẫn chọn",
+        "Tự gọi kế hoạch chưa thực hiện là đã hoàn tất"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG8, tr. 47–48; TQ8, tr. 67 (PDF70)",
+      "explain": "Phân biệt kế hoạch, quan sát và thực hành có chứng cứ."
+    },
+    {
+      "id": "quiz-ghep",
+      "type": "match",
+      "q": "Ghép mảng hồ sơ với nội dung.",
+      "items": [
+        "Ngoại cảnh",
+        "Công việc nghề",
+        "Chuỗi giá trị",
+        "Báo cáo trải nghiệm"
+      ],
+      "choices": [
+        "Trồng, chăm sóc, thu hoạch",
+        "Đất, nước, ánh sáng, khí hậu",
+        "Việc thực tế, kết quả, cảm nhận",
+        "Vùng trồng, chế biến, tiêu thụ"
+      ],
+      "answer": [
+        "1",
+        "0",
+        "3",
+        "2"
+      ],
+      "source": "HG8, tr. 46–48; TQ8, tr. 66 (PDF69)",
+      "explain": "Đọc đúng mảng giúp trình bày liền mạch mà không lẫn nội dung."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ cây lâu năm và trải nghiệm",
+    "prompt": "Nộp biểu đồ chè, kế hoạch, phiếu tìm hiểu và báo cáo phần thực hiện/quan sát; chọn một cây quả để nêu thuận lợi, khó khăn, đề xuất. Ghi nguồn/kì, ảnh được phép, phân biệt chưa thực hiện. Giáo viên đánh giá nội dung, căn cứ, hợp tác và kĩ năng, không chấm tự động câu mở.",
+    "source": "HG8, tr. 42–48; TQ8, tr. 60–67",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg8-42-1.svg",
+    "caption": "Cam sành – hình 1, sách ghi baohagiang.vn",
+    "source": "HG8",
+    "pdf": 42,
+    "bbox": [
+      46.0,
+      414.0,
+      267.0,
+      543.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG8.6",
+      "source_activity": "HG8, tr. 42; TQ8, tr. 60 (PDF63) · Kể cây lâu năm em biết và cây ăn quả phổ biến ở nơi sống; nghề này có vai trò, t",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.6",
+      "source_activity": "HG8, tr. 43; TQ8, tr. 61 (PDF64) · Nêu vai trò kinh tế, đời sống, môi trường và triển vọng của nghề; dẫn một ví dụ ",
+      "target": "doc-vai-tro",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.6",
+      "source_activity": "HG8, tr. 46 · Kể cây quả địa phương và loại trồng nhiều, có giá trị kinh tế; ghi nguồn/kì nếu ",
+      "target": "doc-cay-dia-phuong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.7",
+      "source_activity": "TQ8, tr. 66 (PDF69) · Trình bày phát triển, phân bố chè, cây quả, dược liệu, gỗ/cảnh quan; dùng bảng, ",
+      "target": "doc-phan-bo",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.6",
+      "source_activity": "HG8, tr. 47 · Mô tả nghề trồng cam, điều kiện khí hậu/đất thuận lợi và khó khăn. Lấy ví dụ ngh",
+      "target": "doc-nghe-cam",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.7",
+      "source_activity": "TQ8, tr. 67 (PDF70) · Nêu một số giải pháp bền vững, chọn ví dụ phù hợp cây và điều kiện địa phương; p",
+      "target": "doc-giai-phap",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.7",
+      "source_activity": "TQ8, tr. 67 (PDF70) · Dùng đúng bảng7.1 để vẽ sản lượng chè Yên Sơn, Hàm Yên, Sơn Dương, Na Hang2020/2",
+      "target": "bieu-do-che",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.6",
+      "source_activity": "HG8, tr. 47–48 · Tìm vườn trường hoặc nơi gần, thống nhất địa điểm, thời gian, số người, dụng cụ ",
+      "target": "lap-ke-hoach",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.6",
+      "source_activity": "HG8, tr. 48 · Thực hiện phần nhân giống, trồng hoặc chăm sóc phù hợp cây, địa điểm, thời gian ",
+      "target": "thuc-hien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.6",
+      "source_activity": "HG8, tr. 48 · Viết và trình bày báo cáo theo phiếu, phân biệt quan sát, lời người cung cấp và ",
+      "target": "trinh-bay",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.7",
+      "source_activity": "TQ8, tr. 67 (PDF70) · Giới thiệu mô hình cây lâu năm đã tham quan cho bạn/người thân với nguồn và sự đ",
+      "target": "quang-ba",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG8.6",
+      "source_activity": "HG8, tr. 48 · Tìm một cây quả phổ biến nơi sống, viết ngắn thuận lợi, khó khăn của nghề; đề xu",
+      "target": "thuan-loi-kho-khan",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Đọc15trang hai nguồn, contact và scan HG42–45,48; TQ65–70. Giữ bảng chè/cam/bưởi và toàn hoạt động thực hành/báo cáo.",
+    "Sửa tham chiếu chè6.1→7.1 theo nội dung; bưởi2019=1,9nghìn ha theo scan, không OCR1,8.",
+    "Cây dược liệu không là hướng dẫn chữa bệnh; mô tả thu hoạch không đổi thành lịch trồng; nhãn/chỉ dẫn địa lí cần văn bằng."
+  ]
+}

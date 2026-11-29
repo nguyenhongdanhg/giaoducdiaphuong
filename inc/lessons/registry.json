@@ -1592,6 +1592,39 @@
       "enabled": true,
       "topic_id": "L8-nonglam",
       "order": 9
+    },
+    {
+      "key": "l8-cong-nghiep",
+      "grade": 8,
+      "group": "L8-congnghiep",
+      "title": "Công nghiệp địa phương: điều kiện, cơ cấu và phân bố",
+      "asset_path": "/hoclieu/l8-cong-nghiep/",
+      "renderer": "structured",
+      "replace_title_pattern": "Công nghiệp địa phương: điều kiện, cơ cấu và phân bố",
+      "source_units": [
+        "TQ8.6"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L8-congnghiep",
+      "order": 10
+    },
+    {
+      "key": "l8-cay-lau-nam-trai-nghiem",
+      "grade": 8,
+      "group": "L8-trongcay",
+      "title": "Cây lâu năm và trải nghiệm nghề trồng cây ăn quả",
+      "asset_path": "/hoclieu/l8-cay-lau-nam-trai-nghiem/",
+      "renderer": "structured",
+      "replace_title_pattern": "Cây lâu năm và trải nghiệm nghề trồng cây ăn quả",
+      "source_units": [
+        "HG8.6",
+        "TQ8.7"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L8-trongcay",
+      "order": 11
     }
   ]
 }

@@ -1,0 +1,570 @@
+{
+  "schema": 2,
+  "key": "l8-cong-nghiep",
+  "grade": 8,
+  "title": "Công nghiệp địa phương: điều kiện, cơ cấu và phân bố",
+  "topic_id": "L8-congnghiep",
+  "category": "",
+  "subtitle": "Từ tài nguyên và lao động đến chuỗi giá trị, cơ cấu và dấu vết trên bản đồ nguồn.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ8",
+      "unit": "TQ8.6",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 8",
+      "pages": "53–59",
+      "pdf": [
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nêu điều kiện phát triển và phân bố công nghiệp; trình bày quy mô, cơ cấu, sản phẩm; dùng bảng, biểu đồ, bản đồ xác định ngành, khu/cụm; thu thập tư liệu giới thiệu một ngành có căn cứ.",
+          "source": "TQ8, tr. 53 (PDF56)"
+        },
+        {
+          "id": "pham-vi",
+          "type": "source_note",
+          "text": "Dữ liệu và địa bàn là tỉnh Tuyên Quang trước sáp nhập, chủ yếu2015–2021 và thông tin2022. Tên huyện/thành phố chỉ phạm vi nguồn cũ; không đổi huyện thành xã cùng tên, không coi danh sách nhà máy/khu công nghiệp là trạng thái hiện nay đã xác minh.",
+          "source": "TQ8, tr. 53–59 (PDF56–62)"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Kể ngành hoặc cơ sở công nghiệp em biết, nêu sản phẩm, nguồn thông tin; phân biệt đã quan sát, đã đọc và điều cần kiểm tra, không tự vào khu sản xuất.",
+          "source": "TQ8, tr. 53 (PDF56)"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "nhan-to",
+          "type": "table",
+          "head": [
+            "Nhóm",
+            "Thuận lợi, khó khăn theo nguồn"
+          ],
+          "rows": [
+            [
+              "Vị trí, giao thông",
+              "Vùng trung du–miền núi phía Bắc, quốc lộ2 khoảng 90 km trong phạm vi sách; liên kết miền núi, đồng bằng và đường sông. Vùng nội địa, xa cảng, cửa khẩu, trung tâm lớn; nguồn ghi không có đường sắt/hàng không ở thời điểm đó."
+            ],
+            [
+              "Tự nhiên, tài nguyên",
+              "Barit, mangan, antimon, sét, đá vôi; sông dốc và nước cho thuỷ điện; rừng/nguyên liệu cho chế biến gỗ. Tiềm năng không đồng nghĩa mọi nơi được khai thác."
+            ],
+            [
+              "Lao động",
+              "Nguồn nói cơ cấu tuổi lao động lớn, chất lượng dần cải thiện; chưa có bảng năm cụ thể để kết luận dân số vàng hiện tại."
+            ],
+            [
+              "Hạ tầng, vốn, công nghệ",
+              "Đường, điện, hạ tầng công nghiệp/thương mại, thu hút đầu tư, khoa học kĩ thuật; cần đối chiếu thời điểm cơ sở vận hành."
+            ],
+            [
+              "Thị trường, nguyên liệu, chính sách",
+              "Nhu cầu trong tỉnh, xuất khẩu, nguyên liệu nông nghiệp, cơ chế hỗ trợ; đây là phân tích nguồn, không khẳng định ưu đãi đang áp dụng."
+            ]
+          ],
+          "source": "TQ8, tr. 53–54 (PDF56–57)"
+        },
+        {
+          "id": "ha-tang-nguon",
+          "type": "p",
+          "text": "Sách kể quốc lộ2,2C,37,279, đường Hồ Chí Minh, một tuyến cao tốc nối trục đô thị–Yên Sơn; nêu340 km quốc lộ,392 km tỉnh lộ,947 km đường huyện,247 km đường đô thị. Các số thiếu kì kiểm kê và mô tả tuyến cần đối chiếu, không dùng làm độ dài mạng giao thông tỉnh mới hoặc chỉ dẫn đường đi.",
+          "source": "TQ8, tr. 54 (PDF57)"
+        },
+        {
+          "id": "doc-dieu-kien",
+          "type": "question",
+          "text": "Nêu điều kiện phát triển công nghiệp; chọn một ngành, giải thích vai trò của vị trí, nguyên liệu, lao động, hạ tầng, thị trường và khó khăn, không đồng nhất tiềm năng với kết quả.",
+          "source": "TQ8, tr. 54 (PDF57)"
+        },
+        {
+          "id": "quy-mo",
+          "type": "p",
+          "text": "Nguồn xem công nghiệp là động lực kinh tế–xã hội. Tỉ trọng trong cơ cấu kinh tế tăng từ 17,97% năm 2015 lên21,03% năm 2021. GRDP giá hiện hành tăng trong biểu đồ; đây là trị giá theo mức giá từng năm, không tự dùng để tính tăng trưởng thực khi chưa loại biến động giá.",
+          "source": "TQ8, tr. 54–55 (PDF57–58)"
+        },
+        {
+          "id": "grdp-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-58-1.svg",
+              "caption": "GRDP công nghiệp theo giá hiện hành2015–2021 – hình 6.1, Niên giám thống kê Tuyên Quang2021",
+              "source": "TQ8",
+              "pdf": 58,
+              "bbox": [
+                106.0,
+                114.0,
+                496.0,
+                316.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "grdp-bang",
+          "type": "table",
+          "head": [
+            "Năm",
+            "GRDP công nghiệp giá hiện hành(tỉ đồng)"
+          ],
+          "rows": [
+            [
+              "2015",
+              "3 877,2"
+            ],
+            [
+              "2017",
+              "4 569,8"
+            ],
+            [
+              "2018",
+              "5 214,3"
+            ],
+            [
+              "2020",
+              "7 542,5"
+            ],
+            [
+              "2021",
+              "7 852,9"
+            ]
+          ],
+          "source": "TQ8, tr. 55 (PDF58), hình6.1"
+        },
+        {
+          "id": "co-cau-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-58-2.svg",
+              "caption": "Cơ cấu nhóm ngành công nghiệp2015/2021 – hình 6.2, nguồn Niên giám thống kê Tuyên Quang",
+              "source": "TQ8",
+              "pdf": 58,
+              "bbox": [
+                90.0,
+                453.0,
+                518.0,
+                638.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "co-cau-bang",
+          "type": "table",
+          "head": [
+            "Nhóm ngành(%)",
+            "2015",
+            "2021"
+          ],
+          "rows": [
+            [
+              "Khai thác",
+              "17,3",
+              "3,9"
+            ],
+            [
+              "Chế biến",
+              "43,8",
+              "52,2"
+            ],
+            [
+              "Sản xuất, phân phối điện/nước theo chú giải nguồn",
+              "38,9",
+              "43,9"
+            ]
+          ],
+          "source": "TQ8, tr. 55 (PDF58), hình6.2"
+        },
+        {
+          "id": "co-cau",
+          "type": "p",
+          "text": "Nhóm chế biến tăng tỉ trọng, khai thác giảm, điện/nước theo chú giải tăng. Cần phân biệt tỉ trọng ngành trong nền kinh tế và cơ cấu nội bộ công nghiệp, không cộng hai loại tỉ lệ. Sản phẩm gỗ tinh chế, giấy, xi măng, dệt may được nguồn nêu có khả năng cạnh tranh.",
+          "source": "TQ8, tr. 55 (PDF58)"
+        },
+        {
+          "id": "che-bien",
+          "type": "p",
+          "text": "Nguồn nhấn chuỗi vùng nguyên liệu–sản xuất–chế biến–tiêu thụ, tăng công nghệ và giá trị, phát triển bền vững. Ví dụ nhà máy giấy An Hoà, chế biến gỗ Woodsland, đường Tuyên Quang, chè Sông Lô; ảnh là tư liệu nguồn, không xác nhận chủ sở hữu, công suất, môi trường hoặc vận hành hiện nay.",
+          "source": "TQ8, tr. 56 (PDF59)"
+        },
+        {
+          "id": "co-so-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-59-1.svg",
+              "caption": "Nhà máy chế biến gỗ Woodsland theo ảnh nguồn – hình 6.3",
+              "source": "TQ8",
+              "pdf": 59,
+              "bbox": [
+                151.0,
+                54.0,
+                417.0,
+                233.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-60-1.svg",
+              "caption": "Dây chuyền Công ti Cổ phần Giấy An Hoà theo nguồn – hình 6.4",
+              "source": "TQ8",
+              "pdf": 60,
+              "bbox": [
+                203.0,
+                132.0,
+                407.0,
+                275.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-60-2.svg",
+              "caption": "Dây chuyền Công ti Giày da Phúc Sinh theo nguồn – hình 6.5",
+              "source": "TQ8",
+              "pdf": 60,
+              "bbox": [
+                203.0,
+                322.0,
+                407.0,
+                465.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "thuy-dien-2022",
+          "type": "source_note",
+          "text": "Năm2022, sách nêu bốn dự án đang hoạt động, tổng444MW: Tuyên Quang, ICT Chiêm Hoá, Sông Lô8A, Sông Lô8B. Giữ mốc và phạm vi nguồn; công suấtMW không phải sản lượng điện hoặc doanh thu, không tự cộng với nhà máy ngoài danh mục để tạo hiện trạng.",
+          "source": "TQ8, tr. 56 (PDF59)"
+        },
+        {
+          "id": "san-pham-bang",
+          "type": "table",
+          "head": [
+            "Sản phẩm",
+            "Đơn vị theo bảng",
+            "2015",
+            "2017",
+            "2020",
+            "2021"
+          ],
+          "rows": [
+            [
+              "Đá xây dựng",
+              "Triệu m³",
+              "3,9",
+              "2,6",
+              "3,4",
+              "5,0"
+            ],
+            [
+              "Xi măng",
+              "Nghìn tấn",
+              "864,1",
+              "789,3",
+              "1 208,0",
+              "1 246,7"
+            ],
+            [
+              "Giấy",
+              "Nghìn tấn",
+              "7,2",
+              "9,1",
+              "7,9",
+              "11,1"
+            ],
+            [
+              "May xuất khẩu",
+              "Triệu cái",
+              "16,6",
+              "10,9",
+              "15,9",
+              "21,7"
+            ],
+            [
+              "Chè chế biến xuất khẩu",
+              "Nghìn tấn",
+              "5,9",
+              "4,5",
+              "4,2",
+              "2,8"
+            ],
+            [
+              "Điện thương phẩm",
+              "Triệu kw (nguồn in, chờ kiểm tra đơn vị)",
+              "640,4",
+              "739,9",
+              "1 053,0",
+              "1 151,3"
+            ]
+          ],
+          "source": "TQ8, tr. 56 (PDF59), bảng6.1, dẫn Niên giám thống kê Tuyên Quang2021"
+        },
+        {
+          "id": "don-vi-dien",
+          "type": "source_note",
+          "text": "Bảng điện thương phẩm in “Triệu kw”, trong khi công suất và điện năng là khái niệm khác nhau. Chưa đối chiếu niên giám gốc nên không âm thầm đổi đơn vị hoặc dùng hàng này chấm bài tính điện năng; giữ giá trị và ghi chờ xác minh.",
+          "source": "TQ8, tr. 56 (PDF59)"
+        },
+        {
+          "id": "dinh-huong-nghe",
+          "type": "p",
+          "text": "Nguồn ưu tiên chế biến nông/lâm sản, vật liệu xây dựng, kim loại, hỗ trợ, cơ khí, điện tử, may mặc; tiểu thủ công nghiệp có chè, mây tre, mộc mĩ nghệ, thổ cẩm, vật liệu, sửa chữa. Đầu tư mở rộng, đổi mới công nghệ được nêu như hướng phát triển, không coi mọi cơ sở đều đã đạt công nghệ cao.",
+          "source": "TQ8, tr. 57 (PDF60)"
+        },
+        {
+          "id": "khu-cum",
+          "type": "table",
+          "head": [
+            "Loại",
+            "Tên, địa bàn theo sách"
+          ],
+          "rows": [
+            [
+              "Khu công nghiệp",
+              "Long Bình An; Sơn Nam."
+            ],
+            [
+              "Cụm công nghiệp",
+              "Khuôn Phươn(Na Hang), An Thịnh(Chiêm Hoá), Tân Thành(Hàm Yên), Thắng Quân(Yên Sơn), Phúc Ứng và Ninh Lai–Thiện Kế(Sơn Dương)."
+            ]
+          ],
+          "source": "TQ8, tr. 57 (PDF60), địa bàn trước sáp nhập"
+        },
+        {
+          "id": "ban-do-cong-nghiep",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-61-1.svg",
+              "caption": "Bản đồ công nghiệp Tuyên Quang trong sách – hình 6.6; ranh giới, cơ sở theo thời điểm nguồn",
+              "source": "TQ8",
+              "pdf": 61,
+              "bbox": [
+                53.0,
+                84.0,
+                513.0,
+                679.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-phat-trien",
+          "type": "question",
+          "text": "Từ bảng6.1, hình 6.1,6.2, ảnh và bản đồ, trình bày phát triển, phân bố công nghiệp. Phân biệt quy mô giá hiện hành, tỉ trọng và sản lượng từng sản phẩm; đánh dấu đơn vị chưa chắc.",
+          "source": "TQ8, tr. 59 (PDF62)"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "doc-ban-do",
+          "type": "question",
+          "text": "Đọc hình 6.6, xác định tương đối sản phẩm và khu/cụm theo chú giải. Không lấy ranh giới trên bản đồ cũ làm địa giới hiện hành hoặc coi kí hiệu là ranh giới đất dự án.",
+          "source": "TQ8, tr. 59 (PDF62)"
+        },
+        {
+          "id": "ghep-dieu-kien",
+          "type": "table",
+          "head": [
+            "Ngành trong bài",
+            "Điều kiện để lựa chọn, giải thích"
+          ],
+          "rows": [
+            [
+              "Thuỷ điện",
+              "Sông dốc, lượng nước."
+            ],
+            [
+              "Vật liệu xây dựng",
+              "Sét, đá vôi."
+            ],
+            [
+              "Dệt may, da giày",
+              "Lao động, thị trường."
+            ],
+            [
+              "Chế biến nông/lâm sản",
+              "Nguyên liệu trồng trọt, chăn nuôi, thuỷ sản và rừng/gỗ; có thể liên quan nhiều điều kiện."
+            ],
+            [
+              "Cơ khí, điện tử, kim loại",
+              "Nhu cầu sản xuất, khoáng sản kim loại, chính sách/thu hút công nghệ."
+            ]
+          ],
+          "source": "TQ8, tr. 59 (PDF62), biên tập bảng A/B"
+        },
+        {
+          "id": "ghep-giai-thich",
+          "type": "question",
+          "text": "Ghép các ngành với điều kiện bảngA/B nguồn và giải thích. Chế biến nông/lâm sản có thể gắn cả phương án nguyên liệu nông nghiệp và rừng/gỗ; không ép mô hình một–một khi có nhiều điều kiện đúng.",
+          "source": "TQ8, tr. 59 (PDF62)"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "nganh-tiem-nang",
+          "type": "question",
+          "text": "Sưu tầm, giới thiệu một ngành em cho có tiềm năng: lợi thế, hiện trạng có nguồn/kì, biện pháp, môi trường và giới hạn thông tin. Có thể chọn ngành khác ví dụ; không cần tự vào nhà máy hoặc dùng số 2021 làm hiện trạng.",
+          "source": "TQ8, tr. 59 (PDF62)"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-grdp",
+      "type": "single",
+      "q": "Biểu đồ ghi GRDP giá hiện hành. Cách đọc nào phù hợp?",
+      "options": [
+        "Trị giá theo giá từng năm, chưa tự suy ra tăng trưởng thực",
+        "Chắc chắn mọi tăng là do sản lượng thực",
+        "Là số việc làm trong nhà máy"
+      ],
+      "answer": 0,
+      "source": "TQ8, tr. 55 (PDF58), hình6.1",
+      "explain": "Giá hiện hành chịu cả biến động giá và lượng."
+    },
+    {
+      "id": "quiz-co-cau",
+      "type": "tf",
+      "q": "Đọc cơ cấu2015–2021.",
+      "items": [
+        "Khai thác tăng tỉ trọng theo hình 6.2.",
+        "Chế biến tăng tỉ trọng theo hình 6.2."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "TQ8, tr. 55 (PDF58)",
+      "explain": "Khai thác17,3→3,9%; chế biến43,8→52,2%."
+    },
+    {
+      "id": "quiz-che-bien",
+      "type": "multiple",
+      "q": "Những điều kiện nào có thể hỗ trợ chế biến nông/lâm sản theo bài?",
+      "options": [
+        "Nguyên liệu nông nghiệp, thuỷ sản",
+        "Nguồn rừng/gỗ được quản lí",
+        "Chỉ cần màu kí hiệu trên bản đồ"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ8, tr. 59 (PDF62), bảng ghép A/B",
+      "explain": "Một ngành có thể gắn nhiều điều kiện, cần giải thích phạm vi."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ ngành công nghiệp",
+    "prompt": "Nộp phiếu đọc biểu đồ/bản đồ, bảng ghép có giải thích và bài giới thiệu ngành có tiềm năng với nguồn/kì; ghi điểm chưa xác minh. Giáo viên nhận xét, không tự động chấm câu mở.",
+    "source": "TQ8, tr. 53–59",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq8-59-1.svg",
+    "caption": "Nhà máy chế biến gỗ Woodsland theo ảnh nguồn – hình 6.3",
+    "source": "TQ8",
+    "pdf": 59,
+    "bbox": [
+      151.0,
+      54.0,
+      417.0,
+      233.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ8.6",
+      "source_activity": "TQ8, tr. 53 (PDF56) · Kể ngành hoặc cơ sở công nghiệp em biết, nêu sản phẩm, nguồn thông tin; phân biệ",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.6",
+      "source_activity": "TQ8, tr. 54 (PDF57) · Nêu điều kiện phát triển công nghiệp; chọn một ngành, giải thích vai trò của vị ",
+      "target": "doc-dieu-kien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.6",
+      "source_activity": "TQ8, tr. 59 (PDF62) · Từ bảng6.1, hình 6.1,6.2, ảnh và bản đồ, trình bày phát triển, phân bố công nghiệ",
+      "target": "doc-phat-trien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.6",
+      "source_activity": "TQ8, tr. 59 (PDF62) · Đọc hình 6.6, xác định tương đối sản phẩm và khu/cụm theo chú giải. Không lấy ran",
+      "target": "doc-ban-do",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.6",
+      "source_activity": "TQ8, tr. 59 (PDF62) · Ghép các ngành với điều kiện bảngA/B nguồn và giải thích. Chế biến nông/lâm sản ",
+      "target": "ghep-giai-thich",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.6",
+      "source_activity": "TQ8, tr. 59 (PDF62) · Sưu tầm, giới thiệu một ngành em cho có tiềm năng: lợi thế, hiện trạng có nguồn/",
+      "target": "nganh-tiem-nang",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Đọc toàn OCR56–62, contact và scan58–62; phục hồi bảng, trị số biểu đồ, chú giải.",
+    "Giữ đơn vị điện bảng nguồn chờ niên giám, không tự sửa bằng suy đoán.",
+    "Khu/cụm, nhà máy và giao thông là theo thời điểm nguồn, chưa xác nhận trạng thái hiện nay."
+  ]
+}

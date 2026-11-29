@@ -1,7 +1,7 @@
 <?php
 require __DIR__.'/../inc/learning.php';
 function g8check($ok,$m){if(!$ok)throw new RuntimeException($m);}
-$keys=['l8-nhac-cu-truyen-thong','l8-phong-tuc-tap-quan','l8-hoa-van-trang-phuc','l8-lich-su-the-ki-xvi-1918','l8-nhan-vat-lich-su','l8-ca-khuc-que-huong','l8-tu-nhien-tai-nguyen','l8-truyen-thong-du-lich','l8-nong-lam-thuy-san'];$units=[];$photos=0;$questions=0;
+$keys=['l8-nhac-cu-truyen-thong','l8-phong-tuc-tap-quan','l8-hoa-van-trang-phuc','l8-lich-su-the-ki-xvi-1918','l8-nhan-vat-lich-su','l8-ca-khuc-que-huong','l8-tu-nhien-tai-nguyen','l8-truyen-thong-du-lich','l8-nong-lam-thuy-san','l8-cong-nghiep','l8-cay-lau-nam-trai-nghiem'];$units=[];$photos=0;$questions=0;
 foreach($keys as $key){
  $e=digital_lesson($key);$l=learning_data($key);g8check($e['grade']===8,'Registry');$units=array_merge($units,$e['source_units']);$ids=[];$images=[];
  foreach($l['sections']as $s)foreach($s['blocks']as $b){g8check(!isset($ids[$b['id']]),'Unique block');$ids[$b['id']]=true;foreach($b['items']??[]as $i)if(isset($i['path']))$images[$i['path']]=$i;}
@@ -24,6 +24,12 @@ if($key==='l8-hoa-van-trang-phuc')g8check(count($l['coverage'])===7,'Dress activ
   foreach($l['sections']as $sec)foreach($sec['blocks']as $b)if($b['id']==='danh-muc-tham-khao')g8check(count($b['rows'])===31,'Complete directory');
  }
 
+ if($key==='l8-cay-lau-nam-trai-nghiem'){
+  $bs=[];foreach($l['sections']as $sec)foreach($sec['blocks']as $b)$bs[$b['id']]=$b;
+  g8check($bs['bang-buoi']['rows'][0][2]==='1,9','Pomelo2019 scan value');
+  g8check(count($l['sources'])===2&&count($images)===16,'Merged scopes retain figures');
+ }
+
 }
-g8check($photos===84&&$questions===31,'Exact selected media and question inventory');
-sort($units);g8check($units===['HG8.1','HG8.2','HG8.3','HG8.4','HG8.5','TQ8.1','TQ8.2','TQ8.3','TQ8.4','TQ8.5'],'Partial source coverage');g8check(!digital_grade_release(8),'Incomplete grade remains gated');echo "PASS grade8 partial:10 units,$photos crops,$questions questions;full grade remains gated\n";
+g8check($photos===106&&$questions===38,'Exact selected media and question inventory');
+sort($units);g8check($units===['HG8.1','HG8.2','HG8.3','HG8.4','HG8.5','HG8.6','TQ8.1','TQ8.2','TQ8.3','TQ8.4','TQ8.5','TQ8.6','TQ8.7'],'Partial source coverage');g8check(!digital_grade_release(8),'Incomplete grade remains gated');echo "PASS grade8 partial:13 units,$photos crops,$questions questions;full grade remains gated\n";
