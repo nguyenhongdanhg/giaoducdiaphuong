@@ -3,7 +3,7 @@ require __DIR__.'/_bootstrap.php';
 require_role(['admin','bien_tap','kiem_duyet']);
 if ($_SERVER['REQUEST_METHOD']==='POST') admin_verify_csrf();
 require __DIR__.'/_uploads.php';
-admin_header('Media & tài nguyên','media');
+admin_header('Kho tệp đa phương tiện','media');
 
 $msg = null; $err = null;
 // Upload file
