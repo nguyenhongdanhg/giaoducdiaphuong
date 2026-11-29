@@ -1,0 +1,96 @@
+{
+  "lesson": "l4-khi-hau",
+  "images": [
+    {
+      "path": "assets/hg4-14-1.svg",
+      "caption": "Minh hoạ tình huống Thần mưa, Ly và Páo",
+      "source": "HG4",
+      "pdf": 14,
+      "bbox": [
+        212.52,
+        540.57,
+        475.18,
+        703.38
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-16-1.svg",
+      "caption": "Mưa lũ tháng 6/2018 tại thành phố Hà Giang trước sáp nhập",
+      "source": "HG4",
+      "pdf": 16,
+      "bbox": [
+        73.7,
+        100.97,
+        471.33,
+        366.91
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-16-2.svg",
+      "caption": "Băng giá tháng 2/2022 tại Cao Mã Pờ, nay thuộc Tùng Vài",
+      "source": "HG4",
+      "pdf": 16,
+      "bbox": [
+        65.84,
+        412.75,
+        476.54,
+        662.28
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-17-1.svg",
+      "caption": "Sạt lở trên tuyến Sủng Máng – Lũng Phìn, ngày 5/7/2023",
+      "source": "HG4",
+      "pdf": 17,
+      "bbox": [
+        79.37,
+        267.2,
+        491.03,
+        523.39
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-18-1.svg",
+      "caption": "Lược đồ khí hậu trong phạm vi Hà Giang cũ",
+      "source": "HG4",
+      "pdf": 18,
+      "bbox": [
+        68.37,
+        89.29,
+        473.49,
+        570.75
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-19-1.svg",
+      "caption": "Mưa lũ, sạt lở năm 2017 trong tư liệu",
+      "source": "HG4",
+      "pdf": 19,
+      "bbox": [
+        80.7,
+        350.0,
+        292.48,
+        513.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-19-2.svg",
+      "caption": "Mưa lũ tại Yên Minh tháng 9/2019 trong tư liệu",
+      "source": "HG4",
+      "pdf": 19,
+      "bbox": [
+        284.88,
+        350.12,
+        489.4,
+        513.21
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

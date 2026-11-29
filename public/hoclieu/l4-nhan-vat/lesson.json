@@ -1,0 +1,429 @@
+{
+  "schema": 2,
+  "key": "l4-nhan-vat",
+  "grade": 4,
+  "title": "Những nhân vật lịch sử trên Cao nguyên đá",
+  "topic_id": "L4-nhanvat",
+  "category": "",
+  "subtitle": "Đọc chuyện lịch sử, hiểu lòng yêu nước và trách nhiệm.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG4",
+      "unit": "HG4.3",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 4",
+      "pages": "21–28",
+      "pdf": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Kể được những đóng góp của Sùng Mí Chảng, Vương Chí Sình và Sùng Dúng Lù; thể hiện lòng biết ơn, trân trọng lịch sử và vận dụng cách sống nhân ái, có trách nhiệm.",
+          "source": "HG4, tr. 21–28"
+        },
+        {
+          "id": "mo-duong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg4-21-1.svg",
+              "caption": "Phá đá mở đường Hạnh Phúc, 1959–1965",
+              "source": "HG4",
+              "pdf": 21,
+              "bbox": [
+                97.6,
+                485.58,
+                303.52,
+                643.22
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-21-2.svg",
+              "caption": "Con đường Hạnh Phúc trong ảnh tư liệu",
+              "source": "HG4",
+              "pdf": 21,
+              "bbox": [
+                339.42,
+                485.58,
+                472.61,
+                643.13
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-22-1.svg",
+              "caption": "Nghĩa trang thanh niên xung phong trong tư liệu",
+              "source": "HG4",
+              "pdf": 22,
+              "bbox": [
+                68.31,
+                86.05,
+                330.2,
+                209.86
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-22-2.svg",
+              "caption": "Niềm vui được mùa",
+              "source": "HG4",
+              "pdf": 22,
+              "bbox": [
+                344.29,
+                81.0,
+                447.65,
+                214.58
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Ảnh nào thể hiện sự hi sinh, ảnh nào thể hiện niềm vui, hạnh phúc? Tìm hiểu các nhân vật lịch sử giúp em điều gì?",
+          "source": "HG4, tr. 21–22"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "sung-mi-chang",
+          "type": "p",
+          "text": "Sùng Mí Chảng (1884–1912) là người Mông ở Sì Phài, Đồng Văn. Chứng kiến cảnh đồng bào khổ cực dưới ách cai trị của thực dân Pháp, năm 1911 ông tập hợp nghĩa quân chống Pháp, lấy núi Tù Sán làm căn cứ. Nghĩa quân tự trang bị súng kíp, dao, cuốc, gậy, cung nỏ và quy tụ lực lượng yêu nước. Do có tay sai trà trộn, lực lượng gặp tổn thất; ông hi sinh năm 1912. Di tích lưu niệm ở núi Tù Sán là nơi nhắc nhớ truyền thống yêu nước.",
+          "source": "HG4, tr. 22–23"
+        },
+        {
+          "id": "khoi-nghia",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg4-22-3.svg",
+              "caption": "Minh hoạ khởi nghĩa Sùng Mí Chảng",
+              "source": "HG4",
+              "pdf": 22,
+              "bbox": [
+                108.74,
+                488.81,
+                433.19,
+                685.74
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-sung-mi-chang",
+          "type": "question",
+          "text": "Sùng Mí Chảng quê ở đâu? Vì sao tập hợp đồng bào, chọn địa bàn nào hoạt động và đạt kết quả gì? Vì sao chọn nơi đó làm căn cứ? Tìm hiểu ý nghĩa di tích lưu niệm; em học được điều gì từ ông?",
+          "source": "HG4, tr. 23"
+        },
+        {
+          "id": "vuong-chi-sinh",
+          "type": "p",
+          "text": "Vương Chí Sình, còn gọi là Vương Chí Thành, sinh năm 1885 ở Sà Phìn, là con của Vương Chính Đức. Ông cùng cha tập hợp người Mông chống Pháp; sau Cách mạng tháng Tám năm 1945 đi theo Đảng và Bác Hồ. Bác Hồ đặt tên Vương Chí Thành, tặng thanh đoản đao mang lời nhắc về lòng trung thành với đất nước, không chịu nô lệ. Ông đóng góp cho chính quyền cách mạng trong Tuần lễ vàng, được bầu đại biểu Quốc hội khoá I năm 1946 và khoá II năm 1960; được truy tặng Huân chương Đại đoàn kết dân tộc năm 2006.",
+          "source": "HG4, tr. 24"
+        },
+        {
+          "id": "tai-san-can-doi-chieu",
+          "type": "source_note",
+          "text": "HG4 tr. 24 ghi mức đóng góp “22 triệu đồng bạc trắng và 9 kg vàng”. Đây là số liệu trong sách cần đối chiếu thêm tư liệu lịch sử; không dùng để lập đáp án chấm tự động hoặc quy đổi thành tiền hiện nay.",
+          "source": "HG4, tr. 24"
+        },
+        {
+          "id": "vuong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg4-24-1.svg",
+              "caption": "Chân dung Vương Chí Sình",
+              "source": "HG4",
+              "pdf": 24,
+              "bbox": [
+                73.35,
+                342.42,
+                227.51,
+                520.94
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-24-2.svg",
+              "caption": "Khu Nhà Vương ở Sà Phìn",
+              "source": "HG4",
+              "pdf": 24,
+              "bbox": [
+                240.11,
+                342.42,
+                473.64,
+                525.45
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "sa-phin",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Địa điểm Sà Phìn tiếp tục thuộc xã Sà Phìn sau sắp xếp; tên huyện Đồng Văn trong tư liệu lịch sử không dùng như cấp hành chính hiện tại.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, khoản 46",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "hoi-vuong",
+          "type": "question",
+          "text": "Ông là ai, có những đóng góp và trọng trách nào? Vì sao có tên Vương Chí Thành? Đóng vai hướng dẫn viên giới thiệu Khu Nhà Vương, ghi nguồn thông tin.",
+          "source": "HG4, tr. 24–25"
+        },
+        {
+          "id": "sung-dung-lu",
+          "type": "p",
+          "text": "Sùng Dúng Lù (1926–1999) từng là cán bộ xã Vần Chải. Trong bối cảnh đồng bào trên Cao nguyên đá chịu nạn thuốc phiện và thổ phỉ vào những năm 1950–1960, ông quyết tâm vận động nhóm Vàng Vạn Ly ra hàng. Sau khi xin ý kiến cấp trên, vợ chồng ông thuyết phục Sùng Thị Chúa, vợ Vạn Ly, cùng giúp đỡ. Ông theo bà vào hang, bình tĩnh trước nguy hiểm và kiên trì giải thích, đưa gần hai mươi người cùng Vạn Ly ra đầu hàng. Ngày 1/1/1976, ông được phong tặng danh hiệu Anh hùng Lực lượng vũ trang nhân dân.",
+          "source": "HG4, tr. 25–26"
+        },
+        {
+          "id": "sung-dung-lu-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg4-25-1.svg",
+              "caption": "Anh hùng Sùng Dúng Lù — ảnh tư liệu gia đình",
+              "source": "HG4",
+              "pdf": 25,
+              "bbox": [
+                277.96,
+                311.82,
+                489.53,
+                560.4
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-26-1.svg",
+              "caption": "Minh hoạ Sùng Dúng Lù vào hang vận động thổ phỉ",
+              "source": "HG4",
+              "pdf": 26,
+              "bbox": [
+                192.76,
+                79.31,
+                476.71,
+                278.27
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "van-chai",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Địa bàn xã Vần Chải trong câu chuyện nay thuộc xã Yên Minh. Không đồng nhất xã Yên Minh mới với toàn bộ huyện Yên Minh trước sáp nhập.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, khoản 57",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "dong-vai",
+          "type": "question",
+          "text": "Phân vai người dẫn chuyện, Sùng Dúng Lù, Vạn Ly, vợ và hai con trai; chuẩn bị trong 5 phút, diễn tình huống vận động. Thảo luận hoàn cảnh, động cơ, nguy hiểm có thể gặp; sự đồng ý của cấp trên, hiểu biết về đối phương và niềm tin có vai trò gì? Nhận xét bản lĩnh và cách thuyết phục.",
+          "source": "HG4, tr. 26–27"
+        },
+        {
+          "id": "cau-hoi-mo",
+          "type": "question",
+          "text": "Sách đặt câu hỏi vì sao viên đạn bắn trượt: đây là câu hỏi suy nghĩ, đoạn đọc không đủ căn cứ xác định nguyên nhân. Em khâm phục điều gì, có cách làm nào khác và học được gì sau đóng vai? Tra cứu con đường mang tên Sùng Dúng Lù, ghi tên phường hiện tại cùng nguồn; chưa có căn cứ thì ghi cần xác minh.",
+          "source": "HG4, tr. 27"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "thao-luan",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg4-28-1.svg",
+              "caption": "Minh hoạ thảo luận nhóm",
+              "source": "HG4",
+              "pdf": 28,
+              "bbox": [
+                246.24,
+                79.37,
+                476.84,
+                234.47
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "so-sanh",
+          "type": "question",
+          "text": "Em yêu thích nhân vật nào, vì sao? Có điểm nào em băn khoăn? Nếu sống cùng thời, em sẽ hành động thế nào? Nêu bài học chung từ ba câu chuyện.",
+          "source": "HG4, tr. 27–28"
+        },
+        {
+          "id": "tim-tu",
+          "type": "question",
+          "text": "Tìm từ trong đoạn đọc để hoàn thành các ý: Sùng Mí Chảng chứng kiến cảnh đồng bào… dưới ách…; Vương Chí Sình cùng cha… người Mông…; Sùng Dúng Lù ngày đêm… và quyết tâm…. Dùng kết quả để nêu biểu hiện yêu thương, nhân ái, trách nhiệm.",
+          "source": "HG4, tr. 28"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "tinh-huong",
+          "type": "question",
+          "text": "Thế nào là sống yêu thương, có trách nhiệm? Em làm gì khi người thân ốm mệt, bạn có chuyện buồn, hoặc bạn trượt ngã khiến đồ đạc rơi? Liên hệ với phẩm chất em học được từ nhân vật.",
+          "source": "HG4, tr. 28"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-nhan-vat",
+      "type": "single",
+      "q": "Ai gắn với cuộc vận động Vàng Vạn Ly ra đầu hàng trong đoạn đọc?",
+      "options": [
+        "Sùng Dúng Lù",
+        "Vương Chí Sình",
+        "Sùng Mí Chảng"
+      ],
+      "answer": 0,
+      "source": "HG4, tr. 25–26",
+      "explain": "Câu chuyện kể về bản lĩnh và cách vận động của Sùng Dúng Lù."
+    },
+    {
+      "id": "quiz-pham-chat",
+      "type": "multiple",
+      "q": "Những việc nào thể hiện trách nhiệm với người khác?",
+      "options": [
+        "Giúp người thân khi mệt",
+        "Lắng nghe bạn buồn",
+        "Thờ ơ với bạn bị ngã"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG4, tr. 28",
+      "explain": "Liên hệ bài học nhân ái với việc làm cụ thể, phù hợp khả năng."
+    }
+  ],
+  "assignment": {
+    "title": "Thẻ nhân vật lịch sử",
+    "prompt": "Chọn một nhân vật; ghi việc làm, mốc thời gian có nguồn, điều học được và một hành động của em. Không dùng số liệu đóng góp đang chờ đối chiếu làm kết luận mới.",
+    "source": "HG4, tr. 21–28",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg4-21-2.svg",
+    "caption": "Con đường Hạnh Phúc trong ảnh tư liệu",
+    "source": "HG4",
+    "pdf": 21,
+    "bbox": [
+      339.42,
+      485.58,
+      472.61,
+      643.13
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG4.3",
+      "source_activity": "HG4, tr. 21–22 · Ảnh nào thể hiện sự hi sinh, ảnh nào thể hiện niềm vui, hạnh phúc? Tìm hiểu các ",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.3",
+      "source_activity": "HG4, tr. 23 · Sùng Mí Chảng quê ở đâu? Vì sao tập hợp đồng bào, chọn địa bàn nào hoạt động và ",
+      "target": "hoi-sung-mi-chang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.3",
+      "source_activity": "HG4, tr. 24–25 · Ông là ai, có những đóng góp và trọng trách nào? Vì sao có tên Vương Chí Thành? ",
+      "target": "hoi-vuong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.3",
+      "source_activity": "HG4, tr. 26–27 · Phân vai người dẫn chuyện, Sùng Dúng Lù, Vạn Ly, vợ và hai con trai; chuẩn bị tr",
+      "target": "dong-vai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.3",
+      "source_activity": "HG4, tr. 27 · Sách đặt câu hỏi vì sao viên đạn bắn trượt: đây là câu hỏi suy nghĩ, đoạn đọc kh",
+      "target": "cau-hoi-mo",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.3",
+      "source_activity": "HG4, tr. 27–28 · Em yêu thích nhân vật nào, vì sao? Có điểm nào em băn khoăn? Nếu sống cùng thời,",
+      "target": "so-sanh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.3",
+      "source_activity": "HG4, tr. 28 · Tìm từ trong đoạn đọc để hoàn thành các ý: Sùng Mí Chảng chứng kiến cảnh đồng bà",
+      "target": "tim-tu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.3",
+      "source_activity": "HG4, tr. 28 · Thế nào là sống yêu thương, có trách nhiệm? Em làm gì khi người thân ốm mệt, bạn",
+      "target": "tinh-huong",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Mức tài sản trong Tuần lễ vàng và nguyên nhân đạn bắn trượt không đưa vào chấm tự động."
+  ]
+}

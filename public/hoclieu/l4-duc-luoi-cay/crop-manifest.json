@@ -1,0 +1,291 @@
+{
+  "lesson": "l4-duc-luoi-cay",
+  "images": [
+    {
+      "path": "assets/hg4-42-1.svg",
+      "caption": "Lưỡi cày thủ công",
+      "source": "HG4",
+      "pdf": 42,
+      "bbox": [
+        113.47,
+        494.23,
+        218.97,
+        616.48
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-42-2.svg",
+      "caption": "Lưỡi cày đúc công nghiệp",
+      "source": "HG4",
+      "pdf": 42,
+      "bbox": [
+        326.48,
+        494.23,
+        421.53,
+        615.07
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-43-1.svg",
+      "caption": "Chảo gang có thể tái sử dụng làm nguyên liệu",
+      "source": "HG4",
+      "pdf": 43,
+      "bbox": [
+        270.26,
+        350.83,
+        490.88,
+        497.89
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-43-2.svg",
+      "caption": "Than chuẩn bị cho lò",
+      "source": "HG4",
+      "pdf": 43,
+      "bbox": [
+        109.84,
+        535.22,
+        256.77,
+        681.56
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-43-3.svg",
+      "caption": "Gang được đưa vào lò",
+      "source": "HG4",
+      "pdf": 43,
+      "bbox": [
+        309.69,
+        536.61,
+        460.27,
+        680.17
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-44-1.svg",
+      "caption": "Kéo bễ",
+      "source": "HG4",
+      "pdf": 44,
+      "bbox": [
+        71.28,
+        95.55,
+        267.78,
+        278.86
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-44-2.svg",
+      "caption": "Rót gang nóng chảy vào khuôn",
+      "source": "HG4",
+      "pdf": 44,
+      "bbox": [
+        271.84,
+        97.04,
+        475.28,
+        280.36
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-44-3.svg",
+      "caption": "Dỡ khuôn",
+      "source": "HG4",
+      "pdf": 44,
+      "bbox": [
+        70.89,
+        305.31,
+        269.8,
+        488.58
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-44-4.svg",
+      "caption": "Chỉnh sửa, tạo hình",
+      "source": "HG4",
+      "pdf": 44,
+      "bbox": [
+        274.99,
+        305.31,
+        475.31,
+        488.58
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-44-5.svg",
+      "caption": "Để nguội",
+      "source": "HG4",
+      "pdf": 44,
+      "bbox": [
+        66.43,
+        509.79,
+        272.29,
+        676.56
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-44-6.svg",
+      "caption": "Sản phẩm",
+      "source": "HG4",
+      "pdf": 44,
+      "bbox": [
+        270.74,
+        511.89,
+        476.76,
+        676.66
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-45-1.svg",
+      "caption": "Canh tác trên nương đá — ảnh Chu Việt Bắc",
+      "source": "HG4",
+      "pdf": 45,
+      "bbox": [
+        205.9,
+        372.43,
+        490.79,
+        568.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-46-1.svg",
+      "caption": "Đi cày cùng cha",
+      "source": "HG4",
+      "pdf": 46,
+      "bbox": [
+        205.41,
+        79.37,
+        476.67,
+        278.32
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-46-2.svg",
+      "caption": "Các vật liệu trong câu hỏi nguồn",
+      "source": "HG4",
+      "pdf": 46,
+      "bbox": [
+        81.28,
+        603.65,
+        186.85,
+        659.57
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-46-3.svg",
+      "caption": "Tư liệu minh hoạ, trang 46, hình 3",
+      "source": "HG4",
+      "pdf": 46,
+      "bbox": [
+        211.3,
+        603.65,
+        330.3,
+        661.28
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-46-4.svg",
+      "caption": "Tư liệu minh hoạ, trang 46, hình 4",
+      "source": "HG4",
+      "pdf": 46,
+      "bbox": [
+        347.96,
+        603.65,
+        467.1,
+        661.28
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-47-1.svg",
+      "caption": "Các vật liệu trong câu hỏi nguồn",
+      "source": "HG4",
+      "pdf": 47,
+      "bbox": [
+        89.85,
+        83.87,
+        206.63,
+        144.62
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-47-2.svg",
+      "caption": "Tư liệu minh hoạ, trang 47, hình 2",
+      "source": "HG4",
+      "pdf": 47,
+      "bbox": [
+        220.37,
+        83.87,
+        349.57,
+        145.27
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-47-3.svg",
+      "caption": "Tư liệu minh hoạ, trang 47, hình 3",
+      "source": "HG4",
+      "pdf": 47,
+      "bbox": [
+        361.73,
+        83.87,
+        481.68,
+        145.02
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-47-4.svg",
+      "caption": "Tư liệu minh hoạ, trang 47, hình 4",
+      "source": "HG4",
+      "pdf": 47,
+      "bbox": [
+        91.94,
+        168.87,
+        204.54,
+        232.37
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-47-5.svg",
+      "caption": "Tư liệu minh hoạ, trang 47, hình 5",
+      "source": "HG4",
+      "pdf": 47,
+      "bbox": [
+        219.72,
+        168.87,
+        350.22,
+        234.62
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-47-6.svg",
+      "caption": "Tư liệu minh hoạ, trang 47, hình 6",
+      "source": "HG4",
+      "pdf": 47,
+      "bbox": [
+        360.18,
+        168.87,
+        483.23,
+        232.82
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

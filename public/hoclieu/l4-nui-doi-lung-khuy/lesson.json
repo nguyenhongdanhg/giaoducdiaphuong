@@ -1,0 +1,354 @@
+{
+  "schema": 2,
+  "key": "l4-nui-doi-lung-khuy",
+  "grade": 4,
+  "title": "Núi Đôi và hang Lùng Khúy",
+  "topic_id": "L4-canhdep",
+  "category": "",
+  "subtitle": "Khám phá cảnh quan và những câu chuyện dân gian.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG4",
+      "unit": "HG4.4",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 4",
+      "pages": "29–35",
+      "pdf": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận biết vị trí, đặc điểm và giá trị của hai danh thắng; rèn kể chuyện, đọc và thuyết trình; biết trân trọng cảnh quan quê hương.",
+          "source": "HG4, tr. 29–35"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Kể tên danh thắng em biết ở khu vực Quản Bạ. Chọn một nơi em muốn giới thiệu, nêu lí do.",
+          "source": "HG4, tr. 29"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "quan-ba",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Thị trấn Tam Sơn, xã Quyết Tiến và xã Quản Bạ trước sắp xếp hợp thành xã Quản Bạ. Núi Đôi và hang Lùng Khúy trong bài được đối chiếu theo phạm vi này.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, khoản 64",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "nui-doi",
+          "type": "p",
+          "text": "Núi Đôi, còn gọi núi Cô Tiên, nằm cạnh quốc lộ 4C, tại Nà Khoang trong khu vực Tam Sơn, nay thuộc xã Quản Bạ. Hai ngọn núi có dáng tròn cân đối, nổi bật giữa cảnh quan thung lũng. Sách nêu tuổi địa chất gần hai triệu năm, chu vi gần 1.000 m, diện tích xấp xỉ 36.000 m² và giải thích sự hình thành gắn với kiến tạo, đứt gãy đá vôi. Đây là số liệu của nguồn, không phải kết quả đo mới. Núi Đôi có giá trị địa chất, địa mạo, cảnh quan và du lịch; nguồn ghi danh thắng được công nhận cấp quốc gia năm 2009.",
+          "source": "HG4, tr. 29–30"
+        },
+        {
+          "id": "nui-doi-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg4-30-1.svg",
+              "caption": "Núi Đôi ở Quản Bạ",
+              "source": "HG4",
+              "pdf": 30,
+              "bbox": [
+                193.46,
+                79.37,
+                477.02,
+                303.38
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-nui-doi",
+          "type": "question",
+          "text": "Xác định Núi Đôi trên lược đồ gốc và đối chiếu địa danh mới; mô tả đặc điểm, nêu giá trị và việc em có thể làm để gìn giữ.",
+          "source": "HG4, tr. 30"
+        },
+        {
+          "id": "lung-khuy",
+          "type": "p",
+          "text": "Hang Lùng Khúy ở thôn Lùng Khúy, xã Quản Bạ. Sách ghi hang cách trung tâm Tam Sơn hơn 10 km, dài trên 300 m, có ba cửa; thông số cửa cao 2,5 m, rộng 1,6 m thuộc mô tả nguồn. Vòm cao, lòng rộng, nhiều nhánh và thạch nhũ gợi hình đầu sư tử, nấm, hoa, thác, tháp, răng lược, đàn đá. Hang có giá trị địa chất, địa mạo, văn hoá, du lịch; được đưa vào khai thác du lịch từ năm 2015 theo sách.",
+          "source": "HG4, tr. 31"
+        },
+        {
+          "id": "hang-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg4-31-1.svg",
+              "caption": "Cửa hang Lùng Khúy",
+              "source": "HG4",
+              "pdf": 31,
+              "bbox": [
+                241.6,
+                121.89,
+                491.08,
+                309.65
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-31-2.svg",
+              "caption": "Thạch nhũ trong hang Lùng Khúy",
+              "source": "HG4",
+              "pdf": 31,
+              "bbox": [
+                241.6,
+                337.32,
+                491.03,
+                513.68
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-hang",
+          "type": "question",
+          "text": "Xác định vị trí, mô tả vẻ đẹp, chỉ ra giá trị và cách giữ gìn hang Lùng Khúy. Lập bảng so sánh Núi Đôi và hang theo ba cột giá trị văn hoá, địa chất, du lịch.",
+          "source": "HG4, tr. 31–32"
+        },
+        {
+          "id": "truyen-nui-doi",
+          "type": "p",
+          "text": "Trong truyền thuyết Núi Đôi, tiên nữ Hoa Đào bị tiếng nhạc của chàng trai Mông cuốn hút, xuống trần và nên vợ chồng, có một người con. Khi bị gọi về trời, nàng thương chồng con, để lại nguồn sữa nuôi con. Dấu tích hoá thành hai ngọn núi; hai cha con và dân bản tiếp tục xây dựng cuộc sống. Câu chuyện thể hiện tình mẫu tử và cách dân gian giải thích tên núi.",
+          "source": "HG4, tr. 32–33"
+        },
+        {
+          "id": "truyen-hoa-dao",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg4-32-1.svg",
+              "caption": "Minh hoạ truyền thuyết nàng Hoa Đào",
+              "source": "HG4",
+              "pdf": 32,
+              "bbox": [
+                245.2,
+                505.46,
+                476.67,
+                664.05
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-33-1.svg",
+              "caption": "Minh hoạ Hoa Đào về trời",
+              "source": "HG4",
+              "pdf": 33,
+              "bbox": [
+                257.92,
+                79.37,
+                490.86,
+                230.78
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-33-2.svg",
+              "caption": "Minh hoạ hai cha con mong đợi",
+              "source": "HG4",
+              "pdf": 33,
+              "bbox": [
+                256.54,
+                267.87,
+                490.95,
+                449.84
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "nhac-cu-trong-truyen",
+          "type": "source_note",
+          "text": "HG4 tr. 32 mở đầu nói chàng trai thổi đàn môi, nhưng câu sau và chú thích hình lại dùng “tiếng khèn”. Bản kể tóm lược dùng “tiếng nhạc”, giữ sự khác biệt trong hồ sơ; không đặt câu chấm tự động về nhạc cụ của đoạn này.",
+          "source": "HG4, tr. 32"
+        },
+        {
+          "id": "truyen-than-rong",
+          "type": "p",
+          "text": "Truyền thuyết hang Lùng Khúy kể rằng nạn phá rừng khiến vùng cao nguyên khô hạn, người và muông thú cùng cầu mưa. Trời ban một mạch nước, cử Thần Rồng trông coi. Thần hoá thành chàng trai Mông, dạy dân trồng cây, giữ rừng để bảo vệ nước; ruộng nương xanh tốt trở lại. Đến ngày trở về trời, thần được dân ghi nhớ bằng tên hang, được giải thích trong truyện là “Rồng trong khe đá”. Đây là truyền thuyết, khác với giải thích khoa học về hang động.",
+          "source": "HG4, tr. 33–35"
+        },
+        {
+          "id": "truyen-rong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg4-34-1.svg",
+              "caption": "Minh hoạ lời cầu mưa trong truyền thuyết",
+              "source": "HG4",
+              "pdf": 34,
+              "bbox": [
+                149.11,
+                79.37,
+                476.98,
+                369.25
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-35-1.svg",
+              "caption": "Minh hoạ tiễn Thần Rồng",
+              "source": "HG4",
+              "pdf": 35,
+              "bbox": [
+                97.1,
+                87.04,
+                473.59,
+                449.39
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "ke-chuyen",
+          "type": "question",
+          "text": "Đọc bản truyện trong hồ sơ nguồn. Chia đoạn, nêu ý từng đoạn; tóm tắt và kể lại từng truyện, giải thích thông điệp. Phân biệt chi tiết tưởng tượng với thông tin địa lí.",
+          "source": "HG4, tr. 35"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "huong-dan-vien",
+          "type": "question",
+          "text": "Đóng vai hướng dẫn viên giới thiệu hai danh thắng: vị trí, vẻ đẹp, giá trị, truyền thuyết và việc bảo vệ. Dẫn nguồn, không trình bày chi tiết truyền thuyết như sự thật địa chất.",
+          "source": "HG4, tr. 35"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-dia-diem",
+      "type": "single",
+      "q": "Sau đối chiếu khoản 64, hai danh thắng trong bài thuộc xã nào?",
+      "options": [
+        "Quản Bạ",
+        "Đà Vị",
+        "Ninh Lai"
+      ],
+      "answer": 0,
+      "source": "HG4, tr. 29–35",
+      "explain": "Tam Sơn và Quản Bạ trước sắp xếp thuộc xã Quản Bạ mới."
+    },
+    {
+      "id": "quiz-truyen",
+      "type": "tf",
+      "q": "Phân biệt tư liệu và truyền thuyết.",
+      "items": [
+        "Thần Rồng là nhân vật trong truyền thuyết.",
+        "Truyền thuyết thay cho chứng cứ khoa học hình thành hang."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "HG4, tr. 33–35",
+      "explain": "Giữ đúng thể loại để hiểu giá trị văn hoá của câu chuyện."
+    }
+  ],
+  "assignment": {
+    "title": "Thẻ giới thiệu danh thắng",
+    "prompt": "Nộp bảng so sánh hoặc bài thuyết trình; tách thông tin địa lí, truyền thuyết và việc bảo vệ.",
+    "source": "HG4, tr. 29–35",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg4-30-1.svg",
+    "caption": "Núi Đôi ở Quản Bạ",
+    "source": "HG4",
+    "pdf": 30,
+    "bbox": [
+      193.46,
+      79.37,
+      477.02,
+      303.38
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG4.4",
+      "source_activity": "HG4, tr. 29 · Kể tên danh thắng em biết ở khu vực Quản Bạ. Chọn một nơi em muốn giới thiệu, nê",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.4",
+      "source_activity": "HG4, tr. 30 · Xác định Núi Đôi trên lược đồ gốc và đối chiếu địa danh mới; mô tả đặc điểm, nêu",
+      "target": "hoi-nui-doi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.4",
+      "source_activity": "HG4, tr. 31–32 · Xác định vị trí, mô tả vẻ đẹp, chỉ ra giá trị và cách giữ gìn hang Lùng Khúy. Lậ",
+      "target": "hoi-hang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.4",
+      "source_activity": "HG4, tr. 35 · Đọc bản truyện trong hồ sơ nguồn. Chia đoạn, nêu ý từng đoạn; tóm tắt và kể lại ",
+      "target": "ke-chuyen",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.4",
+      "source_activity": "HG4, tr. 35 · Đóng vai hướng dẫn viên giới thiệu hai danh thắng: vị trí, vẻ đẹp, giá trị, truy",
+      "target": "huong-dan-vien",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ]
+}

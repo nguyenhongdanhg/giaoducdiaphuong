@@ -1,0 +1,32 @@
+{
+  "questions": [
+    {
+      "id": "quiz-mua",
+      "type": "single",
+      "q": "Theo bảng trong HG4, tháng nào thuộc mùa mưa?",
+      "options": [
+        "Tháng 7",
+        "Tháng 1",
+        "Tháng 12"
+      ],
+      "answer": 0,
+      "source": "HG4, tr. 15",
+      "explain": "Bảng nguồn xếp tháng 5–10 vào mùa mưa."
+    },
+    {
+      "id": "quiz-anh",
+      "type": "tf",
+      "q": "Đọc ảnh tư liệu đúng phạm vi.",
+      "items": [
+        "Ảnh năm 2018 chứng minh mọi nơi hôm nay đang ngập.",
+        "Ảnh cần giữ địa điểm và thời gian được chú thích."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "HG4, tr. 14–20",
+      "explain": "Ảnh là tư liệu một thời điểm, không phải dự báo hoặc hiện trạng toàn tỉnh."
+    }
+  ]
+}

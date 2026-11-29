@@ -511,6 +511,215 @@
       "enabled": true,
       "topic_id": "L3-quehuong",
       "order": 10
+    },
+    {
+      "key": "l4-thien-nhien",
+      "grade": 4,
+      "group": "L4-thiennhien",
+      "title": "Thiên nhiên và con người quê hương",
+      "asset_path": "/hoclieu/l4-thien-nhien/",
+      "renderer": "structured",
+      "replace_title_pattern": "Thiên nhiên và con người quê hương",
+      "source_units": [
+        "HG4.1",
+        "TQ4.1"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L4-thiennhien",
+      "order": 1
+    },
+    {
+      "key": "l4-khi-hau",
+      "grade": 4,
+      "group": "L4-khihau",
+      "title": "Khí hậu và ứng phó với thời tiết bất lợi",
+      "asset_path": "/hoclieu/l4-khi-hau/",
+      "renderer": "structured",
+      "replace_title_pattern": "Khí hậu và ứng phó với thời tiết bất lợi",
+      "source_units": [
+        "HG4.2"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L4-khihau",
+      "order": 2
+    },
+    {
+      "key": "l4-nhan-vat",
+      "grade": 4,
+      "group": "L4-nhanvat",
+      "title": "Những nhân vật lịch sử trên Cao nguyên đá",
+      "asset_path": "/hoclieu/l4-nhan-vat/",
+      "renderer": "structured",
+      "replace_title_pattern": "Những nhân vật lịch sử trên Cao nguyên đá",
+      "source_units": [
+        "HG4.3"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L4-nhanvat",
+      "order": 3
+    },
+    {
+      "key": "l4-nui-doi-lung-khuy",
+      "grade": 4,
+      "group": "L4-canhdep",
+      "title": "Núi Đôi và hang Lùng Khúy",
+      "asset_path": "/hoclieu/l4-nui-doi-lung-khuy/",
+      "renderer": "structured",
+      "replace_title_pattern": "Núi Đôi và hang Lùng Khúy",
+      "source_units": [
+        "HG4.4"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L4-canhdep",
+      "order": 4
+    },
+    {
+      "key": "l4-khuoi-pin",
+      "grade": 4,
+      "group": "L4-canhdep",
+      "title": "Khám phá hang Khuổi Pín",
+      "asset_path": "/hoclieu/l4-khuoi-pin/",
+      "renderer": "structured",
+      "replace_title_pattern": "Khám phá hang Khuổi Pín",
+      "source_units": [
+        "TQ4.2"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L4-canhdep",
+      "order": 5
+    },
+    {
+      "key": "l4-su-tich-trau-nha",
+      "grade": 4,
+      "group": "L4-vanhoc",
+      "title": "Đọc truyện Sự tích trâu nhà",
+      "asset_path": "/hoclieu/l4-su-tich-trau-nha/",
+      "renderer": "structured",
+      "replace_title_pattern": "Đọc truyện Sự tích trâu nhà",
+      "source_units": [
+        "HG4.5"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L4-vanhoc",
+      "order": 6
+    },
+    {
+      "key": "l4-duc-luoi-cay",
+      "grade": 4,
+      "group": "L4-nghe",
+      "title": "Nghề đúc lưỡi cày trên nương đá",
+      "asset_path": "/hoclieu/l4-duc-luoi-cay/",
+      "renderer": "structured",
+      "replace_title_pattern": "Nghề đúc lưỡi cày trên nương đá",
+      "source_units": [
+        "HG4.6"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L4-lang-nghe",
+      "order": 7
+    },
+    {
+      "key": "l4-nghe-che",
+      "grade": 4,
+      "group": "L4-nghe",
+      "title": "Nghề trồng và chế biến chè",
+      "asset_path": "/hoclieu/l4-nghe-che/",
+      "renderer": "structured",
+      "replace_title_pattern": "Nghề trồng và chế biến chè",
+      "source_units": [
+        "TQ4.4"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L4-lang-nghe",
+      "order": 8
+    },
+    {
+      "key": "l4-cap-sac",
+      "grade": 4,
+      "group": "L4-lehoi",
+      "title": "Tìm hiểu nghi lễ Cấp sắc của người Dao",
+      "asset_path": "/hoclieu/l4-cap-sac/",
+      "renderer": "structured",
+      "replace_title_pattern": "Tìm hiểu nghi lễ Cấp sắc của người Dao",
+      "source_units": [
+        "HG4.7"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L4-lehoi",
+      "order": 9
+    },
+    {
+      "key": "l4-le-hoi-dong-tien",
+      "grade": 4,
+      "group": "L4-lehoi",
+      "title": "Lễ hội Động Tiên",
+      "asset_path": "/hoclieu/l4-le-hoi-dong-tien/",
+      "renderer": "structured",
+      "replace_title_pattern": "Lễ hội Động Tiên",
+      "source_units": [
+        "TQ4.5"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L4-lehoi",
+      "order": 10
+    },
+    {
+      "key": "l4-phong-tuc-tay",
+      "grade": 4,
+      "group": "L4-phongtuc",
+      "title": "Phong tục, tập quán của người Tày",
+      "asset_path": "/hoclieu/l4-phong-tuc-tay/",
+      "renderer": "structured",
+      "replace_title_pattern": "Phong tục, tập quán của người Tày",
+      "source_units": [
+        "HG4.8"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L4-phongtuc",
+      "order": 11
+    },
+    {
+      "key": "l4-soong-co",
+      "grade": 4,
+      "group": "L4-nghethuat",
+      "title": "Tìm hiểu làn điệu Soọng cô",
+      "asset_path": "/hoclieu/l4-soong-co/",
+      "renderer": "structured",
+      "replace_title_pattern": "Tìm hiểu làn điệu Soọng cô",
+      "source_units": [
+        "TQ4.3"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L4-nghe-thuat",
+      "order": 12
+    },
+    {
+      "key": "l4-am-thuc",
+      "grade": 4,
+      "group": "L4-amthuc",
+      "title": "Ẩm thực truyền thống quê hương",
+      "asset_path": "/hoclieu/l4-am-thuc/",
+      "renderer": "structured",
+      "replace_title_pattern": "Ẩm thực truyền thống quê hương",
+      "source_units": [
+        "TQ4.6"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L4-amthuc",
+      "order": 13
     }
   ]
 }

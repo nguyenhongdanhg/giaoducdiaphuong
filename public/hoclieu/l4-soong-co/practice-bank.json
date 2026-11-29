@@ -1,0 +1,57 @@
+{
+  "questions": [
+    {
+      "id": "quiz-dan-toc",
+      "type": "single",
+      "q": "Soọng cô trong bài là dân ca của ai?",
+      "options": [
+        "Sán Dìu",
+        "Mông",
+        "Dao"
+      ],
+      "answer": 0,
+      "source": "TQ4, tr. 17",
+      "explain": "Nguồn xác định dân tộc Sán Dìu."
+    },
+    {
+      "id": "quiz-ba-dang",
+      "type": "multiple",
+      "q": "Dạng Soọng cô nào được sách giới thiệu?",
+      "options": [
+        "Giao duyên",
+        "Đám cưới",
+        "Lao động sản xuất",
+        "Nhạc hiệu quảng cáo"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "TQ4, tr. 18",
+      "explain": "Ba dạng thuộc sinh hoạt và đời sống cộng đồng."
+    },
+    {
+      "id": "quiz-ghep-soong-co",
+      "type": "match",
+      "q": "Ghép đặc điểm với thông tin phù hợp.",
+      "items": [
+        "Dân tộc",
+        "Thể loại",
+        "Nguồn nội dung"
+      ],
+      "choices": [
+        "Cuộc sống",
+        "Sán Dìu",
+        "Ví đối đáp"
+      ],
+      "answer": [
+        "1",
+        "2",
+        "0"
+      ],
+      "source": "TQ4, tr. 17–19",
+      "explain": "Đối chiếu ba ý đã nêu trong đoạn đọc."
+    }
+  ]
+}

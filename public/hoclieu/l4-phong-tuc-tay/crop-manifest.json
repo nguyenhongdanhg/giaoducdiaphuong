@@ -1,0 +1,109 @@
+{
+  "lesson": "l4-phong-tuc-tay",
+  "images": [
+    {
+      "path": "assets/hg4-55-1.svg",
+      "caption": "Lễ hội Lồng Tồng",
+      "source": "HG4",
+      "pdf": 55,
+      "bbox": [
+        81.23,
+        480.25,
+        279.83,
+        644.78
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-55-2.svg",
+      "caption": "Xôi ngũ sắc",
+      "source": "HG4",
+      "pdf": 55,
+      "bbox": [
+        275.56,
+        480.25,
+        490.89,
+        644.82
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-56-1.svg",
+      "caption": "Nhà sàn",
+      "source": "HG4",
+      "pdf": 56,
+      "bbox": [
+        65.2,
+        79.37,
+        274.95,
+        247.03
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-56-2.svg",
+      "caption": "Đàn tính",
+      "source": "HG4",
+      "pdf": 56,
+      "bbox": [
+        276.09,
+        79.37,
+        476.54,
+        247.05
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-56-3.svg",
+      "caption": "Trang phục truyền thống người Tày",
+      "source": "HG4",
+      "pdf": 56,
+      "bbox": [
+        66.35,
+        522.83,
+        257.22,
+        670.66
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-56-4.svg",
+      "caption": "Nghệ nhân truyền dạy Then",
+      "source": "HG4",
+      "pdf": 56,
+      "bbox": [
+        267.08,
+        524.21,
+        472.15,
+        667.66
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-57-1.svg",
+      "caption": "Cốm trong dịp Cơm mới",
+      "source": "HG4",
+      "pdf": 57,
+      "bbox": [
+        99.54,
+        83.95,
+        270.02,
+        220.44
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-57-2.svg",
+      "caption": "Mang lễ vật về ngoại dịp Rằm tháng Bảy",
+      "source": "HG4",
+      "pdf": 57,
+      "bbox": [
+        295.63,
+        82.95,
+        474.99,
+        236.38
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

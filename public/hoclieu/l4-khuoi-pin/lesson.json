@@ -1,0 +1,275 @@
+{
+  "schema": 2,
+  "key": "l4-khuoi-pin",
+  "grade": 4,
+  "title": "Khám phá hang Khuổi Pín",
+  "topic_id": "L4-canhdep",
+  "category": "",
+  "subtitle": "Quan sát thạch nhũ và tìm hiểu giá trị cảnh quan.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ4",
+      "unit": "TQ4.2",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 4",
+      "pages": "13–16",
+      "pdf": [
+        14,
+        15,
+        16,
+        17
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Tìm hiểu vị trí, đặc điểm, giá trị cảnh quan và tập giới thiệu, giữ gìn một cảnh đẹp.",
+          "source": "TQ4, tr. 13–16"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Kể tên và giới thiệu một cảnh đẹp quê hương em đã biết.",
+          "source": "TQ4, tr. 13"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "thuong-lam",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Địa bàn xã Khuôn Hà trong sách nay thuộc xã Thượng Lâm, tỉnh Tuyên Quang, theo sắp xếp Khuôn Hà và Thượng Lâm.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, khoản 1",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "vi-tri",
+          "type": "p",
+          "text": "Hang Khuổi Pín trong hệ thống hang động vùng vòng cung sông Gâm, vùng lòng hồ thuỷ điện Tuyên Quang, gắn với cảnh quan Na Hang – Lâm Bình. Sách xác định hang ở xã Khuôn Hà trước sắp xếp, nay thuộc Thượng Lâm. Hang còn được gọi là hang Gió vì gió từ vùng núi hút qua cửa, tạo âm thanh.",
+          "source": "TQ4, tr. 13"
+        },
+        {
+          "id": "cua-hang",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq4-14-1.svg",
+              "caption": "Cửa hang Khuổi Pín",
+              "source": "TQ4",
+              "pdf": 14,
+              "bbox": [
+                95.36,
+                407.27,
+                288.07,
+                538.39
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-14-2.svg",
+              "caption": "Nhũ đá trong hang",
+              "source": "TQ4",
+              "pdf": 14,
+              "bbox": [
+                311.91,
+                407.27,
+                508.59,
+                538.39
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "cau-truc",
+          "type": "p",
+          "text": "Theo mô tả nguồn, từ bến thuyền Thượng Lâm, đường đến hang gồm đoạn đi thuyền và đi bộ lên dốc qua rừng. Hang có hai khe cửa đá, năm khoang dạng mai rùa và nhiều ngách; khoang rộng nhất trên 3.000 m², nơi cao nhất trên 30 m. Khoang đầu trên 100 m², nhiều nhũ đá. Từ khoang đầu sang khoang hai, vách đá phủ nhũ và lối qua gợi hình cửa võng; vào sâu có rèm đá, hình người, con vật, bông hoa, bình rượu, măng đá và những vùng nền tương đối bằng phẳng. Các kích thước là mô tả trong sách, chưa đo kiểm mới.",
+          "source": "TQ4, tr. 13–14"
+        },
+        {
+          "id": "thach-nhu",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq4-15-1.svg",
+              "caption": "Nhũ đá tạo góc hang",
+              "source": "TQ4",
+              "pdf": 15,
+              "bbox": [
+                198.67,
+                99.33,
+                411.24,
+                244.36
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-15-2.svg",
+              "caption": "Nhũ đá với nhiều hình thù",
+              "source": "TQ4",
+              "pdf": 15,
+              "bbox": [
+                198.67,
+                496.67,
+                411.24,
+                641.69
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-16-1.svg",
+              "caption": "Không gian bên trong hang",
+              "source": "TQ4",
+              "pdf": 16,
+              "bbox": [
+                192.71,
+                57.61,
+                401.31,
+                200.65
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "gia-tri",
+          "type": "p",
+          "text": "Sách mô tả hang cách hồ thuỷ điện khoảng 1 km, xung quanh là rừng nguyên sinh và vùng rừng phòng hộ, cảnh quan xanh mát, có động thực vật quý. Việc bảo vệ và phát triển du lịch được giới thiệu như cơ hội tạo việc làm, dịch vụ, giao lưu và cải thiện đời sống. Tên cơ quan quản lí cấp huyện trong nguồn thuộc bối cảnh trước sắp xếp, không dùng để xác định thẩm quyền hiện tại.",
+          "source": "TQ4, tr. 15"
+        },
+        {
+          "id": "doc-hieu",
+          "type": "question",
+          "text": "Hang nằm ở đâu, vì sao gọi là hang Gió? Nêu điểm nổi bật. Trong các ý về giá trị, chọn và giải thích ý dịch vụ du lịch, việc làm, đời sống; phân tích vì sao ô nhiễm và cản trở giao lưu không phải giá trị cần phát huy.",
+          "source": "TQ4, tr. 15"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "gioi-thieu",
+          "type": "question",
+          "text": "Chia nhóm, phân công, chọn bài viết và ảnh có nguồn; thi giới thiệu bằng thuyết trình hoặc đóng vai. Kể những hoạt động tuyên truyền bảo vệ hang; viết bài giới thiệu cảnh đẹp nơi em ở.",
+          "source": "TQ4, tr. 16"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "viec-lam",
+          "type": "question",
+          "text": "Lập bảng hai cột “Việc em đã làm” và “Cảm nhận”. Cùng thầy cô, người thân tham quan theo kế hoạch hoặc xem tư liệu về cảnh đẹp, rồi chia sẻ điều em nhận thấy.",
+          "source": "TQ4, tr. 16"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-gia-tri",
+      "type": "multiple",
+      "q": "Theo đoạn đọc, phát triển du lịch gắn với bảo vệ hang có thể đem lại gì?",
+      "options": [
+        "Việc làm",
+        "Dịch vụ địa phương",
+        "Cản trở giao lưu"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ4, tr. 15",
+      "explain": "Việc làm và dịch vụ là các giá trị được nêu."
+    },
+    {
+      "id": "quiz-ten-hang",
+      "type": "single",
+      "q": "Tên hang Gió được giải thích bởi điều gì?",
+      "options": [
+        "Gió hút qua cửa hang tạo âm thanh",
+        "Hang được làm từ quạt máy",
+        "Tên của một nhà máy"
+      ],
+      "answer": 0,
+      "source": "TQ4, tr. 13",
+      "explain": "Đây là cách giải thích tên gọi trong sách."
+    }
+  ],
+  "assignment": {
+    "title": "Bài giới thiệu cảnh đẹp",
+    "prompt": "Nộp bài giới thiệu hang hoặc cảnh đẹp địa phương; có ảnh đúng nguồn, tên địa danh hiện tại và đề xuất bảo vệ.",
+    "source": "TQ4, tr. 13–16",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq4-14-1.svg",
+    "caption": "Cửa hang Khuổi Pín",
+    "source": "TQ4",
+    "pdf": 14,
+    "bbox": [
+      95.36,
+      407.27,
+      288.07,
+      538.39
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ4.2",
+      "source_activity": "TQ4, tr. 13 · Kể tên và giới thiệu một cảnh đẹp quê hương em đã biết.",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.2",
+      "source_activity": "TQ4, tr. 15 · Hang nằm ở đâu, vì sao gọi là hang Gió? Nêu điểm nổi bật. Trong các ý về giá trị",
+      "target": "doc-hieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.2",
+      "source_activity": "TQ4, tr. 16 · Chia nhóm, phân công, chọn bài viết và ảnh có nguồn; thi giới thiệu bằng thuyết ",
+      "target": "gioi-thieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.2",
+      "source_activity": "TQ4, tr. 16 · Lập bảng hai cột “Việc em đã làm” và “Cảm nhận”. Cùng thầy cô, người thân tham q",
+      "target": "viec-lam",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ]
+}

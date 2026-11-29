@@ -1,0 +1,120 @@
+{
+  "grade": 4,
+  "status": "pilot_test",
+  "checked_at": "2026-11-29",
+  "source_folder": "https://drive.google.com/drive/folders/15kt5YhWqe7fYYJehL-V2TMpJkoW-iNcb",
+  "sources": [
+    {
+      "id": "HG4",
+      "sha256": "d3df47076847fa8f9ee1f643ab9b4421b6ddd012b9f0b059d6cb0654e8a6a658"
+    },
+    {
+      "id": "TQ4",
+      "sha256": "9be80197e07166700c8aca41c44ae3c1860733a58e26ace70e5afc52d08eeb5b"
+    }
+  ],
+  "lessons": [
+    {
+      "key": "l4-thien-nhien",
+      "source_units": [
+        "HG4.1",
+        "TQ4.1"
+      ]
+    },
+    {
+      "key": "l4-khi-hau",
+      "source_units": [
+        "HG4.2"
+      ]
+    },
+    {
+      "key": "l4-nhan-vat",
+      "source_units": [
+        "HG4.3"
+      ]
+    },
+    {
+      "key": "l4-nui-doi-lung-khuy",
+      "source_units": [
+        "HG4.4"
+      ]
+    },
+    {
+      "key": "l4-khuoi-pin",
+      "source_units": [
+        "TQ4.2"
+      ]
+    },
+    {
+      "key": "l4-su-tich-trau-nha",
+      "source_units": [
+        "HG4.5"
+      ]
+    },
+    {
+      "key": "l4-duc-luoi-cay",
+      "source_units": [
+        "HG4.6"
+      ]
+    },
+    {
+      "key": "l4-nghe-che",
+      "source_units": [
+        "TQ4.4"
+      ]
+    },
+    {
+      "key": "l4-cap-sac",
+      "source_units": [
+        "HG4.7"
+      ]
+    },
+    {
+      "key": "l4-le-hoi-dong-tien",
+      "source_units": [
+        "TQ4.5"
+      ]
+    },
+    {
+      "key": "l4-phong-tuc-tay",
+      "source_units": [
+        "HG4.8"
+      ]
+    },
+    {
+      "key": "l4-soong-co",
+      "source_units": [
+        "TQ4.3"
+      ]
+    },
+    {
+      "key": "l4-am-thuc",
+      "source_units": [
+        "TQ4.6"
+      ]
+    }
+  ],
+  "boundary_corrections": {
+    "HG4.8": "Main lesson ends page 59; appendices 60–66 remain source reference, not customs lesson.",
+    "TQ4.6": "Main lesson ends PDF41; glossary/credits PDF42–46 excluded."
+  },
+  "unresolved": [
+    {
+      "source": "HG4 p24",
+      "issue": "Monetary contribution amount needs historical cross-check; not graded."
+    },
+    {
+      "source": "HG4 p32",
+      "issue": "Đàn môi/khèn mismatch; paraphrase uses tiếng nhạc, discrepancy retained."
+    },
+    {
+      "source": "HG4 p51–52",
+      "issue": "Dao áo dài/Dao đỏ mismatch for hoá kiếp; photo labelled cautiously, not graded."
+    }
+  ],
+  "limitations": [
+    "Technical pilot, not professional acceptance.",
+    "Production deployment and database submission flow not verified.",
+    "No raw PDFs or OCR corpus published in this update."
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "lesson": "l4-nhan-vat",
+  "images": [
+    {
+      "path": "assets/hg4-21-1.svg",
+      "caption": "Phá đá mở đường Hạnh Phúc, 1959–1965",
+      "source": "HG4",
+      "pdf": 21,
+      "bbox": [
+        97.6,
+        485.58,
+        303.52,
+        643.22
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-21-2.svg",
+      "caption": "Con đường Hạnh Phúc trong ảnh tư liệu",
+      "source": "HG4",
+      "pdf": 21,
+      "bbox": [
+        339.42,
+        485.58,
+        472.61,
+        643.13
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-22-1.svg",
+      "caption": "Nghĩa trang thanh niên xung phong trong tư liệu",
+      "source": "HG4",
+      "pdf": 22,
+      "bbox": [
+        68.31,
+        86.05,
+        330.2,
+        209.86
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-22-2.svg",
+      "caption": "Niềm vui được mùa",
+      "source": "HG4",
+      "pdf": 22,
+      "bbox": [
+        344.29,
+        81.0,
+        447.65,
+        214.58
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-22-3.svg",
+      "caption": "Minh hoạ khởi nghĩa Sùng Mí Chảng",
+      "source": "HG4",
+      "pdf": 22,
+      "bbox": [
+        108.74,
+        488.81,
+        433.19,
+        685.74
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-24-1.svg",
+      "caption": "Chân dung Vương Chí Sình",
+      "source": "HG4",
+      "pdf": 24,
+      "bbox": [
+        73.35,
+        342.42,
+        227.51,
+        520.94
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-24-2.svg",
+      "caption": "Khu Nhà Vương ở Sà Phìn",
+      "source": "HG4",
+      "pdf": 24,
+      "bbox": [
+        240.11,
+        342.42,
+        473.64,
+        525.45
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-25-1.svg",
+      "caption": "Anh hùng Sùng Dúng Lù — ảnh tư liệu gia đình",
+      "source": "HG4",
+      "pdf": 25,
+      "bbox": [
+        277.96,
+        311.82,
+        489.53,
+        560.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-26-1.svg",
+      "caption": "Minh hoạ Sùng Dúng Lù vào hang vận động thổ phỉ",
+      "source": "HG4",
+      "pdf": 26,
+      "bbox": [
+        192.76,
+        79.31,
+        476.71,
+        278.27
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-28-1.svg",
+      "caption": "Minh hoạ thảo luận nhóm",
+      "source": "HG4",
+      "pdf": 28,
+      "bbox": [
+        246.24,
+        79.37,
+        476.84,
+        234.47
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

@@ -1,0 +1,461 @@
+{
+  "schema": 2,
+  "key": "l4-nghe-che",
+  "grade": 4,
+  "title": "Nghề trồng và chế biến chè",
+  "topic_id": "L4-lang-nghe",
+  "category": "",
+  "subtitle": "Tìm hiểu vùng nguyên liệu, sản phẩm và người làm nghề.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ4",
+      "unit": "TQ4.4",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 4",
+      "pages": "22–27",
+      "pdf": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Tìm hiểu vùng chè, cách trồng và các công đoạn chế biến; nhận biết giá trị kinh tế, văn hoá, du lịch; đề xuất giữ nghề và bảo vệ môi trường.",
+          "source": "TQ4, tr. 22–27"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Thi gọi nhanh tên sản phẩm nghề truyền thống; chia sẻ điều em biết về chè.",
+          "source": "TQ4, tr. 22"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "vung-che-cu",
+          "type": "source_note",
+          "text": "TQ4 nêu tổng diện tích chè trên 8.400 ha trong phạm vi Tuyên Quang cũ: vùng thấp trên 7.100 ha ở Yên Sơn, Sơn Dương, Hàm Yên, thành phố Tuyên Quang; vùng cao trên 1.300 ha ở Na Hang, Lâm Bình, chủ yếu shan tuyết. Đây là dữ liệu nguồn chưa có niên độ thống kê rõ; không coi là diện tích chè hiện tại của tỉnh mới.",
+          "source": "TQ4, tr. 22"
+        },
+        {
+          "id": "vung-che",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq4-23-1.svg",
+              "caption": "Vùng chè trong tư liệu Yên Sơn",
+              "source": "TQ4",
+              "pdf": 23,
+              "bbox": [
+                87.41,
+                365.55,
+                288.07,
+                494.68
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-23-2.svg",
+              "caption": "Vùng chè trong tư liệu Sơn Dương",
+              "source": "TQ4",
+              "pdf": 23,
+              "bbox": [
+                305.95,
+                365.55,
+                508.59,
+                494.68
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "san-pham",
+          "type": "p",
+          "text": "Cùng giống truyền thống, sách giới thiệu Kim Tuyên, Phúc Vân Tiên, Đại Bạch Trà; sản phẩm chè xanh, chè đen và các làng nghề Vĩnh Tân, Trung Long, Làng Bát, Sử Anh. Việc nâng chất lượng, gắn vùng nguyên liệu, áp dụng kĩ thuật, nhãn hiệu và quảng bá giúp tạo thu nhập và niềm tin sản phẩm. Mô tả VietGAP, nhãn hiệu của sách không thay chứng nhận hiện hành từng cơ sở.",
+          "source": "TQ4, tr. 22–23"
+        },
+        {
+          "id": "ky-thuat",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq4-24-1.svg",
+              "caption": "Ứng dụng kĩ thuật thu hái",
+              "source": "TQ4",
+              "pdf": 24,
+              "bbox": [
+                335.75,
+                73.51,
+                542.36,
+                186.75
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-24-2.svg",
+              "caption": "Dây chuyền sản xuất chè",
+              "source": "TQ4",
+              "pdf": 24,
+              "bbox": [
+                117.21,
+                254.29,
+                321.84,
+                379.45
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-24-3.svg",
+              "caption": "Dây chuyền sản xuất chè",
+              "source": "TQ4",
+              "pdf": 24,
+              "bbox": [
+                337.73,
+                254.29,
+                542.36,
+                379.45
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "so-sanh-vung",
+          "type": "question",
+          "text": "Theo tư liệu, vùng thấp và vùng cao ở địa bàn nào, giống chủ đạo vùng cao là gì? So sánh hai mức diện tích trong cùng nguồn; không suy ra phần còn lại của tỉnh mới.",
+          "source": "TQ4, tr. 23"
+        },
+        {
+          "id": "trong-che",
+          "type": "p",
+          "text": "Bài giới thiệu hai cách trồng: bằng hạt hoặc bằng cành. Chè có thể được hái bằng tay hoặc máy.",
+          "source": "TQ4, tr. 24"
+        },
+        {
+          "id": "trong-hai",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq4-25-1.svg",
+              "caption": "Cây chè non",
+              "source": "TQ4",
+              "pdf": 25,
+              "bbox": [
+                129.13,
+                190.72,
+                447.0,
+                401.31
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-25-2.svg",
+              "caption": "Hái chè bằng tay",
+              "source": "TQ4",
+              "pdf": 25,
+              "bbox": [
+                79.47,
+                532.43,
+                288.07,
+                641.69
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-25-3.svg",
+              "caption": "Hái chè bằng máy",
+              "source": "TQ4",
+              "pdf": 25,
+              "bbox": [
+                303.96,
+                532.43,
+                508.59,
+                641.69
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "che-bien",
+          "type": "p",
+          "text": "Quy trình chè xanh trong nguồn: hái chè; sao hoặc ốp chè bằng nhiệt để hạn chế lên men, giữ màu; vò bằng tay hoặc máy rồi làm tơi; làm khô bằng sao, sấy hoặc kết hợp và lọc vụn; lên hương, làm đều cánh; đóng gói để bảo quản, thường có dạng hút chân không. Đây không phải quy trình duy nhất cho mọi loại chè.",
+          "source": "TQ4, tr. 24–26"
+        },
+        {
+          "id": "che-bien-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq4-26-1.svg",
+              "caption": "Sao chè bằng máy",
+              "source": "TQ4",
+              "pdf": 26,
+              "bbox": [
+                85.43,
+                115.23,
+                288.07,
+                246.35
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-26-2.svg",
+              "caption": "Sao chè thủ công",
+              "source": "TQ4",
+              "pdf": 26,
+              "bbox": [
+                303.96,
+                115.23,
+                508.59,
+                246.35
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-26-3.svg",
+              "caption": "Vò chè bằng máy",
+              "source": "TQ4",
+              "pdf": 26,
+              "bbox": [
+                299.99,
+                288.07,
+                508.59,
+                415.21
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-26-4.svg",
+              "caption": "Chè đã làm khô",
+              "source": "TQ4",
+              "pdf": 26,
+              "bbox": [
+                85.43,
+                506.6,
+                288.07,
+                627.79
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-27-1.svg",
+              "caption": "Sản phẩm chè đóng gói",
+              "source": "TQ4",
+              "pdf": 27,
+              "bbox": [
+                83.44,
+                194.69,
+                502.63,
+                484.75
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "cong-cu",
+          "type": "question",
+          "text": "Chè được thu hái bằng gì? Kể công cụ sao chè và cách bảo quản được bài nêu. Vì sao cần làm khô và đóng gói?",
+          "source": "TQ4, tr. 26"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "bang-quy-trinh",
+          "type": "table",
+          "head": [
+            "Công đoạn",
+            "Công cụ",
+            "Hoạt động",
+            "Lợi ích"
+          ],
+          "rows": [
+            [
+              "Hái",
+              "Em tìm trong bài",
+              "Em mô tả",
+              "Em giải thích"
+            ],
+            [
+              "Sao/ốp",
+              "Em tìm trong bài",
+              "Em mô tả",
+              "Em giải thích"
+            ],
+            [
+              "Vò",
+              "Em tìm trong bài",
+              "Em mô tả",
+              "Em giải thích"
+            ],
+            [
+              "Làm khô",
+              "Em tìm trong bài",
+              "Em mô tả",
+              "Em giải thích"
+            ],
+            [
+              "Lên hương",
+              "Em tìm trong bài",
+              "Em mô tả",
+              "Em giải thích"
+            ],
+            [
+              "Đóng gói",
+              "Em tìm trong bài",
+              "Em mô tả",
+              "Em giải thích"
+            ]
+          ],
+          "source": "TQ4, tr. 27"
+        },
+        {
+          "id": "hoan-thanh",
+          "type": "question",
+          "text": "Hoàn thành bảng, chia sẻ giá trị kinh tế, văn hoá, du lịch của nghề; thảo luận an toàn lao động.",
+          "source": "TQ4, tr. 27"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "trai-nghiem",
+          "type": "question",
+          "text": "Chọn nghề địa phương: tìm tên, lịch sử, vật liệu, công cụ, sản phẩm, lợi ích; tham quan theo kế hoạch; chia sẻ cảm nghĩ và trao đổi bảo vệ môi trường. Nêu việc em có thể làm để giới thiệu sản phẩm chè.",
+          "source": "TQ4, tr. 27"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-quy-trinh",
+      "type": "order",
+      "q": "Sắp xếp quy trình chế biến trong nguồn.",
+      "items": [
+        "Hái",
+        "Sao/ốp",
+        "Vò",
+        "Làm khô",
+        "Lên hương, đóng gói"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "source": "TQ4, tr. 22–27",
+      "explain": "Đây là thứ tự bài giới thiệu, không áp cho mọi loại chè."
+    },
+    {
+      "id": "quiz-trong",
+      "type": "multiple",
+      "q": "Hai cách trồng được sách nêu là gì?",
+      "options": [
+        "Bằng hạt",
+        "Bằng cành",
+        "Bằng lá chè đã sao"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ4, tr. 24",
+      "explain": "Cây chè trong bài được trồng bằng hạt hoặc cành."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ nghề chè",
+    "prompt": "Nộp bảng công đoạn và giới thiệu giá trị nghề; số liệu diện tích phải kèm phạm vi nguồn cũ, không trình bày như thống kê mới.",
+    "source": "TQ4, tr. 22–27",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq4-23-1.svg",
+    "caption": "Vùng chè trong tư liệu Yên Sơn",
+    "source": "TQ4",
+    "pdf": 23,
+    "bbox": [
+      87.41,
+      365.55,
+      288.07,
+      494.68
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ4.4",
+      "source_activity": "TQ4, tr. 22 · Thi gọi nhanh tên sản phẩm nghề truyền thống; chia sẻ điều em biết về chè.",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.4",
+      "source_activity": "TQ4, tr. 23 · Theo tư liệu, vùng thấp và vùng cao ở địa bàn nào, giống chủ đạo vùng cao là gì?",
+      "target": "so-sanh-vung",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.4",
+      "source_activity": "TQ4, tr. 26 · Chè được thu hái bằng gì? Kể công cụ sao chè và cách bảo quản được bài nêu. Vì s",
+      "target": "cong-cu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.4",
+      "source_activity": "TQ4, tr. 27 · Hoàn thành bảng, chia sẻ giá trị kinh tế, văn hoá, du lịch của nghề; thảo luận a",
+      "target": "hoan-thanh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.4",
+      "source_activity": "TQ4, tr. 27 · Chọn nghề địa phương: tìm tên, lịch sử, vật liệu, công cụ, sản phẩm, lợi ích; th",
+      "target": "trai-nghiem",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ]
+}

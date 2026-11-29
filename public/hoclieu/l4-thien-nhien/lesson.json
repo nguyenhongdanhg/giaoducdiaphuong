@@ -1,0 +1,611 @@
+{
+  "schema": 2,
+  "key": "l4-thien-nhien",
+  "grade": 4,
+  "title": "Thiên nhiên và con người quê hương",
+  "topic_id": "L4-thiennhien",
+  "category": "",
+  "subtitle": "Quan sát địa hình, đọc nguồn và kể câu chuyện quê hương.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG4",
+      "unit": "HG4.1",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 4",
+      "pages": "6–13",
+      "pdf": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "TQ4",
+      "unit": "TQ4.1",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 4",
+      "pages": "5–12",
+      "pdf": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Em tìm hiểu vị trí quê hương, nhận biết các dạng địa hình, sông ngòi và mối liên hệ với sản xuất; quan sát, giới thiệu nơi em sống và thực hiện việc bảo vệ môi trường.",
+          "source": "HG4, tr. 6–13; TQ4, tr. 5–12"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Hát hoặc nghe một bài hát về quê hương. Thi tìm địa danh trên bản đồ; cho biết bản đồ đang thể hiện địa giới ở thời điểm nào.",
+          "source": "HG4, tr. 6–13; TQ4, tr. 5–12"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "hanh-chinh-moi",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Theo phương án sắp xếp năm 2025, Tuyên Quang có 124 đơn vị hành chính cấp xã: 117 xã và 7 phường. Khi giới thiệu nơi ở, dùng tên xã/phường hiện tại; không dùng cơ cấu huyện trong sách như cơ cấu hiện hành.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, Điều 1, khoản 112",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "vi-tri-cu",
+          "type": "source_note",
+          "text": "Hai bản đồ nguồn phản ánh hai tỉnh trước sáp nhập. HG4 nêu Hà Giang giáp Trung Quốc, Tuyên Quang, Lào Cai, Yên Bái, Cao Bằng; các điểm cực thuộc Lũng Cú, Đồng Yên, Sơn Vĩ, Pà Vầy Sủ. TQ4 nêu Tuyên Quang giáp Hà Giang, Cao Bằng, Bắc Kạn, Thái Nguyên, Vĩnh Phúc, Phú Thọ, Yên Bái; trung tâm là thành phố Tuyên Quang, cách trung tâm Hà Nội khoảng 129.000 m. Đây là phạm vi và số liệu của sách trước sáp nhập, không phải các điểm cực, tỉnh giáp ranh hoặc khoảng cách đã xác minh cho tỉnh mới.",
+          "source": "HG4, tr. 6–13; TQ4, tr. 5–12"
+        },
+        {
+          "id": "luoc-do-cu",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg4-7-1.svg",
+              "caption": "Lược đồ Hà Giang trước sáp nhập — dùng đối chiếu tư liệu",
+              "source": "HG4",
+              "pdf": 7,
+              "bbox": [
+                126.99,
+                193.78,
+                443.6,
+                555.99
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-8-1.svg",
+              "caption": "Bản đồ Việt Nam theo địa giới trong sách gốc",
+              "source": "HG4",
+              "pdf": 8,
+              "bbox": [
+                65.74,
+                120.27,
+                476.13,
+                662.54
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-ban-do",
+          "type": "question",
+          "text": "Dựa vào hai bản đồ gốc, xác định vị trí từng tỉnh cũ, các điểm cực và nơi tiếp giáp; giải thích điều đặc biệt của vị trí cực Bắc. Sau đó tra cứu tên xã/phường nơi em sống hiện nay, không đổi cả huyện cũ thành xã cùng tên.",
+          "source": "HG4, tr. 6–13; TQ4, tr. 5–12"
+        },
+        {
+          "id": "ba-vung-dia-hinh",
+          "type": "p",
+          "text": "Trong phạm vi Hà Giang cũ, địa hình được chia thành vùng cao núi đá phía Bắc, vùng cao núi đất phía Tây và vùng đồi núi thấp. Núi đá có nhiều đá vôi, đá tai mèo, vách dốc; núi đất có sườn dốc, đèo cao và thung lũng hẹp; vùng thấp có sườn thoải và thung lũng tương đối bằng phẳng dọc sông suối. Sách mô tả địa hình thấp dần từ Tây Bắc xuống Đông Nam, độ cao trung bình 800–1.200 m; chỉ dùng con số này cho phạm vi tư liệu.",
+          "source": "HG4, tr. 9–11"
+        },
+        {
+          "id": "dia-hinh-bac",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg4-9-1.svg",
+              "caption": "Cao nguyên đá Đồng Văn",
+              "source": "HG4",
+              "pdf": 9,
+              "bbox": [
+                79.0,
+                428.0,
+                215.0,
+                600.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-9-2.svg",
+              "caption": "Ruộng bậc thang Hoàng Su Phì",
+              "source": "HG4",
+              "pdf": 9,
+              "bbox": [
+                216.0,
+                428.0,
+                352.0,
+                600.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-9-3.svg",
+              "caption": "Vườn cam trong tư liệu",
+              "source": "HG4",
+              "pdf": 9,
+              "bbox": [
+                353.0,
+                428.0,
+                491.0,
+                600.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-10-1.svg",
+              "caption": "Ba vùng địa hình trong phạm vi Hà Giang cũ",
+              "source": "HG4",
+              "pdf": 10,
+              "bbox": [
+                113.6,
+                254.12,
+                428.16,
+                678.2
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "dia-hinh-song-khi",
+          "type": "p",
+          "text": "Trong phạm vi Tuyên Quang cũ, sách mô tả trên hai phần ba diện tích là đồi núi: vùng núi phía Bắc, vùng đồi núi giữa tỉnh và vùng trung du phía Nam. Những địa bàn Lâm Bình, Na Hang, Chiêm Hoá, Hàm Yên, Yên Sơn, Sơn Dương được nhắc theo phạm vi huyện trước sáp nhập. Các sông lớn được giới thiệu là Lô, Gâm, Phó Đáy. Khí hậu nhiệt đới gió mùa, có xuân, hạ, thu, đông; sách nêu nhiệt độ trung bình năm 22–25°C, mưa bão thường tháng 5–8. Không dùng các mức này để kết luận cho mọi nơi trong tỉnh mới.",
+          "source": "TQ4, tr. 7–8"
+        },
+        {
+          "id": "canh-quan-song",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq4-8-1.svg",
+              "caption": "Núi Cham Chu",
+              "source": "TQ4",
+              "pdf": 8,
+              "bbox": [
+                93.37,
+                202.64,
+                296.01,
+                341.71
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-8-2.svg",
+              "caption": "Núi Pác Tạ",
+              "source": "TQ4",
+              "pdf": 8,
+              "bbox": [
+                311.91,
+                202.64,
+                516.53,
+                341.71
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-8-3.svg",
+              "caption": "Đồi chè Vĩnh Tân, Tân Trào",
+              "source": "TQ4",
+              "pdf": 8,
+              "bbox": [
+                93.37,
+                508.59,
+                299.99,
+                653.61
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-8-4.svg",
+              "caption": "Sông Lô",
+              "source": "TQ4",
+              "pdf": 8,
+              "bbox": [
+                315.88,
+                508.59,
+                522.49,
+                653.61
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "so-sanh-dia-hinh",
+          "type": "question",
+          "text": "Đọc tên và mô tả sự khác nhau giữa núi đá, ruộng bậc thang, vườn cam; xác định ba vùng địa hình trên lược đồ nguồn. Trồng trọt, chăn nuôi ở mỗi vùng có thuận lợi, khó khăn gì? Vẽ sơ đồ ba nhánh địa hình – sông ngòi – khí hậu từ TQ4.",
+          "source": "HG4, tr. 6–13; TQ4, tr. 5–12"
+        },
+        {
+          "id": "kinh-te",
+          "type": "p",
+          "text": "Điều kiện tự nhiên gắn với nông nghiệp, nghề thủ công, công nghiệp và du lịch. Sách giới thiệu cam sành, chè shan tuyết Hồng Thái, chè Ngọc Thuý, mật ong; dệt thổ cẩm, làm bún khô và nghề chè; chế biến nông lâm sản, vật liệu xây dựng, luyện kim, cơ khí, điện tử, may mặc. Tân Trào và Na Hang – Lâm Bình là những ví dụ về tài nguyên du lịch. Các tên khu, cụm công nghiệp Long Bình An, Sơn Nam, Khuôn Phươn, An Thịnh, Tân Thành là ví dụ tại thời điểm sách, không phải danh mục cập nhật.",
+          "source": "TQ4, tr. 8–10"
+        },
+        {
+          "id": "san-xuat",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq4-10-1.svg",
+              "caption": "Cam sành",
+              "source": "TQ4",
+              "pdf": 10,
+              "bbox": [
+                83.44,
+                55.63,
+                280.12,
+                190.72
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-10-2.svg",
+              "caption": "Sản phẩm OCOP trong tư liệu",
+              "source": "TQ4",
+              "pdf": 10,
+              "bbox": [
+                298.0,
+                55.63,
+                502.63,
+                190.72
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-10-3.svg",
+              "caption": "Dệt thổ cẩm",
+              "source": "TQ4",
+              "pdf": 10,
+              "bbox": [
+                194.69,
+                341.71,
+                409.25,
+                490.71
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-10-4.svg",
+              "caption": "Cụm công nghiệp trong tư liệu",
+              "source": "TQ4",
+              "pdf": 10,
+              "bbox": [
+                307.93,
+                514.55,
+                506.6,
+                639.71
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "tim-hieu-kinh-te",
+          "type": "question",
+          "text": "Kể tên sản phẩm nông nghiệp, nghề và làng nghề, các ngành công nghiệp được nêu trong sách. Chọn một ví dụ, giải thích điều kiện tự nhiên có liên quan thế nào đến hoạt động đó.",
+          "source": "TQ4, tr. 8–10"
+        },
+        {
+          "id": "con-nguoi",
+          "type": "p",
+          "text": "Bản sắc văn hoá thể hiện qua tiếng nói, trang phục, nhà ở, tín ngưỡng, tri thức dân gian, dân ca, món ăn, nghề và lễ hội. Trong thời kì tiền khởi nghĩa và kháng chiến chống Pháp, Tuyên Quang là Thủ đô Khu giải phóng – Thủ đô Kháng chiến; Tân Trào, Kim Quan, Kim Bình là những địa điểm gắn với lịch sử cách mạng. Tư liệu còn giới thiệu hoạt động đối ngoại, hợp tác, xúc tiến đầu tư, đổi mới sản xuất và đời sống. Ảnh hội nghị năm 2017 phản ánh một thời điểm, không phải kết quả kinh tế hiện nay.",
+          "source": "TQ4, tr. 10–12"
+        },
+        {
+          "id": "van-hoa-lich-su",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq4-12-1.svg",
+              "caption": "Múa Thần thông của người Dao Đỏ",
+              "source": "TQ4",
+              "pdf": 12,
+              "bbox": [
+                95.36,
+                79.47,
+                299.99,
+                202.64
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-12-2.svg",
+              "caption": "Hát Then của người Tày",
+              "source": "TQ4",
+              "pdf": 12,
+              "bbox": [
+                313.89,
+                55.63,
+                518.52,
+                186.75
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-12-3.svg",
+              "caption": "Nhà ông Nguyễn Tiến Sự ở Tân Trào",
+              "source": "TQ4",
+              "pdf": 12,
+              "bbox": [
+                95.36,
+                417.2,
+                299.99,
+                564.21
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-12-4.svg",
+              "caption": "Di tích Kim Bình",
+              "source": "TQ4",
+              "pdf": 12,
+              "bbox": [
+                313.89,
+                417.2,
+                520.51,
+                564.21
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-13-1.svg",
+              "caption": "Hội nghị xúc tiến đầu tư, thương mại và du lịch năm 2017",
+              "source": "TQ4",
+              "pdf": 13,
+              "bbox": [
+                299.99,
+                85.43,
+                506.6,
+                220.52
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "so-lieu-lich-su",
+          "type": "source_note",
+          "text": "HG4, tr. 9, 12 nêu cơ cấu Hà Giang cũ gồm 1 thành phố, 10 huyện, 5 phường, 13 thị trấn, 175 xã; bảng dẫn Niên giám thống kê 2022, diện tích toàn tỉnh 7.925 km². TQ4, tr. 10 nêu 22 dân tộc trong phạm vi Tuyên Quang cũ. Giữ các dữ kiện để đọc hiểu nguồn; không cộng cơ học, không coi là số liệu tỉnh mới. Bảng hành chính và lược đồ phụ lục HG4 tr. 60–62 xem trong sách gốc.",
+          "source": "HG4, tr. 9, 12, 60–62; TQ4, tr. 10"
+        },
+        {
+          "id": "ban-sac",
+          "type": "question",
+          "text": "Trình bày một nét văn hoá, một truyền thống lịch sử và một biểu hiện hội nhập trong tư liệu. Em sẽ chọn điều gì để giới thiệu quê hương?",
+          "source": "TQ4, tr. 10–12"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "so-do-thong-tin",
+          "type": "question",
+          "text": "Chọn lược đồ nguồn để tô màu địa bàn và giới thiệu vị trí ở thời điểm sách. Lập sơ đồ tên địa bàn, diện tích, số đơn vị hành chính từ bảng HG4 tr. 12, ghi rõ năm 2022; nếu lập sơ đồ xã/phường hiện tại, dùng nguồn mới riêng và ghi ngày tra cứu.",
+          "source": "HG4, tr. 11–12"
+        },
+        {
+          "id": "huong-dan-vien",
+          "type": "question",
+          "text": "Thi làm hướng dẫn viên nhỏ tuổi: giới thiệu thiên nhiên, con người và việc làm thể hiện tình cảm với quê hương. Viết bài giới thiệu nét đặc trưng mà em đã đối chiếu được.",
+          "source": "TQ4, tr. 12"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "so-do-duong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg4-11-1.svg",
+              "caption": "Gợi ý sơ đồ thông tin địa phương",
+              "source": "HG4",
+              "pdf": 11,
+              "bbox": [
+                79.37,
+                469.85,
+                488.01,
+                675.25
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-13-1.svg",
+              "caption": "Ví dụ sơ đồ đường đến trường",
+              "source": "HG4",
+              "pdf": 13,
+              "bbox": [
+                110.11,
+                79.37,
+                451.36,
+                298.02
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "duong-den-truong",
+          "type": "question",
+          "text": "Vẽ và mô tả đường từ nhà đến trường bằng các điểm dễ nhận biết như cây, địa hình, sông suối, chợ, nhà đặc biệt; đánh dấu rồi thuyết minh đường đi.",
+          "source": "HG4, tr. 12–13"
+        },
+        {
+          "id": "trai-nghiem",
+          "type": "question",
+          "text": "Theo kế hoạch của thầy cô, quan sát một khu rừng hoặc nơi sản xuất: mô tả địa hình, thực vật, động vật, dòng chảy, hoạt động sản xuất. Làm tranh hoặc báo cáo nêu điều đã thấy, thuận lợi, khó khăn, điều thích hoặc không thích và bài học. Vẽ phong cảnh, lược đồ nơi ở; cùng người thân thực hiện việc bảo vệ môi trường.",
+          "source": "HG4, tr. 6–13; TQ4, tr. 5–12"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-song",
+      "type": "multiple",
+      "q": "Theo đoạn đọc TQ4, những sông lớn nào được giới thiệu?",
+      "options": [
+        "Sông Lô",
+        "Sông Gâm",
+        "Sông Phó Đáy",
+        "Sông Tiền"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "TQ4, tr. 8",
+      "explain": "Ba sông được nêu là Lô, Gâm, Phó Đáy; câu hỏi chỉ xét đoạn đọc."
+    },
+    {
+      "id": "quiz-hanh-chinh",
+      "type": "single",
+      "q": "Bảng HG4 dẫn Niên giám 2022 được dùng như thế nào?",
+      "options": [
+        "Tư liệu về địa bàn trước sáp nhập",
+        "Cơ cấu hành chính hiện hành của tỉnh mới",
+        "Dữ liệu xã mới cùng tên huyện"
+      ],
+      "answer": 0,
+      "source": "HG4, tr. 12",
+      "explain": "Cần giữ đúng phạm vi và thời điểm bảng nguồn."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ quê hương em",
+    "prompt": "Nộp sơ đồ đường đến trường hoặc bài giới thiệu thiên nhiên, con người; ghi nguồn, thời điểm của số liệu và tên xã/phường hiện tại.",
+    "source": "HG4, tr. 6–13; TQ4, tr. 5–12",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq4-8-1.svg",
+    "caption": "Núi Cham Chu",
+    "source": "TQ4",
+    "pdf": 8,
+    "bbox": [
+      93.37,
+      202.64,
+      296.01,
+      341.71
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG4.1",
+      "source_activity": "HG4, tr. 6–13; TQ4, tr. 5–12 · Hát hoặc nghe một bài hát về quê hương. Thi tìm địa danh trên bản đồ; cho biết b",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.1",
+      "source_activity": "HG4, tr. 6–13; TQ4, tr. 5–12 · Dựa vào hai bản đồ gốc, xác định vị trí từng tỉnh cũ, các điểm cực và nơi tiếp g",
+      "target": "doc-ban-do",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.1",
+      "source_activity": "HG4, tr. 6–13; TQ4, tr. 5–12 · Đọc tên và mô tả sự khác nhau giữa núi đá, ruộng bậc thang, vườn cam; xác định b",
+      "target": "so-sanh-dia-hinh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.1",
+      "source_activity": "TQ4, tr. 8–10 · Kể tên sản phẩm nông nghiệp, nghề và làng nghề, các ngành công nghiệp được nêu t",
+      "target": "tim-hieu-kinh-te",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.1",
+      "source_activity": "TQ4, tr. 10–12 · Trình bày một nét văn hoá, một truyền thống lịch sử và một biểu hiện hội nhập tr",
+      "target": "ban-sac",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.1",
+      "source_activity": "HG4, tr. 11–12 · Chọn lược đồ nguồn để tô màu địa bàn và giới thiệu vị trí ở thời điểm sách. Lập ",
+      "target": "so-do-thong-tin",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.1",
+      "source_activity": "TQ4, tr. 12 · Thi làm hướng dẫn viên nhỏ tuổi: giới thiệu thiên nhiên, con người và việc làm t",
+      "target": "huong-dan-vien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.1",
+      "source_activity": "HG4, tr. 12–13 · Vẽ và mô tả đường từ nhà đến trường bằng các điểm dễ nhận biết như cây, địa hình",
+      "target": "duong-den-truong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.1",
+      "source_activity": "HG4, tr. 6–13; TQ4, tr. 5–12 · Theo kế hoạch của thầy cô, quan sát một khu rừng hoặc nơi sản xuất: mô tả địa hì",
+      "target": "trai-nghiem",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "lesson": "l4-nui-doi-lung-khuy",
+  "images": [
+    {
+      "path": "assets/hg4-30-1.svg",
+      "caption": "Núi Đôi ở Quản Bạ",
+      "source": "HG4",
+      "pdf": 30,
+      "bbox": [
+        193.46,
+        79.37,
+        477.02,
+        303.38
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-31-1.svg",
+      "caption": "Cửa hang Lùng Khúy",
+      "source": "HG4",
+      "pdf": 31,
+      "bbox": [
+        241.6,
+        121.89,
+        491.08,
+        309.65
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-31-2.svg",
+      "caption": "Thạch nhũ trong hang Lùng Khúy",
+      "source": "HG4",
+      "pdf": 31,
+      "bbox": [
+        241.6,
+        337.32,
+        491.03,
+        513.68
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-32-1.svg",
+      "caption": "Minh hoạ truyền thuyết nàng Hoa Đào",
+      "source": "HG4",
+      "pdf": 32,
+      "bbox": [
+        245.2,
+        505.46,
+        476.67,
+        664.05
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-33-1.svg",
+      "caption": "Minh hoạ Hoa Đào về trời",
+      "source": "HG4",
+      "pdf": 33,
+      "bbox": [
+        257.92,
+        79.37,
+        490.86,
+        230.78
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-33-2.svg",
+      "caption": "Minh hoạ hai cha con mong đợi",
+      "source": "HG4",
+      "pdf": 33,
+      "bbox": [
+        256.54,
+        267.87,
+        490.95,
+        449.84
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-34-1.svg",
+      "caption": "Minh hoạ lời cầu mưa trong truyền thuyết",
+      "source": "HG4",
+      "pdf": 34,
+      "bbox": [
+        149.11,
+        79.37,
+        476.98,
+        369.25
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-35-1.svg",
+      "caption": "Minh hoạ tiễn Thần Rồng",
+      "source": "HG4",
+      "pdf": 35,
+      "bbox": [
+        97.1,
+        87.04,
+        473.59,
+        449.39
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

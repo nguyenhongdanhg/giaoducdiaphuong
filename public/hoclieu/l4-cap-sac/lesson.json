@@ -1,0 +1,292 @@
+{
+  "schema": 2,
+  "key": "l4-cap-sac",
+  "grade": 4,
+  "title": "Tìm hiểu nghi lễ Cấp sắc của người Dao",
+  "topic_id": "L4-lehoi",
+  "category": "",
+  "subtitle": "Tôn trọng văn hoá và tìm bài học sống có trách nhiệm.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG4",
+      "unit": "HG4.7",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 4",
+      "pages": "49–54",
+      "pdf": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Tìm hiểu nghi lễ truyền thống và ý nghĩa giáo dục, gắn kết cộng đồng; liên hệ những phẩm chất tốt đẹp với bản thân.",
+          "source": "HG4, tr. 49–54, phụ lục tr. 63"
+        },
+        {
+          "id": "anh-mo-dau",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg4-51-1.svg",
+              "caption": "Lễ thụ đèn trong tư liệu người Dao — ảnh Chu Việt Bắc",
+              "source": "HG4",
+              "pdf": 51,
+              "bbox": [
+                224.64,
+                415.02,
+                490.39,
+                591.27
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "cam-nhan",
+          "type": "question",
+          "text": "Quan sát hình hoặc xem tư liệu do thầy cô lựa chọn; nêu ấn tượng, cảm xúc, điều đã biết và điều muốn hỏi.",
+          "source": "HG4, tr. 49"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "khai-niem",
+          "type": "p",
+          "text": "Cấp sắc là nghi lễ truyền thống trong cộng đồng Dao, công nhận sự trưởng thành của người con trai theo quan niệm gia đình, dòng tộc. Đây còn là dịp gặp gỡ, sinh hoạt văn hoá, nghe giáo huấn về đạo đức và trách nhiệm. Sách ghi nghi lễ được đưa vào danh mục di sản văn hoá phi vật thể quốc gia năm 2012. Các niềm tin trong bài được tìm hiểu như văn hoá cộng đồng, không phải kết luận khoa học.",
+          "source": "HG4, tr. 49–50"
+        },
+        {
+          "id": "tim-hieu",
+          "type": "question",
+          "text": "Nghi lễ của dân tộc nào, mục đích gì? Cộng đồng cùng tham gia những hoạt động nào?",
+          "source": "HG4, tr. 50"
+        },
+        {
+          "id": "truyen-ke",
+          "type": "p",
+          "text": "Lời kể của các già làng giải thích nguồn gốc bằng câu chuyện quỷ dữ quấy phá, thần tiên giúp đỡ nhưng cần trai tráng chung sức. Các chàng trai được truyền phép, cùng bảo vệ bản làng; trước khi về trời, thần dặn tiếp tục truyền dạy cho thế hệ sau. Câu chuyện diễn đạt quan niệm truyền thống về trưởng thành và trách nhiệm. Chi tiết phép thuật, thần, quỷ thuộc truyện kể dân gian.",
+          "source": "HG4, tr. 50"
+        },
+        {
+          "id": "ke-truyen",
+          "type": "question",
+          "text": "Kể lại truyện nguồn gốc, xác định nhân vật đại diện thiện và ác; câu chuyện muốn lí giải điều gì?",
+          "source": "HG4, tr. 51"
+        },
+        {
+          "id": "nghi-thuc",
+          "type": "p",
+          "text": "Sách nêu thời gian thường vào tháng 11, 12 hoặc tháng Giêng; nghi thức gồm khai đàn, thụ đèn, hoá kiếp, giáo huấn, thề và đặt tên. Khai đàn xin phép tổ tiên; thụ đèn truyền dạy theo tín ngưỡng; hoá kiếp tượng trưng sinh ra lần nữa; giáo huấn và thề gắn với điều cấm, điều nguyện; đặt tên là đặt pháp danh dùng trong bối cảnh nghi lễ. Sau phần lễ có các điệu múa, hoạt động văn hoá. Không coi cách tổ chức này là đồng nhất ở mọi nhóm Dao.",
+          "source": "HG4, tr. 51–52"
+        },
+        {
+          "id": "nghi-thuc-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg4-52-1.svg",
+              "caption": "Ảnh nghi lễ trong sách — chú thích nguồn cần đối chiếu nhóm Dao",
+              "source": "HG4",
+              "pdf": 52,
+              "bbox": [
+                260.79,
+                79.37,
+                476.76,
+                370.44
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "mau-thuan-nhom-dao",
+          "type": "source_note",
+          "text": "HG4 tr. 51 ghi hoá kiếp chỉ có ở Dao áo dài, nhưng chú thích ảnh tr. 52 lại ghi Dao đỏ. Bản kiểm thử giữ ảnh như tư liệu nghi lễ, chưa khẳng định nhóm Dao của ảnh và không chấm tự động nội dung đang mâu thuẫn. Chú thích cấp độ đèn ở tr. 51 xem trong nguồn.",
+          "source": "HG4, tr. 51–52"
+        },
+        {
+          "id": "hoi-nghi-thuc",
+          "type": "question",
+          "text": "Nêu nội dung các nghi thức, chọn điều em ấn tượng và giải thích. Theo quan niệm cộng đồng, người được cấp sắc có những phẩm chất nào? Em thấy phẩm chất nào cần rèn?",
+          "source": "HG4, tr. 52–53"
+        },
+        {
+          "id": "y-nghia",
+          "type": "p",
+          "text": "Giá trị được nhấn mạnh là giáo dục đạo đức, trách nhiệm với gia đình, dòng họ và cộng đồng. Quan niệm về ba người thầy gồm cha mẹ dạy lời ăn tiếng nói, hiếu kính và chăm làm; thầy cô dạy chữ, văn hoá và kiến thức; thầy thực hành nghi lễ truyền lời giáo huấn, tôn sư trọng đạo, yêu quê hương, làm điều thiện và giữ truyền thống.",
+          "source": "HG4, tr. 52–53"
+        },
+        {
+          "id": "phu-luc",
+          "type": "source_note",
+          "text": "Phụ lục HG4 tr. 63 ghi 10 điều cấm, 10 điều nguyện của nghi lễ. Khi đọc, phân biệt quy ước và tín ngưỡng truyền thống với quy định pháp luật, không biến mọi điều kiêng kị thành yêu cầu chung cho học sinh. Mở trang phụ lục để đối chiếu đầy đủ.",
+          "source": "HG4, tr. 63"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "chia-se",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg4-53-1.svg",
+              "caption": "Minh hoạ chia sẻ điều học được",
+              "source": "HG4",
+              "pdf": 53,
+              "bbox": [
+                81.0,
+                286.0,
+                491.0,
+                452.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "ba-nguoi-thay",
+          "type": "question",
+          "text": "Chia sẻ điều thú vị. Những điều ba người thầy dạy có điểm tương đồng ở dân tộc khác không? Lập ba cột: điều đã biết, điều đang học, điều mong rèn; nêu ví dụ.",
+          "source": "HG4, tr. 53–54"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "ren-luyen",
+          "type": "question",
+          "text": "Em đã có đức tính tốt nào, cần làm gì để rèn thêm? Nếu trải nghiệm nghi lễ qua màn ảnh hoặc theo kế hoạch của trường: tìm hiểu, chuẩn bị câu hỏi; quan sát, ghi chép, giao lưu; sau đó tổng hợp bằng tranh, ảnh, bài viết và báo cáo nhóm.",
+          "source": "HG4, tr. 54"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-dan-toc",
+      "type": "single",
+      "q": "Cấp sắc trong bài thuộc truyền thống của dân tộc nào?",
+      "options": [
+        "Dao",
+        "Sán Dìu",
+        "Cao Lan"
+      ],
+      "answer": 0,
+      "source": "HG4, tr. 49",
+      "explain": "Bài tìm hiểu nghi lễ trong cộng đồng Dao."
+    },
+    {
+      "id": "quiz-pham-chat",
+      "type": "multiple",
+      "q": "Phẩm chất nào gắn với ý nghĩa giáo dục được nêu?",
+      "options": [
+        "Trách nhiệm",
+        "Làm việc thiện",
+        "Lừa dối bạn bè"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG4, tr. 52–53",
+      "explain": "Nguồn nhấn mạnh đạo đức và trách nhiệm."
+    }
+  ],
+  "assignment": {
+    "title": "Phiếu tìm hiểu nghi lễ",
+    "prompt": "Nộp điều em tìm hiểu, nguồn, điều còn băn khoăn và kế hoạch rèn phẩm chất; không đưa suy đoán về nhóm Dao thành kết luận.",
+    "source": "HG4, tr. 49–54",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg4-51-1.svg",
+    "caption": "Lễ thụ đèn trong tư liệu người Dao — ảnh Chu Việt Bắc",
+    "source": "HG4",
+    "pdf": 51,
+    "bbox": [
+      224.64,
+      415.02,
+      490.39,
+      591.27
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG4.7",
+      "source_activity": "HG4, tr. 49 · Quan sát hình hoặc xem tư liệu do thầy cô lựa chọn; nêu ấn tượng, cảm xúc, điều ",
+      "target": "cam-nhan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.7",
+      "source_activity": "HG4, tr. 50 · Nghi lễ của dân tộc nào, mục đích gì? Cộng đồng cùng tham gia những hoạt động nà",
+      "target": "tim-hieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.7",
+      "source_activity": "HG4, tr. 51 · Kể lại truyện nguồn gốc, xác định nhân vật đại diện thiện và ác; câu chuyện muốn",
+      "target": "ke-truyen",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.7",
+      "source_activity": "HG4, tr. 52–53 · Nêu nội dung các nghi thức, chọn điều em ấn tượng và giải thích. Theo quan niệm ",
+      "target": "hoi-nghi-thuc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.7",
+      "source_activity": "HG4, tr. 53–54 · Chia sẻ điều thú vị. Những điều ba người thầy dạy có điểm tương đồng ở dân tộc k",
+      "target": "ba-nguoi-thay",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.7",
+      "source_activity": "HG4, tr. 54 · Em đã có đức tính tốt nào, cần làm gì để rèn thêm? Nếu trải nghiệm nghi lễ qua m",
+      "target": "ren-luyen",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Chưa chấm câu hỏi nhóm Dao của nghi thức hoá kiếp do mâu thuẫn trong sách."
+  ]
+}

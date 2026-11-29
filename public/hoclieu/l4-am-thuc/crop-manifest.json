@@ -1,0 +1,200 @@
+{
+  "lesson": "l4-am-thuc",
+  "images": [
+    {
+      "path": "assets/tq4-34-1.svg",
+      "caption": "Bánh gai Chiêm Hoá",
+      "source": "TQ4",
+      "pdf": 34,
+      "bbox": [
+        101.32,
+        391.37,
+        303.96,
+        522.49
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-34-2.svg",
+      "caption": "Sản phẩm bánh gai",
+      "source": "TQ4",
+      "pdf": 34,
+      "bbox": [
+        321.84,
+        391.37,
+        522.49,
+        522.49
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-35-1.svg",
+      "caption": "Bánh giầy nhân vừng đen",
+      "source": "TQ4",
+      "pdf": 35,
+      "bbox": [
+        83.44,
+        172.84,
+        288.07,
+        303.96
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-35-2.svg",
+      "caption": "Bánh giầy nhân vừng đen",
+      "source": "TQ4",
+      "pdf": 35,
+      "bbox": [
+        303.96,
+        172.84,
+        506.6,
+        303.96
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-35-3.svg",
+      "caption": "Bánh chim gâu",
+      "source": "TQ4",
+      "pdf": 35,
+      "bbox": [
+        83.44,
+        526.47,
+        288.07,
+        647.65
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-35-4.svg",
+      "caption": "Bánh chim gâu",
+      "source": "TQ4",
+      "pdf": 35,
+      "bbox": [
+        303.96,
+        526.47,
+        506.6,
+        647.65
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-36-1.svg",
+      "caption": "Xôi ngũ sắc",
+      "source": "TQ4",
+      "pdf": 36,
+      "bbox": [
+        367.53,
+        315.88,
+        526.47,
+        462.89
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-36-2.svg",
+      "caption": "Gạo nhuộm màu trong tư liệu",
+      "source": "TQ4",
+      "pdf": 36,
+      "bbox": [
+        367.53,
+        536.4,
+        526.47,
+        635.73
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-37-1.svg",
+      "caption": "Hoa kè nhồi thịt",
+      "source": "TQ4",
+      "pdf": 37,
+      "bbox": [
+        164.89,
+        77.48,
+        415.21,
+        246.35
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-37-2.svg",
+      "caption": "Hoa kè nhồi thịt",
+      "source": "TQ4",
+      "pdf": 37,
+      "bbox": [
+        164.89,
+        276.15,
+        415.21,
+        445.01
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-38-1.svg",
+      "caption": "Món thịt lợn muối chua trong tư liệu",
+      "source": "TQ4",
+      "pdf": 38,
+      "bbox": [
+        129.13,
+        87.41,
+        486.73,
+        331.77
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-39-1.svg",
+      "caption": "Thịt trâu khô gác bếp",
+      "source": "TQ4",
+      "pdf": 39,
+      "bbox": [
+        77.48,
+        85.43,
+        307.93,
+        311.91
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-39-2.svg",
+      "caption": "Thịt trâu khô gác bếp",
+      "source": "TQ4",
+      "pdf": 39,
+      "bbox": [
+        77.48,
+        335.75,
+        307.93,
+        592.03
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-40-1.svg",
+      "caption": "Món ăn từ vịt bầu Minh Hương",
+      "source": "TQ4",
+      "pdf": 40,
+      "bbox": [
+        115.23,
+        83.44,
+        496.67,
+        437.07
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-41-1.svg",
+      "caption": "Món ăn từ thịt lợn đen",
+      "source": "TQ4",
+      "pdf": 41,
+      "bbox": [
+        107.28,
+        288.07,
+        478.79,
+        504.61
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

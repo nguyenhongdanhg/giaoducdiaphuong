@@ -22,7 +22,9 @@
       "category": "Di tích lịch sử",
       "lat": 23.25625,
       "lng": 105.26209,
-      "lessons": [],
+      "lessons": [
+        "l4-nhan-vat"
+      ],
       "review_status": "reference_unverified"
     },
     {
@@ -80,7 +82,9 @@
       "category": "Di sản thiên nhiên",
       "lat": 23.00644,
       "lng": 104.95481,
-      "lessons": [],
+      "lessons": [
+        "l4-nui-doi-lung-khuy"
+      ],
       "review_status": "reference_unverified"
     },
     {

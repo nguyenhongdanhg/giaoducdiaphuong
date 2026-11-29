@@ -3780,37 +3780,9 @@
         {
           "pdf": 59,
           "side": ""
-        },
-        {
-          "pdf": 60,
-          "side": ""
-        },
-        {
-          "pdf": 61,
-          "side": ""
-        },
-        {
-          "pdf": 62,
-          "side": ""
-        },
-        {
-          "pdf": 63,
-          "side": ""
-        },
-        {
-          "pdf": 64,
-          "side": ""
-        },
-        {
-          "pdf": 65,
-          "side": ""
-        },
-        {
-          "pdf": 66,
-          "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "checked-body-end-before-appendices",
       "checks": {
         "text": false,
         "media": false,
@@ -4054,29 +4026,9 @@
         {
           "pdf": 41,
           "side": ""
-        },
-        {
-          "pdf": 42,
-          "side": ""
-        },
-        {
-          "pdf": 43,
-          "side": ""
-        },
-        {
-          "pdf": 44,
-          "side": ""
-        },
-        {
-          "pdf": 45,
-          "side": ""
-        },
-        {
-          "pdf": 46,
-          "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "checked-body-end-before-glossary-and-credits",
       "checks": {
         "text": false,
         "media": false,

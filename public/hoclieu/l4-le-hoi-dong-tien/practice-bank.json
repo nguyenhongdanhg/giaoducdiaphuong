@@ -1,0 +1,33 @@
+{
+  "questions": [
+    {
+      "id": "quiz-lich",
+      "type": "single",
+      "q": "Lịch truyền thống trong sách là ngày nào?",
+      "options": [
+        "Mùng 9 tháng Giêng âm lịch",
+        "Mùng 9 tháng Giêng dương lịch",
+        "Ngày đầu tháng 9"
+      ],
+      "answer": 0,
+      "source": "TQ4, tr. 28",
+      "explain": "Lịch được nêu theo âm lịch, lịch tổ chức từng năm cần tra cứu riêng."
+    },
+    {
+      "id": "quiz-hoat-dong",
+      "type": "multiple",
+      "q": "Hoạt động nào thuộc phần hội được giới thiệu?",
+      "options": [
+        "Tung còn",
+        "Biểu diễn nghệ thuật",
+        "Vứt rác quanh đình"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ4, tr. 29–30",
+      "explain": "Trò chơi và biểu diễn thuộc hoạt động hội; giữ môi trường là trách nhiệm người tham gia."
+    }
+  ]
+}

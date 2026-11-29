@@ -1,0 +1,48 @@
+{
+  "questions": [
+    {
+      "id": "quiz-banh",
+      "type": "single",
+      "q": "Bánh chim gâu trong đoạn đọc gửi gắm điều gì?",
+      "options": [
+        "Tình mẫu tử, tình thân",
+        "Đua tốc độ",
+        "Chỉ để trang trí"
+      ],
+      "answer": 0,
+      "source": "TQ4, tr. 35",
+      "explain": "Tư liệu gắn hình bánh với câu chuyện chim mẹ và chim con."
+    },
+    {
+      "id": "quiz-xoi",
+      "type": "multiple",
+      "q": "Nguyên liệu tạo màu nào xuất hiện trong đoạn xôi ngũ sắc?",
+      "options": [
+        "Nghệ",
+        "Cẩm tím",
+        "Sơn công nghiệp"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ4, tr. 35",
+      "explain": "Bài giới thiệu nguyên liệu thực vật cho các màu, không dùng sơn."
+    },
+    {
+      "id": "quiz-nhan-dien-banh",
+      "type": "single",
+      "q": "Ảnh tư liệu này giới thiệu món nào?",
+      "image": "assets/tq4-35-3.svg",
+      "alt": "Bánh gói trong lá đan theo ảnh nguồn",
+      "options": [
+        "Bánh chim gâu",
+        "Thịt trâu gác bếp",
+        "Vịt quay"
+      ],
+      "answer": 0,
+      "source": "TQ4, tr. 34",
+      "explain": "Ảnh món bánh chim gâu có vỏ lá đan."
+    }
+  ]
+}

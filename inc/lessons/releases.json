@@ -45,6 +45,24 @@
         "l3-trai-nghiem-le-hoi",
         "l3-que-huong"
       ]
+    },
+    "4": {
+      "status": "pilot_test",
+      "lessons": [
+        "l4-thien-nhien",
+        "l4-khi-hau",
+        "l4-nhan-vat",
+        "l4-nui-doi-lung-khuy",
+        "l4-khuoi-pin",
+        "l4-su-tich-trau-nha",
+        "l4-duc-luoi-cay",
+        "l4-nghe-che",
+        "l4-cap-sac",
+        "l4-le-hoi-dong-tien",
+        "l4-phong-tuc-tay",
+        "l4-soong-co",
+        "l4-am-thuc"
+      ]
     }
   }
 }

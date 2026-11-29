@@ -1,0 +1,33 @@
+{
+  "questions": [
+    {
+      "id": "quiz-gia-tri",
+      "type": "multiple",
+      "q": "Theo đoạn đọc, phát triển du lịch gắn với bảo vệ hang có thể đem lại gì?",
+      "options": [
+        "Việc làm",
+        "Dịch vụ địa phương",
+        "Cản trở giao lưu"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ4, tr. 15",
+      "explain": "Việc làm và dịch vụ là các giá trị được nêu."
+    },
+    {
+      "id": "quiz-ten-hang",
+      "type": "single",
+      "q": "Tên hang Gió được giải thích bởi điều gì?",
+      "options": [
+        "Gió hút qua cửa hang tạo âm thanh",
+        "Hang được làm từ quạt máy",
+        "Tên của một nhà máy"
+      ],
+      "answer": 0,
+      "source": "TQ4, tr. 13",
+      "explain": "Đây là cách giải thích tên gọi trong sách."
+    }
+  ]
+}

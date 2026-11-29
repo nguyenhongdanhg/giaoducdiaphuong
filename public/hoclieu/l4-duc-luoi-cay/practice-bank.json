@@ -1,0 +1,36 @@
+{
+  "questions": [
+    {
+      "id": "quiz-gang",
+      "type": "single",
+      "q": "Vật liệu trực tiếp đúc lưỡi cày trong bài là gì?",
+      "options": [
+        "Gang",
+        "Vải",
+        "Cao su"
+      ],
+      "answer": 0,
+      "source": "HG4, tr. 43",
+      "explain": "Bài nêu gang, có thể tái sử dụng từ đồ gang cũ."
+    },
+    {
+      "id": "quiz-cong-doan",
+      "type": "order",
+      "q": "Sắp xếp các bước chính trong chuỗi ảnh.",
+      "items": [
+        "Nung gang",
+        "Rót vào khuôn",
+        "Dỡ khuôn",
+        "Chỉnh sửa và để nguội"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "source": "HG4, tr. 43–44",
+      "explain": "Tìm hiểu thứ tự nghề từ ảnh, không tự thực hiện việc nung đúc."
+    }
+  ]
+}

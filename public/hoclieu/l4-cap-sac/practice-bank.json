@@ -1,0 +1,33 @@
+{
+  "questions": [
+    {
+      "id": "quiz-dan-toc",
+      "type": "single",
+      "q": "Cấp sắc trong bài thuộc truyền thống của dân tộc nào?",
+      "options": [
+        "Dao",
+        "Sán Dìu",
+        "Cao Lan"
+      ],
+      "answer": 0,
+      "source": "HG4, tr. 49",
+      "explain": "Bài tìm hiểu nghi lễ trong cộng đồng Dao."
+    },
+    {
+      "id": "quiz-pham-chat",
+      "type": "multiple",
+      "q": "Phẩm chất nào gắn với ý nghĩa giáo dục được nêu?",
+      "options": [
+        "Trách nhiệm",
+        "Làm việc thiện",
+        "Lừa dối bạn bè"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG4, tr. 52–53",
+      "explain": "Nguồn nhấn mạnh đạo đức và trách nhiệm."
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "lesson": "l4-thien-nhien",
+  "images": [
+    {
+      "path": "assets/hg4-7-1.svg",
+      "caption": "Lược đồ Hà Giang trước sáp nhập — dùng đối chiếu tư liệu",
+      "source": "HG4",
+      "pdf": 7,
+      "bbox": [
+        126.99,
+        193.78,
+        443.6,
+        555.99
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-8-1.svg",
+      "caption": "Bản đồ Việt Nam theo địa giới trong sách gốc",
+      "source": "HG4",
+      "pdf": 8,
+      "bbox": [
+        65.74,
+        120.27,
+        476.13,
+        662.54
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-9-1.svg",
+      "caption": "Cao nguyên đá Đồng Văn",
+      "source": "HG4",
+      "pdf": 9,
+      "bbox": [
+        79.0,
+        428.0,
+        215.0,
+        600.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-9-2.svg",
+      "caption": "Ruộng bậc thang Hoàng Su Phì",
+      "source": "HG4",
+      "pdf": 9,
+      "bbox": [
+        216.0,
+        428.0,
+        352.0,
+        600.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-9-3.svg",
+      "caption": "Vườn cam trong tư liệu",
+      "source": "HG4",
+      "pdf": 9,
+      "bbox": [
+        353.0,
+        428.0,
+        491.0,
+        600.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-10-1.svg",
+      "caption": "Ba vùng địa hình trong phạm vi Hà Giang cũ",
+      "source": "HG4",
+      "pdf": 10,
+      "bbox": [
+        113.6,
+        254.12,
+        428.16,
+        678.2
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-8-1.svg",
+      "caption": "Núi Cham Chu",
+      "source": "TQ4",
+      "pdf": 8,
+      "bbox": [
+        93.37,
+        202.64,
+        296.01,
+        341.71
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-8-2.svg",
+      "caption": "Núi Pác Tạ",
+      "source": "TQ4",
+      "pdf": 8,
+      "bbox": [
+        311.91,
+        202.64,
+        516.53,
+        341.71
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-8-3.svg",
+      "caption": "Đồi chè Vĩnh Tân, Tân Trào",
+      "source": "TQ4",
+      "pdf": 8,
+      "bbox": [
+        93.37,
+        508.59,
+        299.99,
+        653.61
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-8-4.svg",
+      "caption": "Sông Lô",
+      "source": "TQ4",
+      "pdf": 8,
+      "bbox": [
+        315.88,
+        508.59,
+        522.49,
+        653.61
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-10-1.svg",
+      "caption": "Cam sành",
+      "source": "TQ4",
+      "pdf": 10,
+      "bbox": [
+        83.44,
+        55.63,
+        280.12,
+        190.72
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-10-2.svg",
+      "caption": "Sản phẩm OCOP trong tư liệu",
+      "source": "TQ4",
+      "pdf": 10,
+      "bbox": [
+        298.0,
+        55.63,
+        502.63,
+        190.72
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-10-3.svg",
+      "caption": "Dệt thổ cẩm",
+      "source": "TQ4",
+      "pdf": 10,
+      "bbox": [
+        194.69,
+        341.71,
+        409.25,
+        490.71
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-10-4.svg",
+      "caption": "Cụm công nghiệp trong tư liệu",
+      "source": "TQ4",
+      "pdf": 10,
+      "bbox": [
+        307.93,
+        514.55,
+        506.6,
+        639.71
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-12-1.svg",
+      "caption": "Múa Thần thông của người Dao Đỏ",
+      "source": "TQ4",
+      "pdf": 12,
+      "bbox": [
+        95.36,
+        79.47,
+        299.99,
+        202.64
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-12-2.svg",
+      "caption": "Hát Then của người Tày",
+      "source": "TQ4",
+      "pdf": 12,
+      "bbox": [
+        313.89,
+        55.63,
+        518.52,
+        186.75
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-12-3.svg",
+      "caption": "Nhà ông Nguyễn Tiến Sự ở Tân Trào",
+      "source": "TQ4",
+      "pdf": 12,
+      "bbox": [
+        95.36,
+        417.2,
+        299.99,
+        564.21
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-12-4.svg",
+      "caption": "Di tích Kim Bình",
+      "source": "TQ4",
+      "pdf": 12,
+      "bbox": [
+        313.89,
+        417.2,
+        520.51,
+        564.21
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-13-1.svg",
+      "caption": "Hội nghị xúc tiến đầu tư, thương mại và du lịch năm 2017",
+      "source": "TQ4",
+      "pdf": 13,
+      "bbox": [
+        299.99,
+        85.43,
+        506.6,
+        220.52
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-11-1.svg",
+      "caption": "Gợi ý sơ đồ thông tin địa phương",
+      "source": "HG4",
+      "pdf": 11,
+      "bbox": [
+        79.37,
+        469.85,
+        488.01,
+        675.25
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-13-1.svg",
+      "caption": "Ví dụ sơ đồ đường đến trường",
+      "source": "HG4",
+      "pdf": 13,
+      "bbox": [
+        110.11,
+        79.37,
+        451.36,
+        298.02
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

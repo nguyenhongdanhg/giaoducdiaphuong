@@ -1,0 +1,41 @@
+{
+  "questions": [
+    {
+      "id": "quiz-quy-trinh",
+      "type": "order",
+      "q": "Sắp xếp quy trình chế biến trong nguồn.",
+      "items": [
+        "Hái",
+        "Sao/ốp",
+        "Vò",
+        "Làm khô",
+        "Lên hương, đóng gói"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "source": "TQ4, tr. 22–27",
+      "explain": "Đây là thứ tự bài giới thiệu, không áp cho mọi loại chè."
+    },
+    {
+      "id": "quiz-trong",
+      "type": "multiple",
+      "q": "Hai cách trồng được sách nêu là gì?",
+      "options": [
+        "Bằng hạt",
+        "Bằng cành",
+        "Bằng lá chè đã sao"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ4, tr. 24",
+      "explain": "Cây chè trong bài được trồng bằng hạt hoặc cành."
+    }
+  ]
+}

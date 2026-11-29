@@ -1,0 +1,35 @@
+{
+  "questions": [
+    {
+      "id": "quiz-song",
+      "type": "multiple",
+      "q": "Theo đoạn đọc TQ4, những sông lớn nào được giới thiệu?",
+      "options": [
+        "Sông Lô",
+        "Sông Gâm",
+        "Sông Phó Đáy",
+        "Sông Tiền"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "TQ4, tr. 8",
+      "explain": "Ba sông được nêu là Lô, Gâm, Phó Đáy; câu hỏi chỉ xét đoạn đọc."
+    },
+    {
+      "id": "quiz-hanh-chinh",
+      "type": "single",
+      "q": "Bảng HG4 dẫn Niên giám 2022 được dùng như thế nào?",
+      "options": [
+        "Tư liệu về địa bàn trước sáp nhập",
+        "Cơ cấu hành chính hiện hành của tỉnh mới",
+        "Dữ liệu xã mới cùng tên huyện"
+      ],
+      "answer": 0,
+      "source": "HG4, tr. 12",
+      "explain": "Cần giữ đúng phạm vi và thời điểm bảng nguồn."
+    }
+  ]
+}

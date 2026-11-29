@@ -1,0 +1,70 @@
+{
+  "lesson": "l4-khuoi-pin",
+  "images": [
+    {
+      "path": "assets/tq4-14-1.svg",
+      "caption": "Cửa hang Khuổi Pín",
+      "source": "TQ4",
+      "pdf": 14,
+      "bbox": [
+        95.36,
+        407.27,
+        288.07,
+        538.39
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-14-2.svg",
+      "caption": "Nhũ đá trong hang",
+      "source": "TQ4",
+      "pdf": 14,
+      "bbox": [
+        311.91,
+        407.27,
+        508.59,
+        538.39
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-15-1.svg",
+      "caption": "Nhũ đá tạo góc hang",
+      "source": "TQ4",
+      "pdf": 15,
+      "bbox": [
+        198.67,
+        99.33,
+        411.24,
+        244.36
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-15-2.svg",
+      "caption": "Nhũ đá với nhiều hình thù",
+      "source": "TQ4",
+      "pdf": 15,
+      "bbox": [
+        198.67,
+        496.67,
+        411.24,
+        641.69
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-16-1.svg",
+      "caption": "Không gian bên trong hang",
+      "source": "TQ4",
+      "pdf": 16,
+      "bbox": [
+        192.71,
+        57.61,
+        401.31,
+        200.65
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

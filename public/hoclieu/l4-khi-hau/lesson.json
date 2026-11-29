@@ -1,0 +1,372 @@
+{
+  "schema": 2,
+  "key": "l4-khi-hau",
+  "grade": 4,
+  "title": "Khí hậu và ứng phó với thời tiết bất lợi",
+  "topic_id": "L4-khihau",
+  "category": "",
+  "subtitle": "Đọc tư liệu thời tiết và học cách quan sát an toàn.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG4",
+      "unit": "HG4.2",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 4",
+      "pages": "14–20",
+      "pdf": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận biết đặc điểm và sự khác nhau giữa các vùng khí hậu trong nguồn; mô tả hiện tượng thời tiết và tác động đến đời sống; trao đổi cách phòng tránh nguy hiểm, bảo vệ môi trường.",
+          "source": "HG4, tr. 14–20"
+        },
+        {
+          "id": "tinh-huong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg4-14-1.svg",
+              "caption": "Minh hoạ tình huống Thần mưa, Ly và Páo",
+              "source": "HG4",
+              "pdf": 14,
+              "bbox": [
+                212.52,
+                540.57,
+                475.18,
+                703.38
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "dong-vai",
+          "type": "question",
+          "text": "Phân vai Thần mưa, Ly, Páo theo tình huống ở tr. 14–15: Thần mưa doạ gây mưa lớn, Ly chủ quan, Páo nhắc nguy cơ sạt lở và lũ. Nhập vai, nhận xét giọng nói, cử chỉ và thông điệp. Vì sao sự chủ quan có thể gây nguy hiểm?",
+          "source": "HG4, tr. 14–20"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "pham-vi-khi-hau",
+          "type": "source_note",
+          "text": "Các mức nhiệt, mưa và ba vùng khí hậu dưới đây mô tả phạm vi Hà Giang cũ trong sách. Không coi đây là bộ số liệu khí hậu đã đo cho toàn tỉnh mới.",
+          "source": "HG4, tr. 15, 17–18"
+        },
+        {
+          "id": "dac-diem",
+          "type": "p",
+          "text": "Sách mô tả khí hậu nhiệt đới ẩm gió mùa: mùa hè nóng ẩm, nhiều mưa; mùa đông lạnh, khô. Nhiệt độ trung bình năm được nêu 18–25°C, lượng mưa năm gần 3.000 mm, độ ẩm cao. Mùa mưa từ tháng 5 đến tháng 10; mùa khô từ tháng 11 đến tháng 4 năm sau. Bắc Quang được giới thiệu như một vùng mưa lớn trong phạm vi huyện cũ.",
+          "source": "HG4, tr. 15"
+        },
+        {
+          "id": "lich-mua",
+          "type": "table",
+          "head": [
+            "Mùa theo bảng nguồn",
+            "Các tháng"
+          ],
+          "rows": [
+            [
+              "Mưa",
+              "5, 6, 7, 8, 9, 10"
+            ],
+            [
+              "Khô",
+              "11, 12, 1, 2, 3, 4"
+            ]
+          ],
+          "source": "HG4, tr. 15"
+        },
+        {
+          "id": "doc-thoi-tiet",
+          "type": "question",
+          "text": "Nêu đặc điểm khí hậu trong đoạn đọc, xác định mùa mưa và mùa khô. Từ quan sát nơi sống, em nhận thấy thời tiết khác nhau theo mùa thế nào?",
+          "source": "HG4, tr. 15–17"
+        },
+        {
+          "id": "thoi-tiet",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg4-16-1.svg",
+              "caption": "Mưa lũ tháng 6/2018 tại thành phố Hà Giang trước sáp nhập",
+              "source": "HG4",
+              "pdf": 16,
+              "bbox": [
+                73.7,
+                100.97,
+                471.33,
+                366.91
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-16-2.svg",
+              "caption": "Băng giá tháng 2/2022 tại Cao Mã Pờ, nay thuộc Tùng Vài",
+              "source": "HG4",
+              "pdf": 16,
+              "bbox": [
+                65.84,
+                412.75,
+                476.54,
+                662.28
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-17-1.svg",
+              "caption": "Sạt lở trên tuyến Sủng Máng – Lũng Phìn, ngày 5/7/2023",
+              "source": "HG4",
+              "pdf": 17,
+              "bbox": [
+                79.37,
+                267.2,
+                491.03,
+                523.39
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "cao-ma-po",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Xã Cao Mã Pờ trong chú thích ảnh băng giá năm 2022 nay thuộc xã Tùng Vài; đây là đối chiếu địa danh, không thay thời gian của ảnh.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, khoản 65",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "vung-khi-hau",
+          "type": "p",
+          "text": "Nguồn chia ba vùng khí hậu: cao núi đá phía Bắc, cao núi đất phía Tây và đồi núi thấp. Mùa khô có thể gặp sương muối, băng giá, gió lạnh và thiếu nước. Mùa mưa có thể xuất hiện lũ đột ngột, lũ quét, lũ ống, sạt lở, gây ảnh hưởng đến sản xuất, giao thông, sinh hoạt.",
+          "source": "HG4, tr. 17–18"
+        },
+        {
+          "id": "luoc-do-vung",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg4-18-1.svg",
+              "caption": "Lược đồ khí hậu trong phạm vi Hà Giang cũ",
+              "source": "HG4",
+              "pdf": 18,
+              "bbox": [
+                68.37,
+                89.29,
+                473.49,
+                570.75
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "so-sanh-vung",
+          "type": "question",
+          "text": "Xác định ba vùng trên lược đồ gốc; đối chiếu chú giải để so sánh mưa, nhiệt độ giữa các vùng. Nêu thay đổi quan sát được ở địa phương, ảnh hưởng đến sản xuất và sinh hoạt; phân biệt quan sát cá nhân với kết luận khí hậu dài hạn.",
+          "source": "HG4, tr. 18–19"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "mua-lu",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg4-19-1.svg",
+              "caption": "Mưa lũ, sạt lở năm 2017 trong tư liệu",
+              "source": "HG4",
+              "pdf": 19,
+              "bbox": [
+                80.7,
+                350.0,
+                292.48,
+                513.9
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-19-2.svg",
+              "caption": "Mưa lũ tại Yên Minh tháng 9/2019 trong tư liệu",
+              "source": "HG4",
+              "pdf": 19,
+              "bbox": [
+                284.88,
+                350.12,
+                489.4,
+                513.21
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "dau-hieu",
+          "type": "question",
+          "text": "Khi mưa lớn kéo dài, thảo luận các dấu hiệu sách nêu: tường hoặc sườn đồi nứt, cây nghiêng, nước suối đục, đất phồng hoặc âm thanh lạ. Quan sát ảnh, chỉ ra nguy cơ và trao đổi việc phòng tránh với thầy cô; không đến gần hiện trường để quan sát.",
+          "source": "HG4, tr. 19–20"
+        },
+        {
+          "id": "nguyen-nhan",
+          "type": "question",
+          "text": "Thảo luận các phương án trong sách: biến đổi khí hậu, rác thải, phá rừng, nhiều cây xanh, dân số tăng. Phân biệt yếu tố có thể làm tăng rủi ro với nguyên nhân trực tiếp của một sự kiện; không kết luận nguyên nhân cụ thể chỉ từ một bức ảnh.",
+          "source": "HG4, tr. 20"
+        },
+        {
+          "id": "ung-pho",
+          "type": "question",
+          "text": "Mưa bão thường xuất hiện lúc nào trong tư liệu? Nếu có cảnh báo tại nơi sống, em và gia đình sẽ làm gì theo hướng dẫn của người lớn, nhà trường và cơ quan địa phương?",
+          "source": "HG4, tr. 19–20"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "quan-sat",
+          "type": "question",
+          "text": "Quan sát từ nơi an toàn quang cảnh trường trong ngày nắng, mưa hoặc sau mưa; mô tả cách con người ứng phó. Vẽ tác động của hiện tượng tự nhiên lên đường, nhà, vườn và chia sẻ việc bảo vệ môi trường.",
+          "source": "HG4, tr. 20"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-mua",
+      "type": "single",
+      "q": "Theo bảng trong HG4, tháng nào thuộc mùa mưa?",
+      "options": [
+        "Tháng 7",
+        "Tháng 1",
+        "Tháng 12"
+      ],
+      "answer": 0,
+      "source": "HG4, tr. 15",
+      "explain": "Bảng nguồn xếp tháng 5–10 vào mùa mưa."
+    },
+    {
+      "id": "quiz-anh",
+      "type": "tf",
+      "q": "Đọc ảnh tư liệu đúng phạm vi.",
+      "items": [
+        "Ảnh năm 2018 chứng minh mọi nơi hôm nay đang ngập.",
+        "Ảnh cần giữ địa điểm và thời gian được chú thích."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "HG4, tr. 14–20",
+      "explain": "Ảnh là tư liệu một thời điểm, không phải dự báo hoặc hiện trạng toàn tỉnh."
+    }
+  ],
+  "assignment": {
+    "title": "Nhật kí thời tiết",
+    "prompt": "Nộp tranh hoặc nhật kí quan sát an toàn; mô tả thời điểm, quang cảnh, ảnh hưởng và việc ứng phó phù hợp.",
+    "source": "HG4, tr. 14–20",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg4-16-1.svg",
+    "caption": "Mưa lũ tháng 6/2018 tại thành phố Hà Giang trước sáp nhập",
+    "source": "HG4",
+    "pdf": 16,
+    "bbox": [
+      73.7,
+      100.97,
+      471.33,
+      366.91
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG4.2",
+      "source_activity": "HG4, tr. 14–20 · Phân vai Thần mưa, Ly, Páo theo tình huống ở tr. 14–15: Thần mưa doạ gây mưa lớn",
+      "target": "dong-vai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.2",
+      "source_activity": "HG4, tr. 15–17 · Nêu đặc điểm khí hậu trong đoạn đọc, xác định mùa mưa và mùa khô. Từ quan sát nơ",
+      "target": "doc-thoi-tiet",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.2",
+      "source_activity": "HG4, tr. 18–19 · Xác định ba vùng trên lược đồ gốc; đối chiếu chú giải để so sánh mưa, nhiệt độ g",
+      "target": "so-sanh-vung",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.2",
+      "source_activity": "HG4, tr. 19–20 · Khi mưa lớn kéo dài, thảo luận các dấu hiệu sách nêu: tường hoặc sườn đồi nứt, c",
+      "target": "dau-hieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.2",
+      "source_activity": "HG4, tr. 20 · Thảo luận các phương án trong sách: biến đổi khí hậu, rác thải, phá rừng, nhiều ",
+      "target": "nguyen-nhan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.2",
+      "source_activity": "HG4, tr. 19–20 · Mưa bão thường xuất hiện lúc nào trong tư liệu? Nếu có cảnh báo tại nơi sống, em",
+      "target": "ung-pho",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.2",
+      "source_activity": "HG4, tr. 20 · Quan sát từ nơi an toàn quang cảnh trường trong ngày nắng, mưa hoặc sau mưa; mô ",
+      "target": "quan-sat",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ]
+}

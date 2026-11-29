@@ -1,0 +1,33 @@
+{
+  "questions": [
+    {
+      "id": "quiz-nhan-vat",
+      "type": "single",
+      "q": "Ai gắn với cuộc vận động Vàng Vạn Ly ra đầu hàng trong đoạn đọc?",
+      "options": [
+        "Sùng Dúng Lù",
+        "Vương Chí Sình",
+        "Sùng Mí Chảng"
+      ],
+      "answer": 0,
+      "source": "HG4, tr. 25–26",
+      "explain": "Câu chuyện kể về bản lĩnh và cách vận động của Sùng Dúng Lù."
+    },
+    {
+      "id": "quiz-pham-chat",
+      "type": "multiple",
+      "q": "Những việc nào thể hiện trách nhiệm với người khác?",
+      "options": [
+        "Giúp người thân khi mệt",
+        "Lắng nghe bạn buồn",
+        "Thờ ơ với bạn bị ngã"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG4, tr. 28",
+      "explain": "Liên hệ bài học nhân ái với việc làm cụ thể, phù hợp khả năng."
+    }
+  ]
+}

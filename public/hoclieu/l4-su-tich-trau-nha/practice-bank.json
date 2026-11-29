@@ -1,0 +1,36 @@
+{
+  "questions": [
+    {
+      "id": "quiz-cot-truyen",
+      "type": "order",
+      "q": "Sắp xếp mạch sự việc.",
+      "items": [
+        "Gia đình trâu sống trong rừng",
+        "Hổ rình và tấn công",
+        "Thợ săn cứu Trâu Bố",
+        "Trâu giúp người làm ruộng"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "source": "HG4, tr. 36–40",
+      "explain": "Mạch truyện đi từ cuộc sống ban đầu đến hiểm nguy, cứu giúp và báo đáp."
+    },
+    {
+      "id": "quiz-biet-on",
+      "type": "single",
+      "q": "Chi tiết nào thể hiện trâu biết ơn?",
+      "options": [
+        "Đề nghị giúp người thợ săn",
+        "Hổ rình trong bụi",
+        "Trâu Con trượt chân"
+      ],
+      "answer": 0,
+      "source": "HG4, tr. 38",
+      "explain": "Trâu muốn dùng sức mình để giúp người đã cứu mình."
+    }
+  ]
+}

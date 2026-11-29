@@ -1,0 +1,338 @@
+{
+  "schema": 2,
+  "key": "l4-phong-tuc-tay",
+  "grade": 4,
+  "title": "Phong tục, tập quán của người Tày",
+  "topic_id": "L4-phongtuc",
+  "category": "",
+  "subtitle": "Tìm hiểu đời sống văn hoá qua những việc gần gũi.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG4",
+      "unit": "HG4.8",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 4",
+      "pages": "55–59",
+      "pdf": [
+        55,
+        56,
+        57,
+        58,
+        59
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận diện một số nét ăn, ở, mặc, lễ tết, tình bạn; tìm hiểu ý nghĩa và thực hành giữ gìn giá trị văn hoá tốt đẹp.",
+          "source": "HG4, tr. 55–59"
+        },
+        {
+          "id": "nhan-dien",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg4-55-1.svg",
+              "caption": "Lễ hội Lồng Tồng",
+              "source": "HG4",
+              "pdf": 55,
+              "bbox": [
+                81.23,
+                480.25,
+                279.83,
+                644.78
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-55-2.svg",
+              "caption": "Xôi ngũ sắc",
+              "source": "HG4",
+              "pdf": 55,
+              "bbox": [
+                275.56,
+                480.25,
+                490.89,
+                644.82
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-56-1.svg",
+              "caption": "Nhà sàn",
+              "source": "HG4",
+              "pdf": 56,
+              "bbox": [
+                65.2,
+                79.37,
+                274.95,
+                247.03
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-56-2.svg",
+              "caption": "Đàn tính",
+              "source": "HG4",
+              "pdf": 56,
+              "bbox": [
+                276.09,
+                79.37,
+                476.54,
+                247.05
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Mô tả lễ hội, món ăn, nhà và nhạc cụ trong ảnh; những hình nào gắn với văn hoá người Tày?",
+          "source": "HG4, tr. 55–56"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "pham-vi",
+          "type": "source_note",
+          "text": "Nguồn giới thiệu cộng đồng Tày ở Hà Giang cũ, tập trung tại địa bàn các huyện Bắc Quang, Quang Bình, Vị Xuyên, Bắc Mê trước sáp nhập. Không dùng danh sách huyện này để xác định xã hiện tại hoặc kết luận toàn bộ nơi cư trú người Tày.",
+          "source": "HG4, tr. 56"
+        },
+        {
+          "id": "an-o-mac",
+          "type": "p",
+          "text": "Nhà truyền thống là nhà sàn, mái cọ. Trang phục nam, nữ giản dị, màu chàm hoặc đen là chủ đạo. Sách giới thiệu cá nướng, bánh chưng gù, thịt gác bếp; Then và đàn tính gắn với nhiều sinh hoạt văn hoá, nghi lễ.",
+          "source": "HG4, tr. 56–57"
+        },
+        {
+          "id": "trang-phuc-then",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg4-56-3.svg",
+              "caption": "Trang phục truyền thống người Tày",
+              "source": "HG4",
+              "pdf": 56,
+              "bbox": [
+                66.35,
+                522.83,
+                257.22,
+                670.66
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-56-4.svg",
+              "caption": "Nghệ nhân truyền dạy Then",
+              "source": "HG4",
+              "pdf": 56,
+              "bbox": [
+                267.08,
+                524.21,
+                472.15,
+                667.66
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "le-tet",
+          "type": "p",
+          "text": "Lễ mừng thọ thường đầu năm, thể hiện biết ơn ông bà, cha mẹ, gắn kết họ hàng; Rằm tháng Bảy là dịp báo đáp công sinh thành; Cơm mới gắn mùa thu hoạch, thường cuối tháng 8, đầu tháng 9 âm lịch trong mô tả nguồn, có cốm và gạo mới; Lồng Tồng diễn ra mùa xuân sau Tết Nguyên đán. Tập quán có khác biệt giữa cộng đồng, không áp lịch này cho mọi gia đình.",
+          "source": "HG4, tr. 57"
+        },
+        {
+          "id": "le-tet-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg4-57-1.svg",
+              "caption": "Cốm trong dịp Cơm mới",
+              "source": "HG4",
+              "pdf": 57,
+              "bbox": [
+                99.54,
+                83.95,
+                270.02,
+                220.44
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-57-2.svg",
+              "caption": "Mang lễ vật về ngoại dịp Rằm tháng Bảy",
+              "source": "HG4",
+              "pdf": 57,
+              "bbox": [
+                295.63,
+                82.95,
+                474.99,
+                236.38
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "ket-tong",
+          "type": "p",
+          "text": "“Kết tồng” là kết bạn thân giao, thể hiện sự hợp nhau, tương trợ. Nguồn nêu người thực hiện từ 18 tuổi trở lên và chọn ngày làm lễ; bạn tồng có thể cùng tuổi, tên, chí hướng, nghề, sở trường hoặc hoàn cảnh. Giá trị tìm hiểu ở lớp là đoàn kết, tình bạn, cùng giúp nhau tiến bộ.",
+          "source": "HG4, tr. 57"
+        },
+        {
+          "id": "y-nghia",
+          "type": "p",
+          "text": "Những phong tục tốt đẹp lưu giữ văn hoá, nhắc cội nguồn, gắn mỗi người với quê hương; chọn lọc, phát huy giá trị phù hợp đời sống và góp phần loại bỏ tập quán lạc hậu.",
+          "source": "HG4, tr. 58"
+        },
+        {
+          "id": "doc-hieu",
+          "type": "question",
+          "text": "Theo phạm vi nguồn, người Tày cư trú ở đâu, có phong tục nào, mang ý nghĩa gì? Tìm hiểu món ăn dịp Rằm tháng Bảy qua gia đình hoặc tư liệu có nguồn. Tục kết tồng gợi em suy nghĩ gì về tình bạn?",
+          "source": "HG4, tr. 58"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "khong-gian",
+          "type": "question",
+          "text": "Lập kế hoạch tái hiện ba không gian: nghệ thuật với Then, đàn tính, nghề thủ công; trò chơi với tung còn, đánh yến, đánh cù; ẩm thực – chợ quê. Với gian hàng, dự kiến kinh phí, sản phẩm, chất lượng, giới thiệu và phân công dưới hướng dẫn của thầy cô.",
+          "source": "HG4, tr. 58"
+        },
+        {
+          "id": "nen-khong-nen",
+          "type": "question",
+          "text": "Lập bảng việc nên, không nên và giải thích: tham gia hay thờ ơ với văn hoá; giữ hay không quan tâm tiếng nói, chữ viết; tìm hiểu trang phục; học may thêu, dân ca, nhạc cụ; chỉ quan tâm nhạc hiện đại. Riêng trang phục cách tân, thảo luận theo hoàn cảnh, không tự xem mọi cách tân đều sai.",
+          "source": "HG4, tr. 59"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "gioi-thieu",
+          "type": "question",
+          "text": "Giới thiệu phong tục dân tộc em theo nghi lễ vòng đời, lễ tết, thói quen ứng xử và trang phục. Chọn một việc giữ gìn văn hoá phù hợp để thực hiện, rồi báo cáo kết quả.",
+          "source": "HG4, tr. 59"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-van-hoa",
+      "type": "multiple",
+      "q": "Yếu tố nào được đoạn đọc nêu trong văn hoá Tày?",
+      "options": [
+        "Nhà sàn",
+        "Then và đàn tính",
+        "Kết tồng"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG4, tr. 55–59",
+      "explain": "Cả ba đều xuất hiện trong nội dung được giới thiệu."
+    },
+    {
+      "id": "quiz-ket-ban",
+      "type": "single",
+      "q": "Giá trị của kết tồng được nhấn mạnh là gì?",
+      "options": [
+        "Đoàn kết, tương trợ",
+        "Tách biệt mọi cộng đồng",
+        "Bắt mọi học sinh làm lễ"
+      ],
+      "answer": 0,
+      "source": "HG4, tr. 57",
+      "explain": "Học giá trị tình bạn, không biến mô tả tập quán thành yêu cầu thực hành nghi lễ."
+    }
+  ],
+  "assignment": {
+    "title": "Góc văn hoá quê em",
+    "prompt": "Nộp bài giới thiệu hoặc kế hoạch không gian trải nghiệm, có nguồn và việc giữ gìn văn hoá em lựa chọn.",
+    "source": "HG4, tr. 55–59",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg4-56-1.svg",
+    "caption": "Nhà sàn",
+    "source": "HG4",
+    "pdf": 56,
+    "bbox": [
+      65.2,
+      79.37,
+      274.95,
+      247.03
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG4.8",
+      "source_activity": "HG4, tr. 55–56 · Mô tả lễ hội, món ăn, nhà và nhạc cụ trong ảnh; những hình nào gắn với văn hoá n",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.8",
+      "source_activity": "HG4, tr. 58 · Theo phạm vi nguồn, người Tày cư trú ở đâu, có phong tục nào, mang ý nghĩa gì? T",
+      "target": "doc-hieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.8",
+      "source_activity": "HG4, tr. 58 · Lập kế hoạch tái hiện ba không gian: nghệ thuật với Then, đàn tính, nghề thủ côn",
+      "target": "khong-gian",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.8",
+      "source_activity": "HG4, tr. 59 · Lập bảng việc nên, không nên và giải thích: tham gia hay thờ ơ với văn hoá; giữ ",
+      "target": "nen-khong-nen",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.8",
+      "source_activity": "HG4, tr. 59 · Giới thiệu phong tục dân tộc em theo nghi lễ vòng đời, lễ tết, thói quen ứng xử ",
+      "target": "gioi-thieu",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ]
+}

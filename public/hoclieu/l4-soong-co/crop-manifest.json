@@ -1,0 +1,70 @@
+{
+  "lesson": "l4-soong-co",
+  "images": [
+    {
+      "path": "assets/tq4-18-1.svg",
+      "caption": "Sinh hoạt Soọng cô tại Ninh Lai trước sắp xếp, nay thuộc Sơn Thủy",
+      "source": "TQ4",
+      "pdf": 18,
+      "bbox": [
+        158.93,
+        441.04,
+        464.88,
+        623.81
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-19-1.svg",
+      "caption": "Chứng nhận di sản trong tư liệu sách",
+      "source": "TQ4",
+      "pdf": 19,
+      "bbox": [
+        127.15,
+        319.85,
+        462.89,
+        546.33
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-21-1.svg",
+      "caption": "Câu lạc bộ Soọng cô ở trường học",
+      "source": "TQ4",
+      "pdf": 21,
+      "bbox": [
+        85.43,
+        93.37,
+        288.07,
+        242.37
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-21-2.svg",
+      "caption": "Truyền dạy tiếng Sán Dìu và Soọng cô",
+      "source": "TQ4",
+      "pdf": 21,
+      "bbox": [
+        307.93,
+        93.37,
+        514.55,
+        242.37
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-21-3.svg",
+      "caption": "Hát Soọng cô trong lao động sản xuất",
+      "source": "TQ4",
+      "pdf": 21,
+      "bbox": [
+        194.69,
+        290.05,
+        403.29,
+        437.07
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

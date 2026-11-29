@@ -15,7 +15,7 @@ foreach($expected as $key=>$counts){
  check_g2(digital_page_key(['source_type'=>'nguon','grade_id'=>2],['title'=>$entry['title']])===null,'Original reference stays unchanged');
 }
 check_g2(count($allUnits)===15&&count(array_unique($allUnits))===15,'Exactly 15 HG2/TQ2 units, no dropped or duplicate sources');
-check_g2(digital_grade_release(2)&&!digital_grade_release(4),'Only the completed technical pilot batch is routed');
+check_g2(digital_grade_release(2)&&!digital_grade_release(5),'Only the completed technical pilot batch is routed');
 check_g2(count(digital_topic_lessons('L2-canhdep'))===2,'Landscapes retain two separate lessons');
 check_g2(count(digital_topic_lessons('L2-lang-nghe'))===2,'Craft topic keeps separate crafts');
 $l=learning_data('l2-pho-co');$blocks=[];foreach($l['sections'] as $s)foreach($s['blocks'] as $b)$blocks[$b['id']]=$b;

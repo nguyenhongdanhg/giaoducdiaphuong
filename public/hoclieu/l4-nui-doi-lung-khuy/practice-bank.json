@@ -1,0 +1,32 @@
+{
+  "questions": [
+    {
+      "id": "quiz-dia-diem",
+      "type": "single",
+      "q": "Sau đối chiếu khoản 64, hai danh thắng trong bài thuộc xã nào?",
+      "options": [
+        "Quản Bạ",
+        "Đà Vị",
+        "Ninh Lai"
+      ],
+      "answer": 0,
+      "source": "HG4, tr. 29–35",
+      "explain": "Tam Sơn và Quản Bạ trước sắp xếp thuộc xã Quản Bạ mới."
+    },
+    {
+      "id": "quiz-truyen",
+      "type": "tf",
+      "q": "Phân biệt tư liệu và truyền thuyết.",
+      "items": [
+        "Thần Rồng là nhân vật trong truyền thuyết.",
+        "Truyền thuyết thay cho chứng cứ khoa học hình thành hang."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "HG4, tr. 33–35",
+      "explain": "Giữ đúng thể loại để hiểu giá trị văn hoá của câu chuyện."
+    }
+  ]
+}

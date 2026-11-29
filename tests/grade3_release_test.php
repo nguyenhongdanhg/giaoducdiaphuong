@@ -11,4 +11,4 @@ foreach($r['grades']['3']['lessons'] as $key){
  $photos+=count($images);g3check(isset($images[$l['hero']['path']]),'Hero');g3check($l['review_status']==='pilot_test','Review status');
  g3check(digital_page_key(['source_type'=>'nguon','grade_id'=>3],['title'=>$entry['title']])===null,'Original reference preserved');
 }
-$expected=array_merge(array_map(fn($i)=>'HG3.'.$i,range(1,8)),array_map(fn($i)=>'TQ3.'.$i,range(1,7)));sort($units);sort($expected);g3check($units===$expected,'All 15 units exactly once');g3check(digital_grade_release(3)&&!digital_grade_release(4),'Release routing');echo "PASS grade3: 10 lessons, 15 units, $photos crops, $questions questions\n";
+$expected=array_merge(array_map(fn($i)=>'HG3.'.$i,range(1,8)),array_map(fn($i)=>'TQ3.'.$i,range(1,7)));sort($units);sort($expected);g3check($units===$expected,'All 15 units exactly once');g3check(digital_grade_release(3)&&!digital_grade_release(5),'Release routing');echo "PASS grade3: 10 lessons, 15 units, $photos crops, $questions questions\n";

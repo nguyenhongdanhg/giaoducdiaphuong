@@ -1,0 +1,174 @@
+{
+  "lesson": "l4-nghe-che",
+  "images": [
+    {
+      "path": "assets/tq4-23-1.svg",
+      "caption": "Vùng chè trong tư liệu Yên Sơn",
+      "source": "TQ4",
+      "pdf": 23,
+      "bbox": [
+        87.41,
+        365.55,
+        288.07,
+        494.68
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-23-2.svg",
+      "caption": "Vùng chè trong tư liệu Sơn Dương",
+      "source": "TQ4",
+      "pdf": 23,
+      "bbox": [
+        305.95,
+        365.55,
+        508.59,
+        494.68
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-24-1.svg",
+      "caption": "Ứng dụng kĩ thuật thu hái",
+      "source": "TQ4",
+      "pdf": 24,
+      "bbox": [
+        335.75,
+        73.51,
+        542.36,
+        186.75
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-24-2.svg",
+      "caption": "Dây chuyền sản xuất chè",
+      "source": "TQ4",
+      "pdf": 24,
+      "bbox": [
+        117.21,
+        254.29,
+        321.84,
+        379.45
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-24-3.svg",
+      "caption": "Dây chuyền sản xuất chè",
+      "source": "TQ4",
+      "pdf": 24,
+      "bbox": [
+        337.73,
+        254.29,
+        542.36,
+        379.45
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-25-1.svg",
+      "caption": "Cây chè non",
+      "source": "TQ4",
+      "pdf": 25,
+      "bbox": [
+        129.13,
+        190.72,
+        447.0,
+        401.31
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-25-2.svg",
+      "caption": "Hái chè bằng tay",
+      "source": "TQ4",
+      "pdf": 25,
+      "bbox": [
+        79.47,
+        532.43,
+        288.07,
+        641.69
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-25-3.svg",
+      "caption": "Hái chè bằng máy",
+      "source": "TQ4",
+      "pdf": 25,
+      "bbox": [
+        303.96,
+        532.43,
+        508.59,
+        641.69
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-26-1.svg",
+      "caption": "Sao chè bằng máy",
+      "source": "TQ4",
+      "pdf": 26,
+      "bbox": [
+        85.43,
+        115.23,
+        288.07,
+        246.35
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-26-2.svg",
+      "caption": "Sao chè thủ công",
+      "source": "TQ4",
+      "pdf": 26,
+      "bbox": [
+        303.96,
+        115.23,
+        508.59,
+        246.35
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-26-3.svg",
+      "caption": "Vò chè bằng máy",
+      "source": "TQ4",
+      "pdf": 26,
+      "bbox": [
+        299.99,
+        288.07,
+        508.59,
+        415.21
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-26-4.svg",
+      "caption": "Chè đã làm khô",
+      "source": "TQ4",
+      "pdf": 26,
+      "bbox": [
+        85.43,
+        506.6,
+        288.07,
+        627.79
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq4-27-1.svg",
+      "caption": "Sản phẩm chè đóng gói",
+      "source": "TQ4",
+      "pdf": 27,
+      "bbox": [
+        83.44,
+        194.69,
+        502.63,
+        484.75
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

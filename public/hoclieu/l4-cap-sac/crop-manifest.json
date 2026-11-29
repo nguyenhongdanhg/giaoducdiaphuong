@@ -1,0 +1,44 @@
+{
+  "lesson": "l4-cap-sac",
+  "images": [
+    {
+      "path": "assets/hg4-51-1.svg",
+      "caption": "Lễ thụ đèn trong tư liệu người Dao — ảnh Chu Việt Bắc",
+      "source": "HG4",
+      "pdf": 51,
+      "bbox": [
+        224.64,
+        415.02,
+        490.39,
+        591.27
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-52-1.svg",
+      "caption": "Ảnh nghi lễ trong sách — chú thích nguồn cần đối chiếu nhóm Dao",
+      "source": "HG4",
+      "pdf": 52,
+      "bbox": [
+        260.79,
+        79.37,
+        476.76,
+        370.44
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-53-1.svg",
+      "caption": "Minh hoạ chia sẻ điều học được",
+      "source": "HG4",
+      "pdf": 53,
+      "bbox": [
+        81.0,
+        286.0,
+        491.0,
+        452.0
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

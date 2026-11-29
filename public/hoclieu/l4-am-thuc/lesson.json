@@ -1,0 +1,587 @@
+{
+  "schema": 2,
+  "key": "l4-am-thuc",
+  "grade": 4,
+  "title": "Ẩm thực truyền thống quê hương",
+  "topic_id": "L4-amthuc",
+  "category": "",
+  "subtitle": "Tìm hiểu món ăn qua nguyên liệu, câu chuyện và tình thân.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ4",
+      "unit": "TQ4.6",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 4",
+      "pages": "33–40",
+      "pdf": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận biết món ăn, nguyên liệu và ý nghĩa văn hoá; tập mô tả, giới thiệu ẩm thực truyền thống bằng tranh, ảnh và lời nói.",
+          "source": "TQ4, tr. 33–40"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Kể tên món ăn nổi tiếng nơi em sống; món đó gắn với sinh hoạt hoặc dịp lễ nào?",
+          "source": "TQ4, tr. 33"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "van-hoa",
+          "type": "p",
+          "text": "Ẩm thực vừa đáp ứng đời sống vật chất, vừa mang tình cảm, tri thức, tập quán của cộng đồng. Các món dưới đây là ví dụ trong sách, không phải danh sách duy nhất của từng dân tộc.",
+          "source": "TQ4, tr. 33"
+        },
+        {
+          "id": "banh-gai",
+          "type": "p",
+          "text": "Bánh gai Chiêm Hoá gắn với người Tày. Vỏ làm từ gạo nếp, lá gai đã xử lí và mật mía; nhân có đỗ xanh cùng các thành phần được sách nêu như dừa, mứt bí, hạt sen, dầu chuối, mỡ ướp đường. Bánh gói lá chuối khô rồi hấp, có hương vị kết hợp nếp, lá gai, lá gói. Nguồn mô tả ngâm gạo khoảng 8 giờ; đây là cách làm trong tư liệu, không phải tiêu chuẩn áp cho mọi cơ sở.",
+          "source": "TQ4, tr. 33–34"
+        },
+        {
+          "id": "banh-gai-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq4-34-1.svg",
+              "caption": "Bánh gai Chiêm Hoá",
+              "source": "TQ4",
+              "pdf": 34,
+              "bbox": [
+                101.32,
+                391.37,
+                303.96,
+                522.49
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-34-2.svg",
+              "caption": "Sản phẩm bánh gai",
+              "source": "TQ4",
+              "pdf": 34,
+              "bbox": [
+                321.84,
+                391.37,
+                522.49,
+                522.49
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-banh-gai",
+          "type": "question",
+          "text": "Liệt kê nguyên liệu vỏ, nhân và lá gói; phân biệt vai trò từng loại.",
+          "source": "TQ4, tr. 34"
+        },
+        {
+          "id": "banh-giay",
+          "type": "p",
+          "text": "Bánh giầy nhân vừng đen dùng nếp nương ngâm, đồ chín, giã dẻo rồi chia nắm, cho nhân vừng đen rang giã với mật mía, vê lại và bọc lá chuối. Món bánh được giới thiệu trong dịp lễ, Tết của người Tày.",
+          "source": "TQ4, tr. 34"
+        },
+        {
+          "id": "banh-chim-gau",
+          "type": "p",
+          "text": "Bánh chim gâu gắn với người Cao Lan và câu chuyện tình mẫu tử của chim mẹ, chim con, gửi gắm yêu thương trong gia đình. Gạo nếp vo, để ráo, trộn muối, cho vào vỏ đan bằng lá dứa rừng rồi luộc. Món bánh có mặt trong ngày lễ, Tết và hoạt động giới thiệu ẩm thực.",
+          "source": "TQ4, tr. 34–35"
+        },
+        {
+          "id": "banh-giay-chim",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq4-35-1.svg",
+              "caption": "Bánh giầy nhân vừng đen",
+              "source": "TQ4",
+              "pdf": 35,
+              "bbox": [
+                83.44,
+                172.84,
+                288.07,
+                303.96
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-35-2.svg",
+              "caption": "Bánh giầy nhân vừng đen",
+              "source": "TQ4",
+              "pdf": 35,
+              "bbox": [
+                303.96,
+                172.84,
+                506.6,
+                303.96
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-35-3.svg",
+              "caption": "Bánh chim gâu",
+              "source": "TQ4",
+              "pdf": 35,
+              "bbox": [
+                83.44,
+                526.47,
+                288.07,
+                647.65
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-35-4.svg",
+              "caption": "Bánh chim gâu",
+              "source": "TQ4",
+              "pdf": 35,
+              "bbox": [
+                303.96,
+                526.47,
+                506.6,
+                647.65
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-hai-banh",
+          "type": "question",
+          "text": "Nêu các bước làm bánh giầy nhân vừng đen; bánh chim gâu dùng nguyên liệu chính gì, gắn truyền thuyết và thông điệp nào?",
+          "source": "TQ4, tr. 34–35"
+        },
+        {
+          "id": "xoi-ngu-sac",
+          "type": "p",
+          "text": "Xôi ngũ sắc trong văn hoá Tày thường có trắng, đỏ, xanh, tím, vàng, xuất hiện trong Cơm mới, Thanh minh, Tết. Nguồn nêu trắng tự nhiên từ gạo; tím từ cẩm tím; đỏ từ cây cơm đỏ; vàng từ nghệ; xanh từ lá dứa hoặc lá gừng. Các màu thể hiện hiếu kính, tình cảm thuỷ chung, mong mùa màng và may mắn.",
+          "source": "TQ4, tr. 35"
+        },
+        {
+          "id": "xoi",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq4-36-1.svg",
+              "caption": "Xôi ngũ sắc",
+              "source": "TQ4",
+              "pdf": 36,
+              "bbox": [
+                367.53,
+                315.88,
+                526.47,
+                462.89
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-36-2.svg",
+              "caption": "Gạo nhuộm màu trong tư liệu",
+              "source": "TQ4",
+              "pdf": 36,
+              "bbox": [
+                367.53,
+                536.4,
+                526.47,
+                635.73
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-xoi",
+          "type": "question",
+          "text": "Vì sao gọi là ngũ sắc? Nêu ý nghĩa, ghép màu với nguyên liệu đã được sách giới thiệu.",
+          "source": "TQ4, tr. 35"
+        },
+        {
+          "id": "hoa-ke",
+          "type": "p",
+          "text": "Hoa kè, tiếng Tày gọi “boóc kè”, được giới thiệu cùng nhân thịt lợn băm, mộc nhĩ, nấm hương, trứng, gia vị. Hoa làm sạch, bỏ nhụy, chần; đặt nhân, gập cánh, buộc hành đã chần và hấp. Món có vị thanh, hơi đắng và hương nhân thịt.",
+          "source": "TQ4, tr. 36"
+        },
+        {
+          "id": "hoa-ke-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq4-37-1.svg",
+              "caption": "Hoa kè nhồi thịt",
+              "source": "TQ4",
+              "pdf": 37,
+              "bbox": [
+                164.89,
+                77.48,
+                415.21,
+                246.35
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-37-2.svg",
+              "caption": "Hoa kè nhồi thịt",
+              "source": "TQ4",
+              "pdf": 37,
+              "bbox": [
+                164.89,
+                276.15,
+                415.21,
+                445.01
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-hoa-ke",
+          "type": "question",
+          "text": "Nêu nguyên liệu chính và cách chế biến được tư liệu mô tả.",
+          "source": "TQ4, tr. 36"
+        },
+        {
+          "id": "thit-muoi",
+          "type": "p",
+          "text": "Thịt lợn muối chua được giới thiệu trong ẩm thực Dao Tiền. Nguyên liệu gồm thịt, muối và cơm nguội; một số cách còn dùng lá, riềng và gia vị. Nguồn mô tả quá trình ướp, trộn, nén và ủ, sau đó có thể xào hoặc nướng. Thời gian trong sách không có tiêu chuẩn cụ thể; phần này để tìm hiểu văn hoá, không dùng làm công thức hướng dẫn tự chế biến hoặc ăn thịt chưa nấu chín.",
+          "source": "TQ4, tr. 37"
+        },
+        {
+          "id": "thit-muoi-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq4-38-1.svg",
+              "caption": "Món thịt lợn muối chua trong tư liệu",
+              "source": "TQ4",
+              "pdf": 38,
+              "bbox": [
+                129.13,
+                87.41,
+                486.73,
+                331.77
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-muoi",
+          "type": "question",
+          "text": "Nguyên liệu nào được nêu trong món thịt lợn muối chua?",
+          "source": "TQ4, tr. 37"
+        },
+        {
+          "id": "trau-gac-bep",
+          "type": "p",
+          "text": "Thịt trâu khô gác bếp dùng phần nạc, làm mềm và ướp tỏi, ớt, gừng, sả, mắc khén, dổi cùng gia vị, rồi sấy hoặc hun khói. Sách giới thiệu cách thái, chế biến với măng chua, rau cải và hương thơm khói, gia vị. Khả năng bảo quản nêu trong sách phụ thuộc cách làm và điều kiện thực tế, không suy ra mọi sản phẩm đều để lâu an toàn.",
+          "source": "TQ4, tr. 38"
+        },
+        {
+          "id": "trau-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq4-39-1.svg",
+              "caption": "Thịt trâu khô gác bếp",
+              "source": "TQ4",
+              "pdf": 39,
+              "bbox": [
+                77.48,
+                85.43,
+                307.93,
+                311.91
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-39-2.svg",
+              "caption": "Thịt trâu khô gác bếp",
+              "source": "TQ4",
+              "pdf": 39,
+              "bbox": [
+                77.48,
+                335.75,
+                307.93,
+                592.03
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-trau",
+          "type": "question",
+          "text": "Kể các bước chính và gia vị được giới thiệu cho thịt trâu gác bếp.",
+          "source": "TQ4, tr. 38"
+        },
+        {
+          "id": "minh-huong",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Địa bàn Minh Hương trong tên đặc sản nay thuộc xã Bình Xa theo sắp xếp Minh Hương và Bình Xa. Tên thương hiệu vịt bầu Minh Hương được giữ nguyên.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, khoản 23",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "vit-bau",
+          "type": "p",
+          "text": "Vịt bầu Minh Hương được sách giới thiệu là đặc sản nuôi kết hợp chăn thả trên dòng suối bắt nguồn núi Cham Chu, với thịt có hương vị riêng. Nguồn nêu suối dài trên 10 km và vịt trung bình khoảng 2 kg/con; đây là mô tả tư liệu, không phải số đo mọi đàn vịt. Có món luộc, quay, om sấu, hấp, xào, rang muối; vịt xôi chõ cùng nếp là một món truyền thống địa phương.",
+          "source": "TQ4, tr. 39"
+        },
+        {
+          "id": "vit-bau-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq4-40-1.svg",
+              "caption": "Món ăn từ vịt bầu Minh Hương",
+              "source": "TQ4",
+              "pdf": 40,
+              "bbox": [
+                115.23,
+                83.44,
+                496.67,
+                437.07
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-vit",
+          "type": "question",
+          "text": "Từ đoạn đọc, kể những món có thể chế biến từ vịt bầu Minh Hương.",
+          "source": "TQ4, tr. 39"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "am-thuc-khac",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq4-41-1.svg",
+              "caption": "Món ăn từ thịt lợn đen",
+              "source": "TQ4",
+              "pdf": 41,
+              "bbox": [
+                107.28,
+                288.07,
+                478.79,
+                504.61
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "gioi-thieu-mon",
+          "type": "question",
+          "text": "Giới thiệu một món theo tên, nguyên liệu, cách làm, hình thức, hương vị và cách thưởng thức; ghi rõ thông tin do sách, người thân hay quan sát cung cấp.",
+          "source": "TQ4, tr. 40"
+        },
+        {
+          "id": "trien-lam",
+          "type": "question",
+          "text": "Tổ chức góc tranh, ảnh “Lễ hội ẩm thực xứ Tuyên”, có tên món và nguồn; phân công cách trình bày, thuyết minh.",
+          "source": "TQ4, tr. 40"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "cung-nguoi-than",
+          "type": "question",
+          "text": "Cùng người thân lựa chọn làm hoặc thưởng thức món ăn phù hợp, rồi chia sẻ cảm nhận. Hoạt động thực hành thực phẩm do người lớn lựa chọn và hướng dẫn; không thử phương pháp ủ thịt từ mô tả khái quát trong sách.",
+          "source": "TQ4, tr. 40"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-banh",
+      "type": "single",
+      "q": "Bánh chim gâu trong đoạn đọc gửi gắm điều gì?",
+      "options": [
+        "Tình mẫu tử, tình thân",
+        "Đua tốc độ",
+        "Chỉ để trang trí"
+      ],
+      "answer": 0,
+      "source": "TQ4, tr. 35",
+      "explain": "Tư liệu gắn hình bánh với câu chuyện chim mẹ và chim con."
+    },
+    {
+      "id": "quiz-xoi",
+      "type": "multiple",
+      "q": "Nguyên liệu tạo màu nào xuất hiện trong đoạn xôi ngũ sắc?",
+      "options": [
+        "Nghệ",
+        "Cẩm tím",
+        "Sơn công nghiệp"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ4, tr. 35",
+      "explain": "Bài giới thiệu nguyên liệu thực vật cho các màu, không dùng sơn."
+    },
+    {
+      "id": "quiz-nhan-dien-banh",
+      "type": "single",
+      "q": "Ảnh tư liệu này giới thiệu món nào?",
+      "image": "assets/tq4-35-3.svg",
+      "alt": "Bánh gói trong lá đan theo ảnh nguồn",
+      "options": [
+        "Bánh chim gâu",
+        "Thịt trâu gác bếp",
+        "Vịt quay"
+      ],
+      "answer": 0,
+      "source": "TQ4, tr. 34",
+      "explain": "Ảnh món bánh chim gâu có vỏ lá đan."
+    }
+  ],
+  "assignment": {
+    "title": "Thẻ món ăn quê em",
+    "prompt": "Nộp thẻ món ăn hoặc sản phẩm triển lãm; có tên, ảnh đúng nguồn, nguyên liệu, ý nghĩa và cảm nhận.",
+    "source": "TQ4, tr. 33–40",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq4-34-1.svg",
+    "caption": "Bánh gai Chiêm Hoá",
+    "source": "TQ4",
+    "pdf": 34,
+    "bbox": [
+      101.32,
+      391.37,
+      303.96,
+      522.49
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ4.6",
+      "source_activity": "TQ4, tr. 33 · Kể tên món ăn nổi tiếng nơi em sống; món đó gắn với sinh hoạt hoặc dịp lễ nào?",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.6",
+      "source_activity": "TQ4, tr. 34 · Liệt kê nguyên liệu vỏ, nhân và lá gói; phân biệt vai trò từng loại.",
+      "target": "hoi-banh-gai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.6",
+      "source_activity": "TQ4, tr. 34–35 · Nêu các bước làm bánh giầy nhân vừng đen; bánh chim gâu dùng nguyên liệu chính g",
+      "target": "hoi-hai-banh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.6",
+      "source_activity": "TQ4, tr. 35 · Vì sao gọi là ngũ sắc? Nêu ý nghĩa, ghép màu với nguyên liệu đã được sách giới t",
+      "target": "hoi-xoi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.6",
+      "source_activity": "TQ4, tr. 36 · Nêu nguyên liệu chính và cách chế biến được tư liệu mô tả.",
+      "target": "hoi-hoa-ke",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.6",
+      "source_activity": "TQ4, tr. 37 · Nguyên liệu nào được nêu trong món thịt lợn muối chua?",
+      "target": "hoi-muoi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.6",
+      "source_activity": "TQ4, tr. 38 · Kể các bước chính và gia vị được giới thiệu cho thịt trâu gác bếp.",
+      "target": "hoi-trau",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.6",
+      "source_activity": "TQ4, tr. 39 · Từ đoạn đọc, kể những món có thể chế biến từ vịt bầu Minh Hương.",
+      "target": "hoi-vit",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.6",
+      "source_activity": "TQ4, tr. 40 · Giới thiệu một món theo tên, nguyên liệu, cách làm, hình thức, hương vị và cách ",
+      "target": "gioi-thieu-mon",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.6",
+      "source_activity": "TQ4, tr. 40 · Tổ chức góc tranh, ảnh “Lễ hội ẩm thực xứ Tuyên”, có tên món và nguồn; phân công",
+      "target": "trien-lam",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.6",
+      "source_activity": "TQ4, tr. 40 · Cùng người thân lựa chọn làm hoặc thưởng thức món ăn phù hợp, rồi chia sẻ cảm nh",
+      "target": "cung-nguoi-than",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Không dùng mô tả ủ thịt, bảo quản trong sách làm hướng dẫn an toàn thực phẩm."
+  ]
+}

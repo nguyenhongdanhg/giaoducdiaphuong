@@ -1,0 +1,34 @@
+{
+  "questions": [
+    {
+      "id": "quiz-van-hoa",
+      "type": "multiple",
+      "q": "Yếu tố nào được đoạn đọc nêu trong văn hoá Tày?",
+      "options": [
+        "Nhà sàn",
+        "Then và đàn tính",
+        "Kết tồng"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG4, tr. 55–59",
+      "explain": "Cả ba đều xuất hiện trong nội dung được giới thiệu."
+    },
+    {
+      "id": "quiz-ket-ban",
+      "type": "single",
+      "q": "Giá trị của kết tồng được nhấn mạnh là gì?",
+      "options": [
+        "Đoàn kết, tương trợ",
+        "Tách biệt mọi cộng đồng",
+        "Bắt mọi học sinh làm lễ"
+      ],
+      "answer": 0,
+      "source": "HG4, tr. 57",
+      "explain": "Học giá trị tình bạn, không biến mô tả tập quán thành yêu cầu thực hành nghi lễ."
+    }
+  ]
+}

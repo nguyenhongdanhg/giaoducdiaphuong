@@ -1,0 +1,31 @@
+{
+  "lesson": "l4-su-tich-trau-nha",
+  "images": [
+    {
+      "path": "assets/hg4-37-1.svg",
+      "caption": "Minh hoạ hổ rình gia đình trâu",
+      "source": "HG4",
+      "pdf": 37,
+      "bbox": [
+        206.74,
+        163.05,
+        488.27,
+        378.99
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg4-38-1.svg",
+      "caption": "Minh hoạ hổ tấn công Trâu Bố",
+      "source": "HG4",
+      "pdf": 38,
+      "bbox": [
+        220.33,
+        120.53,
+        474.78,
+        456.91
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

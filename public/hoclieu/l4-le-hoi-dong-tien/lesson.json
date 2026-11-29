@@ -1,0 +1,406 @@
+{
+  "schema": 2,
+  "key": "l4-le-hoi-dong-tien",
+  "grade": 4,
+  "title": "Lễ hội Động Tiên",
+  "topic_id": "L4-lehoi",
+  "category": "",
+  "subtitle": "Tìm hiểu nghi lễ, trò chơi và phiên chợ quê.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ4",
+      "unit": "TQ4.5",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 4",
+      "pages": "28–32",
+      "pdf": [
+        29,
+        30,
+        31,
+        32,
+        33
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Tìm hiểu thời gian, địa điểm, hoạt động, mong ước của cộng đồng; tập giới thiệu và góp phần giữ gìn lễ hội.",
+          "source": "TQ4, tr. 28–32"
+        },
+        {
+          "id": "anh-khoi-dong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq4-29-1.svg",
+              "caption": "Ảnh mở đầu: một lễ hội trong tư liệu",
+              "source": "TQ4",
+              "pdf": 29,
+              "bbox": [
+                75.49,
+                200.65,
+                278.13,
+                337.73
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-29-2.svg",
+              "caption": "Ảnh mở đầu: hoạt động lễ hội",
+              "source": "TQ4",
+              "pdf": 29,
+              "bbox": [
+                296.01,
+                200.65,
+                502.63,
+                337.73
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-29-3.svg",
+              "caption": "Ảnh mở đầu: lễ hội quê hương",
+              "source": "TQ4",
+              "pdf": 29,
+              "bbox": [
+                75.49,
+                377.47,
+                278.13,
+                512.56
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-29-4.svg",
+              "caption": "Ảnh mở đầu: lễ hội quê hương",
+              "source": "TQ4",
+              "pdf": 29,
+              "bbox": [
+                296.01,
+                377.47,
+                502.63,
+                512.56
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Quan sát các ảnh mở đầu; nói về một lễ hội mà em biết, phân biệt ảnh có chú thích với điều em tự nhận xét.",
+          "source": "TQ4, tr. 28"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "yen-phu",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Địa điểm tổ chức được sách nêu tại xã Yên Phú; sau sắp xếp Yên Lâm và Yên Phú hợp thành xã Yên Phú, tỉnh Tuyên Quang. Không dùng “huyện Hàm Yên” như cấp hành chính hiện hành.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, khoản 19",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "thoi-gian",
+          "type": "p",
+          "text": "Theo lịch truyền thống trong sách, lễ hội Động Tiên diễn ra ngày mùng 9 tháng Giêng âm lịch dưới chân núi Đệ Nhị, khu vực đình Vị Khê. Lịch của từng năm cần theo thông báo tổ chức, không suy ra một ngày dương lịch cố định.",
+          "source": "TQ4, tr. 28"
+        },
+        {
+          "id": "phan-le",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq4-30-1.svg",
+              "caption": "Khai mạc lễ hội Động Tiên",
+              "source": "TQ4",
+              "pdf": 30,
+              "bbox": [
+                101.32,
+                61.59,
+                299.99,
+                196.68
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-30-2.svg",
+              "caption": "Lễ tế tại đình Vị Khê",
+              "source": "TQ4",
+              "pdf": 30,
+              "bbox": [
+                321.84,
+                61.59,
+                522.49,
+                196.68
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-30-3.svg",
+              "caption": "Dâng lễ lên Động Tiên",
+              "source": "TQ4",
+              "pdf": 30,
+              "bbox": [
+                101.32,
+                429.12,
+                299.99,
+                562.23
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-30-4.svg",
+              "caption": "Rước lễ xuống",
+              "source": "TQ4",
+              "pdf": 30,
+              "bbox": [
+                321.84,
+                429.12,
+                522.49,
+                562.23
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "le-hoi",
+          "type": "p",
+          "text": "Phần lễ bày tỏ lòng biết ơn Thành hoàng, trời đất và người có công khai khẩn đất Vị Khê, cầu mưa thuận gió hoà, mùa màng tốt, đời sống bình an. Đoàn rước mang sản vật địa phương như cam, mật ong, thanh long. Sách nói đoàn đại diện 18 xã, thị trấn theo cơ cấu huyện Hàm Yên trước sáp nhập; không dùng con số này cho xã hiện nay.",
+          "source": "TQ4, tr. 29"
+        },
+        {
+          "id": "phan-hoi",
+          "type": "p",
+          "text": "Phần hội có hát Then, múa khèn, hoạt cảnh sự tích nàng tiên thứ bảy và chàng mồ côi; các trò chơi, thể thao dân gian như bịt mắt đập niêu, tung còn. Người dân trưng bày, trao đổi sản vật và món ăn như thịt trâu khô, thịt lợn muối chua, mắm cá chép ruộng trộn thính, bánh sừng bò, cơm lam ngũ sắc, mật ong, rượu Cham Chu, vịt bầu Minh Hương, thổ cẩm. Đây là mô tả sản vật, không phải hoạt động học sinh phải sử dụng mọi sản phẩm.",
+          "source": "TQ4, tr. 29–30"
+        },
+        {
+          "id": "phan-hoi-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq4-31-1.svg",
+              "caption": "Hoạt cảnh nàng tiên thứ bảy và chàng mồ côi",
+              "source": "TQ4",
+              "pdf": 31,
+              "bbox": [
+                77.48,
+                61.59,
+                278.13,
+                192.71
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-31-2.svg",
+              "caption": "Bịt mắt đập niêu",
+              "source": "TQ4",
+              "pdf": 31,
+              "bbox": [
+                299.99,
+                61.59,
+                500.64,
+                192.71
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-31-3.svg",
+              "caption": "Tung còn",
+              "source": "TQ4",
+              "pdf": 31,
+              "bbox": [
+                77.48,
+                258.27,
+                278.13,
+                391.37
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-31-4.svg",
+              "caption": "Chọi dê",
+              "source": "TQ4",
+              "pdf": 31,
+              "bbox": [
+                299.99,
+                258.27,
+                500.64,
+                391.37
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-31-5.svg",
+              "caption": "Vịt bầu Minh Hương",
+              "source": "TQ4",
+              "pdf": 31,
+              "bbox": [
+                77.48,
+                524.48,
+                278.13,
+                641.69
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq4-31-6.svg",
+              "caption": "Sản vật tại lễ hội",
+              "source": "TQ4",
+              "pdf": 31,
+              "bbox": [
+                299.99,
+                524.48,
+                500.64,
+                641.69
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "gia-tri",
+          "type": "p",
+          "text": "Lễ hội thể hiện ước nguyện quốc thái dân an, thuận hoà và no ấm. Việc gắn với chợ quê giúp giao lưu văn hoá, giới thiệu và trao đổi sản phẩm, làm phong phú hoạt động, thu hút du khách.",
+          "source": "TQ4, tr. 31"
+        },
+        {
+          "id": "doc-hieu",
+          "type": "question",
+          "text": "Lễ hội ở đâu, tổ chức khi nào, thể hiện mong ước gì? Người dân mang sản vật đến để làm gì? Phân biệt phần lễ và phần hội bằng ví dụ trong bài.",
+          "source": "TQ4, tr. 31"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "huong-dan",
+          "type": "question",
+          "text": "Đóng vai hướng dẫn viên: tên, thời gian, địa điểm, mục đích, hoạt động và cảm xúc, điều ấn tượng.",
+          "source": "TQ4, tr. 31"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "giu-gin",
+          "type": "question",
+          "text": "Nêu việc giữ gìn lễ hội. Chọn viết đoạn giới thiệu hoặc tạo áp phích, tranh, khẩu hiệu, bưu thiếp, kịch, bài thuyết trình về lễ hội quê em; thể hiện hoạt động tôn trọng văn hoá và môi trường.",
+          "source": "TQ4, tr. 32"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-lich",
+      "type": "single",
+      "q": "Lịch truyền thống trong sách là ngày nào?",
+      "options": [
+        "Mùng 9 tháng Giêng âm lịch",
+        "Mùng 9 tháng Giêng dương lịch",
+        "Ngày đầu tháng 9"
+      ],
+      "answer": 0,
+      "source": "TQ4, tr. 28",
+      "explain": "Lịch được nêu theo âm lịch, lịch tổ chức từng năm cần tra cứu riêng."
+    },
+    {
+      "id": "quiz-hoat-dong",
+      "type": "multiple",
+      "q": "Hoạt động nào thuộc phần hội được giới thiệu?",
+      "options": [
+        "Tung còn",
+        "Biểu diễn nghệ thuật",
+        "Vứt rác quanh đình"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ4, tr. 29–30",
+      "explain": "Trò chơi và biểu diễn thuộc hoạt động hội; giữ môi trường là trách nhiệm người tham gia."
+    }
+  ],
+  "assignment": {
+    "title": "Giới thiệu lễ hội",
+    "prompt": "Nộp sản phẩm giới thiệu và việc góp phần giữ lễ hội; ghi rõ lịch âm truyền thống, địa danh hiện tại và nguồn.",
+    "source": "TQ4, tr. 28–32",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq4-30-1.svg",
+    "caption": "Khai mạc lễ hội Động Tiên",
+    "source": "TQ4",
+    "pdf": 30,
+    "bbox": [
+      101.32,
+      61.59,
+      299.99,
+      196.68
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ4.5",
+      "source_activity": "TQ4, tr. 28 · Quan sát các ảnh mở đầu; nói về một lễ hội mà em biết, phân biệt ảnh có chú thíc",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.5",
+      "source_activity": "TQ4, tr. 31 · Lễ hội ở đâu, tổ chức khi nào, thể hiện mong ước gì? Người dân mang sản vật đến ",
+      "target": "doc-hieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.5",
+      "source_activity": "TQ4, tr. 31 · Đóng vai hướng dẫn viên: tên, thời gian, địa điểm, mục đích, hoạt động và cảm xú",
+      "target": "huong-dan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.5",
+      "source_activity": "TQ4, tr. 32 · Nêu việc giữ gìn lễ hội. Chọn viết đoạn giới thiệu hoặc tạo áp phích, tranh, khẩ",
+      "target": "giu-gin",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ]
+}

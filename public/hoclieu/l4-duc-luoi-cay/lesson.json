@@ -1,0 +1,569 @@
+{
+  "schema": 2,
+  "key": "l4-duc-luoi-cay",
+  "grade": 4,
+  "title": "Nghề đúc lưỡi cày trên nương đá",
+  "topic_id": "L4-lang-nghe",
+  "category": "",
+  "subtitle": "Từ vật liệu gang đến sản phẩm thích ứng nương đá.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG4",
+      "unit": "HG4.6",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 4",
+      "pages": "41–48",
+      "pdf": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Tìm hiểu vai trò, vật liệu, công đoạn, giá trị của nghề; trân trọng sức lao động, sự cần cù và khéo léo của người thợ.",
+          "source": "HG4, tr. 41–48"
+        },
+        {
+          "id": "doc-tho",
+          "type": "question",
+          "text": "Mở bài thơ Tớ là lưỡi cày gang của Minh Nguyễn, HG4 tr. 41. Bài thơ có những nhân vật nào; hình dáng, phẩm chất lưỡi cày được gợi ra sao? Chọn câu thơ em thích và giải thích.",
+          "source": "HG4, tr. 41–42"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "vai-tro",
+          "type": "p",
+          "text": "Nghề đúc lưỡi cày thủ công phục vụ canh tác trên nương đá, nơi đất nằm trong những hốc nhỏ. Lưỡi cày phải len qua khe, lật đất để gieo trồng. Sách ghi nghề còn tồn tại theo hộ tại khu vực Đồng Văn, Mèo Vạc, Xín Mần trong phạm vi huyện trước sáp nhập; đây không phải thống kê cơ sở nghề hiện tại. Người thợ cần sức khoẻ, đôi tay vững, kĩ thuật, sự kiên trì và nhẫn nại.",
+          "source": "HG4, tr. 42–43"
+        },
+        {
+          "id": "luoi-cay",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg4-42-1.svg",
+              "caption": "Lưỡi cày thủ công",
+              "source": "HG4",
+              "pdf": 42,
+              "bbox": [
+                113.47,
+                494.23,
+                218.97,
+                616.48
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-42-2.svg",
+              "caption": "Lưỡi cày đúc công nghiệp",
+              "source": "HG4",
+              "pdf": 42,
+              "bbox": [
+                326.48,
+                494.23,
+                421.53,
+                615.07
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "so-sanh",
+          "type": "question",
+          "text": "Nghề có vai trò gì xưa và trong mô tả của sách? Người thợ cần những yêu cầu nào? So sánh hình dáng lưỡi cày thủ công và công nghiệp trong hai ảnh.",
+          "source": "HG4, tr. 43"
+        },
+        {
+          "id": "vat-lieu",
+          "type": "p",
+          "text": "Gang là vật liệu làm lưỡi cày được nêu trong bài; người thợ có thể tận dụng lưỡi cày hỏng hoặc chảo gang vỡ. Than và bễ phục vụ việc nung; không nhầm nhiên liệu, công cụ với vật liệu tạo sản phẩm.",
+          "source": "HG4, tr. 43"
+        },
+        {
+          "id": "nguyen-lieu",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg4-43-1.svg",
+              "caption": "Chảo gang có thể tái sử dụng làm nguyên liệu",
+              "source": "HG4",
+              "pdf": 43,
+              "bbox": [
+                270.26,
+                350.83,
+                490.88,
+                497.89
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-43-2.svg",
+              "caption": "Than chuẩn bị cho lò",
+              "source": "HG4",
+              "pdf": 43,
+              "bbox": [
+                109.84,
+                535.22,
+                256.77,
+                681.56
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-43-3.svg",
+              "caption": "Gang được đưa vào lò",
+              "source": "HG4",
+              "pdf": 43,
+              "bbox": [
+                309.69,
+                536.61,
+                460.27,
+                680.17
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "cong-doan",
+          "type": "p",
+          "text": "Chuỗi ảnh mô tả: chuẩn bị, cho gang vào lò; kéo bễ cung cấp khí; rót gang nóng chảy vào khuôn; dỡ khuôn; chỉnh sửa, tạo hình; để nguội và hoàn thiện sản phẩm. Đây là nội dung tìm hiểu nghề, không phải hướng dẫn học sinh tự vận hành lò.",
+          "source": "HG4, tr. 43–44"
+        },
+        {
+          "id": "quy-trinh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg4-44-1.svg",
+              "caption": "Kéo bễ",
+              "source": "HG4",
+              "pdf": 44,
+              "bbox": [
+                71.28,
+                95.55,
+                267.78,
+                278.86
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-44-2.svg",
+              "caption": "Rót gang nóng chảy vào khuôn",
+              "source": "HG4",
+              "pdf": 44,
+              "bbox": [
+                271.84,
+                97.04,
+                475.28,
+                280.36
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-44-3.svg",
+              "caption": "Dỡ khuôn",
+              "source": "HG4",
+              "pdf": 44,
+              "bbox": [
+                70.89,
+                305.31,
+                269.8,
+                488.58
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-44-4.svg",
+              "caption": "Chỉnh sửa, tạo hình",
+              "source": "HG4",
+              "pdf": 44,
+              "bbox": [
+                274.99,
+                305.31,
+                475.31,
+                488.58
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-44-5.svg",
+              "caption": "Để nguội",
+              "source": "HG4",
+              "pdf": 44,
+              "bbox": [
+                66.43,
+                509.79,
+                272.29,
+                676.56
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-44-6.svg",
+              "caption": "Sản phẩm",
+              "source": "HG4",
+              "pdf": 44,
+              "bbox": [
+                270.74,
+                511.89,
+                476.76,
+                676.66
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "rui-ro",
+          "type": "question",
+          "text": "Nêu vật liệu, lần lượt kể các bước từ ảnh 5 đến 11 trong sách. Người thợ phải đối mặt rủi ro gì từ lò nóng, kim loại nóng chảy, vật nặng, dụng cụ? Trao đổi cách quan sát nghề theo hướng dẫn của thầy cô và cơ sở.",
+          "source": "HG4, tr. 45"
+        },
+        {
+          "id": "di-san",
+          "type": "p",
+          "text": "Kinh nghiệm nghề được truyền trong gia đình, dòng họ. Lưỡi cày thích ứng nương đá và gắn với tri thức canh tác hốc đá, được sách nêu là di sản văn hoá phi vật thể quốc gia năm 2014. Người dân kè đá giữ đất, trồng cây lương thực; sản phẩm thể hiện kinh nghiệm và sáng tạo trong lao động. Nhận định của sách về tính độc đáo cần đọc trong điều kiện canh tác, không suy ra mọi máy móc đều không thể dùng ở mọi nơi.",
+          "source": "HG4, tr. 45–46"
+        },
+        {
+          "id": "nuong-da",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg4-45-1.svg",
+              "caption": "Canh tác trên nương đá — ảnh Chu Việt Bắc",
+              "source": "HG4",
+              "pdf": 45,
+              "bbox": [
+                205.9,
+                372.43,
+                490.79,
+                568.5
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-46-1.svg",
+              "caption": "Đi cày cùng cha",
+              "source": "HG4",
+              "pdf": 46,
+              "bbox": [
+                205.41,
+                79.37,
+                476.67,
+                278.32
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "gia-tri",
+          "type": "question",
+          "text": "Chỉ ra giá trị truyền nghề, sản phẩm thích ứng nương đá và tri thức canh tác; điều gì khiến em tự hào?",
+          "source": "HG4, tr. 46"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "vat-lieu-cau-hoi",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg4-46-2.svg",
+              "caption": "Các vật liệu trong câu hỏi nguồn",
+              "source": "HG4",
+              "pdf": 46,
+              "bbox": [
+                81.28,
+                603.65,
+                186.85,
+                659.57
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-46-3.svg",
+              "caption": "Tư liệu minh hoạ, trang 46, hình 3",
+              "source": "HG4",
+              "pdf": 46,
+              "bbox": [
+                211.3,
+                603.65,
+                330.3,
+                661.28
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-46-4.svg",
+              "caption": "Tư liệu minh hoạ, trang 46, hình 4",
+              "source": "HG4",
+              "pdf": 46,
+              "bbox": [
+                347.96,
+                603.65,
+                467.1,
+                661.28
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-47-1.svg",
+              "caption": "Các vật liệu trong câu hỏi nguồn",
+              "source": "HG4",
+              "pdf": 47,
+              "bbox": [
+                89.85,
+                83.87,
+                206.63,
+                144.62
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-47-2.svg",
+              "caption": "Tư liệu minh hoạ, trang 47, hình 2",
+              "source": "HG4",
+              "pdf": 47,
+              "bbox": [
+                220.37,
+                83.87,
+                349.57,
+                145.27
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-47-3.svg",
+              "caption": "Tư liệu minh hoạ, trang 47, hình 3",
+              "source": "HG4",
+              "pdf": 47,
+              "bbox": [
+                361.73,
+                83.87,
+                481.68,
+                145.02
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-47-4.svg",
+              "caption": "Tư liệu minh hoạ, trang 47, hình 4",
+              "source": "HG4",
+              "pdf": 47,
+              "bbox": [
+                91.94,
+                168.87,
+                204.54,
+                232.37
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-47-5.svg",
+              "caption": "Tư liệu minh hoạ, trang 47, hình 5",
+              "source": "HG4",
+              "pdf": 47,
+              "bbox": [
+                219.72,
+                168.87,
+                350.22,
+                234.62
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg4-47-6.svg",
+              "caption": "Tư liệu minh hoạ, trang 47, hình 6",
+              "source": "HG4",
+              "pdf": 47,
+              "bbox": [
+                360.18,
+                168.87,
+                483.23,
+                232.82
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "chon-vat-lieu",
+          "type": "question",
+          "text": "Từ các vật liệu gỗ, sắt, vàng, vải, nhôm, đá, bạc, cao su, gang trong hình, chọn vật liệu đúc lưỡi cày được bài đọc nêu. Giải thích sự khác nhau giữa gang, dụng cụ và nhiên liệu.",
+          "source": "HG4, tr. 46–47"
+        },
+        {
+          "id": "dong-vai",
+          "type": "question",
+          "text": "Đóng vai người thợ giới thiệu các công đoạn, đặc điểm, công dụng, khác biệt của lưỡi cày nương đá và mong muốn giữ nghề.",
+          "source": "HG4, tr. 47"
+        },
+        {
+          "id": "tu-ngu",
+          "type": "question",
+          "text": "Giải thích cần cù, kiên trì, nhẫn nại; điền “thường xuyên”, “lao động”, “khó khăn”, “khả năng” vào định nghĩa tương ứng ở tr. 48.",
+          "source": "HG4, tr. 47–48"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "lien-he",
+          "type": "question",
+          "text": "Đọc lại thơ: lưỡi cày sinh ra ở đâu, phẩm chất và giá trị gì, khiến em liên tưởng ai? Kể việc em đã kiên trì vượt khó, điều cần rèn. Theo kế hoạch của thầy cô, chọn tham quan nghề rèn, canh tác nương đá hoặc một nghề khác; ghi tên nghề, nơi có nghề, sản phẩm, cảm xúc, việc giữ nghề và môi trường.",
+          "source": "HG4, tr. 47–48"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-gang",
+      "type": "single",
+      "q": "Vật liệu trực tiếp đúc lưỡi cày trong bài là gì?",
+      "options": [
+        "Gang",
+        "Vải",
+        "Cao su"
+      ],
+      "answer": 0,
+      "source": "HG4, tr. 43",
+      "explain": "Bài nêu gang, có thể tái sử dụng từ đồ gang cũ."
+    },
+    {
+      "id": "quiz-cong-doan",
+      "type": "order",
+      "q": "Sắp xếp các bước chính trong chuỗi ảnh.",
+      "items": [
+        "Nung gang",
+        "Rót vào khuôn",
+        "Dỡ khuôn",
+        "Chỉnh sửa và để nguội"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "source": "HG4, tr. 43–44",
+      "explain": "Tìm hiểu thứ tự nghề từ ảnh, không tự thực hiện việc nung đúc."
+    }
+  ],
+  "assignment": {
+    "title": "Sơ đồ nghề truyền thống",
+    "prompt": "Nộp sơ đồ nghề hoặc bài giới thiệu người thợ; nêu công đoạn, giá trị, rủi ro và một đức tính em muốn rèn.",
+    "source": "HG4, tr. 41–48",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg4-45-1.svg",
+    "caption": "Canh tác trên nương đá — ảnh Chu Việt Bắc",
+    "source": "HG4",
+    "pdf": 45,
+    "bbox": [
+      205.9,
+      372.43,
+      490.79,
+      568.5
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG4.6",
+      "source_activity": "HG4, tr. 41–42 · Mở bài thơ Tớ là lưỡi cày gang của Minh Nguyễn, HG4 tr. 41. Bài thơ có những nhâ",
+      "target": "doc-tho",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.6",
+      "source_activity": "HG4, tr. 43 · Nghề có vai trò gì xưa và trong mô tả của sách? Người thợ cần những yêu cầu nào?",
+      "target": "so-sanh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.6",
+      "source_activity": "HG4, tr. 45 · Nêu vật liệu, lần lượt kể các bước từ ảnh 5 đến 11 trong sách. Người thợ phải đố",
+      "target": "rui-ro",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.6",
+      "source_activity": "HG4, tr. 46 · Chỉ ra giá trị truyền nghề, sản phẩm thích ứng nương đá và tri thức canh tác; đi",
+      "target": "gia-tri",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.6",
+      "source_activity": "HG4, tr. 46–47 · Từ các vật liệu gỗ, sắt, vàng, vải, nhôm, đá, bạc, cao su, gang trong hình, chọn",
+      "target": "chon-vat-lieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.6",
+      "source_activity": "HG4, tr. 47 · Đóng vai người thợ giới thiệu các công đoạn, đặc điểm, công dụng, khác biệt của ",
+      "target": "dong-vai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.6",
+      "source_activity": "HG4, tr. 47–48 · Giải thích cần cù, kiên trì, nhẫn nại; điền “thường xuyên”, “lao động”, “khó khă",
+      "target": "tu-ngu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.6",
+      "source_activity": "HG4, tr. 47–48 · Đọc lại thơ: lưỡi cày sinh ra ở đâu, phẩm chất và giá trị gì, khiến em liên tưởn",
+      "target": "lien-he",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ]
+}
