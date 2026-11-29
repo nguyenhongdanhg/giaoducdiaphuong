@@ -42,3 +42,8 @@ Không đưa toàn bộ PDF, OCR hoặc kho sách nguồn vào thay đổi này.
 15 bài, đủ 19/19 đơn vị nguồn, 117 ảnh crop và 33 câu hỏi tương tác; giữ các hoạt động mở, bảng, bản đồ lịch sử, thực hành và bài nộp. Các chỗ mâu thuẫn, dữ liệu chưa xác minh ghi riêng, không dùng làm đáp án chắc chắn. Xem GRADE7_SOURCE_REVIEW.json.
 
 Đủ điều kiện mở lớp ở mức pilot_test; chưa nghiệm thu chuyên môn. Các lớp 8–11 và phần còn lại lớp 12 còn chờ biên tập. Đẩy GitHub không xác nhận đã triển khai hosting.
+
+
+## Lớp 8 – đang biên tập
+
+Đã có bài Nhạc cụ truyền thống và đời sống văn hoá, đối chiếu TQ8.1 (PDF8–15, số in5–12): 10 ảnh crop, 4 câu hỏi tương tác, các hoạt động mở và bài nộp. Đã đọc HG8.2 nhưng chưa biên tập. Chưa kích hoạt thay thế cả lớp 8 (mới 1/20 đơn vị nguồn). Các lớp 9–11 và phần còn lại lớp 12 vẫn chưa hoàn tất. Chưa xác nhận hosting. Xem GRADE8_SOURCE_REVIEW.json.

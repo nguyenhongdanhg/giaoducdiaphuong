@@ -1,0 +1,465 @@
+{
+  "schema": 2,
+  "key": "l8-nhac-cu-truyen-thong",
+  "grade": 8,
+  "title": "Nhạc cụ truyền thống và đời sống văn hoá",
+  "topic_id": "L8-nghe-thuat",
+  "category": "",
+  "subtitle": "Từ cấu tạo, âm sắc đến ý nghĩa văn hoá cộng đồng.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ8",
+      "unit": "TQ8.1",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 8",
+      "pages": "5–12",
+      "pdf": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Kể tên, nhận biết đặc điểm một số nhạc cụ; nêu ý nghĩa văn hoá; có ý thức bảo tồn và học sử dụng có hướng dẫn.",
+          "source": "TQ8, tr. 5 (PDF8)"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Nhìn ảnh đoán nhạc cụ, giải thích dấu hiệu. Nếu giáo viên cung cấp bản thu đã xác định người diễn, nhạc cụ, hãy nghe nhận diện; bài chưa kèm bản thu.",
+          "source": "TQ8, tr. 5 (PDF8)"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "khai-quat",
+          "type": "p",
+          "text": "Nhạc cụ gắn tri thức chế tác, âm nhạc, sinh hoạt, lễ hội, nghi lễ; nguồn giới thiệu đàn tính Tày, khèn Mông, trống tang sành Cao Lan, kèn pí lè Dao. Mỗi cộng đồng có nhiều nhạc cụ và biến thể. Số 22 dân tộc ở sách thuộc phạm vi tỉnh trước sắp xếp, không phải kiểm kê tỉnh hiện nay.",
+          "source": "TQ8, tr. 5–6 (PDF8–9)"
+        },
+        {
+          "id": "dan-tinh",
+          "type": "p",
+          "text": "Đàn tính, còn gọi tính tầu, gồm bầu, dây, cần. Nguồn mô tả bầu từ nửa quả bầu khô, đường kính miệng khoảng 7–10 cm; cần gỗ cứng nhẹ dài khoảng 80–100 cm, đầu có trang trí; dây bằng lụa, cước hoặc nilon. Chọn bầu, làm cần, ghép nắp, căng dây, hoàn thiện và chỉnh âm đòi hỏi kiên trì, khéo tay và tai nghe. Khoảng 4–5 ngày công, mức hoàn thành 80% trong lời kể không phải định mức mọi nghệ nhân.",
+          "source": "TQ8, tr. 6–7 (PDF9–10)"
+        },
+        {
+          "id": "dan-tinh-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-9-1.svg",
+              "caption": "Đàn tính – hình 1.1 trong nguồn",
+              "source": "TQ8",
+              "pdf": 9,
+              "bbox": [
+                78.0,
+                233.0,
+                220.0,
+                431.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-9-2.svg",
+              "caption": "Diễn tấu đàn tính – hình 1.1 trong nguồn",
+              "source": "TQ8",
+              "pdf": 9,
+              "bbox": [
+                238.0,
+                233.0,
+                505.0,
+                431.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "dan-tinh-vai-tro",
+          "type": "p",
+          "text": "Trong Then, đàn tính dẫn, đệm và hoà cùng giọng hát, chùm sóc, quả nhạc. Đàn còn xuất hiện trong cưới, mừng thọ, lễ hội, giao lưu, sân khấu và hoà tấu; vai trò nghi lễ và biểu diễn cần phân biệt. Nhạc cụ góp phần gắn kết, truyền tri thức và niềm tự hào cộng đồng.",
+          "source": "TQ8, tr. 7 (PDF10)"
+        },
+        {
+          "id": "khen",
+          "type": "p",
+          "text": "Khèn Mông vừa là nhạc khí hơi vừa là đạo cụ múa. Nguồn mô tả sáu ống trúc gắn bầu gỗ rỗng, lam đồng tạo âm; chọn ống, làm bầu, lưỡi gà và chỉnh âm cần nhiều công đoạn. Các loại gỗ nguồn kể không phải khuyến nghị khai thác cây quý hoặc chuẩn vật liệu mọi khèn.",
+          "source": "TQ8, tr. 7–8 (PDF10–11)"
+        },
+        {
+          "id": "khen-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-10-1.svg",
+              "caption": "Thổi khèn Mông – hình 1.2 trong nguồn",
+              "source": "TQ8",
+              "pdf": 10,
+              "bbox": [
+                80.0,
+                429.0,
+                284.0,
+                618.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-10-2.svg",
+              "caption": "Khèn Mông – hình 1.2 trong nguồn",
+              "source": "TQ8",
+              "pdf": 10,
+              "bbox": [
+                298.0,
+                429.0,
+                503.0,
+                618.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khen-y-nghia",
+          "type": "p",
+          "text": "Tiếng khèn chuyển tải tâm tình, giao lưu, chúc mừng, đón khách và những bài gắn tang lễ, quan niệm về tổ tiên. Dịp, bài, lối diễn có khác biệt; con số hơn 60 bài tang lễ nguồn nêu chưa được kiểm kê lại, không dùng làm đáp án phổ quát. Động tác quay, nhún, lăn là mô tả kĩ thuật, không yêu cầu học sinh tự tập động tác khó.",
+          "source": "TQ8, tr. 8 (PDF11)"
+        },
+        {
+          "id": "trong",
+          "type": "p",
+          "text": "Trống tang sành có thân đất nung, thắt eo, hai đầu khác nhau; dây đan dọc, quấn eo căng mặt da. Nguồn nêu ví dụ dài khoảng 40 cm, hai đầu khoảng 16 và 25 cm. Âm liên hệ rung mặt trống, cộng hưởng thân và cách đánh; không hiểu câu “âm của sành” là mặt da không tham gia tạo âm.",
+          "source": "TQ8, tr. 8–9 (PDF11–12)"
+        },
+        {
+          "id": "trong-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-12-1.svg",
+              "caption": "Trống tang sành – hình 1.3 trong nguồn",
+              "source": "TQ8",
+              "pdf": 12,
+              "bbox": [
+                120.0,
+                263.0,
+                288.0,
+                455.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-12-2.svg",
+              "caption": "Biểu diễn trống tang sành – hình 1.3 trong nguồn",
+              "source": "TQ8",
+              "pdf": 12,
+              "bbox": [
+                298.0,
+                263.0,
+                465.0,
+                455.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-12-3.svg",
+              "caption": "Thân, dây và mặt trống – hình 1.3 trong nguồn",
+              "source": "TQ8",
+              "pdf": 12,
+              "bbox": [
+                175.0,
+                466.0,
+                409.0,
+                589.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "trong-su-dung",
+          "type": "p",
+          "text": "Sách kể đặt trống ở chân trong một số nghi lễ hoặc đeo ngang khi biểu diễn, kết hợp tay và dùi. Việc người uy tín giữ, xin phép trước sử dụng và ý nghĩa thần linh là tập quán được mô tả, không áp thành điều kiện mọi học sinh học nhạc. Cách ngâm trống trước dùng cần hỏi nghệ nhân, không tự làm với nhạc cụ mượn. Trống đệm múa, nghi lễ, giao lưu, sân khấu, biểu đạt tình cộng đồng; lời nói về nguồn gốc xa xưa chưa có niên đại cụ thể để chấm tự động.",
+          "source": "TQ8, tr. 8–10 (PDF11–13)"
+        },
+        {
+          "id": "pi-le",
+          "type": "p",
+          "text": "Kèn pí lè gồm đầu thổi, thân gỗ rỗng có lỗ bấm và loa đồng loe. Nguồn nêu thân khoảng 30–40 cm, bảy đốt với lỗ bấm, loa dài khoảng 10 cm, đường kính 16 cm; không coi là chuẩn mọi biến thể. Lấy, giữ, đổi hơi, phối hợp bấm cần người hướng dẫn.",
+          "source": "TQ8, tr. 10–11 (PDF13–14)"
+        },
+        {
+          "id": "pi-le-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq8-13-1.svg",
+              "caption": "Thổi kèn pí lè – hình 1.4 trong nguồn",
+              "source": "TQ8",
+              "pdf": 13,
+              "bbox": [
+                79.0,
+                334.0,
+                256.0,
+                505.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-13-2.svg",
+              "caption": "Kèn pí lè trong sinh hoạt – hình 1.4 trong nguồn",
+              "source": "TQ8",
+              "pdf": 13,
+              "bbox": [
+                267.0,
+                334.0,
+                505.0,
+                505.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq8-13-3.svg",
+              "caption": "Kèn pí lè – hình 1.4 trong nguồn",
+              "source": "TQ8",
+              "pdf": 13,
+              "bbox": [
+                169.0,
+                519.0,
+                415.0,
+                659.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "pi-le-y-nghia",
+          "type": "p",
+          "text": "Người Dao còn có sáo, chiêng, trống; pí lè được giới thiệu trong cưới, Cấp sắc, tang lễ, với bài, tiết tấu phù hợp hoàn cảnh. Ba hồi mở, kết là lối thực hành nguồn kể, không áp cho mọi nhóm Dao. Quan niệm may mắn, kết nối tâm linh là tín ngưỡng, không phải công dụng khoa học.",
+          "source": "TQ8, tr. 10–11 (PDF13–14)"
+        },
+        {
+          "id": "doc-nhac-cu",
+          "type": "question",
+          "text": "Người làm đàn tính cần kĩ năng gì? Khèn còn làm đạo cụ hoạt động nào? Nguồn mô tả ai sử dụng, bảo quản trống tang sành? Kể nhạc cụ của người Dao được giới thiệu. Phân biệt mô tả tập quán và điều em quan sát.",
+          "source": "TQ8, tr. 11 (PDF14)"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "lap-bang",
+          "type": "question",
+          "text": "Lập bảng bốn nhạc cụ: tên – cộng đồng trong ví dụ – hình dáng – cấu tạo, cách tạo âm – ý nghĩa – nguồn. Không dùng dân tộc làm tiêu chí độc quyền nhạc cụ.",
+          "source": "TQ8, tr. 12 (PDF15)"
+        },
+        {
+          "id": "nghe-am-sac",
+          "type": "question",
+          "text": "Nghe bản diễn tấu được giáo viên chọn có nguồn, người diễn, nhạc cụ; mô tả âm sắc, phân biệt bằng dấu hiệu nghe. Chưa có tệp thì giữ hoạt động chờ học liệu, không dùng TTS thay tiếng nhạc cụ.",
+          "source": "TQ8, tr. 12 (PDF15)"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "huong-dan-vien",
+          "type": "question",
+          "text": "Đóng vai giới thiệu nhạc cụ cho khách: tên, cộng đồng, cấu tạo, môi trường sử dụng, ý nghĩa; ghi nguồn và giới hạn ví dụ.",
+          "source": "TQ8, tr. 12 (PDF15)"
+        },
+        {
+          "id": "tap-va-suu-tam",
+          "type": "question",
+          "text": "Tập động tác cơ bản với người hướng dẫn, xin phép sử dụng nhạc cụ; không tự làm nghi lễ hoặc nhào lộn, không dùng chung đầu thổi chưa vệ sinh phù hợp. Sưu tầm ảnh, video có nguồn, xin phép ghi hình.",
+          "source": "TQ8, tr. 12 (PDF15)"
+        },
+        {
+          "id": "bao-ton",
+          "type": "question",
+          "text": "Đề xuất việc giữ gìn: hỏi người thực hành, học đúng, ghi nguồn, bảo quản, giới thiệu tôn trọng khác biệt; không mua nguyên liệu động vật hoang dã để chế tác.",
+          "source": "TQ8, tr. 12 (PDF15)"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-ghep",
+      "type": "match",
+      "q": "Ghép nhạc cụ với cộng đồng trong ví dụ.",
+      "items": [
+        "Đàn tính",
+        "Khèn",
+        "Trống tang sành",
+        "Kèn pí lè"
+      ],
+      "choices": [
+        "Cao Lan",
+        "Dao",
+        "Tày",
+        "Mông"
+      ],
+      "answer": [
+        "2",
+        "3",
+        "0",
+        "1"
+      ],
+      "source": "TQ8, tr. 6–11 (PDF9–14)",
+      "explain": "Các cộng đồng có nhiều nhạc cụ; bài chỉ chọn ví dụ."
+    },
+    {
+      "id": "quiz-anh",
+      "type": "single",
+      "q": "Nhạc cụ trong ảnh nguồn là gì?",
+      "image": "assets/tq8-9-1.svg",
+      "alt": "Nhạc cụ dây có cần dài và bầu đàn",
+      "options": [
+        "Đàn tính",
+        "Trống tang sành",
+        "Kèn pí lè"
+      ],
+      "answer": 0,
+      "source": "TQ8, tr. 6 (PDF9), hình 1.1",
+      "explain": "Quan sát bầu, cần, dây và chú thích."
+    },
+    {
+      "id": "quiz-nguon",
+      "type": "tf",
+      "q": "Đánh giá cách đọc.",
+      "items": [
+        "Quan niệm nghi lễ là tác dụng khoa học đã chứng minh.",
+        "Phân biệt âm sắc cần bản thu xác định nhạc cụ."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "TQ8, tr. 7–12 (PDF10–15)",
+      "explain": "Phân biệt văn hoá, tín ngưỡng và bằng chứng âm thanh."
+    },
+    {
+      "id": "quiz-hoc-nhac",
+      "type": "multiple",
+      "q": "Việc nào phù hợp?",
+      "options": [
+        "Xin phép dùng nhạc cụ, học có hướng dẫn",
+        "Ghi nguồn ảnh, video",
+        "Tự khai thác cây quý làm bầu khèn"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ8, tr. 8–12 (PDF11–15)",
+      "explain": "Bảo tồn cần tôn trọng người thực hành, tài sản và môi trường."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ nhạc cụ",
+    "prompt": "Nộp bảng so sánh và bài giới thiệu có nguồn; nếu trải nghiệm, ghi người hướng dẫn, việc thực hiện và cảm nhận. Giáo viên đánh giá nội dung, căn cứ, trình bày và hợp tác.",
+    "source": "TQ8, tr. 5–12",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq8-9-1.svg",
+    "caption": "Đàn tính – hình 1.1 trong nguồn",
+    "source": "TQ8",
+    "pdf": 9,
+    "bbox": [
+      78.0,
+      233.0,
+      220.0,
+      431.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ8.1",
+      "source_activity": "TQ8, tr. 5 (PDF8) · Nhìn ảnh đoán nhạc cụ, giải thích dấu hiệu. Nếu giáo viên cung cấp bản thu đã xá",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.1",
+      "source_activity": "TQ8, tr. 11 (PDF14) · Người làm đàn tính cần kĩ năng gì? Khèn còn làm đạo cụ hoạt động nào? Nguồn mô t",
+      "target": "doc-nhac-cu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.1",
+      "source_activity": "TQ8, tr. 12 (PDF15) · Lập bảng bốn nhạc cụ: tên – cộng đồng trong ví dụ – hình dáng – cấu tạo, cách tạ",
+      "target": "lap-bang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.1",
+      "source_activity": "TQ8, tr. 12 (PDF15) · Nghe bản diễn tấu được giáo viên chọn có nguồn, người diễn, nhạc cụ; mô tả âm sắ",
+      "target": "nghe-am-sac",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.1",
+      "source_activity": "TQ8, tr. 12 (PDF15) · Đóng vai giới thiệu nhạc cụ cho khách: tên, cộng đồng, cấu tạo, môi trường sử dụ",
+      "target": "huong-dan-vien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.1",
+      "source_activity": "TQ8, tr. 12 (PDF15) · Tập động tác cơ bản với người hướng dẫn, xin phép sử dụng nhạc cụ; không tự làm ",
+      "target": "tap-va-suu-tam",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ8.1",
+      "source_activity": "TQ8, tr. 12 (PDF15) · Đề xuất việc giữ gìn: hỏi người thực hành, học đúng, ghi nguồn, bảo quản, giới t",
+      "target": "bao-ton",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "PDF8–15 tương ứng số in5–12; đã đối chiếu số in ở ảnh PDF9,10,12,13, không dùng OCR số chân trang.",
+    "Chưa kèm bản thu nhạc cụ; TTS chỉ đọc nội dung."
+  ]
+}

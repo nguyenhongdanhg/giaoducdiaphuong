@@ -1,0 +1,32 @@
+{
+  "updated_at": "2026-11-29",
+  "completed_pilot_grades": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "grade8": {
+    "completed_source_units": [
+      "TQ8.1"
+    ],
+    "expected_units": 20,
+    "lessons": [
+      "l8-nhac-cu-truyen-thong"
+    ],
+    "status": "partial_pilot_test"
+  },
+  "pending_grades": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "remaining_grade12": true,
+  "next_step": "HG8.2 PDF12–17 text/contact read, not authored; verify legal-sensitive marriage activity before publication. Other grade8 units unprocessed.",
+  "production_deployment_verified": false,
+  "source_access": "Source books and local work are currently in /workspace/scratch/c87f1cab3502; if unavailable, recover authorized Drive sources, not raw OCR in GitHub."
+}

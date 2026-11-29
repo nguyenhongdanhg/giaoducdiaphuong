@@ -1,0 +1,75 @@
+{
+  "questions": [
+    {
+      "id": "quiz-ghep",
+      "type": "match",
+      "q": "Ghép nhạc cụ với cộng đồng trong ví dụ.",
+      "items": [
+        "Đàn tính",
+        "Khèn",
+        "Trống tang sành",
+        "Kèn pí lè"
+      ],
+      "choices": [
+        "Cao Lan",
+        "Dao",
+        "Tày",
+        "Mông"
+      ],
+      "answer": [
+        "2",
+        "3",
+        "0",
+        "1"
+      ],
+      "source": "TQ8, tr. 6–11 (PDF9–14)",
+      "explain": "Các cộng đồng có nhiều nhạc cụ; bài chỉ chọn ví dụ."
+    },
+    {
+      "id": "quiz-anh",
+      "type": "single",
+      "q": "Nhạc cụ trong ảnh nguồn là gì?",
+      "image": "assets/tq8-9-1.svg",
+      "alt": "Nhạc cụ dây có cần dài và bầu đàn",
+      "options": [
+        "Đàn tính",
+        "Trống tang sành",
+        "Kèn pí lè"
+      ],
+      "answer": 0,
+      "source": "TQ8, tr. 6 (PDF9), hình 1.1",
+      "explain": "Quan sát bầu, cần, dây và chú thích."
+    },
+    {
+      "id": "quiz-nguon",
+      "type": "tf",
+      "q": "Đánh giá cách đọc.",
+      "items": [
+        "Quan niệm nghi lễ là tác dụng khoa học đã chứng minh.",
+        "Phân biệt âm sắc cần bản thu xác định nhạc cụ."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "TQ8, tr. 7–12 (PDF10–15)",
+      "explain": "Phân biệt văn hoá, tín ngưỡng và bằng chứng âm thanh."
+    },
+    {
+      "id": "quiz-hoc-nhac",
+      "type": "multiple",
+      "q": "Việc nào phù hợp?",
+      "options": [
+        "Xin phép dùng nhạc cụ, học có hướng dẫn",
+        "Ghi nguồn ảnh, video",
+        "Tự khai thác cây quý làm bầu khèn"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ8, tr. 8–12 (PDF11–15)",
+      "explain": "Bảo tồn cần tôn trọng người thực hành, tài sản và môi trường."
+    }
+  ]
+}

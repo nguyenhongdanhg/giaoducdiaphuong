@@ -1,0 +1,36 @@
+{
+  "grade": 8,
+  "status": "partial_pilot_test",
+  "checked_at": "2026-11-29",
+  "completed_lessons": [
+    "l8-nhac-cu-truyen-thong"
+  ],
+  "completed_source_units": [
+    "TQ8.1"
+  ],
+  "total_source_units": 20,
+  "sources": [
+    {
+      "id": "HG8",
+      "sha256": "b06c06124565f90734079193e3fcc14e2419f040f2ec8b8066af42a26e77efea"
+    },
+    {
+      "id": "TQ8",
+      "sha256": "7c121966bd0e4f727e8a7a07a943f7b9318fbb2e5cb519bee374dad4e6e94c88"
+    }
+  ],
+  "review": [
+    "TQ8 PDF8–15 OCR read; all eight pages inspected in contact sheet. Individual PDF9,10,12,13 figures and printed page numbers viewed.",
+    "10 illustration crops, source PDF coordinates and captions preserved.",
+    "Source activities: identification, four reading questions, comparison table, listening conditional on sourced audio, guide roleplay, supervised practice, collection, preservation."
+  ],
+  "page_mapping": {
+    "TQ8.1": "PDF8–15 correspond printed5–12, offset3; OCR footers unreliable."
+  },
+  "limitations": [
+    "No audio files fabricated; listening requires teacher-selected verified recordings.",
+    "Source ritual statements and dimension examples not universal prescriptions. No automatic scoring of open responses.",
+    "No full-grade release, no professional acceptance, no hosting deployment verified."
+  ],
+  "next_step": "HG8.2 PDF12–17 text and contact sheet read, not authored yet. Continue with source/legal cross-check before publishing customs activities. Other grade8 units and grades9–12 remain."
+}

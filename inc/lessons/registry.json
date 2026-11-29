@@ -1447,6 +1447,22 @@
       "enabled": true,
       "topic_id": "L7-rung",
       "order": 15
+    },
+    {
+      "key": "l8-nhac-cu-truyen-thong",
+      "grade": 8,
+      "group": "L8-nhaccu",
+      "title": "Nhạc cụ truyền thống và đời sống văn hoá",
+      "asset_path": "/hoclieu/l8-nhac-cu-truyen-thong/",
+      "renderer": "structured",
+      "replace_title_pattern": "Nhạc cụ truyền thống và đời sống văn hoá",
+      "source_units": [
+        "TQ8.1"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L8-nghe-thuat",
+      "order": 1
     }
   ]
 }
