@@ -1,0 +1,148 @@
+{
+  "lesson": "l7-lich-su-x-xvi",
+  "images": [
+    {
+      "path": "assets/tq7-20-1.svg",
+      "caption": "Hiện vật tìm thấy tại di tích Thành nhà Bầu",
+      "source": "TQ7",
+      "pdf": 20,
+      "bbox": [
+        126.77,
+        504.74,
+        408.98,
+        649.87
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-21-1.svg",
+      "caption": "Đạn đá tại di tích Thành nhà Bầu",
+      "source": "TQ7",
+      "pdf": 21,
+      "bbox": [
+        51.31,
+        99.21,
+        266.53,
+        252.28
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-21-2.svg",
+      "caption": "Súng thần công trong tư liệu",
+      "source": "TQ7",
+      "pdf": 21,
+      "bbox": [
+        281.41,
+        99.21,
+        490.11,
+        252.28
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg7-7-1.svg",
+      "caption": "Đồ gốm thời Lê trong tư liệu Bảo tàng tỉnh Hà Giang",
+      "source": "HG7",
+      "pdf": 7,
+      "bbox": [
+        78.0,
+        291.0,
+        467.0,
+        478.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg7-8-1.svg",
+      "caption": "Ngói ống gắn lá đề ở Hoàng thành Thăng Long – hiện vật đối chiếu",
+      "source": "HG7",
+      "pdf": 8,
+      "bbox": [
+        316.0,
+        22.0,
+        487.0,
+        221.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg7-8-2.svg",
+      "caption": "Ngói lá đề tìm thấy tại chùa Nậm Dầu",
+      "source": "HG7",
+      "pdf": 8,
+      "bbox": [
+        58.0,
+        320.0,
+        321.0,
+        520.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg7-8-3.svg",
+      "caption": "Bia đá chùa Sùng Khánh",
+      "source": "HG7",
+      "pdf": 8,
+      "bbox": [
+        351.0,
+        320.0,
+        484.0,
+        520.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-22-1.svg",
+      "caption": "Chùa Hương Nghiêm",
+      "source": "TQ7",
+      "pdf": 22,
+      "bbox": [
+        238.56,
+        478.35,
+        502.56,
+        655.61
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-23-1.svg",
+      "caption": "Dạy hát Then, đàn tính cho học sinh trong tư liệu",
+      "source": "TQ7",
+      "pdf": 23,
+      "bbox": [
+        194.29,
+        497.08,
+        490.39,
+        694.49
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-24-1.svg",
+      "caption": "Đầu rồng gốm ở di tích chùa Phật Lâm",
+      "source": "TQ7",
+      "pdf": 24,
+      "bbox": [
+        68.52,
+        198.86,
+        247.54,
+        325.84
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq7-24-2.svg",
+      "caption": "Gốm hình đầu lợn ở di tích chùa Phật Lâm",
+      "source": "TQ7",
+      "pdf": 24,
+      "bbox": [
+        284.77,
+        200.0,
+        470.66,
+        324.73
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

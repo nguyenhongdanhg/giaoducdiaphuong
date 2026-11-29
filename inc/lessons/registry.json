@@ -1203,6 +1203,40 @@
       "enabled": true,
       "topic_id": "L6-dongvat",
       "order": 16
+    },
+    {
+      "key": "l7-lich-su-x-xvi",
+      "grade": 7,
+      "group": "L7-lichsu",
+      "title": "Vùng đất quê hương từ thế kỉ X đến thế kỉ XVI",
+      "asset_path": "/hoclieu/l7-lich-su-x-xvi/",
+      "renderer": "structured",
+      "replace_title_pattern": "Vùng đất quê hương từ thế kỉ X đến thế kỉ XVI",
+      "source_units": [
+        "HG7.1",
+        "TQ7.3"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L7-lichsu",
+      "order": 1
+    },
+    {
+      "key": "l7-tuc-ngu-ca-dao",
+      "grade": 7,
+      "group": "L7-vanhoc",
+      "title": "Tục ngữ, ca dao các dân tộc quê hương",
+      "asset_path": "/hoclieu/l7-tuc-ngu-ca-dao/",
+      "renderer": "structured",
+      "replace_title_pattern": "Tục ngữ, ca dao các dân tộc quê hương",
+      "source_units": [
+        "HG7.2",
+        "TQ7.1"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L7-vanhoc",
+      "order": 2
     }
   ]
 }

@@ -1,0 +1,43 @@
+{
+  "grade": 7,
+  "status": "partial_pilot_test",
+  "checked_at": "2026-11-29",
+  "completed_lessons": [
+    "l7-lich-su-x-xvi",
+    "l7-tuc-ngu-ca-dao"
+  ],
+  "completed_source_units": [
+    "HG7.1",
+    "TQ7.3",
+    "HG7.2",
+    "TQ7.1"
+  ],
+  "total_source_units": 19,
+  "sources": [
+    {
+      "id": "HG7",
+      "sha256": "10635f2bb63ae59190eb2f8e07e1ceff7fc6bf421884369fa6d28b7c781d68c5"
+    },
+    {
+      "id": "TQ7",
+      "sha256": "897347ef476d989661ee36854040604dba2f4686dd7a778f095ca5861001ced1"
+    }
+  ],
+  "checks": [
+    "History HG7 PDF5–10 compared with scan contact and figure crops; TQ7 PDF19–25 text and figure extraction.",
+    "Literature HG7 PDF11–20 OCR read; page18 figure checked against scan. Unverified native-language transliterations not reproduced. TQ7 PDF5–10 read.",
+    "Distinct source activities preserved as source-linked reading, discussion, writing and collection tasks.",
+    "No full-grade activation; original scans and HTML preserved."
+  ],
+  "unresolved": [
+    "Administrative subdivision counts between history sources differ; no automatic answer key for counts.",
+    "Chronology of maize, cassava and quoted Le Quy Don passage requires separate historical verification.",
+    "Phuc Lam/Phat Lam name variant in TQ7 requires monument dossier.",
+    "Native-language transliterations require speaker verification; no guessed corrections."
+  ],
+  "limitations": [
+    "Pilot only; not professional acceptance.",
+    "No cPanel deployment or MySQL submission flow verified.",
+    "Grades8–11 and remaining grade12 units not completed in this batch."
+  ]
+}

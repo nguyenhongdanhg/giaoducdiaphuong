@@ -1,0 +1,48 @@
+{
+  "questions": [
+    {
+      "id": "quiz-ban-dich",
+      "type": "single",
+      "q": "Khi phân tích vần của một bản phiên âm chưa kiểm chứng, nên làm gì?",
+      "options": [
+        "Đối chiếu ảnh sách và hỏi người am hiểu",
+        "Tự sửa tiếng cho vần rồi gọi là nguyên bản",
+        "Đếm trên bản dịch và kết luận nguyên bản giống hệt"
+      ],
+      "answer": 0,
+      "source": "HG7, tr. 13–16",
+      "explain": "Phiên âm, bản dịch và nguyên bản cần phân biệt."
+    },
+    {
+      "id": "quiz-ho-so",
+      "type": "multiple",
+      "q": "Sổ tay sưu tầm cần ghi thông tin nào?",
+      "options": [
+        "Nguồn hoặc người cung cấp được đồng ý",
+        "Ngôn ngữ, bản dịch, dị bản nếu có",
+        "Khẳng định mọi kinh nghiệm đều đúng mọi thời điểm"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG7, tr. 20; TQ7, tr. 10",
+      "explain": "Ghi xuất xứ và đánh giá điều kiện áp dụng."
+    },
+    {
+      "id": "quiz-doc-hieu",
+      "type": "tf",
+      "q": "Các nhận định sau đúng hay sai?",
+      "items": [
+        "Ca dao biểu hiện tâm tình bằng lời thơ.",
+        "Quan niệm dân gian về trời đất là bằng chứng khoa học tạo thành Trái Đất."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "HG7, tr. 15; TQ7, tr. 7–9",
+      "explain": "Phân biệt giá trị văn hoá, nghệ thuật với giải thích khoa học."
+    }
+  ]
+}

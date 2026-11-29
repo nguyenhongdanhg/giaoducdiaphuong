@@ -1,0 +1,378 @@
+{
+  "schema": 2,
+  "key": "l7-tuc-ngu-ca-dao",
+  "grade": 7,
+  "title": "Tục ngữ, ca dao các dân tộc quê hương",
+  "topic_id": "L7-vanhoc",
+  "category": "",
+  "subtitle": "Đọc lời ăn tiếng nói, hiểu tình quê và ứng xử có suy nghĩ.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG7",
+      "unit": "HG7.2",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 7",
+      "pages": "11–20",
+      "pdf": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "id": "TQ7",
+      "unit": "TQ7.1",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 7",
+      "pages": "5–10",
+      "pdf": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Phân biệt tục ngữ với ca dao; đọc nội dung, hình thức, hoàn cảnh sử dụng; viết đoạn cảm nhận, nghị luận và trình bày ý kiến; sưu tầm, chia sẻ có nguồn, biết đánh giá tính phù hợp ngày nay.",
+          "source": "HG7, tr. 11; TQ7, tr. 5"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Đọc một hoặc hai câu tục ngữ, bài ca dao em biết, nói ý nghĩa và người hoặc tài liệu giúp em biết. Có thể tổ chức trò chơi tìm câu theo chủ đề; chưa xác định được nguồn thì ghi điều cần kiểm tra.",
+          "source": "HG7, tr. 11; TQ7, tr. 5"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "khai-niem",
+          "type": "p",
+          "text": "Tục ngữ đúc kết kinh nghiệm, nhận xét và lời khuyên về tự nhiên, sản xuất, quan hệ con người; thường ngắn gọn, cân đối, có nhịp hoặc vần. Ca dao thiên về biểu hiện cảm xúc, tâm tình bằng lời thơ; khi đọc phần lời cần phân biệt với làn điệu dân ca được diễn xướng. Hai thể loại cùng lưu truyền trong cộng đồng, có dị bản và giao thoa nội dung.",
+          "source": "HG7, tr. 11–16; TQ7, tr. 5,7"
+        },
+        {
+          "id": "tuc-ngu-chu-de",
+          "type": "table",
+          "head": [
+            "Nhóm",
+            "Nội dung và hướng đọc"
+          ],
+          "rows": [
+            [
+              "Thiên nhiên, thời vụ",
+              "Kinh nghiệm chọn đất chân đồi, cuối khe; quan sát chim, sấm chớp, nắng, hoa nở; lựa thời điểm gieo trồng. Đặt trong sinh thái, lịch mùa và hoàn cảnh của cộng đồng, không thay dự báo khí tượng hoặc hướng dẫn nông nghiệp hiện nay."
+            ],
+            [
+              "Lao động, sinh kế",
+              "Đề cao chăm chỉ, sức lao động, giá trị sản phẩm; lựa cách buôn bán, trồng trọt phù hợp điều kiện; phê phán lười biếng."
+            ],
+            [
+              "Gia đình, xã hội",
+              "Kính trọng cha mẹ, quý tình làng xóm, đoàn kết, lựa lời; cảnh báo trộm cắp, cờ bạc. Những câu thể hiện quan niệm chọn vợ/chồng, so sánh giới hoặc hình phạt phải được đọc trong bối cảnh, không áp đặt thành chuẩn ứng xử hiện tại."
+            ]
+          ],
+          "source": "HG7, tr. 12–14,17; TQ7, tr. 6–7"
+        },
+        {
+          "id": "vi-du",
+          "type": "p",
+          "text": "Ví dụ tục ngữ Dao: “Trồng ngô chọn đất chân đồi / Trồng lúa chọn đất cuối khe” (HG7, tr. 17). Cặp địa hình đối xứng gợi kinh nghiệm lựa đất theo cây; muốn áp dụng phải hỏi điều kiện đất, nước, giống. Hai nguồn cùng dẫn tục ngữ Pà Thẻn khuyên chăm chỉ: giữ một mục nội dung chung, ghi cả hai trang đối chiếu, không tính là hai bài học khác nhau.",
+          "source": "HG7, tr. 12,17; TQ7, tr. 6"
+        },
+        {
+          "id": "hinh-thuc-tuc-ngu",
+          "type": "p",
+          "text": "Nguồn Hà Giang có bản phiên âm tiếng dân tộc và bản dịch, gồm cấu trúc một câu hai vế hoặc hai dòng, thường cân xứng, có điệp, đối, vần. Nguồn nêu nhiều ví dụ năm tiếng, nhưng không suy rằng mọi tục ngữ đều đúng năm tiếng. Đếm tiếng, chỉ vần trên nguyên bản đã kiểm chứng; bản dịch có thể thay đổi nhịp, vần. Phiên âm OCR chưa chắc phải mở ảnh sách, hỏi người am hiểu trước khi dùng dạy đọc.",
+          "source": "HG7, tr. 13–15"
+        },
+        {
+          "id": "doc-tuc-ngu",
+          "type": "question",
+          "text": "Mở HG7, tr. 17 và TQ7, tr. 6–7, đọc từng câu trong hai tuyển chọn. Xếp nhóm chọn đất – thời vụ – kinh nghiệm sản xuất – lao động – quan hệ ứng xử; với mỗi câu nêu nghĩa đen, nghĩa bóng nếu có, cơ sở thực tiễn, tình huống áp dụng, trường hợp không còn phù hợp. Chỉ ra đối lập, tương phản, vần và nhịp bằng từ ngữ cụ thể.",
+          "source": "HG7, tr. 17–18; TQ7, tr. 7"
+        },
+        {
+          "id": "so-sanh",
+          "type": "question",
+          "text": "So sánh các cặp tục ngữ trong HG7, tr. 13: quý hạt gạo và công sức; sức mạnh đoàn kết; phê phán chê người khi bản thân cũng có khuyết điểm. Tìm câu của dân tộc Kinh gần ý với kinh nghiệm sấm chớp, nắng ở tr. 17, chỉ rõ điểm chung và khác về hình ảnh, không tự gán các bản là cùng một nguyên tác.",
+          "source": "HG7, tr. 13,18"
+        },
+        {
+          "id": "ca-dao-chu-de",
+          "type": "table",
+          "head": [
+            "Nhóm",
+            "Các mạch nội dung của hai nguồn"
+          ],
+          "rows": [
+            [
+              "Vũ trụ, nhân sinh, quê hương",
+              "Cách kể dân gian về trời, đất, nước; hình tượng chim, núi rừng, hoa và quê hương. Đây là quan niệm nghệ thuật, không phải lí thuyết khoa học hình thành Trái Đất."
+            ],
+            [
+              "Lao động, sinh hoạt, phê phán điều xấu",
+              "Làm nương, dệt, khâu vá, tiếp khách, mừng nhà mới; niềm vui và khát vọng đời sống no ấm, tiếng than trước khó khăn, lời phê phán thói xấu."
+            ],
+            [
+              "Gia đình, làng xóm",
+              "Tình yêu nơi chôn nhau cắt rốn; mừng nhà vững, chúc gia đình khoẻ, tương trợ khi có việc vui buồn."
+            ],
+            [
+              "Tình yêu đôi lứa",
+              "Tình cảm gần xa, nhớ mong và đi tìm hạnh phúc; hình ảnh con đường thể hiện hành trình đến với nhau."
+            ]
+          ],
+          "source": "HG7, tr. 15–16,18–19; TQ7, tr. 7–9"
+        },
+        {
+          "id": "ca-dao-hinh-thuc",
+          "type": "p",
+          "text": "Ngôn từ ca dao gần lời nói đời thường, giàu hình ảnh; lặp cấu trúc, điệp, so sánh, đối lập và nhịp vần giúp biểu đạt cảm xúc, dễ nhớ. Nguồn Hà Giang giới thiệu nhiều đoạn năm tiếng và bản phiên âm; bản dịch không mặc nhiên giữ số tiếng. Lời thường gắn môi trường lễ hội, lao động, giao duyên, cưới hỏi, mừng nhà mới; giá trị cần đọc qua văn bản cụ thể, không khái quát mọi dân tộc có cùng tập quán.",
+          "source": "HG7, tr. 15–17; TQ7, tr. 7–9"
+        },
+        {
+          "id": "tinh-lang-xom",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg7-18-1.svg",
+              "caption": "Người dân giúp nhau xây nhà – ảnh trong sách, nguồn Báo Hà Giang",
+              "source": "HG7",
+              "pdf": 18,
+              "bbox": [
+                105.0,
+                317.0,
+                443.0,
+                538.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-gia-dinh",
+          "type": "question",
+          "text": "Đọc năm bài ca dao Mông, Lô Lô, Pu Péo, Tày ở HG7, tr. 18–19. Bài nào gợi gốc quê, tiếng thơm bản làng, ngôi nhà vững, lời mừng nhà mới, sự có mặt khi hàng xóm có việc? Chọn từ ngữ, hình ảnh làm căn cứ; trình bày ý kiến về tình làng nghĩa xóm trong bài số 5.",
+          "source": "HG7, tr. 18–20"
+        },
+        {
+          "id": "doc-tq",
+          "type": "question",
+          "text": "Đọc ba nhóm ca dao ở TQ7, tr. 8–9. Nêu cách hình dung trời, đất; vẻ đẹp quê hương; thái độ với lao động và tệ nạn; tâm trạng nhân vật trữ tình, ý nghĩa hình ảnh con đường trong tình yêu. Chỉ ra biện pháp nghệ thuật, vẻ đẹp tâm hồn bằng dẫn chứng. So sánh các câu gần nội dung tục ngữ: mục tuyển trong sách không thay cho việc lí giải đặc điểm thể loại.",
+          "source": "TQ7, tr. 8–9"
+        },
+        {
+          "id": "dia-danh-trong-loi",
+          "type": "source_note",
+          "text": "Địa danh Mèo Vạc trong lời ca là thành phần văn bản dân gian, giữ nguyên khi đọc. Chú thích ảnh về vùng Xín Mần dùng phạm vi nơi chụp trong sách; không suy ra ảnh ở xã Xín Mần hiện nay chỉ từ tên huyện cũ.",
+          "source": "HG7, tr. 18"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "bang-doc",
+          "type": "question",
+          "text": "Lập bảng: câu/bài, cộng đồng và nguồn, ý nghĩa, đặc điểm hình thức, tình huống áp dụng, đánh giá của em. Mỗi bản phiên âm cần kiểm tra ảnh gốc; nếu chưa có người kiểm chứng, ghi rõ.",
+          "source": "HG7, tr. 18,20; TQ7, tr. 9"
+        },
+        {
+          "id": "viet-cam-nhan",
+          "type": "question",
+          "text": "Chọn câu tục ngữ hoặc bài ca dao, viết đoạn 5–7 câu nêu cảm nghĩ; nêu một tình huống vận dụng cụ thể và giới hạn áp dụng. Dẫn trang hoặc người cung cấp.",
+          "source": "HG7, tr. 19; TQ7, tr. 9"
+        },
+        {
+          "id": "nghi-luan",
+          "type": "question",
+          "text": "Viết bài văn ngắn về lời khuyên coi trọng lao động trong tục ngữ ở HG7, tr. 19: nêu ý kiến, lí lẽ, bằng chứng, phản hồi ý kiến khác. Không dùng lời đề cao lao động để quy kết người gặp bệnh tật hoặc khó khăn là lười.",
+          "source": "HG7, tr. 19–20"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "suu-tam",
+          "type": "question",
+          "text": "Sưu tầm khoảng 2–3 câu tục ngữ hoặc 1–2 bài ca dao từ người thân, người địa phương, sách nghiên cứu, báo. Xin phép khi thu âm; ghi tên người cung cấp nếu được đồng ý, ngôn ngữ, bản dịch, nơi và ngày thu thập, dị bản. Sắp theo chủ đề hoặc thứ tự chữ cái; tạo sổ tay, thẻ rồi chia sẻ với thầy cô và bạn.",
+          "source": "HG7, tr. 20; TQ7, tr. 10"
+        },
+        {
+          "id": "giu-gin",
+          "type": "question",
+          "text": "Đề xuất việc giữ gìn: đọc, ghi chép đúng, hỏi người am hiểu, giới thiệu có nguồn, tôn trọng đa dạng ngôn ngữ; chọn giá trị phù hợp, thảo luận quan niệm không còn phù hợp thay vì truyền lại như mệnh lệnh.",
+          "source": "TQ7, tr. 10"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-ban-dich",
+      "type": "single",
+      "q": "Khi phân tích vần của một bản phiên âm chưa kiểm chứng, nên làm gì?",
+      "options": [
+        "Đối chiếu ảnh sách và hỏi người am hiểu",
+        "Tự sửa tiếng cho vần rồi gọi là nguyên bản",
+        "Đếm trên bản dịch và kết luận nguyên bản giống hệt"
+      ],
+      "answer": 0,
+      "source": "HG7, tr. 13–16",
+      "explain": "Phiên âm, bản dịch và nguyên bản cần phân biệt."
+    },
+    {
+      "id": "quiz-ho-so",
+      "type": "multiple",
+      "q": "Sổ tay sưu tầm cần ghi thông tin nào?",
+      "options": [
+        "Nguồn hoặc người cung cấp được đồng ý",
+        "Ngôn ngữ, bản dịch, dị bản nếu có",
+        "Khẳng định mọi kinh nghiệm đều đúng mọi thời điểm"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG7, tr. 20; TQ7, tr. 10",
+      "explain": "Ghi xuất xứ và đánh giá điều kiện áp dụng."
+    },
+    {
+      "id": "quiz-doc-hieu",
+      "type": "tf",
+      "q": "Các nhận định sau đúng hay sai?",
+      "items": [
+        "Ca dao biểu hiện tâm tình bằng lời thơ.",
+        "Quan niệm dân gian về trời đất là bằng chứng khoa học tạo thành Trái Đất."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "HG7, tr. 15; TQ7, tr. 7–9",
+      "explain": "Phân biệt giá trị văn hoá, nghệ thuật với giải thích khoa học."
+    }
+  ],
+  "assignment": {
+    "title": "Sổ tay tục ngữ, ca dao",
+    "prompt": "Nộp sổ tay có nguồn, bản đã kiểm chứng, phân nhóm, đặc điểm hình thức, nội dung và đánh giá; kèm đoạn cảm nhận hoặc bài nghị luận theo lựa chọn của giáo viên.",
+    "source": "HG7, tr. 11–20; TQ7, tr. 5–10",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg7-18-1.svg",
+    "caption": "Người dân giúp nhau xây nhà – ảnh trong sách, nguồn Báo Hà Giang",
+    "source": "HG7",
+    "pdf": 18,
+    "bbox": [
+      105.0,
+      317.0,
+      443.0,
+      538.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG7.2",
+      "source_activity": "HG7, tr. 11; TQ7, tr. 5 · Đọc một hoặc hai câu tục ngữ, bài ca dao em biết, nói ý nghĩa và người hoặc tài ",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.2",
+      "source_activity": "HG7, tr. 17–18; TQ7, tr. 7 · Mở HG7, tr. 17 và TQ7, tr. 6–7, đọc từng câu trong hai tuyển chọn. Xếp nhóm chọn",
+      "target": "doc-tuc-ngu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.2",
+      "source_activity": "HG7, tr. 13,18 · So sánh các cặp tục ngữ trong HG7, tr. 13: quý hạt gạo và công sức; sức mạnh đoà",
+      "target": "so-sanh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.2",
+      "source_activity": "HG7, tr. 18–20 · Đọc năm bài ca dao Mông, Lô Lô, Pu Péo, Tày ở HG7, tr. 18–19. Bài nào gợi gốc qu",
+      "target": "doc-gia-dinh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.1",
+      "source_activity": "TQ7, tr. 8–9 · Đọc ba nhóm ca dao ở TQ7, tr. 8–9. Nêu cách hình dung trời, đất; vẻ đẹp quê hươn",
+      "target": "doc-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.2",
+      "source_activity": "HG7, tr. 18,20; TQ7, tr. 9 · Lập bảng: câu/bài, cộng đồng và nguồn, ý nghĩa, đặc điểm hình thức, tình huống á",
+      "target": "bang-doc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.2",
+      "source_activity": "HG7, tr. 19; TQ7, tr. 9 · Chọn câu tục ngữ hoặc bài ca dao, viết đoạn 5–7 câu nêu cảm nghĩ; nêu một tình h",
+      "target": "viet-cam-nhan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.2",
+      "source_activity": "HG7, tr. 19–20 · Viết bài văn ngắn về lời khuyên coi trọng lao động trong tục ngữ ở HG7, tr. 19: ",
+      "target": "nghi-luan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.2",
+      "source_activity": "HG7, tr. 20; TQ7, tr. 10 · Sưu tầm khoảng 2–3 câu tục ngữ hoặc 1–2 bài ca dao từ người thân, người địa phươ",
+      "target": "suu-tam",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.1",
+      "source_activity": "TQ7, tr. 10 · Đề xuất việc giữ gìn: đọc, ghi chép đúng, hỏi người am hiểu, giới thiệu có nguồn",
+      "target": "giu-gin",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Tuyển chọn nguyên tác mở trong hồ sơ sách gốc; bài biên tập giữ toàn bộ hướng đọc và hoạt động, không phát hành toàn bộ văn bản OCR.",
+    "Không dùng quan niệm giới, chọn hôn nhân hoặc lời nói cường điệu làm chuẩn đạo đức hiện hành."
+  ]
+}

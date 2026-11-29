@@ -1,0 +1,556 @@
+{
+  "schema": 2,
+  "key": "l7-lich-su-x-xvi",
+  "grade": 7,
+  "title": "Vùng đất quê hương từ thế kỉ X đến thế kỉ XVI",
+  "topic_id": "L7-lichsu",
+  "category": "",
+  "subtitle": "Đọc hai nguồn, nối tiến trình lịch sử và tìm hiểu di sản quê hương.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG7",
+      "unit": "HG7.1",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 7",
+      "pages": "5–10",
+      "pdf": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "TQ7",
+      "unit": "TQ7.3",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 7",
+      "pages": "19–25",
+      "pdf": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Lập được tiến trình tên gọi, tổ chức quản lí vùng đất; trình bày kinh tế, xã hội, văn hoá và đóng góp chống ngoại xâm; đọc hiện vật, tư liệu bằng cách phân biệt thời điểm và phạm vi.",
+          "source": "HG7, tr. 5; TQ7, tr. 19"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Kể sự kiện hoặc di tích em biết thuộc khoảng thế kỉ X–XVI, nêu căn cứ và điều muốn tìm hiểu. Vì sao miền núi, biên giới có vị trí quan trọng với Đại Việt?",
+          "source": "HG7, tr. 5; TQ7, tr. 19"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "pham-vi",
+          "type": "source_note",
+          "text": "Tên Hà Giang, Tuyên Quang trong tư liệu chỉ vùng đất theo bối cảnh lịch sử hoặc phạm vi hai tỉnh trước sắp xếp. Châu, trấn, đạo thừa tuyên không đồng nhất với ranh giới tỉnh, xã hiện nay. Các địa danh lịch sử được giữ tên để đọc đúng nguồn.",
+          "source": "HG7, tr. 5–6; TQ7, tr. 19–20"
+        },
+        {
+          "id": "nien-bieu",
+          "type": "table",
+          "head": [
+            "Thời kì",
+            "Tổ chức quản lí theo hai nguồn"
+          ],
+          "rows": [
+            [
+              "Thời Lý",
+              "Nguồn Hà Giang đặt vùng đất trong châu Bình Nguyên; nguồn Tuyên Quang nhấn mạnh chính sách viễn nhu, để tù trưởng quản lí địa bàn, thần phục và cống nạp triều đình."
+            ],
+            [
+              "Thời Trần",
+              "Nguồn Hà Giang nêu châu Tuyên Quang thuộc lộ Quốc Oai, đổi trấn năm 1397; nguồn Tuyên Quang nói vai trò tù trưởng và việc Trần Nhật Duật trấn thủ năm 1285."
+            ],
+            [
+              "Đầu thế kỉ XV",
+              "Nguồn Hà Giang nêu phủ Tuyên Hoá năm 1408. Sau thắng lợi Lam Sơn, vùng đất thuộc Tây đạo trong cách chia năm đạo của Lê Thái Tổ."
+            ],
+            [
+              "Năm 1466 và cuối thế kỉ XV",
+              "Hai nguồn cùng nêu đạo thừa tuyên Tuyên Quang năm 1466; nguồn Hà Giang bổ sung tên xứ Tuyên Quang năm 1490. Chi tiết số phủ, huyện giữa hai sách cần đối chiếu sử liệu trước khi chốt."
+            ],
+            [
+              "Đầu thế kỉ XVI",
+              "Tên trấn Minh Quang gắn quá trình thay đổi tổ chức quản lí. Nguồn Tuyên Quang nêu năm 1512 và hai tù trưởng Vũ Văn Uyên, Vũ Văn Mật ở Đại Đồng; không lấy địa bàn quản lí khi ấy làm địa giới hiện tại."
+            ]
+          ],
+          "source": "HG7, tr. 5–6; TQ7, tr. 19–20"
+        },
+        {
+          "id": "quan-li",
+          "type": "p",
+          "text": "Triều đình từng bước tăng cường quản lí miền núi. Nguồn Tuyên Quang mô tả ba ty thời Lê phụ trách dân sự, quân sự, an ninh, nhằm hạn chế cát cứ. Thành nhà Bầu gắn trung tâm Đại Đồng, vùng Thu Vật trong tư liệu; phần đọc thêm về các đời chúa Bầu kéo dài tới năm 1699 là diễn biến sau phạm vi chính của bài.",
+          "source": "TQ7, tr. 20"
+        },
+        {
+          "id": "hien-vat-thanh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq7-20-1.svg",
+              "caption": "Hiện vật tìm thấy tại di tích Thành nhà Bầu",
+              "source": "TQ7",
+              "pdf": 20,
+              "bbox": [
+                126.77,
+                504.74,
+                408.98,
+                649.87
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq7-21-1.svg",
+              "caption": "Đạn đá tại di tích Thành nhà Bầu",
+              "source": "TQ7",
+              "pdf": 21,
+              "bbox": [
+                51.31,
+                99.21,
+                266.53,
+                252.28
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq7-21-2.svg",
+              "caption": "Súng thần công trong tư liệu",
+              "source": "TQ7",
+              "pdf": 21,
+              "bbox": [
+                281.41,
+                99.21,
+                490.11,
+                252.28
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-chinh-tri",
+          "type": "question",
+          "text": "Lập trục thời gian các tên gọi, chỉ rõ tên nào thuộc nguồn nào; giải thích vai trò của tù trưởng và sự tăng cường quản lí của triều đình. Dùng bản đồ hiện nay để định hướng vùng, không tô ranh giới trung đại như đã được xác minh.",
+          "source": "HG7, tr. 6,10; TQ7, tr. 21,25"
+        },
+        {
+          "id": "nong-nghiep",
+          "type": "p",
+          "text": "Trồng lúa nước, lúa nương và hoa màu là hoạt động chính. Nguồn Hà Giang trình bày khẩn hoang, mở rộng canh tác cùng chính sách trọng nông thời Lý–Trần và lập đồn điền thời Lê sơ; nguồn Tuyên Quang nhấn mạnh phương thức canh tác còn thủ công, làm nương rẫy. Các nhận định phát triển phải đặt trong điều kiện từng vùng, không suy thành mọi nơi đều sung túc.",
+          "source": "HG7, tr. 6–7; TQ7, tr. 21–22"
+        },
+        {
+          "id": "thu-cong-thuong-mai",
+          "type": "p",
+          "text": "Rèn sắt, đúc đồng, dệt, đan lát phục vụ sản xuất, sinh hoạt, trao đổi; gốm, ngói, bia đá cho thấy kĩ thuật của thợ. Nguồn Tuyên Quang còn nêu dệt, trầm hương và khai mỏ đồng, sắt, chì, với tổ chức nhà nước và tư nhân; chiến tranh và kĩ thuật thủ công hạn chế năng suất. Chợ ở nơi đông cư dân và giao lưu biên giới kết nối sản vật, tạo sinh kế.",
+          "source": "HG7, tr. 6–7; TQ7, tr. 21–22"
+        },
+        {
+          "id": "gom",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg7-7-1.svg",
+              "caption": "Đồ gốm thời Lê trong tư liệu Bảo tàng tỉnh Hà Giang",
+              "source": "HG7",
+              "pdf": 7,
+              "bbox": [
+                78.0,
+                291.0,
+                467.0,
+                478.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "can-doi-chieu",
+          "type": "source_note",
+          "text": "Tư liệu Lê Quý Đôn ở HG7, tr. 7 là ghi chép được dẫn lại của tác giả thế kỉ XVIII; không tự coi mọi chi tiết trong đó là chứng cứ trực tiếp cho thời Lê sơ. Danh mục ngô, khoai, sắn tại TQ7, tr. 21 và vị trí lịch sử mỏ Tụ Long cần kiểm tra thêm về niên đại, phạm vi; chưa dùng làm đáp án chấm tự động.",
+          "source": "HG7, tr. 7; TQ7, tr. 21"
+        },
+        {
+          "id": "doc-kinh-te",
+          "type": "question",
+          "text": "Đọc Tư liệu 1 và đoạn dẫn Đại Việt sử kí toàn thư về giao thương năm 1012 trong hồ sơ nguồn. Tìm dấu hiệu sản xuất, trao đổi; phân biệt điều người viết ghi nhận với suy luận của em. Hoàn thành bảng nông nghiệp – thủ công nghiệp – thương nghiệp – xã hội, có trang dẫn và điều chưa chắc.",
+          "source": "HG7, tr. 7,10; TQ7, tr. 21–22,25"
+        },
+        {
+          "id": "ton-giao",
+          "type": "p",
+          "text": "Phật giáo phát triển qua các công trình, di vật: chùa Nậm Dầu, chuông Bình Lâm, bia Sùng Khánh ở phần Hà Giang; chùa Nhùng, Bảo Ninh Sùng Phúc thời Lý và các chùa Phúc/Phật Lâm, Linh Quang, Hương Nghiêm trong phần Tuyên Quang. Tên Phúc Lâm/Phật Lâm xuất hiện khác nhau ngay trong nguồn, cần đối chiếu hồ sơ di tích. Tín ngưỡng thờ tổ tiên, người có công, thần tự nhiên và thờ Mẫu thể hiện đời sống tinh thần đa dạng.",
+          "source": "HG7, tr. 7–8; TQ7, tr. 22–24"
+        },
+        {
+          "id": "di-vat",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg7-8-1.svg",
+              "caption": "Ngói ống gắn lá đề ở Hoàng thành Thăng Long – hiện vật đối chiếu",
+              "source": "HG7",
+              "pdf": 8,
+              "bbox": [
+                316.0,
+                22.0,
+                487.0,
+                221.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-8-2.svg",
+              "caption": "Ngói lá đề tìm thấy tại chùa Nậm Dầu",
+              "source": "HG7",
+              "pdf": 8,
+              "bbox": [
+                58.0,
+                320.0,
+                321.0,
+                520.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg7-8-3.svg",
+              "caption": "Bia đá chùa Sùng Khánh",
+              "source": "HG7",
+              "pdf": 8,
+              "bbox": [
+                351.0,
+                320.0,
+                484.0,
+                520.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "chua",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq7-22-1.svg",
+              "caption": "Chùa Hương Nghiêm",
+              "source": "TQ7",
+              "pdf": 22,
+              "bbox": [
+                238.56,
+                478.35,
+                502.56,
+                655.61
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "van-hoc-giao-duc",
+          "type": "p",
+          "text": "Văn bia chữ Hán như Bảo Ninh Sùng Phúc tự bi và Hương Nghiêm tự bi ghi lai lịch, công đức, có giá trị nghiên cứu. Nguồn nêu Tạ Thông đỗ tiến sĩ khoa Ất Mùi 1475 và giữ chức Đô Ngự sử. Những thành tựu này cho thấy vai trò giáo dục, chữ viết, giao lưu văn hoá, không lấy tên huyện trong sách làm địa chỉ hiện tại.",
+          "source": "TQ7, tr. 23"
+        },
+        {
+          "id": "nghe-thuat",
+          "type": "p",
+          "text": "Kiến trúc, điêu khắc chùa và đồ gốm thể hiện sự gắn kết văn hoá địa phương với Đại Việt. Then, đàn tính được đưa vào hoạt động tìm hiểu di sản; ảnh lớp học Then là minh hoạ việc truyền dạy ở thời điểm chụp, không phải ảnh sinh hoạt trung đại.",
+          "source": "HG7, tr. 8; TQ7, tr. 23–25"
+        },
+        {
+          "id": "truyen-day-va-gom",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq7-23-1.svg",
+              "caption": "Dạy hát Then, đàn tính cho học sinh trong tư liệu",
+              "source": "TQ7",
+              "pdf": 23,
+              "bbox": [
+                194.29,
+                497.08,
+                490.39,
+                694.49
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq7-24-1.svg",
+              "caption": "Đầu rồng gốm ở di tích chùa Phật Lâm",
+              "source": "TQ7",
+              "pdf": 24,
+              "bbox": [
+                68.52,
+                198.86,
+                247.54,
+                325.84
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq7-24-2.svg",
+              "caption": "Gốm hình đầu lợn ở di tích chùa Phật Lâm",
+              "source": "TQ7",
+              "pdf": 24,
+              "bbox": [
+                284.77,
+                200.0,
+                470.66,
+                324.73
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "dia-danh",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Địa bàn xã Hoà Phú cũ hợp với Yên Nguyên thành xã Yên Nguyên; An Khang và các đơn vị nêu trong khoản 108 hợp thành phường An Tường. Chú giải này chỉ đối chiếu các địa bàn được văn bản xác định; không gán toàn bộ huyện cũ cho một xã cùng tên.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, khoản 18,108",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "doc-van-hoa",
+          "type": "question",
+          "text": "Dựa vào ảnh, văn bản và chú thích nguồn, giới thiệu một thành tựu văn hoá, phân biệt hiện vật tìm thấy tại địa phương với hiện vật Thăng Long dùng so sánh. Vì sao cần bảo tồn, kiểm chứng và truyền dạy di sản?",
+          "source": "HG7, tr. 8; TQ7, tr. 24"
+        },
+        {
+          "id": "khang-chien",
+          "type": "table",
+          "head": [
+            "Sự kiện",
+            "Đóng góp và ý nghĩa theo nguồn"
+          ],
+          "rows": [
+            [
+              "Chống Tống, năm 1075",
+              "Trai tráng các dân tộc châu Bình Nguyên và lực lượng châu Vị Long hưởng ứng chủ trương của Lý Thường Kiệt; góp phần phá chuẩn bị chiến tranh của đối phương, tạo thời gian phòng bị."
+            ],
+            [
+              "Chống Nguyên, năm 1285",
+              "Trần Nhật Duật chỉ huy chống cánh quân từ Vân Nam, rút lui bảo toàn lực lượng; cư dân giúp chỉ đường. Tư liệu đọc thêm kể việc trinh sát, bỏ thuyền lên bộ để tránh bị chặn."
+            ],
+            [
+              "Chiến thắng năm 1288",
+              "Nguồn Tuyên Quang đặt đóng góp địa phương trong thắng lợi chung chống Nguyên; không tự xác định cá nhân hoặc đơn vị dự trận Bạch Đằng khi thiếu chứng cứ."
+            ],
+            [
+              "Chống Minh, thế kỉ XV",
+              "Nguồn Hà Giang nêu Chu Văn Trang liên kết nghĩa binh Áo Đỏ, gây khó khăn cho quân Minh. Năm 1427, lực lượng Trịnh Khả, Phạm Văn Xảo phối hợp cư dân chặn viện binh Mộc Thạnh ở hướng Lê Hoa, góp phần làm thất bại cứu viện."
+            ]
+          ],
+          "source": "HG7, tr. 9–10; TQ7, tr. 24–25"
+        },
+        {
+          "id": "le-hoa",
+          "type": "source_note",
+          "text": "Ải Lê Hoa là địa danh lịch sử trong nguồn dẫn Nguyễn Trãi. Chỉ định hướng vùng sông Lô, không đặt điểm GPS hoặc gán xã hiện nay khi chưa có tài liệu xác định vị trí tương ứng.",
+          "source": "HG7, tr. 10"
+        },
+        {
+          "id": "doc-khang-chien",
+          "type": "question",
+          "text": "Đọc Tư liệu 2, 3 ở HG7 và phần chống ngoại xâm ở TQ7. Nêu đóng góp theo từng cuộc kháng chiến; vì sao rút quân bảo toàn lực lượng và ngăn viện binh có ý nghĩa? Giải thích sự hưởng ứng chủ trương nhà Lý, có dẫn chứng.",
+          "source": "HG7, tr. 9–10; TQ7, tr. 24–25"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "lap-bang",
+          "type": "question",
+          "text": "Lập bảng chính trị – kinh tế, xã hội – văn hoá, kèm mốc thời gian, hiện vật hoặc tư liệu minh chứng. Tách chi tiết thống nhất, bổ sung riêng và điểm còn cần kiểm tra của hai sách.",
+          "source": "HG7, tr. 10; TQ7, tr. 25"
+        },
+        {
+          "id": "cam-nghi",
+          "type": "question",
+          "text": "Viết đoạn văn nêu cảm nghĩ về đóng góp của cư dân vùng đất quê hương chống ngoại xâm; phân biệt dẫn chứng lịch sử với cảm nhận cá nhân.",
+          "source": "HG7, tr. 10"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "gioi-thieu-di-san",
+          "type": "question",
+          "text": "Sưu tầm, giới thiệu một di sản thuộc giai đoạn bài học: tên, niên đại theo nguồn, đặc điểm, giá trị, việc bảo tồn; ảnh có tác giả hoặc xuất xứ. Có thể làm bài thuyết minh ngắn về Then theo yêu cầu sách, nhưng không đồng nhất hiện trạng thực hành với chứng cứ trung đại.",
+          "source": "TQ7, tr. 25"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-hien-vat",
+      "type": "single",
+      "q": "Cách đọc ảnh ngói lá đề Thăng Long trong bài nào đúng?",
+      "options": [
+        "Hiện vật so sánh, không phải mặc nhiên tìm thấy tại Nậm Dầu",
+        "Mọi ảnh trong bài đều tìm thấy ở cùng một chùa",
+        "Ảnh chứng minh ranh giới tỉnh trung đại"
+      ],
+      "answer": 0,
+      "source": "HG7, tr. 8",
+      "explain": "Đọc chú thích và nơi phát hiện riêng cho từng hiện vật."
+    },
+    {
+      "id": "quiz-pham-vi",
+      "type": "tf",
+      "q": "Đánh giá cách dùng tư liệu.",
+      "items": [
+        "Châu, trấn thời trung đại luôn trùng ranh giới xã hiện nay.",
+        "Ảnh lớp học Then minh hoạ việc truyền dạy ở thời điểm chụp."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "HG7, tr. 5–6; TQ7, tr. 23",
+      "explain": "Không trộn phạm vi lịch sử với địa giới và hình ảnh hiện tại."
+    },
+    {
+      "id": "quiz-ghep",
+      "type": "match",
+      "q": "Ghép lĩnh vực với dẫn chứng.",
+      "items": [
+        "Thủ công nghiệp",
+        "Văn học thành văn",
+        "Chống ngoại xâm"
+      ],
+      "choices": [
+        "Văn bia chùa",
+        "Ngăn viện binh năm 1427",
+        "Rèn, dệt, đồ gốm"
+      ],
+      "answer": [
+        "2",
+        "0",
+        "1"
+      ],
+      "source": "HG7, tr. 7,10; TQ7, tr. 23",
+      "explain": "Phân loại theo nội dung dẫn chứng, không theo vị trí trang."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ lịch sử và di sản",
+    "prompt": "Nộp trục thời gian, bảng thành tựu và một sản phẩm giới thiệu di sản có nguồn. Đánh dấu chi tiết chưa kiểm chứng; giáo viên nhận xét lập luận, độ chính xác, trình bày.",
+    "source": "HG7, tr. 5–10; TQ7, tr. 19–25",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg7-7-1.svg",
+    "caption": "Đồ gốm thời Lê trong tư liệu Bảo tàng tỉnh Hà Giang",
+    "source": "HG7",
+    "pdf": 7,
+    "bbox": [
+      78.0,
+      291.0,
+      467.0,
+      478.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG7.1",
+      "source_activity": "HG7, tr. 5; TQ7, tr. 19 · Kể sự kiện hoặc di tích em biết thuộc khoảng thế kỉ X–XVI, nêu căn cứ và điều mu",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.1",
+      "source_activity": "HG7, tr. 6,10; TQ7, tr. 21,25 · Lập trục thời gian các tên gọi, chỉ rõ tên nào thuộc nguồn nào; giải thích vai t",
+      "target": "hoi-chinh-tri",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.1",
+      "source_activity": "HG7, tr. 7,10; TQ7, tr. 21–22,25 · Đọc Tư liệu 1 và đoạn dẫn Đại Việt sử kí toàn thư về giao thương năm 1012 trong ",
+      "target": "doc-kinh-te",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.1",
+      "source_activity": "HG7, tr. 8; TQ7, tr. 24 · Dựa vào ảnh, văn bản và chú thích nguồn, giới thiệu một thành tựu văn hoá, phân ",
+      "target": "doc-van-hoa",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.1",
+      "source_activity": "HG7, tr. 9–10; TQ7, tr. 24–25 · Đọc Tư liệu 2, 3 ở HG7 và phần chống ngoại xâm ở TQ7. Nêu đóng góp theo từng cuộ",
+      "target": "doc-khang-chien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.1",
+      "source_activity": "HG7, tr. 10; TQ7, tr. 25 · Lập bảng chính trị – kinh tế, xã hội – văn hoá, kèm mốc thời gian, hiện vật hoặc",
+      "target": "lap-bang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG7.1",
+      "source_activity": "HG7, tr. 10 · Viết đoạn văn nêu cảm nghĩ về đóng góp của cư dân vùng đất quê hương chống ngoại",
+      "target": "cam-nghi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ7.3",
+      "source_activity": "TQ7, tr. 25 · Sưu tầm, giới thiệu một di sản thuộc giai đoạn bài học: tên, niên đại theo nguồn",
+      "target": "gioi-thieu-di-san",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Chưa dùng số phủ/huyện, niên đại cây trồng và đoạn Lê Quý Đôn làm đáp án tự động.",
+    "Bài kiểm thử riêng của lớp 7; chưa kích hoạt thay thế toàn bộ lớp."
+  ]
+}

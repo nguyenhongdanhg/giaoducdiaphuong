@@ -35,3 +35,8 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 Registry và releases.json là cổng kích hoạt kĩ thuật. Không đánh dấu đủ một khối nếu thiếu đơn vị nguồn. Việc có commit trên GitHub không chứng minh webroot hosting đã cập nhật. Cần xác minh Pull/Deploy và kiểm thử trang, bài nộp trên môi trường thật trước khi ghi đã triển khai.
 
 Không đưa toàn bộ PDF, OCR hoặc kho sách nguồn vào thay đổi này.
+
+
+## Đợt lớp 7 đang thực hiện – 29/11/2026
+
+Đã biên tập kiểm thử hai bài lịch sử và tục ngữ–ca dao, đối chiếu 4/19 đơn vị nguồn (HG7.1, HG7.2, TQ7.1, TQ7.3), 12 ảnh crop, 6 câu hỏi tương tác cùng các hoạt động mở và bài nộp. Chưa kích hoạt thay thế cả lớp 7. Các lớp 8–11 và phần còn lại lớp 12 còn đang chờ biên tập; không coi đợt này là hoàn tất. Việc đẩy GitHub không xác nhận đã triển khai trên hosting.

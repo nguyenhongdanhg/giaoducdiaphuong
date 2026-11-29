@@ -1,0 +1,54 @@
+{
+  "questions": [
+    {
+      "id": "quiz-hien-vat",
+      "type": "single",
+      "q": "Cách đọc ảnh ngói lá đề Thăng Long trong bài nào đúng?",
+      "options": [
+        "Hiện vật so sánh, không phải mặc nhiên tìm thấy tại Nậm Dầu",
+        "Mọi ảnh trong bài đều tìm thấy ở cùng một chùa",
+        "Ảnh chứng minh ranh giới tỉnh trung đại"
+      ],
+      "answer": 0,
+      "source": "HG7, tr. 8",
+      "explain": "Đọc chú thích và nơi phát hiện riêng cho từng hiện vật."
+    },
+    {
+      "id": "quiz-pham-vi",
+      "type": "tf",
+      "q": "Đánh giá cách dùng tư liệu.",
+      "items": [
+        "Châu, trấn thời trung đại luôn trùng ranh giới xã hiện nay.",
+        "Ảnh lớp học Then minh hoạ việc truyền dạy ở thời điểm chụp."
+      ],
+      "answer": [
+        "false",
+        "true"
+      ],
+      "source": "HG7, tr. 5–6; TQ7, tr. 23",
+      "explain": "Không trộn phạm vi lịch sử với địa giới và hình ảnh hiện tại."
+    },
+    {
+      "id": "quiz-ghep",
+      "type": "match",
+      "q": "Ghép lĩnh vực với dẫn chứng.",
+      "items": [
+        "Thủ công nghiệp",
+        "Văn học thành văn",
+        "Chống ngoại xâm"
+      ],
+      "choices": [
+        "Văn bia chùa",
+        "Ngăn viện binh năm 1427",
+        "Rèn, dệt, đồ gốm"
+      ],
+      "answer": [
+        "2",
+        "0",
+        "1"
+      ],
+      "source": "HG7, tr. 7,10; TQ7, tr. 23",
+      "explain": "Phân loại theo nội dung dẫn chứng, không theo vị trí trang."
+    }
+  ]
+}
