@@ -7,30 +7,36 @@ $U = ['name' => $_SESSION['name'], 'role' => $_SESSION['role']];
 function admin_header(string $title, string $active) {
     $U = $GLOBALS['U'];
     $groups = [
-        'Không gian làm việc'=>['dashboard'=>['◫','Tổng quan','dashboard.php'],'books'=>['📚','Sách & học liệu','books.php'],'pages'=>['✎','Soạn bài & trang sách','pages.php'],'text_review'=>['✓','Rà soát nội dung','text-review.php'],'editorial_corpus'=>['▤','Kho chữ nguồn 1–12','editorial-corpus.php'],'reconciliation'=>['⇄','Đối chiếu & hợp nhất','reconciliation.php'],'media'=>['▦','Thư viện media','media.php']],
-        'Học liệu bổ trợ'=>['discovery'=>['✎','Bài viết Khám phá','discovery.php'],'places'=>['⌖','Địa điểm & bản đồ','places.php'],'questions'=>['?','Ngân hàng câu hỏi','questions.php']],
-        'Quản lý hệ thống'=>['learning'=>['🎓','Lớp học & bài nộp','learning.php'],'settings'=>['⚙','Cài đặt & công cụ','settings.php'],'home'=>['⌂','Nội dung trang chủ','home.php'],'brand'=>['◈','Bộ nhận diện','brand.php'],'ai'=>['✦','Công cụ AI','ai.php'],'users'=>['♙','Tài khoản & quyền','users.php'],'audit'=>['↺','Lịch sử thao tác','audit.php']],
-    ];
+ 'Tổng quan'=>['dashboard'=>['◫','Tổng quan','dashboard.php']],
+ 'Quản lý nội dung'=>['books'=>['▤','Sách & học liệu','books.php'],'pages'=>['✎','Soạn bài & trang sách','pages.php'],'text_review'=>['✓','Rà soát nội dung','text-review.php'],'editorial_corpus'=>['▤','Kho chữ nguồn 1–12','editorial-corpus.php'],'reconciliation'=>['⇄','Đối chiếu & hợp nhất','reconciliation.php']],
+ 'Khám phá và bản đồ'=>['discovery'=>['✎','Bài viết Khám phá','discovery.php'],'places'=>['⌖','Địa điểm & bản đồ','places.php']],
+ 'Đa phương tiện'=>['media'=>['▦','Thư viện media','media.php']],
+ 'Học tập và đánh giá'=>['learning'=>['◇','Lớp học & bài nộp','learning.php'],'questions'=>['?','Ngân hàng câu hỏi','questions.php']],
+ 'Giao diện website'=>['home'=>['⌂','Nội dung trang chủ','home.php'],'brand'=>['◈','Bộ nhận diện','brand.php']],
+ 'Trí tuệ nhân tạo'=>['ai'=>['✦','Công cụ AI','ai.php'],'ai_assistant'=>['✧','Cấu hình trợ lý AI','ai-assistant.php']],
+ 'Cài đặt hệ thống'=>['settings'=>['⚙','Cài đặt & công cụ','settings.php'],'users'=>['♙','Tài khoản & quyền','users.php'],'audit'=>['↺','Lịch sử thao tác','audit.php']],
+ ];
     echo '<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>'.e($title).' — Quản trị</title><link rel="stylesheet" href="/assets/css/style.css"><link rel="stylesheet" href="/assets/css/admin.css?v=2"></head>
+<title>'.e($title).' — Quản trị</title><link rel="stylesheet" href="/assets/css/style.css"><link rel="stylesheet" href="/assets/css/admin.css?v=3"></head>
 <body class="admin-body"><div class="admin-layout">
-<aside class="sidebar">
-  <div class="brand"><span class="mark">📖</span><span class="txt">Quản trị GDĐP</span></div>';
+<aside class="sidebar" id="adminSidebar">
+  <div class="brand"><span class="mark">📖</span><span class="txt">Quản trị GDĐP</span></div><div class="admin-nav-search"><input id="adminNavSearch" type="search" placeholder="Tìm chức năng…" aria-label="Tìm chức năng"></div>';
     foreach ($groups as $label=>$items) {
-        echo '<div class="nav-group-label">'.e($label).'</div>';
+        $links='';
         foreach ($items as $key=>[$icon,$name,$href]) {
-            if (in_array($key,['learning','settings','brand','users','audit','discovery'],true) && $U['role']!=='admin') continue;
+            if (in_array($key,['learning','settings','brand','users','audit','discovery','ai_assistant'],true) && $U['role']!=='admin') continue;
             if ($key==='ai' && $U['role']==='kiem_duyet') continue;
             $class=$key===$active?'item active':'item';
-            echo '<a class="'.e($class).'" href="/admin/'.e($href).'"'.($key===$active?' aria-current="page"':'').'><span aria-hidden="true">'.$icon.'</span><span class="txt">'.e($name).'</span></a>';
+            $links .= '<a class="'.e($class).'" href="/admin/'.e($href).'"'.($key===$active?' aria-current="page"':'').'><span aria-hidden="true">'.$icon.'</span><span class="txt">'.e($name).'</span></a>';
         }
+        if($links!=='') echo '<details class="admin-nav-group" data-group="'.e($label).'"'.(isset($items[$active])?' open data-active="1"':'').'><summary>'.e($label).'</summary><div>'.$links.'</div></details>';
     }
     echo '</aside><main class="main-area">
-<div class="topbar"><h1>'.e($title).'</h1>
+<div class="topbar"><div class="admin-title"><button type="button" id="adminNavToggle" aria-controls="adminSidebar" aria-expanded="true" aria-label="Thu gọn hoặc mở menu">☰</button><h1>'.e($title).'</h1></div>
 <div class="toolbar"><span style="color:var(--muted);font-size:14px">'.e($U['name']).' ('.e(['admin'=>'Quản trị','bien_tap'=>'Biên tập','kiem_duyet'=>'Kiểm duyệt'][$U['role']]??$U['role']).')</span>
 <a class="btn gray sm" href="/">Xem site</a><a class="btn red sm" href="index.php?logout=1">Thoát</a></div></div>';
 }
-function admin_footer() { echo '</main></div></body></html>'; }
+function admin_footer() { echo '</main></div><script src="/assets/js/admin-workspace.js?v=1" defer></script></body></html>'; }
 function flash(?string $msg, bool $err = false) {
     if ($msg) echo '<div class="flash'.($err?' err':'').'">'.e($msg).'</div>';
 }

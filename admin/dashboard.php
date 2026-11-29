@@ -1,8 +1,7 @@
 <?php
 require __DIR__.'/_bootstrap.php';
 admin_header('Không gian làm việc', 'dashboard');
-if(($_SESSION['role']??'')==='admin')echo '<div class="panel"><a href="ai-assistant.php">Cấu hình trợ lý AI học sinh</a></div>';
-echo '<div class="admin-intro"><h2>Biên soạn học liệu, bắt đầu từ một cuốn sách</h2><p>Chọn sách → chọn bài → chèn nội dung và media → xem trước → lưu. Giữ nguyên tài liệu nguồn khi đối chiếu.</p></div><div class="admin-quicklinks"><a class="panel" href="books.php"><h2>📚 Mở sách để chỉnh sửa</h2><p>Tìm theo lớp và trạng thái, vào ngay mục lục sách.</p></a><a class="panel" href="media.php"><h2>▦ Chuẩn bị media</h2><p>Tải ảnh, video, âm thanh và bổ sung nguồn ghi công.</p></a><a class="panel" href="pages.php"><h2>✎ Soạn bài & bố cục</h2><p>Tạo hàng media 1–4 cột, xem trước và lưu phiên bản.</p></a></div>';
+echo '<div class="admin-intro"><h2>Tổng quan quản trị học liệu số</h2><p>Quản lý nội dung, học liệu, giao diện và hệ thống từ một không gian làm việc thống nhất.</p></div><div class="admin-quicklinks"><a class="panel" href="books.php"><h2>📚 Mở sách để chỉnh sửa</h2><p>Tìm theo lớp và trạng thái, vào ngay mục lục sách.</p></a><a class="panel" href="media.php"><h2>▦ Chuẩn bị media</h2><p>Tải ảnh, video, âm thanh và bổ sung nguồn ghi công.</p></a><a class="panel" href="pages.php"><h2>✎ Soạn bài & bố cục</h2><p>Tạo hàng media 1–4 cột, xem trước và lưu phiên bản.</p></a></div>';
 
 
 $c = fn($q) => (int)db()->query($q)->fetchColumn();
@@ -20,6 +19,11 @@ echo '<div class="cards">';
 foreach ($stats as [$ic, $lbl, $num, $cls]) {
     echo '<div class="stat '.($cls?:'').'"><div class="num">'.(int)$num.'</div><div class="lbl">'.$ic.' '.e($lbl).'</div></div>';
 }
+echo '</div>';
+echo '<div class="admin-quicklinks">';
+$modules=[['Khám phá và bản đồ','places.php','Quản lý địa danh và dữ liệu bản đồ.'],['Học tập và đánh giá','questions.php','Quản lý ngân hàng câu hỏi.'],['Đa phương tiện','media.php','Quản lý ảnh, video và âm thanh.']];
+if(($_SESSION['role']??'')==='admin')$modules=array_merge($modules,[['Giao diện website','brand.php','Logo, banner và bộ nhận diện.'],['Trí tuệ nhân tạo','ai-assistant.php','Cấu hình trợ lý AI học sinh.'],['Cài đặt hệ thống','settings.php','Cấu hình và công cụ quản trị.'],['Bài viết Khám phá','discovery.php','Biên tập và công khai bài viết.']]);
+foreach($modules as [$name,$href,$desc])echo '<a class="panel" href="'.e($href).'"><h2>'.e($name).'</h2><p>'.e($desc).'</p></a>';
 echo '</div>';
 
 $recent=db()->query("SELECT b.id,b.title,b.grade_id,(SELECT COUNT(*) FROM pages p WHERE p.book_id=b.id) page_count FROM books b ORDER BY updated_at DESC,id DESC LIMIT 6")->fetchAll();
