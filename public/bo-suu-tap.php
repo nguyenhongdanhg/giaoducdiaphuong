@@ -50,13 +50,10 @@ $grades = db()->query("SELECT id, name FROM grades ORDER BY id")->fetchAll();
 <html lang="vi">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bộ sưu tập hình ảnh — <?= e(SITE_NAME) ?></title>
+<title>Bộ sưu tập <?= e($kindLabel) ?> — <?= e(SITE_NAME) ?></title>
 <link rel="stylesheet" href="/assets/css/style.css">
 <?php if (function_exists('brand_asset') && ($lg = brand_asset('favicon.svg'))): ?><link rel="icon" href="<?= e($lg) ?>" type="image/svg+xml"><?php endif; ?>
 <style>
-.gal-hero{background:linear-gradient(135deg,#0f3dba,#2b5fd0 55%,#7c3aed);color:#fff;padding:38px 0 34px}
-.gal-hero h1{margin:0 0 8px;font-size:clamp(1.6rem,3.4vw,2.3rem)}
-.gal-hero p{margin:0;opacity:.9;max-width:680px}
 .gal-bar{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 6px}
 .gal-bar a{padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;
   color:#41506b;text-decoration:none;font-weight:700;font-size:.86rem}
@@ -75,16 +72,13 @@ $grades = db()->query("SELECT id, name FROM grades ORDER BY id")->fetchAll();
 <body class="ht-body">
 <?php gddp_header(""); ?>
 
-<section class="gal-hero"><div class="wrap">
-  <h1>Bộ sưu tập <?= e($kindLabel) ?></h1>
-  <p>Tư liệu đa phương tiện từ các bài học đã duyệt, sắp xếp theo lớp và chủ đề.</p>
-</div></section>
 
-<main class="wrap">
-  <div class="gal-bar"><?php foreach(["image"=>"Hình ảnh","video"=>"Video","audio"=>"Âm thanh"] as $k=>$label):?><a class="<?= $kind===$k?'on':'' ?>" href="?loai=<?= e($k) ?>"><?= e($label) ?></a><?php endforeach;?></div><div class="gal-bar">
+
+<main class="wrap" style="width:min(1440px,calc(100% - 32px));margin:auto">
+  <div class="gal-bar">
     <a href="?loai=<?= e($kind) ?>" class="<?= !$grade && !$bookId ? 'on' : '' ?>">Tất cả</a>
     <?php foreach ($grades as $g): ?>
-      <a href="?loai=<?= e($kind) ?>&amp;lop=<?= (int)$g['id'] ?>" class="<?= $grade === (int)$g['id'] && !$bookId ? 'on' : '' ?>"><?= e($g['name']) ?></a>
+      <a href="?loai=<?= e($kind) ?>&amp;lop=<?= (int)$g['id'] ?>" class="<?= $grade === (int)$g['id'] && !$bookId ? 'on' : '' ?>">Lớp <?= (int)$g['id'] ?></a>
     <?php endforeach; ?>
   </div>
   <?php if ($bookId): ?>
@@ -102,7 +96,7 @@ $grades = db()->query("SELECT id, name FROM grades ORDER BY id")->fetchAll();
              data-caption="<?= e($it['caption']) ?>" data-full="<?= e($it['url']) ?>"><?php endif;?>
         <figcaption class="gal-meta">
           <b><?= e($it['caption'] !== '' ? $it['caption'] : 'Hình minh hoạ') ?></b>
-          <a href="/doc.php?book=<?= (int)$pg['book_id'] ?>&p=<?= (int)$pg['page_no'] ?>"><?= e($pg['grade_name'] ?: 'Lớp ?') ?> · <?= e($pg['book_title']) ?> — <?= e($pg['topic_title']) ?></a>
+          <a href="/doc.php?book=<?= (int)$pg['book_id'] ?>&p=<?= (int)$pg['page_no'] ?>">Lớp <?= (int)$pg['grade_id'] ?> · <?= e($pg['book_title']) ?> — <?= e($pg['topic_title']) ?></a>
         </figcaption>
       </figure>
     <?php endforeach; ?>
