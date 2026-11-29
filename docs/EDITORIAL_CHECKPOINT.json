@@ -62,21 +62,25 @@
     11
   ],
   "remaining_grade12": true,
-  "next_step": "15/17 sourceunits remain in grade9. Next TQ9.5 service PDF44–56 andTQ9.6 wood PDF57–64 after full reading;historysource ranges must respectHG1919–1975/TQ1919–1954 overlap. Grades10–11 andremaining12 pending.",
+  "next_step": "Read HG9.6 PDF66–72 andTQ9.7 PDF65–71 for actual overlap of training institutions/career orientation. Grade9partial4/17 units; remaining13. Historygroup periods need merge preservingHG1919–1975 versusTQ1919–1954.",
   "production_deployment_verified": false,
   "source_access": "Source books and local work are currently in /workspace/scratch/c87f1cab3502; if unavailable, recover authorized Drive sources, not raw OCR in GitHub.",
-  "base_commit": "e782ee639e08450cc417bf7337fa7893a1501c3e",
+  "base_commit": "1124917ee1a84448789a1c160c3ed841e69a223a",
   "grade9": {
     "status": "partial_pilot_test",
     "completed_source_units": [
       "TQ9.1",
-      "TQ9.2"
+      "TQ9.2",
+      "TQ9.5",
+      "TQ9.6"
     ],
     "lessons": [
       "l9-ngon-ngu-dan-toc",
-      "l9-di-san-phi-vat-the"
+      "l9-di-san-phi-vat-the",
+      "l9-thuong-mai-giao-thong-du-lich",
+      "l9-cong-nghiep-che-bien-go"
     ],
-    "figures": 11,
-    "questions": 8
+    "figures": 34,
+    "questions": 16
   }
 }

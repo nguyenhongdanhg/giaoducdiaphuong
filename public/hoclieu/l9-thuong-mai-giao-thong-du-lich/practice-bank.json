@@ -1,0 +1,63 @@
+{
+  "questions": [
+    {
+      "id": "quiz-dich-vu",
+      "type": "multiple",
+      "q": "Ngành nào thuộc nhóm dịch vụ trong mở đầu?",
+      "options": [
+        "Giao thông vận tải",
+        "Trồng trọt",
+        "Giáo dục",
+        "Thương mại"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "source": "TQ9, tr.43 (PDF44)",
+      "explain": "Dịch vụ cung cấp hoạt động phục vụ sản xuất, đời sống; trồng trọt thuộc nông nghiệp."
+    },
+    {
+      "id": "quiz-gia-xuat-khau",
+      "type": "single",
+      "q": "Trong biểu đồ nguồn, xuất khẩu 2023 so 2022 thế nào?",
+      "options": [
+        "Giảm từ 158,6 xuống 150 triệuUSD",
+        "Tăng từ 85 lên 101 triệuUSD",
+        "Không có số liệu 2023"
+      ],
+      "answer": 0,
+      "source": "TQ9, tr.45 (PDF46),hình5.3",
+      "explain": "85 và 101 là nhập khẩu, cần đọc đúng chú giải."
+    },
+    {
+      "id": "quiz-don-vi",
+      "type": "tf",
+      "q": "Phân biệt chỉ tiêu.",
+      "items": [
+        "Hàng luân chuyển có đơn vịtấn.km gắn khối lượng và quãng đường.",
+        "Có thể tự thêm 2022 vào bảng du lịch vì tiêu đề kết thúc 2023."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "TQ9, tr.48,51 (PDF49,52)",
+      "explain": "Giữ đại lượng, mốc nguồn, không điền thiếu bằng suy đoán."
+    },
+    {
+      "id": "quiz-khach-2023",
+      "type": "single",
+      "q": "Bảng 5.2 ghi tổng khách năm 2023 là gì?",
+      "options": [
+        "2.650,0 nghìn lượt",
+        "2.650,0 người riêng biệt",
+        "3.200 nghìn lượt"
+      ],
+      "answer": 0,
+      "source": "TQ9, tr.51 (PDF52)",
+      "explain": "3.200 là doanh thu tỉ đồng; lượt không là số người duy nhất."
+    }
+  ]
+}

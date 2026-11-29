@@ -1,0 +1,83 @@
+{
+  "lesson": "l9-cong-nghiep-che-bien-go",
+  "images": [
+    {
+      "path": "assets/tq9-57-1.svg",
+      "caption": "Hình 6.1. Kiểm tra rừng trồng gỗ lớn trong tư liệu: khâu lâm nghiệp tạo nguyên liệu.",
+      "source": "TQ9",
+      "pdf": 57,
+      "bbox": [
+        57.1,
+        509.1,
+        255.1,
+        657.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-57-2.svg",
+      "caption": "Hình 6.2. Dây chuyền sản xuất đồ gỗ xuất khẩu: khâu công nghiệp chế biến.",
+      "source": "TQ9",
+      "pdf": 57,
+      "bbox": [
+        265.1,
+        507.7,
+        517.3,
+        649.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-60-1.svg",
+      "caption": "Hình 6.3. Toàn cảnh nhà máy bột giấy, giấy trong nguồn.",
+      "source": "TQ9",
+      "pdf": 60,
+      "bbox": [
+        54.0,
+        188.0,
+        262.0,
+        330.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-60-2.svg",
+      "caption": "Hình 6.4. Phân xưởng nhà máy bột giấy, giấy trong nguồn.",
+      "source": "TQ9",
+      "pdf": 60,
+      "bbox": [
+        273.0,
+        189.0,
+        483.3,
+        331.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-62-1.svg",
+      "caption": "Hình 6.5. Dây chuyền chế biến gỗ trong nguồn.",
+      "source": "TQ9",
+      "pdf": 62,
+      "bbox": [
+        61.0,
+        468.0,
+        264.0,
+        602.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-62-2.svg",
+      "caption": "Hình 6.6. Phân loại, đóng gói đũa gỗ trong nguồn.",
+      "source": "TQ9",
+      "pdf": 62,
+      "bbox": [
+        282.0,
+        468.0,
+        484.0,
+        602.0
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

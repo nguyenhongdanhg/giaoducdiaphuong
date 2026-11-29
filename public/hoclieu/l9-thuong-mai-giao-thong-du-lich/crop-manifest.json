@@ -1,0 +1,226 @@
+{
+  "lesson": "l9-thuong-mai-giao-thong-du-lich",
+  "images": [
+    {
+      "path": "assets/tq9-45-1.svg",
+      "caption": "Hình 5.1. Bán lẻ và dịch vụ tiêu dùng 2018–2023 theo giá hiện hành.",
+      "source": "TQ9",
+      "pdf": 45,
+      "bbox": [
+        125.0,
+        222.0,
+        441.4,
+        412.3
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-45-2.svg",
+      "caption": "Hình 5.2. Vincom Plaza trong tư liệu, địa chỉ thành phố Tuyên Quang là phạm vi trước sáp nhập.",
+      "source": "TQ9",
+      "pdf": 45,
+      "bbox": [
+        279.1,
+        499.0,
+        527.1,
+        645.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-46-1.svg",
+      "caption": "Hình 5.3. Giá trị xuất–nhập khẩu những năm được chọn trong nguồn.",
+      "source": "TQ9",
+      "pdf": 46,
+      "bbox": [
+        68.7,
+        185.9,
+        473.3,
+        416.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-48-1.svg",
+      "caption": "Hình 5.4. TuyếnĐT 188 tại khu vực huyện Chiêm Hoá trước sáp nhập.",
+      "source": "TQ9",
+      "pdf": 48,
+      "bbox": [
+        54.0,
+        65.0,
+        263.0,
+        204.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-48-2.svg",
+      "caption": "Hình 5.5. Khánh thành tuyến Tuyên Quang–Phú Thọ trong tư liệu.",
+      "source": "TQ9",
+      "pdf": 48,
+      "bbox": [
+        273.0,
+        65.0,
+        482.0,
+        204.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-48-3.svg",
+      "caption": "Hình 5.6. Cầu Bạch Xa tại khu vực huyện Hàm Yên trước sáp nhập.",
+      "source": "TQ9",
+      "pdf": 48,
+      "bbox": [
+        54.0,
+        439.5,
+        264.0,
+        564.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-48-4.svg",
+      "caption": "Hình 5.7. Đường nông thôn ở địa bàn Thiện Kế trong nguồn, nay thuộc xã Sơn Thủy theoNQ 1684.",
+      "source": "TQ9",
+      "pdf": 48,
+      "bbox": [
+        271.0,
+        439.0,
+        481.2,
+        564.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-49-1.svg",
+      "caption": "Hình 5.8. Phối cảnh quy hoạch bến thuỷ trong nguồn, không xác nhận công trình đã xây xong.",
+      "source": "TQ9",
+      "pdf": 49,
+      "bbox": [
+        275.1,
+        58.6,
+        502.3,
+        200.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-50-1.svg",
+      "caption": "Hình 5.9. Tư liệu cảnh quan rừng tại Na Hang–Lâm Bình.",
+      "source": "TQ9",
+      "pdf": 50,
+      "bbox": [
+        265.0,
+        414.0,
+        483.0,
+        550.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-51-1.svg",
+      "caption": "Hình 5.10. Đình Tân Trào trong tư liệu.",
+      "source": "TQ9",
+      "pdf": 51,
+      "bbox": [
+        66.0,
+        263.4,
+        274.0,
+        403.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-51-2.svg",
+      "caption": "Hình 5.11. Hát Then trên sông Gâm, địa bàn Yên Lập trong nguồn.",
+      "source": "TQ9",
+      "pdf": 51,
+      "bbox": [
+        285.0,
+        256.4,
+        495.6,
+        396.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-51-3.svg",
+      "caption": "Hình 5.12. Rước Mẫu từ đềnỶ La về đền Hạ trong tư liệu.",
+      "source": "TQ9",
+      "pdf": 51,
+      "bbox": [
+        259.4,
+        438.7,
+        497.1,
+        584.2
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-52-1.svg",
+      "caption": "Hình 5.13. Lồng tông tại khu vực huyện Lâm Bình trước sáp nhập.",
+      "source": "TQ9",
+      "pdf": 52,
+      "bbox": [
+        48.6,
+        211.6,
+        257.5,
+        351.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-52-2.svg",
+      "caption": "Hình 5.14. Du lịch vùng hồ thuỷ điện trong tư liệu.",
+      "source": "TQ9",
+      "pdf": 52,
+      "bbox": [
+        268.6,
+        208.6,
+        483.2,
+        351.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-53-1.svg",
+      "caption": "Hình 5.15. Lễ hội Thành Tuyên trong tư liệu.",
+      "source": "TQ9",
+      "pdf": 53,
+      "bbox": [
+        66.1,
+        395.8,
+        274.1,
+        534.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-53-2.svg",
+      "caption": "Hình 5.16. Lễ hội Khinh khí cầu quốc tế trong tư liệu.",
+      "source": "TQ9",
+      "pdf": 53,
+      "bbox": [
+        284.1,
+        397.8,
+        492.1,
+        536.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-55-1.svg",
+      "caption": "Hình 5.17. Bản đồ dịch vụ, phạm vi tỉnh và địa giới trước sáp nhập; không thay bản đồ giao thông hoặc hành chính hiện hành.",
+      "source": "TQ9",
+      "pdf": 55,
+      "bbox": [
+        55.0,
+        65.0,
+        507.0,
+        666.0
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

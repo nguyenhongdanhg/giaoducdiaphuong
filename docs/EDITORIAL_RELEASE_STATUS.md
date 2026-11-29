@@ -14,7 +14,7 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 6 | 16 | 19 | 19 | Đủ phạm vi kiểm thử |
 | 7 | 15 | 19 | 19 | Đủ phạm vi kiểm thử |
 | 8 | 16 | 20 | 20 | Đủ phạm vi kiểm thử |
-| 9 | 2 | 2 | 17 | Đang biên tập kiểm thử |
+| 9 | 4 | 4 | 17 | Đang biên tập kiểm thử |
 | 10 | 0 | 0 | 15 | Chưa hoàn thành biên tập |
 | 11 | 0 | 0 | 13 | Chưa hoàn thành biên tập |
 | 12 | 1 bài mẫu | 2 | 14 | Giữ mẫu bố cục; chưa đủ toàn khối |
@@ -114,3 +114,10 @@ Lớp8 đạt đủ20/20 đơn vị nguồn,16 bài,151 hình crop,59 câu luy�
 TQ9.1 PDF6–14 vàTQ9.2 PDF15–21 đã đọc, đối chiếu scan và cắt11 ảnh;8 câu luyện tập, đủ hoạt động đọc/thảo luận/viết/báo cáo. Sửa lỗi trích chữ Thọ Vực, Thượng Lâm, Thanh y từ bản in; không chuẩn hoá sai nhận định thanh điệu, phương ngữ hay hướng chữ. Bổ sung khảo sát Viện Ngôn ngữ học21/10/2026 có phạm vi, đối chiếu danh hiệu Cục Di sản văn hoá và địa danh có căn cứ; không dùng nghi lễ làm tuổi trưởng thành pháp lí.
 
 Lớp9 mới2/17 đơn vị nguồn, chưa kích hoạt toàn lớp; lớp8 đã đủ phạm vi kiểm thử. Các lớp10–11 và phần12 còn lại chưa hoàn tất; hosting chưa kiểm chứng, lịch theo giờ vẫn tắt. Tiếp theo dịch vụ/chế biến gỗ, sau khi đọc trọn nguồn.
+
+
+### Lớp 9: dịch vụ và chế biến gỗ
+
+TQ9.5 PDF44–56:17 hình gồm2 biểu đồ,14 ảnh và bản đồ đủ chú giải904×1202; giữ các chuỗi số, bảng vận tải/du lịch, bản đồ và hoạt động quảng bá. TQ9.6 PDF57–64:6 ảnh,3 bảng, vai trò, điều kiện, khó khăn, chuỗi giá trị và hoạt động địa phương. Phân biệt công suất/sản lượng, doanh thu/kim ngạch, đơn vị và phạm vi; không điền năm thiếu hoặc tự tính lại bình quân giai đoạn từ3 năm chọn.
+
+Đã kiểm thử nội dung/ảnh/đáp án/bố cục; lớp9 hiện4/17 đơn vị,4 bài,34 hình,16 câu luyện tập; chưa mở cả lớp. Tiếp theo cơ sở giáo dục nghề nghiệp và định hướng sauTHCS, đọc cảHG9.6/TQ9.7 trước hợp nhất. Hosting chưa kiểm chứng; không thay bài mẫu12 hoặc dữ liệu người dùng.

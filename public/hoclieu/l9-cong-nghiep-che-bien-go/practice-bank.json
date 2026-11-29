@@ -1,0 +1,63 @@
+{
+  "questions": [
+    {
+      "id": "quiz-phan-biet-khau",
+      "type": "single",
+      "q": "Ảnh 6.1 kiểm tra rừng trồng thuộc khâu nào trong chuỗi?",
+      "options": [
+        "Lâm nghiệp tạo, quản lí nguyên liệu",
+        "Mặc định là dây chuyền chế biến trong nhà máy",
+        "Khâu xuất khẩu tại cảng"
+      ],
+      "answer": 0,
+      "source": "TQ9, tr.56 (PDF57)",
+      "explain": "Phân biệt trồng/chăm rừng với chế biến công nghiệp."
+    },
+    {
+      "id": "quiz-ben-vung",
+      "type": "multiple",
+      "q": "Giải pháp phù hợp định hướng nguồn.",
+      "options": [
+        "Truy xuất gỗ hợp pháp",
+        "Đổi mới công nghệ, liên kết vùng nguyên liệu",
+        "Khai thác mọi rừng chỉ vì nhu cầu nhà máy lớn",
+        "Gắn hiệu quả với quản lí tác động môi trường"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "source": "TQ9, tr.62–63 (PDF63–64)",
+      "explain": "Phát triển cần đồng thời căn cứ nguyên liệu, kỹ thuật và môi trường."
+    },
+    {
+      "id": "quiz-chi-tieu",
+      "type": "tf",
+      "q": "Đọc số liệu đúng cách.",
+      "items": [
+        "Công suất/năm không tự là sản lượng thực tế đã làm ra.",
+        "Bảng chỉ in ba mốc thì có thể tự điền năm còn thiếu cho đủ."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "TQ9, tr.59–61 (PDF60–62)",
+      "explain": "Không đổi khái niệm hoặc lấp dữ liệu thiếu bằng suy đoán."
+    },
+    {
+      "id": "quiz-von-xuat-khau",
+      "type": "single",
+      "q": "Bảng 6.2 dùng đơn vị nào cho giá trị kim ngạch?",
+      "options": [
+        "NghìnUSD",
+        "Tỉ đồng",
+        "m³"
+      ],
+      "answer": 0,
+      "source": "TQ9, tr.61 (PDF62)",
+      "explain": "Dòng cuối riêng làtỉ trọng%; cần đọc nhãn từng dòng."
+    }
+  ]
+}

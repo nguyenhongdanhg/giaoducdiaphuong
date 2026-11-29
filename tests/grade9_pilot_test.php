@@ -1,7 +1,7 @@
 <?php
 require __DIR__.'/../inc/learning.php';
 function g9check($ok,$m){if(!$ok)throw new RuntimeException($m);}
-$keys=['l9-ngon-ngu-dan-toc','l9-di-san-phi-vat-the'];$units=[];$photos=0;$questions=0;
+$keys=['l9-ngon-ngu-dan-toc','l9-di-san-phi-vat-the','l9-thuong-mai-giao-thong-du-lich','l9-cong-nghiep-che-bien-go'];$units=[];$photos=0;$questions=0;
 foreach($keys as $key){
  $e=digital_lesson($key);$l=learning_data($key);g9check($e&&$e['grade']===9,'Registry grade');$units=array_merge($units,$e['source_units']);$ids=[];$images=[];
  foreach($l['sections']as $s)foreach($s['blocks']as $b){g9check(!isset($ids[$b['id']]),'Unique block');$ids[$b['id']]=true;foreach($b['items']??[]as $i)if(isset($i['path']))$images[$i['path']]=$i;}
@@ -19,5 +19,16 @@ foreach($keys as $key){
   $txt=json_encode($l,JSON_UNESCAPED_UNICODE);g9check(str_contains($txt,'Thọ Vực')&&!str_contains($l['title'],'Tọ Vực'),'Scan-corrected name');
   g9check(count($l['coverage'])===8,'Heritage activities retained');
  }
+ if($key==='l9-thuong-mai-giao-thong-du-lich'){
+  $bs=[];foreach($l['sections']as $sec)foreach($sec['blocks']as $b)$bs[$b['id']]=$b;
+  g9check($bs['ban-le']['rows'][1][1]==='17.565,3','Retail2019 scan value');
+  g9check(count($bs['khach-du-lich']['head'])===7&&!in_array('2022',$bs['khach-du-lich']['head'],true),'Missing tourism2022 not fabricated');
+ }
+ if($key==='l9-cong-nghiep-che-bien-go'){
+  $bs=[];foreach($l['sections']as $sec)foreach($sec['blocks']as $b)$bs[$b['id']]=$b;
+  g9check($bs['bang-san-xuat']['rows'][2][4]==='1.953,4','Printed period mean preserved');
+  g9check(count($bs['bang-so-sanh']['rows'])===11,'Ten historical provinces and printed total retained');
+ }
+
 }
-sort($units);g9check($units===['TQ9.1','TQ9.2'],'Partial coverage exact');g9check($photos===11&&$questions===8,'Selected media and question inventory');g9check(!digital_grade_release(9),'Incomplete grade stays gated');echo "PASS grade9 partial:2 units,11 crops,8 questions;full grade remains gated\n";
+sort($units);g9check($units===['TQ9.1','TQ9.2','TQ9.5','TQ9.6'],'Partial coverage exact');g9check($photos===34&&$questions===16,'Selected media and question inventory');g9check(!digital_grade_release(9),'Incomplete grade stays gated');echo "PASS grade9 partial:4 units,34 crops,16 questions;full grade remains gated\n";

@@ -1,0 +1,916 @@
+{
+  "schema": 2,
+  "key": "l9-thuong-mai-giao-thong-du-lich",
+  "grade": 9,
+  "title": "Thương mại, giao thông và du lịch địa phương",
+  "topic_id": "L9-dichvu",
+  "category": "",
+  "subtitle": "Đọc dịch vụ từ số liệu lịch sử, bản đồ và câu chuyện phát triển địa phương.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ9",
+      "unit": "TQ9.5",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 9",
+      "pages": "43–55",
+      "pdf": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Phân loại dịch vụ; trình bày thương mại, vận tải và tài nguyên/phát triển du lịch trong nguồn; đọc bản đồ, bảng, biểu đồ có thời gian; thu thập tư liệu và thiết kế quảng bá có căn cứ.",
+          "source": "TQ9, tr.43 (PDF44)"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Trong các ngành trồng trọt, chăn nuôi, khai khoáng, may mặc, sản xuất điện, cơ khí, thương mại, vận tải, ngân hàng, giáo dục, du lịch, đâu là dịch vụ? Nêu ví dụ em biết và giải thích dựa hoạt động cung cấp, không chỉ tên cơ sở.",
+          "source": "TQ9, tr.43 (PDF44)"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "pham-vi",
+          "type": "p",
+          "text": "1. Thương mại. Các số liệu và nhận định trong bài thuộc tỉnh Tuyên Quang trước sáp nhập, chủ yếu 2015–2023. Đọc theo giá, đơn vị, năm và phạm vi; không cộng với Hà Giang cũ thành chỉ tiêu hiện nay.",
+          "source": "TQ9, tr.44–45 (PDF45–46)"
+        },
+        {
+          "id": "noi-thuong",
+          "type": "p",
+          "text": "1.1. Nội thương. Mạng lưới kinh doanh, cung ứng hàng và dịch vụ phục vụ sản xuất, đời sống; quản lí thị trường, nguồn gốc hàng, chống giả/nhái là nội dung nguồn nhấn mạnh. Năm 2022, sách ghi 99 chợ được xếp hạng,6 siêu thị,1 trung tâm thương mại; không tự xác nhận số cơ sở đang hoạt động hôm nay.",
+          "source": "TQ9, tr.44–45 (PDF45–46)"
+        },
+        {
+          "id": "anh-thuong-mai",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-45-1.svg",
+              "caption": "Hình 5.1. Bán lẻ và dịch vụ tiêu dùng 2018–2023 theo giá hiện hành.",
+              "source": "TQ9",
+              "pdf": 45,
+              "bbox": [
+                125.0,
+                222.0,
+                441.4,
+                412.3
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-45-2.svg",
+              "caption": "Hình 5.2. Vincom Plaza trong tư liệu, địa chỉ thành phố Tuyên Quang là phạm vi trước sáp nhập.",
+              "source": "TQ9",
+              "pdf": 45,
+              "bbox": [
+                279.1,
+                499.0,
+                527.1,
+                645.7
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "ban-le",
+          "type": "table",
+          "head": [
+            "Năm",
+            "Bán lẻ hàng hoá và doanh thu dịch vụ tiêu dùng (tỉ đồng, giá hiện hành)"
+          ],
+          "rows": [
+            [
+              "2018",
+              "15.225,7"
+            ],
+            [
+              "2019",
+              "17.565,3"
+            ],
+            [
+              "2020",
+              "18.986,4"
+            ],
+            [
+              "2021",
+              "20.970,2"
+            ],
+            [
+              "2022",
+              "24.640,8"
+            ],
+            [
+              "2023",
+              "26.446"
+            ]
+          ],
+          "source": "TQ9, tr.44 (PDF45), hình5.1; Niên giám2022 và báo cáoKT–XH2023 được sách dẫn"
+        },
+        {
+          "id": "gia-hien-hanh",
+          "type": "source_note",
+          "text": "Dãy giá hiện hành tăng trong các năm bảng, nhưng không tự tách ảnh hưởng thay đổi giá để kết luận mức tăng khối lượng thực. Không nhầm tỉ đồng với triệuUSD của ngoại thương.",
+          "source": "TQ9, tr.44 (PDF45)"
+        },
+        {
+          "id": "ngoai-thuong",
+          "type": "p",
+          "text": "1.2. Ngoại thương. Nguồn nêu xuất chè, cam sành, bưởi, gỗ và sản phẩm như bột giấy, giấy, đũa; may mặc, điện tử. Nhập vải, phụ liệu, máy móc, thiết bị; hướng tăng thiết bị và công nghệ phục vụ năng suất, chất lượng. Có sản phẩmOCOP trong định hướng, không có nghĩa mọi sản phẩm liệt kê đều đã được chứng nhận.",
+          "source": "TQ9, tr.45–46 (PDF46–47)"
+        },
+        {
+          "id": "bieu-do-xuat-nhap",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-46-1.svg",
+              "caption": "Hình 5.3. Giá trị xuất–nhập khẩu những năm được chọn trong nguồn.",
+              "source": "TQ9",
+              "pdf": 46,
+              "bbox": [
+                68.7,
+                185.9,
+                473.3,
+                416.6
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "xuat-nhap",
+          "type": "table",
+          "head": [
+            "Năm được chọn",
+            "Xuất khẩu (triệuUSD)",
+            "Nhập khẩu (triệuUSD)"
+          ],
+          "rows": [
+            [
+              "2015",
+              "59,1",
+              "34,9"
+            ],
+            [
+              "2018",
+              "48,5",
+              "90,2"
+            ],
+            [
+              "2019",
+              "67,9",
+              "89,7"
+            ],
+            [
+              "2022",
+              "158,6",
+              "85"
+            ],
+            [
+              "2023",
+              "150",
+              "101"
+            ]
+          ],
+          "source": "TQ9, tr.45 (PDF46), hình5.3; nguồn Hải quan và báo cáoKT–XH được sách dẫn"
+        },
+        {
+          "id": "thi-truong",
+          "type": "p",
+          "text": "Các thị trường được nguồn nhắc gồm EU, Nhật Bản, Trung Quốc, Hàn Quốc, ASEAN; các thị trường tiềm năng như Hoa Kỳ, Nga, Đông/Bắc Âu, Ấn Độ, châu Phi, Trung Đông, Mỹ La tinh. Đây là định hướng hội nhập và khai thác cơ hội, không xác nhận mọi mặt hàng đã có giao dịch tại mọi nơi ấy.",
+          "source": "TQ9, tr.46 (PDF47)"
+        },
+        {
+          "id": "hoi-thuong-mai",
+          "type": "question",
+          "text": "Nhận xét hai biểu đồ theo năm được chọn; chỉ ra tăng, giảm từng chỉ tiêu. Trình bày nội thương/ngoại thương, sản phẩm và thị trường. Vì sao không gọi xuất khẩu tăng liên tục qua mọi năm trong bảng?",
+          "source": "TQ9, tr.46 (PDF47)"
+        },
+        {
+          "id": "giao-thong",
+          "type": "p",
+          "text": "2. Giao thông vận tải. Hạ tầng nối các địa bàn, trung tâm kinh tế, phục vụ giao thương và người dân. Tên tỉnh/thành lân cận như Vĩnh Phúc, Bắc Kạn, Hà Giang được giữ trong bối cảnh địa lí–liên kết trước sáp nhập; tên tuyến đường là tên trong tư liệu, không tự đổi thành ranh giới mới.",
+          "source": "TQ9, tr.46–48 (PDF47–49)"
+        },
+        {
+          "id": "duong-bo",
+          "type": "table",
+          "head": [
+            "Loại mạng lưới trong nguồn",
+            "Chiều dài/đặc điểm được ghi"
+          ],
+          "rows": [
+            [
+              "Tổng đường bộ",
+              "Hơn 6.100 km"
+            ],
+            [
+              "Quốc lộ",
+              "Hơn 563 km; nguồn ghi 100% bê tông nhựa, bê tông xi măng hoặc láng nhựa"
+            ],
+            [
+              "Đường tỉnh",
+              "Hơn 451 km"
+            ],
+            [
+              "Đường đô thị",
+              "304 km"
+            ],
+            [
+              "Đường huyện",
+              "Hơn 1.141 km"
+            ],
+            [
+              "Đường xã, trục thôn",
+              "3.678 km"
+            ]
+          ],
+          "source": "TQ9, tr.46 (PDF47); đoạn chưa nêu đầy đủ năm thống kê từng loại"
+        },
+        {
+          "id": "cao-toc",
+          "type": "p",
+          "text": "Nguồn mô tả đoạn cao tốc Tuyên Quang–Phú Thọ trong địa bàn tỉnh cũ dài 11,3 km, kết nối Nội Bài–Lào Cai; quy mô 4 làn, tốc độ 90 km/h tại thời điểm nguồn. Dự án Tuyên Quang–Hà Giang giai đoạn 1 khởi công 5/2023, gần 105 km, trong đó 77 km thuộc Tuyên Quang cũ, được mô tả 2 làn và đang xây. Các thông số, trạng thái lịch sử không dùng làm chỉ dẫn tốc độ, lộ trình hoặc xác nhận tiến độ hiện nay.",
+          "source": "TQ9, tr.46 (PDF47)"
+        },
+        {
+          "id": "anh-duong-bo",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-48-1.svg",
+              "caption": "Hình 5.4. TuyếnĐT 188 tại khu vực huyện Chiêm Hoá trước sáp nhập.",
+              "source": "TQ9",
+              "pdf": 48,
+              "bbox": [
+                54.0,
+                65.0,
+                263.0,
+                204.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-48-2.svg",
+              "caption": "Hình 5.5. Khánh thành tuyến Tuyên Quang–Phú Thọ trong tư liệu.",
+              "source": "TQ9",
+              "pdf": 48,
+              "bbox": [
+                273.0,
+                65.0,
+                482.0,
+                204.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-48-3.svg",
+              "caption": "Hình 5.6. Cầu Bạch Xa tại khu vực huyện Hàm Yên trước sáp nhập.",
+              "source": "TQ9",
+              "pdf": 48,
+              "bbox": [
+                54.0,
+                439.5,
+                264.0,
+                564.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-48-4.svg",
+              "caption": "Hình 5.7. Đường nông thôn ở địa bàn Thiện Kế trong nguồn, nay thuộc xã Sơn Thủy theoNQ 1684.",
+              "source": "TQ9",
+              "pdf": 48,
+              "bbox": [
+                271.0,
+                439.0,
+                481.2,
+                564.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "du-an-ha-tang",
+          "type": "p",
+          "text": "Nguồn còn nêu đường suối khoáng Mỹ Lâm–quốc lộ 2 D nối cao tốc, cầu/tuyến tránh thị trấn Sơn Dương, cầu Xuân Vân qua sông Gâm, các trục đô thị và nâng cấp đường nông thôn. Đây là danh mục dự án/định hướng trong sách, không coi tất cả đã hoàn thành. Thiện Kế ở ảnh đường nông thôn nay thuộc xã Sơn Thủy theo khoản 39 Nghị quyết 1684; không chuyển cả huyện Sơn Dương thành xã.",
+          "source": "TQ9, tr.47 (PDF48); NQ1684 khoản39 đã đối chiếu"
+        },
+        {
+          "id": "duong-thuy",
+          "type": "p",
+          "text": "Sông Lô, Gâm và Phó Đáy có tiềm năng đường thuỷ. Nguồn ghi đã khai thác tuyến Lô và Gâm, tuyến Gâm khoảng 70 km; vùng hồ thuỷ điện tại khu vực Na Hang–Lâm Bình có hoạt động khách du lịch và tiềm năng bến. Hình phối cảnh bến là quy hoạch, không chứng minh bến thực tế đã mở.",
+          "source": "TQ9, tr.47–48 (PDF48–49)"
+        },
+        {
+          "id": "anh-ben",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-49-1.svg",
+              "caption": "Hình 5.8. Phối cảnh quy hoạch bến thuỷ trong nguồn, không xác nhận công trình đã xây xong.",
+              "source": "TQ9",
+              "pdf": 49,
+              "bbox": [
+                275.1,
+                58.6,
+                502.3,
+                200.6
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "van-tai",
+          "type": "table",
+          "head": [
+            "Chỉ tiêu",
+            "2018",
+            "2019",
+            "2020",
+            "2021",
+            "2022"
+          ],
+          "rows": [
+            [
+              "Khách vận chuyển (nghìn lượt theo cách đếm bảng)",
+              "8.036",
+              "8.563",
+              "6.365",
+              "7.839",
+              "8.056"
+            ],
+            [
+              "Khách luân chuyển (nghìn người.km)",
+              "723.648",
+              "774.351",
+              "576.736",
+              "702.443",
+              "707.827"
+            ],
+            [
+              "Hàng vận chuyển (nghìn tấn)",
+              "11.422",
+              "12.407",
+              "11.455",
+              "14.833",
+              "15.607"
+            ],
+            [
+              "Hàng luân chuyển (nghìn tấn.km)",
+              "704.795",
+              "778.287",
+              "697.033",
+              "950.014",
+              "1.004.959"
+            ]
+          ],
+          "source": "TQ9, tr.48 (PDF49), bảng5.1; Niên giám2022"
+        },
+        {
+          "id": "don-vi-van-tai",
+          "type": "source_note",
+          "text": "Vận chuyển là lượng khách/hàng; luân chuyển gắn thêm quãng đường, đơn vị người.km hoặc tấn.km. Lượt không phải số người riêng biệt; không cộng trực tiếp hai đại lượng. Nguồn nêu hạn chế đường cấp thấp, chưa có đường sắt/hàng không theo thời điểm biên soạn, không xác nhận hiện trạng 2026.",
+          "source": "TQ9, tr.48 (PDF49)"
+        },
+        {
+          "id": "hoi-van-tai",
+          "type": "question",
+          "text": "Nhận xét khách và hàng vận chuyển/luân chuyển từng năm, nêu điểm giảm và phục hồi; trình bày vai trò đường bộ, thuỷ và hạn chế nguồn phản ánh. Không tự gán nguyên nhân thống kê nếu chưa có dữ kiện.",
+          "source": "TQ9, tr.49 (PDF50)"
+        },
+        {
+          "id": "tu-nhien",
+          "type": "p",
+          "text": "3. Du lịch. 3.1. Tài nguyên tự nhiên. Nguồn giới thiệu hang Khuổi Pín, Bó Ngoặng; núi Cham Chu, Dùm, Pắc Tạ; thác Bản Ba, Khuổi Nhi; quần thể động Tiên với Đàn Đá, Tiên Đình, Tiên Cung; suối khoáng Mỹ Lâm và vùng hồ Gâm–Năng. Cảnh quan núi, rừng, sông, hồ tạo nhiều trải nghiệm, nhưng không tự xác định tuyến tham quan an toàn hoặc quyền vào vùng bảo tồn từ danh sách.",
+          "source": "TQ9, tr.49 (PDF50)"
+        },
+        {
+          "id": "sinh-thai-suc-khoe",
+          "type": "source_note",
+          "text": "Lời nguồn về suối khoáng chữa bệnh và 99 ngọn núi là mô tả cần căn cứ chuyên môn/kiểm kê nếu dùng như kết luận chính xác; bài không đưa chỉ định điều trị, đếm địa hình hoặc quảng cáo dịch vụ y tế.",
+          "source": "TQ9, tr.49 (PDF50)"
+        },
+        {
+          "id": "anh-rung",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-50-1.svg",
+              "caption": "Hình 5.9. Tư liệu cảnh quan rừng tại Na Hang–Lâm Bình.",
+              "source": "TQ9",
+              "pdf": 50,
+              "bbox": [
+                265.0,
+                414.0,
+                483.0,
+                550.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "bao-ton-thien-nhien",
+          "type": "p",
+          "text": "Các tư liệu về Tát Kẻ–Bản Bung, rừng đặc dụng Cham Chu và Na Hang–Lâm Bình gắn bảo tồn sinh vật, cảnh quan, di chỉ và văn hoáTày, Dao, Mông. Nguồn còn nêu Thượng Lâm, hang Nà Chao, Pác Khoang, Pác Ban, Pác Hẩu, Khuổi Nhi. Tên và phạm vi khu bảo tồn, danh thắng, đơn vị quản lí cần phân biệt, không lấy tên chung để tự gắn danh hiệu cho mọi điểm.",
+          "source": "TQ9, tr.49 (PDF50)"
+        },
+        {
+          "id": "van-hoa",
+          "type": "p",
+          "text": "3.2. Tài nguyên văn hoá. Nguồn nêu hơn 600 di tích, thắng cảnh; Tân Trào với 138 di tích/cụm, trong đó 18 quốc gia,35 cấp tỉnh và các điểm chưa xếp hạng; địa điểm Đại hộiII với 52 di tích trong phạm vi Kim Bình, Kiên Đài, Linh Phú, Vinh Quang lúc đó. Vì đoạn thiếu năm kiểm kê và cách phân cấp đầy đủ, không dùng làm tổng di tích của tỉnh mới hoặc danh sách xếp hạng hiện tại.",
+          "source": "TQ9, tr.50 (PDF51)"
+        },
+        {
+          "id": "tai-nguyen-van-hoa",
+          "type": "table",
+          "head": [
+            "Mảng ví dụ",
+            "Các điểm/giá trị nguồn giới thiệu"
+          ],
+          "rows": [
+            [
+              "Lịch sử",
+              "Nà Lừa; Chủ tịch phủ–Thủ tướng phủ; ATK Kim Quan; thành Tuyên Quang; Làng Ngòi–Đá Bàn; Bình Ca; Khe Lau; địa điểm Bộ Canh nông, Bộ Giáo dục"
+            ],
+            [
+              "Di sản sống",
+              "Then, Lồng tông Tày; Cấp sắc, Páo dung Dao; kéo co; Sình ca Cao Lan; Soọng cô Sán Dìu; trang trí trang phục Dao Đỏ"
+            ],
+            [
+              "Kiến trúc và tín ngưỡng",
+              "Đình Tân Trào; đền Thượng, Hạ, Ỷ La, Cảnh Xanh; chùa An Vinh, Trùng Quang; thực hành thờ Mẫu"
+            ]
+          ],
+          "source": "TQ9, tr.50–51 (PDF51–52)"
+        },
+        {
+          "id": "anh-van-hoa",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-51-1.svg",
+              "caption": "Hình 5.10. Đình Tân Trào trong tư liệu.",
+              "source": "TQ9",
+              "pdf": 51,
+              "bbox": [
+                66.0,
+                263.4,
+                274.0,
+                403.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-51-2.svg",
+              "caption": "Hình 5.11. Hát Then trên sông Gâm, địa bàn Yên Lập trong nguồn.",
+              "source": "TQ9",
+              "pdf": 51,
+              "bbox": [
+                285.0,
+                256.4,
+                495.6,
+                396.8
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-51-3.svg",
+              "caption": "Hình 5.12. Rước Mẫu từ đềnỶ La về đền Hạ trong tư liệu.",
+              "source": "TQ9",
+              "pdf": 51,
+              "bbox": [
+                259.4,
+                438.7,
+                497.1,
+                584.2
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "then-unesco",
+          "type": "updated_evidence",
+          "title": "🎵 Đối chiếu danh hiệu Then",
+          "text": "UNESCO ghi danh Thực hành Then của người Tày, Nùng, Thái ở Việt Nam năm 2019, hồ sơ 01379. Đối tượng là thực hành di sản của các cộng đồng, không chỉ một tiết mục sân khấu hoặc một điểm du lịch.",
+          "source_name": "UNESCO, hồ sơ 01379, quyết định 14.COM 10.b.42,2019",
+          "source_url": "https://ich.unesco.org/en/RL/practices-of-then-by-tay-nung-and-thai-ethnic-groups-in-viet-nam-01379",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "loai-hinh-du-lich",
+          "type": "p",
+          "text": "3.3. Phát triển và hạn chế. Nguồn nhấn mạnh du lịch lịch sử–văn hoá, sinh thái, nghỉ dưỡng, tâm linh, cộng đồng; đa dạng hoá sản phẩm. Khách chủ yếu nội địa; nguồn kể khách quốc tế từ Hàn Quốc, Trung Quốc, Nhật, Pháp, Đức, Anh… với trải nghiệm cảnh quan, văn hoá; không tự định lượng quốc tịch từ mô tả này.",
+          "source": "TQ9, tr.51–53 (PDF52–54)"
+        },
+        {
+          "id": "anh-hoi-ho",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-52-1.svg",
+              "caption": "Hình 5.13. Lồng tông tại khu vực huyện Lâm Bình trước sáp nhập.",
+              "source": "TQ9",
+              "pdf": 52,
+              "bbox": [
+                48.6,
+                211.6,
+                257.5,
+                351.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-52-2.svg",
+              "caption": "Hình 5.14. Du lịch vùng hồ thuỷ điện trong tư liệu.",
+              "source": "TQ9",
+              "pdf": 52,
+              "bbox": [
+                268.6,
+                208.6,
+                483.2,
+                351.9
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khach-du-lich",
+          "type": "table",
+          "head": [
+            "Chỉ tiêu",
+            "2017",
+            "2018",
+            "2019",
+            "2020",
+            "2021",
+            "2023"
+          ],
+          "rows": [
+            [
+              "Tổng khách (nghìn lượt)",
+              "1.590,9",
+              "1.760,6",
+              "1.945,7",
+              "1.708",
+              "1.900",
+              "2.650,0"
+            ],
+            [
+              "Nội địa (nghìn lượt)",
+              "1.585,3",
+              "1.754,6",
+              "1.939,0",
+              "1.701,3",
+              "1.898",
+              "2.644,1"
+            ],
+            [
+              "Quốc tế (nghìn lượt)",
+              "5,6",
+              "6,0",
+              "6,7",
+              "6,7",
+              "2,0",
+              "5,9"
+            ],
+            [
+              "Doanh thu (tỉ đồng)",
+              "1.380",
+              "1.556",
+              "1.750",
+              "1.500",
+              "1.860",
+              "3.200"
+            ]
+          ],
+          "source": "TQ9, tr.51 (PDF52), bảng5.2; SởVHTTDL được sách dẫn"
+        },
+        {
+          "id": "bang-khong-lien-tuc",
+          "type": "source_note",
+          "text": "Bảng thiếu cột 2022 dù tiêu đề 2017–2023; giữ đúng các mốc được in, không tự điền hoặc nối như chuỗi đủ năm. Lượt khách và doanh thu có đơn vị khác, không cộng; nguồn chưa ghi điều kiện giá để kết luận tăng trưởng thực của doanh thu.",
+          "source": "TQ9, tr.51 (PDF52)"
+        },
+        {
+          "id": "ha-tang-2023",
+          "type": "table",
+          "head": [
+            "Cơ sở du lịch trong phạm vi tỉnh cũ năm 2023",
+            "Số lượng nguồn"
+          ],
+          "rows": [
+            [
+              "Lưu trú",
+              "434 cơ sở;4.341 phòng;6.208 giường"
+            ],
+            [
+              "Khách sạn từ 1–4 sao trong số đó",
+              "33"
+            ],
+            [
+              "Nhà hàng ẩm thực",
+              "Trên 250"
+            ],
+            [
+              "Công ty, văn phòng, đại lí lữ hành hoạt động",
+              "14"
+            ]
+          ],
+          "source": "TQ9, tr.52 (PDF53)"
+        },
+        {
+          "id": "san-pham-lien-ket",
+          "type": "p",
+          "text": "Nguồn kể sản phẩm Nhảy lửa Pà Thẻn, Lồng tông, hội đền, Thành Tuyên với đènTrung thu, khinh khí cầu; liên kết Qua những miền di sản Việt Bắc, với Hà Nội,TPHCM và các tỉnh, với Văn Sơn/Vân Nam, Xiêng Khoảng, Nhật Bản. Các tour Thủ đô Văn hiến–Thủ đô Kháng chiến và Chiến khu Ngọc Thanh–Tam Đảo–Tây Thiên–Tân Trào–ATK Định Hoá là ví dụ liên kết trong nguồn, không phải lịch tour đang bán.",
+          "source": "TQ9, tr.52–53 (PDF53–54)"
+        },
+        {
+          "id": "anh-su-kien",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-53-1.svg",
+              "caption": "Hình 5.15. Lễ hội Thành Tuyên trong tư liệu.",
+              "source": "TQ9",
+              "pdf": 53,
+              "bbox": [
+                66.1,
+                395.8,
+                274.1,
+                534.5
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-53-2.svg",
+              "caption": "Hình 5.16. Lễ hội Khinh khí cầu quốc tế trong tư liệu.",
+              "source": "TQ9",
+              "pdf": 53,
+              "bbox": [
+                284.1,
+                397.8,
+                492.1,
+                536.5
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "quang-ba",
+          "type": "p",
+          "text": "Tờ rơi, tập gấp, cẩm nang; mạng xã hội, cổng du lịch và ứng dụng được nguồn giới thiệu như kênh quảng bá. Các địa chỉsovhttdltuyenquang.vn,dulichtuyenquang.gov.vn,mytuyenquang.vn và ứng dụngTuyenQuang tourism là tên ở thời điểm sách, chưa xác minh còn hoạt động hoặc là kênh chính thức hiện nay; không yêu cầu cài ứng dụng từ đường dẫn chưa kiểm tra.",
+          "source": "TQ9, tr.53 (PDF54)"
+        },
+        {
+          "id": "han-che",
+          "type": "p",
+          "text": "Nguồn nhận định còn hạn chế khai thác tiềm năng, thu hút đầu tư, năng lực lữ hành/lưu trú/vận chuyển, khách quốc tế, quà lưu niệm, nhân lực và hiệu quả liên kết. Đó là đánh giá trong thời kì sách, chưa phải bảng xếp hạng hay nhận định mọi cơ sở hiện nay.",
+          "source": "TQ9, tr.53 (PDF54)"
+        },
+        {
+          "id": "hoi-du-lich",
+          "type": "question",
+          "text": "Nhận xét lượng khách, doanh thu theo các mốc bảng; giới thiệu tài nguyên và phát triển du lịch, nêu hạn chế, điều kiện để giải thích. Tránh nói tăng liên tục vì có mốc giảm và năm thiếu.",
+          "source": "TQ9, tr.53 (PDF54)"
+        },
+        {
+          "id": "ban-do-dich-vu",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-55-1.svg",
+              "caption": "Hình 5.17. Bản đồ dịch vụ, phạm vi tỉnh và địa giới trước sáp nhập; không thay bản đồ giao thông hoặc hành chính hiện hành.",
+              "source": "TQ9",
+              "pdf": 55,
+              "bbox": [
+                55.0,
+                65.0,
+                507.0,
+                666.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "ban-do-cu",
+          "type": "source_note",
+          "text": "Bản đồ nguồn giữ đủ chú giải, hướng và thước tỉ lệ để học đọc dịch vụ; tỉnh, huyện, tuyến và quy hoạch theo thời điểm sách. Không dùng viền nguồn làm ranh giới hành chính hiện hành, không suy ra tuyến nào mở, tốc độ hoặc vị trí an toàn.",
+          "source": "TQ9, tr.54 (PDF55)"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "doc-ban-do",
+          "type": "question",
+          "text": "Xác định một số chợ, trung tâm thương mại, tuyến chính, điểm/khu du lịch bằng ký hiệu và chú giải trên bản đồ nguồn. Ghi tên–ký hiệu–vùng trong bản đồ–thông tin cần cập nhật; không chuyển điểm thành tọa độ thật bằng ước lượng.",
+          "source": "TQ9, tr.55 (PDF56)"
+        },
+        {
+          "id": "ve-bieu-do",
+          "type": "question",
+          "text": "Dựa bảng 5.2, chọn cách thể hiện khách và doanh thu có hai đơn vị rõ (hai biểu đồ hoặc trục được chú thích), giữ đúng mốc năm, không tự thêm 2022; nhận xét, giải thích có căn cứ và nêu giới hạn.",
+          "source": "TQ9, tr.55 (PDF56)"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "quang-ba-tour",
+          "type": "question",
+          "text": "Chọn nhiệm vụ: thu thập tư liệu quảng bá một điểm/khu du lịch hoặc thiết kế tour để giới thiệu. Ghi nguồn ảnh, địa danh hiện tại đã đối chiếu, thời gian, hành trình dự kiến, điều kiện tham quan; xin phép trước chia sẻ sản phẩm. Tour là thiết kế học tập, không cam kết giá, chỗ, lịch mở cửa hoặc mức an toàn chưa xác nhận. Không tự đi khảo sát nơi nguy hiểm.",
+          "source": "TQ9, tr.55 (PDF56)"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-dich-vu",
+      "type": "multiple",
+      "q": "Ngành nào thuộc nhóm dịch vụ trong mở đầu?",
+      "options": [
+        "Giao thông vận tải",
+        "Trồng trọt",
+        "Giáo dục",
+        "Thương mại"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "source": "TQ9, tr.43 (PDF44)",
+      "explain": "Dịch vụ cung cấp hoạt động phục vụ sản xuất, đời sống; trồng trọt thuộc nông nghiệp."
+    },
+    {
+      "id": "quiz-gia-xuat-khau",
+      "type": "single",
+      "q": "Trong biểu đồ nguồn, xuất khẩu 2023 so 2022 thế nào?",
+      "options": [
+        "Giảm từ 158,6 xuống 150 triệuUSD",
+        "Tăng từ 85 lên 101 triệuUSD",
+        "Không có số liệu 2023"
+      ],
+      "answer": 0,
+      "source": "TQ9, tr.45 (PDF46),hình5.3",
+      "explain": "85 và 101 là nhập khẩu, cần đọc đúng chú giải."
+    },
+    {
+      "id": "quiz-don-vi",
+      "type": "tf",
+      "q": "Phân biệt chỉ tiêu.",
+      "items": [
+        "Hàng luân chuyển có đơn vịtấn.km gắn khối lượng và quãng đường.",
+        "Có thể tự thêm 2022 vào bảng du lịch vì tiêu đề kết thúc 2023."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "TQ9, tr.48,51 (PDF49,52)",
+      "explain": "Giữ đại lượng, mốc nguồn, không điền thiếu bằng suy đoán."
+    },
+    {
+      "id": "quiz-khach-2023",
+      "type": "single",
+      "q": "Bảng 5.2 ghi tổng khách năm 2023 là gì?",
+      "options": [
+        "2.650,0 nghìn lượt",
+        "2.650,0 người riêng biệt",
+        "3.200 nghìn lượt"
+      ],
+      "answer": 0,
+      "source": "TQ9, tr.51 (PDF52)",
+      "explain": "3.200 là doanh thu tỉ đồng; lượt không là số người duy nhất."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ dịch vụ và sản phẩm quảng bá",
+    "prompt": "Nộp ghi chép bản đồ, biểu đồ có đơn vị/mốc và một sản phẩm quảng bá hoặc tour dự kiến có nguồn. Phân biệt hiện trạng đã kiểm chứng với tư liệu lịch sử; giáo viên đánh giá căn cứ, chính xác, trình bày, hợp tác và điều kiện an toàn.",
+    "source": "TQ9, tr. 43–55",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq9-52-2.svg",
+    "caption": "Hình 5.14. Du lịch vùng hồ thuỷ điện trong tư liệu.",
+    "source": "TQ9",
+    "pdf": 52,
+    "bbox": [
+      268.6,
+      208.6,
+      483.2,
+      351.9
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ9.5",
+      "source_activity": "TQ 9, tr.43 (PDF 44) · Trong các ngành trồng trọt, chăn nuôi, khai khoáng, may mặc, sản xuất điện, cơ k",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.5",
+      "source_activity": "TQ 9, tr.46 (PDF 47) · Nhận xét hai biểu đồ theo năm được chọn; chỉ ra tăng, giảm từng chỉ tiêu. Trình ",
+      "target": "hoi-thuong-mai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.5",
+      "source_activity": "TQ 9, tr.49 (PDF 50) · Nhận xét khách và hàng vận chuyển/luân chuyển từng năm, nêu điểm giảm và phục hồ",
+      "target": "hoi-van-tai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.5",
+      "source_activity": "TQ 9, tr.53 (PDF 54) · Nhận xét lượng khách, doanh thu theo các mốc bảng; giới thiệu tài nguyên và phát",
+      "target": "hoi-du-lich",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.5",
+      "source_activity": "TQ 9, tr.55 (PDF 56) · Xác định một số chợ, trung tâm thương mại, tuyến chính, điểm/khu du lịch bằng ký",
+      "target": "doc-ban-do",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.5",
+      "source_activity": "TQ 9, tr.55 (PDF 56) · Dựa bảng 5.2, chọn cách thể hiện khách và doanh thu có hai đơn vị rõ (hai biểu đồ",
+      "target": "ve-bieu-do",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.5",
+      "source_activity": "TQ 9, tr.55 (PDF 56) · Chọn nhiệm vụ: thu thập tư liệu quảng bá một điểm/khu du lịch hoặc thiết kế tour",
+      "target": "quang-ba-tour",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "TQ 9 PDF 44–56=số in 43–55;đã đọc và đối chiếu cả chương, biểu đồ 5.1/5.3 và bảng 5.1/5.2 từ scan.",
+    "17 hình gồm 2 biểu đồ,14 ảnh vàbản đồ; bản đồ cắt hình riêng, giữ đủ chú giải ở 904 × 1202, không dùng nguyên trang.",
+    "Không chuyển tiến độ cao tốc, danh hiệu/dự án, giá trịsuốikhoáng hoặc tên tỉnh cũ trong liên kết thành hiện trạng 2026; không tạo số khách 2022 còn thiếu."
+  ]
+}

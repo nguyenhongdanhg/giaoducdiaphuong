@@ -1,0 +1,720 @@
+{
+  "schema": 2,
+  "key": "l9-cong-nghiep-che-bien-go",
+  "grade": 9,
+  "title": "Công nghiệp chế biến gỗ và chuỗi giá trị lâm nghiệp",
+  "topic_id": "L9-chebiengo",
+  "category": "",
+  "subtitle": "Từ rừng trồng đến sản phẩm, đọc chuỗi giá trị với dữ liệu có thời gian.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ9",
+      "unit": "TQ9.6",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 9",
+      "pages": "56–63",
+      "pdf": [
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nêu vai trò, thế mạnh, thực trạng, hạn chế và định hướng chế biến gỗ; sử dụng bảng/tư liệu có đơn vị, thời kì; phân biệt trồng rừng, chế biến, sản lượng và công suất, giá trị sản xuất và kim ngạch xuất khẩu.",
+          "source": "TQ9, tr.56 (PDF57)"
+        },
+        {
+          "id": "anh-mo-dau",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-57-1.svg",
+              "caption": "Hình 6.1. Kiểm tra rừng trồng gỗ lớn trong tư liệu: khâu lâm nghiệp tạo nguyên liệu.",
+              "source": "TQ9",
+              "pdf": 57,
+              "bbox": [
+                57.1,
+                509.1,
+                255.1,
+                657.6
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-57-2.svg",
+              "caption": "Hình 6.2. Dây chuyền sản xuất đồ gỗ xuất khẩu: khâu công nghiệp chế biến.",
+              "source": "TQ9",
+              "pdf": 57,
+              "bbox": [
+                265.1,
+                507.7,
+                517.3,
+                649.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Hai ảnh thuộc những khâu nào: lâm nghiệp trồng/chăm rừng hay công nghiệp chế biến? Chia sẻ hiểu biết, nêu nguồn. Việc học không bao gồm tự dùng máy, vào phân xưởng hoặc khai thác gỗ.",
+          "source": "TQ9, tr.56 (PDF57)"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "pham-vi",
+          "type": "p",
+          "text": "1. Vai trò trong chuỗi giá trị. Tư liệu thuộc tỉnh Tuyên Quang trước sáp nhập, chủ yếu 2016–2023. Chế biến tạo liên kết vùng nguyên liệu và sản xuất hàng hoá; cung cấp vật liệu, đồ dùng, nguyên liệu cho ngành khác; góp giá trị kinh tế, xuất khẩu, việc làm và thu nhập. Phát triển bền vững cần gỗ hợp pháp, quản lí rừng, kiểm soát tác động môi trường, không mặc định cứ chế biến nhiều là đã bảo vệ rừng.",
+          "source": "TQ9, tr.57 (PDF58)"
+        },
+        {
+          "id": "doanh-nghiep",
+          "type": "table",
+          "head": [
+            "Ví dụ nguồn",
+            "Dữ kiện trong đoạn",
+            "Phạm vi đọc"
+          ],
+          "rows": [
+            [
+              "Giấy An Hoà",
+              "Doanh thu trên 3.000 tỉ đồng/năm; nộp 120–140 tỉ/năm; thu nhập bình quân 10 triệu đồng/tháng; thu mua hơn 650 nghìn tấn dăm/gỗ trị giá trên 700 tỉ",
+              "Đoạn chưa chỉ rõ năm cho các mức “mỗi năm”; không làm cam kết tuyển dụng, lương hiện tại"
+            ],
+            [
+              "Vùng thu mua An Hoà",
+              "Tuyên Quang, Hà Giang, Yên Bái, Thái Nguyên, Phú Thọ",
+              "Tên tỉnh trong bối cảnh trước sáp nhập, không cộng thành tỉnh hiện nay"
+            ],
+            [
+              "Woodsland Tuyên Quang năm 2022",
+              "Doanh thu 1.200 tỉ; nộp ngân sách trên 47 tỉ; hơn 2.500 lao động; bình quân 6 triệu đồng/người/tháng",
+              "Ví dụ doanh nghiệp với năm xác định, không phải mức lương mọi cơ sở"
+            ]
+          ],
+          "source": "TQ9, tr.57 (PDF58)"
+        },
+        {
+          "id": "hoi-vai-tro",
+          "type": "question",
+          "text": "Trình bày vai trò, chọn dữ kiện minh hoạ có năm/phạm vi; phân biệt doanh thu, nộp ngân sách, thu nhập và lượng nguyên liệu, không cộng các đại lượng khác nhau.",
+          "source": "TQ9, tr.57 (PDF58)"
+        },
+        {
+          "id": "the-manh",
+          "type": "p",
+          "text": "2. Thế mạnh. Vùng nguyên liệu, điều kiện tự nhiên, giao thông/hạ tầng, lao động, kỹ thuật và chính sách được nguồn nêu như điều kiện phát triển. Nhận định nhân công rẻ, tay nghề khá là mô tả nguồn chưa kèm khảo sát đầy đủ; không dùng đánh giá mọi người lao động hoặc điều kiện tuyển dụng hiện tại.",
+          "source": "TQ9, tr.58 (PDF59)"
+        },
+        {
+          "id": "tai-nguyen",
+          "type": "table",
+          "head": [
+            "Chỉ tiêu được nêu",
+            "Giá trị",
+            "Thời kì/phạm vi"
+          ],
+          "rows": [
+            [
+              "Đất quy hoạch lâm nghiệp",
+              "Gần 448,6 nghìn ha,76% đất tự nhiên",
+              "Năm 2022, tỉnh cũ"
+            ],
+            [
+              "Cơ cấu đất quy hoạch",
+              "Đặc dụng 10,7%; phòng hộ 27,0%; sản xuất 62,3%",
+              "Không coi rừng đặc dụng/phòng hộ là nguồn khai thác tự do"
+            ],
+            [
+              "Diện tích có rừng",
+              "426,2 nghìn ha;7,9% vùng Trung du/miền núi Bắc Bộ,2,9% cả nước",
+              "Theo số liệu nguồn"
+            ],
+            [
+              "Rừng trồng",
+              "Trên 190 nghìn ha",
+              "Trong đoạn nguồn"
+            ],
+            [
+              "Rừng trồng cóFSC",
+              "Hơn 48 nghìn ha",
+              "Phạm vi/thời điểm nguồn; chứng nhận cần kiểm tra hiệu lực, chủ thể"
+            ],
+            [
+              "Khai thác hằng năm",
+              "Trên 11 nghìn ha; trên 1 triệu m³ gỗ rừng trồng",
+              "Đoạn chưa đủ chuỗi năm để suy mức mọi năm"
+            ],
+            [
+              "Che phủ",
+              "Trên 65%",
+              "Không đồng nhất với tỉ lệ đất quy hoạch"
+            ],
+            [
+              "Cây chủ lực",
+              "Keo 129,6; mỡ hơn 10; bạch đàn 6,6 nghìn ha",
+              "Ví dụ loài trồng trong đoạn"
+            ],
+            [
+              "Lâm sản ngoài gỗ",
+              "Tre nứa hơn 13,7 nghìn ha",
+              "Không gộp làm diện tích gỗ keo"
+            ],
+            [
+              "Giai đoạn 2016–2022",
+              "Khai thác hơn 6,3 triệu m³; gỗ lớn 40%, nguyên liệu giấy 60%",
+              "Giữ thời kì, không đổi thành sản lượng năm 2026"
+            ]
+          ],
+          "source": "TQ9, tr.58 (PDF59)"
+        },
+        {
+          "id": "thu-hang",
+          "type": "source_note",
+          "text": "Nguồn nêuFSC đứng thứ 2, che phủ thứ 3 cả nước nhưng thiếu bảng so sánh và thời điểm đồng nhất; giữ là thông tin cần đối chiếu, không gắn thành thứ hạng hiện nay. Diện tích đất quy hoạch, đất có rừng và rừng có chứng nhận là ba phạm vi khác nhau.",
+          "source": "TQ9, tr.58 (PDF59)"
+        },
+        {
+          "id": "hoi-the-manh",
+          "type": "question",
+          "text": "Trình bày nguồn nguyên liệu và các điều kiện kinh tế–xã hội, dùng số có phạm vi. Vì sao không lấy diện tích có rừng làm diện tích được phép khai thác?",
+          "source": "TQ9, tr.58 (PDF59)"
+        },
+        {
+          "id": "thuc-trang",
+          "type": "p",
+          "text": "3. Thực trạng theo nguồn. Sách ghi 390 doanh nghiệp/cơ sở chế biến, trong đó 8 quy mô công suất lớn; đoạn thiếu năm xác định cho số cơ sở. Quy mô điển hình:130.000 tấn bột giấy/năm,140.000 tấn giấy/năm; gỗ 10.000–100.000 m³/năm; nhóm nhà máy đũa tre, giấy đế, bột giấy 7.500 tấn/năm; viên nén 3.000 tấn/năm. Công suất là khả năng thiết kế/được nêu, không tự coi là sản lượng đã đạt.",
+          "source": "TQ9, tr.59 (PDF60)"
+        },
+        {
+          "id": "anh-nha-may",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-60-1.svg",
+              "caption": "Hình 6.3. Toàn cảnh nhà máy bột giấy, giấy trong nguồn.",
+              "source": "TQ9",
+              "pdf": 60,
+              "bbox": [
+                54.0,
+                188.0,
+                262.0,
+                330.6
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-60-2.svg",
+              "caption": "Hình 6.4. Phân xưởng nhà máy bột giấy, giấy trong nguồn.",
+              "source": "TQ9",
+              "pdf": 60,
+              "bbox": [
+                273.0,
+                189.0,
+                483.3,
+                331.4
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "chuyen-dich",
+          "type": "p",
+          "text": "Nguồn định hướng giảm chế biến thô, tăng chế biến sâu tại chỗ như ván dăm,MDF,bột giấy; liên kết nhà máy, hộ trồng, hợp tác xã và thị trường; đổi mới thiết bị, năng suất, chất lượng. Giá trị sản xuất được đoạn nêu bình quân 4.890 tỉ đồng giai đoạn 2018–2022, giấy/bột giấy chiếm trên 60%; không coi đây làGDP/GRDP hoặc lợi nhuận.",
+          "source": "TQ9, tr.59 (PDF60)"
+        },
+        {
+          "id": "bang-san-xuat",
+          "type": "table",
+          "head": [
+            "Sản phẩm",
+            "2018 (tỉ đồng)",
+            "2020",
+            "2022",
+            "Bình quân/năm theo nguồn",
+            "Tỉ trọng (%)"
+          ],
+          "rows": [
+            [
+              "Đồ gỗ nội thất",
+              "130,9",
+              "141,9",
+              "623,9",
+              "305,4",
+              "6,24"
+            ],
+            [
+              "Gỗ ván ép",
+              "28,0",
+              "237,1",
+              "456,7",
+              "218,7",
+              "4,47"
+            ],
+            [
+              "Giấy in viết, phô tô",
+              "1.991,5",
+              "1.993,2",
+              "1.942,6",
+              "1.953,4",
+              "39,94"
+            ],
+            [
+              "Bột giấy",
+              "805,0",
+              "810,4",
+              "1.413,9",
+              "1.035,1",
+              "21,17"
+            ],
+            [
+              "Đũa gỗ xuất khẩu",
+              "217,9",
+              "120,0",
+              "169,7",
+              "158,6",
+              "3,24"
+            ],
+            [
+              "Dăm, phong bì, ván bóc, gỗ xẻ,…",
+              "735,1",
+              "875,4",
+              "1.349,2",
+              "1.097,0",
+              "22,43"
+            ]
+          ],
+          "source": "TQ9, tr.60 (PDF61), bảng6.1; Sở Công thương2023"
+        },
+        {
+          "id": "bang-mau-nam",
+          "type": "source_note",
+          "text": "Bảng chỉ in 2018,2020,2022; không tự thêm 2019,2021 hoặc tính lại bình quân giai đoạn từ ba mốc chọn. Các hàng là “một số sản phẩm”, không khẳng định cộng là toàn ngành. Giá trị và tỉ trọng cần giữ năm, cơ sở giá/bình quân của nguồn; chưa đủ căn cứ so tăng trưởng thực.",
+          "source": "TQ9, tr.60 (PDF61)"
+        },
+        {
+          "id": "xuat-khau",
+          "type": "p",
+          "text": "Sách mô tả hàng xuất gồm đồ gỗ gia dụng, giấy đế/in/viết, đũa, phong bì, gỗ keo ván sàn, ván ép, viên nén; thị trường Nhật, Hàn Quốc, Thái Lan, Trung Quốc, Ấn Độ, Malaysia, châu Âu. Đoạn nêu gần 110 triệuUSD toàn giai đoạn 2018–2022, nội thất khoảng 4,68 triệuUSD/năm và nhóm gỗ đứng thứ 2 sau dệt kim. Những nhận định cần đọc cùng bảng và thời kì, không là xếp hạng hiện nay.",
+          "source": "TQ9, tr.60 (PDF61)"
+        },
+        {
+          "id": "bang-xuat-khau",
+          "type": "table",
+          "head": [
+            "Sản phẩm/chỉ tiêu",
+            "2018 (nghìnUSD, trừ dòng%)",
+            "2020",
+            "2022",
+            "Bình quân/năm như nguồn"
+          ],
+          "rows": [
+            [
+              "Gỗ nội thất",
+              "846,8",
+              "5.898,9",
+              "7.506,2",
+              "4.676,3"
+            ],
+            [
+              "Ván ép",
+              "456,7",
+              "1.920,9",
+              "9.824,0",
+              "4.226,4"
+            ],
+            [
+              "Giấy in viết, phô tô",
+              "2.737,4",
+              "1.864,7",
+              "1.590,3",
+              "1.963,7"
+            ],
+            [
+              "Bột giấy",
+              "1.170,4",
+              "4.661,9",
+              "3.370,5",
+              "2.849,3"
+            ],
+            [
+              "Giấy đế",
+              "2.630,2",
+              "2.308,3",
+              "2.839,2",
+              "2.466,8"
+            ],
+            [
+              "Đũa gỗ xuất khẩu",
+              "748,7",
+              "536,5",
+              "296,9",
+              "498,7"
+            ],
+            [
+              "Tổng xuất khẩu gỗ",
+              "8.590,3",
+              "21.099,1",
+              "27.149,2",
+              "18.326,0"
+            ],
+            [
+              "Tỉ trọng trong tổng xuất khẩu hàng hoá (%)",
+              "11,4",
+              "17,7",
+              "17,0",
+              "14,0"
+            ]
+          ],
+          "source": "TQ9, tr.61 (PDF62), bảng6.2; Sở Công thương2023"
+        },
+        {
+          "id": "bat-nhat-xuat-khau",
+          "type": "source_note",
+          "text": "Đoạn văn ghi tỉ trọng 14,3%, bảng bình quân ghi 14,0%. Tổng gần 110 triệuUSD và cột bình quân 18.326 nghìnUSD/năm cũng chưa cùng một phép suy tổng rõ ràng. Giữ cả dữ kiện để đối chiếu báo cáo gốc, không tự sửa, suy năm thiếu hoặc chấm từ chỗ chưa thống nhất.",
+          "source": "TQ9, tr.60–61 (PDF61–62)"
+        },
+        {
+          "id": "anh-san-pham",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-62-1.svg",
+              "caption": "Hình 6.5. Dây chuyền chế biến gỗ trong nguồn.",
+              "source": "TQ9",
+              "pdf": 62,
+              "bbox": [
+                61.0,
+                468.0,
+                264.0,
+                602.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-62-2.svg",
+              "caption": "Hình 6.6. Phân loại, đóng gói đũa gỗ trong nguồn.",
+              "source": "TQ9",
+              "pdf": 62,
+              "bbox": [
+                282.0,
+                468.0,
+                484.0,
+                602.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "han-che",
+          "type": "p",
+          "text": "Hạn chế nguồn nêu: nguyên liệu chưa đáp ứng đủ nhu cầu; truy xuất nguồn gốc hợp pháp, quản lí/chứng chỉ rừng còn khó; công nghệ chưa đồng bộ, công nghiệp phụ trợ ít, xúc tiến/thị trường và liên kết hộ–sơ chế–nhà máy chưa chặt. Đây là nhận định theo bối cảnh nguồn, không kết luận mọi doanh nghiệp hiện nay đều dùng gỗ không hợp pháp.",
+          "source": "TQ9, tr.61–62 (PDF62–63)"
+        },
+        {
+          "id": "hoi-thuc-trang",
+          "type": "question",
+          "text": "Dùng bảng 6.1–6.2 nêu quy mô, sản phẩm, xu hướng và hạn chế; đánh dấu số bất nhất cần hỏi lại. Vì sao không so trực tiếp tỉ đồng giá trị sản xuất với nghìnUSD xuất khẩu?",
+          "source": "TQ9, tr.62 (PDF63)"
+        },
+        {
+          "id": "dinh-huong",
+          "type": "p",
+          "text": "4. Định hướng và chuỗi giá trị. Liên kết từ giống, trồng/chăm, khai thác hợp pháp, bảo quản, chế biến đến tiêu thụ; công nghệ cao, chế biến sâu, sản phẩm giá trị gia tăng, thân thiện môi trường. Nguồn nêu mục tiêu khu lâm nghiệp công nghệ cao và trung tâm sản xuất/chế biến của vùng; đó là định hướng, không xác nhận danh hiệu hay dự án đã hoàn thành.",
+          "source": "TQ9, tr.62–63 (PDF63–64)"
+        },
+        {
+          "id": "cong-nghe",
+          "type": "p",
+          "text": "Ứng dụng kỹ thuật có thể ở giống, năng suất/chất lượng rừng, quản lí bền vững/chứng nhận, tiết kiệm nguyên liệu, đa dạng sản phẩm, thông tin thương mại và truy xuất. Công nghệ cần người được đào tạo và kiểm soát tác động, không giao học sinh dùng máy, hoá chất hoặc xác nhận chứng chỉ từ ảnh.",
+          "source": "TQ9, tr.62–63 (PDF63–64)"
+        },
+        {
+          "id": "hoi-dinh-huong",
+          "type": "question",
+          "text": "Nêu định hướng từng khâu và giải thích liên kết nguyên liệu–chế biến–thị trường. Chọn một giải pháp, chỉ ra vấn đề cần giải quyết và điều phải kiểm tra trước nói đã làm được.",
+          "source": "TQ9, tr.63 (PDF64)"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "bang-so-sanh",
+          "type": "table",
+          "head": [
+            "Tỉnh theo địa giới 2020–2021",
+            "2020 (triệuUSD)",
+            "2020 (%)",
+            "2021 (triệuUSD)",
+            "2021 (%)"
+          ],
+          "rows": [
+            [
+              "Phú Thọ",
+              "91,2",
+              "32,74",
+              "162,9",
+              "39,54"
+            ],
+            [
+              "Bắc Giang",
+              "46,1",
+              "16,56",
+              "79,2",
+              "19,22"
+            ],
+            [
+              "Hoà Bình",
+              "50,2",
+              "18,03",
+              "51,8",
+              "12,57"
+            ],
+            [
+              "Thái Nguyên",
+              "25,5",
+              "9,16",
+              "37,3",
+              "9,05"
+            ],
+            [
+              "Tuyên Quang",
+              "21,1",
+              "7,57",
+              "23,4",
+              "5,69"
+            ],
+            [
+              "Lạng Sơn",
+              "15,6",
+              "5,65",
+              "20,4",
+              "4,95"
+            ],
+            [
+              "Hà Giang",
+              "13,1",
+              "4,69",
+              "16,9",
+              "4,11"
+            ],
+            [
+              "Yên Bái",
+              "6,4",
+              "2,30",
+              "8,3",
+              "2,02"
+            ],
+            [
+              "Bắc Kạn",
+              "6,0",
+              "2,14",
+              "7,7",
+              "1,87"
+            ],
+            [
+              "Lào Cai",
+              "1,7",
+              "0,60",
+              "2,2",
+              "0,53"
+            ],
+            [
+              "Tổng theo bản in",
+              "278,6",
+              "100",
+              "411,9",
+              "100"
+            ]
+          ],
+          "source": "TQ9, tr.63 (PDF64), bảng6.3; Tổng cục Lâm nghiệp2022 vàSở Công thương2023 được sách dẫn"
+        },
+        {
+          "id": "so-sanh-vung",
+          "type": "question",
+          "text": "Nhận xét, so sánh Tuyên Quang với các tỉnh trong bảng 2020–2021; đọc cùng năm, đơn vị và phạm vi lịch sử. Giữ nguyên các tỉnh cũ trong so sánh, không cộng Hà Giang/Tuyên Quang thành chỉ tiêu tỉnh mới rồi xếp hạng. Kiểm tra tổng, cách tính tỉ lệ và độ làm tròn trước khi đưa kết luận số.",
+          "source": "TQ9, tr.63 (PDF64)"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "lien-he",
+          "type": "question",
+          "text": "Tìm hiểu cơ sở hoặc chuỗi chế biến gỗ địa phương bằng tài liệu, phỏng vấn có phép: sản phẩm, nguyên liệu hợp pháp, công nghệ, việc làm, quản lí môi trường, nguồn/ngày. Nếu chưa kiểm chứng thông số hoặc chứng nhận thì ghi rõ; tham quan chỉ khi có tổ chức, hướng dẫn an toàn.",
+          "source": "TQ9, tr.63 (PDF64)"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-phan-biet-khau",
+      "type": "single",
+      "q": "Ảnh 6.1 kiểm tra rừng trồng thuộc khâu nào trong chuỗi?",
+      "options": [
+        "Lâm nghiệp tạo, quản lí nguyên liệu",
+        "Mặc định là dây chuyền chế biến trong nhà máy",
+        "Khâu xuất khẩu tại cảng"
+      ],
+      "answer": 0,
+      "source": "TQ9, tr.56 (PDF57)",
+      "explain": "Phân biệt trồng/chăm rừng với chế biến công nghiệp."
+    },
+    {
+      "id": "quiz-ben-vung",
+      "type": "multiple",
+      "q": "Giải pháp phù hợp định hướng nguồn.",
+      "options": [
+        "Truy xuất gỗ hợp pháp",
+        "Đổi mới công nghệ, liên kết vùng nguyên liệu",
+        "Khai thác mọi rừng chỉ vì nhu cầu nhà máy lớn",
+        "Gắn hiệu quả với quản lí tác động môi trường"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "source": "TQ9, tr.62–63 (PDF63–64)",
+      "explain": "Phát triển cần đồng thời căn cứ nguyên liệu, kỹ thuật và môi trường."
+    },
+    {
+      "id": "quiz-chi-tieu",
+      "type": "tf",
+      "q": "Đọc số liệu đúng cách.",
+      "items": [
+        "Công suất/năm không tự là sản lượng thực tế đã làm ra.",
+        "Bảng chỉ in ba mốc thì có thể tự điền năm còn thiếu cho đủ."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "TQ9, tr.59–61 (PDF60–62)",
+      "explain": "Không đổi khái niệm hoặc lấp dữ liệu thiếu bằng suy đoán."
+    },
+    {
+      "id": "quiz-von-xuat-khau",
+      "type": "single",
+      "q": "Bảng 6.2 dùng đơn vị nào cho giá trị kim ngạch?",
+      "options": [
+        "NghìnUSD",
+        "Tỉ đồng",
+        "m³"
+      ],
+      "answer": 0,
+      "source": "TQ9, tr.61 (PDF62)",
+      "explain": "Dòng cuối riêng làtỉ trọng%; cần đọc nhãn từng dòng."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ chuỗi chế biến gỗ",
+    "prompt": "Nộp sơ đồ vai trò–nguyên liệu–chế biến–thị trường, nhận xét bảng so sánh và hồ sơ địa phương có nguồn/ngày. Đánh dấu dữ liệu cần đối chiếu; giáo viên đánh giá nội dung, căn cứ, cách trình bày và hợp tác, không tự chấm suy luận chưa có dữ liệu.",
+    "source": "TQ9, tr. 56–63",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq9-57-2.svg",
+    "caption": "Hình 6.2. Dây chuyền sản xuất đồ gỗ xuất khẩu: khâu công nghiệp chế biến.",
+    "source": "TQ9",
+    "pdf": 57,
+    "bbox": [
+      265.1,
+      507.7,
+      517.3,
+      649.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ9.6",
+      "source_activity": "TQ 9, tr.56 (PDF 57) · Hai ảnh thuộc những khâu nào: lâm nghiệp trồng/chăm rừng hay công nghiệp chế biế",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.6",
+      "source_activity": "TQ 9, tr.57 (PDF 58) · Trình bày vai trò, chọn dữ kiện minh hoạ có năm/phạm vi; phân biệt doanh thu, nộ",
+      "target": "hoi-vai-tro",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.6",
+      "source_activity": "TQ 9, tr.58 (PDF 59) · Trình bày nguồn nguyên liệu và các điều kiện kinh tế–xã hội, dùng số có phạm vi.",
+      "target": "hoi-the-manh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.6",
+      "source_activity": "TQ 9, tr.62 (PDF 63) · Dùng bảng 6.1–6.2 nêu quy mô, sản phẩm, xu hướng và hạn chế; đánh dấu số bất nhất",
+      "target": "hoi-thuc-trang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.6",
+      "source_activity": "TQ 9, tr.63 (PDF 64) · Nêu định hướng từng khâu và giải thích liên kết nguyên liệu–chế biến–thị trường.",
+      "target": "hoi-dinh-huong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.6",
+      "source_activity": "TQ 9, tr.63 (PDF 64) · Nhận xét, so sánh Tuyên Quang với các tỉnh trong bảng 2020–2021; đọc cùng năm, đơ",
+      "target": "so-sanh-vung",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.6",
+      "source_activity": "TQ 9, tr.63 (PDF 64) · Tìm hiểu cơ sở hoặc chuỗi chế biến gỗ địa phương bằng tài liệu, phỏng vấn có phé",
+      "target": "lien-he",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "TQ 9 PDF 57–64=số in 56–63;đã đọc trọn nguồn, xemcontact vàscanbảng 6.1–6.3,giữ đủ 6 ảnh.",
+    "Không tự sửa bình quân từ 3 mốc chọn;14,3/14,0 vàtổng 110 triệuUSD/bìnhquân 18.326 nghìnUSD chờ báo cáo gốc.",
+    "FSC, thứ hạng, lương, dự án/công suất giữ phạm vi lịch sử, không làm xác nhận chứng nhận hoặc tuyển dụng hiện nay."
+  ]
+}
