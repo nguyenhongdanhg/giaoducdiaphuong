@@ -5037,21 +5037,9 @@
         {
           "pdf": 73,
           "side": ""
-        },
-        {
-          "pdf": 74,
-          "side": ""
-        },
-        {
-          "pdf": 75,
-          "side": ""
-        },
-        {
-          "pdf": 76,
-          "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "checked-body-end-before-bibliography",
       "checks": {
         "text": false,
         "media": false,
@@ -5531,29 +5519,9 @@
         {
           "pdf": 83,
           "side": ""
-        },
-        {
-          "pdf": 84,
-          "side": ""
-        },
-        {
-          "pdf": 85,
-          "side": ""
-        },
-        {
-          "pdf": 86,
-          "side": ""
-        },
-        {
-          "pdf": 87,
-          "side": ""
-        },
-        {
-          "pdf": 88,
-          "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "checked-body-end-before-glossary-and-credits",
       "checks": {
         "text": false,
         "media": false,

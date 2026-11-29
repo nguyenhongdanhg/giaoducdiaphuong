@@ -1,0 +1,343 @@
+{
+  "schema": 2,
+  "key": "l6-truyen-thuyet",
+  "grade": 6,
+  "title": "Truyền thuyết và địa danh quê hương",
+  "topic_id": "L6-truyencodan",
+  "category": "",
+  "subtitle": "Đọc câu chuyện, nhận ra địa danh và tôn trọng cách kể dân gian.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG6",
+      "unit": "HG6.3",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 6",
+      "pages": "25–33",
+      "pdf": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận diện cốt truyện, nhân vật, lời kể, yếu tố kì ảo; kể hoặc viết lại truyền thuyết, phân biệt câu chuyện dân gian với giải thích khoa học.",
+          "source": "HG6, tr. 25–33"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Giới thiệu một truyện địa phương theo tên, nội dung và chi tiết gắn với địa danh, di tích, phong tục.",
+          "source": "HG6, tr. 25"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "kho-tang",
+          "type": "p",
+          "text": "Truyền thuyết địa phương lí giải nguồn gốc dân tộc, vũ trụ, địa danh, di tích, phong tục, đồng thời bày tỏ tình cảm và quan niệm. Nguồn kể Bàn Vương Xướng, Quả sơn bảng văn, chuyện rồng thiêng ở Lũng Cú, Cấm Sơn, Núi Cô Tiên, chàng Khổng Lồ, chợ Phong lưu Khâu Vai. Có nhiều cách kể khác nhau, không lấy một truyền thuyết làm chứng cứ duy nhất về tên địa danh.",
+          "source": "HG6, tr. 26–27"
+        },
+        {
+          "id": "cam-son",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg6-26-1.svg",
+              "caption": "Núi Cấm Sơn trong tư liệu",
+              "source": "HG6",
+              "pdf": 26,
+              "bbox": [
+                77.95,
+                436.4,
+                453.55,
+                686.77
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "nghe-thuat",
+          "type": "p",
+          "text": "Câu chuyện thường có trình tự giới thiệu nhân vật, biến cố, kết thúc. Nhân vật có thể phi thường hoặc hiền lành, tài năng, vượt thử thách nhờ phẩm chất, tình cảm. Địa danh có thật tạo cảm giác gần gũi, xác thực trong lời kể; chi tiết kì ảo làm nhân vật được lí tưởng hoá và tăng sức cuốn hút. Điều đó không chứng minh sự kiện siêu nhiên đã xảy ra.",
+          "source": "HG6, tr. 27"
+        },
+        {
+          "id": "tam-son",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Thị trấn Tam Sơn trong tư liệu nay thuộc xã Quản Bạ, hình thành từ Tam Sơn, Quyết Tiến và Quản Bạ. Tên Núi Đôi, dãy Phia Pới được giữ như tên cảnh quan, không đổi theo tên đơn vị hành chính.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, khoản 64",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "tam-son-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg6-27-1.svg",
+              "caption": "Thung lũng Tam Sơn, nay thuộc xã Quản Bạ",
+              "source": "HG6",
+              "pdf": 27,
+              "bbox": [
+                72.5,
+                460.7,
+                473.17,
+                688.16
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khong-lo-tom-tat",
+          "type": "p",
+          "text": "Trong truyện do Vũ Thị Lan kể lại, chàng Khổng Lồ yêu cô gái Tày ở miền Quản Bạ, nhận thử thách ngăn dòng sông hướng vào nơi cô ở. Đang gánh núi, nghe tin mẹ mất, chàng đánh rơi gánh rồi vội về quê. Cô gái chờ mãi, sau hoá thành núi; những địa danh trong thung lũng được lời kể gắn với công việc dang dở, gánh núi, bước chân và sự chờ đợi.",
+          "source": "HG6, tr. 28–29"
+        },
+        {
+          "id": "dau-tich-trong-truyen",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg6-28-1.svg",
+              "caption": "Dãy núi Phia Pới",
+              "source": "HG6",
+              "pdf": 28,
+              "bbox": [
+                81.5,
+                474.01,
+                449.57,
+                640.58
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-29-1.svg",
+              "caption": "Núi Đôi Quản Bạ",
+              "source": "HG6",
+              "pdf": 29,
+              "bbox": [
+                66.09,
+                222.0,
+                479.58,
+                440.63
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-truyen",
+          "type": "question",
+          "text": "Đọc bản truyện ở tr. 28–29 để đối chiếu: chia phần, nêu hoàn cảnh xuất hiện, hình dáng, vẻ đẹp tâm hồn, thử thách, biến cố, việc làm phi thường của chàng. Địa danh có thật có tác dụng gì trong lời kể?",
+          "source": "HG6, tr. 28–30"
+        },
+        {
+          "id": "truyen-va-dia-chat",
+          "type": "source_note",
+          "text": "Phần “Em có biết” ở tr. 29 đưa cách giải thích địa hình bằng vận động địa chất, phong hoá. Đây là cách tiếp cận khác với chi tiết hoá thân trong truyền thuyết; không dùng hình ảnh nhân vật hoá núi như cơ chế hình thành núi.",
+          "source": "HG6, tr. 29"
+        },
+        {
+          "id": "nhap-vai",
+          "type": "question",
+          "text": "Diễn hoạt cảnh thử thách tài năng, tình cảm chàng Khổng Lồ; đặt tên khác cho truyện và giải thích. Chia sẻ chi tiết em ấn tượng, phân biệt điều nhân vật làm với lời bình của em.",
+          "source": "HG6, tr. 30"
+        },
+        {
+          "id": "khau-vai-doc-them",
+          "type": "p",
+          "text": "Truyền thuyết Khâu Vai do Mai Thắng kể lại kể chàng Ba người Nùng và nàng Út người Giáy yêu nhau nhưng bị gia đình ngăn cản. Họ chia tay để tránh xung đột, hẹn gặp lại vào ngày 27 tháng 3; lời kể gắn chuyện tình với miếu Ông, miếu Bà và phiên chợ. Đây là nội dung đọc thêm về khát vọng tình yêu, chung thuỷ và hoà thuận, không phải quy định lựa chọn hôn nhân cho học sinh.",
+          "source": "HG6, tr. 31–32"
+        },
+        {
+          "id": "khau-vai-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg6-33-1.svg",
+              "caption": "Chợ Phong lưu Khâu Vai trong tư liệu",
+              "source": "HG6",
+              "pdf": 33,
+              "bbox": [
+                95.67,
+                38.27,
+                450.0,
+                259.91
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-33-2.svg",
+              "caption": "Sinh hoạt tại chợ Phong lưu Khâu Vai",
+              "source": "HG6",
+              "pdf": 33,
+              "bbox": [
+                94.49,
+                300.02,
+                451.18,
+                526.83
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khau-vai-phan-tich",
+          "type": "question",
+          "text": "Đọc thêm bản nguồn: nêu nội dung, ý nghĩa; nhận xét gia cảnh, tài năng, thử thách, phẩm chất chàng Ba và nàng Út; tìm chi tiết lạ kì, tác dụng và giá trị văn hoá của chợ. Không suy ra lịch tổ chức năm hiện tại từ câu chuyện.",
+          "source": "HG6, tr. 31–33"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "ke-va-viet",
+          "type": "question",
+          "text": "Lập dàn ý, viết và kể lại chuyện chàng Khổng Lồ; chọn giọng, từ ngữ, tranh hoặc đạo cụ, nét mặt, cử chỉ phù hợp, giữ sự kiện chính.",
+          "source": "HG6, tr. 30"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "truyen-thuyet-gia-dinh",
+          "type": "question",
+          "text": "Kể cho người thân một truyền thuyết; chọn ảnh hoặc tự vẽ địa danh gắn truyện, đặt tên, ghi tác giả hay nguồn ảnh. Có thể chọn Núi Đôi, Lũng Cú, Cấm Sơn; địa chỉ hiện tại phải tra cứu riêng.",
+          "source": "HG6, tr. 31"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-dia-danh",
+      "type": "single",
+      "q": "Địa danh có thật trong truyền thuyết chủ yếu có tác dụng gì?",
+      "options": [
+        "Tạo cảm giác gần gũi, xác thực trong lời kể",
+        "Chứng minh mọi chi tiết kì ảo là sự kiện khoa học",
+        "Thay toàn bộ chứng cứ lịch sử"
+      ],
+      "answer": 0,
+      "source": "HG6, tr. 27,30",
+      "explain": "Phải phân biệt tác dụng nghệ thuật với chứng cứ khoa học."
+    },
+    {
+      "id": "quiz-ke-chuyen",
+      "type": "multiple",
+      "q": "Khi kể lại, cần chú ý gì?",
+      "options": [
+        "Sự kiện chính",
+        "Giọng kể, cử chỉ phù hợp",
+        "Đổi hết nội dung nhưng vẫn gọi là nguyên bản"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG6, tr. 30",
+      "explain": "Có thể diễn đạt bằng lời mình, vẫn giữ cốt truyện và nguồn."
+    }
+  ],
+  "assignment": {
+    "title": "Kể lại một truyền thuyết",
+    "prompt": "Nộp dàn ý và bài kể hoặc bản thu, kèm nguồn, chi tiết nghệ thuật, địa danh và điều em cảm nhận.",
+    "source": "HG6, tr. 25–33",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg6-29-1.svg",
+    "caption": "Núi Đôi Quản Bạ",
+    "source": "HG6",
+    "pdf": 29,
+    "bbox": [
+      66.09,
+      222.0,
+      479.58,
+      440.63
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG6.3",
+      "source_activity": "HG6, tr. 25 · Giới thiệu một truyện địa phương theo tên, nội dung và chi tiết gắn với địa danh",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG6.3",
+      "source_activity": "HG6, tr. 28–30 · Đọc bản truyện ở tr. 28–29 để đối chiếu: chia phần, nêu hoàn cảnh xuất hiện, hìn",
+      "target": "doc-truyen",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG6.3",
+      "source_activity": "HG6, tr. 30 · Diễn hoạt cảnh thử thách tài năng, tình cảm chàng Khổng Lồ; đặt tên khác cho tru",
+      "target": "nhap-vai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG6.3",
+      "source_activity": "HG6, tr. 31–33 · Đọc thêm bản nguồn: nêu nội dung, ý nghĩa; nhận xét gia cảnh, tài năng, thử thác",
+      "target": "khau-vai-phan-tich",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG6.3",
+      "source_activity": "HG6, tr. 30 · Lập dàn ý, viết và kể lại chuyện chàng Khổng Lồ; chọn giọng, từ ngữ, tranh hoặc ",
+      "target": "ke-va-viet",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG6.3",
+      "source_activity": "HG6, tr. 31 · Kể cho người thân một truyền thuyết; chọn ảnh hoặc tự vẽ địa danh gắn truyện, đặ",
+      "target": "truyen-thuyet-gia-dinh",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ]
+}

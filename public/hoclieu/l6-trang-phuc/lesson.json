@@ -1,0 +1,522 @@
+{
+  "schema": 2,
+  "key": "l6-trang-phuc",
+  "grade": 6,
+  "title": "Trang phục và hoa văn truyền thống",
+  "topic_id": "L6-trangphuc",
+  "category": "",
+  "subtitle": "Quan sát chi tiết, hiểu công phu và vẻ đẹp đa dạng.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG6",
+      "unit": "HG6.6",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 6",
+      "pages": "47–53",
+      "pdf": [
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận diện kiểu dáng, màu, phụ kiện, hoa văn qua tư liệu; cảm nhận vẻ đẹp và giới thiệu trang phục có căn cứ.",
+          "source": "HG6, tr. 47–53"
+        },
+        {
+          "id": "khoi-dong-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg6-47-1.svg",
+              "caption": "Trang phục trong ảnh mở đầu — quan sát để thảo luận",
+              "source": "HG6",
+              "pdf": 47,
+              "bbox": [
+                167.39,
+                393.91,
+                378.28,
+                688.05
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Dự đoán trang phục trong hình, chỉ ra chi tiết khiến em chú ý; tách dự đoán từ ảnh với tên đã được chú thích.",
+          "source": "HG6, tr. 47"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "dac-trung",
+          "type": "table",
+          "head": [
+            "Trang phục trong nguồn",
+            "Dấu hiệu quan sát"
+          ],
+          "rows": [
+            [
+              "Mông Trắng",
+              "Áo xẻ ngực, nẹp hoa văn, váy xếp li trắng theo truyền thống, tạp dề và phụ kiện; có cách tân dùng vải hoa."
+            ],
+            [
+              "Mông Hoa",
+              "Áo xẻ nách, nẹp cổ, ống tay và váy có nhiều mảng hoa văn; thắt lưng, khăn, xà cạp."
+            ],
+            [
+              "Nam Mông",
+              "Áo xẻ ngực, khuy vải, quần rộng, vải bông nhuộm chàm theo ảnh và mô tả."
+            ],
+            [
+              "Dao Đỏ",
+              "Áo chàm có thêu trắng, đỏ, tua và cườm; quần, thắt lưng, khăn kết hợp. Trang phục nam thường giản dị hơn."
+            ],
+            [
+              "Pà Thẻn",
+              "Màu đỏ nổi bật, áo vắt chéo, váy ghép vải, thắt lưng, khăn nhiều vòng với tua."
+            ],
+            [
+              "Lô Lô",
+              "Mảng ghép vải tam giác, ô vuông, màu sắc tương phản; áo ngắn, quần và phụ kiện có hoa văn."
+            ],
+            [
+              "Pu Péo",
+              "Vải tối, các dải viền nhiều màu, váy, yếm và khăn; trang phục nam có biến thể theo dịp."
+            ]
+          ],
+          "source": "HG6, tr. 48–50"
+        },
+        {
+          "id": "cac-trang-phuc",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg6-48-1.svg",
+              "caption": "Trang phục nữ Mông Trắng",
+              "source": "HG6",
+              "pdf": 48,
+              "bbox": [
+                64.33,
+                198.35,
+                215.44,
+                417.35
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-48-2.svg",
+              "caption": "Trang phục nữ Mông Hoa",
+              "source": "HG6",
+              "pdf": 48,
+              "bbox": [
+                67.09,
+                479.19,
+                219.21,
+                683.04
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-49-1.svg",
+              "caption": "Trang phục nam Mông",
+              "source": "HG6",
+              "pdf": 49,
+              "bbox": [
+                79.67,
+                41.07,
+                220.81,
+                227.52
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-49-2.svg",
+              "caption": "Trang phục Dao Đỏ trong nguồn",
+              "source": "HG6",
+              "pdf": 49,
+              "bbox": [
+                48.15,
+                253.52,
+                139.72,
+                465.52
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-49-3.svg",
+              "caption": "Trang phục Dao Đỏ trong nguồn",
+              "source": "HG6",
+              "pdf": 49,
+              "bbox": [
+                168.78,
+                262.51,
+                252.36,
+                465.53
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-49-4.svg",
+              "caption": "Trang phục nữ Pà Thẻn",
+              "source": "HG6",
+              "pdf": 49,
+              "bbox": [
+                86.95,
+                519.6,
+                208.71,
+                687.01
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-50-1.svg",
+              "caption": "Trang phục nữ Lô Lô",
+              "source": "HG6",
+              "pdf": 50,
+              "bbox": [
+                81.16,
+                42.27,
+                204.18,
+                218.02
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-50-2.svg",
+              "caption": "Trang phục nữ Pu Péo",
+              "source": "HG6",
+              "pdf": 50,
+              "bbox": [
+                79.36,
+                333.76,
+                210.7,
+                532.3
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khong-dong-nhat",
+          "type": "p",
+          "text": "Mỗi bộ có dấu ấn người làm và bối cảnh sử dụng. Mô tả trong sách là ví dụ, không phải toàn bộ kiểu trang phục của một dân tộc; không đánh giá phẩm chất con người bằng độ cầu kì của quần áo. Tri thức dệt, may, thêu được truyền qua gia đình, cộng đồng.",
+          "source": "HG6, tr. 48–51"
+        },
+        {
+          "id": "quan-sat",
+          "type": "question",
+          "text": "Chọn trang phục em yêu thích, nêu chi tiết kiểu dáng, màu và phụ kiện giúp nhận diện; căn cứ nào trong ảnh hoặc chú thích?",
+          "source": "HG6, tr. 50"
+        },
+        {
+          "id": "hoa-van",
+          "type": "table",
+          "head": [
+            "Nhóm",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Kỉ hà",
+              "Hình thoi, tam giác, chữ nhật; các mảng ghép và nhịp lặp."
+            ],
+            [
+              "Thực vật, động vật",
+              "Lá dương xỉ, quả thông, hoa, chim, bướm, chân gà, con tằm được cách điệu."
+            ],
+            [
+              "Biểu tượng",
+              "Mặt trời, mặt trăng, sao, núi gắn quan niệm và ước vọng."
+            ]
+          ],
+          "source": "HG6, tr. 51–52"
+        },
+        {
+          "id": "hoa-van-va-so-sanh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg6-51-1.svg",
+              "caption": "Hoa văn kỉ hà trên áo Lô Lô",
+              "source": "HG6",
+              "pdf": 51,
+              "bbox": [
+                48.21,
+                374.51,
+                255.12,
+                537.77
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-51-2.svg",
+              "caption": "Hoa văn trên trang phục Pà Thẻn",
+              "source": "HG6",
+              "pdf": 51,
+              "bbox": [
+                276.12,
+                374.51,
+                486.3,
+                536.6
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-51-3.svg",
+              "caption": "Hoa văn hình chim trên thổ cẩm Mông",
+              "source": "HG6",
+              "pdf": 51,
+              "bbox": [
+                317.95,
+                571.93,
+                492.0,
+                676.66
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-52-1.svg",
+              "caption": "Hoa văn mặt trời trên thổ cẩm Mông",
+              "source": "HG6",
+              "pdf": 52,
+              "bbox": [
+                347.41,
+                37.08,
+                494.32,
+                150.86
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-52-2.svg",
+              "caption": "Ảnh trang phục so sánh 1",
+              "source": "HG6",
+              "pdf": 52,
+              "bbox": [
+                99.65,
+                544.72,
+                202.27,
+                681.25
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-52-3.svg",
+              "caption": "Ảnh trang phục so sánh 2",
+              "source": "HG6",
+              "pdf": 52,
+              "bbox": [
+                330.86,
+                544.73,
+                421.88,
+                691.55
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "chat-lieu",
+          "type": "p",
+          "text": "Vải lanh giữ vị trí quan trọng trong văn hoá Mông. Tước, nối, xử lí sợi, dệt và hoàn thiện đòi hỏi công phu; ý nghĩa tín ngưỡng cần được giới thiệu như quan niệm cộng đồng. Không tự gán một nghĩa biểu tượng giống nhau cho mọi hoạ tiết.",
+          "source": "HG6, tr. 52"
+        },
+        {
+          "id": "doc-hoa-van",
+          "type": "question",
+          "text": "Nêu nhóm hoạ tiết, nhận xét cách giản lược, bố trí và màu. So sánh hai ảnh ở tr. 52: giống, khác về kiểu dáng, màu, hoa văn; điều chưa chắc cần hỏi người có hiểu biết.",
+          "source": "HG6, tr. 52"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "viet-gioi-thieu",
+          "type": "question",
+          "text": "Viết 5–7 câu về trang phục dân tộc em hoặc bộ em yêu thích: kiểu dáng, màu, hoa văn; ghi nguồn, tránh suy đoán căn tính cá nhân chỉ từ quần áo.",
+          "source": "HG6, tr. 53"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "ung-dung",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg6-53-1.svg",
+              "caption": "Ứng dụng hoa văn trên khăn trải bàn",
+              "source": "HG6",
+              "pdf": 53,
+              "bbox": [
+                62.93,
+                165.05,
+                183.79,
+                304.75
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-53-2.svg",
+              "caption": "Ứng dụng trên túi",
+              "source": "HG6",
+              "pdf": 53,
+              "bbox": [
+                223.66,
+                165.63,
+                338.56,
+                304.72
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-53-3.svg",
+              "caption": "Ứng dụng trên ví",
+              "source": "HG6",
+              "pdf": 53,
+              "bbox": [
+                371.72,
+                166.1,
+                489.56,
+                303.58
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "san-pham-ung-dung",
+          "type": "question",
+          "text": "Sưu tầm sản phẩm địa phương lấy cảm hứng từ hoa văn truyền thống như khăn, túi, ví; giới thiệu tác giả, vật liệu, hoạ tiết và nguồn.",
+          "source": "HG6, tr. 53"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-ki-ha",
+      "type": "multiple",
+      "q": "Hoạ tiết nào thuộc nhóm kỉ hà?",
+      "options": [
+        "Tam giác",
+        "Hình thoi",
+        "Con chim được cách điệu"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG6, tr. 51",
+      "explain": "Kỉ hà dùng dạng hình học; hình chim thuộc nhóm động vật."
+    },
+    {
+      "id": "quiz-nhan-dien",
+      "type": "tf",
+      "q": "Nhận xét việc tìm hiểu trang phục.",
+      "items": [
+        "Cần dựa cả chú thích và chi tiết quan sát.",
+        "Một ảnh đủ kết luận mọi người của một dân tộc mặc giống hệt nhau."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "HG6, tr. 48–53",
+      "explain": "Trang phục có biến thể theo nhóm, cá nhân và bối cảnh."
+    }
+  ],
+  "assignment": {
+    "title": "Góc trang phục truyền thống",
+    "prompt": "Nộp bài 5–7 câu hoặc bộ thẻ, ghi nguồn ảnh, dấu hiệu quan sát, cảm nhận và điều cần hỏi thêm.",
+    "source": "HG6, tr. 47–53",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg6-48-1.svg",
+    "caption": "Trang phục nữ Mông Trắng",
+    "source": "HG6",
+    "pdf": 48,
+    "bbox": [
+      64.33,
+      198.35,
+      215.44,
+      417.35
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG6.6",
+      "source_activity": "HG6, tr. 47 · Dự đoán trang phục trong hình, chỉ ra chi tiết khiến em chú ý; tách dự đoán từ ả",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG6.6",
+      "source_activity": "HG6, tr. 50 · Chọn trang phục em yêu thích, nêu chi tiết kiểu dáng, màu và phụ kiện giúp nhận ",
+      "target": "quan-sat",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG6.6",
+      "source_activity": "HG6, tr. 52 · Nêu nhóm hoạ tiết, nhận xét cách giản lược, bố trí và màu. So sánh hai ảnh ở tr.",
+      "target": "doc-hoa-van",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG6.6",
+      "source_activity": "HG6, tr. 53 · Viết 5–7 câu về trang phục dân tộc em hoặc bộ em yêu thích: kiểu dáng, màu, hoa ",
+      "target": "viet-gioi-thieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG6.6",
+      "source_activity": "HG6, tr. 53 · Sưu tầm sản phẩm địa phương lấy cảm hứng từ hoa văn truyền thống như khăn, túi, ",
+      "target": "san-pham-ung-dung",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ]
+}

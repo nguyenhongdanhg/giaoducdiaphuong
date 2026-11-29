@@ -1,0 +1,34 @@
+{
+  "questions": [
+    {
+      "id": "quiz-khi-hau",
+      "type": "single",
+      "q": "Biểu đồ trong bài phản ánh giai đoạn nào?",
+      "options": [
+        "2015–2019 của địa bàn nguồn",
+        "Dự báo ngày mai",
+        "Toàn tỉnh mới trong mọi năm"
+      ],
+      "answer": 0,
+      "source": "TQ6, tr. 42",
+      "explain": "Giữ thời gian, phạm vi số liệu."
+    },
+    {
+      "id": "quiz-tai-nguyen",
+      "type": "multiple",
+      "q": "Yếu tố nào được bài giới thiệu như tài nguyên?",
+      "options": [
+        "Đất",
+        "Nước",
+        "Khoáng sản"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "TQ6, tr. 43–44",
+      "explain": "Cần sử dụng hợp lí và bảo vệ các nguồn tài nguyên."
+    }
+  ]
+}

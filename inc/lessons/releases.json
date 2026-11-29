@@ -82,6 +82,27 @@
         "l5-le-hoi-den",
         "l5-tan-trao"
       ]
+    },
+    "6": {
+      "status": "pilot_test",
+      "lessons": [
+        "l6-am-nhac",
+        "l6-truyen-thuyet",
+        "l6-co-tich",
+        "l6-am-thuc",
+        "l6-trang-phuc",
+        "l6-tai-san-cong",
+        "l6-le-hoi",
+        "l6-truyen-co",
+        "l6-tro-choi",
+        "l6-lich-su-co",
+        "l6-vi-tri",
+        "l6-lang-nghe",
+        "l6-thien-nhien",
+        "l6-chinh-quyen",
+        "l6-da-dang-sinh-hoc",
+        "l6-dong-vat-hoang-da"
+      ]
     }
   }
 }

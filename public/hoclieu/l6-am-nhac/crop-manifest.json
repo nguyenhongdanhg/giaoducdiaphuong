@@ -1,0 +1,96 @@
+{
+  "lesson": "l6-am-nhac",
+  "images": [
+    {
+      "path": "assets/hg6-17-1.svg",
+      "caption": "Hát Lượn slương của người Tày",
+      "source": "HG6",
+      "pdf": 17,
+      "bbox": [
+        83.61,
+        138.68,
+        462.06,
+        396.12
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg6-18-1.svg",
+      "caption": "Hát Sli giang của người Nùng",
+      "source": "HG6",
+      "pdf": 18,
+      "bbox": [
+        93.54,
+        380.38,
+        437.95,
+        607.09
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg6-19-1.svg",
+      "caption": "Hát Páo dung đối đáp trong đám cưới người Dao Đỏ",
+      "source": "HG6",
+      "pdf": 19,
+      "bbox": [
+        276.38,
+        484.69,
+        500.45,
+        636.27
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg6-20-1.svg",
+      "caption": "Khèn Mông",
+      "source": "HG6",
+      "pdf": 20,
+      "bbox": [
+        164.79,
+        539.54,
+        366.83,
+        687.52
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg6-21-1.svg",
+      "caption": "Cặp trống đồng trong sinh hoạt người Lô Lô",
+      "source": "HG6",
+      "pdf": 21,
+      "bbox": [
+        178.55,
+        536.0,
+        367.12,
+        685.52
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg6-22-1.svg",
+      "caption": "Trống và chiêng của người La Chí",
+      "source": "HG6",
+      "pdf": 22,
+      "bbox": [
+        62.56,
+        225.68,
+        468.93,
+        495.68
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg6-23-1.svg",
+      "caption": "Đàn tính của người Tày",
+      "source": "HG6",
+      "pdf": 23,
+      "bbox": [
+        201.88,
+        404.79,
+        343.79,
+        593.02
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

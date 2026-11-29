@@ -1,0 +1,33 @@
+{
+  "questions": [
+    {
+      "id": "quiz-com-lam",
+      "type": "single",
+      "q": "Điểm nhận diện cơm lam trong bài là gì?",
+      "options": [
+        "Cơm nếp trong ống tre, nứa",
+        "Cháo nấu từ củ độc",
+        "Bánh phở trộn"
+      ],
+      "answer": 0,
+      "source": "HG6, tr. 42",
+      "explain": "Vật liệu bao và nếp tạo nét đặc trưng."
+    },
+    {
+      "id": "quiz-van-hoa",
+      "type": "multiple",
+      "q": "Tính dân dã có thể thể hiện ở đâu?",
+      "options": [
+        "Nguyên liệu địa phương",
+        "Không gian sinh hoạt, chợ phiên",
+        "Bắt buộc mọi người ăn cùng khẩu vị"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG6, tr. 41",
+      "explain": "Ẩm thực đa dạng, không đồng nhất khẩu vị mọi người."
+    }
+  ]
+}

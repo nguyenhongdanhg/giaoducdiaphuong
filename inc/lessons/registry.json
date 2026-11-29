@@ -944,6 +944,265 @@
       "enabled": true,
       "topic_id": "L5-ditich",
       "order": 14
+    },
+    {
+      "key": "l6-am-nhac",
+      "grade": 6,
+      "group": "L6-amnhac",
+      "title": "Dân ca và nhạc cụ truyền thống",
+      "asset_path": "/hoclieu/l6-am-nhac/",
+      "renderer": "structured",
+      "replace_title_pattern": "Dân ca và nhạc cụ truyền thống",
+      "source_units": [
+        "HG6.2"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L6-amnhac",
+      "order": 1
+    },
+    {
+      "key": "l6-truyen-thuyet",
+      "grade": 6,
+      "group": "L6-truyencodan",
+      "title": "Truyền thuyết và địa danh quê hương",
+      "asset_path": "/hoclieu/l6-truyen-thuyet/",
+      "renderer": "structured",
+      "replace_title_pattern": "Truyền thuyết và địa danh quê hương",
+      "source_units": [
+        "HG6.3"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L6-truyencodan",
+      "order": 2
+    },
+    {
+      "key": "l6-co-tich",
+      "grade": 6,
+      "group": "L6-truyencodan",
+      "title": "Cổ tích quê hương và ước mơ cuộc sống",
+      "asset_path": "/hoclieu/l6-co-tich/",
+      "renderer": "structured",
+      "replace_title_pattern": "Cổ tích quê hương và ước mơ cuộc sống",
+      "source_units": [
+        "HG6.4"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L6-truyencodan",
+      "order": 3
+    },
+    {
+      "key": "l6-am-thuc",
+      "grade": 6,
+      "group": "L6-amthuc",
+      "title": "Văn hoá ẩm thực quê hương",
+      "asset_path": "/hoclieu/l6-am-thuc/",
+      "renderer": "structured",
+      "replace_title_pattern": "Văn hoá ẩm thực quê hương",
+      "source_units": [
+        "HG6.5"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L6-amthuc",
+      "order": 4
+    },
+    {
+      "key": "l6-trang-phuc",
+      "grade": 6,
+      "group": "L6-trangphuc",
+      "title": "Trang phục và hoa văn truyền thống",
+      "asset_path": "/hoclieu/l6-trang-phuc/",
+      "renderer": "structured",
+      "replace_title_pattern": "Trang phục và hoa văn truyền thống",
+      "source_units": [
+        "HG6.6"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L6-trangphuc",
+      "order": 5
+    },
+    {
+      "key": "l6-tai-san-cong",
+      "grade": 6,
+      "group": "L6-taisan",
+      "title": "Giữ gìn tài sản chung và lợi ích cộng đồng",
+      "asset_path": "/hoclieu/l6-tai-san-cong/",
+      "renderer": "structured",
+      "replace_title_pattern": "Giữ gìn tài sản chung và lợi ích cộng đồng",
+      "source_units": [
+        "HG6.9"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L6-taisan",
+      "order": 6
+    },
+    {
+      "key": "l6-le-hoi",
+      "grade": 6,
+      "group": "L6-lehoi",
+      "title": "Lễ hội và đời sống cộng đồng",
+      "asset_path": "/hoclieu/l6-le-hoi/",
+      "renderer": "structured",
+      "replace_title_pattern": "Lễ hội và đời sống cộng đồng",
+      "source_units": [
+        "TQ6.1"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L6-lehoi",
+      "order": 7
+    },
+    {
+      "key": "l6-truyen-co",
+      "grade": 6,
+      "group": "L6-truyencodan",
+      "title": "Truyện cổ dân gian và sự tích núi Pác Tạ",
+      "asset_path": "/hoclieu/l6-truyen-co/",
+      "renderer": "structured",
+      "replace_title_pattern": "Truyện cổ dân gian và sự tích núi Pác Tạ",
+      "source_units": [
+        "TQ6.2"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L6-truyencodan",
+      "order": 8
+    },
+    {
+      "key": "l6-tro-choi",
+      "grade": 6,
+      "group": "L6-trochoi",
+      "title": "Trò chơi dân gian và tinh thần hợp tác",
+      "asset_path": "/hoclieu/l6-tro-choi/",
+      "renderer": "structured",
+      "replace_title_pattern": "Trò chơi dân gian và tinh thần hợp tác",
+      "source_units": [
+        "TQ6.3"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L6-trochoi",
+      "order": 9
+    },
+    {
+      "key": "l6-lich-su-co",
+      "grade": 6,
+      "group": "L6-lichsu",
+      "title": "Vùng đất quê hương từ thời nguyên thuỷ đến thế kỉ X",
+      "asset_path": "/hoclieu/l6-lich-su-co/",
+      "renderer": "structured",
+      "replace_title_pattern": "Vùng đất quê hương từ thời nguyên thuỷ đến thế kỉ X",
+      "source_units": [
+        "HG6.1",
+        "TQ6.4"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L6-lichsu",
+      "order": 10
+    },
+    {
+      "key": "l6-vi-tri",
+      "grade": 6,
+      "group": "L6-dialy",
+      "title": "Vị trí địa lí, lãnh thổ và địa danh hành chính",
+      "asset_path": "/hoclieu/l6-vi-tri/",
+      "renderer": "structured",
+      "replace_title_pattern": "Vị trí địa lí, lãnh thổ và địa danh hành chính",
+      "source_units": [
+        "HG6.7",
+        "TQ6.5"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L6-dialy",
+      "order": 11
+    },
+    {
+      "key": "l6-lang-nghe",
+      "grade": 6,
+      "group": "L6-nghe",
+      "title": "Nghề và làng nghề truyền thống",
+      "asset_path": "/hoclieu/l6-lang-nghe/",
+      "renderer": "structured",
+      "replace_title_pattern": "Nghề và làng nghề truyền thống",
+      "source_units": [
+        "HG6.8",
+        "TQ6.7"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L6-lang-nghe",
+      "order": 12
+    },
+    {
+      "key": "l6-thien-nhien",
+      "grade": 6,
+      "group": "L6-thiennhien",
+      "title": "Điều kiện tự nhiên và sử dụng tài nguyên",
+      "asset_path": "/hoclieu/l6-thien-nhien/",
+      "renderer": "structured",
+      "replace_title_pattern": "Điều kiện tự nhiên và sử dụng tài nguyên",
+      "source_units": [
+        "TQ6.6"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L6-thiennhien",
+      "order": 13
+    },
+    {
+      "key": "l6-chinh-quyen",
+      "grade": 6,
+      "group": "L6-chinhquyen",
+      "title": "Chính quyền địa phương và việc chung của người dân",
+      "asset_path": "/hoclieu/l6-chinh-quyen/",
+      "renderer": "structured",
+      "replace_title_pattern": "Chính quyền địa phương và việc chung của người dân",
+      "source_units": [
+        "TQ6.8"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L6-chinhquyen",
+      "order": 14
+    },
+    {
+      "key": "l6-da-dang-sinh-hoc",
+      "grade": 6,
+      "group": "L6-sinhhoc",
+      "title": "Đa dạng sinh học và bảo vệ nơi sống",
+      "asset_path": "/hoclieu/l6-da-dang-sinh-hoc/",
+      "renderer": "structured",
+      "replace_title_pattern": "Đa dạng sinh học và bảo vệ nơi sống",
+      "source_units": [
+        "TQ6.9"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L6-sinhhoc",
+      "order": 15
+    },
+    {
+      "key": "l6-dong-vat-hoang-da",
+      "grade": 6,
+      "group": "L6-dongvat",
+      "title": "Bảo vệ động vật hoang dã",
+      "asset_path": "/hoclieu/l6-dong-vat-hoang-da/",
+      "renderer": "structured",
+      "replace_title_pattern": "Bảo vệ động vật hoang dã",
+      "source_units": [
+        "TQ6.10"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L6-dongvat",
+      "order": 16
     }
   ]
 }

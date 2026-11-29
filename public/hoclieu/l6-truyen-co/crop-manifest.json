@@ -1,0 +1,44 @@
+{
+  "lesson": "l6-truyen-co",
+  "images": [
+    {
+      "path": "assets/tq6-12-1.svg",
+      "caption": "Kể chuyện dân gian trong gia đình Cao Lan ở tư liệu",
+      "source": "TQ6",
+      "pdf": 12,
+      "bbox": [
+        92.57,
+        415.19,
+        446.01,
+        640.22
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq6-15-1.svg",
+      "caption": "Núi Pác Tạ",
+      "source": "TQ6",
+      "pdf": 15,
+      "bbox": [
+        296.04,
+        126.52,
+        483.64,
+        267.22
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq6-16-1.svg",
+      "caption": "Minh hoạ thi kể chuyện",
+      "source": "TQ6",
+      "pdf": 16,
+      "bbox": [
+        280.69,
+        543.74,
+        483.28,
+        695.57
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

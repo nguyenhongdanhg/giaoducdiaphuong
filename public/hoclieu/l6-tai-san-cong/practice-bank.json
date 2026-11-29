@@ -1,0 +1,33 @@
+{
+  "questions": [
+    {
+      "id": "quiz-viec-lam",
+      "type": "multiple",
+      "q": "Việc nào phù hợp với học sinh?",
+      "options": [
+        "Khoá vòi sau khi dùng",
+        "Báo đồ dùng công cộng bị hỏng",
+        "Tự thu gom chai còn thuốc trừ sâu"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG6, tr. 71–73",
+      "explain": "Giữ tài sản và báo người có trách nhiệm; tránh trực tiếp xử lí chất nguy hiểm."
+    },
+    {
+      "id": "quiz-ke-hoach",
+      "type": "single",
+      "q": "Kế hoạch cần có yếu tố nào để xem hiệu quả?",
+      "options": [
+        "Mục tiêu, việc làm, thời hạn và kết quả",
+        "Chỉ có khẩu hiệu",
+        "Chỉ lời hứa không ghi lại"
+      ],
+      "answer": 0,
+      "source": "HG6, tr. 73",
+      "explain": "Có tiêu chí để nhìn lại hành động."
+    }
+  ]
+}

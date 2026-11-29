@@ -1,0 +1,83 @@
+{
+  "lesson": "l6-le-hoi",
+  "images": [
+    {
+      "path": "assets/tq6-6-1.svg",
+      "caption": "Lễ hội Lồng tồng của người Tày trong tư liệu",
+      "source": "TQ6",
+      "pdf": 6,
+      "bbox": [
+        55.66,
+        515.27,
+        264.63,
+        653.52
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq6-6-2.svg",
+      "caption": "Lễ hội Nhảy lửa của người Pà Thẻn trong tư liệu",
+      "source": "TQ6",
+      "pdf": 6,
+      "bbox": [
+        274.96,
+        514.53,
+        481.89,
+        653.48
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq6-8-1.svg",
+      "caption": "Lễ Cầu mùa tại đình Giếng Tanh",
+      "source": "TQ6",
+      "pdf": 8,
+      "bbox": [
+        220.47,
+        100.43,
+        483.35,
+        264.24
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq6-8-2.svg",
+      "caption": "Múa Chuông",
+      "source": "TQ6",
+      "pdf": 8,
+      "bbox": [
+        60.6,
+        393.43,
+        482.12,
+        659.53
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq6-9-1.svg",
+      "caption": "Lễ hội Thành Tuyên",
+      "source": "TQ6",
+      "pdf": 9,
+      "bbox": [
+        223.29,
+        100.43,
+        483.31,
+        266.12
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq6-11-1.svg",
+      "caption": "Minh hoạ hoạt động giới thiệu lễ hội",
+      "source": "TQ6",
+      "pdf": 11,
+      "bbox": [
+        72.65,
+        126.98,
+        461.35,
+        401.46
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

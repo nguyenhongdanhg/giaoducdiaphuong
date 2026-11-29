@@ -1,0 +1,42 @@
+{
+  "questions": [
+    {
+      "id": "quiz-ghep-nhom",
+      "type": "match",
+      "q": "Ghép động vật trong ảnh nguồn với nhóm.",
+      "items": [
+        "Ếch gai sần",
+        "Gà lôi trắng",
+        "Khỉ đuôi lợn"
+      ],
+      "choices": [
+        "Thú",
+        "Lưỡng cư",
+        "Chim"
+      ],
+      "answer": [
+        "1",
+        "2",
+        "0"
+      ],
+      "source": "TQ6, tr. 78–79",
+      "explain": "Cần thêm nhóm lưỡng cư để xếp ếch đúng."
+    },
+    {
+      "id": "quiz-giu-loai",
+      "type": "multiple",
+      "q": "Việc nào phù hợp để bảo vệ động vật hoang dã?",
+      "options": [
+        "Giữ sinh cảnh",
+        "Không mua bán trái phép",
+        "Mua con vật rồi tự thả ở bất cứ đâu"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ6, tr. 80–83",
+      "explain": "Cứu hộ, thả cần chuyên môn và đúng sinh cảnh."
+    }
+  ]
+}

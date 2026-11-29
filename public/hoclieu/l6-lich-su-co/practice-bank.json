@@ -1,0 +1,33 @@
+{
+  "questions": [
+    {
+      "id": "quiz-bang-chung",
+      "type": "single",
+      "q": "Dấu tích nào trực tiếp giúp tìm hiểu công cụ sản xuất xưa?",
+      "options": [
+        "Cuốc đá, khuôn đúc có hồ sơ nguồn",
+        "Một lời đoán không có hiện vật",
+        "Ảnh du lịch không chú thích"
+      ],
+      "answer": 0,
+      "source": "HG6, tr. 6–15; TQ6, tr. 24–35",
+      "explain": "Cần bằng chứng gắn hồ sơ, bối cảnh khảo cổ."
+    },
+    {
+      "id": "quiz-tinh-than",
+      "type": "multiple",
+      "q": "Tư liệu nào có thể phản ánh đời sống tinh thần?",
+      "options": [
+        "Đồ trang sức",
+        "Hoa văn gốm",
+        "Chỉ mọi con số diện tích hiện nay"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG6, tr. 11–12; TQ6, tr. 28",
+      "explain": "Trang sức, trang trí và mộ táng là những nguồn gợi đời sống tinh thần."
+    }
+  ]
+}

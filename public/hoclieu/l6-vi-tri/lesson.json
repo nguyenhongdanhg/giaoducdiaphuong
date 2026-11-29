@@ -1,0 +1,391 @@
+{
+  "schema": 2,
+  "key": "l6-vi-tri",
+  "grade": 6,
+  "title": "Vị trí địa lí, lãnh thổ và địa danh hành chính",
+  "topic_id": "L6-dialy",
+  "category": "",
+  "subtitle": "Đọc bản đồ theo thời điểm, dùng địa danh có căn cứ.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG6",
+      "unit": "HG6.7",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 6",
+      "pages": "54–59",
+      "pdf": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ]
+    },
+    {
+      "id": "TQ6",
+      "unit": "TQ6.5",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 6",
+      "pages": "36–39",
+      "pdf": [
+        36,
+        37,
+        38,
+        39
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Đọc vị trí, phạm vi và dữ liệu hành chính theo thời điểm; đối chiếu địa danh mới, giải thích thuận lợi, khó khăn của vị trí.",
+          "source": "HG6, tr. 54–59; TQ6, tr. 36–39"
+        },
+        {
+          "id": "lung-cu",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg6-54-1.svg",
+              "caption": "Cột cờ Lũng Cú",
+              "source": "HG6",
+              "pdf": 54,
+              "bbox": [
+                268.1,
+                497.58,
+                493.23,
+                686.18
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Từ ảnh Lũng Cú, nêu thông tin em biết; để xác định lãnh thổ cần vị trí trong vùng, tọa độ, nơi tiếp giáp, diện tích và bản đồ có thời điểm nào?",
+          "source": "HG6, tr. 54–59; TQ6, tr. 36–39"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "tinh-moi",
+          "type": "updated_evidence",
+          "title": "📍 Dữ liệu theo nghị quyết sắp xếp năm 2025",
+          "text": "Nghị quyết 202/2025/QH15 hợp nhất Hà Giang và Tuyên Quang thành tỉnh Tuyên Quang; diện tích được nghị quyết ghi là 13.795,50 km², quy mô dân số 1.865.270 người tại phương án sắp xếp, không gọi là dân số đo năm 2026. Tỉnh giáp Cao Bằng, Lào Cai, Phú Thọ, Thái Nguyên và Trung Quốc.",
+          "source_url": "https://baochinhphu.vn/nghi-quyet-cua-quoc-hoi-ve-sap-xep-don-vi-hanh-chinh-cap-tinh-102250612191145158.htm",
+          "source_name": "Nghị quyết 202/2025/QH15, Điều 1 khoản 1; Báo Điện tử Chính phủ",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "cap-xa",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Nghị quyết 1684 quy định tỉnh có 124 đơn vị cấp xã, gồm 117 xã và 7 phường. Không còn dùng danh sách huyện, thị trấn trong sách làm cơ cấu cấp hành chính hiện tại.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, khoản 112",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "hai-ban-do",
+          "type": "source_note",
+          "text": "Hai bản đồ nguồn dưới đây thể hiện địa giới trước sáp nhập; chỉ dùng đọc, so sánh tư liệu. Đường bao bản đồ số chưa được xác minh không được gọi là ranh giới hành chính hiện hành.",
+          "source": "HG6, tr. 54–59; TQ6, tr. 36–39"
+        },
+        {
+          "id": "ban-do-nguon",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg6-56-1.svg",
+              "caption": "Lược đồ hành chính Hà Giang năm nguồn, trước sáp nhập",
+              "source": "HG6",
+              "pdf": 56,
+              "bbox": [
+                38.27,
+                65.64,
+                493.23,
+                677.91
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq6-37-1.svg",
+              "caption": "Bản đồ hành chính Tuyên Quang trước sáp nhập",
+              "source": "TQ6",
+              "pdf": 37,
+              "bbox": [
+                51.89,
+                109.8,
+                487.15,
+                675.82
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "du-lieu-cu",
+          "type": "table",
+          "head": [
+            "Nguồn",
+            "Phạm vi số liệu"
+          ],
+          "rows": [
+            [
+              "HG6, tr. 55–57",
+              "Diện tích 7.929,48 km², bảng năm 2020 với 11 đơn vị cấp huyện và 193 đơn vị cấp xã; thứ hạng diện tích, tỉnh giáp ranh, tọa độ trong sách thuộc Hà Giang cũ."
+            ],
+            [
+              "TQ6, tr. 36–38",
+              "Diện tích 5.867,9 km², bảy đơn vị cấp huyện, hệ tọa độ và các tỉnh giáp ranh thuộc Tuyên Quang cũ."
+            ]
+          ],
+          "source": "HG6, tr. 54–59; TQ6, tr. 36–39"
+        },
+        {
+          "id": "bien-doi-lanh-tho",
+          "type": "p",
+          "text": "Nguồn HG6 nêu các mốc thay đổi trước Cách mạng tháng Tám, năm 1959, hợp nhất Hà Tuyên năm 1976 và chia tỉnh năm 1991. Khi lập trục thời gian cần phân biệt thời điểm ban hành quyết định và tổ chức thực hiện; giữ nguyên tên Hà Tuyên và tên đơn vị lịch sử. Mốc 2025 bổ sung bằng nghị quyết riêng.",
+          "source": "HG6, tr. 55; Nghị quyết 202/2025/QH15"
+        },
+        {
+          "id": "doc-ban-do",
+          "type": "question",
+          "text": "Với mỗi bản đồ nguồn: nêu vị trí trong vùng, điểm cực, nơi tiếp giáp, tên đơn vị và nguồn năm; đọc bảng diện tích để tìm lớn, nhỏ trong đúng phạm vi. Với nơi em ở hiện tại, dùng tên xã/phường mới và nguồn đối chiếu, không dùng câu “nay là” cho toàn huyện cũ.",
+          "source": "HG6, tr. 55–58; TQ6, tr. 38"
+        },
+        {
+          "id": "y-nghia",
+          "type": "p",
+          "text": "Vị trí miền núi, biên giới gắn yêu cầu bảo vệ chủ quyền, giao lưu và phát triển kinh tế; địa hình chia cắt gây khó khăn kết nối. Nguồn nêu cửa khẩu Thanh Thuỷ, Săm Pun, Phó Bảng, Bạch Đích, Xín Mần và trục Quốc lộ 2 như những ví dụ trong tư liệu. Loại cửa khẩu, chiều dài biên giới, trạng thái hoạt động tuyến cần nguồn cập nhật riêng trước khi sử dụng như số liệu hiện hành.",
+          "source": "HG6, tr. 58–59"
+        },
+        {
+          "id": "do-thi-nguon",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg6-55-1.svg",
+              "caption": "Đô thị Hà Giang trong ảnh nguồn",
+              "source": "HG6",
+              "pdf": 55,
+              "bbox": [
+                104.55,
+                198.19,
+                441.12,
+                422.29
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq6-39-1.svg",
+              "caption": "Đô thị Tuyên Quang trong tư liệu",
+              "source": "TQ6",
+              "pdf": 39,
+              "bbox": [
+                55.63,
+                286.8,
+                264.7,
+                451.21
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq6-39-2.svg",
+              "caption": "Thị trấn Vĩnh Lộc trước sắp xếp",
+              "source": "TQ6",
+              "pdf": 39,
+              "bbox": [
+                278.55,
+                288.45,
+                482.93,
+                451.37
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq6-39-3.svg",
+              "caption": "Thị trấn Na Hang trước sắp xếp",
+              "source": "TQ6",
+              "pdf": 39,
+              "bbox": [
+                55.67,
+                496.78,
+                264.66,
+                661.21
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq6-39-4.svg",
+              "caption": "Thị trấn Tân Yên trước sắp xếp",
+              "source": "TQ6",
+              "pdf": 39,
+              "bbox": [
+                278.65,
+                498.45,
+                482.92,
+                661.22
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "ket-noi",
+          "type": "question",
+          "text": "Giải thích vai trò cửa khẩu, đường giao thông; tính khoảng cách trung tâm – Hà Nội theo tỉ lệ bản đồ nguồn và nói rõ là khoảng cách đường chim bay hay hành trình. Không coi độ dài tuyến ở sách là độ dài đường từ mọi xã.",
+          "source": "HG6, tr. 58–59"
+        },
+        {
+          "id": "nhan-xet-pham-vi",
+          "type": "question",
+          "text": "Đọc các ý đúng/sai về giáp ranh, Quốc lộ 2, trung tâm, giáp biển ở TQ6 tr. 38. Phân biệt ý đúng ở thời điểm nguồn và ý đã thay đổi sau sắp xếp; không dùng lại đáp án cũ cho tỉnh mới.",
+          "source": "TQ6, tr. 38"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "ho-so-xa",
+          "type": "question",
+          "text": "Lập thẻ nơi em sống: tên xã/phường hiện tại, tên nguồn cũ nếu cần, vị trí, nơi tiếp giáp có căn cứ, giao thông và nguồn; huyện trước sắp xếp chỉ dùng làm bối cảnh lịch sử.",
+          "source": "HG6, tr. 54–59; TQ6, tr. 36–39"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "hanh-trinh",
+          "type": "question",
+          "text": "Chia sẻ tuyến từ nơi ở đến trung tâm tỉnh, chỉ rõ các điểm và đường đã tra cứu; so sánh với hành trình trong sách. Nếu chưa xác minh đường hoặc ranh giới, ghi điều còn cần kiểm tra, không tự vẽ đường bao.",
+          "source": "TQ6, tr. 39; HG6, tr. 59"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-pham-vi",
+      "type": "single",
+      "q": "Bảng hành chính năm 2020 trong HG6 được đọc như thế nào?",
+      "options": [
+        "Theo địa giới và thời điểm của bảng",
+        "Cơ cấu hành chính mới năm 2026",
+        "Danh sách xã hiện nay cùng tên huyện"
+      ],
+      "answer": 0,
+      "source": "HG6, tr. 57",
+      "explain": "Giữ nguyên thời điểm và phạm vi khi đọc bảng."
+    },
+    {
+      "id": "quiz-giap-ranh",
+      "type": "multiple",
+      "q": "Theo Nghị quyết 202/2025/QH15, tỉnh Tuyên Quang giáp tỉnh nào trong các lựa chọn?",
+      "options": [
+        "Cao Bằng",
+        "Lào Cai",
+        "Phú Thọ",
+        "Thái Nguyên",
+        "Quảng Nam"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "source": "Nghị quyết 202/2025/QH15, Điều 1 khoản 1",
+      "explain": "Bốn tỉnh tiếp giáp được nghị quyết nêu; còn giáp Trung Quốc."
+    }
+  ],
+  "assignment": {
+    "title": "Thẻ địa lí nơi em sống",
+    "prompt": "Nộp thẻ xã/phường và tuyến hành trình, nguồn, ngày tra cứu; tách dữ liệu lịch sử khỏi thông tin hiện tại.",
+    "source": "HG6, tr. 54–59; TQ6, tr. 36–39",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg6-54-1.svg",
+    "caption": "Cột cờ Lũng Cú",
+    "source": "HG6",
+    "pdf": 54,
+    "bbox": [
+      268.1,
+      497.58,
+      493.23,
+      686.18
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG6.7",
+      "source_activity": "HG6, tr. 54–59; TQ6, tr. 36–39 · Từ ảnh Lũng Cú, nêu thông tin em biết; để xác định lãnh thổ cần vị trí trong vùn",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG6.7",
+      "source_activity": "HG6, tr. 55–58; TQ6, tr. 38 · Với mỗi bản đồ nguồn: nêu vị trí trong vùng, điểm cực, nơi tiếp giáp, tên đơn vị",
+      "target": "doc-ban-do",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG6.7",
+      "source_activity": "HG6, tr. 58–59 · Giải thích vai trò cửa khẩu, đường giao thông; tính khoảng cách trung tâm – Hà N",
+      "target": "ket-noi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ6.5",
+      "source_activity": "TQ6, tr. 38 · Đọc các ý đúng/sai về giáp ranh, Quốc lộ 2, trung tâm, giáp biển ở TQ6 tr. 38. P",
+      "target": "nhan-xet-pham-vi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG6.7",
+      "source_activity": "HG6, tr. 54–59; TQ6, tr. 36–39 · Lập thẻ nơi em sống: tên xã/phường hiện tại, tên nguồn cũ nếu cần, vị trí, nơi t",
+      "target": "ho-so-xa",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ6.5",
+      "source_activity": "TQ6, tr. 39; HG6, tr. 59 · Chia sẻ tuyến từ nơi ở đến trung tâm tỉnh, chỉ rõ các điểm và đường đã tra cứu; ",
+      "target": "hanh-trinh",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ]
+}

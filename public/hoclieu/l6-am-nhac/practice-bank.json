@@ -1,0 +1,56 @@
+{
+  "questions": [
+    {
+      "id": "quiz-ghep-dan-ca",
+      "type": "match",
+      "q": "Ghép làn điệu với cộng đồng được nguồn giới thiệu.",
+      "items": [
+        "Lượn",
+        "Sli",
+        "Páo dung"
+      ],
+      "choices": [
+        "Dao",
+        "Tày",
+        "Nùng"
+      ],
+      "answer": [
+        "1",
+        "2",
+        "0"
+      ],
+      "source": "HG6, tr. 16–20",
+      "explain": "Đây là những cặp dân ca – cộng đồng được giới thiệu trong bài."
+    },
+    {
+      "id": "quiz-tao-am",
+      "type": "multiple",
+      "q": "Nhạc cụ nào trong bảng tạo âm bằng gảy dây?",
+      "options": [
+        "Đàn tính",
+        "Chiêng",
+        "Trống đồng"
+      ],
+      "answer": [
+        0
+      ],
+      "source": "HG6, tr. 23",
+      "explain": "Đàn tính thuộc nhóm nhạc cụ dây gảy."
+    },
+    {
+      "id": "quiz-nhan-dien-khen",
+      "type": "single",
+      "q": "Nhạc cụ nào được giới thiệu trong ảnh nguồn?",
+      "image": "assets/hg6-20-1.svg",
+      "alt": "Nhạc cụ có thân và các ống khèn",
+      "options": [
+        "Khèn Mông",
+        "Đàn tính",
+        "Chiêng"
+      ],
+      "answer": 0,
+      "source": "HG6, tr. 20, hình 4",
+      "explain": "Ảnh giới thiệu khèn; muốn nhận tiếng cần nghe bản thu xác định đúng nhạc cụ."
+    }
+  ]
+}

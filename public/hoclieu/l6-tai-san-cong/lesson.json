@@ -1,0 +1,302 @@
+{
+  "schema": 2,
+  "key": "l6-tai-san-cong",
+  "grade": 6,
+  "title": "Giữ gìn tài sản chung và lợi ích cộng đồng",
+  "topic_id": "L6-taisan",
+  "category": "",
+  "subtitle": "Biến trách nhiệm với tài sản, môi trường chung thành việc làm cụ thể.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG6",
+      "unit": "HG6.9",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 6",
+      "pages": "70–73",
+      "pdf": [
+        70,
+        71,
+        72,
+        73
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Phân tích tác động của việc sử dụng, bảo vệ tài sản chung, tài nguyên, môi trường; lập kế hoạch hành động phù hợp.",
+          "source": "HG6, tr. 70–73"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Kể tài sản công, công trình và không gian chung em sử dụng; nêu điều nên làm khi sử dụng.",
+          "source": "HG6, tr. 70"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "quan-sat-hanh-vi",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg6-70-1.svg",
+              "caption": "Chăm sóc rừng sa mộc trong tư liệu",
+              "source": "HG6",
+              "pdf": 70,
+              "bbox": [
+                57.13,
+                545.34,
+                246.88,
+                680.74
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-70-2.svg",
+              "caption": "Kiểm lâm tuần tra bảo vệ rừng",
+              "source": "HG6",
+              "pdf": 70,
+              "bbox": [
+                281.09,
+                544.27,
+                476.69,
+                680.88
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-71-1.svg",
+              "caption": "Giữ gìn di tích lịch sử",
+              "source": "HG6",
+              "pdf": 71,
+              "bbox": [
+                64.82,
+                41.0,
+                253.37,
+                173.08
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-71-2.svg",
+              "caption": "Bảo tồn cao nguyên đá",
+              "source": "HG6",
+              "pdf": 71,
+              "bbox": [
+                288.55,
+                40.48,
+                484.45,
+                174.21
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-71-3.svg",
+              "caption": "Giữ đường phố sạch đẹp",
+              "source": "HG6",
+              "pdf": 71,
+              "bbox": [
+                64.97,
+                194.79,
+                252.8,
+                359.69
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-71-4.svg",
+              "caption": "Phá rừng làm nương trong tư liệu",
+              "source": "HG6",
+              "pdf": 71,
+              "bbox": [
+                287.09,
+                196.03,
+                486.73,
+                359.98
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "anh-hanh-vi",
+          "type": "question",
+          "text": "Ảnh nào cho thấy bảo vệ rừng, di tích, cảnh quan, vệ sinh; ảnh nào có nguy cơ gây hại? Giải thích tác động đến đời sống, cộng đồng. Tìm một ví dụ ở nơi em sống có nguồn và thời điểm rõ.",
+          "source": "HG6, tr. 70–71"
+        },
+        {
+          "id": "trach-nhiem",
+          "type": "p",
+          "text": "Tài sản, công trình công cộng phục vụ nhiều người; giữ gìn, sử dụng đúng mục đích, tiết kiệm, báo hỏng và không chiếm dụng, phá hoại là việc học sinh có thể làm. Tài nguyên, môi trường có giá trị chung, nhưng không vì vậy mà tự kết luận mọi khu rừng hay hiện vật đều cùng một chế độ sở hữu.",
+          "source": "HG6, tr. 70–73"
+        },
+        {
+          "id": "tinh-huong-lan",
+          "type": "question",
+          "text": "Lan thấy một số người rửa bình, đổ thuốc bảo vệ thực vật dư và vứt bao bì gần mương, nương. Phân tích nguy cơ đối với nước, sinh vật, sức khoẻ; đề xuất vai trò cơ quan và người dân. Nếu là Lan, em sẽ báo người lớn, đề nghị xử lí đúng nơi quy định; không tự gom chai lọ, chạm hoá chất.",
+          "source": "HG6, tr. 71–72"
+        },
+        {
+          "id": "bon-truong-hop",
+          "type": "question",
+          "text": "Nhận xét hậu quả khi để vòi nước chảy, xả rác đường và suối, khai thác cát gây sạt bờ sông, đốt rừng. Tình huống sông Lô ở huyện Vị Xuyên trong nguồn dùng địa danh trước sáp nhập; không xác định xã hiện tại khi chưa có vị trí cụ thể.",
+          "source": "HG6, tr. 72"
+        },
+        {
+          "id": "tinh-huong-ong-a",
+          "type": "question",
+          "text": "Ông A phụ trách chuyển đổi đất nhưng cho chặt 5.200 m² rừng khi chưa có quyết định. Thảo luận vì sao nhiệm vụ được giao không tự cho phép thực hiện trái thẩm quyền; cần kiểm tra hành vi và căn cứ pháp luật. Không kết luận hình phạt chỉ từ diện tích trong tình huống: còn phải biết loại rừng, chủ thể, lỗi, hậu quả và quy định áp dụng.",
+          "source": "HG6, tr. 72–73"
+        },
+        {
+          "id": "gioi-han-danh-gia",
+          "type": "source_note",
+          "text": "Bài học giữ tình huống để rèn trách nhiệm; không chấm tự động kết luận ông A chắc chắn phạm tội hoặc mức hình phạt. Nếu dạy phần pháp lí chuyên sâu, giáo viên cần bổ sung điều luật hiện hành đã kiểm tra.",
+          "source": "HG6, tr. 72–73"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "ke-hoach",
+          "type": "question",
+          "text": "Sưu tầm ảnh việc nên, không nên ở địa phương, ghi nguồn và thời điểm. Chọn một việc: kiểm tra khoá vòi, giữ đồ dùng lớp, báo cơ sở vật chất hỏng, tuyên truyền không xả rác; lập mục tiêu, phân công, thời hạn, cách ghi kết quả.",
+          "source": "HG6, tr. 73"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "thuc-hien",
+          "type": "question",
+          "text": "Thực hiện kế hoạch với thầy cô, người lớn; báo cáo kết quả, khó khăn, điều chỉnh. Không tự đối đầu người có hành vi nguy hiểm hoặc xử lí hoá chất, đám cháy.",
+          "source": "HG6, tr. 73"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-viec-lam",
+      "type": "multiple",
+      "q": "Việc nào phù hợp với học sinh?",
+      "options": [
+        "Khoá vòi sau khi dùng",
+        "Báo đồ dùng công cộng bị hỏng",
+        "Tự thu gom chai còn thuốc trừ sâu"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG6, tr. 71–73",
+      "explain": "Giữ tài sản và báo người có trách nhiệm; tránh trực tiếp xử lí chất nguy hiểm."
+    },
+    {
+      "id": "quiz-ke-hoach",
+      "type": "single",
+      "q": "Kế hoạch cần có yếu tố nào để xem hiệu quả?",
+      "options": [
+        "Mục tiêu, việc làm, thời hạn và kết quả",
+        "Chỉ có khẩu hiệu",
+        "Chỉ lời hứa không ghi lại"
+      ],
+      "answer": 0,
+      "source": "HG6, tr. 73",
+      "explain": "Có tiêu chí để nhìn lại hành động."
+    }
+  ],
+  "assignment": {
+    "title": "Kế hoạch giữ gìn tài sản chung",
+    "prompt": "Nộp kế hoạch và báo cáo thực hiện, có minh chứng phù hợp, nguồn và nhận xét; tình huống pháp lí do giáo viên trao đổi.",
+    "source": "HG6, tr. 70–73",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg6-70-1.svg",
+    "caption": "Chăm sóc rừng sa mộc trong tư liệu",
+    "source": "HG6",
+    "pdf": 70,
+    "bbox": [
+      57.13,
+      545.34,
+      246.88,
+      680.74
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG6.9",
+      "source_activity": "HG6, tr. 70 · Kể tài sản công, công trình và không gian chung em sử dụng; nêu điều nên làm khi",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG6.9",
+      "source_activity": "HG6, tr. 70–71 · Ảnh nào cho thấy bảo vệ rừng, di tích, cảnh quan, vệ sinh; ảnh nào có nguy cơ gâ",
+      "target": "anh-hanh-vi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG6.9",
+      "source_activity": "HG6, tr. 71–72 · Lan thấy một số người rửa bình, đổ thuốc bảo vệ thực vật dư và vứt bao bì gần mư",
+      "target": "tinh-huong-lan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG6.9",
+      "source_activity": "HG6, tr. 72 · Nhận xét hậu quả khi để vòi nước chảy, xả rác đường và suối, khai thác cát gây s",
+      "target": "bon-truong-hop",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG6.9",
+      "source_activity": "HG6, tr. 72–73 · Ông A phụ trách chuyển đổi đất nhưng cho chặt 5.200 m² rừng khi chưa có quyết đị",
+      "target": "tinh-huong-ong-a",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG6.9",
+      "source_activity": "HG6, tr. 73 · Sưu tầm ảnh việc nên, không nên ở địa phương, ghi nguồn và thời điểm. Chọn một v",
+      "target": "ke-hoach",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG6.9",
+      "source_activity": "HG6, tr. 73 · Thực hiện kế hoạch với thầy cô, người lớn; báo cáo kết quả, khó khăn, điều chỉnh",
+      "target": "thuc-hien",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ]
+}

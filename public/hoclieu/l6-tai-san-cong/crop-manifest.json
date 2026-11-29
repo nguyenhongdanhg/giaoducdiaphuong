@@ -1,0 +1,83 @@
+{
+  "lesson": "l6-tai-san-cong",
+  "images": [
+    {
+      "path": "assets/hg6-70-1.svg",
+      "caption": "Chăm sóc rừng sa mộc trong tư liệu",
+      "source": "HG6",
+      "pdf": 70,
+      "bbox": [
+        57.13,
+        545.34,
+        246.88,
+        680.74
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg6-70-2.svg",
+      "caption": "Kiểm lâm tuần tra bảo vệ rừng",
+      "source": "HG6",
+      "pdf": 70,
+      "bbox": [
+        281.09,
+        544.27,
+        476.69,
+        680.88
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg6-71-1.svg",
+      "caption": "Giữ gìn di tích lịch sử",
+      "source": "HG6",
+      "pdf": 71,
+      "bbox": [
+        64.82,
+        41.0,
+        253.37,
+        173.08
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg6-71-2.svg",
+      "caption": "Bảo tồn cao nguyên đá",
+      "source": "HG6",
+      "pdf": 71,
+      "bbox": [
+        288.55,
+        40.48,
+        484.45,
+        174.21
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg6-71-3.svg",
+      "caption": "Giữ đường phố sạch đẹp",
+      "source": "HG6",
+      "pdf": 71,
+      "bbox": [
+        64.97,
+        194.79,
+        252.8,
+        359.69
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg6-71-4.svg",
+      "caption": "Phá rừng làm nương trong tư liệu",
+      "source": "HG6",
+      "pdf": 71,
+      "bbox": [
+        287.09,
+        196.03,
+        486.73,
+        359.98
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

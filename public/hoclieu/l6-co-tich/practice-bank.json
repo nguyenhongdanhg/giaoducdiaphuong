@@ -1,0 +1,32 @@
+{
+  "questions": [
+    {
+      "id": "quiz-ki-ao",
+      "type": "single",
+      "q": "Chi tiết nào thuộc yếu tố kì ảo trong truyện nguồn?",
+      "options": [
+        "Tiên gieo hạt mang sự sống",
+        "Người dân cần lương thực",
+        "Một cây có lá và hạt"
+      ],
+      "answer": 0,
+      "source": "HG6, tr. 35–36",
+      "explain": "Sự giúp đỡ của tiên thuộc thế giới tưởng tượng dân gian."
+    },
+    {
+      "id": "quiz-cach-doc",
+      "type": "tf",
+      "q": "Đọc cổ tích như thế nào?",
+      "items": [
+        "Phân biệt cách lí giải dân gian với sinh học.",
+        "Mọi câu chuyện con vật nói được đều là sự kiện thực."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "HG6, tr. 35–39",
+      "explain": "Hiểu giá trị nghệ thuật và nhân văn, không biến yếu tố kì ảo thành khoa học."
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "schema": 2,
+  "key": "l6-truyen-co",
+  "grade": 6,
+  "title": "Truyện cổ dân gian và sự tích núi Pác Tạ",
+  "topic_id": "L6-truyencodan",
+  "category": "",
+  "subtitle": "Từ câu chuyện bên sông đến phiếu đọc và lời kể của em.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ6",
+      "unit": "TQ6.2",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 6",
+      "pages": "12–17",
+      "pdf": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nêu đặc điểm, giá trị truyện cổ, tóm tắt và kể sinh động một truyện; làm phiếu đọc có nguồn.",
+          "source": "TQ6, tr. 12–17"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Kể tên truyện cổ em biết; ai kể hoặc em đọc ở đâu?",
+          "source": "TQ6, tr. 12"
+        },
+        {
+          "id": "ke-truyen",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq6-12-1.svg",
+              "caption": "Kể chuyện dân gian trong gia đình Cao Lan ở tư liệu",
+              "source": "TQ6",
+              "pdf": 12,
+              "bbox": [
+                92.57,
+                415.19,
+                446.01,
+                640.22
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "noi-dung",
+          "type": "p",
+          "text": "Kho tàng truyện kể lí giải núi, sông, địa danh, nguồn gốc dân tộc, nghệ thuật và tập tục; phản ánh ước mơ ấm no, tài trí, chống giặc, chống cường quyền, tình yêu chung thuỷ; có truyện loài vật. Nguồn kể Sự tích núi Lịch, Ao Trời, Truyện quả bầu, chuyện nàng Lưu Tam, Hột Nhồi, Bắt Thiên Lôi ăn thịt, Khan Mạ, Cây Vàng Tâm, Nàng Mây và những truyện khác.",
+          "source": "TQ6, tr. 13"
+        },
+        {
+          "id": "nghe-thuat",
+          "type": "p",
+          "text": "Nhiều truyện có cốt truyện giản dị, một số lồng truyện trong truyện. Nhân vật mồ côi, tài năng, trọng nghĩa hoặc cô gái dũng cảm thường xuất hiện; lối mở xa xưa, lời nói dân gian và sự lặp giúp người kể nhớ, nhấn mạnh chủ đề. Đa số kết thúc có hậu nhưng vẫn có bi kịch; không ép mọi truyện vào một kiểu.",
+          "source": "TQ6, tr. 13–14"
+        },
+        {
+          "id": "bien-the-ten",
+          "type": "source_note",
+          "text": "Nguồn có cách ghi chưa thống nhất “Hột Nhồi/Hội Nhồi”, “Lưu Tam/Lưu Tang”. Bản biên tập không tự gộp các tên thành nhân vật chắc chắn giống nhau; cần đối chiếu tuyển tập hoặc người kể khi nghiên cứu riêng.",
+          "source": "TQ6, tr. 13–14"
+        },
+        {
+          "id": "kho-tang-truyen",
+          "type": "question",
+          "text": "Nêu đặc điểm nội dung, nghệ thuật và ý nghĩa đối với cộng đồng; kể những cách sưu tầm, lưu truyền qua gia đình, già làng và sách đã xuất bản.",
+          "source": "TQ6, tr. 14"
+        },
+        {
+          "id": "pac-ta-tom-tat",
+          "type": "p",
+          "text": "Sự tích núi Pác Tạ trong tuyển tập Truyện cổ Nà Hang của Phù Ninh kể người quản voi thuần phục con voi dữ, sau đó voi ra trận giúp đánh giặc. Voi được phong thưởng, uống rượu rồi chết đứng; sáng hôm sau, voi và nậm hoá đá, lời kể giải thích hình núi như voi bên nậm. Đây là tóm tắt truyện, không phải cách huấn luyện hay chăm sóc động vật.",
+          "source": "TQ6, tr. 14–15"
+        },
+        {
+          "id": "pac-ta-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq6-15-1.svg",
+              "caption": "Núi Pác Tạ",
+              "source": "TQ6",
+              "pdf": 15,
+              "bbox": [
+                296.04,
+                126.52,
+                483.64,
+                267.22
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-truyen",
+          "type": "question",
+          "text": "Đọc bản nguồn tr. 14–15: vì sao dùng voi trong sản xuất, chiến đấu; cách thuần dưỡng được kể thế nào; hình ảnh hoá thân cuối truyện gợi ý nghĩa gì? Nhận xét cốt truyện, yếu tố kì ảo, cách kể, ý nghĩa và trách nhiệm với quê hương. Không thực hành chi tiết cho voi uống rượu trong truyện.",
+          "source": "TQ6, tr. 16"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "tom-tat-ke",
+          "type": "question",
+          "text": "Tóm tắt theo sự kiện chính; thống kê truyện đã biết với tên, dân tộc, nguồn. Thi kể một truyện sinh động, giữ cốt truyện, nêu chi tiết thể hiện tình cảm với quê hương.",
+          "source": "TQ6, tr. 16"
+        },
+        {
+          "id": "thi-ke",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq6-16-1.svg",
+              "caption": "Minh hoạ thi kể chuyện",
+              "source": "TQ6",
+              "pdf": 16,
+              "bbox": [
+                280.69,
+                543.74,
+                483.28,
+                695.57
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "phieu-doc",
+          "type": "question",
+          "text": "Làm phiếu theo ba bước: chọn hình thức; ghi tên truyện, cộng đồng, tóm tắt, ý nghĩa và nguồn; trang trí, trưng bày, trao đổi phản hồi.",
+          "source": "TQ6, tr. 17"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-phieu",
+      "type": "order",
+      "q": "Xếp các bước làm phiếu đọc theo bài.",
+      "items": [
+        "Chọn hình thức trình bày",
+        "Ghi nội dung và nguồn",
+        "Trang trí, trưng bày, chia sẻ"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2"
+      ],
+      "source": "TQ6, tr. 17",
+      "explain": "Nội dung và nguồn cần rõ trước khi trưng bày."
+    },
+    {
+      "id": "quiz-hoa-than",
+      "type": "single",
+      "q": "Chi tiết voi và nậm hoá đá có vai trò gì?",
+      "options": [
+        "Lí giải dáng núi theo trí tưởng tượng dân gian",
+        "Là hướng dẫn nuôi voi khoa học",
+        "Thay mọi bằng chứng địa chất"
+      ],
+      "answer": 0,
+      "source": "TQ6, tr. 15–16",
+      "explain": "Đây là chi tiết kì ảo trong truyện."
+    }
+  ],
+  "assignment": {
+    "title": "Phiếu đọc truyện cổ",
+    "prompt": "Nộp phiếu có tên, nguồn, cộng đồng, tóm tắt, ý nghĩa; nếu kể sáng tạo, phân biệt lời em thêm với sự kiện của bản nguồn.",
+    "source": "TQ6, tr. 12–17",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq6-15-1.svg",
+    "caption": "Núi Pác Tạ",
+    "source": "TQ6",
+    "pdf": 15,
+    "bbox": [
+      296.04,
+      126.52,
+      483.64,
+      267.22
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ6.2",
+      "source_activity": "TQ6, tr. 12 · Kể tên truyện cổ em biết; ai kể hoặc em đọc ở đâu?",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ6.2",
+      "source_activity": "TQ6, tr. 14 · Nêu đặc điểm nội dung, nghệ thuật và ý nghĩa đối với cộng đồng; kể những cách sư",
+      "target": "kho-tang-truyen",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ6.2",
+      "source_activity": "TQ6, tr. 16 · Đọc bản nguồn tr. 14–15: vì sao dùng voi trong sản xuất, chiến đấu; cách thuần d",
+      "target": "doc-truyen",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ6.2",
+      "source_activity": "TQ6, tr. 16 · Tóm tắt theo sự kiện chính; thống kê truyện đã biết với tên, dân tộc, nguồn. Thi",
+      "target": "tom-tat-ke",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ6.2",
+      "source_activity": "TQ6, tr. 17 · Làm phiếu theo ba bước: chọn hình thức; ghi tên truyện, cộng đồng, tóm tắt, ý ng",
+      "target": "phieu-doc",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ]
+}

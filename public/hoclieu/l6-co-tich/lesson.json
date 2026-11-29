@@ -1,0 +1,232 @@
+{
+  "schema": 2,
+  "key": "l6-co-tich",
+  "grade": 6,
+  "title": "Cổ tích quê hương và ước mơ cuộc sống",
+  "topic_id": "L6-truyencodan",
+  "category": "",
+  "subtitle": "Khám phá yếu tố kì ảo, trí thông minh và ước mơ no ấm.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG6",
+      "unit": "HG6.4",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 6",
+      "pages": "34–39",
+      "pdf": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận diện cốt truyện, nhân vật, lời kể, yếu tố kì ảo; viết, kể lại và nêu bài học nhân văn.",
+          "source": "HG6, tr. 34–39"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Kể tên truyện cổ tích em biết ở địa phương, nêu ngắn gọn nội dung.",
+          "source": "HG6, tr. 34"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "noi-dung-co-tich",
+          "type": "p",
+          "text": "Cổ tích phản ánh ước mơ công bằng, ấm no, hạnh phúc; lí giải sự vật theo cách nghĩ dân gian, đề cao chăm chỉ, thật thà, nhân hậu, phê phán ích kỉ, gian ác. Nguồn giới thiệu Sự tích hoa tam giác mạch, Mồ côi và nàng tiên, Sự tích cầu vồng, Sự tích cây lúa, Người hoá vượn, Cáo và châu chấu, Gà và vịt, Cẩu Khây, Nàng Bioóc Cót.",
+          "source": "HG6, tr. 34–35"
+        },
+        {
+          "id": "hinh-thuc",
+          "type": "p",
+          "text": "Sự việc thường theo quan hệ trước – sau, nguyên nhân – kết quả; nhân vật đối lập thiện – ác hoặc khác nhau về hoàn cảnh, phẩm chất. Lời mở truyện đưa người nghe về thời gian xa xưa; yếu tố kì ảo như tiên giúp đỡ, con vật nói được làm câu chuyện hấp dẫn. Không coi đặc điểm thường gặp là điều bắt buộc mọi truyện phải giống nhau.",
+          "source": "HG6, tr. 35"
+        },
+        {
+          "id": "tam-giac-mach-truyen",
+          "type": "p",
+          "text": "Bản do Ngọc Quảng kể lại có Tiên Gạo, Tiên Ngô gieo hạt cho con người, phần mày hạt còn lại được đổ vào khe núi. Khi dân bản hết lương thực giữa hai vụ, họ tìm thấy loài cây hoa nhỏ, hạt ăn được, từ đó thoát đói. Truyện gắn tên tam giác mạch với dáng lá, hạt và sự tích nguồn gốc, gửi gắm lòng biết ơn, ước vọng no ấm.",
+          "source": "HG6, tr. 35–36"
+        },
+        {
+          "id": "hoa",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg6-36-1.svg",
+              "caption": "Hoa tam giác mạch trong tư liệu",
+              "source": "HG6",
+              "pdf": 36,
+              "bbox": [
+                58.13,
+                376.91,
+                472.95,
+                623.09
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-truyen",
+          "type": "question",
+          "text": "Đọc bản ở tr. 35–36: kể sự vật, sự việc, nhân vật; chia phần, đặt tên phần; tìm chi tiết thể hiện ước mơ no ấm. Theo truyện, tên cây được giải thích thế nào? Chỉ ra chi tiết kì ảo và tác dụng.",
+          "source": "HG6, tr. 37"
+        },
+        {
+          "id": "truyen-va-sinh-hoc",
+          "type": "source_note",
+          "text": "Cây mọc từ mày lúa, mày ngô là cách lí giải trong cổ tích, không phải kiến thức sinh học về nguồn gốc loài. Khung thông tin lễ hội trong sách là tư liệu ở thời điểm biên soạn; muốn tham quan cần thông báo tổ chức mới.",
+          "source": "HG6, tr. 35–37"
+        },
+        {
+          "id": "cao-chau-chau",
+          "type": "p",
+          "text": "Truyện đọc thêm do Phạm Thu Yến tuyển chọn kể châu chấu cánh còn ướt gặp cáo định ăn thịt. Nó bình tĩnh kéo dài cuộc chờ, khiến cáo tưởng sẽ có thêm mồi; khi cánh khô, châu chấu thoát được. Sự đối lập nhỏ – lớn, bình tĩnh – tham lam làm nổi trí thông minh và kết thúc bất ngờ.",
+          "source": "HG6, tr. 38–39"
+        },
+        {
+          "id": "doc-them",
+          "type": "question",
+          "text": "Đọc bản nguồn: đối lập giữa cáo và châu chấu là gì? Mỗi lời châu chấu nói nhằm mục đích nào? Nhận xét kết thúc và ý nghĩa; nói điều em thích rồi kể bằng lời châu chấu.",
+          "source": "HG6, tr. 39"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "ke-tam-giac-mach",
+          "type": "question",
+          "text": "Viết bài kể lại Sự tích hoa tam giác mạch. Thử kể từ lời của loài hoa, chọn giọng, cảm xúc, hình ảnh, đạo cụ và cử chỉ phù hợp; ghi rõ đây là cách kể nhập vai của em.",
+          "source": "HG6, tr. 38"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "suu-tam",
+          "type": "question",
+          "text": "Chọn sưu tầm 1–2 cổ tích, kể cho người thân, hoặc làm dự án minh hoạ bằng 1–2 tranh cho mỗi truyện; ghi tên truyện, nguồn, người kể, tác giả tranh.",
+          "source": "HG6, tr. 38"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-ki-ao",
+      "type": "single",
+      "q": "Chi tiết nào thuộc yếu tố kì ảo trong truyện nguồn?",
+      "options": [
+        "Tiên gieo hạt mang sự sống",
+        "Người dân cần lương thực",
+        "Một cây có lá và hạt"
+      ],
+      "answer": 0,
+      "source": "HG6, tr. 35–36",
+      "explain": "Sự giúp đỡ của tiên thuộc thế giới tưởng tượng dân gian."
+    },
+    {
+      "id": "quiz-cach-doc",
+      "type": "tf",
+      "q": "Đọc cổ tích như thế nào?",
+      "items": [
+        "Phân biệt cách lí giải dân gian với sinh học.",
+        "Mọi câu chuyện con vật nói được đều là sự kiện thực."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "HG6, tr. 35–39",
+      "explain": "Hiểu giá trị nghệ thuật và nhân văn, không biến yếu tố kì ảo thành khoa học."
+    }
+  ],
+  "assignment": {
+    "title": "Bài kể cổ tích",
+    "prompt": "Nộp bài kể hoặc minh hoạ có chú giải, nguồn, sự kiện chính và cảm nhận; nếu nhập vai, ghi rõ cách kể sáng tạo.",
+    "source": "HG6, tr. 34–39",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg6-36-1.svg",
+    "caption": "Hoa tam giác mạch trong tư liệu",
+    "source": "HG6",
+    "pdf": 36,
+    "bbox": [
+      58.13,
+      376.91,
+      472.95,
+      623.09
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG6.4",
+      "source_activity": "HG6, tr. 34 · Kể tên truyện cổ tích em biết ở địa phương, nêu ngắn gọn nội dung.",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG6.4",
+      "source_activity": "HG6, tr. 37 · Đọc bản ở tr. 35–36: kể sự vật, sự việc, nhân vật; chia phần, đặt tên phần; tìm ",
+      "target": "doc-truyen",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG6.4",
+      "source_activity": "HG6, tr. 39 · Đọc bản nguồn: đối lập giữa cáo và châu chấu là gì? Mỗi lời châu chấu nói nhằm m",
+      "target": "doc-them",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG6.4",
+      "source_activity": "HG6, tr. 38 · Viết bài kể lại Sự tích hoa tam giác mạch. Thử kể từ lời của loài hoa, chọn giọn",
+      "target": "ke-tam-giac-mach",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG6.4",
+      "source_activity": "HG6, tr. 38 · Chọn sưu tầm 1–2 cổ tích, kể cho người thân, hoặc làm dự án minh hoạ bằng 1–2 tr",
+      "target": "suu-tam",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ]
+}

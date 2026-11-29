@@ -1,0 +1,304 @@
+{
+  "schema": 2,
+  "key": "l6-chinh-quyen",
+  "grade": 6,
+  "title": "Chính quyền địa phương và việc chung của người dân",
+  "topic_id": "L6-chinhquyen",
+  "category": "",
+  "subtitle": "Hiểu chính quyền qua vai trò và những việc gần gũi với gia đình.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ6",
+      "unit": "TQ6.8",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 6",
+      "pages": "63–70",
+      "pdf": [
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Phân biệt vai trò HĐND, UBND; tìm đúng cơ quan, thủ tục đã công bố; tham gia việc chung và thực hiện trách nhiệm công dân.",
+          "source": "TQ6, tr. 63–70"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Kể tên xã, phường hiện tại em biết và việc gia đình từng liên hệ chính quyền. Những tên huyện, thị trấn nào em gặp trong sách là tên của cơ cấu cũ?",
+          "source": "TQ6, tr. 63"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "hai-cap",
+          "type": "updated_evidence",
+          "title": "🏛️ Đối chiếu mô hình chính quyền hiện nay",
+          "text": "Điều 1 Luật 72/2025/QH15 tổ chức đơn vị hành chính thành cấp tỉnh và cấp xã; cấp xã gồm xã, phường, đặc khu. Ở Tuyên Quang, Nghị quyết 1684 xác định 117 xã và 7 phường. Sơ đồ có huyện, thị trấn trong sách chỉ dùng đối chiếu lịch sử, không trình bày như mô hình đang vận hành.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-so-72-2025-qh15-to-chuc-chinh-quyen-dia-phuong-119250618161434371.htm",
+          "source_name": "Luật 72/2025/QH15, Điều 1; Nghị quyết 1684/NQ-UBTVQH15",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "hai-co-quan",
+          "type": "table",
+          "head": [
+            "Cơ quan",
+            "Vai trò để phân biệt"
+          ],
+          "rows": [
+            [
+              "Hội đồng nhân dân",
+              "Đại biểu do cử tri địa phương bầu; đại diện ý chí, nguyện vọng Nhân dân, quyết định việc quan trọng và giám sát theo luật."
+            ],
+            [
+              "Uỷ ban nhân dân",
+              "Do HĐND cùng cấp bầu; cơ quan chấp hành HĐND, cơ quan hành chính nhà nước ở địa phương, tổ chức thi hành pháp luật và nghị quyết theo luật."
+            ]
+          ],
+          "source": "Luật 72/2025/QH15, Điều 5–6"
+        },
+        {
+          "id": "tu-lieu-chinh-quyen",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq6-63-1.svg",
+              "caption": "Trụ sở tại An Tường trong sách gốc, trước sắp xếp",
+              "source": "TQ6",
+              "pdf": 63,
+              "bbox": [
+                228.42,
+                498.39,
+                481.26,
+                651.53
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq6-64-1.svg",
+              "caption": "Cử tri tham gia bầu cử trong tư liệu",
+              "source": "TQ6",
+              "pdf": 64,
+              "bbox": [
+                273.95,
+                100.43,
+                482.93,
+                270.03
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq6-64-2.svg",
+              "caption": "Người dân làm thủ tục trong tư liệu",
+              "source": "TQ6",
+              "pdf": 64,
+              "bbox": [
+                273.79,
+                368.34,
+                482.99,
+                538.17
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "cong-viec",
+          "type": "p",
+          "text": "Người dân có thể liên hệ về hộ tịch, chứng thực và các dịch vụ công theo thủ tục công bố; HĐND quyết nghị, giám sát, UBND tổ chức thực hiện trong phạm vi thẩm quyền. Không suy từ cụm “quản lí mọi lĩnh vực” rằng UBND trực tiếp làm mọi việc hoặc thay chức năng công an, toà án và cơ quan chuyên môn.",
+          "source": "TQ6, tr. 64–67; Luật 72/2025/QH15, Điều 5–6"
+        },
+        {
+          "id": "so-do-cu",
+          "type": "source_note",
+          "text": "Sơ đồ ban, ngành ở TQ6 tr. 65 phản ánh mô hình biên soạn cũ. Không tái sử dụng làm sơ đồ tổ chức hiện hành; khi tìm hiểu cơ quan, phòng, trung tâm của xã hiện tại, tra văn bản tổ chức và phân công đã công bố của địa phương.",
+          "source": "TQ6, tr. 65"
+        },
+        {
+          "id": "cu-tru-cap-nhat",
+          "type": "updated_evidence",
+          "title": "🔎 Tình huống cư trú cần cập nhật",
+          "text": "Sổ hộ khẩu, sổ tạm trú giấy đã hết giá trị sử dụng từ 1/1/2023. Câu hỏi yêu cầu có sổ hộ khẩu ở TQ6 tr. 68 không còn phù hợp; chuyển thành tìm hiểu thông tin cư trú và thủ tục đăng kí đang được công bố. Không dùng đáp án cũ gán việc nhập hộ khẩu cho UBND như một hướng dẫn hiện hành.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/chinh-thuc-bo-so-ho-khau-so-tam-tru-119230102095852434.htm",
+          "source_name": "Cổng thông tin Chính phủ – đối chiếu Điều 38 Luật Cư trú",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "trach-nhiem",
+          "type": "p",
+          "text": "Tôn trọng, thực hiện quy định pháp luật; tham gia việc chung phù hợp, bảo vệ quyền lợi hợp pháp, nêu ý kiến và phản ánh đúng nơi. Không bao che hành vi vi phạm, đồng thời không tự kết tội hay công khai thông tin cá nhân chưa kiểm chứng.",
+          "source": "TQ6, tr. 66"
+        },
+        {
+          "id": "phan-biet",
+          "type": "question",
+          "text": "Dựa Điều 5–6, phân loại đặc điểm quyết nghị, giám sát, cơ quan hành chính, tổ chức thi hành; phân biệt cử tri bầu đại biểu HĐND với HĐND bầu UBND. Không yêu cầu học thuộc cơ cấu ban, ngành cũ.",
+          "source": "TQ6, tr. 66; Luật 72/2025/QH15"
+        },
+        {
+          "id": "tim-thu-tuc",
+          "type": "question",
+          "text": "Với khai sinh, trích lục, chứng thực, kết hôn, cư trú và nghĩa vụ quân sự trong các câu hỏi tr. 67–68: tra đúng tên thủ tục, cơ quan giải quyết, điều kiện và hồ sơ được công bố. Mất bản chính khai sinh không tự đồng nghĩa phải đăng kí lại khai sinh; phân biệt yêu cầu trích lục với đăng kí lại theo hồ sơ thực tế.",
+          "source": "TQ6, tr. 67–69"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "phieu-dich-vu",
+          "type": "question",
+          "text": "Chọn thủ tục gần gũi, ghi tên, cơ quan, nguồn công bố, ngày tra cứu, giấy tờ cần theo nguồn, cách nộp, nhận kết quả. Tờ sơ yếu lí lịch ở nguồn chỉ là mẫu minh hoạ cũ, không bắt mọi thủ tục phải dùng cùng hồ sơ.",
+          "source": "TQ6, tr. 68–69"
+        },
+        {
+          "id": "bon-tinh-huong",
+          "type": "question",
+          "text": "Thảo luận bốn tình huống tr. 70: bò đi lạc cần báo và phối hợp trả người có quyền; xác nhận sơ yếu lí lịch cần làm rõ là chứng thực chữ kí hay xác nhận nội dung; nghĩa vụ quân sự phải theo quyết định hợp pháp, điều kiện hoãn, miễn cần căn cứ, không tự trốn tránh; phòng chống thiên tai có vai trò quyết định, giám sát và tổ chức thực hiện của các cơ quan, không đơn giản phủ nhận mọi vai trò của HĐND.",
+          "source": "TQ6, tr. 70"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "lien-he",
+          "type": "question",
+          "text": "Ghi việc gia đình đã giải quyết và cơ quan tương ứng; phỏng vấn người lớn về điều thuận tiện, điều chưa rõ khi liên hệ chính quyền, không thu hoặc công khai giấy tờ cá nhân của người khác.",
+          "source": "TQ6, tr. 69–70"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-ghep-co-quan",
+      "type": "match",
+      "q": "Ghép vai trò theo Điều 5–6 Luật 72/2025/QH15.",
+      "items": [
+        "HĐND",
+        "UBND"
+      ],
+      "choices": [
+        "Cơ quan hành chính, tổ chức thi hành",
+        "Quyết định việc quan trọng, giám sát"
+      ],
+      "answer": [
+        "1",
+        "0"
+      ],
+      "source": "Luật 72/2025/QH15, Điều 5–6",
+      "explain": "Phân biệt chức năng, không tách rời quan hệ giữa hai cơ quan."
+    },
+    {
+      "id": "quiz-nguon-thu-tuc",
+      "type": "tf",
+      "q": "Đọc nguồn thủ tục hành chính.",
+      "items": [
+        "Cần kiểm tra quy định, cơ quan theo thời điểm hiện tại.",
+        "Có thể dùng mọi đáp án về hộ khẩu giấy trong sách cũ."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "TQ6, tr. 68; Điều 38 Luật Cư trú",
+      "explain": "Không dùng nội dung đã lỗi thời làm hướng dẫn."
+    }
+  ],
+  "assignment": {
+    "title": "Phiếu tìm hiểu dịch vụ công",
+    "prompt": "Nộp phiếu có nguồn, ngày tra cứu, đúng tên thủ tục và cơ quan; phần tình huống mở do giáo viên nhận xét, không kết luận pháp lí chỉ từ từ khoá.",
+    "source": "TQ6, tr. 63–70",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq6-63-1.svg",
+    "caption": "Trụ sở tại An Tường trong sách gốc, trước sắp xếp",
+    "source": "TQ6",
+    "pdf": 63,
+    "bbox": [
+      228.42,
+      498.39,
+      481.26,
+      651.53
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ6.8",
+      "source_activity": "TQ6, tr. 63 · Kể tên xã, phường hiện tại em biết và việc gia đình từng liên hệ chính quyền. Nh",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ6.8",
+      "source_activity": "TQ6, tr. 66; Luật 72/2025/QH15 · Dựa Điều 5–6, phân loại đặc điểm quyết nghị, giám sát, cơ quan hành chính, tổ ch",
+      "target": "phan-biet",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ6.8",
+      "source_activity": "TQ6, tr. 67–69 · Với khai sinh, trích lục, chứng thực, kết hôn, cư trú và nghĩa vụ quân sự trong ",
+      "target": "tim-thu-tuc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ6.8",
+      "source_activity": "TQ6, tr. 68–69 · Chọn thủ tục gần gũi, ghi tên, cơ quan, nguồn công bố, ngày tra cứu, giấy tờ cần",
+      "target": "phieu-dich-vu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ6.8",
+      "source_activity": "TQ6, tr. 70 · Thảo luận bốn tình huống tr. 70: bò đi lạc cần báo và phối hợp trả người có quyề",
+      "target": "bon-tinh-huong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ6.8",
+      "source_activity": "TQ6, tr. 69–70 · Ghi việc gia đình đã giải quyết và cơ quan tương ứng; phỏng vấn người lớn về điề",
+      "target": "lien-he",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Bỏ yêu cầu sổ hộ khẩu giấy, không tái bản sơ đồ ban ngành cũ như mô hình hiện hành."
+  ]
+}

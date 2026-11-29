@@ -1,0 +1,381 @@
+{
+  "schema": 2,
+  "key": "l6-thien-nhien",
+  "grade": 6,
+  "title": "Điều kiện tự nhiên và sử dụng tài nguyên",
+  "topic_id": "L6-thiennhien",
+  "category": "",
+  "subtitle": "Hiểu tự nhiên theo phạm vi dữ liệu, tìm cách sử dụng bền vững.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ6",
+      "unit": "TQ6.6",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 6",
+      "pages": "40–46",
+      "pdf": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Đọc địa hình, khí hậu, nước, đất, sinh vật, khoáng sản; phân tích thuận lợi, khó khăn và đề xuất sử dụng hợp lí.",
+          "source": "TQ6, tr. 40–46"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Lập sơ đồ các yếu tố tự nhiên, giải thích quan hệ giữa hai yếu tố em biết.",
+          "source": "TQ6, tr. 40"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "pham-vi",
+          "type": "source_note",
+          "text": "Bài này phát triển nội dung tự nhiên từ sách Tuyên Quang cũ; các phân vùng, chiều dài sông trong tỉnh, số liệu khí hậu, trữ lượng trong nguồn không mặc định áp cho toàn tỉnh sau hợp nhất.",
+          "source": "TQ6, tr. 40–46"
+        },
+        {
+          "id": "dia-hinh",
+          "type": "p",
+          "text": "Trong phạm vi nguồn, địa hình nghiêng từ bắc – tây bắc xuống nam – đông nam, núi có cấu trúc cánh cung và chia cắt. Vùng phía bắc nhiều núi, thung lũng; trung tâm thấp hơn với dải đất ven sông; phía nam có đồi bát úp, cánh đồng trung du. Núi Cham Chu là ví dụ cao trong vùng nguồn, không phải đỉnh cao nhất toàn tỉnh mới.",
+          "source": "TQ6, tr. 40–41"
+        },
+        {
+          "id": "dia-hinh-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq6-41-1.svg",
+              "caption": "Cảnh sắc Lâm Bình trong nguồn",
+              "source": "TQ6",
+              "pdf": 41,
+              "bbox": [
+                279.09,
+                100.14,
+                482.77,
+                248.54
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq6-41-2.svg",
+              "caption": "Núi Cham Chu",
+              "source": "TQ6",
+              "pdf": 41,
+              "bbox": [
+                56.69,
+                299.29,
+                281.69,
+                451.17
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq6-41-3.svg",
+              "caption": "Cánh đồng Hoàng Khai, nay thuộc phường An Tường",
+              "source": "TQ6",
+              "pdf": 41,
+              "bbox": [
+                279.09,
+                520.11,
+                482.73,
+                668.56
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoang-khai",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Hoàng Khai trong chú thích cánh đồng nay thuộc phường An Tường. Những tên vùng huyện ở phân chia địa hình sách chỉ phạm vi trước sáp nhập, không thay bằng xã cùng tên.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, khoản 108",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "hoi-dia-hinh",
+          "type": "question",
+          "text": "Đọc bản đồ nguồn, kể dạng địa hình, hướng nghiêng, dãy núi, đỉnh cao; phân biệt đặc điểm chung và ví dụ.",
+          "source": "TQ6, tr. 41"
+        },
+        {
+          "id": "khi-hau",
+          "type": "p",
+          "text": "Khí hậu nhiệt đới ẩm gió mùa, mùa hè nóng, ẩm, nhiều mưa; đông lạnh, ít mưa. Nguồn giai đoạn 2015–2019 nêu nhiệt độ trung bình năm 24,54°C, lượng mưa 1.789 mm, ẩm trên 80%; giữ nguyên giai đoạn, phạm vi, không gọi là dự báo hay số đo mới.",
+          "source": "TQ6, tr. 42"
+        },
+        {
+          "id": "bieu-do",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq6-42-1.svg",
+              "caption": "Biểu đồ nhiệt độ, lượng mưa giai đoạn 2015–2019 của địa bàn nguồn",
+              "source": "TQ6",
+              "pdf": 42,
+              "bbox": [
+                228.61,
+                199.19,
+                501.61,
+                385.04
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-bieu-do",
+          "type": "question",
+          "text": "Từ biểu đồ hình 6.4, lập hai bảng tháng, giá trị cao nhất/thấp nhất của nhiệt và mưa; nêu đặc điểm khí hậu. Nếu hình không đủ rõ để đọc số lẻ, mở trang đối chiếu, không đoán.",
+          "source": "TQ6, tr. 42"
+        },
+        {
+          "id": "song-nuoc",
+          "type": "p",
+          "text": "Lô, Gâm, Phó Đáy cùng sông suối nhỏ tạo mạng nước; lòng sông vùng núi dốc, mùa lũ nước tập trung nhanh. Các độ dài 145, 110, 81 km lần lượt trong nguồn là đoạn thuộc phạm vi tỉnh cũ, không phải tổng chiều dài sông hoặc đoạn tỉnh mới. Nước khoáng Mỹ Lâm, Bình Ca là những ví dụ tài nguyên nguồn nước.",
+          "source": "TQ6, tr. 43"
+        },
+        {
+          "id": "song",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq6-43-1.svg",
+              "caption": "Sông Gâm trong tư liệu",
+              "source": "TQ6",
+              "pdf": 43,
+              "bbox": [
+                273.3,
+                144.86,
+                481.89,
+                269.27
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "dat-sinh-vat",
+          "type": "p",
+          "text": "Đất feralit và phù sa ven sông suối là những nhóm chính, ngoài ra có đất mùn, nâu vàng và các nhóm khác. Rừng thay đổi theo độ cao, có rừng tự nhiên, thứ sinh, rừng trồng; cây trồng rừng được kể gồm mỡ, keo, bồ đề, bạch đàn. Mô tả động vật suy giảm và phân bố trong sách cần kiểm chứng trước khi kết luận hiện trạng từng loài.",
+          "source": "TQ6, tr. 43–44"
+        },
+        {
+          "id": "sinh-vat",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq6-44-1.svg",
+              "caption": "Thực vật rừng đặc dụng Cham Chu",
+              "source": "TQ6",
+              "pdf": 44,
+              "bbox": [
+                57.87,
+                105.03,
+                249.21,
+                241.96
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq6-44-2.svg",
+              "caption": "Tắc kè",
+              "source": "TQ6",
+              "pdf": 44,
+              "bbox": [
+                266.15,
+                105.28,
+                480.85,
+                240.83
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khoang-san",
+          "type": "p",
+          "text": "Nguồn kể barit, mangan, antimoan, đất sét, đá vôi; quy mô và điều kiện khai thác khác nhau. Tiềm năng nguyên liệu không có nghĩa được khai thác tuỳ tiện; sử dụng tài nguyên phải gắn bảo vệ môi trường, nước, cảnh quan. Các ước lượng trữ lượng trong sách là dữ liệu nguồn, không tự cộng hoặc coi là kết quả thăm dò mới.",
+          "source": "TQ6, tr. 44"
+        },
+        {
+          "id": "ban-do-tu-nhien",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq6-45-1.svg",
+              "caption": "Bản đồ tự nhiên Tuyên Quang trước sáp nhập",
+              "source": "TQ6",
+              "pdf": 45,
+              "bbox": [
+                42.77,
+                89.42,
+                489.77,
+                682.53
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "tong-hop",
+          "type": "question",
+          "text": "Kể sông, hồ, loại đất, sinh vật, khoáng sản; tìm trên bản đồ các đỉnh, sông, hồ, mỏ trong nguồn. Nêu thuận lợi, khó khăn cho nông nghiệp, thuỷ điện, giao thông, vật liệu xây dựng, du lịch; kể tác động tích cực, tiêu cực của người dân.",
+          "source": "TQ6, tr. 43–46"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "bang-tac-dong",
+          "type": "question",
+          "text": "Đọc các nhận định tr. 46, chọn ý phù hợp đúng phạm vi nguồn và giải thích; lập bảng tác động tích cực, tiêu cực, ví dụ trồng rừng và canh tác quá mức. Không dùng đặc điểm vùng phía nam nguồn để mô tả vùng cao núi đá phía bắc tỉnh mới.",
+          "source": "TQ6, tr. 46"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "the-manh",
+          "type": "question",
+          "text": "Chọn một điều kiện tự nhiên hoặc tài nguyên nơi em sống, tìm nguồn và giải thích thế mạnh, hạn chế; đề xuất hoạt động sử dụng hợp lí, bảo vệ môi trường phù hợp tuổi, vận động người khác tham gia.",
+          "source": "TQ6, tr. 46"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-khi-hau",
+      "type": "single",
+      "q": "Biểu đồ trong bài phản ánh giai đoạn nào?",
+      "options": [
+        "2015–2019 của địa bàn nguồn",
+        "Dự báo ngày mai",
+        "Toàn tỉnh mới trong mọi năm"
+      ],
+      "answer": 0,
+      "source": "TQ6, tr. 42",
+      "explain": "Giữ thời gian, phạm vi số liệu."
+    },
+    {
+      "id": "quiz-tai-nguyen",
+      "type": "multiple",
+      "q": "Yếu tố nào được bài giới thiệu như tài nguyên?",
+      "options": [
+        "Đất",
+        "Nước",
+        "Khoáng sản"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "TQ6, tr. 43–44",
+      "explain": "Cần sử dụng hợp lí và bảo vệ các nguồn tài nguyên."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ thế mạnh tự nhiên",
+    "prompt": "Nộp bảng hoặc bài giới thiệu một thế mạnh địa phương, nguồn, thời điểm, tác động, cách bảo vệ và việc em có thể làm.",
+    "source": "TQ6, tr. 40–46",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq6-41-1.svg",
+    "caption": "Cảnh sắc Lâm Bình trong nguồn",
+    "source": "TQ6",
+    "pdf": 41,
+    "bbox": [
+      279.09,
+      100.14,
+      482.77,
+      248.54
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ6.6",
+      "source_activity": "TQ6, tr. 40 · Lập sơ đồ các yếu tố tự nhiên, giải thích quan hệ giữa hai yếu tố em biết.",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ6.6",
+      "source_activity": "TQ6, tr. 41 · Đọc bản đồ nguồn, kể dạng địa hình, hướng nghiêng, dãy núi, đỉnh cao; phân biệt ",
+      "target": "hoi-dia-hinh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ6.6",
+      "source_activity": "TQ6, tr. 42 · Từ biểu đồ hình 6.4, lập hai bảng tháng, giá trị cao nhất/thấp nhất của nhiệt và",
+      "target": "doc-bieu-do",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ6.6",
+      "source_activity": "TQ6, tr. 43–46 · Kể sông, hồ, loại đất, sinh vật, khoáng sản; tìm trên bản đồ các đỉnh, sông, hồ,",
+      "target": "tong-hop",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ6.6",
+      "source_activity": "TQ6, tr. 46 · Đọc các nhận định tr. 46, chọn ý phù hợp đúng phạm vi nguồn và giải thích; lập b",
+      "target": "bang-tac-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ6.6",
+      "source_activity": "TQ6, tr. 46 · Chọn một điều kiện tự nhiên hoặc tài nguyên nơi em sống, tìm nguồn và giải thích",
+      "target": "the-manh",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "questions": [
+    {
+      "id": "quiz-da-dang",
+      "type": "multiple",
+      "q": "Đa dạng sinh học bao gồm mức độ nào?",
+      "options": [
+        "Gen",
+        "Loài",
+        "Hệ sinh thái"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "TQ6, tr. 84",
+      "explain": "Cần nhìn đa dạng ở nhiều mức."
+    },
+    {
+      "id": "quiz-so-lieu",
+      "type": "tf",
+      "q": "Sử dụng số liệu bảo tồn.",
+      "items": [
+        "Cần ghi thời kì của hồ sơ nguồn.",
+        "Định hướng đến 2030 nghĩa mọi số liệu đều được khảo sát năm 2026."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "TQ6, tr. 73,75",
+      "explain": "Thời hạn định hướng khác thời điểm điều tra."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "questions": [
+    {
+      "id": "quiz-che",
+      "type": "order",
+      "q": "Xếp phần việc chế biến chè xanh theo nguồn.",
+      "items": [
+        "Để héo nhẹ",
+        "Diệt men",
+        "Vò",
+        "Sao hoặc sấy khô",
+        "Lên hương",
+        "Đóng gói"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "source": "TQ6, tr. 50",
+      "explain": "Chỉ xét quy trình chè xanh được nguồn mô tả."
+    },
+    {
+      "id": "quiz-phat-trien",
+      "type": "multiple",
+      "q": "Biện pháp nào góp phần phát triển bền vững nghề?",
+      "options": [
+        "Truyền nghề",
+        "Kiểm soát chất lượng và môi trường",
+        "Tự gắn nhãn chứng nhận chưa được cấp"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG6, tr. 60–69; TQ6, tr. 47–62",
+      "explain": "Kĩ năng, chất lượng, nguồn gốc và môi trường cần đi cùng nhau."
+    }
+  ]
+}

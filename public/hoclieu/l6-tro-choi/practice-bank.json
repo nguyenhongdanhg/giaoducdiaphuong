@@ -1,0 +1,42 @@
+{
+  "questions": [
+    {
+      "id": "quiz-ghep-tro-choi",
+      "type": "match",
+      "q": "Ghép trò với dụng cụ tiêu biểu.",
+      "items": [
+        "Ô ăn quan",
+        "Đánh yến",
+        "Ném còn"
+      ],
+      "choices": [
+        "Quả còn",
+        "Bàn ô và quân",
+        "Quả yến, vợt"
+      ],
+      "answer": [
+        "1",
+        "2",
+        "0"
+      ],
+      "source": "TQ6, tr. 19–21",
+      "explain": "Mỗi dụng cụ giúp nhận diện cách chơi."
+    },
+    {
+      "id": "quiz-hop-tac",
+      "type": "multiple",
+      "q": "Điều nào nên làm khi chơi?",
+      "options": [
+        "Thống nhất luật",
+        "Tôn trọng người cùng chơi",
+        "Tiếp tục dù có nguy cơ chấn thương"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ6, tr. 23",
+      "explain": "Tôn trọng luật và điều kiện an toàn."
+    }
+  ]
+}

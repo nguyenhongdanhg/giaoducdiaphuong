@@ -1,0 +1,38 @@
+{
+  "questions": [
+    {
+      "id": "quiz-ghep-co-quan",
+      "type": "match",
+      "q": "Ghép vai trò theo Điều 5–6 Luật 72/2025/QH15.",
+      "items": [
+        "HĐND",
+        "UBND"
+      ],
+      "choices": [
+        "Cơ quan hành chính, tổ chức thi hành",
+        "Quyết định việc quan trọng, giám sát"
+      ],
+      "answer": [
+        "1",
+        "0"
+      ],
+      "source": "Luật 72/2025/QH15, Điều 5–6",
+      "explain": "Phân biệt chức năng, không tách rời quan hệ giữa hai cơ quan."
+    },
+    {
+      "id": "quiz-nguon-thu-tuc",
+      "type": "tf",
+      "q": "Đọc nguồn thủ tục hành chính.",
+      "items": [
+        "Cần kiểm tra quy định, cơ quan theo thời điểm hiện tại.",
+        "Có thể dùng mọi đáp án về hộ khẩu giấy trong sách cũ."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "TQ6, tr. 68; Điều 38 Luật Cư trú",
+      "explain": "Không dùng nội dung đã lỗi thời làm hướng dẫn."
+    }
+  ]
+}

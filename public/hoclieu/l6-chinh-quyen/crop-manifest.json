@@ -1,0 +1,44 @@
+{
+  "lesson": "l6-chinh-quyen",
+  "images": [
+    {
+      "path": "assets/tq6-63-1.svg",
+      "caption": "Trụ sở tại An Tường trong sách gốc, trước sắp xếp",
+      "source": "TQ6",
+      "pdf": 63,
+      "bbox": [
+        228.42,
+        498.39,
+        481.26,
+        651.53
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq6-64-1.svg",
+      "caption": "Cử tri tham gia bầu cử trong tư liệu",
+      "source": "TQ6",
+      "pdf": 64,
+      "bbox": [
+        273.95,
+        100.43,
+        482.93,
+        270.03
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq6-64-2.svg",
+      "caption": "Người dân làm thủ tục trong tư liệu",
+      "source": "TQ6",
+      "pdf": 64,
+      "bbox": [
+        273.79,
+        368.34,
+        482.99,
+        538.17
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

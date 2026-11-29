@@ -1,0 +1,83 @@
+{
+  "lesson": "l6-am-thuc",
+  "images": [
+    {
+      "path": "assets/hg6-42-1.svg",
+      "caption": "Cơm lam Bắc Mê",
+      "source": "HG6",
+      "pdf": 42,
+      "bbox": [
+        60.12,
+        227.55,
+        471.38,
+        369.39
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg6-43-2.svg",
+      "caption": "Thắng cố của người Mông trong tư liệu",
+      "source": "HG6",
+      "pdf": 43,
+      "bbox": [
+        340.67,
+        263.18,
+        498.03,
+        385.46
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg6-44-1.svg",
+      "caption": "Thịt trâu gác bếp",
+      "source": "HG6",
+      "pdf": 44,
+      "bbox": [
+        144.88,
+        38.27,
+        386.62,
+        194.24
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg6-44-2.svg",
+      "caption": "Thắng dền",
+      "source": "HG6",
+      "pdf": 44,
+      "bbox": [
+        137.05,
+        504.0,
+        394.57,
+        682.77
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg6-45-1.svg",
+      "caption": "Sơ đồ chế biến bánh tam giác mạch trong sách",
+      "source": "HG6",
+      "pdf": 45,
+      "bbox": [
+        67.09,
+        108.15,
+        478.58,
+        377.19
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg6-43-1.svg",
+      "caption": "Cháo ấu tẩu – tư liệu văn hoá",
+      "source": "HG6",
+      "pdf": 43,
+      "bbox": [
+        340.85,
+        77.27,
+        502.12,
+        229.54
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

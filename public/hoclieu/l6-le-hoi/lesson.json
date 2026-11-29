@@ -1,0 +1,310 @@
+{
+  "schema": 2,
+  "key": "l6-le-hoi",
+  "grade": 6,
+  "title": "Lễ hội và đời sống cộng đồng",
+  "topic_id": "L6-lehoi",
+  "category": "",
+  "subtitle": "Tìm hiểu lễ hội qua nguồn gốc, hoạt động và cộng đồng thực hành.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ6",
+      "unit": "TQ6.1",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 6",
+      "pages": "6–11",
+      "pdf": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Trình bày nguồn gốc, thời gian, hoạt động và ý nghĩa của những lễ hội tiêu biểu; đề xuất hành vi bảo tồn.",
+          "source": "TQ6, tr. 6–11"
+        },
+        {
+          "id": "anh-mo-dau",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq6-6-1.svg",
+              "caption": "Lễ hội Lồng tồng của người Tày trong tư liệu",
+              "source": "TQ6",
+              "pdf": 6,
+              "bbox": [
+                55.66,
+                515.27,
+                264.63,
+                653.52
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq6-6-2.svg",
+              "caption": "Lễ hội Nhảy lửa của người Pà Thẻn trong tư liệu",
+              "source": "TQ6",
+              "pdf": 6,
+              "bbox": [
+                274.96,
+                514.53,
+                481.89,
+                653.48
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Nhận diện Lồng tồng, Nhảy lửa trong ảnh; kể lễ hội em đã biết hoặc tham dự, phân biệt cảm nhận với thông tin lịch sử.",
+          "source": "TQ6, tr. 6"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "vai-tro",
+          "type": "p",
+          "text": "Lễ hội gắn lao động, tưởng nhớ người có công, tín ngưỡng, sáng tạo và giao lưu văn hoá. Có lễ hội truyền thống lâu đời và lễ hội văn hoá hình thành gần đây. Nguồn kể Thành Tuyên, Chùa Hang, ba đền Hạ – Thượng – Ỷ La, đình Giếng Tanh, Lồng tồng, Nhảy lửa, Động Tiên, Cầu may – Cầu mùa ở Tân Trào; danh sách là ví dụ trong phạm vi sách, không phải toàn bộ lễ hội tỉnh mới.",
+          "source": "TQ6, tr. 7"
+        },
+        {
+          "id": "gieng-tanh",
+          "type": "p",
+          "text": "Lễ hội đình Giếng Tanh gắn với cộng đồng Cao Lan, ngày mồng 10 tháng Giêng âm lịch theo lịch truyền thống. Nguồn kể các vị được thờ qua truyền thuyết khai phá, bảo hộ và nghề nông. Phần lễ bày tỏ tri ân, cầu thuận hoà; phần hội có Sình ca, múa Chuông, giao lưu, trò chơi. Tìm hiểu tín ngưỡng không có nghĩa học sinh phải thực hành nghi lễ.",
+          "source": "TQ6, tr. 7–8"
+        },
+        {
+          "id": "gieng-tanh-hien-tai",
+          "type": "updated_evidence",
+          "title": "📍 Địa điểm hiện tại đã đối chiếu",
+          "text": "Đình và lễ hội Giếng Tanh hiện gắn với phường Mỹ Lâm, tỉnh Tuyên Quang. Không thay toàn bộ địa bàn Kim Phú trong sách thành Minh Xuân, vì xã cũ được sắp xếp theo từng phần. Lịch mùng 10 tháng Giêng là lịch truyền thống; lịch cụ thể từng năm cần thông báo tổ chức.",
+          "source_url": "https://doingoai.tuyenquang.gov.vn/vi/post/lang-nghe-mach-ngam-gieng-tanh?id=249095&type=NEWS",
+          "source_name": "Thông tin đối ngoại tỉnh Tuyên Quang, “Lắng nghe mạch ngầm Giếng Tanh”, 8/8/2026",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "gieng-tanh-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq6-8-1.svg",
+              "caption": "Lễ Cầu mùa tại đình Giếng Tanh",
+              "source": "TQ6",
+              "pdf": 8,
+              "bbox": [
+                220.47,
+                100.43,
+                483.35,
+                264.24
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq6-8-2.svg",
+              "caption": "Múa Chuông",
+              "source": "TQ6",
+              "pdf": 8,
+              "bbox": [
+                60.6,
+                393.43,
+                482.12,
+                659.53
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "thanh-tuyen",
+          "type": "p",
+          "text": "Nguồn nêu khởi đầu từ Trung thu năm 2004 khi người dân làm mô hình phục vụ vui chơi trẻ em; từ năm 2014 tổ chức quy mô lễ hội văn hoá cấp tỉnh. Đèn mô hình động vật, nhân vật, di tích được tạo từ tre, nứa, gỗ, kim loại, giấy, vải, kết hợp ánh sáng, chuyển động. Lễ hội gắn sáng tạo cộng đồng, niềm vui Trung thu và quảng bá quê hương.",
+          "source": "TQ6, tr. 9"
+        },
+        {
+          "id": "thanh-tuyen-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq6-9-1.svg",
+              "caption": "Lễ hội Thành Tuyên",
+              "source": "TQ6",
+              "pdf": 9,
+              "bbox": [
+                223.29,
+                100.43,
+                483.31,
+                266.12
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "ki-luc-va-lich",
+          "type": "source_note",
+          "text": "Các ghi nhận kỉ lục năm 2012, 2013 và kích thước mô hình trong TQ6 tr. 9 là thông tin lịch sử nguồn; không tự coi là kỉ lục hiện nay hoặc gọi là kỉ lục Guinness thế giới. Lịch hoạt động thường gắn tháng 8 âm lịch, cần tra lịch tổ chức mới.",
+          "source": "TQ6, tr. 9"
+        },
+        {
+          "id": "doc-hieu",
+          "type": "question",
+          "text": "Nêu các loại hình, so sánh hai lễ hội theo thời gian, địa điểm, hoạt động; nguồn gốc Thành Tuyên khác Giếng Tanh ở điểm nào? Trình bày ý nghĩa tinh thần, đoàn kết, giáo dục, sáng tạo và sinh kế.",
+          "source": "TQ6, tr. 7–10"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "bang-le-hoi",
+          "type": "question",
+          "text": "Lập bảng lễ hội – cộng đồng – lịch truyền thống – hoạt động – nguồn; giới thiệu một lễ hội đã tìm hiểu và chia sẻ việc nên làm khi tham gia.",
+          "source": "TQ6, tr. 10–11"
+        },
+        {
+          "id": "gioi-thieu-minh-hoa",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq6-11-1.svg",
+              "caption": "Minh hoạ hoạt động giới thiệu lễ hội",
+              "source": "TQ6",
+              "pdf": 11,
+              "bbox": [
+                72.65,
+                126.98,
+                461.35,
+                401.46
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "bao-ton",
+          "type": "question",
+          "text": "Đề xuất việc giữ gìn nét đặc sắc, quảng bá có nguồn, bảo vệ di tích và môi trường; chọn hành động phù hợp, có người phối hợp, thời gian và kết quả mong đợi.",
+          "source": "TQ6, tr. 11"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-gieng-tanh",
+      "type": "single",
+      "q": "Lễ hội đình Giếng Tanh trong bài gắn với cộng đồng nào?",
+      "options": [
+        "Cao Lan",
+        "Mông",
+        "Pu Péo"
+      ],
+      "answer": 0,
+      "source": "TQ6, tr. 7",
+      "explain": "Nguồn giới thiệu lễ hội của người Cao Lan."
+    },
+    {
+      "id": "quiz-trach-nhiem",
+      "type": "multiple",
+      "q": "Hành vi phù hợp khi dự lễ hội?",
+      "options": [
+        "Tôn trọng cộng đồng",
+        "Giữ vệ sinh",
+        "Xô đẩy để chụp ảnh"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ6, tr. 11",
+      "explain": "Giữ môi trường và trật tự góp phần bảo tồn."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ một lễ hội",
+    "prompt": "Nộp bảng hoặc bài giới thiệu, có nguồn, lịch truyền thống và địa danh hiện tại đã đối chiếu, kèm việc bảo tồn.",
+    "source": "TQ6, tr. 6–11",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq6-9-1.svg",
+    "caption": "Lễ hội Thành Tuyên",
+    "source": "TQ6",
+    "pdf": 9,
+    "bbox": [
+      223.29,
+      100.43,
+      483.31,
+      266.12
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ6.1",
+      "source_activity": "TQ6, tr. 6 · Nhận diện Lồng tồng, Nhảy lửa trong ảnh; kể lễ hội em đã biết hoặc tham dự, phân",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ6.1",
+      "source_activity": "TQ6, tr. 7–10 · Nêu các loại hình, so sánh hai lễ hội theo thời gian, địa điểm, hoạt động; nguồn",
+      "target": "doc-hieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ6.1",
+      "source_activity": "TQ6, tr. 10–11 · Lập bảng lễ hội – cộng đồng – lịch truyền thống – hoạt động – nguồn; giới thiệu ",
+      "target": "bang-le-hoi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ6.1",
+      "source_activity": "TQ6, tr. 11 · Đề xuất việc giữ gìn nét đặc sắc, quảng bá có nguồn, bảo vệ di tích và môi trườn",
+      "target": "bao-ton",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ]
+}

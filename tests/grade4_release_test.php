@@ -15,6 +15,6 @@ foreach($r['grades']['4']['lessons'] as $key){
  $photos+=count($images);g4check(isset($images[$l['hero']['path']]),'Hero belongs to lesson');g4check(is_string($l['assignment']['rubric']),'Rubric render type');g4check($l['review_status']==='pilot_test','Status');
  g4check(digital_page_key(['source_type'=>'nguon','grade_id'=>4],['title'=>$e['title']])===null,'Source reference preserved');
 }
-$expected=array_merge(array_map(fn($i)=>'HG4.'.$i,range(1,8)),array_map(fn($i)=>'TQ4.'.$i,range(1,6)));sort($expected);sort($units);g4check($units===$expected,'All14 source units exactly once');g4check(count($types)===5&&$hasImage,'Six question formats');g4check(digital_grade_release(4)&&!digital_grade_release(6),'Release gate');
+$expected=array_merge(array_map(fn($i)=>'HG4.'.$i,range(1,8)),array_map(fn($i)=>'TQ4.'.$i,range(1,6)));sort($expected);sort($units);g4check($units===$expected,'All14 source units exactly once');g4check(count($types)===5&&$hasImage,'Six question formats');g4check(digital_grade_release(4)&&!digital_grade_release(7),'Release gate');
 $m=json_decode(file_get_contents(__DIR__.'/../inc/editorial/manifest.json'),true);$u=array_column($m['units'],null,'id');g4check(end($u['HG4.8']['segments'])['pdf']===59&&end($u['TQ4.6']['segments'])['pdf']===41,'Source boundaries exclude appendices');
 echo "PASS grade4: 13 lessons, 14 source units, $photos figures, $questions questions, six formats\n";

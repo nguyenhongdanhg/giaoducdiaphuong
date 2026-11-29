@@ -1,0 +1,83 @@
+{
+  "lesson": "l6-truyen-thuyet",
+  "images": [
+    {
+      "path": "assets/hg6-26-1.svg",
+      "caption": "Núi Cấm Sơn trong tư liệu",
+      "source": "HG6",
+      "pdf": 26,
+      "bbox": [
+        77.95,
+        436.4,
+        453.55,
+        686.77
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg6-27-1.svg",
+      "caption": "Thung lũng Tam Sơn, nay thuộc xã Quản Bạ",
+      "source": "HG6",
+      "pdf": 27,
+      "bbox": [
+        72.5,
+        460.7,
+        473.17,
+        688.16
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg6-28-1.svg",
+      "caption": "Dãy núi Phia Pới",
+      "source": "HG6",
+      "pdf": 28,
+      "bbox": [
+        81.5,
+        474.01,
+        449.57,
+        640.58
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg6-29-1.svg",
+      "caption": "Núi Đôi Quản Bạ",
+      "source": "HG6",
+      "pdf": 29,
+      "bbox": [
+        66.09,
+        222.0,
+        479.58,
+        440.63
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg6-33-1.svg",
+      "caption": "Chợ Phong lưu Khâu Vai trong tư liệu",
+      "source": "HG6",
+      "pdf": 33,
+      "bbox": [
+        95.67,
+        38.27,
+        450.0,
+        259.91
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg6-33-2.svg",
+      "caption": "Sinh hoạt tại chợ Phong lưu Khâu Vai",
+      "source": "HG6",
+      "pdf": 33,
+      "bbox": [
+        94.49,
+        300.02,
+        451.18,
+        526.83
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

@@ -10,5 +10,5 @@ foreach(['l1-que-huong'=>[46,14,4],'l1-canh-dep'=>[32,15,4],'l1-di-tich'=>[7,11,
  foreach(array_keys($images) as $i)check_release(is_file(__DIR__.'/../public/hoclieu/'.$key.'/'.$i),'Image exists');
 }
 check_release(digital_grade_release(1),'Complete 15 source units, eight grade-one lessons');
-check_release(!digital_grade_release(6),'Never replace unfinished grades');
+check_release(!digital_grade_release(7),'Never replace unfinished grades');
 echo "PASS complete grade-one release and three remaining lesson references/answer keys\n";

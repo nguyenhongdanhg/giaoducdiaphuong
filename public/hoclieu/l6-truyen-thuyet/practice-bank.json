@@ -1,0 +1,33 @@
+{
+  "questions": [
+    {
+      "id": "quiz-dia-danh",
+      "type": "single",
+      "q": "Địa danh có thật trong truyền thuyết chủ yếu có tác dụng gì?",
+      "options": [
+        "Tạo cảm giác gần gũi, xác thực trong lời kể",
+        "Chứng minh mọi chi tiết kì ảo là sự kiện khoa học",
+        "Thay toàn bộ chứng cứ lịch sử"
+      ],
+      "answer": 0,
+      "source": "HG6, tr. 27,30",
+      "explain": "Phải phân biệt tác dụng nghệ thuật với chứng cứ khoa học."
+    },
+    {
+      "id": "quiz-ke-chuyen",
+      "type": "multiple",
+      "q": "Khi kể lại, cần chú ý gì?",
+      "options": [
+        "Sự kiện chính",
+        "Giọng kể, cử chỉ phù hợp",
+        "Đổi hết nội dung nhưng vẫn gọi là nguyên bản"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG6, tr. 30",
+      "explain": "Có thể diễn đạt bằng lời mình, vẫn giữ cốt truyện và nguồn."
+    }
+  ]
+}

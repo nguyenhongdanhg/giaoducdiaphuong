@@ -1,0 +1,109 @@
+{
+  "lesson": "l6-thien-nhien",
+  "images": [
+    {
+      "path": "assets/tq6-41-1.svg",
+      "caption": "Cảnh sắc Lâm Bình trong nguồn",
+      "source": "TQ6",
+      "pdf": 41,
+      "bbox": [
+        279.09,
+        100.14,
+        482.77,
+        248.54
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq6-41-2.svg",
+      "caption": "Núi Cham Chu",
+      "source": "TQ6",
+      "pdf": 41,
+      "bbox": [
+        56.69,
+        299.29,
+        281.69,
+        451.17
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq6-41-3.svg",
+      "caption": "Cánh đồng Hoàng Khai, nay thuộc phường An Tường",
+      "source": "TQ6",
+      "pdf": 41,
+      "bbox": [
+        279.09,
+        520.11,
+        482.73,
+        668.56
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq6-42-1.svg",
+      "caption": "Biểu đồ nhiệt độ, lượng mưa giai đoạn 2015–2019 của địa bàn nguồn",
+      "source": "TQ6",
+      "pdf": 42,
+      "bbox": [
+        228.61,
+        199.19,
+        501.61,
+        385.04
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq6-43-1.svg",
+      "caption": "Sông Gâm trong tư liệu",
+      "source": "TQ6",
+      "pdf": 43,
+      "bbox": [
+        273.3,
+        144.86,
+        481.89,
+        269.27
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq6-44-1.svg",
+      "caption": "Thực vật rừng đặc dụng Cham Chu",
+      "source": "TQ6",
+      "pdf": 44,
+      "bbox": [
+        57.87,
+        105.03,
+        249.21,
+        241.96
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq6-44-2.svg",
+      "caption": "Tắc kè",
+      "source": "TQ6",
+      "pdf": 44,
+      "bbox": [
+        266.15,
+        105.28,
+        480.85,
+        240.83
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq6-45-1.svg",
+      "caption": "Bản đồ tự nhiên Tuyên Quang trước sáp nhập",
+      "source": "TQ6",
+      "pdf": 45,
+      "bbox": [
+        42.77,
+        89.42,
+        489.77,
+        682.53
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

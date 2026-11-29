@@ -1,0 +1,70 @@
+{
+  "lesson": "l6-tro-choi",
+  "images": [
+    {
+      "path": "assets/tq6-18-1.svg",
+      "caption": "Trò chơi trong ảnh khởi động",
+      "source": "TQ6",
+      "pdf": 18,
+      "bbox": [
+        127.52,
+        457.9,
+        419.93,
+        676.69
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq6-20-1.svg",
+      "caption": "Ném còn",
+      "source": "TQ6",
+      "pdf": 20,
+      "bbox": [
+        209.11,
+        99.27,
+        482.08,
+        280.65
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq6-20-2.svg",
+      "caption": "Đánh yến",
+      "source": "TQ6",
+      "pdf": 20,
+      "bbox": [
+        220.69,
+        506.19,
+        482.65,
+        680.82
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq6-21-1.svg",
+      "caption": "Ô ăn quan",
+      "source": "TQ6",
+      "pdf": 21,
+      "bbox": [
+        296.88,
+        412.21,
+        481.01,
+        657.97
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq6-22-1.svg",
+      "caption": "Kéo co",
+      "source": "TQ6",
+      "pdf": 22,
+      "bbox": [
+        211.08,
+        107.55,
+        482.43,
+        281.37
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

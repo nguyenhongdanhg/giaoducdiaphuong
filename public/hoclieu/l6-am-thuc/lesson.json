@@ -1,0 +1,323 @@
+{
+  "schema": 2,
+  "key": "l6-am-thuc",
+  "grade": 6,
+  "title": "Văn hoá ẩm thực quê hương",
+  "topic_id": "L6-amthuc",
+  "category": "",
+  "subtitle": "Tìm hiểu món ăn bằng tri thức, cảm nhận và trải nghiệm phù hợp.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG6",
+      "unit": "HG6.5",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 6",
+      "pages": "40–46",
+      "pdf": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận biết sự đa dạng, nguyên liệu, cách thưởng thức và ý nghĩa ẩm thực; giới thiệu món ăn, lựa chọn trải nghiệm an toàn.",
+          "source": "HG6, tr. 40–46"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Giới thiệu đặc sản quê em: món gì, nguyên liệu nào, gắn với dịp hoặc cộng đồng nào?",
+          "source": "HG6, tr. 40"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "dac-trung",
+          "type": "p",
+          "text": "Nguồn giới thiệu ẩm thực vùng Hà Giang cũ qua ba nét: đa dạng, dân dã và nhiều món có vị cay, dùng nóng. Có nhóm thịt như thắng cố, thịt trâu gác bếp; nhóm ngũ cốc như cơm lam, mèn mén, bánh, phở; nhóm rau củ. Không kết luận mọi món đều cay hay mọi địa bàn đều có cùng khí hậu.",
+          "source": "HG6, tr. 40–41"
+        },
+        {
+          "id": "dan-da",
+          "type": "p",
+          "text": "Tính dân dã thể hiện ở nguyên liệu tại chỗ, cách hấp, nướng, hầm và không gian chợ phiên, gia đình, bếp lửa. Bữa ăn còn là dịp hỏi thăm, giao lưu, chia sẻ; sự nồng hậu là giá trị văn hoá, không phải tiêu chuẩn bắt buộc cách ăn của từng người.",
+          "source": "HG6, tr. 41"
+        },
+        {
+          "id": "cac-mon",
+          "type": "table",
+          "head": [
+            "Món ăn",
+            "Nét đặc trưng theo tư liệu"
+          ],
+          "rows": [
+            [
+              "Cơm lam Bắc Mê",
+              "Nếp trong ống tre, nứa, nướng chín, có hương gạo và vật liệu bao; Bắc Mê là tên món, không đồng nhất cả vùng huyện cũ với xã hiện nay."
+            ],
+            [
+              "Thắng cố",
+              "Món canh, hầm thịt gia súc gắn văn hoá người Mông, có gia vị thảo quả, quế, gừng và những biến thể địa phương."
+            ],
+            [
+              "Thịt trâu gác bếp",
+              "Thịt tẩm gia vị, làm khô bằng cách gác bếp; hương khói và gia vị đặc trưng. Cách bảo quản phải theo hướng dẫn an toàn thực phẩm, không mặc định mọi thịt hun khói đều chín."
+            ],
+            [
+              "Thắng dền",
+              "Viên bột nếp, có thể nhân đỗ; dùng với nước đường gừng, có nơi thêm dừa, vừng, lạc."
+            ],
+            [
+              "Bánh tam giác mạch",
+              "Hạt làm bột, chế biến thành bánh mềm hoặc các dạng sản phẩm khác."
+            ]
+          ],
+          "source": "HG6, tr. 42–45"
+        },
+        {
+          "id": "mon-an",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg6-42-1.svg",
+              "caption": "Cơm lam Bắc Mê",
+              "source": "HG6",
+              "pdf": 42,
+              "bbox": [
+                60.12,
+                227.55,
+                471.38,
+                369.39
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-43-2.svg",
+              "caption": "Thắng cố của người Mông trong tư liệu",
+              "source": "HG6",
+              "pdf": 43,
+              "bbox": [
+                340.67,
+                263.18,
+                498.03,
+                385.46
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-44-1.svg",
+              "caption": "Thịt trâu gác bếp",
+              "source": "HG6",
+              "pdf": 44,
+              "bbox": [
+                144.88,
+                38.27,
+                386.62,
+                194.24
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-44-2.svg",
+              "caption": "Thắng dền",
+              "source": "HG6",
+              "pdf": 44,
+              "bbox": [
+                137.05,
+                504.0,
+                394.57,
+                682.77
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-45-1.svg",
+              "caption": "Sơ đồ chế biến bánh tam giác mạch trong sách",
+              "source": "HG6",
+              "pdf": 45,
+              "bbox": [
+                67.09,
+                108.15,
+                478.58,
+                377.19
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "au-tau",
+          "type": "p",
+          "text": "Cháo ấu tẩu được giữ ở mức nhận diện nét ẩm thực trong nguồn. Không chuyển các thời gian ngâm, ninh hay lời kể chữa bệnh ở sách thành hướng dẫn tự làm hoặc công dụng y học đã kiểm chứng.",
+          "source": "HG6, tr. 42–43"
+        },
+        {
+          "id": "au-tau-tu-lieu",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg6-43-1.svg",
+              "caption": "Cháo ấu tẩu – tư liệu văn hoá",
+              "source": "HG6",
+              "pdf": 43,
+              "bbox": [
+                340.85,
+                77.27,
+                502.12,
+                229.54
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "an-toan-au-tau",
+          "type": "updated_evidence",
+          "title": "🩺 Đối chiếu an toàn khi trải nghiệm",
+          "text": "Bệnh viện Bãi Cháy cảnh báo độc chất trong củ ấu tàu và nguy cơ ngộ độc khi dùng làm thức ăn. Học sinh không tự chế biến, sử dụng củ này; khi nghi ngộ độc cần tới cơ sở y tế, không tự chữa bằng mẹo.",
+          "source_url": "https://benhvienbaichay.vn/news/tin-tuc-su-kien/benh-vien-bai-chay-canh-bao-ngo-doc-cu-au-tau.html",
+          "source_name": "Bệnh viện Bãi Cháy, cảnh báo ngày 30/6/2023",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "doc-hieu",
+          "type": "question",
+          "text": "Giải thích ba nét đặc trưng bằng ví dụ; nêu nguyên liệu, cách làm ở mức mô tả của một món an toàn, những món dùng nóng, điều em thích và lí do. Không chọn ấu tẩu cho bài thực hành chế biến.",
+          "source": "HG6, tr. 41–45"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "bang-mon-an",
+          "type": "question",
+          "text": "Lập bảng tên – nguyên liệu – cách chế biến được nguồn mô tả – đặc trưng, phân biệt mô tả văn hoá với chỉ dẫn bếp. Kể thêm món ở nơi em sống.",
+          "source": "HG6, tr. 45–46"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "trai-nghiem",
+          "type": "question",
+          "text": "Chọn viết khoảng 15 câu giới thiệu đặc sản có nguồn; hoặc cùng người thân làm 1–2 món từ nguyên liệu thực phẩm đã xác định, phù hợp lứa tuổi. Ghi tên, nguyên liệu, công việc, hình ảnh, cảm nghĩ; không chọn củ độc hoặc tự xử lí thực phẩm rủi ro.",
+          "source": "HG6, tr. 46"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-com-lam",
+      "type": "single",
+      "q": "Điểm nhận diện cơm lam trong bài là gì?",
+      "options": [
+        "Cơm nếp trong ống tre, nứa",
+        "Cháo nấu từ củ độc",
+        "Bánh phở trộn"
+      ],
+      "answer": 0,
+      "source": "HG6, tr. 42",
+      "explain": "Vật liệu bao và nếp tạo nét đặc trưng."
+    },
+    {
+      "id": "quiz-van-hoa",
+      "type": "multiple",
+      "q": "Tính dân dã có thể thể hiện ở đâu?",
+      "options": [
+        "Nguyên liệu địa phương",
+        "Không gian sinh hoạt, chợ phiên",
+        "Bắt buộc mọi người ăn cùng khẩu vị"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG6, tr. 41",
+      "explain": "Ẩm thực đa dạng, không đồng nhất khẩu vị mọi người."
+    }
+  ],
+  "assignment": {
+    "title": "Giới thiệu đặc sản",
+    "prompt": "Nộp bài viết hoặc nhật kí làm món an toàn cùng người thân, có nguồn, hình ảnh và cảm nghĩ.",
+    "source": "HG6, tr. 40–46",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg6-42-1.svg",
+    "caption": "Cơm lam Bắc Mê",
+    "source": "HG6",
+    "pdf": 42,
+    "bbox": [
+      60.12,
+      227.55,
+      471.38,
+      369.39
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG6.5",
+      "source_activity": "HG6, tr. 40 · Giới thiệu đặc sản quê em: món gì, nguyên liệu nào, gắn với dịp hoặc cộng đồng n",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG6.5",
+      "source_activity": "HG6, tr. 41–45 · Giải thích ba nét đặc trưng bằng ví dụ; nêu nguyên liệu, cách làm ở mức mô tả củ",
+      "target": "doc-hieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG6.5",
+      "source_activity": "HG6, tr. 45–46 · Lập bảng tên – nguyên liệu – cách chế biến được nguồn mô tả – đặc trưng, phân bi",
+      "target": "bang-mon-an",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG6.5",
+      "source_activity": "HG6, tr. 46 · Chọn viết khoảng 15 câu giới thiệu đặc sản có nguồn; hoặc cùng người thân làm 1–",
+      "target": "trai-nghiem",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Không tái bản công thức ấu tẩu hoặc lời khẳng định chữa bệnh trong nguồn."
+  ]
+}

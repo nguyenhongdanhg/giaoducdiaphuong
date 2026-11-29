@@ -1,0 +1,37 @@
+{
+  "questions": [
+    {
+      "id": "quiz-pham-vi",
+      "type": "single",
+      "q": "Bảng hành chính năm 2020 trong HG6 được đọc như thế nào?",
+      "options": [
+        "Theo địa giới và thời điểm của bảng",
+        "Cơ cấu hành chính mới năm 2026",
+        "Danh sách xã hiện nay cùng tên huyện"
+      ],
+      "answer": 0,
+      "source": "HG6, tr. 57",
+      "explain": "Giữ nguyên thời điểm và phạm vi khi đọc bảng."
+    },
+    {
+      "id": "quiz-giap-ranh",
+      "type": "multiple",
+      "q": "Theo Nghị quyết 202/2025/QH15, tỉnh Tuyên Quang giáp tỉnh nào trong các lựa chọn?",
+      "options": [
+        "Cao Bằng",
+        "Lào Cai",
+        "Phú Thọ",
+        "Thái Nguyên",
+        "Quảng Nam"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "source": "Nghị quyết 202/2025/QH15, Điều 1 khoản 1",
+      "explain": "Bốn tỉnh tiếp giáp được nghị quyết nêu; còn giáp Trung Quốc."
+    }
+  ]
+}

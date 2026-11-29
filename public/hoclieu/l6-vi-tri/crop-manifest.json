@@ -1,0 +1,109 @@
+{
+  "lesson": "l6-vi-tri",
+  "images": [
+    {
+      "path": "assets/hg6-54-1.svg",
+      "caption": "Cột cờ Lũng Cú",
+      "source": "HG6",
+      "pdf": 54,
+      "bbox": [
+        268.1,
+        497.58,
+        493.23,
+        686.18
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg6-56-1.svg",
+      "caption": "Lược đồ hành chính Hà Giang năm nguồn, trước sáp nhập",
+      "source": "HG6",
+      "pdf": 56,
+      "bbox": [
+        38.27,
+        65.64,
+        493.23,
+        677.91
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq6-37-1.svg",
+      "caption": "Bản đồ hành chính Tuyên Quang trước sáp nhập",
+      "source": "TQ6",
+      "pdf": 37,
+      "bbox": [
+        51.89,
+        109.8,
+        487.15,
+        675.82
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg6-55-1.svg",
+      "caption": "Đô thị Hà Giang trong ảnh nguồn",
+      "source": "HG6",
+      "pdf": 55,
+      "bbox": [
+        104.55,
+        198.19,
+        441.12,
+        422.29
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq6-39-1.svg",
+      "caption": "Đô thị Tuyên Quang trong tư liệu",
+      "source": "TQ6",
+      "pdf": 39,
+      "bbox": [
+        55.63,
+        286.8,
+        264.7,
+        451.21
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq6-39-2.svg",
+      "caption": "Thị trấn Vĩnh Lộc trước sắp xếp",
+      "source": "TQ6",
+      "pdf": 39,
+      "bbox": [
+        278.55,
+        288.45,
+        482.93,
+        451.37
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq6-39-3.svg",
+      "caption": "Thị trấn Na Hang trước sắp xếp",
+      "source": "TQ6",
+      "pdf": 39,
+      "bbox": [
+        55.67,
+        496.78,
+        264.66,
+        661.21
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq6-39-4.svg",
+      "caption": "Thị trấn Tân Yên trước sắp xếp",
+      "source": "TQ6",
+      "pdf": 39,
+      "bbox": [
+        278.65,
+        498.45,
+        482.92,
+        661.22
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

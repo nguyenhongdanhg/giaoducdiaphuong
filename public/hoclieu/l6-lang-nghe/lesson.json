@@ -1,0 +1,773 @@
+{
+  "schema": 2,
+  "key": "l6-lang-nghe",
+  "grade": 6,
+  "title": "Nghề và làng nghề truyền thống",
+  "topic_id": "L6-lang-nghe",
+  "category": "",
+  "subtitle": "Kết nối sản phẩm, người thợ, thị trường và tri thức truyền nghề.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG6",
+      "unit": "HG6.8",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 6",
+      "pages": "60–69",
+      "pdf": [
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ]
+    },
+    {
+      "id": "TQ6",
+      "unit": "TQ6.7",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 6",
+      "pages": "47–62",
+      "pdf": [
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Tìm hiểu sản phẩm, tri thức, vai trò, thuận lợi, khó khăn và cách phát triển nghề; thực hiện dự án tìm hiểu có nguồn, phù hợp khả năng.",
+          "source": "HG6, tr. 60–69; TQ6, tr. 47–62"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Kể nghề, làng nghề em biết; phân biệt tên nghề với tên nơi có nghề. Em muốn tìm hiểu công việc, sản phẩm hay người thợ nào?",
+          "source": "HG6, tr. 60–69; TQ6, tr. 47–62"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "khai-quat",
+          "type": "p",
+          "text": "Nghề truyền thống lưu giữ kĩ năng, sản phẩm có nét riêng qua các thế hệ; làng nghề là không gian tập trung hoạt động nghề. Danh hiệu làng nghề được công nhận cần hồ sơ, tiêu chí riêng, không tự gán từ việc một gia đình làm nghề. Hai nguồn giới thiệu dệt lanh, thổ cẩm, nhuộm chàm, thêu, chạm bạc, khèn, rèn, giấy bản, đan lát, chế biến chè, nông lâm sản.",
+          "source": "HG6, tr. 60–61; TQ6, tr. 47–49"
+        },
+        {
+          "id": "nghe-hg",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg6-61-1.svg",
+              "caption": "Làm giấy bản",
+              "source": "HG6",
+              "pdf": 61,
+              "bbox": [
+                55.77,
+                41.25,
+                262.42,
+                173.64
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-61-2.svg",
+              "caption": "Dệt vải lanh",
+              "source": "HG6",
+              "pdf": 61,
+              "bbox": [
+                289.49,
+                41.14,
+                484.93,
+                177.12
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-61-3.svg",
+              "caption": "Chạm khắc bạc",
+              "source": "HG6",
+              "pdf": 61,
+              "bbox": [
+                55.99,
+                213.43,
+                262.2,
+                351.1
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-61-4.svg",
+              "caption": "Làm khèn",
+              "source": "HG6",
+              "pdf": 61,
+              "bbox": [
+                289.97,
+                211.91,
+                483.18,
+                351.1
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-61-5.svg",
+              "caption": "Thêu thổ cẩm",
+              "source": "HG6",
+              "pdf": 61,
+              "bbox": [
+                54.49,
+                384.62,
+                263.69,
+                531.5
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-61-6.svg",
+              "caption": "Nghề rèn",
+              "source": "HG6",
+              "pdf": 61,
+              "bbox": [
+                291.72,
+                385.86,
+                481.42,
+                533.12
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "nghe-tq",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq6-48-1.svg",
+              "caption": "Thu hái chè Làng Bát",
+              "source": "TQ6",
+              "pdf": 48,
+              "bbox": [
+                55.63,
+                246.8,
+                264.7,
+                411.21
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq6-48-2.svg",
+              "caption": "Thêu thổ cẩm Trung Hà",
+              "source": "TQ6",
+              "pdf": 48,
+              "bbox": [
+                278.6,
+                248.45,
+                482.95,
+                411.22
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq6-48-3.svg",
+              "caption": "Nhuộm chàm Hùng Lợi",
+              "source": "TQ6",
+              "pdf": 48,
+              "bbox": [
+                55.68,
+                466.76,
+                264.66,
+                631.21
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq6-48-4.svg",
+              "caption": "Mây tre đan Bằng Cốc",
+              "source": "TQ6",
+              "pdf": 48,
+              "bbox": [
+                278.68,
+                468.45,
+                482.95,
+                631.25
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "so-lieu-lich-su",
+          "type": "source_note",
+          "text": "HG6 tr. 62 nêu gần 40 làng nghề, gần 2.000 hộ trong phạm vi Hà Giang cũ; TQ6 tr. 48 dẫn báo cáo 2020 có 16 làng nghề, sáu được công nhận, mười chưa được công nhận trong Tuyên Quang cũ. Không cộng thành tổng tỉnh mới; các mức giá, lương, thu nhập ở sách là dữ liệu thời điểm nguồn.",
+          "source": "HG6, tr. 62–63; TQ6, tr. 48,57"
+        },
+        {
+          "id": "dia-danh-nghe",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Làng Bát ở Tân Thành thuộc huyện Hàm Yên trong sách nay thuộc xã Hàm Yên; thị trấn Tân Yên và Bằng Cốc cũng hợp vào xã Hàm Yên. Lùng Tám hợp cùng Thái An, Đông Hà thành xã Lùng Tám. Không nhầm Tân Thành này với Tân Thành ở Bắc Quang trước đây.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, khoản 22,61,78",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "che-xanh",
+          "type": "p",
+          "text": "Nguồn giới thiệu chè Làng Bát, Vĩnh Tân, Shan tuyết, Kim Tuyên, Ngọc Thuý và các vùng chế biến khác. Sau trồng, hái, sáu phần việc chế biến chè xanh được mô tả là để héo nhẹ → diệt men → vò → sao/sấy khô → lên hương → đóng gói. Tên quy trình và loại sản phẩm cần đọc đúng, không áp cho mọi loại trà.",
+          "source": "TQ6, tr. 50–54"
+        },
+        {
+          "id": "che-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq6-50-1.svg",
+              "caption": "Thu hái chè Shan tuyết trong tư liệu",
+              "source": "TQ6",
+              "pdf": 50,
+              "bbox": [
+                55.85,
+                370.45,
+                482.18,
+                653.67
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq6-51-1.svg",
+              "caption": "Diệt men chè",
+              "source": "TQ6",
+              "pdf": 51,
+              "bbox": [
+                80.4,
+                104.47,
+                230.58,
+                204.69
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq6-51-2.svg",
+              "caption": "Vò chè",
+              "source": "TQ6",
+              "pdf": 51,
+              "bbox": [
+                307.45,
+                104.38,
+                457.47,
+                204.73
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq6-51-3.svg",
+              "caption": "Lên hương chè",
+              "source": "TQ6",
+              "pdf": 51,
+              "bbox": [
+                193.4,
+                244.49,
+                343.58,
+                344.72
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq6-52-1.svg",
+              "caption": "Đồi chè Vĩnh Tân",
+              "source": "TQ6",
+              "pdf": 52,
+              "bbox": [
+                141.6,
+                324.18,
+                414.49,
+                505.71
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq6-53-1.svg",
+              "caption": "Sản phẩm chè Làng Bát trong tư liệu",
+              "source": "TQ6",
+              "pdf": 53,
+              "bbox": [
+                96.89,
+                346.42,
+                451.67,
+                581.33
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hai-vi-du-che",
+          "type": "p",
+          "text": "Chè Vĩnh Tân gắn trồng, chế biến, xây dựng nhãn hiệu và việc làm; Làng Bát là ví dụ hợp tác xã chuyển sang mô hình sản xuất theo VietGAP. Các diện tích, hộ, giá, doanh thu được sách ghi ở các năm 2013–2020 phải giữ năm khi phân tích; chứng nhận tại thời điểm đó không tự chứng minh hiệu lực hiện tại.",
+          "source": "TQ6, tr. 51–53"
+        },
+        {
+          "id": "doi-chieu-so-lieu-che",
+          "type": "source_note",
+          "text": "Khi dùng doanh thu, sản lượng, giá trong ví dụ Làng Bát, cần kiểm tra có cùng năm, loại chè và phạm vi bán hàng hay không. Không nhân các số khác phạm vi để tự tạo số doanh thu hoặc kết luận hiệu quả hiện tại.",
+          "source": "TQ6, tr. 52–53"
+        },
+        {
+          "id": "hoi-che",
+          "type": "question",
+          "text": "Nêu sáu phần việc; dùng một ví dụ để phân tích công việc, sản phẩm, thu nhập theo năm nguồn và tác động của tổ chức sản xuất, thương hiệu.",
+          "source": "TQ6, tr. 53–54"
+        },
+        {
+          "id": "det-tho-cam",
+          "type": "p",
+          "text": "Nguồn mô tả trồng bông, làm sợi, nhuộm rồi dệt; hoa văn hoa lá, sao, tam giác, đồng tiền, vặn thừng có nhịp lặp. Một số nơi sử dụng máy, tạo thay đổi năng suất, loại sản phẩm và yêu cầu kĩ năng. Cơ sở Mạnh Bình được kể như ví dụ thời điểm 2019–2021, không coi các mức lương là cam kết tuyển dụng hiện nay.",
+          "source": "TQ6, tr. 54–56"
+        },
+        {
+          "id": "det-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq6-54-1.svg",
+              "caption": "Dệt thổ cẩm trong tư liệu",
+              "source": "TQ6",
+              "pdf": 54,
+              "bbox": [
+                274.89,
+                523.14,
+                482.89,
+                656.75
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq6-55-1.svg",
+              "caption": "Máy dệt thổ cẩm",
+              "source": "TQ6",
+              "pdf": 55,
+              "bbox": [
+                57.32,
+                485.32,
+                264.25,
+                617.55
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq6-55-2.svg",
+              "caption": "Phân loại vải",
+              "source": "TQ6",
+              "pdf": 55,
+              "bbox": [
+                274.28,
+                484.59,
+                483.27,
+                617.21
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq6-56-1.svg",
+              "caption": "Hoa văn trên thổ cẩm",
+              "source": "TQ6",
+              "pdf": 56,
+              "bbox": [
+                56.84,
+                100.5,
+                264.81,
+                233.13
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq6-56-2.svg",
+              "caption": "Các sản phẩm thổ cẩm",
+              "source": "TQ6",
+              "pdf": 56,
+              "bbox": [
+                274.84,
+                101.5,
+                481.76,
+                234.12
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-det",
+          "type": "question",
+          "text": "Trình bày sản phẩm, công đoạn, hoa văn, môi trường làm việc và phẩm chất người thợ; so sánh thủ công, máy móc bằng thông tin nguồn.",
+          "source": "TQ6, tr. 56"
+        },
+        {
+          "id": "vai-tro-kho-khan",
+          "type": "p",
+          "text": "Nghề tạo đồ dùng, công cụ, việc làm, thu nhập, lưu giữ văn hoá, kết nối du lịch. Vật liệu tại chỗ, tri thức nghệ nhân, sự hỗ trợ và thị trường là cơ hội; sản xuất nhỏ, công nghệ, mẫu mã, thương hiệu, đào tạo, đầu ra và môi trường là những vấn đề cần giải quyết. Không đánh giá một nghề chỉ bằng giá bán.",
+          "source": "HG6, tr. 62–64; TQ6, tr. 57–59"
+        },
+        {
+          "id": "san-pham-hg",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg6-62-1.svg",
+              "caption": "Vòng bạc của phụ nữ Dao trong tư liệu",
+              "source": "HG6",
+              "pdf": 62,
+              "bbox": [
+                124.72,
+                329.19,
+                406.77,
+                540.87
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-63-1.svg",
+              "caption": "Sản phẩm rèn",
+              "source": "HG6",
+              "pdf": 63,
+              "bbox": [
+                136.06,
+                38.27,
+                409.61,
+                219.68
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-63-2.svg",
+              "caption": "Hoa văn thổ cẩm",
+              "source": "HG6",
+              "pdf": 63,
+              "bbox": [
+                138.43,
+                360.5,
+                407.24,
+                539.1
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "bao-ton-phat-trien",
+          "type": "p",
+          "text": "Truyền nghề, tập huấn, vốn và hạ tầng, đổi mới thiết bị, chất lượng, liên kết hợp tác xã, nhãn hiệu, xúc tiến thị trường, điểm trưng bày, du lịch có trách nhiệm là các biện pháp hai nguồn đề xuất. Cần bảo vệ nguyên liệu, môi trường và quyền lợi người làm nghề.",
+          "source": "HG6, tr. 64; TQ6, tr. 58–59"
+        },
+        {
+          "id": "lanh-doc-them",
+          "type": "p",
+          "text": "Tư liệu Lùng Tám mô tả trồng, thu hoạch, tước, giã, nối, se, xử lí sợi, dệt, nhuộm, làm phẳng; quá trình công phu tạo áo, váy, túi, khăn, đồ trang trí. Quan niệm gắn lanh với tổ tiên là tín ngưỡng cộng đồng, không phải thước đo phẩm chất mọi phụ nữ hay kết luận sản phẩm luôn tốt cho sức khoẻ.",
+          "source": "HG6, tr. 67–68"
+        },
+        {
+          "id": "lanh-san-pham",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg6-68-1.svg",
+              "caption": "Sản phẩm vải lanh",
+              "source": "HG6",
+              "pdf": 68,
+              "bbox": [
+                48.54,
+                232.3,
+                255.26,
+                382.9
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-68-2.svg",
+              "caption": "Miếng lót ấm, chén",
+              "source": "HG6",
+              "pdf": 68,
+              "bbox": [
+                271.96,
+                232.41,
+                487.01,
+                383.33
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-68-3.svg",
+              "caption": "Áo",
+              "source": "HG6",
+              "pdf": 68,
+              "bbox": [
+                76.76,
+                405.93,
+                227.25,
+                570.33
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-68-4.svg",
+              "caption": "Váy",
+              "source": "HG6",
+              "pdf": 68,
+              "bbox": [
+                273.42,
+                405.93,
+                485.56,
+                566.57
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "giay-doc-them",
+          "type": "p",
+          "text": "Nghề giấy ở Thanh Sơn trong nguồn dùng tre, vầu và tri thức xử lí bột, chất kết dính, khuôn, phơi; câu chuyện tổ nghề Triệu Dùn Phin, truyền nghề khoảng năm 1925 là tư liệu địa phương. Giấy dùng trong sinh hoạt văn hoá Dao; sản xuất có kết hợp máy nhưng giữ một số kĩ thuật truyền thống. Tên “giấy dó/giấy bản” và nguyên liệu cần hỏi người làm nghề, không tự đồng nhất mọi loại giấy cùng một cây nguyên liệu.",
+          "source": "HG6, tr. 68–69"
+        },
+        {
+          "id": "giay-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg6-69-1.svg",
+              "caption": "Sản xuất giấy tại Thanh Sơn trong nguồn",
+              "source": "HG6",
+              "pdf": 69,
+              "bbox": [
+                110.43,
+                408.68,
+                435.24,
+                625.02
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "phan-tich-nghe",
+          "type": "question",
+          "text": "Liệt kê sản phẩm từng nghề; nêu đóng góp, thuận lợi, khó khăn ở nguồn và đối chiếu nơi em sống bằng phỏng vấn có ngày. Chọn nghề yêu thích, mô tả sản phẩm, chất liệu, kĩ năng, giá trị.",
+          "source": "HG6, tr. 60–69; TQ6, tr. 47–62"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "du-an",
+          "type": "question",
+          "text": "Lập dự án theo bảy nội dung: chủ đề, địa điểm, mục tiêu, nhiệm vụ và phân công, phương tiện/người hỗ trợ, thời gian, sản phẩm. Có thể chọn chè hoặc nghề gần nhà; dự kiến hai tuần theo gợi ý HG6, điều chỉnh cùng giáo viên. Lập bảng việc – người – thời hạn – minh chứng, thực hiện, báo cáo và rút kinh nghiệm.",
+          "source": "HG6, tr. 64–66; TQ6, tr. 60"
+        },
+        {
+          "id": "truyen-thong",
+          "type": "question",
+          "text": "Lập kế hoạch giới thiệu nghề dệt hoặc nghề đã chọn: thông điệp, người xem, hình thức tờ rơi/áp phích/video, nơi thực hiện, người và thiết bị, phân công, lịch trình, đánh giá.",
+          "source": "TQ6, tr. 61"
+        },
+        {
+          "id": "trai-nghiem-nghe",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq6-57-1.svg",
+              "caption": "Học tại đồi chè",
+              "source": "TQ6",
+              "pdf": 57,
+              "bbox": [
+                56.31,
+                425.31,
+                265.31,
+                558.56
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq6-57-2.svg",
+              "caption": "Trải nghiệm xưởng dệt",
+              "source": "TQ6",
+              "pdf": 57,
+              "bbox": [
+                274.3,
+                425.59,
+                482.25,
+                558.2
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "hanh-dong",
+          "type": "question",
+          "text": "Chọn chia sẻ nghề nơi sống, làm poster, hoặc xác định ba việc nên và không nên để giữ nghề. Nếu thử công việc đơn giản, cần thầy cô/người thợ hướng dẫn; không vận hành máy, lò, xử lí hoá chất. Nêu kết quả dự án và cách quảng bá có nguồn, không tự nhận chứng nhận sản phẩm.",
+          "source": "HG6, tr. 66; TQ6, tr. 62"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-che",
+      "type": "order",
+      "q": "Xếp phần việc chế biến chè xanh theo nguồn.",
+      "items": [
+        "Để héo nhẹ",
+        "Diệt men",
+        "Vò",
+        "Sao hoặc sấy khô",
+        "Lên hương",
+        "Đóng gói"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "source": "TQ6, tr. 50",
+      "explain": "Chỉ xét quy trình chè xanh được nguồn mô tả."
+    },
+    {
+      "id": "quiz-phat-trien",
+      "type": "multiple",
+      "q": "Biện pháp nào góp phần phát triển bền vững nghề?",
+      "options": [
+        "Truyền nghề",
+        "Kiểm soát chất lượng và môi trường",
+        "Tự gắn nhãn chứng nhận chưa được cấp"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG6, tr. 60–69; TQ6, tr. 47–62",
+      "explain": "Kĩ năng, chất lượng, nguồn gốc và môi trường cần đi cùng nhau."
+    }
+  ],
+  "assignment": {
+    "title": "Dự án nghề truyền thống",
+    "prompt": "Nộp kế hoạch, kết quả và sản phẩm giới thiệu có nguồn; số liệu có năm, địa chỉ hiện tại có căn cứ, phần phỏng vấn ghi người cung cấp.",
+    "source": "HG6, tr. 60–69; TQ6, tr. 47–62",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg6-61-2.svg",
+    "caption": "Dệt vải lanh",
+    "source": "HG6",
+    "pdf": 61,
+    "bbox": [
+      289.49,
+      41.14,
+      484.93,
+      177.12
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG6.8",
+      "source_activity": "HG6, tr. 60–69; TQ6, tr. 47–62 · Kể nghề, làng nghề em biết; phân biệt tên nghề với tên nơi có nghề. Em muốn tìm ",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ6.7",
+      "source_activity": "TQ6, tr. 53–54 · Nêu sáu phần việc; dùng một ví dụ để phân tích công việc, sản phẩm, thu nhập the",
+      "target": "hoi-che",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ6.7",
+      "source_activity": "TQ6, tr. 56 · Trình bày sản phẩm, công đoạn, hoa văn, môi trường làm việc và phẩm chất người t",
+      "target": "hoi-det",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG6.8",
+      "source_activity": "HG6, tr. 60–69; TQ6, tr. 47–62 · Liệt kê sản phẩm từng nghề; nêu đóng góp, thuận lợi, khó khăn ở nguồn và đối chi",
+      "target": "phan-tich-nghe",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG6.8",
+      "source_activity": "HG6, tr. 64–66; TQ6, tr. 60 · Lập dự án theo bảy nội dung: chủ đề, địa điểm, mục tiêu, nhiệm vụ và phân công, ",
+      "target": "du-an",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ6.7",
+      "source_activity": "TQ6, tr. 61 · Lập kế hoạch giới thiệu nghề dệt hoặc nghề đã chọn: thông điệp, người xem, hình ",
+      "target": "truyen-thong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG6.8",
+      "source_activity": "HG6, tr. 66; TQ6, tr. 62 · Chọn chia sẻ nghề nơi sống, làm poster, hoặc xác định ba việc nên và không nên đ",
+      "target": "hanh-dong",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ]
+}

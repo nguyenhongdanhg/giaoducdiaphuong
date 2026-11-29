@@ -1,0 +1,162 @@
+{
+  "grade": 6,
+  "status": "pilot_test",
+  "checked_at": "2026-11-29",
+  "source_folder": "https://drive.google.com/drive/folders/15kt5YhWqe7fYYJehL-V2TMpJkoW-iNcb",
+  "sources": [
+    {
+      "id": "HG6",
+      "sha256": "4f7d145675066ad606d41be0bf957057244b4ba919438267da7ba305d8a3169f"
+    },
+    {
+      "id": "TQ6",
+      "sha256": "00566970b13e8a279b8dadc76f3b39073af6b847ae0b071a80ca33980d379036"
+    }
+  ],
+  "lessons": [
+    {
+      "key": "l6-am-nhac",
+      "source_units": [
+        "HG6.2"
+      ]
+    },
+    {
+      "key": "l6-truyen-thuyet",
+      "source_units": [
+        "HG6.3"
+      ]
+    },
+    {
+      "key": "l6-co-tich",
+      "source_units": [
+        "HG6.4"
+      ]
+    },
+    {
+      "key": "l6-am-thuc",
+      "source_units": [
+        "HG6.5"
+      ]
+    },
+    {
+      "key": "l6-trang-phuc",
+      "source_units": [
+        "HG6.6"
+      ]
+    },
+    {
+      "key": "l6-tai-san-cong",
+      "source_units": [
+        "HG6.9"
+      ]
+    },
+    {
+      "key": "l6-le-hoi",
+      "source_units": [
+        "TQ6.1"
+      ]
+    },
+    {
+      "key": "l6-truyen-co",
+      "source_units": [
+        "TQ6.2"
+      ]
+    },
+    {
+      "key": "l6-tro-choi",
+      "source_units": [
+        "TQ6.3"
+      ]
+    },
+    {
+      "key": "l6-lich-su-co",
+      "source_units": [
+        "HG6.1",
+        "TQ6.4"
+      ]
+    },
+    {
+      "key": "l6-vi-tri",
+      "source_units": [
+        "HG6.7",
+        "TQ6.5"
+      ]
+    },
+    {
+      "key": "l6-lang-nghe",
+      "source_units": [
+        "HG6.8",
+        "TQ6.7"
+      ]
+    },
+    {
+      "key": "l6-thien-nhien",
+      "source_units": [
+        "TQ6.6"
+      ]
+    },
+    {
+      "key": "l6-chinh-quyen",
+      "source_units": [
+        "TQ6.8"
+      ]
+    },
+    {
+      "key": "l6-da-dang-sinh-hoc",
+      "source_units": [
+        "TQ6.9"
+      ]
+    },
+    {
+      "key": "l6-dong-vat-hoang-da",
+      "source_units": [
+        "TQ6.10"
+      ]
+    }
+  ],
+  "merge_policy": "Shared history, geography and craft themes merge content from both sources; distinct literary and environmental units retain separate lessons under their shared topics.",
+  "boundary_corrections": {
+    "HG6.9": "Body ends PDF73; bibliography and credits PDF74–76 excluded.",
+    "TQ6.10": "Body ends PDF83; glossary and credits PDF84–88 excluded."
+  },
+  "editorial_resolutions": [
+    {
+      "source": "HG6 p12",
+      "issue": "Ancient administrative labels require chronology cross-check; not graded."
+    },
+    {
+      "source": "TQ6 p31",
+      "issue": "Coin minting date versus reign/date range requires cross-check; not graded."
+    },
+    {
+      "source": "TQ6 p13–14",
+      "issue": "Hột Nhồi/Hội Nhồi and Lưu Tam/Lưu Tang variants flagged, not silently equated."
+    },
+    {
+      "source": "HG6 p42–43",
+      "issue": "Aconite cooking instructions/medical claims replaced by cultural identification and primary hospital warning."
+    },
+    {
+      "source": "HG6 p72–73",
+      "issue": "Forest scenario does not determine criminal liability or penalty by area alone; teacher discussion."
+    },
+    {
+      "source": "TQ6 p63–70",
+      "issue": "Two-tier local government under Law72/2025; paper household-register exercise replaced; old organization diagram not presented as current."
+    },
+    {
+      "source": "TQ6 p7",
+      "issue": "Giếng Tanh verified in Mỹ Lâm; not whole former Kim Phú assigned to Minh Xuân."
+    },
+    {
+      "source": "TQ6 p79",
+      "issue": "Add amphibian category for frog rather than forcing all animals into three original bins."
+    }
+  ],
+  "limitations": [
+    "Technical pilot, not professional pedagogical acceptance.",
+    "No production deployment or MySQL submission flow verified.",
+    "No full raw PDF/OCR corpus uploaded."
+  ],
+  "map_links": "Existing map points linked to relevant grade5/6 lessons; coordinates and reference_unverified status unchanged. No administrative boundary verified by this release."
+}

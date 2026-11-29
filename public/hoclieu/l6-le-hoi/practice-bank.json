@@ -1,0 +1,33 @@
+{
+  "questions": [
+    {
+      "id": "quiz-gieng-tanh",
+      "type": "single",
+      "q": "Lễ hội đình Giếng Tanh trong bài gắn với cộng đồng nào?",
+      "options": [
+        "Cao Lan",
+        "Mông",
+        "Pu Péo"
+      ],
+      "answer": 0,
+      "source": "TQ6, tr. 7",
+      "explain": "Nguồn giới thiệu lễ hội của người Cao Lan."
+    },
+    {
+      "id": "quiz-trach-nhiem",
+      "type": "multiple",
+      "q": "Hành vi phù hợp khi dự lễ hội?",
+      "options": [
+        "Tôn trọng cộng đồng",
+        "Giữ vệ sinh",
+        "Xô đẩy để chụp ảnh"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ6, tr. 11",
+      "explain": "Giữ môi trường và trật tự góp phần bảo tồn."
+    }
+  ]
+}

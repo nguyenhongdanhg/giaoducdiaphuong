@@ -34,7 +34,8 @@
       "lat": 23.36341,
       "lng": 105.31634,
       "lessons": [
-        "l1-di-tich"
+        "l1-di-tich",
+        "l6-vi-tri"
       ],
       "review_status": "reference_unverified"
     },
@@ -63,7 +64,8 @@
       "lat": 22.53417,
       "lng": 105.56111,
       "lessons": [
-        "l1-canh-dep"
+        "l1-canh-dep",
+        "l5-tan-trao"
       ],
       "review_status": "reference_unverified"
     },
@@ -83,7 +85,8 @@
       "lat": 23.00644,
       "lng": 104.95481,
       "lessons": [
-        "l4-nui-doi-lung-khuy"
+        "l4-nui-doi-lung-khuy",
+        "l6-truyen-thuyet"
       ],
       "review_status": "reference_unverified"
     },
@@ -120,7 +123,11 @@
       "category": "Khu bảo tồn thiên nhiên",
       "lat": 22.45646,
       "lng": 105.21626,
-      "lessons": [],
+      "lessons": [
+        "l5-na-hang-lam-binh",
+        "l6-da-dang-sinh-hoc",
+        "l6-dong-vat-hoang-da"
+      ],
       "review_status": "reference_unverified"
     },
     {
@@ -174,7 +181,9 @@
       "category": "Di tích lịch sử",
       "lat": 22.73087,
       "lng": 105.37455,
-      "lessons": [],
+      "lessons": [
+        "l5-cang-bac-me"
+      ],
       "review_status": "reference_unverified"
     },
     {
@@ -375,7 +384,9 @@
       "category": "Di sản thiên nhiên",
       "lat": 22.80188,
       "lng": 104.80627,
-      "lessons": [],
+      "lessons": [
+        "l5-tay-con-linh"
+      ],
       "review_status": "reference_unverified"
     },
     {
@@ -394,7 +405,9 @@
       "lat": 23.26035,
       "lng": 105.25726,
       "lessons": [
-        "l1-canh-dep"
+        "l1-canh-dep",
+        "l5-cao-nguyen-da",
+        "l6-tai-san-cong"
       ],
       "review_status": "reference_unverified"
     },

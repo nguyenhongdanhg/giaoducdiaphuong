@@ -1,0 +1,35 @@
+{
+  "questions": [
+    {
+      "id": "quiz-ki-ha",
+      "type": "multiple",
+      "q": "Hoạ tiết nào thuộc nhóm kỉ hà?",
+      "options": [
+        "Tam giác",
+        "Hình thoi",
+        "Con chim được cách điệu"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG6, tr. 51",
+      "explain": "Kỉ hà dùng dạng hình học; hình chim thuộc nhóm động vật."
+    },
+    {
+      "id": "quiz-nhan-dien",
+      "type": "tf",
+      "q": "Nhận xét việc tìm hiểu trang phục.",
+      "items": [
+        "Cần dựa cả chú thích và chi tiết quan sát.",
+        "Một ảnh đủ kết luận mọi người của một dân tộc mặc giống hệt nhau."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "HG6, tr. 48–53",
+      "explain": "Trang phục có biến thể theo nhóm, cá nhân và bối cảnh."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "questions": [
+    {
+      "id": "quiz-phieu",
+      "type": "order",
+      "q": "Xếp các bước làm phiếu đọc theo bài.",
+      "items": [
+        "Chọn hình thức trình bày",
+        "Ghi nội dung và nguồn",
+        "Trang trí, trưng bày, chia sẻ"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2"
+      ],
+      "source": "TQ6, tr. 17",
+      "explain": "Nội dung và nguồn cần rõ trước khi trưng bày."
+    },
+    {
+      "id": "quiz-hoa-than",
+      "type": "single",
+      "q": "Chi tiết voi và nậm hoá đá có vai trò gì?",
+      "options": [
+        "Lí giải dáng núi theo trí tưởng tượng dân gian",
+        "Là hướng dẫn nuôi voi khoa học",
+        "Thay mọi bằng chứng địa chất"
+      ],
+      "answer": 0,
+      "source": "TQ6, tr. 15–16",
+      "explain": "Đây là chi tiết kì ảo trong truyện."
+    }
+  ]
+}

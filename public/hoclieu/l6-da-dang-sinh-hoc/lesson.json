@@ -1,0 +1,370 @@
+{
+  "schema": 2,
+  "key": "l6-da-dang-sinh-hoc",
+  "grade": 6,
+  "title": "Đa dạng sinh học và bảo vệ nơi sống",
+  "topic_id": "L6-sinhhoc",
+  "category": "",
+  "subtitle": "Bảo vệ loài đi cùng bảo vệ nguồn gen và nơi sống.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ6",
+      "unit": "TQ6.9",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 6",
+      "pages": "71–76",
+      "pdf": [
+        71,
+        72,
+        73,
+        74,
+        75,
+        76
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Giới thiệu nơi bảo tồn, giá trị sinh học; giải thích nguy cơ và đề xuất biện pháp bảo vệ.",
+          "source": "TQ6, tr. 71–76"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Kể tên động, thực vật rừng em biết; thông tin do quan sát, người kể hay tài liệu nào cung cấp?",
+          "source": "TQ6, tr. 71"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "khai-niem",
+          "type": "p",
+          "text": "Đa dạng sinh học gồm sự phong phú về nguồn gen, loài, hệ sinh thái. Khi tìm hiểu cần nhìn cả sinh vật và nơi sống, không chỉ liệt kê số loài hay lấy mẫu mang về.",
+          "source": "TQ6, tr. 71–76,84"
+        },
+        {
+          "id": "na-hang-lam-binh",
+          "type": "p",
+          "text": "Nguồn giới thiệu rừng dọc sông Gâm, sông Năng, hang động và hệ sinh thái; voọc mũi hếch và hoàng đàn là ví dụ cần bảo tồn. Những con số hơn 40 nghìn ha, 14 xã, thị trấn, gần 1.200 loài thực vật trong sách gắn hồ sơ nguồn, không gọi là diện tích, số xã hay điều tra mới sau hợp nhất.",
+          "source": "TQ6, tr. 72–73"
+        },
+        {
+          "id": "na-hang",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq6-72-1.svg",
+              "caption": "Không gian Na Hang – Lâm Bình trong tư liệu",
+              "source": "TQ6",
+              "pdf": 72,
+              "bbox": [
+                56.57,
+                218.52,
+                261.89,
+                348.65
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq6-72-2.svg",
+              "caption": "Voọc mũi hếch trong ảnh nguồn",
+              "source": "TQ6",
+              "pdf": 72,
+              "bbox": [
+                79.02,
+                391.44,
+                263.16,
+                642.9
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq6-72-3.svg",
+              "caption": "Cây hoàng đàn trong ảnh nguồn",
+              "source": "TQ6",
+              "pdf": 72,
+              "bbox": [
+                279.15,
+                392.52,
+                463.31,
+                639.4
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "cham-chu",
+          "type": "p",
+          "text": "Rừng đặc dụng Cham Chu gắn khu núi có nhiều loài được nguồn nêu: voọc, khỉ, cu li, tắc kè, một số loài rắn, bách xanh, gù hương, nghiến, thông, lan, đẳng sâm. Không suy từ việc có tên trong nguồn rằng bất cứ cá thể nào hiện cũng còn ở đúng một điểm; tên loài, tình trạng bảo tồn cần hồ sơ chuyên môn.",
+          "source": "TQ6, tr. 73"
+        },
+        {
+          "id": "cham-chu-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq6-73-1.svg",
+              "caption": "Rừng đặc dụng Cham Chu",
+              "source": "TQ6",
+              "pdf": 73,
+              "bbox": [
+                57.99,
+                199.77,
+                250.85,
+                330.71
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq6-73-2.svg",
+              "caption": "Rắn cạp nia Bắc trong tư liệu",
+              "source": "TQ6",
+              "pdf": 73,
+              "bbox": [
+                56.92,
+                381.76,
+                251.7,
+                590.68
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq6-73-3.svg",
+              "caption": "Thông Pà Cò trong tư liệu",
+              "source": "TQ6",
+              "pdf": 73,
+              "bbox": [
+                270.99,
+                497.67,
+                483.14,
+                640.5
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doi-chieu-vung",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Yên Thuận trong phạm vi Cham Chu của nguồn nay thuộc xã Bạch Xa; Hoà Phú nay thuộc xã Yên Nguyên; Trung Hà là xã không thực hiện sắp xếp. Phạm vi khu rừng không đồng nhất với toàn bộ các xã, cũng không tự suy ra đường bao từ tên xã.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, khoản 18,20,112",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "thoi-diem-quy-hoach",
+          "type": "source_note",
+          "text": "Tư liệu dẫn Quy hoạch bảo tồn đa dạng sinh học Tuyên Quang giai đoạn 2013–2020, định hướng 2030. Mốc định hướng không biến các thống kê cũ thành số liệu khảo sát năm 2026.",
+          "source": "TQ6, tr. 73,75"
+        },
+        {
+          "id": "bang-bao-ton",
+          "type": "question",
+          "text": "Lập bảng khu bảo tồn/rừng đặc dụng – vị trí theo nguồn và đối chiếu hiện tại – đặc điểm – vai trò. Sưu tầm thông tin, ảnh một loài quý hiếm có nguồn, phân biệt tên thường gọi và tên đã được xác định.",
+          "source": "TQ6, tr. 74"
+        },
+        {
+          "id": "loai-doc-them",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq6-74-1.svg",
+              "caption": "Đẳng sâm trong tư liệu",
+              "source": "TQ6",
+              "pdf": 74,
+              "bbox": [
+                56.2,
+                327.83,
+                248.77,
+                469.45
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq6-74-2.svg",
+              "caption": "Cu li nhỏ trong tư liệu",
+              "source": "TQ6",
+              "pdf": 74,
+              "bbox": [
+                304.09,
+                327.87,
+                429.37,
+                468.35
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "vai-tro-nguy-co",
+          "type": "p",
+          "text": "Nguồn gen, nơi sống, nước, đất và cảnh quan hỗ trợ sản xuất, nghiên cứu, sinh kế, du lịch sinh thái. Chặt phá, chuyển đổi rừng, săn bắt, khai thác quá mức làm suy giảm loài và sinh cảnh. Bảo tồn cần giám sát, sử dụng bền vững và cộng đồng cùng tham gia.",
+          "source": "TQ6, tr. 75"
+        },
+        {
+          "id": "vi-sao-bao-ve",
+          "type": "question",
+          "text": "Giải thích vì sao bảo vệ đa dạng sinh học, liên hệ hậu quả mất nơi sống và một giải pháp có thể làm tại trường, nơi ở.",
+          "source": "TQ6, tr. 75"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "gioi-thieu",
+          "type": "question",
+          "text": "Chọn thông tin để giới thiệu một nơi bảo tồn; trưng bày ảnh, bài viết có tên, nguồn và thông điệp. Lập bảng việc nên, không nên; tránh gọi ảnh tư liệu là ảnh tự khảo sát.",
+          "source": "TQ6, tr. 74–76"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "vuon-truong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq6-76-1.svg",
+              "caption": "Chăm sóc cây xanh vườn trường",
+              "source": "TQ6",
+              "pdf": 76,
+              "bbox": [
+                97.84,
+                463.42,
+                263.34,
+                687.14
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "bien-phap",
+          "type": "question",
+          "text": "Đề xuất biện pháp, cách thực hiện, ý nghĩa; thực hiện chăm cây hoặc truyền thông cùng người lớn, không tự bắt, nuôi, di chuyển loài hoang dã để làm học liệu.",
+          "source": "TQ6, tr. 76"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-da-dang",
+      "type": "multiple",
+      "q": "Đa dạng sinh học bao gồm mức độ nào?",
+      "options": [
+        "Gen",
+        "Loài",
+        "Hệ sinh thái"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "TQ6, tr. 84",
+      "explain": "Cần nhìn đa dạng ở nhiều mức."
+    },
+    {
+      "id": "quiz-so-lieu",
+      "type": "tf",
+      "q": "Sử dụng số liệu bảo tồn.",
+      "items": [
+        "Cần ghi thời kì của hồ sơ nguồn.",
+        "Định hướng đến 2030 nghĩa mọi số liệu đều được khảo sát năm 2026."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "TQ6, tr. 73,75",
+      "explain": "Thời hạn định hướng khác thời điểm điều tra."
+    }
+  ],
+  "assignment": {
+    "title": "Góc đa dạng sinh học",
+    "prompt": "Nộp bảng và sản phẩm giới thiệu có nguồn, thời điểm; nêu biện pháp, cách thực hiện và ý nghĩa.",
+    "source": "TQ6, tr. 71–76",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq6-72-1.svg",
+    "caption": "Không gian Na Hang – Lâm Bình trong tư liệu",
+    "source": "TQ6",
+    "pdf": 72,
+    "bbox": [
+      56.57,
+      218.52,
+      261.89,
+      348.65
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ6.9",
+      "source_activity": "TQ6, tr. 71 · Kể tên động, thực vật rừng em biết; thông tin do quan sát, người kể hay tài liệu",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ6.9",
+      "source_activity": "TQ6, tr. 74 · Lập bảng khu bảo tồn/rừng đặc dụng – vị trí theo nguồn và đối chiếu hiện tại – đ",
+      "target": "bang-bao-ton",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ6.9",
+      "source_activity": "TQ6, tr. 75 · Giải thích vì sao bảo vệ đa dạng sinh học, liên hệ hậu quả mất nơi sống và một g",
+      "target": "vi-sao-bao-ve",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ6.9",
+      "source_activity": "TQ6, tr. 74–76 · Chọn thông tin để giới thiệu một nơi bảo tồn; trưng bày ảnh, bài viết có tên, ng",
+      "target": "gioi-thieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ6.9",
+      "source_activity": "TQ6, tr. 76 · Đề xuất biện pháp, cách thực hiện, ý nghĩa; thực hiện chăm cây hoặc truyền thông",
+      "target": "bien-phap",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ]
+}
