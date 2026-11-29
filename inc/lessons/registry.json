@@ -1707,6 +1707,38 @@
       "enabled": true,
       "topic_id": "L8-moi-truong",
       "order": 16
+    },
+    {
+      "key": "l9-ngon-ngu-dan-toc",
+      "grade": 9,
+      "group": "L9-ngonngu",
+      "title": "Tiếng nói, chữ viết và gìn giữ sự đa dạng ngôn ngữ",
+      "asset_path": "/hoclieu/l9-ngon-ngu-dan-toc/",
+      "renderer": "structured",
+      "replace_title_pattern": "Tiếng nói, chữ viết và gìn giữ sự đa dạng ngôn ngữ",
+      "source_units": [
+        "TQ9.1"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L9-ngonngu",
+      "order": 1
+    },
+    {
+      "key": "l9-di-san-phi-vat-the",
+      "grade": 9,
+      "group": "L9-disan",
+      "title": "Di sản văn hoá phi vật thể và trách nhiệm bảo tồn",
+      "asset_path": "/hoclieu/l9-di-san-phi-vat-the/",
+      "renderer": "structured",
+      "replace_title_pattern": "Di sản văn hoá phi vật thể và trách nhiệm bảo tồn",
+      "source_units": [
+        "TQ9.2"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L9-disan",
+      "order": 2
     }
   ]
 }

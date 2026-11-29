@@ -1,0 +1,71 @@
+{
+  "questions": [
+    {
+      "id": "quiz-ghep-boi-canh",
+      "type": "match",
+      "q": "Ghép khái niệm với ví dụ phù hợp.",
+      "items": [
+        "Ngôn ngữ dùng để nói với người thân",
+        "Hệ chữ dùng ghi chép tiếng Tày",
+        "Ngữ cảnh giao tiếp"
+      ],
+      "choices": [
+        "Nôm Tày",
+        "Tiếng mẹ đẻ",
+        "Sinh hoạt gia đình"
+      ],
+      "answer": [
+        "1",
+        "0",
+        "2"
+      ],
+      "source": "TQ9, tr.6–10 (PDF7–11)",
+      "explain": "Phân biệt ngôn ngữ, chữ viết và hoàn cảnh sử dụng."
+    },
+    {
+      "id": "quiz-giu-gin",
+      "type": "multiple",
+      "q": "Việc góp phần gìn giữ ngôn ngữ.",
+      "options": [
+        "Học từ người biết tiếng và ghi rõ phương ngữ",
+        "Chế giễu bạn phát âm khác",
+        "Xin phép trước khi ghi âm hoặc công bố văn bản",
+        "Khẳng định bản đọc TTS tiếng Việt là giọng Dao chuẩn"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "source": "TQ9, tr.7–13 (PDF8–14)",
+      "explain": "Truyền dạy tôn trọng, học liệu âm thanh cần kiểm chứng."
+    },
+    {
+      "id": "quiz-pham-vi",
+      "type": "tf",
+      "q": "Đọc nguồn cẩn thận.",
+      "items": [
+        "Biết nói một tiếng không có nghĩa chắc chắn biết đọc viết hệ chữ liên quan.",
+        "Khảo sát 2019 là tổng điều tra ngôn ngữ tỉnh sau sáp nhập."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "TQ9, tr.7 (PDF8);Nguyễn Văn Khang, DOI10.51453/2354-1431/2020/312",
+      "explain": "Giữ thời gian và mẫu nghiên cứu."
+    },
+    {
+      "id": "quiz-tranh-nham",
+      "type": "single",
+      "q": "Nhận định nào phù hợp khi nguồn chưa rõ số thanh điệu?",
+      "options": [
+        "Tự chọn 5 để chấm mọi phương ngữ",
+        "Ghi cần đối chiếu phương ngữ và tài liệu, không chấm con số chưa chắc",
+        "Dựa dân tộc của học sinh để phán bạn nói sai"
+      ],
+      "answer": 1,
+      "source": "TQ9, tr.8 (PDF9)",
+      "explain": "Không biến mâu thuẫn nguồn thành đáp án bắt buộc."
+    }
+  ]
+}

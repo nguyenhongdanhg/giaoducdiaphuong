@@ -1,0 +1,39 @@
+{
+  "grade": 9,
+  "status": "partial_pilot_test",
+  "checked_at": "2026-11-29",
+  "completed_lessons": [
+    "l9-ngon-ngu-dan-toc",
+    "l9-di-san-phi-vat-the"
+  ],
+  "completed_source_units": [
+    "TQ9.1",
+    "TQ9.2"
+  ],
+  "total_source_units": 17,
+  "sources": [
+    {
+      "id": "HG9",
+      "sha256": "b03beb29bd2d4ce116101ca00e7bc621e193edb481e8410e1d1bbdd2ccc7fa69"
+    },
+    {
+      "id": "TQ9",
+      "sha256": "a30da8dc3fb43906c73a682bb95011ff1d9e3c00d36ea65a47da02ee2d40a4a5"
+    }
+  ],
+  "review": [
+    "TQ9.1 PDF6–14 fully read, whole contact and individual7,9–13 compared;6figure crops visually reviewed; adjacent text excluded by trimming actual photo boundary. Preserved all source activities and linguistic examples while flagging contradictory tone counts, overgeneralized errors, direction-of-writing and unverified inscription scope.",
+    "TQ9.2 PDF15–21 fully read, complete contact and individual17–20 compared;five meaningful photos cropped and reviewed. Corrected native extraction ThọVực,ThượngLâm,Thanh y via scan; separated ngọc phả belief, building recognition and festival inscription,decision versus ceremony date.",
+    "Read primary TanTrao journal abstract/metadata and Institute ofLinguistics21/10/2026 full article;2026fieldwork is scoped, not population-wide prevalence. Read officialCụcDSVH entries46,262,442 and NQ1684 clauses1,16,22,39,42,112; HồngLạc chain also via1106/2024 government report.",
+    "All11selected images,8practice items,source activity targets and teacher assignments checked. No fictional pronunciation, recording,decision,current institution name or location invented."
+  ],
+  "page_mapping": {
+    "TQ9.1": "PDF6–14=printed5–13;nextchapterstartsPDF15.",
+    "TQ9.2": "PDF15–21=printed14–20;nextchapterstartsPDF22."
+  },
+  "unresolved": [
+    "Detailed phonetics,dialect count,inscription scope for NômDao inlanguageunit.",
+    "Ritual ages vary and are not legal adulthood;ngọcphả attribution chronology not scored."
+  ],
+  "next_step": "15/17 sourceunits remain in grade9. Next TQ9.5 service PDF44–56 andTQ9.6 wood PDF57–64 after full reading;historysource ranges must respectHG1919–1975/TQ1919–1954 overlap. Grades10–11 andremaining12 pending."
+}

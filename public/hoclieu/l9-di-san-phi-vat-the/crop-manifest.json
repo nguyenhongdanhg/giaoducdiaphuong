@@ -1,0 +1,70 @@
+{
+  "lesson": "l9-di-san-phi-vat-the",
+  "images": [
+    {
+      "path": "assets/tq9-15-1.svg",
+      "caption": "Hình 2.1. Sinh hoạt di sản trong nguồn: quan sát dấu hiệu trước khi định danh.",
+      "source": "TQ9",
+      "pdf": 15,
+      "bbox": [
+        58.8,
+        403.0,
+        264.2,
+        534.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-15-2.svg",
+      "caption": "Hình 2.2. Hoạt động nghi lễ trong nguồn: cần chú thích và người am hiểu để giải thích.",
+      "source": "TQ9",
+      "pdf": 15,
+      "bbox": [
+        290.1,
+        398.0,
+        488.8,
+        535.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-17-1.svg",
+      "caption": "Hình 2.3. Nghi lễ Cấp sắc Dao Đỏ tại địa bàn Tân Thành trước sắp xếp, nay thuộc xã Hàm Yên.",
+      "source": "TQ9",
+      "pdf": 17,
+      "bbox": [
+        260.2,
+        506.5,
+        495.7,
+        677.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-19-1.svg",
+      "caption": "Hình 2.4. Rước kiệu lễ hội đình Thọ Vực, nay tại xã Hồng Sơn.",
+      "source": "TQ9",
+      "pdf": 19,
+      "bbox": [
+        274.5,
+        158.0,
+        491.0,
+        296.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-20-1.svg",
+      "caption": "Hình 2.5. Lễ Đại Phan tại địa bàn Ninh Lai trước sắp xếp, nay thuộc xã Sơn Thủy.",
+      "source": "TQ9",
+      "pdf": 20,
+      "bbox": [
+        240.3,
+        299.7,
+        489.4,
+        467.0
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

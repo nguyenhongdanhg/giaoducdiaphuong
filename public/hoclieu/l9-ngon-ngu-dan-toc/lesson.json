@@ -1,0 +1,572 @@
+{
+  "schema": 2,
+  "key": "l9-ngon-ngu-dan-toc",
+  "grade": 9,
+  "title": "Tiếng nói, chữ viết và gìn giữ sự đa dạng ngôn ngữ",
+  "topic_id": "L9-ngonngu",
+  "category": "",
+  "subtitle": "Hiểu tiếng nói trong từng hoàn cảnh, học chữ và truyền nối văn hoá bằng sự tôn trọng.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ9",
+      "unit": "TQ9.1",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 9",
+      "pages": "5–13",
+      "pdf": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận biết nhóm ngôn ngữ theo các ví dụ nguồn; trình bày cách sử dụng và một số đặc điểm tiếng nói, chữ viết Tày, Dao, Cao Lan; trân trọng, học hỏi và góp phần gìn giữ ngôn ngữ cộng đồng.",
+          "source": "TQ9, tr.5 (PDF6)"
+        },
+        {
+          "id": "loi-chao",
+          "type": "question",
+          "text": "Nói hoặc viết lời chào bằng tiếng em biết, giải thích dùng với ai và hoàn cảnh nào. Người biết tiếng hướng dẫn có thể chia sẻ; không bắt học sinh đại diện cho cả dân tộc hoặc tự phát âm lời chưa kiểm chứng.",
+          "source": "TQ9, tr.5 (PDF6)"
+        },
+        {
+          "id": "anh-chao",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-6-1.svg",
+              "caption": "Hình 1.1. Học sinh tại trường Linh Phú trong tư liệu; địa bàn nay thuộc xã Tri Phú.",
+              "source": "TQ9",
+              "pdf": 6,
+              "bbox": [
+                84.6,
+                410.9,
+                457.4,
+                660.2
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "da-dang",
+          "type": "p",
+          "text": "1. Đa ngữ trong đời sống. Cư trú, giao lưu giữa cộng đồng làm xuất hiện nhiều cách nói địa phương và tình huống dùng hơn một ngôn ngữ. Con số 22 dân tộc trong nguồn chỉ phạm vi Tuyên Quang trước sáp nhập, chưa phải kiểm kê toàn tỉnh hiện nay; dân tộc, ngôn ngữ, phương ngữ và chữ viết không phải các khái niệm trùng nhau.",
+          "source": "TQ9, tr.6–7 (PDF7–8)"
+        },
+        {
+          "id": "nhom-nguon",
+          "type": "table",
+          "head": [
+            "Nhóm được nguồn giới thiệu",
+            "Ví dụ cộng đồng trong sách"
+          ],
+          "rows": [
+            [
+              "Việt–Mường",
+              "Kinh"
+            ],
+            [
+              "Tày–Thái",
+              "Tày, Cao Lan, Nùng"
+            ],
+            [
+              "Mông–Dao",
+              "Mông, Dao, Pà Thẻn"
+            ],
+            [
+              "Hán",
+              "Sán Dìu, Hoa"
+            ]
+          ],
+          "source": "TQ9, tr.6 (PDF7); đã đối chiếu scan chữTày–Thái, PàThẻn"
+        },
+        {
+          "id": "pham-vi-phan-loai",
+          "type": "source_note",
+          "text": "Bảng là cách nhóm các ví dụ trong tài liệu, không phải danh sách đầy đủ mọi ngôn ngữ sau sáp nhập hoặc thang bậc cao thấp. Không nhầm tiếng nói với hệ chữ và ngôn ngữ dùng trong một nghi lễ; các phân loại chi tiết cần tài liệu chuyên ngành.",
+          "source": "TQ9, tr.6–7,11 (PDF7–8,12)"
+        },
+        {
+          "id": "anh-tieng-tay",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-7-1.svg",
+              "caption": "Hình 1.2. Học tiếng Tày tại trường PTDTNT trong tư liệu; huyện Lâm Bình là địa chỉ trước sáp nhập.",
+              "source": "TQ9",
+              "pdf": 7,
+              "bbox": [
+                122.8,
+                326.4,
+                422.0,
+                547.4
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "boi-canh",
+          "type": "table",
+          "head": [
+            "Bối cảnh",
+            "Cách sử dụng được nguồn mô tả"
+          ],
+          "rows": [
+            [
+              "Gia đình, thôn bản",
+              "Tiếng mẹ đẻ hoặc kết hợp tiếng Việt, tuỳ người và hoàn cảnh"
+            ],
+            [
+              "Hành chính, giáo dục, truyền thông",
+              "Tiếng Việt được sử dụng rộng rãi; một số giao tiếp cơ sở có hỗ trợ tiếng cộng đồng"
+            ],
+            [
+              "Giao lưu xã hội",
+              "Lựa chọn tiếng người nghe hiểu; tiếng Tày còn được một số người cộng đồng khác sử dụng"
+            ],
+            [
+              "Nghi lễ và sinh hoạt văn hoá",
+              "Có tiếng cộng đồng, cách đọc/diễn xướng riêng; trao đổi ngoài nghi lễ có thể dùng nhiều tiếng"
+            ]
+          ],
+          "source": "TQ9, tr.6–7 (PDF7–8)"
+        },
+        {
+          "id": "truyen-day",
+          "type": "p",
+          "text": "Biết nói không đồng nghĩa biết đọc, viết. Tư liệu Nôm Tày, Nôm Dao, Hán–Nôm Cao Lan và tri thức truyền khẩu lưu giữ truyện, hát, phong tục, kinh nghiệm; khi người nắm giữ cao tuổi mà ít người kế tục, việc truyền dạy trở nên cần thiết. Không hiểu các từ “chủ yếu” hoặc “tuyệt đối” trong đoạn nguồn thành mọi gia đình cùng dân tộc đều dùng một tiếng.",
+          "source": "TQ9, tr.7 (PDF8)"
+        },
+        {
+          "id": "nguon-nghien-cuu",
+          "type": "updated_evidence",
+          "title": "📚 Đối chiếu thời gian của nghiên cứu",
+          "text": "Bài của Nguyễn Văn Khang dựa trên điền dã tháng 4/2019 tại Tuyên Quang trước sáp nhập, kết hợp quan sát, phỏng vấn và phiếu hỏi. Vì thế mô tả sử dụng ngôn ngữ trong nguồn là kết quả có địa bàn, mẫu và thời gian; không được mặc định thành thống kê hiện tại.",
+          "source_name": "Nguyễn Văn Khang, Tạp chí Khoa học Đại học Tân Trào, số 16 (2020), tr.12–23; DOI 10.51453/2354-1431/2020/312",
+          "source_url": "https://sjttu.tqu.edu.vn/index.php/sjttu/article/view/312",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "dac-diem-chung",
+          "type": "p",
+          "text": "2. Tiếng nói và chữ viết qua ba ví dụ. Nguồn giới thiệu các ngôn ngữ đơn lập–phân tích tính: từ không biến hình theo quan hệ ngữ pháp, thường dùng trật tự từ, hư từ, ngữ điệu; âm tiết phân biệt rõ. Những nét chung không làm ba ngôn ngữ trở thành một tiếng hay mọi phương ngữ giống nhau.",
+          "source": "TQ9, tr.7–8 (PDF8–9)"
+        },
+        {
+          "id": "vi-du-tu",
+          "type": "table",
+          "head": [
+            "Ví dụ được bản in ghi",
+            "Nghĩa trong ví dụ",
+            "Điều cần lưu ý"
+          ],
+          "rows": [
+            [
+              "Tày: ma; má; mà; mạ",
+              "Chó; ngâm gạo; về; ngựa",
+              "Kí âm và nghĩa theo ví dụ nguồn, cần người biết phương ngữ kiểm tra khi thực hành"
+            ],
+            [
+              "Dao: mây; mầy; mấy; mậy; mẩy",
+              "Tắm nước; mỡ/dây trong rừng; ngắt hái; hạt gạo; mắt",
+              "Không phát âm bằng TTS tiếng Việt rồi coi là bản thu tiếng Dao"
+            ],
+            [
+              "Cao Lan: mây; mầy",
+              "Cây; tay",
+              "Phân biệt dấu trong bản in"
+            ],
+            [
+              "Tày và Cao Lan: ma; nộc; vài",
+              "Chó; chim; trâu",
+              "Giống ví dụ không đủ tự kết luận nguyên nhân vay mượn"
+            ],
+            [
+              "Dao: oan; Cao Lan: van",
+              "Rìu",
+              "Giữ dạng oan của nguồn khi đối chiếu, không tự chia âm tiết"
+            ],
+            [
+              "Dao và Tày:sân; bàn",
+              "Cái sân; cái bàn",
+              "Ví dụ tương đồng từ ngữ trong nguồn"
+            ]
+          ],
+          "source": "TQ9, tr.8 (PDF9)"
+        },
+        {
+          "id": "thanh-dieu",
+          "type": "source_note",
+          "text": "Bản in vừa nêu cả ba tiếng có 5 thanh, vừa nói tiếng Tày có thanh 6 “lửng”; cách diễn đạt “âm tiết do âm tiết và thanh điệu” cũng chưa rõ. Không dùng làm định nghĩa hoặc câu đếm thanh chắc chắn. Hệ thống thanh, phụ âm và cách kí âm cần xác định phương ngữ, tài liệu ngữ âm và người thực hành.",
+          "source": "TQ9, tr.8 (PDF9)"
+        },
+        {
+          "id": "tieng-tay",
+          "type": "p",
+          "text": "2.1. Tiếng Tày. Nguồn nhấn mạnh vốn từ phong phú, có tiếp nhận từ để diễn đạt nội dung xã hội, khoa học và giao tiếp mới; thành ngữ, tục ngữ, truyện cổ, thần thoại, hát ru, thơ cưới, lượn và nghi lễ góp phần lưu truyền văn hoá. Một phần tác phẩm được ghi bằng Nôm Tày trên giấy bản.",
+          "source": "TQ9, tr.8–10 (PDF9–11)"
+        },
+        {
+          "id": "phat-am",
+          "type": "source_note",
+          "text": "Ví dụ trong nguồn vềg/ng, mệt/mjệt, quyết/quết cần đọc như tình huống tiếp xúc ngôn ngữ, không khẳng định mọi học sinh Tày mắc lỗi hay tiếng Tày mọi nơi thiếu cùng một phụ âm. Khi hỗ trợ học tiếng Việt cần dựa bài nói/viết cụ thể, tôn trọng tiếng mẹ đẻ.",
+          "source": "TQ9, tr.8 (PDF9)"
+        },
+        {
+          "id": "anh-sach-tay",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-10-1.svg",
+              "caption": "Hình 1.3. Tư liệu Nôm Tày ở thôn Nà Tom; địa bàn Khuôn Hà trong nguồn nay thuộc xã Thượng Lâm.",
+              "source": "TQ9",
+              "pdf": 10,
+              "bbox": [
+                129.9,
+                461.3,
+                404.7,
+                667.1
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "nom-tay",
+          "type": "p",
+          "text": "Nôm Tày dựa trên chất liệu chữ Hán để ghi tiếng Tày; nguồn kể tư liệu giao dịch, lịch sử, địa lí, phong tục, tín ngưỡng, văn học và sách mo, then, bụt, tào. Các tên được nguồn nêu gồm Toẹn sli, sli lẩu, lượn Ten, lượn Cọi. Cần phân biệt chữ viết ghi chép với tiếng nói được ghi: không suy ra một hệ chữ làm ngôn ngữ tự nhiên “đẹp hơn” hệ chữ khác.",
+          "source": "TQ9, tr.9–10 (PDF10–11)"
+        },
+        {
+          "id": "huong-chu",
+          "type": "source_note",
+          "text": "Mô tả nguồn gộp chữ khối vuông, tượng hình, từ trái sang phải và hàng dọc chưa phân biệt cấu tạo chữ, thứ tự nét với hướng dòng văn bản. Giữ để hỏi chuyên gia và đối chiếu bản gốc; không tạo bài luyện hướng viết từ đoạn chưa rõ. Tư liệu thuốc, bói/ngày tốt trong sách là di sản ghi chép, không phải chỉ dẫn y tế hay dự báo.",
+          "source": "TQ9, tr.9–10 (PDF10–11)"
+        },
+        {
+          "id": "tieng-dao",
+          "type": "p",
+          "text": "2.2. Tiếng Dao. Nguồn giới thiệu sự đa dạng phương ngữ với ví dụ Dao Đỏ, Dao Quần trắng, cùng truyền thống dùng tự dạng Hán và cách đọc Dao trong sách. Tam tự kinh được nêu là sách vỡ lòng có truyền dạy; tiếng dùng đọc sách không đồng nhất mọi lời nói thường ngày hoặc âm Hán–Việt. Quá trình tiếp xúc và tiếp nhận từ góp phần làm giàu cách biểu đạt.",
+          "source": "TQ9, tr.10–11 (PDF11–12)"
+        },
+        {
+          "id": "anh-nom-dao",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-11-1.svg",
+              "caption": "Hình 1.4. Học chữ Nôm Dao tại trường Trung Hà trong tư liệu; xã Trung Hà không thực hiện sắp xếp theoNQ 1684.",
+              "source": "TQ9",
+              "pdf": 11,
+              "bbox": [
+                178.0,
+                353.6,
+                502.3,
+                526.3
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "nhom-dao",
+          "type": "p",
+          "text": "Nguồn kể 9 ngành Dao ở địa bàn tỉnh cũ: Dao Đỏ, Dao Tiền, Dao Quần trắng, Dao Áo dài, Dao Thanh y, Dao Coóc mùn, Dao Coóc ngáng, Dao Ô gang, Dao Quần chẹt. Đây là cách gọi nhóm cộng đồng trong tài liệu, không đồng nghĩa 9 ngôn ngữ hay 9 phương ngữ độc lập. Tuyên bố “duy nhất cả nước” và phạm vi “hai phương ngữ” cần nghiên cứu/kiểm kê tương ứng, chưa dùng làm đáp án.",
+          "source": "TQ9, tr.10–11 (PDF11–12)"
+        },
+        {
+          "id": "ghi-danh",
+          "type": "source_note",
+          "text": "Nguồn nói chữ viết Dao đã vào Danh mục Di sản văn hoá phi vật thể quốc gia nhưng đoạn chưa kèm quyết định, tên mục và địa bàn đầy đủ. Giữ nội dung về giá trị, truyền dạy; mốc và phạm vi ghi danh chờ đối chiếu quyết định gốc.",
+          "source": "TQ9, tr.11 (PDF12)"
+        },
+        {
+          "id": "cao-lan",
+          "type": "p",
+          "text": "2.3. Tiếng Cao Lan và Hán–Nôm. Nguồn phân biệt tiếng nói thường ngày, lời dùng trong nghi lễ/Sình ca và tiếng Việt trong giao lưu; không hiểu mọi người buộc dùng ba thứ tiếng cùng lúc. Sách kể dùng chữ Hán và cách phiên Nôm để ghi tri thức phong tục, tín ngưỡng, trồng trọt, chăn nuôi, cách sống. Ví dụ tên sách trong bản in: Tại sênh tà phủ, Sừng sênh, Dừn thin, Nhục vùng; sách hát Xướng cọ, Sình ca. Cách phiên tên cần người biết chữ xác nhận trước khi dùng làm mục từ chuẩn.",
+          "source": "TQ9, tr.11–12 (PDF12–13)"
+        },
+        {
+          "id": "nghi-le-va-ngon-ngu",
+          "type": "source_note",
+          "text": "Phát biểu nguồn về “Cao Lan cổ” thuộc hệHán–Tạng/thổ ngữ Quảng Đông cần phân biệt ngôn ngữ gốc, từ vay mượn và ngôn ngữ của văn bản nghi lễ. Không dùng để tự phân loại toàn tiếng Cao Lan hoặc chấm học sinh bản ngữ sai.",
+          "source": "TQ9, tr.11 (PDF12)"
+        },
+        {
+          "id": "anh-cao-lan",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-13-1.svg",
+              "caption": "Hình 1.5. Truyền dạy chữ Hán–Nôm của người Cao Lan.",
+              "source": "TQ9",
+              "pdf": 13,
+              "bbox": [
+                127.2,
+                73.5,
+                397.7,
+                240.9
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "bao-ton",
+          "type": "p",
+          "text": "3. Gìn giữ bằng truyền dạy tôn trọng. Gia đình, dòng họ, nghệ nhân và câu lạc bộ tạo môi trường sử dụng, đọc, ghi chép; lớp trẻ có thể hỏi người am hiểu, học lời chào, tìm văn bản có phép, ghi nghĩa và bối cảnh. Bảo tồn tiếng mẹ đẻ có thể cùng việc học tốt tiếng Việt và ngoại ngữ, không cần chọn bỏ một bên.",
+          "source": "TQ9, tr.7,10–13 (PDF8,11–14)"
+        },
+        {
+          "id": "cap-nhat-khao-sat",
+          "type": "updated_evidence",
+          "title": "🗣️ Nghiên cứu bổ sung năm 2026",
+          "text": "Viện Ngôn ngữ học công bố khảo sát từ 28/9 đến 18/10/2026 tại một số xã của tỉnh Tuyên Quang, thu thập tư liệu tiếng Na Mẻo, Mông Trắng, Mông Hoa, Pà Thẻn, Dao Quần Chẹt và chữ Nôm Dao. Báo cáo bước đầu ghi nhận khó khăn truyền nối ở một số nhóm trẻ, nhấn mạnh nhu cầu bảo tồn. Đây là khảo sát có địa bàn cụ thể, không phải tổng điều tra mọi người trẻ của tỉnh.",
+          "source_name": "Viện Ngôn ngữ học, tin nhiệm vụ xây dựng cơ sở dữ liệu các ngôn ngữ Mông–Dao,21/10/2026",
+          "source_url": "https://vienngonnguhoc.vass.gov.vn/khoa-hoc/nhiem-vu-xay-dung-co-so-du-lieu-cac-ngon-ngu-mong-dao-o-viet-nam-tien-hanh-khao-sat-thuc-dia-tai-tu-583170",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "doc-hieu",
+          "type": "question",
+          "text": "Kể nhóm được bảng nguồn giới thiệu; nêu nét chung và điều khác biệt của ba ví dụ; mô tả các bối cảnh sử dụng ngôn ngữ. Tách nội dung đã có căn cứ với nhận định thanh điệu, phương ngữ và chữ viết đang chờ đối chiếu.",
+          "source": "TQ9, tr.12 (PDF13)"
+        },
+        {
+          "id": "dia-danh-doi-chieu",
+          "type": "updated_evidence",
+          "title": "📍 Đối chiếu địa danh tư liệu",
+          "text": "Linh Phú trong ảnh nay thuộc xã Tri Phú theo khoản 16; Khuôn Hà nay thuộc xã Thượng Lâm theo khoản 1. Trung Hà thuộc danh sách xã không sắp xếp tại khoản 112. Chỉ cập nhật địa bàn có quan hệ toàn xã rõ, không suy ra trường đã đổi tên.",
+          "source_name": "UBTVQH,Nghị quyết 1684/NQ-UBTVQH 15, khoản 1,16,112",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "checked_at": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "vai-tro",
+          "type": "question",
+          "text": "Nêu ý nghĩa tiếng nói, chữ viết trong giao tiếp, học tập, lưu giữ tri thức và bản sắc; chọn ví dụ từ bài, tránh xếp ngôn ngữ thành cao/thấp.",
+          "source": "TQ9, tr.12 (PDF13)"
+        },
+        {
+          "id": "anh-ngoai-khoa",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-14-1.svg",
+              "caption": "Hình 1.6. Học sinh trao đổi về tiếng nói trong giờ ngoại khoá.",
+              "source": "TQ9",
+              "pdf": 14,
+              "bbox": [
+                131.0,
+                102.5,
+                397.3,
+                304.7
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "thao-luan",
+          "type": "question",
+          "text": "Thảo luận việc nên làm để bảo tồn: ai có thể hướng dẫn, dùng ở đâu, cách ghi nguồn, xin phép ghi âm/chụp tư liệu, giữ riêng nội dung chủ sở hữu không muốn công bố. Không biến TTS tiếng Việt thành bản phát âm dân tộc.",
+          "source": "TQ9, tr.13 (PDF14)"
+        },
+        {
+          "id": "viet-doan",
+          "type": "question",
+          "text": "Viết 5–7 câu suy nghĩ về việc dùng tiếng cộng đồng ở giới trẻ: có dẫn chứng, tôn trọng hoàn cảnh tiếp cận học tập; không gán người không biết chữ là không yêu dân tộc. Giáo viên nhận xét nội dung và lập luận.",
+          "source": "TQ9, tr.13 (PDF14)"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "ho-so",
+          "type": "question",
+          "text": "Tìm hiểu, giới thiệu một tiếng nói/chữ viết khác theo ba mục tên ngôn ngữ–đặc điểm tiếng nói–chữ viết. Ghi người/tài liệu tham khảo, vùng/phương ngữ, ngày tìm hiểu và phần chưa chắc. Nếu ghi âm, có phép và chú thích người nói, ngôn ngữ; bài chưa đính kèm bản thu đã kiểm chứng.",
+          "source": "TQ9, tr.13 (PDF14)"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-ghep-boi-canh",
+      "type": "match",
+      "q": "Ghép khái niệm với ví dụ phù hợp.",
+      "items": [
+        "Ngôn ngữ dùng để nói với người thân",
+        "Hệ chữ dùng ghi chép tiếng Tày",
+        "Ngữ cảnh giao tiếp"
+      ],
+      "choices": [
+        "Nôm Tày",
+        "Tiếng mẹ đẻ",
+        "Sinh hoạt gia đình"
+      ],
+      "answer": [
+        "1",
+        "0",
+        "2"
+      ],
+      "source": "TQ9, tr.6–10 (PDF7–11)",
+      "explain": "Phân biệt ngôn ngữ, chữ viết và hoàn cảnh sử dụng."
+    },
+    {
+      "id": "quiz-giu-gin",
+      "type": "multiple",
+      "q": "Việc góp phần gìn giữ ngôn ngữ.",
+      "options": [
+        "Học từ người biết tiếng và ghi rõ phương ngữ",
+        "Chế giễu bạn phát âm khác",
+        "Xin phép trước khi ghi âm hoặc công bố văn bản",
+        "Khẳng định bản đọc TTS tiếng Việt là giọng Dao chuẩn"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "source": "TQ9, tr.7–13 (PDF8–14)",
+      "explain": "Truyền dạy tôn trọng, học liệu âm thanh cần kiểm chứng."
+    },
+    {
+      "id": "quiz-pham-vi",
+      "type": "tf",
+      "q": "Đọc nguồn cẩn thận.",
+      "items": [
+        "Biết nói một tiếng không có nghĩa chắc chắn biết đọc viết hệ chữ liên quan.",
+        "Khảo sát 2019 là tổng điều tra ngôn ngữ tỉnh sau sáp nhập."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "TQ9, tr.7 (PDF8);Nguyễn Văn Khang, DOI10.51453/2354-1431/2020/312",
+      "explain": "Giữ thời gian và mẫu nghiên cứu."
+    },
+    {
+      "id": "quiz-tranh-nham",
+      "type": "single",
+      "q": "Nhận định nào phù hợp khi nguồn chưa rõ số thanh điệu?",
+      "options": [
+        "Tự chọn 5 để chấm mọi phương ngữ",
+        "Ghi cần đối chiếu phương ngữ và tài liệu, không chấm con số chưa chắc",
+        "Dựa dân tộc của học sinh để phán bạn nói sai"
+      ],
+      "answer": 1,
+      "source": "TQ9, tr.8 (PDF9)",
+      "explain": "Không biến mâu thuẫn nguồn thành đáp án bắt buộc."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ ngôn ngữ và suy nghĩ 5–7 câu",
+    "prompt": "Nộp hồ sơ tên–đặc điểm–chữ viết, nguồn/người hướng dẫn có phép và đoạn suy nghĩ 5–7 câu. Đánh dấu phần chưa xác minh. Giáo viên đánh giá căn cứ, phân biệt khái niệm, thái độ và cách trình bày; không tự chấm phát âm chưa có chuyên gia/bản thu.",
+    "source": "TQ9, tr. 5–13",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq9-6-1.svg",
+    "caption": "Hình 1.1. Học sinh tại trường Linh Phú trong tư liệu; địa bàn nay thuộc xã Tri Phú.",
+    "source": "TQ9",
+    "pdf": 6,
+    "bbox": [
+      84.6,
+      410.9,
+      457.4,
+      660.2
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ9.1",
+      "source_activity": "TQ 9, tr.5 (PDF 6) · Nói hoặc viết lời chào bằng tiếng em biết, giải thích dùng với ai và hoàn cảnh n",
+      "target": "loi-chao",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.1",
+      "source_activity": "TQ 9, tr.12 (PDF 13) · Kể nhóm được bảng nguồn giới thiệu; nêu nét chung và điều khác biệt của ba ví dụ",
+      "target": "doc-hieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.1",
+      "source_activity": "TQ 9, tr.12 (PDF 13) · Nêu ý nghĩa tiếng nói, chữ viết trong giao tiếp, học tập, lưu giữ tri thức và bả",
+      "target": "vai-tro",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.1",
+      "source_activity": "TQ 9, tr.13 (PDF 14) · Thảo luận việc nên làm để bảo tồn: ai có thể hướng dẫn, dùng ở đâu, cách ghi ngu",
+      "target": "thao-luan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.1",
+      "source_activity": "TQ 9, tr.13 (PDF 14) · Viết 5–7 câu suy nghĩ về việc dùng tiếng cộng đồng ở giới trẻ: có dẫn chứng, tôn ",
+      "target": "viet-doan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.1",
+      "source_activity": "TQ 9, tr.13 (PDF 14) · Tìm hiểu, giới thiệu một tiếng nói/chữ viết khác theo ba mục tên ngôn ngữ–đặc đi",
+      "target": "ho-so",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "TQ 9 PDF 6–14 tương ứng số in 5–13; đã đọc toàn bộ và đối chiếu scan các trang 7,9,10–13. Sáu ảnh cắt riêng.",
+    "SửaOCR Tày–Tái→Tày–Thái; PàTẻn→PàThẻn; Thanh y đã đối chiếu scanPDF 12.",
+    "Không áp lời khái quát lỗi phát âm cho mọi học sinh; số thanh điệu, hướng chữ, phân loại nghi lễ, quyết định ghi danh giữ chờ xác minh, không làm đáp án tự động."
+  ]
+}

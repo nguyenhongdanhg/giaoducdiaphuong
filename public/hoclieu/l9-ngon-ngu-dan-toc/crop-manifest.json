@@ -1,0 +1,83 @@
+{
+  "lesson": "l9-ngon-ngu-dan-toc",
+  "images": [
+    {
+      "path": "assets/tq9-6-1.svg",
+      "caption": "Hình 1.1. Học sinh tại trường Linh Phú trong tư liệu; địa bàn nay thuộc xã Tri Phú.",
+      "source": "TQ9",
+      "pdf": 6,
+      "bbox": [
+        84.6,
+        410.9,
+        457.4,
+        660.2
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-7-1.svg",
+      "caption": "Hình 1.2. Học tiếng Tày tại trường PTDTNT trong tư liệu; huyện Lâm Bình là địa chỉ trước sáp nhập.",
+      "source": "TQ9",
+      "pdf": 7,
+      "bbox": [
+        122.8,
+        326.4,
+        422.0,
+        547.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-10-1.svg",
+      "caption": "Hình 1.3. Tư liệu Nôm Tày ở thôn Nà Tom; địa bàn Khuôn Hà trong nguồn nay thuộc xã Thượng Lâm.",
+      "source": "TQ9",
+      "pdf": 10,
+      "bbox": [
+        129.9,
+        461.3,
+        404.7,
+        667.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-11-1.svg",
+      "caption": "Hình 1.4. Học chữ Nôm Dao tại trường Trung Hà trong tư liệu; xã Trung Hà không thực hiện sắp xếp theoNQ 1684.",
+      "source": "TQ9",
+      "pdf": 11,
+      "bbox": [
+        178.0,
+        353.6,
+        502.3,
+        526.3
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-13-1.svg",
+      "caption": "Hình 1.5. Truyền dạy chữ Hán–Nôm của người Cao Lan.",
+      "source": "TQ9",
+      "pdf": 13,
+      "bbox": [
+        127.2,
+        73.5,
+        397.7,
+        240.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq9-14-1.svg",
+      "caption": "Hình 1.6. Học sinh trao đổi về tiếng nói trong giờ ngoại khoá.",
+      "source": "TQ9",
+      "pdf": 14,
+      "bbox": [
+        131.0,
+        102.5,
+        397.3,
+        304.7
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

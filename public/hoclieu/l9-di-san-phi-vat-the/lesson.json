@@ -1,0 +1,553 @@
+{
+  "schema": 2,
+  "key": "l9-di-san-phi-vat-the",
+  "grade": 9,
+  "title": "Di sản văn hoá phi vật thể và trách nhiệm bảo tồn",
+  "topic_id": "L9-disan",
+  "category": "",
+  "subtitle": "Hiểu giá trị di sản, kiểm tra danh hiệu và bảo tồn cùng cộng đồng.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ9",
+      "unit": "TQ9.2",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 9",
+      "pages": "14–20",
+      "pdf": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Kể tên và nêu nét chính một số di sản trong nguồn; phân biệt loại hình, di sản với di tích và ngày quyết định với ngày đón nhận; đề xuất việc gìn giữ phù hợp, tôn trọng chủ thể văn hoá.",
+          "source": "TQ9, tr.14 (PDF15)"
+        },
+        {
+          "id": "anh-mo-dau",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-15-1.svg",
+              "caption": "Hình 2.1. Sinh hoạt di sản trong nguồn: quan sát dấu hiệu trước khi định danh.",
+              "source": "TQ9",
+              "pdf": 15,
+              "bbox": [
+                58.8,
+                403.0,
+                264.2,
+                534.1
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq9-15-2.svg",
+              "caption": "Hình 2.2. Hoạt động nghi lễ trong nguồn: cần chú thích và người am hiểu để giải thích.",
+              "source": "TQ9",
+              "pdf": 15,
+              "bbox": [
+                290.1,
+                398.0,
+                488.8,
+                535.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "quan-sat",
+          "type": "question",
+          "text": "Quan sát ảnh, nêu điều nhìn thấy, di sản có thể liên quan và căn cứ. Muốn giới thiệu nguồn gốc, đặc điểm, ý nghĩa cần thêm chú thích, tư liệu hoặc lời người thực hành nào? Không suy đoán nghi lễ chỉ từ trang phục.",
+          "source": "TQ9, tr.14 (PDF15)"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "gia-tri",
+          "type": "p",
+          "text": "1. Di sản sống trong cộng đồng. Tiếng nói, tri thức, diễn xướng, tín ngưỡng, lễ hội, nghề và tập quán được truyền qua thế hệ tạo sự đa dạng văn hoá. Những quan niệm tâm linh cần được trình bày như cách hiểu của cộng đồng, không coi là công dụng khoa học hay yêu cầu mọi học sinh thực hành. Con số 22 dân tộc trong nguồn thuộc tỉnh Tuyên Quang trước sáp nhập, không phải tổng kiểm kê hiện nay.",
+          "source": "TQ9, tr.14–15 (PDF15–16)"
+        },
+        {
+          "id": "danh-muc-nguon",
+          "type": "table",
+          "head": [
+            "Mảng được sách giới thiệu",
+            "Ví dụ giữ đủ trong nội dung nguồn"
+          ],
+          "rows": [
+            [
+              "Lễ hội truyền thống",
+              "Lồng tông của người Tày; đền Hạ, đền Thượng, đền Ỷ La; đình Thọ Vực; đình Hồng Thái"
+            ],
+            [
+              "Nghệ thuật trình diễn dân gian",
+              "Páo dung người Dao; Then người Tày; Soọng cô người Sán Dìu; Sình ca người Cao Lan"
+            ],
+            [
+              "Tập quán xã hội và tín ngưỡng",
+              "Cấp sắc Dao; Đại Phan Sán Dìu; Nhảy lửa Pà Thẻn; kéo co truyền thống"
+            ],
+            [
+              "Tri thức dân gian",
+              "Trang trí trang phục Dao Đỏ; trang trí trang phục Mông Hoa"
+            ],
+            [
+              "Nhiều mảng liên quan",
+              "Tri thức về cọn nước Tày; tri thức và tập quán trồng lúa nước Tày"
+            ]
+          ],
+          "source": "TQ9, tr.15 (PDF16)"
+        },
+        {
+          "id": "danh-muc-pham-vi",
+          "type": "source_note",
+          "text": "Các ví dụ là danh mục chọn trong sách; không kết luận mọi tập quán, mọi bản diễn hay mọi địa điểm đều có cùng danh hiệu. Địa bàn huyện trong danh mục gốc là trước sáp nhập; danh mục pháp lí cần kiểm tra tên, quyết định và phạm vi riêng. “Lễ” và “hội” thay đổi theo từng di sản, không áp một lịch chung cho tất cả.",
+          "source": "TQ9, tr.15–16 (PDF16–17)"
+        },
+        {
+          "id": "tri-thuc-dia-ban",
+          "type": "table",
+          "head": [
+            "Tri thức trong nguồn",
+            "Địa bàn ghi trong sách"
+          ],
+          "rows": [
+            [
+              "Cọn nước người Tày",
+              "Trung Hà, Hà Lang tại khu vực huyện Chiêm Hoá; Côn Lôn tại khu vực huyện Na Hang; Phúc Yên tại khu vực huyện Lâm Bình trước sáp nhập"
+            ],
+            [
+              "Trồng lúa nước người Tày",
+              "Lăng Can, Hồng Quang, Khuôn Hà, Thượng Lâm, Phúc Yên tại khu vực huyện Lâm Bình trước sáp nhập"
+            ]
+          ],
+          "source": "TQ9, tr.15 (PDF16);Thượng Lâm đọc theo scan, không theo lỗiTượngLâm"
+        },
+        {
+          "id": "vai-tro",
+          "type": "p",
+          "text": "Di sản lưu giữ lịch sử, tri thức, bồi dưỡng tình cảm và gắn kết; có thể đóng góp sinh kế, du lịch và quảng bá địa phương khi được bảo tồn có trách nhiệm. Phát triển kinh tế cần đi cùng quyền của người nắm giữ, không biến nghi lễ thành tiết mục bắt buộc để phục vụ khách.",
+          "source": "TQ9, tr.15–16 (PDF16–17)"
+        },
+        {
+          "id": "giai-phap",
+          "type": "p",
+          "text": "Nguồn đề xuất nhận diện, lưu giữ, khôi phục và truyền dạy; phong trào văn nghệ, liên hoan dân ca, hát Then/cọi, trang phục, trò chơi, nghề; lớp tiếng dân tộc và sự tham gia cộng đồng. Tri thức thuốc và tín ngưỡng sưu tầm là tư liệu văn hoá, không phải hướng dẫn chữa bệnh hoặc ép người khác tin theo.",
+          "source": "TQ9, tr.16 (PDF17)"
+        },
+        {
+          "id": "cap-sac",
+          "type": "p",
+          "text": "2. Ba ví dụ tiêu biểu. 2.1. Nghi lễ Cấp sắc của người Dao. Nguồn nêu tên Tủ cải, quá tang/quá tăng và một số cách gọi say cháy, tẩu sai, lập tịch; các cách giải thích về soi đèn, vượt thử thách thuộc lời kể văn hoá, có biến thể theo nhóm và địa phương. Nghi lễ góp phần giáo dục hướng thiện, tôn trọng cha mẹ, người truyền dạy và gắn kết cộng đồng.",
+          "source": "TQ9, tr.16–17 (PDF17–18)"
+        },
+        {
+          "id": "anh-cap-sac",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-17-1.svg",
+              "caption": "Hình 2.3. Nghi lễ Cấp sắc Dao Đỏ tại địa bàn Tân Thành trước sắp xếp, nay thuộc xã Hàm Yên.",
+              "source": "TQ9",
+              "pdf": 17,
+              "bbox": [
+                260.2,
+                506.5,
+                495.7,
+                677.5
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "cap-sac-bien-the",
+          "type": "table",
+          "head": [
+            "Nét nguồn mô tả",
+            "Cách giữ phạm vi"
+          ],
+          "rows": [
+            [
+              "Thời gian thường thángMười đến thángGiêng âm lịch",
+              "Không là lịch cố định mọi nhóm, mọi năm"
+            ],
+            [
+              "Độ tuổi thường 12–16; Dao Tiền 15–18; Dao Quần trắng không làm cho con trai dưới 10; Dao Thanh y có ví dụ từ 8",
+              "Thông tin tập quán trong nguồn; chưa phải thống kê toàn bộ biến thể, không quy định tuổi pháp lí hoặc bắt học sinh tham gia"
+            ],
+            [
+              "Có trường hợp con nuôi khác dân tộc được thụ lễ",
+              "Không coi dân tộc là điều kiện duy nhất mọi nơi"
+            ],
+            [
+              "Trong nhà, ngoài trời, kết hợp múa và trò diễn",
+              "Cách tổ chức được mô tả, không tự diễn nghi lễ trong lớp"
+            ],
+            [
+              "Nhận thầy, lập ban thờ, mời thần linh/tổ tiên, cấp đèn, đặt tên, cầu điều tốt",
+              "Trình tự chọn nêu trong nguồn, không là sách hướng dẫn hành lễ"
+            ],
+            [
+              "Đọc thơ, truyện, hát Páo dung; cộng đồng ăn mừng",
+              "Giữ ý nghĩa sinh hoạt; không yêu cầu học sinh uống rượu"
+            ]
+          ],
+          "source": "TQ9, tr.17 (PDF18)"
+        },
+        {
+          "id": "tho-vuc",
+          "type": "p",
+          "text": "2.2. Lễ hội đình Thọ Vực. Đình tại thôn Gò Đình, nay thuộc xã Hồng Sơn, tỉnh Tuyên Quang. Sách dẫn ngọc phả sao nămBảo Đại 19 (1944), kể thờ Cao Sơn, U Sơn, Ất Sơn Đại vương gắn chuyện giúp Hùng Duệ Vương, cùng phối thờ Đức ông Trần Quốc Thái. Cần phân biệt truyền thuyết/ngọc phả với chứng cứ niên đại khảo cổ; không đọc việc “Nguyễn Bính viết và sao 1944” như khẳng định một người sống ở mọi thời kì ấy.",
+          "source": "TQ9, tr.17–18 (PDF18–19); địa danh mới đối chiếu tại hộp nguồn"
+        },
+        {
+          "id": "anh-tho-vuc",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-19-1.svg",
+              "caption": "Hình 2.4. Rước kiệu lễ hội đình Thọ Vực, nay tại xã Hồng Sơn.",
+              "source": "TQ9",
+              "pdf": 19,
+              "bbox": [
+                274.5,
+                158.0,
+                491.0,
+                296.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-tho-vuc",
+          "type": "p",
+          "text": "Nguồn ghi đình xếp hạng kiến trúc nghệ thuật cấp tỉnh năm 2007; lễ hội ghi danh quốc gia năm 2018 là một đối tượng khác. Lễ hội theo sách diễn ra 7–8 thángGiêng âm lịch, có rước kiệu, tế, dâng hương, cầu mùa; phần hội văn nghệ, thể thao, trò chơi như vật, cờ. Chọi gà trong nguồn là mô tả hoạt động, không khuyến khích cá cược. Lịch thực tế từng năm cần thông báo tổ chức.",
+          "source": "TQ9, tr.18 (PDF19)"
+        },
+        {
+          "id": "hong-son",
+          "type": "updated_evidence",
+          "title": "📍 Địa chỉ đã đối chiếu theo hai lần sắp xếp",
+          "text": "Xã Hồng Lạc và Vân Sơn hợp thành Hồng Sơn theo Nghị quyết 1106 năm 2024; khoản 42 Nghị quyết 1684 năm 2025 tiếp tục hợp Chi Thiết, Văn Phú và Hồng Sơn thành xã Hồng Sơn. Vì vậy địa chỉ Hồng Lạc của đình trong sách nay thuộc xã Hồng Sơn, không đổi cả huyện Sơn Dương thành xã cùng tên.",
+          "source_name": "UBTVQH,1106/NQ-UBTVQH 15;1684/NQ-UBTVQH 15, khoản 42; thông tin Chính phủ 1/8/2024",
+          "source_url": "https://baochinhphu.vn/tuyen-quang-sap-nhap-xa-hong-lac-va-xa-van-son-102240731000126227.htm",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "dai-phan",
+          "type": "p",
+          "text": "2.3. Lễ Đại Phan người Sán Dìu. Nguồn ghi tên Hí Thai Van, gắn việc ra trình làng và thăng bậc người làm nghi lễ; có hình thức trình làng và thăng cấp cao nhất được nguồn gọi thầy bậc 4. Thường tổ chức mùa xuân, khoảng 3 ngày theo mô tả; không coi mọi đợt, mọi nơi có cùng thời lượng.",
+          "source": "TQ9, tr.18–19 (PDF19–20)"
+        },
+        {
+          "id": "anh-dai-phan",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq9-20-1.svg",
+              "caption": "Hình 2.5. Lễ Đại Phan tại địa bàn Ninh Lai trước sắp xếp, nay thuộc xã Sơn Thủy.",
+              "source": "TQ9",
+              "pdf": 20,
+              "bbox": [
+                240.3,
+                299.7,
+                489.4,
+                467.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "y-nghia-dai-phan",
+          "type": "p",
+          "text": "Âm nhạc, tụng ca, múa, tranh thờ, sách và diễn xướng kết hợp trong không gian tín ngưỡng. Kể lịch sử, cội nguồn, thiên di và đời sống cộng đồng giúp truyền tri thức, tăng quan hệ gia đình/dòng họ/làng bản. Đây là cách cộng đồng lưu giữ ký ức, không thay kiểm chứng mọi chi tiết lịch sử được kể trong nghi lễ.",
+          "source": "TQ9, tr.18–19 (PDF19–20)"
+        },
+        {
+          "id": "bao-ton-dai-phan",
+          "type": "p",
+          "text": "Sách mô tả bảo tàng và cơ quan văn hoá lập hồ sơ để bảo tồn; lễ đón nhận ngày 1/12/2022 tại Ninh Lai là sự kiện tổ chức, khác ngày quyết định ghi danh 4/8/2022. Địa bàn Ninh Lai nay thuộc xã Sơn Thủy.",
+          "source": "TQ9, tr.19 (PDF20); đối chiếu danh mục Cục Di sản văn hoá vàNQ1684"
+        },
+        {
+          "id": "dia-ban-khac",
+          "type": "updated_evidence",
+          "title": "🧭 Đối chiếu địa bàn hai ví dụ",
+          "text": "Khoản 22 Nghị quyết 1684 hợp Tân Yên, Tân Thành thuộc Hàm Yên cũ, Bằng Cốc, Nhân Mục thành xã Hàm Yên; khoản 39 hợp Ninh Lai, Thiện Kế, Sơn Nam thành xã Sơn Thủy. Đây là đối chiếu toàn xã trong địa chỉ nguồn, không xác định toạ độ ảnh hoặc đường bao bằng suy đoán.",
+          "source_name": "UBTVQH,1684/NQ-UBTVQH 15, khoản 22,39,42",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "quyet-dinh",
+          "type": "table",
+          "head": [
+            "Di sản theo danh mục chính thức",
+            "Quyết định, ngày",
+            "Loại hình"
+          ],
+          "rows": [
+            [
+              "Nghi lễ Cấp sắc người Dao, địa bàn Tuyên Quang trong quyết định",
+              "3820/QĐ-BVHTTDL,31/10/2013",
+              "Tập quán xã hội và tín ngưỡng"
+            ],
+            [
+              "Lễ hội Đình Thọ Vực",
+              "3609/QĐ-BVHTTDL,27/9/2018",
+              "Lễ hội truyền thống"
+            ],
+            [
+              "Lễ Đại Phan người Sán Dìu",
+              "1846/QĐ-BVHTTDL,4/8/2022",
+              "Tập quán xã hội và tín ngưỡng"
+            ]
+          ],
+          "source": "Cục Di sản văn hoá, Danh mục Di sản văn hoá phi vật thể quốc gia; đối chiếu29/11/2026"
+        },
+        {
+          "id": "nguon-danh-hieu",
+          "type": "updated_evidence",
+          "title": "🏛️ Nguồn đối chiếu danh hiệu",
+          "text": "Danh mục chính thức được dùng kiểm tra ba mốc trong bảng. Tên đơn vị hành chính của quyết định giữ bối cảnh khi ban hành; không suy ra mọi địa bàn mở rộng sau sáp nhập đều đã có hồ sơ ghi danh.",
+          "source_name": "Cục Di sản văn hoá, Danh mục quốc gia, các mục 46,262,442",
+          "source_url": "https://dsvh.gov.vn/danh-muc-di-san-van-hoa-phi-vat-the-quoc-gia-1789",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "doc-hieu-chung",
+          "type": "question",
+          "text": "Các ví dụ trong danh mục nguồn thuộc những loại hình nào? Nêu giải pháp bảo tồn và phân biệt tên di sản, quyết định, loại hình với địa chỉ lịch sử.",
+          "source": "TQ9, tr.20 (PDF21)"
+        },
+        {
+          "id": "doc-cap-sac",
+          "type": "question",
+          "text": "Cấp sắc có ý nghĩa gì, các hình thức và độ tuổi nguồn nêu khác nhau ra sao? Vì sao không lấy một khoảng tuổi làm quy định chung hoặc yêu cầu thực hành?",
+          "source": "TQ9, tr.20 (PDF21)"
+        },
+        {
+          "id": "doc-tho-vuc",
+          "type": "question",
+          "text": "Đình Thọ Vực ở đâu theo nguồn, nay thuộc xã nào? Nêu mục đích, thời gian theo sách và hoạt động chính; phân biệt đình với lễ hội.",
+          "source": "TQ9, tr.20 (PDF21)"
+        },
+        {
+          "id": "doc-dai-phan",
+          "type": "question",
+          "text": "Đại Phan gắn cộng đồng nào, mục đích ra sao? Qua sách, tranh, nhạc, múa và chuyện nguồn gốc, người dự có thể học được gì?",
+          "source": "TQ9, tr.20 (PDF21)"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "luyen-vai-tro",
+          "type": "question",
+          "text": "Giải thích vai trò di sản trong đời sống, giáo dục, gắn kết, sinh kế. Làm sao phát huy du lịch mà vẫn tôn trọng quyền và ý nghĩa văn hoá của người thực hành?",
+          "source": "TQ9, tr.20 (PDF21)"
+        },
+        {
+          "id": "bao-cao",
+          "type": "question",
+          "text": "Tìm hiểu một di sản khác: tên, nguồn gốc, đặc điểm, giá trị/ý nghĩa, danh hiệu và năm/quyết định nếu có. Ghi nguồn, địa bàn cũ–mới có căn cứ; chưa thấy quyết định thì không tự điền danh hiệu.",
+          "source": "TQ9, tr.20 (PDF21)"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "hanh-dong",
+          "type": "question",
+          "text": "Chia sẻ việc nên làm: học từ người thực hành, xin phép ghi hình, ghi nguồn, tôn trọng không gian/đồ thờ, truyền dạy phù hợp, bảo vệ môi trường. Không tự tái hiện nghi lễ nguy hiểm, thực hiện tín ngưỡng bắt buộc, mua bán hiện vật hoặc cá cược.",
+          "source": "TQ9, tr.20 (PDF21)"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-ghep-di-san",
+      "type": "match",
+      "q": "Ghép ví dụ với nét được bài giới thiệu.",
+      "items": [
+        "Nghi lễ Cấp sắc",
+        "Lễ hội đình Thọ Vực",
+        "Lễ Đại Phan"
+      ],
+      "choices": [
+        "Sán Dìu, trình làng/thăng bậc nghi lễ",
+        "Dao, giáo dục và sự thừa nhận trong tập quán",
+        "Sinh hoạt lễ hội gắn đình tại Hồng Sơn"
+      ],
+      "answer": [
+        "1",
+        "2",
+        "0"
+      ],
+      "source": "TQ9, tr.16–19 (PDF17–20)",
+      "explain": "Mô tả ví dụ văn hoá, không là yêu cầu tín ngưỡng cho học sinh."
+    },
+    {
+      "id": "quiz-danh-hieu",
+      "type": "tf",
+      "q": "Phân biệt mốc và đối tượng.",
+      "items": [
+        "Đình xếp hạng di tích và lễ hội ghi danh phi vật thể là hai đối tượng khác.",
+        "Ngày đón nhận 1/12/2022 nhất thiết là ngày ký quyết định Đại Phan."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "TQ9, tr.18–19 (PDF19–20);Cục Di sản văn hoá, mục262,442",
+      "explain": "Quyết định Đại Phan ghi 4/8/2022; lễ đón nhận có thể tổ chức sau."
+    },
+    {
+      "id": "quiz-bao-ton",
+      "type": "multiple",
+      "q": "Cách tham gia phù hợp.",
+      "options": [
+        "Xin phép trước khi ghi hình",
+        "Ghi nguồn, hỏi người nắm giữ",
+        "Tự tổ chức nghi lễ nguy hiểm cho hấp dẫn",
+        "Tự gắn danh hiệu quốc gia khi chưa thấy căn cứ"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ9, tr.16,20 (PDF17,21)",
+      "explain": "Bảo tồn đi cùng chính xác, sự đồng ý và an toàn."
+    },
+    {
+      "id": "quiz-dia-chi",
+      "type": "single",
+      "q": "Địa bàn Ninh Lai trong tư liệu Đại Phan nay thuộc xã nào theo khoản 39?",
+      "options": [
+        "Sơn Thủy",
+        "Toàn bộ huyện Sơn Dương đổi thành một xã",
+        "Hồng Sơn"
+      ],
+      "answer": 0,
+      "source": "NQ1684/NQ-UBTVQH15, khoản39",
+      "explain": "Hợp Ninh Lai, Thiện Kế, Sơn Nam thành Sơn Thủy; không thay cả huyện."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ một di sản có nguồn",
+    "prompt": "Nộp báo cáo theo sáu mục nguồn gốc–đặc điểm–giá trị–tên–danh hiệu–mốc quyết định và đề xuất hành động. Phân biệt điều đã đối chiếu với phần chờ xác minh; giáo viên đánh giá nội dung, căn cứ, thái độ và trình bày.",
+    "source": "TQ9, tr. 14–20",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq9-19-1.svg",
+    "caption": "Hình 2.4. Rước kiệu lễ hội đình Thọ Vực, nay tại xã Hồng Sơn.",
+    "source": "TQ9",
+    "pdf": 19,
+    "bbox": [
+      274.5,
+      158.0,
+      491.0,
+      296.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ9.2",
+      "source_activity": "TQ 9, tr.14 (PDF 15) · Quan sát ảnh, nêu điều nhìn thấy, di sản có thể liên quan và căn cứ. Muốn giới t",
+      "target": "quan-sat",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.2",
+      "source_activity": "TQ 9, tr.20 (PDF 21) · Các ví dụ trong danh mục nguồn thuộc những loại hình nào? Nêu giải pháp bảo tồn ",
+      "target": "doc-hieu-chung",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.2",
+      "source_activity": "TQ 9, tr.20 (PDF 21) · Cấp sắc có ý nghĩa gì, các hình thức và độ tuổi nguồn nêu khác nhau ra sao? Vì s",
+      "target": "doc-cap-sac",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.2",
+      "source_activity": "TQ 9, tr.20 (PDF 21) · Đình Thọ Vực ở đâu theo nguồn, nay thuộc xã nào? Nêu mục đích, thời gian theo sá",
+      "target": "doc-tho-vuc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.2",
+      "source_activity": "TQ 9, tr.20 (PDF 21) · Đại Phan gắn cộng đồng nào, mục đích ra sao? Qua sách, tranh, nhạc, múa và chuyệ",
+      "target": "doc-dai-phan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.2",
+      "source_activity": "TQ 9, tr.20 (PDF 21) · Giải thích vai trò di sản trong đời sống, giáo dục, gắn kết, sinh kế. Làm sao ph",
+      "target": "luyen-vai-tro",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.2",
+      "source_activity": "TQ 9, tr.20 (PDF 21) · Tìm hiểu một di sản khác: tên, nguồn gốc, đặc điểm, giá trị/ý nghĩa, danh hiệu v",
+      "target": "bao-cao",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ9.2",
+      "source_activity": "TQ 9, tr.20 (PDF 21) · Chia sẻ việc nên làm: học từ người thực hành, xin phép ghi hình, ghi nguồn, tôn ",
+      "target": "hanh-dong",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "TQ 9 PDF 15–21=số in 14–20;đã đọc nguồn và xem scan. OCRThọVực bị mất h thànhTọVực, được đối chiếu bản in và danh mục Cục.",
+    "Ngọc phả là tư liệu được kể, không coi thần tích là sự kiện đã kiểm chứng. Tuổi và lịch nghi lễ giữ theo biến thể.",
+    "Địa chỉHồngLạc qua 2 lần sắp xếp 2024–2025;NinhLai→SơnThủy,TânThành/HàmYên→HàmYên, có nguồn."
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "questions": [
+    {
+      "id": "quiz-ghep-di-san",
+      "type": "match",
+      "q": "Ghép ví dụ với nét được bài giới thiệu.",
+      "items": [
+        "Nghi lễ Cấp sắc",
+        "Lễ hội đình Thọ Vực",
+        "Lễ Đại Phan"
+      ],
+      "choices": [
+        "Sán Dìu, trình làng/thăng bậc nghi lễ",
+        "Dao, giáo dục và sự thừa nhận trong tập quán",
+        "Sinh hoạt lễ hội gắn đình tại Hồng Sơn"
+      ],
+      "answer": [
+        "1",
+        "2",
+        "0"
+      ],
+      "source": "TQ9, tr.16–19 (PDF17–20)",
+      "explain": "Mô tả ví dụ văn hoá, không là yêu cầu tín ngưỡng cho học sinh."
+    },
+    {
+      "id": "quiz-danh-hieu",
+      "type": "tf",
+      "q": "Phân biệt mốc và đối tượng.",
+      "items": [
+        "Đình xếp hạng di tích và lễ hội ghi danh phi vật thể là hai đối tượng khác.",
+        "Ngày đón nhận 1/12/2022 nhất thiết là ngày ký quyết định Đại Phan."
+      ],
+      "answer": [
+        "true",
+        "false"
+      ],
+      "source": "TQ9, tr.18–19 (PDF19–20);Cục Di sản văn hoá, mục262,442",
+      "explain": "Quyết định Đại Phan ghi 4/8/2022; lễ đón nhận có thể tổ chức sau."
+    },
+    {
+      "id": "quiz-bao-ton",
+      "type": "multiple",
+      "q": "Cách tham gia phù hợp.",
+      "options": [
+        "Xin phép trước khi ghi hình",
+        "Ghi nguồn, hỏi người nắm giữ",
+        "Tự tổ chức nghi lễ nguy hiểm cho hấp dẫn",
+        "Tự gắn danh hiệu quốc gia khi chưa thấy căn cứ"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ9, tr.16,20 (PDF17,21)",
+      "explain": "Bảo tồn đi cùng chính xác, sự đồng ý và an toàn."
+    },
+    {
+      "id": "quiz-dia-chi",
+      "type": "single",
+      "q": "Địa bàn Ninh Lai trong tư liệu Đại Phan nay thuộc xã nào theo khoản 39?",
+      "options": [
+        "Sơn Thủy",
+        "Toàn bộ huyện Sơn Dương đổi thành một xã",
+        "Hồng Sơn"
+      ],
+      "answer": 0,
+      "source": "NQ1684/NQ-UBTVQH15, khoản39",
+      "explain": "Hợp Ninh Lai, Thiện Kế, Sơn Nam thành Sơn Thủy; không thay cả huyện."
+    }
+  ]
+}

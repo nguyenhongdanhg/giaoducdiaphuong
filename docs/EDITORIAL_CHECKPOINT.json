@@ -62,8 +62,21 @@
     11
   ],
   "remaining_grade12": true,
-  "next_step": "Start grade9: both originals and source-unit inventory before authoring. Grade8 complete technicalpilot20/20,16lessons151figures59questions; not professional acceptance. Grades9–11,remaining12 pending; automation paused,hosting unverified.",
+  "next_step": "15/17 sourceunits remain in grade9. Next TQ9.5 service PDF44–56 andTQ9.6 wood PDF57–64 after full reading;historysource ranges must respectHG1919–1975/TQ1919–1954 overlap. Grades10–11 andremaining12 pending.",
   "production_deployment_verified": false,
   "source_access": "Source books and local work are currently in /workspace/scratch/c87f1cab3502; if unavailable, recover authorized Drive sources, not raw OCR in GitHub.",
-  "base_commit": "62519f0736fa7a25fe21d100591a25f94b4f915a"
+  "base_commit": "e782ee639e08450cc417bf7337fa7893a1501c3e",
+  "grade9": {
+    "status": "partial_pilot_test",
+    "completed_source_units": [
+      "TQ9.1",
+      "TQ9.2"
+    ],
+    "lessons": [
+      "l9-ngon-ngu-dan-toc",
+      "l9-di-san-phi-vat-the"
+    ],
+    "figures": 11,
+    "questions": 8
+  }
 }
