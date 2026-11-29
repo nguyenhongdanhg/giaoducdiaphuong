@@ -1,0 +1,96 @@
+{
+  "questions": [
+    {
+      "id": "quiz-loai-hinh",
+      "type": "single",
+      "q": "Di vật và nền kiến trúc Nậm Dầu giúp nghiên cứu chủ yếu bằng cách nào?",
+      "options": [
+        "Khảo cổ và đối chiếu đặc trưng hiện vật",
+        "Tự đoán từ tên gọi",
+        "Đổi niên đại theo ngày chụp ảnh"
+      ],
+      "answer": 0,
+      "source": "HG10, tr.11–13",
+      "explain": "Phát hiện, khai quật và nghiên cứu hiện vật là căn cứ."
+    },
+    {
+      "id": "quiz-ho-so",
+      "type": "multiple",
+      "q": "Hồ sơ giới thiệu cần những gì?",
+      "options": [
+        "Địa điểm, thời gian, nguồn",
+        "Đặc điểm, giá trị có dẫn chứng",
+        "Giới hạn và dữ kiện chưa xác minh",
+        "Tự đổi mọi huyện cũ thành xã cùng tên"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG10, tr.17–20;TQ10, tr.32",
+      "explain": "Giữ đúng vị trí/phạm vi và phân biệt điều đã biết với điều cần kiểm tra."
+    },
+    {
+      "id": "quiz-so-dem",
+      "type": "tf",
+      "q": "Đọc số kiểm kê.",
+      "items": [
+        "131 của Hà Giang là mốc 31/12/2021 trong nguồn.",
+        "658 trong TQ 10 tự động là tổng tỉnh mới 2026.",
+        "Điểm di tích và toàn khu luôn cùng đơn vị đếm."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "false"
+      ],
+      "source": "HG10, tr.6;TQ10, tr.23",
+      "explain": "Không cộng cơ học hoặc đổi phạm vi/kì thống kê."
+    },
+    {
+      "id": "quiz-vi-tri",
+      "type": "single",
+      "q": "Nậm Dầu ở địa bàn Ngọc Linh nay thuộc đơn vị nào theo đối chiếu?",
+      "options": [
+        "Xã Linh Hồ",
+        "Toàn huyện Vị Xuyên đổi thành xã Vị Xuyên",
+        "Chưa cần xem vị trí"
+      ],
+      "answer": 0,
+      "source": "NQ1684, khoản74; HG10, tr.11",
+      "explain": "Chỉ đổi địa điểm xác định theo xã cũ, không đổi toàn huyện."
+    },
+    {
+      "id": "quiz-anh-dinh",
+      "type": "single",
+      "q": "Ảnh được chú thích là di tích nào?",
+      "options": [
+        "Đình Tân Trào",
+        "Khu nhà Vương",
+        "Chùa Nậm Dầu"
+      ],
+      "answer": 0,
+      "source": "TQ10, tr.26, hình3.7",
+      "explain": "Nhận diện theo ảnh và hồ sơ nguồn.",
+      "image": "assets/tq10-26-2.svg"
+    },
+    {
+      "id": "quiz-bao-ton",
+      "type": "tf",
+      "q": "Hành động nào phù hợp?",
+      "items": [
+        "Khảo sát hiện trạng phải ghi ngày và bằng chứng.",
+        "Học sinh tự tháo cấu kiện để tu bổ.",
+        "Ảnh sách cũ đủ xác nhận công trình hiện nay xuống cấp."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "false"
+      ],
+      "source": "HG10, tr.16–20",
+      "explain": "Bảo tồn cần chuyên môn, thẩm quyền; ảnh cũ không thay kiểm tra hiện trạng."
+    }
+  ]
+}

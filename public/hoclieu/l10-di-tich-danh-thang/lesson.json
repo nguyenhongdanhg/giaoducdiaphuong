@@ -1,0 +1,1376 @@
+{
+  "schema": 2,
+  "key": "l10-di-tich-danh-thang",
+  "grade": 10,
+  "title": "Di tích lịch sử, văn hoá và danh thắng quê hương",
+  "topic_id": "L10-ditich",
+  "category": "",
+  "subtitle": "Từ hồ sơ di tích đến câu chuyện lịch sử và hành động bảo tồn.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG10",
+      "unit": "HG10.1",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 10",
+      "pages": "5–20",
+      "pdf": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "id": "TQ10",
+      "unit": "TQ10.3",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 10",
+      "pages": "22–32",
+      "pdf": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Khái quát hệ thống di tích, danh thắng ở hai địa bàn nguồn; giới thiệu trường hợp tiêu biểu, phân tích giá trị lịch sử/văn hoá/cảnh quan, sưu tầm và kiểm tra tư liệu. Đề xuất bảo tồn, xây dựng dự án/sản phẩm truyền thông có căn cứ, sẵn sàng tham gia phù hợp khả năng.",
+          "source": "HG10, tr.5; TQ10, tr.22"
+        },
+        {
+          "id": "anh-mo-dau",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg10-6-1.svg",
+              "caption": "Hình 1.1. Kỳ Đài, Quảng trường 26/3, địa bàn thành phố Hà Giang trong nguồn; chưa gán phường mới từ tên toàn thành phố.",
+              "source": "HG10",
+              "pdf": 6,
+              "bbox": [
+                57.4,
+                55.6,
+                261.9,
+                176.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg10-6-2.svg",
+              "caption": "Hình 1.2. Phố cổ Đồng Văn, xã Đồng Văn, tỉnh Tuyên Quang.",
+              "source": "HG10",
+              "pdf": 6,
+              "bbox": [
+                275.5,
+                56.2,
+                483.1,
+                175.5
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg10-6-3.svg",
+              "caption": "Hình 1.3. Hố khai quật Sủa Cán Tỷ, xã Cán Tỷ.",
+              "source": "HG10",
+              "pdf": 6,
+              "bbox": [
+                57.4,
+                226.0,
+                261.9,
+                334.1
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg10-6-4.svg",
+              "caption": "Hình 1.4. Hẻm vực Mã Pì Lèng; phạm vi cảnh quan không đồng nhất xã Mèo Vạc mới.",
+              "source": "HG10",
+              "pdf": 6,
+              "bbox": [
+                275.5,
+                226.2,
+                483.2,
+                333.9
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-22-1.svg",
+              "caption": "Hình 3.1. Cây đa Tân Trào, thôn Tân Lập, xã Tân Trào.",
+              "source": "TQ10",
+              "pdf": 22,
+              "bbox": [
+                224.9,
+                498.2,
+                483.5,
+                676.2
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khoi-dong-hg",
+          "type": "question",
+          "text": "Quan sát bốn hình: di tích lịch sử, kiến trúc nghệ thuật, khảo cổ và danh thắng. Nêu điểm nổi bật của địa điểm em đã tìm hiểu, căn cứ để phân biệt loại hình.",
+          "source": "HG10, tr.5–6"
+        },
+        {
+          "id": "cay-da-1945",
+          "type": "p",
+          "text": "Chiều 16/8/1945, tại cây đa Tân Trào, Võ Nguyên Giáp thay mặt Uỷ ban khởi nghĩa đọc Quân lệnh 1, xuất quân theo tư liệu. Sách nói trước nhân dân và 60 đại biểu về Quốc dân Đại hội. Cây đa là dấu tích gắn sự kiện, không phải toàn bộ Khu di tích Tân Trào.",
+          "source": "TQ10, tr.22"
+        },
+        {
+          "id": "khoi-dong-tq",
+          "type": "question",
+          "text": "Tìm hiểu dấu tích như cây đa Tân Trào giúp hiểu truyền thống dựng nước, giữ nước ở địa phương và cả nước như thế nào? Nêu quan hệ giữa hiện vật/địa điểm với sự kiện, không chỉ kể tên.",
+          "source": "TQ10, tr.23"
+        },
+        {
+          "id": "gioi-han-nguon",
+          "type": "source_note",
+          "text": "Hồ sơ xếp hạng, số đếm, thời gian, khoảng cách và nhận định trong sách giữ kì/phạm vi nguồn. Hai danh mục không cộng thành tổng tỉnh mới. “Hiện nay/đến nay” của sách không tự là năm 2026; phạm vi huyện/thành phố trong bảng là địa giới trước sáp nhập. Bài tổng hợp có dẫn nguồn tại từng mảng, không xác nhận lại mọi quyết định xếp hạng.",
+          "source": "HG10, tr.6–20; TQ10, tr.23–32"
+        }
+      ]
+    },
+    {
+      "id": "he-thong",
+      "title": "2. Hệ thống di tích và danh thắng",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "khai-quat-he-thong",
+          "type": "p",
+          "text": "Di tích, địa điểm và hiện vật lưu dấu hoạt động của con người, gắn sự kiện và quá trình văn hoá–xã hội. Nguồn giới thiệu lịch sử, kiến trúc nghệ thuật, khảo cổ và danh thắng; một địa điểm có thể mang nhiều giá trị. Không coi các ví dụ là xếp hạng mới hay danh mục pháp lí đầy đủ.",
+          "source": "TQ10, tr.23–24; HG10, tr.5–8"
+        },
+        {
+          "id": "kiem-ke-hg",
+          "type": "table",
+          "head": [
+            "Kì/phạm vi",
+            "Số liệu nguồn"
+          ],
+          "rows": [
+            [
+              "Hà Giang, đến 31/12/2021",
+              "131 di sản văn hoá vật thể;61 di tích/danh thắng xếp hạng, gồm 31 quốc gia và 30 tỉnh. Các hồ sơ đang/sẽ đề nghị không tự tính là đã xếp hạng."
+            ]
+          ],
+          "source": "HG10, tr.6"
+        },
+        {
+          "id": "danh-muc-hg",
+          "type": "table",
+          "head": [
+            "Địa bàn huyện/thành phố theo nguồn cũ",
+            "Tên di tích/danh thắng và dấu nguồn"
+          ],
+          "rows": [
+            [
+              "Thành phố Hà Giang",
+              "Kỳ Đài*; Đền Mẫu; địa điểm khởi công đường Hạnh Phúc Hà Giang–Đồng Văn*; Đồi Thông."
+            ],
+            [
+              "Quản Bạ",
+              "Núi Đôi Quản Bạ*; hang Khố Mỷ*; cụm Thạch Sơn thần; di chỉ Sủa Cán Tỷ."
+            ],
+            [
+              "Yên Minh",
+              "Hang Nà Luông*; đồn Pháp/tường thành Lũng Hồ; khu Sùng Chứ Đà; cơ sở cách mạng Đường Thượng."
+            ],
+            [
+              "Đồng Văn",
+              "Khu nhà Vương*; Cột cờ Lũng Cú*; phố cổ Đồng Văn*; Sùng Mí Chảng; đền Quan Công; đền Quan Hoàng; chùa Quan Âm; khu hoá thạch Trùng Thoi tại thị trấn Đồng Văn; hang Sảo Há; mặt cắt địa tầng Permi–Trias (P/T) tại Sủng Là; ranh giới Fransni–Famen (F/F) tại Sì Phài theo cách ghi nguồn; hoá thạch Tay cuộn tại Ma Lé*."
+            ],
+            [
+              "Mèo Vạc",
+              "Đèo Mã Pì Lèng*; hoá thạch Huệ Biển tại Lũng Pù*; hang Rồng*; chợ tình Khâu Vai."
+            ],
+            [
+              "Bắc Mê",
+              "Căng Bắc Mê*; hang Đán Cúm*; hang Nà Chảo*."
+            ],
+            [
+              "Vị Xuyên",
+              "Chuông và bia chùa Sùng Khánh*; chuông chùa Bình Lâm*; chùa Nậm Dầu*; hang Đán Pioóng*; hang Tham Luồng*."
+            ],
+            [
+              "Bắc Quang",
+              "Tiểu khu Trọng Con*; thác Nặm Tạu*; thác Thí*; hang Khâu Đôn và hang Nặm Tan*; đền Trần; đền Chúa Bà; hang Tứ Cung; bia đá Vĩnh Gia."
+            ],
+            [
+              "Quang Bình",
+              "Hang Tiên*; đình Bản Chún; hồ thuỷ điện Sông Chừng."
+            ],
+            [
+              "Hoàng Su Phì",
+              "Ruộng bậc thang Hoàng Su Phì*; đồn Pố Lũng; đền Suối Thầu; đền Vinh Quang; khu mộ Hoàng Vần Thùng tại địa bàn Hoàng Su Phì trong nguồn."
+            ],
+            [
+              "Xín Mần",
+              "Bãi đá cổ Nấm Dẩn*; thác Tiên Đèo Gió*; hang Thiên Thuỷ*; thác Luồng*; thác Trăn*; di tích Nàn Ma; đền Thần Hoàng; đình Mường; khu mộ Hoàng Vần Thùng tại địa bàn Xín Mần trong nguồn."
+            ]
+          ],
+          "source": "HG10, tr.7, bảng1.1; dấu* là cấp quốc gia theo chú giải, không phải xác nhận hiện trạng2026"
+        },
+        {
+          "id": "hai-khu-mo",
+          "type": "source_note",
+          "text": "Nguồn chú thích riêng hai khu mộ Hoàng Vần Thùng tại Hoàng Su Phì và Xín Mần; không gộp tên giống nhau thành một địa điểm. Bảng chỉ cho đơn vị huyện cũ nên chưa đủ để gán mọi di tích vào xã mới. Các tên địa tầng/di vật giữ cách ghi nguồn; không dùng để tự suy tuổi địa chất khi chưa có hồ sơ chuyên môn.",
+          "source": "HG10, tr.7"
+        },
+        {
+          "id": "he-thong-hg",
+          "type": "question",
+          "text": "Dựa thông tin và bảng 1.1, nhận xét số lượng, loại hình, phân bố di tích/danh thắng; chia sẻ thêm địa điểm có tư liệu. Giữ ngày kiểm kê, không gán số huyện cũ cho xã cùng tên.",
+          "source": "HG10, tr.8"
+        },
+        {
+          "id": "kiem-ke-tq",
+          "type": "table",
+          "head": [
+            "Loại số đếm",
+            "Số trong nguồn"
+          ],
+          "rows": [
+            [
+              "Tổng di tích/danh thắng",
+              "658"
+            ],
+            [
+              "Quốc gia đặc biệt",
+              "3 di tích"
+            ],
+            [
+              "Quốc gia",
+              "182 điểm di tích"
+            ],
+            [
+              "Cấp tỉnh",
+              "259 di tích"
+            ],
+            [
+              "Phân loại lịch sử",
+              "474"
+            ],
+            [
+              "Kiến trúc nghệ thuật",
+              "79"
+            ],
+            [
+              "Khảo cổ",
+              "48"
+            ],
+            [
+              "Danh thắng",
+              "57"
+            ]
+          ],
+          "source": "TQ10, tr.23; Sở Văn hoá, Thể thao và Du lịch được sách dẫn, không ghi ngày chốt"
+        },
+        {
+          "id": "vi-du-tq",
+          "type": "p",
+          "text": "Ví dụ nguồn: khảo cổ chùa Kim Ninh ở địa bàn Vĩnh Lợi và hang Núi Bút; kiến trúc chùa Phúc Lâm, Bảo Ninh Sùng Phúc, Phật Lâm, Trùng Quang. Ba trường hợp đặc biệt được nêu là Tân Trào, địa điểm Đại hộiII và danh thắng Khu bảo tồn thiên nhiên Na Hang–Lâm Bình. Sách nhận xét địa bàn có hệ thống phong phú; chưa đủ bảng cả nước để xác nhận thứ hạng “nhiều nhất”.",
+          "source": "TQ10, tr.23"
+        },
+        {
+          "id": "doc-so-dem",
+          "type": "source_note",
+          "text": "“Điểm di tích” và “di tích/khu” không mặc nhiên là cùng đơn vị. Tổng 658 và các cấp xếp hạng không dùng để suy số chưa xếp hạng bằng phép trừ khi chưa rõ quan hệ bao chứa. Bốn nhóm loại hình nguồn cộng thành 658 nhưng không chuyển thành số tỉnh mới.",
+          "source": "TQ10, tr.23"
+        },
+        {
+          "id": "phan-biet-loai",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-24-1.svg",
+              "caption": "Hình 3.2. Chùa Trùng Quang, phường Minh Xuân.",
+              "source": "TQ10",
+              "pdf": 24,
+              "bbox": [
+                35.1,
+                84.3,
+                182.7,
+                263.6
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-24-2.svg",
+              "caption": "Hình 3.3. Hầm an toàn Trung ương Đảng, Khuôn Điển, địa bàn Kim Quan, nay thuộc xã Tân Trào.",
+              "source": "TQ10",
+              "pdf": 24,
+              "bbox": [
+                195.0,
+                84.3,
+                342.9,
+                263.3
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-24-3.svg",
+              "caption": "Hình 3.4. Cọc Vài Phạ, xã Thượng Lâm.",
+              "source": "TQ10",
+              "pdf": 24,
+              "bbox": [
+                355.0,
+                84.3,
+                502.8,
+                263.5
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "he-thong-tq",
+          "type": "question",
+          "text": "Giải thích hệ thống di tích và lấy ví dụ; nhận xét nét nổi bật theo thống kê; từ hình 3.2–3.4 phân biệt kiến trúc, dấu tích kháng chiến và danh thắng, chỉ rõ căn cứ.",
+          "source": "TQ10, tr.24"
+        }
+      ]
+    },
+    {
+      "id": "ho-so-phia-bac",
+      "title": "3. Những hồ sơ di tích và cảnh quan",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "cang-bac-me",
+          "type": "p",
+          "text": "Căng Bắc Mê ở thôn Đồn Điền, xã Yên Cường; nguồn nêu 64 km phía đông thành phố Hà Giang và vị trí kiểm soát đường nối Hà Giang, Cao Bằng, Tuyên Quang trong địa giới lịch sử. Ban đầu đồn quân, năm 1939 chuyển giam tù chính trị từ Sơn La, Hoả Lò, Phú Thọ. Địa hình núi rừng hiểm trở gây cô lập; không phải kiến trúc kiên cố kiểu Hoả Lò/Sơn La/Côn Đảo.",
+          "source": "HG10, tr.8–9"
+        },
+        {
+          "id": "cang-ho-so",
+          "type": "table",
+          "head": [
+            "Mảng",
+            "Thông tin nguồn"
+          ],
+          "rows": [
+            [
+              "Khuôn viên",
+              "Hai bốt gác, hai dãy giam, phòng giam đặc biệt, nhà trung tâm/nhà trực/đồn trưởng, bếp, kho lương thực/vũ khí, điện đài, nhà lính kiêm bốt gác và công trình phụ. Quân Pháp khoảng một đại đội khố xanh và cai đội địa phương."
+            ],
+            [
+              "Tù chính trị",
+              "Hoàng Quốc Việt, Xuân Thuỷ, Nguyên Hồng, Khuất Duy Tiến, Hà Kế Tấn, Trần Cung, Dương Công Hoạt…; chi bộ trong tù do Trần Hiệu làm Bí thư theo sách. Đấu tranh cải thiện sinh hoạt, dạy văn hoá, bồi dưỡng tinh thần cách mạng, vận động trong và ngoài căng."
+            ],
+            [
+              "Chặng sau",
+              "HG 10 ghi giải tán cuối 1942;1943–8/1945 trở lại đồn binh, cuối 1945 được giải phóng. Mốc này cần đối chiếu hồ sơ khi so với các sách khác, không tự đồng nhất mọi giai đoạn của đồn/căng."
+            ],
+            [
+              "Giá trị và bảo tồn",
+              "Trường học chính trị, địa chỉ giáo dục truyền thống; nghiên cứu, tư liệu hoá, tu bổ. Nguồn ghi xếp hạng quốc gia 1992, hai hạng mục Căng và Nhà Bang tá."
+            ]
+          ],
+          "source": "HG10, tr.8–9"
+        },
+        {
+          "id": "anh-cang",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg10-8-1.svg",
+              "caption": "Hình 1.5. Căng Bắc Mê, xã Yên Cường.",
+              "source": "HG10",
+              "pdf": 8,
+              "bbox": [
+                149.3,
+                338.7,
+                389.3,
+                481.6
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-cang",
+          "type": "question",
+          "text": "Chia sẻ hồ sơ Căng Bắc Mê và ý nghĩa lịch sử; phân biệt đồn binh, nơi giam tù chính trị và công trình hiện được bảo tồn.",
+          "source": "HG10, tr.9"
+        },
+        {
+          "id": "nha-vuong",
+          "type": "p",
+          "text": "Khu nhà Vương tại xã Sà Phìn, trên đất cao dạng mai rùa; dinh cơ kiêm phòng thủ do thổ ty người Mông Vương Chính Đức xây. Diện tích 1.120 m²; đá xanh, gỗ thông, ngói nung. Bốn nhà ngang và sáu nhà dọc, hai tầng,64 buồng chia tiền/trung/hậu dinh. Tường đá trong ốp ván, cột kèo gỗ, mái ngói máng, hiên ngói ống có chữ Thọ. Ba lớp cao dần, xen ba sân đá; hai góc trong có lô cốt đá ba tầng, tầng dưới thông tầng ngầm.",
+          "source": "HG10, tr.9–11"
+        },
+        {
+          "id": "nha-vuong-gia-tri",
+          "type": "p",
+          "text": "Khối nhà dài 56 m, rộng 20 m, cao 10–12 m; có bếp, bể nước, chuồng ngựa. Tường bao dày 60–80 cm, cao 2,5 m và 3 m, lỗ châu mai; cổng đá 15 bậc, chạm tinh xảo. Còn bàn thờ, tủ, bàn làm việc, bể, gầu/gáo; phía trái ngoài là khu mộ họ Vương. Nguồn nhận xét giao thoa kiến trúc Trung Quốc, Pháp và cách dựng nhà Mông, vừa phòng thủ vừa trang trí mềm mại, có giá trị du lịch; dẫn Quyết định 937-QĐ/BT ngày 23/7/1993 xếp hạng kiến trúc nghệ thuật quốc gia.",
+          "source": "HG10, tr.10–11"
+        },
+        {
+          "id": "gia-dinh-vuong",
+          "type": "source_note",
+          "text": "Hộp tư liệu kể Vương Chính Đức từng giữ Bang tá, Tri phủ; Vương Chí Sình kế tục, có lực lượng riêng, có lúc 5.000 người. Nguồn kể vận động theo cách mạng, gặp Hồ Chí Minh cuối 1945, được giao phụ trách Đồng Văn, đại biểu Quốc hội khoáI vàII(1960), từng phụ trách hành chính và toà án địa phương; đóng góp đoàn kết/bảo vệ thành quả, được khen thưởng, mất 1968. Chi tiết chức danh, kết nghĩa, nghi thức tang lễ là theo hộp nguồn, cần hồ sơ gốc khi nghiên cứu tiểu sử chuyên sâu.",
+          "source": "HG10, tr.10"
+        },
+        {
+          "id": "anh-vuong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg10-10-1.svg",
+              "caption": "Hình 1.6. Khu nhà Vương, xã Sà Phìn.",
+              "source": "HG10",
+              "pdf": 10,
+              "bbox": [
+                246.2,
+                459.5,
+                481.4,
+                597.6
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-vuong",
+          "type": "question",
+          "text": "Nhận xét tên gọi, lịch sử xây dựng và kiến trúc Khu nhà Vương; chỉ ra yếu tố công năng, phòng thủ, trang trí và chứng cứ còn lại.",
+          "source": "HG10, tr.11"
+        },
+        {
+          "id": "nam-dau",
+          "type": "p",
+          "text": "Chùa Nậm Dầu ở thôn Ngọc Thanh, địa bàn Ngọc Linh nay thuộc xã Linh Hồ, gần đỉnh núi Nậm Dầu, bên sông Lô; nguồn ghi cách trung tâm thôn 1 km phía tây. Khảo sát bề mặt cuối 2007 thấy gạch/ngói cổ và đất nung: ngói mũi sen, trang trí nóc uốn hình sin, rồng có vảy dạng lửa, chân tảng đá kê cột. Khai quật lần hai 2014 nhận diện hai nền thuộc hai đơn nguyên kiến trúc.",
+          "source": "HG10, tr.11–12"
+        },
+        {
+          "id": "nam-dau-di-vat",
+          "type": "p",
+          "text": "Tư liệu mô tả bốn đầu đao ở bốn góc, ngói sen; lá đề cân lớn, dày, nổi hoa lá đối xứng trên nóc giữa, hai bên rồng rời đầu/thân gắn ngói úp nóc; lá đề nổi rồng, tượng uyên ương trên bờ dải, ngói rìa có lá đề nổi tháp năm tầng; cá chép đầu rồng bằng gốm có thể gắn đầu bờ nóc. Được nhận định đặc trưng Trần(thế kỉXIII–XIV), có nét riêng nhưng liên hệ văn hoá Đại Việt. Hộp nguồn còn kể đầu sư tử, chim phượng/hạc, một số chi tiết so với Hoàng thành Thăng Long và hiện vật ít gặp; không biến nhận định “lần đầu” của nguồn thành kết luận khảo cổ mới.",
+          "source": "HG10, tr.12"
+        },
+        {
+          "id": "nam-dau-gia-tri",
+          "type": "p",
+          "text": "Giá trị nghiên cứu lịch sử, văn hoá, kiến trúc, sinh hoạt tín ngưỡng và từ thiện/du lịch tâm linh được sách đề cập. Nguồn dẫn Quyết định 4197/QĐ-BVHTTDL ngày 16/11/2009 xếp hạng khảo cổ quốc gia. Hoạt động tôn giáo là mô tả nguồn, không phải điều kiện học tập hoặc việc bắt buộc tham gia.",
+          "source": "HG10, tr.13"
+        },
+        {
+          "id": "anh-nam-dau",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg10-12-1.svg",
+              "caption": "Hình 1.7 a. Di vật đất nung tại Nậm Dầu, tư liệu thời Trần.",
+              "source": "HG10",
+              "pdf": 12,
+              "bbox": [
+                95.6,
+                192.8,
+                263.3,
+                291.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg10-12-2.svg",
+              "caption": "Hình 1.7 b. Di vật đất nung tại Nậm Dầu, tư liệu thời Trần.",
+              "source": "HG10",
+              "pdf": 12,
+              "bbox": [
+                136.8,
+                295.1,
+                222.1,
+                392.1
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg10-12-3.svg",
+              "caption": "Hình 1.7 c. Di vật đất nung tại Nậm Dầu, tư liệu thời Trần.",
+              "source": "HG10",
+              "pdf": 12,
+              "bbox": [
+                274.2,
+                192.4,
+                444.7,
+                290.4
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg10-12-4.svg",
+              "caption": "Hình 1.7 d. Di vật đất nung tại Nậm Dầu, tư liệu thời Trần.",
+              "source": "HG10",
+              "pdf": 12,
+              "bbox": [
+                274.4,
+                294.2,
+                444.8,
+                393.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-nam-dau",
+          "type": "question",
+          "text": "Nêu ý nghĩa Nậm Dầu và nhận xét di vật: vật liệu, hình tượng, niên đại nhận định, căn cứ khai quật; phân biệt phát hiện vật với giả thuyết vị trí gắn trên mái.",
+          "source": "HG10, tr.13"
+        },
+        {
+          "id": "lung-cu",
+          "type": "p",
+          "text": "Cột cờ Lũng Cú trên núi Rồng, xã Lũng Cú. Nguồn mô tả đá vôi Cambri hệ tầng Chang Pung, độ cao 1.468 m, cách huyện lị Đồng Văn 24 km/thành phố Hà Giang 154 km theo phạm vi cũ. Sách kể đấu tranh bảo vệ đất khi phân giới 1887;1978 bộ đội dựng cột sa mộc trên 10 m, cờ 1,2 m²;1991 cộng đồng Lô Lô, Mông, Dao đưa cây pơ mu gần 13 m lên núi. Các chi tiết địa chất/lịch sử trên cần nguồn chuyên ngành nếu nghiên cứu sâu.",
+          "source": "HG10, tr.13–14"
+        },
+        {
+          "id": "lung-cu-moc",
+          "type": "source_note",
+          "text": "Đoạn nguồn ghi quyết định xây năm 2000, vận chuyển gần 2 tấn thép/8.000 viên gạch/gần 70 m³ đá cát vào “12/2020”, rồi khởi công 4/2001 và hoàn thành 21/12/2001. Mốc 2020 không khớp chuỗi; bản scan cũng in như vậy, không tự sửa thành 2000 hoặc dùng làm đáp án. Nguồn ghi đường/bậc đá nâng cấp 2002, trùng tu 2010 nhân các sự kiện Đại hội tỉnhXV,1000 năm Thăng Long–Hà Nội, Đại hội ĐảngXI.",
+          "source": "HG10, tr.13–14"
+        },
+        {
+          "id": "lung-cu-kien-truc",
+          "type": "p",
+          "text": "Theo hộp nguồn, công trình theo mô hình cột cờ Hà Nội nhưng nhỏ hơn; bát giác, tám phù điêu đá xanh về lịch sử/phong tục, phía trên tám mặt trống đồng; cờ 54 m² tượng trưng 54 dân tộc. Giá trị chủ quyền, đoàn kết và tự hào được nhấn mạnh. Sách dẫn Quyết định 4193/QĐ-BVHTTDL ngày 16/11/2009 xếp hạng lịch sử/danh thắng quốc gia.",
+          "source": "HG10, tr.14"
+        },
+        {
+          "id": "anh-lung-cu",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg10-13-1.svg",
+              "caption": "Hình 1.8. Cột cờ Lũng Cú, xã Lũng Cú.",
+              "source": "HG10",
+              "pdf": 13,
+              "bbox": [
+                350.2,
+                415.7,
+                488.7,
+                632.3
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-lung-cu",
+          "type": "question",
+          "text": "Nêu ý nghĩa, nhận xét vị trí, các chặng xây dựng và kiến trúc Cột cờ; tách mốc chưa nhất quán, không lẫn cờ 1,2 m² của 1978 với cờ 54 m² trong mô tả sau.",
+          "source": "HG10, tr.14"
+        },
+        {
+          "id": "ruong-bac-thang",
+          "type": "p",
+          "text": "Ruộng bậc thang Hoàng Su Phì là cảnh quan rộng trên địa bàn huyện cũ, không chỉ xã Hoàng Su Phì mới. Núi chia cắt, thấp theo sông Chảy/sông Bạc, có núi cao, đồi thấp và thung lũng hẹp. Cộng đồng kiên trì tìm đất, nguồn nước, cải tạo, gieo cấy, chăm sóc; tài sản truyền đời, gắn nghi lễ cầu mùa/cầu mưa/cơm mới khác nhau. Đường ruộng theo núi, mây/sương tạo giá trị thẩm mĩ cùng giá trị vật chất, lịch sử và văn hoá.",
+          "source": "HG10, tr.14–15"
+        },
+        {
+          "id": "ruong-bac-thang-gia-tri",
+          "type": "p",
+          "text": "Nguồn dẫn Quyết định 3529/QĐ-BVHTTDL ngày 01/11/2011 xếp hạng danh thắng quốc gia, kết hợp làng du lịch cộng đồng, bảo tồn phong tục/lễ hội tạo triển vọng thu nhập. Đây là giá trị/triển vọng theo nguồn, không phải số kết quả du lịch hiện nay; không coi ruộng chỉ là phông ảnh mà bỏ lao động và quyền lợi người canh tác.",
+          "source": "HG10, tr.15"
+        },
+        {
+          "id": "anh-ruong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg10-15-1.svg",
+              "caption": "Hình 1.9. Ruộng bậc thang tại khu vực Hoàng Su Phì; ảnh nguồn không xác định thửa ruộng thuộc xã mới nào.",
+              "source": "HG10",
+              "pdf": 15,
+              "bbox": [
+                246.2,
+                56.3,
+                481.4,
+                218.7
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-ruong",
+          "type": "question",
+          "text": "Nêu ý nghĩa ruộng bậc thang và chia sẻ thông tin đã tìm hiểu; gắn địa hình, lao động, văn hoá và cảnh quan, chỉ rõ địa điểm ảnh nếu có căn cứ.",
+          "source": "HG10, tr.15"
+        }
+      ]
+    },
+    {
+      "id": "di-tich-cach-mang",
+      "title": "4. Các khu di tích cách mạng",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "tan-trao-pham-vi",
+          "type": "p",
+          "text": "Khu Tân Trào trong nguồn trải 11 xã của Sơn Dương/Yên Sơn cũ,177 di tích,41 xếp hạng quốc gia. Các số thuộc phạm vi/kì sách, không đồng nhất toàn khu với một xã mới. Tháng 5/1945 Hồ Chí Minh về trung tâm lãnh đạo; ngày 4/6 lập Khu giải phóng Việt Bắc gồm sáu tỉnh Cao Bằng, Bắc Kạn, Lạng Sơn, Thái Nguyên, Tuyên Quang, Hà Giang và vùng phụ cận. Tân Trào giữ vai trò Thủ đô Khu giải phóng.",
+          "source": "TQ10, tr.24–25"
+        },
+        {
+          "id": "tan-trao-truoc-khoi-nghia",
+          "type": "table",
+          "head": [
+            "Dấu tích",
+            "Sự kiện/công năng nguồn"
+          ],
+          "rows": [
+            [
+              "Đình Hồng Thái",
+              "Điểm dừng đầu khi Hồ Chí Minh đến 21/5/1945; đón đại biểu hội nghị Đảng/Quốc dân Đại hội."
+            ],
+            [
+              "Lán Nà Nưa",
+              "Hồ Chí Minh ở/làm việc cuối 5–22/8/1945."
+            ],
+            [
+              "Lán Cảnh vệ, Điện đài",
+              "Bảo vệ và thông tin Việt Minh–Đồng Minh tại Côn Minh."
+            ],
+            [
+              "Lán hội nghị",
+              "Hội nghị toàn quốc quyết định tổng khởi nghĩa, lập uỷ ban khởi nghĩa, ra Quân lệnh 1."
+            ],
+            [
+              "Đình Tân Trào",
+              "Quốc dân Đại hội 16–17/8/1945, hơn 60 đại biểu ba miền/các giới/kiều bào; tán thành giành chính quyền, mười chính sách Việt Minh, bầu Uỷ ban Dân tộc giải phóng do Hồ Chí Minh đứng đầu, quy định quốc kì/quốc ca theo sách."
+            ]
+          ],
+          "source": "TQ10, tr.25–26"
+        },
+        {
+          "id": "hoi-nghi-thang-tam",
+          "type": "source_note",
+          "text": "Ngay trong nguồn có cách ghi Hội nghị toàn quốc 13–15/8(tr.25–26) và 14–15/8(tr.25). Giữ sai khác để đối chiếu thời gian chuẩn bị/họp, không tự chấm một dải ngày là đáp án duy nhất. Ngày đến 21/5 phân biệt ngày rời Pác Bó.",
+          "source": "TQ10, tr.25–26"
+        },
+        {
+          "id": "anh-tan-trao",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-25-1.svg",
+              "caption": "Hình 3.5. Đình Hồng Thái, xã Tân Trào.",
+              "source": "TQ10",
+              "pdf": 25,
+              "bbox": [
+                224.3,
+                300.0,
+                482.9,
+                473.4
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-26-1.svg",
+              "caption": "Hình 3.6. Lán Nà Nưa, thôn Tân Lập, xã Tân Trào.",
+              "source": "TQ10",
+              "pdf": 26,
+              "bbox": [
+                225.9,
+                85.8,
+                482.1,
+                262.6
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-26-2.svg",
+              "caption": "Hình 3.7. Đình Tân Trào, thôn Tân Lập, xã Tân Trào.",
+              "source": "TQ10",
+              "pdf": 26,
+              "bbox": [
+                225.9,
+                306.8,
+                482.1,
+                484.7
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "tan-trao-khang-chien",
+          "type": "p",
+          "text": "Trong kháng chiến 1946–1954, Tuyên Quang là nơi Chủ tịch Hồ Chí Minh, Trung ương Đảng, Quốc hội, Chính phủ và các bộ đặt cơ quan, lãnh đạo kháng chiến. Dấu tích: Nha Công an ở Đồng Đon, Bộ Ngoại giao tại Minh Thanh; lán làm việc Hồ Chí Minh, hầm an toàn Trung ương tại Kim Quan(nay thuộc Tân Trào); Chủ tịch phủ, Thủ tướng phủ. Hang Bòng được chọn ba lần 1949–1952; gắn chuyến đi Trung Quốc/Liên Xô 1/1950, chỉ đạo Biên giới 9/1950, họp Hội đồng Chính phủ, kí sắc lệnh.",
+          "source": "TQ10, tr.26–27"
+        },
+        {
+          "id": "bo-ngoai-giao",
+          "type": "p",
+          "text": "Giai đoạn 1952–1954, hoạt động ngoại giao truyền đạt quan điểm, tranh thủ ủng hộ quốc tế cho kháng chiến. Nguồn nhận định di tích tại Minh Thanh là nơi Bộ Ngoại giao đặt trụ sở lâu nhất trong kháng chiến; đây là đánh giá trong nguồn, không suy ra xếp hạng nơi làm việc hiện nay.",
+          "source": "TQ10, tr.28"
+        },
+        {
+          "id": "anh-atk",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-27-1.svg",
+              "caption": "Hình 3.8. Nha Công an, thôn Đồng Đon, xã Minh Thanh.",
+              "source": "TQ10",
+              "pdf": 27,
+              "bbox": [
+                70.6,
+                245.6,
+                467.4,
+                429.3
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-27-2.svg",
+              "caption": "Hình 3.9. Lán Hang Bòng, xã Tân Trào.",
+              "source": "TQ10",
+              "pdf": 27,
+              "bbox": [
+                225.2,
+                459.6,
+                481.5,
+                639.4
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-28-1.svg",
+              "caption": "Hình 3.10. Di tích Bộ Ngoại giao, xã Minh Thanh.",
+              "source": "TQ10",
+              "pdf": 28,
+              "bbox": [
+                225.1,
+                83.1,
+                483.4,
+                262.1
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-tan-trao",
+          "type": "question",
+          "text": "Giới thiệu Khu Tân Trào và ý nghĩa đối với Cách mạng tháng Tám/kháng chiến chống Pháp; gắn từng dấu tích với vai trò lãnh đạo, bảo vệ, thông tin, ngoại giao.",
+          "source": "TQ10, tr.28"
+        },
+        {
+          "id": "kim-binh-pham-vi",
+          "type": "p",
+          "text": "Khu địa điểm Đại hộiII trong nguồn có 52 di tích/cụm, trải Kim Bình, Kiên Đài, Linh Phú, Vinh Quang thuộc Chiêm Hoá cũ, gắn 1951–1954. Trung tâm có 30 ngôi nhà: hội trường, nơi ở/làm việc Hồ Chí Minh, Trường Chinh, Phạm Văn Đồng, đài tưởng niệm…Số đếm kiến trúc/phạm vi theo sách, không tự dùng làm tổng hiện nay.",
+          "source": "TQ10, tr.28"
+        },
+        {
+          "id": "kim-binh-su-kien",
+          "type": "table",
+          "head": [
+            "Mốc nguồn",
+            "Nội dung"
+          ],
+          "rows": [
+            [
+              "11–19/2/1951",
+              "Đại hộiII; quyết định tổ chức Đảng riêng mỗi nước Đông Dương; ở Việt Nam ra công khai tên Đảng Lao động Việt Nam."
+            ],
+            [
+              "3/3/1951",
+              "Đại hội thống nhất Việt Minh và Hội Liên Việt thành Mặt trận Liên Việt."
+            ],
+            [
+              "11/3/1951",
+              "Hội nghị thành lập Uỷ ban liên minh nhân dân Việt–Miên–Lào, đoàn kết ba dân tộc kháng chiến."
+            ],
+            [
+              "01–06/5/1952",
+              "Đại hội Anh hùng, chiến sĩ thi đua, cán bộ gương mẫu; tuyên dương Cù Chính Lan, Nguyễn Quốc Trị, Nguyễn Thị Chiên, La Văn Cầu, Trần Đại Nghĩa, Ngô Gia Khảm, Hoàng Hanh."
+            ]
+          ],
+          "source": "TQ10, tr.29"
+        },
+        {
+          "id": "anh-kim-binh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-29-1.svg",
+              "caption": "Hình 3.11. Nhà Hội trường, xã Kim Bình.",
+              "source": "TQ10",
+              "pdf": 29,
+              "bbox": [
+                155.0,
+                375.8,
+                413.0,
+                553.9
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-30-1.svg",
+              "caption": "Hình 3.12. Hội nghị thành lập liên minh nhân dân Việt–Miên–Lào trong tư liệu.",
+              "source": "TQ10",
+              "pdf": 30,
+              "bbox": [
+                146.0,
+                84.9,
+                415.3,
+                299.6
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-kim-binh",
+          "type": "question",
+          "text": "Giới thiệu khu địa điểm Đại hộiII và ý nghĩa đối với kháng chiến; phân biệt các đại hội/hội nghị, vai trò đoàn kết trong nước và ba nước.",
+          "source": "TQ10, tr.30"
+        },
+        {
+          "id": "lang-ngoi",
+          "type": "p",
+          "text": "Làng Ngòi–Đá Bàn tại địa bàn Mỹ Bằng, nay thuộc phường Mỹ Lâm; nơi đoàn cán bộ Lào ở/làm việc 6/1950–12/1951. Khu Làng Ngòi trên đồi Gò Tre/đồi Tơ có hội trường Đại hội Neo Lào–Ít-xa-la, nơi ở/làm việc Cay-xỏn Phôm-vi-hản, Hoàng thân Xu-pha-nu-vông và đơn vị bộ đội Lào. Ngày 13–15/8/1950 diễn ra Đại hội Quốc dân Lào; nguồn kể Hồ Chí Minh tặng trướng “Lào–Việt đoàn kết”.",
+          "source": "TQ10, tr.30"
+        },
+        {
+          "id": "lang-ngoi-ban-in",
+          "type": "source_note",
+          "text": "Câu nối tr.30–31 bị đứt và lặp ngay trong scan: đoạn về Mặt trận/Chủ tịch chưa rõ chủ ngữ. Không tự dựng chức danh từ câu lỗi. Phần còn rõ ghi lập Chính phủ kháng chiến Lào, Xu-pha-nu-vông làm Thủ tướng, Cay-xỏn Phôm-vi-hản làm Bộ trưởng Quốc phòng; chi tiết cần hồ sơ gốc nếu nghiên cứu sâu, không dùng câu lỗi làm đáp án.",
+          "source": "TQ10, tr.30–31"
+        },
+        {
+          "id": "da-ban",
+          "type": "p",
+          "text": "Đá Bàn cách trung tâm thôn Làng Ngòi 7 km theo nguồn: hang đá nơi ở/làm việc Xu-pha-nu-vông, nơi ở Cay-xỏn Phôm-vi-hản và đơn vị bộ đội Lào từ cuối 1950. Cả khu biểu hiện quan hệ Việt–Lào trong kháng chiến và tình đoàn kết hữu nghị giữa hai nước. Giữ địa điểm và chứng cứ cụ thể, không thay bằng khẩu hiệu chung.",
+          "source": "TQ10, tr.31"
+        },
+        {
+          "id": "anh-lang-ngoi",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-31-1.svg",
+              "caption": "Hình 3.13. Di tích Làng Ngòi tại địa bàn Mỹ Bằng, nay thuộc phường Mỹ Lâm.",
+              "source": "TQ10",
+              "pdf": 31,
+              "bbox": [
+                232.8,
+                85.2,
+                493.0,
+                264.4
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-31-2.svg",
+              "caption": "Hình 3.14. Di tích Đá Bàn tại địa bàn Mỹ Bằng, nay thuộc phường Mỹ Lâm.",
+              "source": "TQ10",
+              "pdf": 31,
+              "bbox": [
+                136.6,
+                391.3,
+                402.0,
+                568.3
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-lang-ngoi",
+          "type": "question",
+          "text": "Giới thiệu Làng Ngòi–Đá Bàn; khai thác hình 3.13–3.14 nêu nét nổi bật quan hệ Việt–Lào trong kháng chiến và suy nghĩ của em. Phân biệt tư liệu rõ với câu bản in đang cần kiểm tra.",
+          "source": "TQ10, tr.31–32"
+        }
+      ]
+    },
+    {
+      "id": "gia-tri-bao-ton",
+      "title": "5. Giá trị và bảo tồn",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "gia-tri",
+          "type": "table",
+          "head": [
+            "Mảng giá trị",
+            "Cách phân tích có căn cứ"
+          ],
+          "rows": [
+            [
+              "Bản sắc văn hoá",
+              "Hiện vật, kết cấu, tri thức và phong tục được lưu truyền, có người thực hành."
+            ],
+            [
+              "Giáo dục truyền thống",
+              "Yêu nước, lao động, đoàn kết, gắn bó, đùm bọc; cần sự kiện/chi tiết làm dẫn chứng."
+            ],
+            [
+              "Kinh tế–xã hội",
+              "Nguồn lực văn hoá và đời sống tinh thần, cơ hội sinh kế nhưng không tự bảo đảm thu nhập cho mọi người."
+            ],
+            [
+              "Du lịch",
+              "Giới thiệu cảnh quan/di tích gắn bảo tồn, không đánh đổi di sản lấy khai thác."
+            ]
+          ],
+          "source": "HG10, tr.15–16, sơ đồ giá trị; TQ10, tr.28–32"
+        },
+        {
+          "id": "thuyet-trinh-gia-tri",
+          "type": "question",
+          "text": "Chọn một di tích/danh thắng, thuyết trình giá trị đối với bốn mảng trong sơ đồ: bản sắc, giáo dục, kinh tế–xã hội và du lịch. Nêu chứng cứ và giới hạn từng nhận định.",
+          "source": "HG10, tr.16"
+        },
+        {
+          "id": "bao-ton",
+          "type": "table",
+          "head": [
+            "Chủ thể/nhiệm vụ",
+            "Nội dung"
+          ],
+          "rows": [
+            [
+              "Quản lí và chuyên môn",
+              "Kiểm kê/nhận diện; khảo sát, hồ sơ và xếp hạng đúng thẩm quyền; dự án bảo tồn, tu bổ, tôn tạo; nghiên cứu, tư liệu hoá."
+            ],
+            [
+              "Cộng đồng",
+              "Cùng bảo vệ, truyền thông, giới thiệu trên phương tiện phù hợp, tôn trọng người dân và người thực hành văn hoá."
+            ],
+            [
+              "Phát huy",
+              "Quảng bá giá trị để hỗ trợ đời sống, kinh tế–xã hội, giữ cảnh quan/nguyên gốc; không tự can thiệp cấu kiện/khai quật."
+            ],
+            [
+              "Ví dụ dự án lịch sử nguồn",
+              "Lũng Cú 2010; phố cổ Đồng Văn 2013; Căng Bắc Mê 2020. Ví dụ địa điểm nguồn: phố cổ, hồ Sông Chừng, chợ Phong lưu Khâu Vai cùng các hồ sơ đã học."
+            ]
+          ],
+          "source": "HG10, tr.16–17"
+        },
+        {
+          "id": "khao-sat-thuc-trang",
+          "type": "question",
+          "text": "Lập hồ sơ tên di tích, hiện trạng tốt/xuống cấp (có bằng chứng và ngày), tiềm năng/điều kiện khai thác, ý kiến người dân/khách khi được đồng ý, thuận lợi/khó khăn; phân biệt nguyên nhân chủ quan/khách quan và đề xuất biện pháp. Không kết luận hiện trạng từ ảnh sách cũ.",
+          "source": "HG10, tr.17–18"
+        },
+        {
+          "id": "dia-danh-doi-chieu",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Nậm Dầu ở Ngọc Linh nay thuộc Linh Hồ; Kim Quan nay thuộc Tân Trào; Mỹ Bằng thuộc Mỹ Lâm; Linh Phú thuộc Tri Phú, Vinh Quang thuộc Kim Bình. Các khu trải nhiều xã hoặc huyện cũ không thu về một xã cùng tên.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH 15, khoản 16,17,34,74,105",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "ten-giu-nguyen",
+          "type": "source_note",
+          "text": "Yên Cường, Sà Phìn, Lũng Cú, Đồng Văn, Cán Tỷ, Thượng Lâm, Tân Trào, Minh Thanh, Kim Bình, Kiên Đài vẫn là tên đơn vị sau sắp xếp nhưng phạm vi có thay đổi. Chỉ gắn địa điểm xác định; bảng phân bố huyện cũ vẫn giữ để hiểu nguồn.",
+          "source": "Nghị quyết1684/NQ-UBTVQH15, Điều1; HG10/TQ10 các vị trí đã dẫn"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "6. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "du-an-gioi-thieu",
+          "type": "question",
+          "text": "Xây dựng dự án giới thiệu: tên dự án, nhóm, thời gian, mục tiêu; lập kế hoạch/phân công; tìm tên, vị trí, mốc xây dựng, kiến trúc/cảnh quan, hiện vật; bước thực hiện, trình bày kết quả và đánh giá. Lưu nguồn từng thông tin và việc chưa xác minh.",
+          "source": "HG10, tr.18"
+        },
+        {
+          "id": "ke-hoach-truyen-thong",
+          "type": "question",
+          "text": "Lập kế hoạch quảng bá: tên/nhóm/ngày; mục đích; thông điệp và đối tượng; phương thức (tờ rơi, áp phích, video nếu có); địa điểm; người, thiết bị/phương tiện; bảng phân công người–việc–hạn; lịch trình và tổ chức thực hiện.",
+          "source": "HG10, tr.19"
+        },
+        {
+          "id": "bang-he-thong-tq",
+          "type": "table",
+          "head": [
+            "Tên",
+            "Địa điểm hiện hành đã đối chiếu/phạm vi nguồn",
+            "Nét nổi bật có căn cứ",
+            "Ý nghĩa"
+          ],
+          "rows": [
+            [
+              "Khu Tân Trào",
+              "Điền và phân biệt toàn khu/xã",
+              "Điền sự kiện–dấu tích",
+              "Giải thích"
+            ],
+            [
+              "Địa điểm Đại hộiII",
+              "Điền trung tâm/phạm vi khu",
+              "Điền các sự kiện",
+              "Giải thích"
+            ],
+            [
+              "Làng Ngòi–Đá Bàn",
+              "Điền địa điểm",
+              "Điền dấu tích Việt–Lào",
+              "Giải thích"
+            ]
+          ],
+          "source": "TQ10, tr.32"
+        },
+        {
+          "id": "hoan-thanh-bang-tq",
+          "type": "question",
+          "text": "Hoàn thành bảng theo thông tin và hình trong bài; không chép tên huyện cũ vào cột hiện nay mà không chú thích phạm vi lịch sử.",
+          "source": "TQ10, tr.32"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "7. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "poster-hg",
+          "type": "question",
+          "text": "Thiết kế áp phích: nghĩ ý tưởng, chọn địa điểm/chủ đề/nội dung và vật liệu; thiết kế; tổ chức trưng bày sản phẩm. Có ảnh chọn, nguồn và thông điệp đúng, không dùng ảnh khác địa điểm.",
+          "source": "HG10, tr.20"
+        },
+        {
+          "id": "bai-viet-hg",
+          "type": "question",
+          "text": "Viết bài giới thiệu địa điểm em ở/biết: mô tả, giá trị, biện pháp và hành động giữ gìn/phát huy; có thời gian, vị trí và nguồn.",
+          "source": "HG10, tr.20"
+        },
+        {
+          "id": "bao-tang-cach-mang",
+          "type": "question",
+          "text": "Trình bày quan điểm về nhận định Tuyên Quang là bảo tàng cách mạng của cả nước. Giải thích qua các dấu tích, sự kiện, con người, không coi nhận định là tên pháp lí hay thứ hạng thống kê.",
+          "source": "TQ10, tr.32"
+        },
+        {
+          "id": "huong-dan-vien",
+          "type": "question",
+          "text": "Đóng vai hướng dẫn viên giới thiệu một di tích cách mạng/kháng chiến; chọn lộ trình, tư liệu, cách thuyết minh phù hợp và điều cần lưu ý khi tham quan.",
+          "source": "TQ10, tr.32"
+        },
+        {
+          "id": "thuyet-minh-dac-biet",
+          "type": "question",
+          "text": "Viết bài thuyết minh ngắn về một di tích quốc gia đặc biệt trong nguồn; phân biệt hồ sơ xếp hạng, mốc sự kiện và thực trạng đã kiểm tra.",
+          "source": "TQ10, tr.32"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-loai-hinh",
+      "type": "single",
+      "q": "Di vật và nền kiến trúc Nậm Dầu giúp nghiên cứu chủ yếu bằng cách nào?",
+      "options": [
+        "Khảo cổ và đối chiếu đặc trưng hiện vật",
+        "Tự đoán từ tên gọi",
+        "Đổi niên đại theo ngày chụp ảnh"
+      ],
+      "answer": 0,
+      "source": "HG10, tr.11–13",
+      "explain": "Phát hiện, khai quật và nghiên cứu hiện vật là căn cứ."
+    },
+    {
+      "id": "quiz-ho-so",
+      "type": "multiple",
+      "q": "Hồ sơ giới thiệu cần những gì?",
+      "options": [
+        "Địa điểm, thời gian, nguồn",
+        "Đặc điểm, giá trị có dẫn chứng",
+        "Giới hạn và dữ kiện chưa xác minh",
+        "Tự đổi mọi huyện cũ thành xã cùng tên"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG10, tr.17–20;TQ10, tr.32",
+      "explain": "Giữ đúng vị trí/phạm vi và phân biệt điều đã biết với điều cần kiểm tra."
+    },
+    {
+      "id": "quiz-so-dem",
+      "type": "tf",
+      "q": "Đọc số kiểm kê.",
+      "items": [
+        "131 của Hà Giang là mốc 31/12/2021 trong nguồn.",
+        "658 trong TQ 10 tự động là tổng tỉnh mới 2026.",
+        "Điểm di tích và toàn khu luôn cùng đơn vị đếm."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "false"
+      ],
+      "source": "HG10, tr.6;TQ10, tr.23",
+      "explain": "Không cộng cơ học hoặc đổi phạm vi/kì thống kê."
+    },
+    {
+      "id": "quiz-vi-tri",
+      "type": "single",
+      "q": "Nậm Dầu ở địa bàn Ngọc Linh nay thuộc đơn vị nào theo đối chiếu?",
+      "options": [
+        "Xã Linh Hồ",
+        "Toàn huyện Vị Xuyên đổi thành xã Vị Xuyên",
+        "Chưa cần xem vị trí"
+      ],
+      "answer": 0,
+      "source": "NQ1684, khoản74; HG10, tr.11",
+      "explain": "Chỉ đổi địa điểm xác định theo xã cũ, không đổi toàn huyện."
+    },
+    {
+      "id": "quiz-anh-dinh",
+      "type": "single",
+      "q": "Ảnh được chú thích là di tích nào?",
+      "options": [
+        "Đình Tân Trào",
+        "Khu nhà Vương",
+        "Chùa Nậm Dầu"
+      ],
+      "answer": 0,
+      "source": "TQ10, tr.26, hình3.7",
+      "explain": "Nhận diện theo ảnh và hồ sơ nguồn.",
+      "image": "assets/tq10-26-2.svg"
+    },
+    {
+      "id": "quiz-bao-ton",
+      "type": "tf",
+      "q": "Hành động nào phù hợp?",
+      "items": [
+        "Khảo sát hiện trạng phải ghi ngày và bằng chứng.",
+        "Học sinh tự tháo cấu kiện để tu bổ.",
+        "Ảnh sách cũ đủ xác nhận công trình hiện nay xuống cấp."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "false"
+      ],
+      "source": "HG10, tr.16–20",
+      "explain": "Bảo tồn cần chuyên môn, thẩm quyền; ảnh cũ không thay kiểm tra hiện trạng."
+    }
+  ],
+  "assignment": {
+    "title": "Dự án giới thiệu di tích có đối chiếu",
+    "prompt": "Nộp hồ sơ địa điểm, bảng hệ thống, sản phẩm giới thiệu và kế hoạch bảo tồn/truyền thông. Giữ mốc/phạm vi, nguồn ảnh, phân công và tự đánh giá; các câu hỏi mở do giáo viên nhận xét, không AI tự chấm.",
+    "source": "HG10, tr. 5–20; TQ10, tr. 22–32",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq10-22-1.svg",
+    "caption": "Hình 3.1. Cây đa Tân Trào, thôn Tân Lập, xã Tân Trào.",
+    "source": "TQ10",
+    "pdf": 22,
+    "bbox": [
+      224.9,
+      498.2,
+      483.5,
+      676.2
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG10.1",
+      "source_activity": "HG 10, tr.5–6 · Quan sát bốn hình: di tích lịch sử, kiến trúc nghệ thuật, khảo cổ và danh thắng.",
+      "target": "khoi-dong-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.3",
+      "source_activity": "TQ 10, tr.23 · Tìm hiểu dấu tích như cây đa Tân Trào giúp hiểu truyền thống dựng nước, giữ nước",
+      "target": "khoi-dong-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.1",
+      "source_activity": "HG 10, tr.8 · Dựa thông tin và bảng 1.1, nhận xét số lượng, loại hình, phân bố di tích/danh thắ",
+      "target": "he-thong-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.3",
+      "source_activity": "TQ 10, tr.24 · Giải thích hệ thống di tích và lấy ví dụ; nhận xét nét nổi bật theo thống kê; từ",
+      "target": "he-thong-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.1",
+      "source_activity": "HG 10, tr.9 · Chia sẻ hồ sơ Căng Bắc Mê và ý nghĩa lịch sử; phân biệt đồn binh, nơi giam tù ch",
+      "target": "hoi-cang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.1",
+      "source_activity": "HG 10, tr.11 · Nhận xét tên gọi, lịch sử xây dựng và kiến trúc Khu nhà Vương; chỉ ra yếu tố côn",
+      "target": "hoi-vuong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.1",
+      "source_activity": "HG 10, tr.13 · Nêu ý nghĩa Nậm Dầu và nhận xét di vật: vật liệu, hình tượng, niên đại nhận định",
+      "target": "hoi-nam-dau",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.1",
+      "source_activity": "HG 10, tr.14 · Nêu ý nghĩa, nhận xét vị trí, các chặng xây dựng và kiến trúc Cột cờ; tách mốc c",
+      "target": "hoi-lung-cu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.1",
+      "source_activity": "HG 10, tr.15 · Nêu ý nghĩa ruộng bậc thang và chia sẻ thông tin đã tìm hiểu; gắn địa hình, lao ",
+      "target": "hoi-ruong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.3",
+      "source_activity": "TQ 10, tr.28 · Giới thiệu Khu Tân Trào và ý nghĩa đối với Cách mạng tháng Tám/kháng chiến chống",
+      "target": "hoi-tan-trao",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.3",
+      "source_activity": "TQ 10, tr.30 · Giới thiệu khu địa điểm Đại hộiII và ý nghĩa đối với kháng chiến; phân biệt các ",
+      "target": "hoi-kim-binh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.3",
+      "source_activity": "TQ 10, tr.31–32 · Giới thiệu Làng Ngòi–Đá Bàn; khai thác hình 3.13–3.14 nêu nét nổi bật quan hệ Việ",
+      "target": "hoi-lang-ngoi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.1",
+      "source_activity": "HG 10, tr.16 · Chọn một di tích/danh thắng, thuyết trình giá trị đối với bốn mảng trong sơ đồ: ",
+      "target": "thuyet-trinh-gia-tri",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.1",
+      "source_activity": "HG 10, tr.17–18 · Lập hồ sơ tên di tích, hiện trạng tốt/xuống cấp (có bằng chứng và ngày), tiềm nă",
+      "target": "khao-sat-thuc-trang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.1",
+      "source_activity": "HG 10, tr.18 · Xây dựng dự án giới thiệu: tên dự án, nhóm, thời gian, mục tiêu; lập kế hoạch/ph",
+      "target": "du-an-gioi-thieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.1",
+      "source_activity": "HG 10, tr.19 · Lập kế hoạch quảng bá: tên/nhóm/ngày; mục đích; thông điệp và đối tượng; phương ",
+      "target": "ke-hoach-truyen-thong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.3",
+      "source_activity": "TQ 10, tr.32 · Hoàn thành bảng theo thông tin và hình trong bài; không chép tên huyện cũ vào cộ",
+      "target": "hoan-thanh-bang-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.1",
+      "source_activity": "HG 10, tr.20 · Thiết kế áp phích: nghĩ ý tưởng, chọn địa điểm/chủ đề/nội dung và vật liệu; thiế",
+      "target": "poster-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.1",
+      "source_activity": "HG 10, tr.20 · Viết bài giới thiệu địa điểm em ở/biết: mô tả, giá trị, biện pháp và hành động g",
+      "target": "bai-viet-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.3",
+      "source_activity": "TQ 10, tr.32 · Trình bày quan điểm về nhận định Tuyên Quang là bảo tàng cách mạng của cả nước. ",
+      "target": "bao-tang-cach-mang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.3",
+      "source_activity": "TQ 10, tr.32 · Đóng vai hướng dẫn viên giới thiệu một di tích cách mạng/kháng chiến; chọn lộ tr",
+      "target": "huong-dan-vien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.3",
+      "source_activity": "TQ 10, tr.32 · Viết bài thuyết minh ngắn về một di tích quốc gia đặc biệt trong nguồn; phân biệ",
+      "target": "thuyet-minh-dac-biet",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Hai đơn vị cùng chủ đề hợp nhất phần khái quát/giá trị/bảo tồn; các hồ sơ địa điểm và hoạt động riêng được giữ.",
+    "HG 10 PDF 5–20/TQ 10 PDF 22–32 đã đọc đủ, scan bảng/sidebars/câu lỗi đối chiếu;26 ảnh riêng, không trang nguyên.",
+    "Mốc 12/2020 trong chuỗi xây Lũng Cú 2001 và câu nốiMặt trận Lào tr 30–31 in lỗi giữ chờ xác minh; không tự sửa/chấm.",
+    "Không cộng số kiểm kê khác ngày/đơn vị hoặc đồng nhất các di tích trùng tên."
+  ]
+}

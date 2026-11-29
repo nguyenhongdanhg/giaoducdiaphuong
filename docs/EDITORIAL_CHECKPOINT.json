@@ -62,10 +62,10 @@
     11
   ],
   "remaining_grade12": true,
-  "next_step": "Grade10 3/15units; nextpairedheritageHG10.1PDF5–20/TQ10.3PDF22–32, thenremainingpairedthemes. Grade11 andremaining12pending;hostingunverified.",
+  "next_step": "Grade10 5/15units in4lessons35figures18questions; remainingliteratureHG21–35/TQ12–21,resourcesHG36–44/TQ33–48,careerHG50–66/TQ53–66,lawHG67–75/TQ67–76,landscapeHG76–lastactualchapter/TQ77–lastactualchapter. Grade11 andremaining12pending;hostingunverified.",
   "production_deployment_verified": false,
   "source_access": "Source books and local work are currently in /workspace/scratch/c87f1cab3502; if unavailable, recover authorized Drive sources, not raw OCR in GitHub.",
-  "base_commit": "54b3b1b35c711c190cd7b14bb5256297f02ca0f6",
+  "base_commit": "a3d8f2c2e90ddce72c74740ec702331776982572",
   "grade9": {
     "status": "pilot_test",
     "completed_source_units": [
@@ -110,14 +110,17 @@
     "completed_source_units": [
       "TQ10.1",
       "TQ10.5",
-      "HG10.4"
+      "HG10.4",
+      "HG10.1",
+      "TQ10.3"
     ],
     "lessons": [
       "l10-kien-truc-truyen-thong",
       "l10-tieu-chi-phat-trien-kinh-te",
-      "l10-lao-dong-viec-lam"
+      "l10-lao-dong-viec-lam",
+      "l10-di-tich-danh-thang"
     ],
-    "figures": 9,
-    "questions": 12
+    "figures": 35,
+    "questions": 18
   }
 }

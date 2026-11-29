@@ -15,7 +15,7 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 7 | 15 | 19 | 19 | Đủ phạm vi kiểm thử |
 | 8 | 16 | 20 | 20 | Đủ phạm vi kiểm thử |
 | 9 | 13 | 17 | 17 | Đủ phạm vi kiểm thử |
-| 10 | 3 | 3 | 15 | Đang biên tập kiểm thử |
+| 10 | 4 | 5 | 15 | Đang biên tập kiểm thử |
 | 11 | 0 | 0 | 13 | Chưa hoàn thành biên tập |
 | 12 | 1 bài mẫu | 2 | 14 | Giữ mẫu bố cục; chưa đủ toàn khối |
 
@@ -186,3 +186,10 @@ Lớp10 mới2/15 đơn vị,2 bài,8 hình,8 câu; chưa mở toàn khối. L�
 HG10.4 PDF45–49 giữ số lượng/chất lượng, ba bảng, ngành/nghề, giới/khu vực, việc làm/thất nghiệp/thiếu việc làm và sáu định hướng, đủ hoạt động cuối chương;1 ảnh và4 câu mới. Bảng4.1–4.2 ghi “so với dân số” nên không biến thành cơ cấu cộng100%; dấu gạch không đổi thành0. Chênh60,3%/60,18% và phạm vi15+/trong độ tuổi ghi rõ, không tự sửa hoặc chấm.
 
 Lớp10 hiện3/15 đơn vị,3 bài,9 hình,12 câu; chưa mở toàn khối. Hai bài đầu đã đẩy tại54b3b1b35c711c190cd7b14bb5256297f02ca0f6. Tiếp cặp di tích, rồi các phần còn lại; hosting chưa kiểm chứng.
+
+
+### Lớp 10: di tích, văn hoá và danh thắng
+
+HG10.1 PDF5–20/TQ10.3 PDF22–32 hợp nhất khái quát/giá trị/bảo tồn, giữ các hồ sơ và hoạt động riêng:11 dòng địa bàn bảng1.1 cùng dấu xếp hạng, hai địa điểm Hoàng Vần Thùng phân biệt, dự án/kế hoạch/áp phích/bài viết và bảng/thuyết minh của TQ.26 hình cắt,6 câu luyện tập mới; ảnh/di vật được rà riêng.
+
+Bản scan xác nhận lỗi12/2020 trong chuỗi xây Lũng Cú2001 và câu đứt/lặp về Mặt trận Lào; không tự sửa hay chấm. Số kiểm kê khác ngày/đơn vị không cộng, khu nhiều xã không thay bằng xã cùng tên. Lớp10 hiện4 bài,5/15 đơn vị,35 hình,18 câu, chưa mở cả khối. Tiếp năm cặp chủ đề còn lại. Hosting chưa kiểm chứng, chưa nghiệm thu chuyên môn.

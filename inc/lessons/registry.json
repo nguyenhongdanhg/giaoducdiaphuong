@@ -1967,6 +1967,23 @@
       "enabled": true,
       "topic_id": "L10-laodong",
       "order": 1
+    },
+    {
+      "key": "l10-di-tich-danh-thang",
+      "grade": 10,
+      "group": "L10-ditich",
+      "title": "Di tích lịch sử, văn hoá và danh thắng quê hương",
+      "asset_path": "/hoclieu/l10-di-tich-danh-thang/",
+      "renderer": "structured",
+      "replace_title_pattern": "Di tích lịch sử, văn hoá và danh thắng quê hương",
+      "source_units": [
+        "HG10.1",
+        "TQ10.3"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L10-ditich",
+      "order": 1
     }
   ]
 }

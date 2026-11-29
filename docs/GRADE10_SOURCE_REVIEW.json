@@ -5,12 +5,15 @@
   "completed_lessons": [
     "l10-kien-truc-truyen-thong",
     "l10-tieu-chi-phat-trien-kinh-te",
-    "l10-lao-dong-viec-lam"
+    "l10-lao-dong-viec-lam",
+    "l10-di-tich-danh-thang"
   ],
   "completed_source_units": [
     "TQ10.1",
     "TQ10.5",
-    "HG10.4"
+    "HG10.4",
+    "HG10.1",
+    "TQ10.3"
   ],
   "total_source_units": 15,
   "sources": [
@@ -29,18 +32,26 @@
     "NQ1684 clauses21/34/105/106/108 read. MyBang→MyLam,HungThanh→AnTuong,TanQuang→MinhXuan;TanTrao/PhuLuu name retained. KimPhu split: do not assign photograph toone newward withoutsite identification. Rankingdecisiondates retained asbook-cited notindependentlyverified documents.",
     "TQ10.5 PDF49–52 read full and chartPDF51 enlarged. Three tables transcribed allrows; chartcropped/labelchecked and readabledata kept. SourceusesincomeheadingbutGRDP/GDPpercapitachart. Read official NSO metadata pages forbothdefinitions; separatecomparisonblock, no currentstatisticfabrication. Growthperiodmean notcomputedfromselectedyears, nationaloutputnotprovincialGRDP, pricebasisunspecified.",
     "HG10.4PDF45–49 readall; scancontactreview ofthree tables andfinalactivities, one employment-centrefigurecrop. Preserved counts,sector/occupationclassification,gender/settlementrates,qualificationfigures,unemployment/underemployment andsixpolicyorientations withdatedexamples.",
-    "Tables4.1/4.2 labelled percentages relativepopulation, notgender/settlementshares; do not sumcolumns to100 or piechart. Dash notzero; occupationtable notcompleteindustrydistribution. 60.3%paragraph versus60.18%tables explicitlyunresolved, labourforce15+ notsameasworkingage sample.227classes not227trainees; jobintroduction notconfirmedemployment."
+    "Tables4.1/4.2 labelled percentages relativepopulation, notgender/settlementshares; do not sumcolumns to100 or piechart. Dash notzero; occupationtable notcompleteindustrydistribution. 60.3%paragraph versus60.18%tables explicitlyunresolved, labourforce15+ notsameasworkingage sample.227classes not227trainees; jobintroduction notconfirmedemployment.",
+    "Read both fullheritageunits and fullscancontacts; enlarged HG7/13/17 andTQ31, reviewed26figurecrops includingfourartifacts fromNậmDầu. Retained all11historicaldistrictrows andnationalasterisklegend, distinctHoangVanThungsites, pairedsourcecountperiods, allprofiles, sidebars andopenactivities.",
+    "Merged commonoverview/value/conservation, retained separateCangBacMe/NhaVuong/NamDau/LungCu/terraces andTanTrao/KimBinh/LangNgoiDaBanprofiles. Preserved HGprojecttemplate, communicationplan,posterandarticle plusTQcomparison/revolutionarymuseum/guiding/specialnationalmonumentwriting. No fakecoordinates/media/AI.",
+    "HG13scan confirms12/2020 inside2000–2001constructionsequence; TQ30–31scan confirmsbroken/repeatedLaoFrontrolephrase, notmerelyOCR. Bothareexplicitunresolvednotes,excludedfromautomaticanswers. Conference13–15/14–15AugustdifferentwithinTQsource kept.",
+    "Cangdetentionclosure1942HG10 versus1939–1941HG9 heading needsprimaryrecorddistinction. Checkpoint doesnotdeclareallspecialisedhistorical/geologicalclaimsverified. NQ1684mappedonlyspecificcommunes; broadHoangSuPhiterracelandscape andMãPìLèng notassignedtonewsame-namecommune."
   ],
   "page_mapping": {
     "TQ10.1": "PDF5–11=printed5–11; nextliteraturePDF12",
     "TQ10.5": "PDF49–52=printed49–52; nextcareerPDF53",
-    "HG10.4": "PDF45–49=printed45–49;nextcareerPDF50"
+    "HG10.4": "PDF45–49=printed45–49;nextcareerPDF50",
+    "HG10.1": "PDF5–20=printed5–20; allproject/media/applicationpages retained",
+    "TQ10.3": "PDF22–32=printed22–32; finaltable/application retained"
   },
   "unresolved": [
     "KimPhu house exact location notidentified; oldcommune split between MyLam/MinhXuan.",
     "Book-cited classificationdecisions notindependentlyread in thisbatch.",
     "Economic table5.2 scale pricebasis unspecified; no realgrowthderived.",
-    "HG10.4:60.3% versus60.18%;table4.1/4.2 denominator metadata insufficientfornewinterpretation, both source labels retained."
+    "HG10.4:60.3% versus60.18%;table4.1/4.2 denominator metadata insufficientfornewinterpretation, both source labels retained.",
+    "HG10.1:LungCu12/2020chronology;Cangdetentionphaseboundary;geologicalnames/firstfindclaimsneed specialistoriginals.",
+    "TQ10.3:counts658/182points/dateunspecifiednotnewprovinceaggregate;conferencewindows;printedLaoFrontsentencebroken."
   ],
-  "next_step": "Grade10 3/15units; nextpairedheritageHG10.1PDF5–20/TQ10.3PDF22–32, thenremainingpairedthemes. Grade11 andremaining12pending;hostingunverified."
+  "next_step": "Grade10 5/15units in4lessons35figures18questions; remainingliteratureHG21–35/TQ12–21,resourcesHG36–44/TQ33–48,careerHG50–66/TQ53–66,lawHG67–75/TQ67–76,landscapeHG76–lastactualchapter/TQ77–lastactualchapter. Grade11 andremaining12pending;hostingunverified."
 }
