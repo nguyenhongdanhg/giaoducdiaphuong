@@ -14,7 +14,7 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 6 | 16 | 19 | 19 | Đủ phạm vi kiểm thử |
 | 7 | 15 | 19 | 19 | Đủ phạm vi kiểm thử |
 | 8 | 16 | 20 | 20 | Đủ phạm vi kiểm thử |
-| 9 | 10 | 11 | 17 | Đang biên tập kiểm thử |
+| 9 | 11 | 12 | 17 | Đang biên tập kiểm thử |
 | 10 | 0 | 0 | 15 | Chưa hoàn thành biên tập |
 | 11 | 0 | 0 | 13 | Chưa hoàn thành biên tập |
 | 12 | 1 bài mẫu | 2 | 14 | Giữ mẫu bố cục; chưa đủ toàn khối |
@@ -149,3 +149,10 @@ TQ9.9 PDF77–84:16 hình, đủ vấn đề/biện pháp/hoạt động, dự �
 HG9.4 PDF41–51 giữ sáu bảng, bản đồ đủ chú giải và sáu ảnh (gồm mở đầu); các câu hỏi trong hộp màu bị OCR bỏ đã phục hồi từ scan. Giữ hồ sơ Mông/Tày theo từng mảng, chỉ rõ giới hạn mô tả truyền thống, không gán đặc tính cho mọi cá nhân. Mâu thuẫn tỉ lệ/số dân trong bảng, bản đồ, mốc tuổi lao động/lực lượng lao động được ghi rõ, không tự sửa.
 
 Lớp9 hiện10 bài,11/17 đơn vị,82 hình,40 câu luyện tập; chưa mở toàn khối, chưa nghiệm thu chuyên môn hoặc kiểm chứng hosting. Tiếp địa lí kinh tế, lịch sử và văn học còn lại; các lớp10–11 và phần12 tiếp tục chờ hoàn thiện.
+
+
+### Lớp 9: địa lí kinh tế
+
+HG9.5 PDF52–65 giữ đủ10 bảng, biểu đồ cơ cấu, bản đồ và13 ảnh; câu hỏi hộp màu được đối chiếu scan. Phân biệt năng lực/công suất với sản lượng, giá trị sản xuất với GRDP, năm/phạm vi cũ với địa giới mới. Các số ngô, chè, rừng, lâm sản, thuỷ sản và khoáng sản đọc lại từ bản in; điện đoạn văn/bảng khác nhau, nhãn2019 thiếu và tổng biểu đồ2020 chưa khớp được ghi rõ, không tự điền.
+
+Lớp9 hiện11 bài,12/17 đơn vị,97 hình,44 câu luyện tập; chưa mở toàn khối, chưa nghiệm thu chuyên môn hoặc kiểm chứng hosting. Còn bốn đơn vị lịch sử và một đơn vị văn học; giữ thay đổi bộ sưu tập đồng thời trên GitHub.

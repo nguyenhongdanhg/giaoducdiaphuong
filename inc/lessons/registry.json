@@ -1868,6 +1868,22 @@
       "enabled": true,
       "topic_id": "L9-dancu",
       "order": 10
+    },
+    {
+      "key": "l9-dia-li-kinh-te",
+      "grade": 9,
+      "group": "L9-kinhte",
+      "title": "Địa lí kinh tế: đọc cơ cấu và các ngành qua tư liệu Hà Giang",
+      "asset_path": "/hoclieu/l9-dia-li-kinh-te/",
+      "renderer": "structured",
+      "replace_title_pattern": "Địa lí kinh tế: đọc cơ cấu và các ngành qua tư liệu Hà Giang",
+      "source_units": [
+        "HG9.5"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L9-kinhte",
+      "order": 11
     }
   ]
 }

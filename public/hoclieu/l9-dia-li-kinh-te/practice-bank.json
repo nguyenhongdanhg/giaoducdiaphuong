@@ -1,0 +1,64 @@
+{
+  "questions": [
+    {
+      "id": "quiz-chi-tieu",
+      "type": "multiple",
+      "q": "Phân biệt chỉ tiêu nào đúng?",
+      "options": [
+        "kWh đo điện năng",
+        "kV là sản lượng điện",
+        "Công suất nhà máy không tự bằng sản lượng thực",
+        "Tỉ đồng GRDP bình quân là tiền mỗi người nhận"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "source": "HG9,tr.52,59–60",
+      "explain": "Đọc đúng đại lượng; công suất là năng lực, không là kết quả trong kì."
+    },
+    {
+      "id": "quiz-xu-huong",
+      "type": "tf",
+      "q": "Đọc các bảng nguồn.",
+      "items": [
+        "Rừng trồng tăng ở mọi mốc 2015,2017,2020.",
+        "Ván ép tăng qua các mốc bảng 10.",
+        "Tổng thuỷ sản 2020 khác số nuôi trong bảng 7."
+      ],
+      "answer": [
+        "false",
+        "true",
+        "true"
+      ],
+      "source": "HG9,tr.57–58,61",
+      "explain": "Rừng trồng 2017→2020 giảm; phân biệt tổng với bộ phận."
+    },
+    {
+      "id": "quiz-nam-thieu",
+      "type": "single",
+      "q": "Biểu đồ không có nhãn số 2019, nên làm gì?",
+      "options": [
+        "Ghi thiếu nhãn, đối chiếu nguồn gốc",
+        "Tự nội suy rồi ghi là số sách",
+        "Sao chép số 2020 cho 2019"
+      ],
+      "answer": 0,
+      "source": "HG9,tr.53,hình1",
+      "explain": "Không điền số thiếu bằng suy đoán."
+    },
+    {
+      "id": "quiz-ngo-2020",
+      "type": "single",
+      "q": "Trong bảng 2,nơi nào có diện tích ngô 2020 lớn nhất?",
+      "options": [
+        "Yên Minh theo địa giới huyện cũ",
+        "TP.Hà Giang cũ",
+        "Quang Bình theo địa giới huyện cũ"
+      ],
+      "answer": 0,
+      "source": "HG9,tr.55,bảng2",
+      "explain": "Yên Minh 7.935,7 ha lớn nhất các hàng; không chuyển thành diện tích xã hiện nay."
+    }
+  ]
+}

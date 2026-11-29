@@ -1,0 +1,200 @@
+{
+  "lesson": "l9-dia-li-kinh-te",
+  "images": [
+    {
+      "path": "assets/hg9-53-1.svg",
+      "caption": "Hình1. Cơ cấu kinh tế2015–2020 theo biểu đồ nguồn; giữ chú giải bốn thành phần, không tự điền nhãn2019 còn thiếu.",
+      "source": "HG9",
+      "pdf": 53,
+      "bbox": [
+        48.0,
+        93.0,
+        500.0,
+        405.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-54-1.svg",
+      "caption": "Hình2. Bản đồ kinh tế Hà Giang2020; phạm vi tỉnh/huyện trước sáp nhập, không là bản đồ hành chính hoặc tuyến giao thông hiện hành.",
+      "source": "HG9",
+      "pdf": 54,
+      "bbox": [
+        31.3,
+        30.3,
+        513.6,
+        711.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-58-1.svg",
+      "caption": "Hình3. Rừng keo tại khu vực huyện Vị Xuyên trước sáp nhập. Nguồn: baohagiang.vn được sách dẫn.",
+      "source": "HG9",
+      "pdf": 58,
+      "bbox": [
+        45.7,
+        96.4,
+        270.8,
+        248.3
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-58-2.svg",
+      "caption": "Hình4. Thảo quả tại khu vực huyện Hoàng Su Phì trước sáp nhập. Nguồn: baohagiang.vn được sách dẫn.",
+      "source": "HG9",
+      "pdf": 58,
+      "bbox": [
+        283.4,
+        96.4,
+        502.8,
+        247.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-59-1.svg",
+      "caption": "Hình5. Đập thuỷ điện Nho Quế1 trong tư liệu. Ảnh: Nguyễn Thế Dương.",
+      "source": "HG9",
+      "pdf": 59,
+      "bbox": [
+        45.7,
+        535.0,
+        265.1,
+        690.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-59-2.svg",
+      "caption": "Hình6. Trụ sở CTCP Thuỷ điện Sông Bạc trong tư liệu. Nguồn: baohagiang.vn.",
+      "source": "HG9",
+      "pdf": 59,
+      "bbox": [
+        274.9,
+        535.7,
+        501.0,
+        689.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-61-1.svg",
+      "caption": "Hình7. Tập kết chè tại địa bàn Chế Là trong nguồn, nay thuộc xã Nấm Dẩn. Nguồn: baohagiang.vn.",
+      "source": "HG9",
+      "pdf": 61,
+      "bbox": [
+        58.3,
+        259.2,
+        260.6,
+        419.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-61-2.svg",
+      "caption": "Hình8. Sản xuất gỗ ép tại KCN Bình Vàng trong tư liệu. Nguồn: baohagiang.vn.",
+      "source": "HG9",
+      "pdf": 61,
+      "bbox": [
+        280.8,
+        259.1,
+        501.5,
+        419.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-62-1.svg",
+      "caption": "Hình9. Dệt lanh Mông trong tư liệu. Nguồn: baohagiang.vn.",
+      "source": "HG9",
+      "pdf": 62,
+      "bbox": [
+        46.8,
+        147.5,
+        270.8,
+        302.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-62-2.svg",
+      "caption": "Hình10. Chạm bạc tại khu vực huyện Xín Mần trước sáp nhập. Nguồn: baohagiang.vn.",
+      "source": "HG9",
+      "pdf": 62,
+      "bbox": [
+        285.7,
+        147.5,
+        502.9,
+        302.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-63-1.svg",
+      "caption": "Hình11. Chợ phiên Mèo Vạc trong tư liệu. Ảnh: Nguyễn Công Dũng.",
+      "source": "HG9",
+      "pdf": 63,
+      "bbox": [
+        44.8,
+        228.9,
+        269.3,
+        375.2
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-63-2.svg",
+      "caption": "Hình12. Mua sắm tại địa bàn thành phố Hà Giang trước sáp nhập. Nguồn: baohagiang.vn.",
+      "source": "HG9",
+      "pdf": 63,
+      "bbox": [
+        283.8,
+        229.9,
+        500.3,
+        374.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-63-3.svg",
+      "caption": "Hình13. Hàng qua cửa khẩu Thanh Thuỷ trong tư liệu. Nguồn: baohagiang.vn.",
+      "source": "HG9",
+      "pdf": 63,
+      "bbox": [
+        235.1,
+        419.3,
+        500.9,
+        599.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-64-1.svg",
+      "caption": "Hình14. Núi Đôi Quản Bạ trong tư liệu. Nguồn: Wikipedia.org được sách dẫn.",
+      "source": "HG9",
+      "pdf": 64,
+      "bbox": [
+        46.8,
+        328.1,
+        274.4,
+        487.3
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg9-64-2.svg",
+      "caption": "Hình15. Dinh thự họ Vương trong tư liệu. Nguồn: Wikipedia.org được sách dẫn.",
+      "source": "HG9",
+      "pdf": 64,
+      "bbox": [
+        285.5,
+        328.1,
+        502.9,
+        487.5
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

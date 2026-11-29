@@ -62,10 +62,10 @@
     11
   ],
   "remaining_grade12": true,
-  "next_step": "Grade9 11/17units,6remain:HG9.5economyPDF52–65 readOCR52–58;next59–65 and scan tables/maps. HistoryHG9.1/HG9.2+TQ9.3/TQ9.4,literatureHG9.3remain. Grades10–11 and remaining12 pending.",
+  "next_step": "Grade9 12/17units;5remain: historyHG9.1PDF5–16/HG9.2PDF17–23 andTQ9.3PDF22–32/TQ9.4PDF33–43;literatureHG9.3PDF24–40. Read allchapters and scan dates/figures before merge. Grades10–11 and remaining12 pending.",
   "production_deployment_verified": false,
   "source_access": "Source books and local work are currently in /workspace/scratch/c87f1cab3502; if unavailable, recover authorized Drive sources, not raw OCR in GitHub.",
-  "base_commit": "df2434f7119cee2f6e4a7d23eb5671fc3f3a0434",
+  "base_commit": "acb6810706fd0aaf318305a3f507961bc6372f66",
   "grade9": {
     "status": "partial_pilot_test",
     "completed_source_units": [
@@ -79,7 +79,8 @@
       "TQ9.8",
       "HG9.8",
       "TQ9.9",
-      "HG9.4"
+      "HG9.4",
+      "HG9.5"
     ],
     "lessons": [
       "l9-ngon-ngu-dan-toc",
@@ -91,9 +92,10 @@
       "l9-tri-an-nguoi-co-cong",
       "l9-phong-chong-mua-ban-nguoi",
       "l9-bao-ve-moi-truong",
-      "l9-dan-cu-lao-dong-do-thi"
+      "l9-dan-cu-lao-dong-do-thi",
+      "l9-dia-li-kinh-te"
     ],
-    "figures": 82,
-    "questions": 40
+    "figures": 97,
+    "questions": 44
   }
 }

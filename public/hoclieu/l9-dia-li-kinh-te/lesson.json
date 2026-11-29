@@ -1,0 +1,1269 @@
+{
+  "schema": 2,
+  "key": "l9-dia-li-kinh-te",
+  "grade": 9,
+  "title": "Địa lí kinh tế: đọc cơ cấu và các ngành qua tư liệu Hà Giang",
+  "topic_id": "L9-kinhte",
+  "category": "",
+  "subtitle": "Đọc đủ số liệu, bản đồ và chuỗi ngành theo đúng phạm vi lịch sử.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG9",
+      "unit": "HG9.5",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 9",
+      "pages": "52–65",
+      "pdf": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nêu nét chung kinh tế và vai trò hoạt động kinh tế; trình bày sản xuất/phân bố nông–lâm–thuỷ sản, công nghiệp, dịch vụ; giới thiệu một cây trồng, ngành công nghiệp hoặc dịch vụ; thu thập và trình bày báo cáo có nguồn.",
+          "source": "HG9,tr.52"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Từ đất, khí hậu, rừng, cảnh quan, chia sẻ hiểu biết về hoạt động kinh tế ở địa phương. Phân biệt tiềm năng tự nhiên với kết quả sản xuất đã có số liệu.",
+          "source": "HG9,tr.52"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "pham-vi",
+          "type": "p",
+          "text": "1. Khái quát. Các chỉ tiêu thuộc tỉnh Hà Giang trước sáp nhập, chủ yếu 2011–2020; tên huyện/thành phố trong bảng giữ nguyên phạm vi lịch sử. Không thay huyện bằng xã cùng tên, không cộng cơ học hai tỉnh cũ làm hiện trạng tỉnh mới.",
+          "source": "HG9,tr.52–65"
+        },
+        {
+          "id": "grdp",
+          "type": "p",
+          "text": "Năm 2020, GRDP giá hiện hành được nguồn ghi 25.736 tỉ đồng,0,32%GDP cả nước; GRDP bình quân 29,53 triệu đồng/người/năm; tăng trưởng 1,7%, bình quân 2015–2020 là 5,15%. Giá trị hiện hành, tốc độ tăng trưởng và bình quân đầu người là những chỉ tiêu khác nhau; GRDP bình quân không đồng nghĩa tiền thu nhập mỗi người nhận. Nguồn liên hệ tăng trưởng thấp với thiên tai, dịch bệnh như dịch tả lợn châu Phi nhưng không lượng hoá riêng tác động của từng yếu tố.",
+          "source": "HG9,tr.52"
+        },
+        {
+          "id": "bieu-do-co-cau",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-53-1.svg",
+              "caption": "Hình 1. Cơ cấu kinh tế 2015–2020 theo biểu đồ nguồn; giữ chú giải bốn thành phần, không tự điền nhãn 2019 còn thiếu.",
+              "source": "HG9",
+              "pdf": 53,
+              "bbox": [
+                48.0,
+                93.0,
+                500.0,
+                405.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "co-cau",
+          "type": "table",
+          "head": [
+            "Thành phần (%) đọc nhãn nguồn",
+            "2015",
+            "2016",
+            "2017",
+            "2018",
+            "2020"
+          ],
+          "rows": [
+            [
+              "Nông–lâm–thuỷ sản",
+              "34,2",
+              "33,43",
+              "31,18",
+              "30,57",
+              "31,18"
+            ],
+            [
+              "Công nghiệp–xây dựng",
+              "20,19",
+              "20,47",
+              "21,75",
+              "22,44",
+              "22,5"
+            ],
+            [
+              "Dịch vụ",
+              "39,75",
+              "39,9",
+              "40,9",
+              "40,82",
+              "40,04"
+            ],
+            [
+              "Thuế sản phẩm trừ trợ cấp sản phẩm",
+              "6,04",
+              "6,2",
+              "6,17",
+              "6,17",
+              "5,78"
+            ]
+          ],
+          "source": "HG9,tr.53,hình1; chỉ các mốc có nhãn số"
+        },
+        {
+          "id": "nhan-co-cau",
+          "type": "source_note",
+          "text": "Biểu đồ có trục năm 2019 nhưng không thấy nhãn giá trị riêng; không tự nội suy. Tổng các nhãn 2020 là 99,5%, cần niên giám gốc; giữ nguyên số in. Nông nghiệp giảm so đầu kì nhưng không giảm mọi mốc, công nghiệp–xây dựng tăng; dịch vụ lớn nhất trong các nhóm ở mốc có nhãn.",
+          "source": "HG9,tr.53"
+        },
+        {
+          "id": "hoi-co-cau",
+          "type": "question",
+          "text": "Dựa biểu đồ, cho biết nhóm chiếm tỉ trọng lớn nhất và sự chuyển dịch. Ghi mốc, thành phần; không coi thuế sản phẩm là một ngành hay tự bù số thiếu.",
+          "source": "HG9,tr.53"
+        },
+        {
+          "id": "ban-do-kinh-te",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-54-1.svg",
+              "caption": "Hình 2. Bản đồ kinh tế Hà Giang 2020; phạm vi tỉnh/huyện trước sáp nhập, không là bản đồ hành chính hoặc tuyến giao thông hiện hành.",
+              "source": "HG9",
+              "pdf": 54,
+              "bbox": [
+                31.3,
+                30.3,
+                513.6,
+                711.9
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "nong-nghiep",
+          "type": "p",
+          "text": "2. Nông–lâm–thuỷ sản. Địa hình, khí hậu, sông ngòi đa dạng tạo vùng canh tác; kinh nghiệm cây trồng, chăn nuôi và nghề truyền thống là nguồn lực. Nguồn nhận định còn đất chưa sử dụng phù hợp một số cây, nhưng không đồng nghĩa mọi diện tích được phép chuyển mục đích hay trồng loại cây bất kì.",
+          "source": "HG9,tr.52,55"
+        },
+        {
+          "id": "gia-tri-nong",
+          "type": "table",
+          "head": [
+            "Năm",
+            "2011",
+            "2013",
+            "2015",
+            "2017",
+            "2020"
+          ],
+          "rows": [
+            [
+              "Giá trị sản xuất (tỉ đồng)",
+              "3.587,09",
+              "4.092,07",
+              "5.545,88",
+              "6.227,09",
+              "7.510,0"
+            ]
+          ],
+          "source": "HG9,tr.55,bảng1; đoạn không ghi rõ loại giá, không tự đổi thành GRDP"
+        },
+        {
+          "id": "cay-hang-nam",
+          "type": "table",
+          "head": [
+            "Chỉ tiêu 2020",
+            "Giá trị trong nguồn"
+          ],
+          "rows": [
+            [
+              "Diện tích gieo trồng cây hằng năm",
+              "175.844,9 ha"
+            ],
+            [
+              "Lúa",
+              "37.521,5 ha;57,48 tạ/ha;215.663,7 tấn"
+            ],
+            [
+              "Ngô",
+              "54.730,5 ha;36,3 tạ/ha;198.644,7 tấn"
+            ],
+            [
+              "Sắn",
+              "45.943 tấn"
+            ],
+            [
+              "Khoai lang",
+              "10.184,2 tấn"
+            ],
+            [
+              "Cây hạt có dầu (đậu tương,lạc)",
+              "23.686,6 ha;44.912 tấn"
+            ],
+            [
+              "Rau",
+              "21.381,6 ha;114.877,8 tấn"
+            ]
+          ],
+          "source": "HG9,tr.55–56"
+        },
+        {
+          "id": "dien-tich-ngo",
+          "type": "table",
+          "head": [
+            "Đơn vị theo địa giới nguồn",
+            "2015(ha)",
+            "2017(ha)",
+            "2020(ha)"
+          ],
+          "rows": [
+            [
+              "Tổng",
+              "54.802,4",
+              "53.713,6",
+              "54.730,5"
+            ],
+            [
+              "TP.Hà Giang",
+              "272,2",
+              "268,1",
+              "296,2"
+            ],
+            [
+              "Bắc Quang",
+              "3.260,4",
+              "3.218,0",
+              "3.136,7"
+            ],
+            [
+              "Quang Bình",
+              "2.685,7",
+              "2.740,8",
+              "2.800,7"
+            ],
+            [
+              "Vị Xuyên",
+              "5.108,9",
+              "4.945,1",
+              "5.066,7"
+            ],
+            [
+              "Bắc Mê",
+              "5.413,5",
+              "5.226,0",
+              "5.637,1"
+            ],
+            [
+              "Hoàng Su Phì",
+              "4.319,5",
+              "4.361,7",
+              "4.836,8"
+            ],
+            [
+              "Xín Mần",
+              "6.090,8",
+              "5.755,0",
+              "5.779,4"
+            ],
+            [
+              "Quản Bạ",
+              "6.067,9",
+              "5.812,3",
+              "5.994,6"
+            ],
+            [
+              "Yên Minh",
+              "7.944,2",
+              "7.895,0",
+              "7.935,7"
+            ],
+            [
+              "Đồng Văn",
+              "6.315,7",
+              "6.294,6",
+              "6.220,6"
+            ],
+            [
+              "Mèo Vạc",
+              "7.323,6",
+              "7.197,0",
+              "7.026,0"
+            ]
+          ],
+          "source": "HG9,tr.55,bảng2; số đọc lại từ scan"
+        },
+        {
+          "id": "cay-lau-nam",
+          "type": "p",
+          "text": "Cây lâu năm 2020:37.928,7 ha, nhiều tại Bắc Quang 12.745,5 ha, Quang Bình 6.784,1 ha; chè là cây công nghiệp chính, nguồn kể thử cao su 1.514,4 ha và chè Shan tuyết cổ, chè 87.443,7 tấn. Cam/quýt 8.887,9 ha,93.583,4 tấn, tập trung Bắc Quang/Quang Bình trong phạm vi cũ; vùng Đồng Văn/Mèo Vạc có lê, đào, mận. Đây là tư liệu phân bố, không khuyến cáo trồng cao su hay chứng nhận mọi sản phẩm.",
+          "source": "HG9,tr.56"
+        },
+        {
+          "id": "san-luong-che",
+          "type": "table",
+          "head": [
+            "Đơn vị nguồn",
+            "Chè 2020(tấn)"
+          ],
+          "rows": [
+            [
+              "TP.Hà Giang",
+              "964,0"
+            ],
+            [
+              "Bắc Quang",
+              "38.519,0"
+            ],
+            [
+              "Quang Bình",
+              "11.036,5"
+            ],
+            [
+              "Vị Xuyên",
+              "14.607,3"
+            ],
+            [
+              "Bắc Mê",
+              "1.286,4"
+            ],
+            [
+              "Hoàng Su Phì",
+              "12.597,1"
+            ],
+            [
+              "Xín Mần",
+              "5.498,1"
+            ],
+            [
+              "Quản Bạ",
+              "573,9"
+            ],
+            [
+              "Yên Minh",
+              "1.968,0"
+            ],
+            [
+              "Đồng Văn",
+              "227,0"
+            ],
+            [
+              "Mèo Vạc",
+              "166,4"
+            ]
+          ],
+          "source": "HG9,tr.56,bảng3"
+        },
+        {
+          "id": "hoi-trong-trot",
+          "type": "question",
+          "text": "Đọc mục trồng trọt/bản đồ 2: vùng nào có diện tích/sản lượng lúa, ngô lớn; thế mạnh cây lâu năm và phân bố ra sao; địa phương em chủ yếu cây gì? Giới thiệu một cây với điều kiện, sản phẩm, nguồn và kì số liệu.",
+          "source": "HG9,tr.52,56"
+        },
+        {
+          "id": "chan-nuoi",
+          "type": "table",
+          "head": [
+            "Chỉ tiêu 2020",
+            "Số liệu nguồn"
+          ],
+          "rows": [
+            [
+              "Trang trại/gia trại",
+              "3 trang trại;229 gia trại gồm 182 lợn,47 gia cầm"
+            ],
+            [
+              "Trâu",
+              "163.004 con;thịt hơi 4.794,4 tấn"
+            ],
+            [
+              "Bò",
+              "122.683 con;thịt hơi 3.987 tấn"
+            ],
+            [
+              "Lợn",
+              "571.505 con;thịt hơi 31.867,9 tấn"
+            ],
+            [
+              "Gia cầm",
+              "5.131,5 nghìn con"
+            ],
+            [
+              "Gà",
+              "4.280,3 nghìn con;83,4%gia cầm;thịt hơi 6.464,3 tấn;trứng 46.653,3 nghìn quả"
+            ],
+            [
+              "Dê",
+              "157.475 con"
+            ]
+          ],
+          "source": "HG9,tr.56–57"
+        },
+        {
+          "id": "vai-tro-chan-nuoi",
+          "type": "p",
+          "text": "Nguồn mô tả xu hướng trang trại, giống địa phương; trâu,bò,ngựa còn phục vụ sức kéo/di chuyển bên cạnh thực phẩm. Quy mô đàn là số con tại thời điểm, khác sản lượng thịt hơi và trứng theo kì; không cộng các đơn vị.",
+          "source": "HG9,tr.56–57"
+        },
+        {
+          "id": "hoi-chan-nuoi",
+          "type": "question",
+          "text": "Trình bày chăn nuôi từ mục b/bản đồ; nơi em nuôi nhiều loài nào? Có nguồn và năm, không dùng hình để tự thống kê đàn.",
+          "source": "HG9,tr.57"
+        },
+        {
+          "id": "rung-hien-co",
+          "type": "table",
+          "head": [
+            "Năm",
+            "Tổng(ha)",
+            "Tự nhiên(ha)",
+            "Trồng(ha)"
+          ],
+          "rows": [
+            [
+              "2015",
+              "445.398,2",
+              "367.840,1",
+              "77.558,1"
+            ],
+            [
+              "2017",
+              "453.491,3",
+              "372.044,7",
+              "81.446,6"
+            ],
+            [
+              "2020",
+              "460.044,3",
+              "381.823,8",
+              "78.220,5"
+            ]
+          ],
+          "source": "HG9,tr.57,bảng4"
+        },
+        {
+          "id": "rung-trong-moi",
+          "type": "table",
+          "head": [
+            "Năm",
+            "2015",
+            "2016",
+            "2017",
+            "2018",
+            "2020"
+          ],
+          "rows": [
+            [
+              "Diện tích trồng mới tập trung(ha)",
+              "15.073,4",
+              "7.239,5",
+              "9.562,5",
+              "7.703,8",
+              "4.968,5"
+            ]
+          ],
+          "source": "HG9,tr.57,bảng5"
+        },
+        {
+          "id": "lam-nghiep",
+          "type": "p",
+          "text": "Nguồn nêu Vị Xuyên có 105.194,8 ha rừng, Bắc Quang 76.799,3 ha; rừng trồng mới chủ yếu sản xuất. Tổng rừng tăng qua ba mốc nhưng rừng trồng không tăng liên tục, trồng mới cũng biến động. Giao đất/giao rừng gắn bảo vệ, chăm sóc, phục hồi và khai thác phù hợp; không coi danh sách lâm sản là quyền khai thác tự do.",
+          "source": "HG9,tr.57–58"
+        },
+        {
+          "id": "anh-lam-nghiep",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-58-1.svg",
+              "caption": "Hình 3. Rừng keo tại khu vực huyện Vị Xuyên trước sáp nhập. Nguồn: baohagiang.vn được sách dẫn.",
+              "source": "HG9",
+              "pdf": 58,
+              "bbox": [
+                45.7,
+                96.4,
+                270.8,
+                248.3
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg9-58-2.svg",
+              "caption": "Hình 4. Thảo quả tại khu vực huyện Hoàng Su Phì trước sáp nhập. Nguồn: baohagiang.vn được sách dẫn.",
+              "source": "HG9",
+              "pdf": 58,
+              "bbox": [
+                283.4,
+                96.4,
+                502.8,
+                247.9
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "lam-san",
+          "type": "table",
+          "head": [
+            "Loại sản phẩm 2020",
+            "Đơn vị",
+            "Sản lượng"
+          ],
+          "rows": [
+            [
+              "Gỗ",
+              "m³",
+              "192.897"
+            ],
+            [
+              "Tre,luồng,vầu",
+              "nghìn cây",
+              "5.412,9"
+            ],
+            [
+              "Thảo quả",
+              "tấn",
+              "2.410"
+            ],
+            [
+              "Măng tươi",
+              "tấn",
+              "3.700"
+            ],
+            [
+              "Mộc nhĩ",
+              "tấn",
+              "3,7"
+            ]
+          ],
+          "source": "HG9,tr.58,bảng6"
+        },
+        {
+          "id": "san-pham-rung",
+          "type": "p",
+          "text": "Đoạn nguồn còn kể nứa,giang,song mây,quế cùng các lâm sản trên; chúng tạo thu nhập theo tư liệu. Khai thác/bảo tồn và canh tác dưới rừng phải theo điều kiện và quản lí chuyên môn, không thực hành lấy cây hoang hoặc chặt rừng trong bài học.",
+          "source": "HG9,tr.57–58"
+        },
+        {
+          "id": "hoi-rung",
+          "type": "question",
+          "text": "Kể nguồn lợi; nêu biện pháp bảo vệ rừng và tăng thu nhập phù hợp địa phương, phân biệt bảo vệ tài nguyên với mở rộng khai thác.",
+          "source": "HG9,tr.58"
+        },
+        {
+          "id": "thuy-san",
+          "type": "table",
+          "head": [
+            "Năm",
+            "2015",
+            "2018",
+            "2019",
+            "2020"
+          ],
+          "rows": [
+            [
+              "Diện tích nuôi(ha)",
+              "1.926,0",
+              "2.084,7",
+              "2.146,9",
+              "2.246,4"
+            ],
+            [
+              "Sản lượng nuôi(tấn)",
+              "1.755,8",
+              "1.915,4",
+              "2.056,0",
+              "2.182,2"
+            ]
+          ],
+          "source": "HG9,tr.58,bảng7"
+        },
+        {
+          "id": "thuy-san-chung",
+          "type": "p",
+          "text": "Nguồn mô tả thuỷ sản chủ yếu nuôi, khai thác ít, phục vụ nhu cầu địa phương; tổng sản lượng 2020 là 2.327,9 tấn,trong đó cá 2.277,9 tấn. Tổng thuỷ sản khác sản lượng nuôi trong bảng, không sửa bảng thành số tổng.",
+          "source": "HG9,tr.58"
+        },
+        {
+          "id": "hoi-thuy-san",
+          "type": "question",
+          "text": "Nhận xét sản xuất thuỷ sản từ bảng 7 và thông tin; phân biệt nuôi với tổng, giữ đơn vị và năm.",
+          "source": "HG9,tr.58"
+        },
+        {
+          "id": "cong-nghiep",
+          "type": "p",
+          "text": "3. Công nghiệp. Nguồn nhận định phát triển còn hạn chế, khu/cụm nhỏ hoặc mới xây dựng, chủ yếu điểm công nghiệp; các lĩnh vực điện,nước,khai khoáng,chế biến nông–lâm sản. Đây là đánh giá thời kì sách, không xác nhận tình trạng mọi cơ sở hiện nay.",
+          "source": "HG9,tr.59"
+        },
+        {
+          "id": "dien",
+          "type": "p",
+          "text": "Địa hình dốc,sông tạo tiềm năng thuỷ điện. Nguồn ghi 2020 có 42 nhà máy hoạt động,2.101 triệu kWh; ví dụ sông Miện (vùng Quản Bạ/Yên Minh),Nậm Mu(Bắc Quang),Nậm Ngần(Vị Xuyên),Thái An(Quản Bạ),Sông Bạc(Bắc Quang),Nho Quế(Mèo Vạc),đều là phạm vi huyện cũ. Nguồn nói các xã dùng điện lưới, trạm 110 kVtại Bắc Quang và thành phố Hà Giang cũ; không tự suy mọi hộ đều được cấp điện ổn định.",
+          "source": "HG9,tr.59"
+        },
+        {
+          "id": "san-luong-dien",
+          "type": "table",
+          "head": [
+            "Năm",
+            "2015",
+            "2016",
+            "2017",
+            "2018",
+            "2020"
+          ],
+          "rows": [
+            [
+              "Điện(triệu kWh)",
+              "1.496",
+              "1.495",
+              "1.967",
+              "2.336",
+              "2.336"
+            ]
+          ],
+          "source": "HG9,tr.59,bảng8"
+        },
+        {
+          "id": "khac-dien",
+          "type": "source_note",
+          "text": "Đoạn văn 2.101 triệu kWh và bảng 2020 là 2.336 chưa được giải thích phạm vi, cần niên giám gốc. Không tự chọn một số thành chân lí hoặc dùng làm đáp án sản lượng 2020. kWh đo điện năng, kV điện áp, không phải công suất.",
+          "source": "HG9,tr.59"
+        },
+        {
+          "id": "anh-dien",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-59-1.svg",
+              "caption": "Hình 5. Đập thuỷ điện Nho Quế 1 trong tư liệu. Ảnh: Nguyễn Thế Dương.",
+              "source": "HG9",
+              "pdf": 59,
+              "bbox": [
+                45.7,
+                535.0,
+                265.1,
+                690.6
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg9-59-2.svg",
+              "caption": "Hình 6. Trụ sở CTCP Thuỷ điện Sông Bạc trong tư liệu. Nguồn: baohagiang.vn.",
+              "source": "HG9",
+              "pdf": 59,
+              "bbox": [
+                274.9,
+                535.7,
+                501.0,
+                689.9
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "cap-nuoc",
+          "type": "p",
+          "text": "Nguồn kể trung tâm cấp nước các địa phương và công ty cấp thoát nước ở thành phố Hà Giang cũ có công suất 12.000 m³/ngày đêm. Đây là năng lực được nguồn nêu, không phải sản lượng cấp thực tế và không tự xác nhận nước mọi nơi đạt chuẩn hiện nay.",
+          "source": "HG9,tr.60"
+        },
+        {
+          "id": "hoi-dien-nuoc",
+          "type": "question",
+          "text": "Dựa bảng 8,ảnh 5–6: nêu vai trò điện với đời sống/kinh tế và biến động sản lượng. Chỉ ra điểm chưa thống nhất, không bỏ lần giảm 2016 hoặc gọi điện áp là công suất.",
+          "source": "HG9,tr.60"
+        },
+        {
+          "id": "khoang-san",
+          "type": "p",
+          "text": "Khai thác/chế biến chủ yếu sắt,đá trong nguồn; ví dụ công suất antimon Mậu Duệ 1.000 tấn/năm,mangan Đồng Tâm 20.000 tấn/năm,chì–kẽm Tà Pan(Minh Sơn,phạm vi Bắc Mê cũ)300 tấn/ngày. Nguồn nói thu ngân sách trên 300 tỉ/năm nhưng không rõ kì; không biến công suất thành sản lượng hay số thu hiện tại, không xác nhận giấy phép/hoạt động hiện nay.",
+          "source": "HG9,tr.60"
+        },
+        {
+          "id": "khoang-san-san-luong",
+          "type": "table",
+          "head": [
+            "Sản phẩm/đơn vị",
+            "2015",
+            "2017",
+            "2020"
+          ],
+          "rows": [
+            [
+              "Quặng sắt,tinh sắt chưa nung(tấn)",
+              "298.224",
+              "499.994",
+              "530.140"
+            ],
+            [
+              "Quặng sắt,tinh sắt đã nung(tấn)",
+              "152.562",
+              "125.794",
+              "160.948"
+            ],
+            [
+              "Đá xây dựng(m³)",
+              "716.417",
+              "556.261",
+              "444.617"
+            ]
+          ],
+          "source": "HG9,tr.60,bảng9"
+        },
+        {
+          "id": "hoi-khoang-san",
+          "type": "question",
+          "text": "Nhận xét từng sản phẩm 2015–2020 từ bảng 9, giữ đơn vị; không cộng tấn với m³hay coi mọi sản phẩm đều tăng.",
+          "source": "HG9,tr.60"
+        },
+        {
+          "id": "che-bien",
+          "type": "p",
+          "text": "Nguồn nêu chế biến nâng giá trị nông/lâm sản, phục vụ thị trường và xuất khẩu; ví dụ rượu ngô,rượu thóc,chè Shan tuyết,miến dong,bánh tam giác mạch; hơn 150 cơ sở gỗ. Cụm “chỉ dẫn địa lí” trong nguồn chưa kèm hồ sơ từng sản phẩm, không tự công nhận tất cả đã được bảo hộ; ví dụ đồ uống chỉ phục vụ tìm hiểu kinh tế, không yêu cầu học sinh sử dụng.",
+          "source": "HG9,tr.61"
+        },
+        {
+          "id": "anh-che-bien",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-61-1.svg",
+              "caption": "Hình 7. Tập kết chè tại địa bàn Chế Là trong nguồn, nay thuộc xã Nấm Dẩn. Nguồn: baohagiang.vn.",
+              "source": "HG9",
+              "pdf": 61,
+              "bbox": [
+                58.3,
+                259.2,
+                260.6,
+                419.1
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg9-61-2.svg",
+              "caption": "Hình 8. Sản xuất gỗ ép tại KCN Bình Vàng trong tư liệu. Nguồn: baohagiang.vn.",
+              "source": "HG9",
+              "pdf": 61,
+              "bbox": [
+                280.8,
+                259.1,
+                501.5,
+                419.1
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "che-bien-san-luong",
+          "type": "table",
+          "head": [
+            "Sản phẩm/đơn vị",
+            "2015",
+            "2016",
+            "2017",
+            "2018",
+            "2020"
+          ],
+          "rows": [
+            [
+              "Chè chế biến(tấn)",
+              "10.642",
+              "9.852",
+              "9.319",
+              "7.206",
+              "10.915"
+            ],
+            [
+              "Ván ép(m³)",
+              "5.330",
+              "16.401",
+              "20.361",
+              "29.815",
+              "33.089"
+            ],
+            [
+              "Bột giấy(tấn)",
+              "3.425",
+              "4.387",
+              "2.547",
+              "3.441",
+              "2.532"
+            ],
+            [
+              "Sản phẩm in(triệu trang)",
+              "157",
+              "178",
+              "110",
+              "135",
+              "458"
+            ]
+          ],
+          "source": "HG9,tr.61,bảng10"
+        },
+        {
+          "id": "hoi-che-bien",
+          "type": "question",
+          "text": "Kể sản phẩm và cơ sở chế biến nơi em biết; nêu ý nghĩa kinh tế–xã hội, thông tin môi trường nếu có căn cứ. Giới thiệu một ngành công nghiệp, ghi nguồn/năm, không tự khẳng định doanh nghiệp đang vận hành.",
+          "source": "HG9,tr.52,61"
+        },
+        {
+          "id": "thu-cong",
+          "type": "p",
+          "text": "Nghề dệt lanh,mây tre đan,rèn,đúc,chạm bạc,giấy bản gắn văn hoá và tận dụng nông nhàn theo nguồn, tạo thêm thu nhập; đổi mới sản phẩm cần tôn trọng chủ thể.",
+          "source": "HG9,tr.62"
+        },
+        {
+          "id": "anh-thu-cong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-62-1.svg",
+              "caption": "Hình 9. Dệt lanh Mông trong tư liệu. Nguồn: baohagiang.vn.",
+              "source": "HG9",
+              "pdf": 62,
+              "bbox": [
+                46.8,
+                147.5,
+                270.8,
+                302.6
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg9-62-2.svg",
+              "caption": "Hình 10. Chạm bạc tại khu vực huyện Xín Mần trước sáp nhập. Nguồn: baohagiang.vn.",
+              "source": "HG9",
+              "pdf": 62,
+              "bbox": [
+                285.7,
+                147.5,
+                502.9,
+                302.7
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-thu-cong",
+          "type": "question",
+          "text": "Kể nghề thủ công địa phương và giá trị nghề; phân biệt nhận định nguồn với hiện trạng đã tìm hiểu.",
+          "source": "HG9,tr.62"
+        },
+        {
+          "id": "giao-thong",
+          "type": "p",
+          "text": "4. Dịch vụ. Nguồn nêu vận tải,bưu chính/viễn thông,tín dụng,thương mại,du lịch. QL 279 liên kết dải tỉnh miền núi phía Bắc,đoạn giaoQL 6 đến cửa khẩu Tây Trang thuộcAH 13 theo sách; thêmQL 2,4 C,34,4. Địa hình dốc/chia cắt, núi đá,sạt lở,lũ quét làm xây dựng,bảo trì khó khăn. Danh sách tỉnh cũ trong mô tả tuyến (Quảng Ninh,Bắc Giang,Lạng Sơn,Bắc Kạn,Tuyên Quang,Hà Giang,Lào Cai,Lai Châu,Sơn La,Điện Biên) giữ để đối chiếu, không là địa giới/tình trạng tuyến hiện nay.",
+          "source": "HG9,tr.62"
+        },
+        {
+          "id": "hoi-giao-thong",
+          "type": "question",
+          "text": "Nêu vai trò vận tải với đời sống/kinh tế và khó khăn; đọc tuyến trên bản đồ nguồn, không dùng làm chỉ đường hoặc kết luận tuyến đang thông.",
+          "source": "HG9,tr.62"
+        },
+        {
+          "id": "noi-thuong",
+          "type": "p",
+          "text": "Nguồn kể bán lẻ quy mô chưa lớn nhưng hàng đa dạng, gần 200 chợ,siêu thị/trung tâm thương mại tại nhiều nơi; hoạt động tập trung thành phố Hà Giang cũ,Bắc Quang,Vị Xuyên. Đoạn không chốt năm số chợ, không tự xác nhận các cơ sở còn hoạt động.",
+          "source": "HG9,tr.63"
+        },
+        {
+          "id": "anh-noi-thuong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-63-1.svg",
+              "caption": "Hình 11. Chợ phiên Mèo Vạc trong tư liệu. Ảnh: Nguyễn Công Dũng.",
+              "source": "HG9",
+              "pdf": 63,
+              "bbox": [
+                44.8,
+                228.9,
+                269.3,
+                375.2
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg9-63-2.svg",
+              "caption": "Hình 12. Mua sắm tại địa bàn thành phố Hà Giang trước sáp nhập. Nguồn: baohagiang.vn.",
+              "source": "HG9",
+              "pdf": 63,
+              "bbox": [
+                283.8,
+                229.9,
+                500.3,
+                374.7
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "ngoai-thuong",
+          "type": "p",
+          "text": "Nguồn giới thiệu Thanh Thuỷ là cửa khẩu quốc tế,Xín Mần là cửa khẩu quốc gia cùng các lối mở như Săm Pun,Phó Bảng,Nghĩa Thuận. Xuất ví dụ quặng,chè,ván bóc,sắn khô; nhập phân bón,quả tươi,phụ tùng ô tô. Cấp cửa khẩu, quy chế và luồng hàng ở thời điểm nguồn chưa được đối chiếu hiện tại; không dùng làm hướng dẫn thông quan.",
+          "source": "HG9,tr.63"
+        },
+        {
+          "id": "anh-cua-khau",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-63-3.svg",
+              "caption": "Hình 13. Hàng qua cửa khẩu Thanh Thuỷ trong tư liệu. Nguồn: baohagiang.vn.",
+              "source": "HG9",
+              "pdf": 63,
+              "bbox": [
+                235.1,
+                419.3,
+                500.9,
+                599.9
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-thuong-mai",
+          "type": "question",
+          "text": "Nơi em có loại hình thương mại nào? Nêu vai trò kinh tế cửa khẩu từ nguồn, điều kiện và dữ liệu cần kiểm chứng; giới thiệu một dịch vụ tiêu biểu có nguồn.",
+          "source": "HG9,tr.52,63"
+        },
+        {
+          "id": "du-lich",
+          "type": "p",
+          "text": "Du lịch trong nguồn gắn cảnh quan,văn hoá và di tích: Cao nguyên đá Đồng Văn trên phạm vi bốn huyện cũ Quản Bạ,Yên Minh,Đồng Văn,Mèo Vạc,ghi danh công viên địa chất toàn cầu 2010 theo sách; quả đào,mận,lê,táo,hồng và dược liệu được kể là sản phẩm vùng. Hang Phương Thiện,Hang Chui khoảng 7 km và chùa Sùng Khánh khoảng 9 km từ thành phố Hà Giang cũ là khoảng cách nguồn, không tự định vị tuyến đi.",
+          "source": "HG9,tr.64"
+        },
+        {
+          "id": "diem-du-lich",
+          "type": "p",
+          "text": "Ruộng bậc thang Hoàng Su Phì: nguồn nêu vùng bảo vệ tại 11 xã cũ Bản Luốc,Sán Sả Hồ,Bản Phùng,Hồ Thầu,Nậm Ty,Thông Nguyên,Thàng Tín,Tả Sử Choóng,Bản Nhùng,Pố Lồ,Nậm Khoà; khoanh vùng 764,8 ha,trong đó ruộng 251,15 ha. Dinh thự họ Vương tại Sà Phìn và chùa Sùng Khánh tại Làng Nùng,Đạo Đức trong nguồn đều được nêu xếp hạng 1993; chợ tình Khâu Vai ngày 27/3 âm lịch là lịch truyền thống, không xác nhận lịch sự kiện từng năm.",
+          "source": "HG9,tr.64"
+        },
+        {
+          "id": "anh-du-lich",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg9-64-1.svg",
+              "caption": "Hình 14. Núi Đôi Quản Bạ trong tư liệu. Nguồn: Wikipedia.org được sách dẫn.",
+              "source": "HG9",
+              "pdf": 64,
+              "bbox": [
+                46.8,
+                328.1,
+                274.4,
+                487.3
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg9-64-2.svg",
+              "caption": "Hình 15. Dinh thự họ Vương trong tư liệu. Nguồn: Wikipedia.org được sách dẫn.",
+              "source": "HG9",
+              "pdf": 64,
+              "bbox": [
+                285.5,
+                328.1,
+                502.9,
+                487.5
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "dia-danh",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Địa bàn Chế Là trong ảnh chè nay thuộc xã Nấm Dẩn; Đạo Đức trong địa chỉ chùa nay thuộc xã Vị Xuyên. Các phạm vi huyện và vùng bảo vệ theo nguồn không tự thay bằng xã cùng tên hoặc diện tích mới.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH 15, khoản 102,76",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "du-lich-2020",
+          "type": "table",
+          "head": [
+            "Chỉ tiêu thuộc phạm vi tỉnh cũ năm 2020",
+            "Nguồn nêu"
+          ],
+          "rows": [
+            [
+              "Cơ sở lưu trú",
+              "Trên 700"
+            ],
+            [
+              "Làng văn hoá du lịch tiêu biểu gắn nông thôn mới",
+              "14"
+            ],
+            [
+              "Khách du lịch",
+              "1,5 triệu lượt"
+            ]
+          ],
+          "source": "HG9,tr.64"
+        },
+        {
+          "id": "hoi-du-lich",
+          "type": "question",
+          "text": "Kể tuyến/điểm trong nguồn thu hút khách; địa phương có điểm nào? Dùng ảnh và thông tin có căn cứ để giới thiệu, ghi nguồn và năm, không biến số lượt thành số người duy nhất.",
+          "source": "HG9,tr.64"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "tong-hop",
+          "type": "question",
+          "text": "Nêu khái quát tăng trưởng,quy mô/cơ cấu và vị trí kinh tế Hà Giang theo nguồn. Nguồn có tỉ trọng 0,32%nhưng không cho thứ hạng so cả nước, không tự tạo xếp hạng. Kể nông sản chủ lực và nơi sản xuất nhiều; trình bày phát triển công nghiệp bằng bảng, năm và đơn vị.",
+          "source": "HG9,tr.65"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "bao-cao",
+          "type": "question",
+          "text": "Sưu tầm báo cáo kinh tế địa phương, chọn nông nghiệp; hiện trạng/giải pháp nghề rừng; hoặc du lịch. Ghi phạm vi trước/sau sắp xếp, thời gian, cơ quan, bảng/ảnh; chọn một cây trồng,ngành công nghiệp hoặc dịch vụ để giới thiệu nếu phù hợp. Không ghép số liệu khác năm/phạm vi thành tổng mới, chỉ rõ chỗ cần xác minh.",
+          "source": "HG9,tr.52,65"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-chi-tieu",
+      "type": "multiple",
+      "q": "Phân biệt chỉ tiêu nào đúng?",
+      "options": [
+        "kWh đo điện năng",
+        "kV là sản lượng điện",
+        "Công suất nhà máy không tự bằng sản lượng thực",
+        "Tỉ đồng GRDP bình quân là tiền mỗi người nhận"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "source": "HG9,tr.52,59–60",
+      "explain": "Đọc đúng đại lượng; công suất là năng lực, không là kết quả trong kì."
+    },
+    {
+      "id": "quiz-xu-huong",
+      "type": "tf",
+      "q": "Đọc các bảng nguồn.",
+      "items": [
+        "Rừng trồng tăng ở mọi mốc 2015,2017,2020.",
+        "Ván ép tăng qua các mốc bảng 10.",
+        "Tổng thuỷ sản 2020 khác số nuôi trong bảng 7."
+      ],
+      "answer": [
+        "false",
+        "true",
+        "true"
+      ],
+      "source": "HG9,tr.57–58,61",
+      "explain": "Rừng trồng 2017→2020 giảm; phân biệt tổng với bộ phận."
+    },
+    {
+      "id": "quiz-nam-thieu",
+      "type": "single",
+      "q": "Biểu đồ không có nhãn số 2019, nên làm gì?",
+      "options": [
+        "Ghi thiếu nhãn, đối chiếu nguồn gốc",
+        "Tự nội suy rồi ghi là số sách",
+        "Sao chép số 2020 cho 2019"
+      ],
+      "answer": 0,
+      "source": "HG9,tr.53,hình1",
+      "explain": "Không điền số thiếu bằng suy đoán."
+    },
+    {
+      "id": "quiz-ngo-2020",
+      "type": "single",
+      "q": "Trong bảng 2,nơi nào có diện tích ngô 2020 lớn nhất?",
+      "options": [
+        "Yên Minh theo địa giới huyện cũ",
+        "TP.Hà Giang cũ",
+        "Quang Bình theo địa giới huyện cũ"
+      ],
+      "answer": 0,
+      "source": "HG9,tr.55,bảng2",
+      "explain": "Yên Minh 7.935,7 ha lớn nhất các hàng; không chuyển thành diện tích xã hiện nay."
+    }
+  ],
+  "assignment": {
+    "title": "Báo cáo kinh tế có hồ sơ nguồn",
+    "prompt": "Nộp nhận xét biểu đồ/bảng có chỉ tiêu,đơn vị,năm, bản đồ và báo cáo một mảng đã chọn; đánh dấu số còn thiếu/mâu thuẫn. Giáo viên nhận xét căn cứ, chính xác, phân tích và trình bày; không chấm câu mở bằng từ khoá.",
+    "source": "HG9, tr. 52–65",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg9-63-1.svg",
+    "caption": "Hình 11. Chợ phiên Mèo Vạc trong tư liệu. Ảnh: Nguyễn Công Dũng.",
+    "source": "HG9",
+    "pdf": 63,
+    "bbox": [
+      44.8,
+      228.9,
+      269.3,
+      375.2
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG9.5",
+      "source_activity": "HG 9,tr.52 · Từ đất, khí hậu, rừng, cảnh quan, chia sẻ hiểu biết về hoạt động kinh tế ở địa p",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.5",
+      "source_activity": "HG 9,tr.53 · Dựa biểu đồ, cho biết nhóm chiếm tỉ trọng lớn nhất và sự chuyển dịch. Ghi mốc, t",
+      "target": "hoi-co-cau",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.5",
+      "source_activity": "HG 9,tr.52,56 · Đọc mục trồng trọt/bản đồ 2: vùng nào có diện tích/sản lượng lúa, ngô lớn; thế mạ",
+      "target": "hoi-trong-trot",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.5",
+      "source_activity": "HG 9,tr.57 · Trình bày chăn nuôi từ mục b/bản đồ; nơi em nuôi nhiều loài nào? Có nguồn và năm",
+      "target": "hoi-chan-nuoi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.5",
+      "source_activity": "HG 9,tr.58 · Kể nguồn lợi; nêu biện pháp bảo vệ rừng và tăng thu nhập phù hợp địa phương, phâ",
+      "target": "hoi-rung",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.5",
+      "source_activity": "HG 9,tr.58 · Nhận xét sản xuất thuỷ sản từ bảng 7 và thông tin; phân biệt nuôi với tổng, giữ đơ",
+      "target": "hoi-thuy-san",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.5",
+      "source_activity": "HG 9,tr.60 · Dựa bảng 8,ảnh 5–6: nêu vai trò điện với đời sống/kinh tế và biến động sản lượng. ",
+      "target": "hoi-dien-nuoc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.5",
+      "source_activity": "HG 9,tr.60 · Nhận xét từng sản phẩm 2015–2020 từ bảng 9, giữ đơn vị; không cộng tấn với m³hay co",
+      "target": "hoi-khoang-san",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.5",
+      "source_activity": "HG 9,tr.52,61 · Kể sản phẩm và cơ sở chế biến nơi em biết; nêu ý nghĩa kinh tế–xã hội, thông tin",
+      "target": "hoi-che-bien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.5",
+      "source_activity": "HG 9,tr.62 · Kể nghề thủ công địa phương và giá trị nghề; phân biệt nhận định nguồn với hiện ",
+      "target": "hoi-thu-cong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.5",
+      "source_activity": "HG 9,tr.62 · Nêu vai trò vận tải với đời sống/kinh tế và khó khăn; đọc tuyến trên bản đồ nguồ",
+      "target": "hoi-giao-thong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.5",
+      "source_activity": "HG 9,tr.52,63 · Nơi em có loại hình thương mại nào? Nêu vai trò kinh tế cửa khẩu từ nguồn, điều ",
+      "target": "hoi-thuong-mai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.5",
+      "source_activity": "HG 9,tr.64 · Kể tuyến/điểm trong nguồn thu hút khách; địa phương có điểm nào? Dùng ảnh và thô",
+      "target": "hoi-du-lich",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.5",
+      "source_activity": "HG 9,tr.65 · Nêu khái quát tăng trưởng,quy mô/cơ cấu và vị trí kinh tế Hà Giang theo nguồn. N",
+      "target": "tong-hop",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG9.5",
+      "source_activity": "HG 9,tr.52,65 · Sưu tầm báo cáo kinh tế địa phương, chọn nông nghiệp; hiện trạng/giải pháp nghề ",
+      "target": "bao-cao",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "HG 9.5 PDF 52–65,đọcđủ 14 trang;scan 53,55–61 kiểmtra 10 bảng/biểuđồ.",
+    "15 figures gồm 1 chart 1 map 13 photos,cropsriêng;mapđủchúgiải khôngnguyêntrang.",
+    "Điện 2.101 vs 2.336,biểuđồ 2019 thiếunhãn/2020 tổng 99,5,nhãnchỉdẫnđịalíđượccảnhbáo,khôngtựsửasố."
+  ]
+}
