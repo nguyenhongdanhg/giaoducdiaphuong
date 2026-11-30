@@ -1,0 +1,80 @@
+{
+  "questions": [
+    {
+      "id": "quiz-the-loai",
+      "type": "single",
+      "q": "Đại Đồng phong cảnh của Nguyễn Hàng được giới thiệu theo thể loại nào?",
+      "options": [
+        "Phú",
+        "Sắc phong",
+        "Thần phả"
+      ],
+      "answer": 0,
+      "source": "TQ11, tr. 12–13",
+      "explain": "Bài đọc và chú giải nêu thể phú."
+    },
+    {
+      "id": "quiz-chu-de",
+      "type": "multiple",
+      "q": "Những đề tài nào được phần khái quát nêu?",
+      "options": [
+        "Thiên nhiên và quê hương",
+        "Lòng dân, vận nước",
+        "Phong tục, tín ngưỡng",
+        "Báo cáo kinh tế hiện đại"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "TQ11, tr. 6–8",
+      "explain": "Các mạch nội dung được minh họa bằng văn bản trung đại."
+    },
+    {
+      "id": "quiz-doc-tu-lieu",
+      "type": "tf",
+      "q": "Đánh giá cách đọc văn bản.",
+      "items": [
+        "Tên tác phẩm và tên thể loại có thể khác nhau.",
+        "Cần phân biệt mốc dựng bia và mốc công nhận bảo vật.",
+        "Mọi truyện trong thần phả đều là ghi chép lịch sử trực tiếp."
+      ],
+      "answer": [
+        "true",
+        "true",
+        "false"
+      ],
+      "source": "TQ11, tr. 8–11",
+      "explain": "Thể loại và nguồn quyết định cách dùng dẫn chứng."
+    },
+    {
+      "id": "quiz-ghep-tac-gia",
+      "type": "match",
+      "q": "Ghép tác giả với tác phẩm được giới thiệu.",
+      "items": [
+        {
+          "label": "Lý Thừa Ân"
+        },
+        {
+          "label": "Ngô Hoành"
+        },
+        {
+          "label": "Nguyễn Hàng"
+        }
+      ],
+      "choices": [
+        "Văn bia chùa Bảo Ninh Sùng Phúc",
+        "Hương Nghiêm tự bi kí",
+        "Đại Đồng phong cảnh phú"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2"
+      ],
+      "source": "TQ11, tr. 9–12",
+      "explain": "Bảng tác giả, tác phẩm phân biệt hai văn bia và bài phú."
+    }
+  ]
+}

@@ -1,0 +1,640 @@
+{
+  "schema": 2,
+  "key": "l11-van-hoc-trung-dai",
+  "grade": 11,
+  "title": "Văn học trung đại Tuyên Quang",
+  "topic_id": "L11-vanhoc",
+  "category": "",
+  "subtitle": "Tìm hiểu văn bia, câu đối, thần phả và đọc bài phú của Nguyễn Hàng.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ11",
+      "unit": "TQ11.1",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 11",
+      "pages": "5–16",
+      "pdf": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Khái quát nội dung và thể loại văn học trung đại Tuyên Quang, nhận diện tác giả và tác phẩm, phân tích văn bản và thực hiện một sản phẩm học tập có nguồn.",
+          "source": "TQ11, tr. 5"
+        },
+        {
+          "id": "bang-kwl",
+          "type": "table",
+          "head": [
+            "K – Đã biết",
+            "W – Muốn biết",
+            "L – Đã học"
+          ],
+          "rows": [
+            [
+              "Ghi nội dung, thể loại hoặc tác giả em có thể kể.",
+              "Đặt câu hỏi em muốn làm rõ.",
+              "Hoàn thành sau khi học và kiểm tra nguồn."
+            ]
+          ],
+          "source": "TQ11, tr. 5"
+        },
+        {
+          "id": "mo-dau-kwl",
+          "type": "question",
+          "text": "Điền K và W trước khi đọc. Nếu chưa biết, viết câu hỏi về văn bia, câu đối hoặc phú.",
+          "source": "TQ11, tr. 5"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "khai-quat",
+          "type": "p",
+          "text": "Văn học trung đại Tuyên Quang gắn văn học dân gian, phong tục, lịch sử địa phương và ảnh hưởng Nho giáo, Phật giáo. Tư liệu còn lại viết bằng chữ Hán và chữ Nôm, phân bố không đều theo giai đoạn; có tác phẩm khuyết danh. Sách nêu văn bia Bảo Ninh Sùng Phúc, Hương Nghiêm, An Vinh, đền Hạ và nhiều sắc phong, đề từ tại đền, đình.",
+          "source": "TQ11, tr. 6"
+        },
+        {
+          "id": "mach-noi-dung",
+          "type": "table",
+          "head": [
+            "Mạch đề tài",
+            "Dẫn chứng và cách đọc"
+          ],
+          "rows": [
+            [
+              "Thiên nhiên và tình yêu quê hương",
+              "Câu đối đền Thượng gợi núi Sâm, Thành Tuyên và sông Lô. Bài từ đền Hạ bố trí sông Lô phía trước, núi Là phía sau, từ cảnh quan chuyển đến suy ngẫm về vận nước. Tư liệu còn nhắc núi Giùm/Dùm."
+            ],
+            [
+              "Đoàn kết và ý thức cộng đồng",
+              "Thần phả Minh Cầm và ngọc phả đình Thọ Vực gắn tích Trăm trứng. Văn bia Bảo Ninh Sùng Phúc nói đến mối liên kết giữa triều Lý, thủ lĩnh và cộng đồng để giữ bờ cõi."
+            ],
+            [
+              "Anh hùng và bảo vệ quê hương",
+              "Các thần phả có Cao Sơn, Quý Minh, U Sơn, Ất Sơn; đền Bắc Mục có tư liệu về Trần Hưng Đạo. Văn bia trùng tu đền Hiệp Thuận kể việc binh đao thời Đồng Khánh và phục dựng sau mất mát. Phân biệt lịch sử, truyền thuyết và lời ghi trên bia."
+            ],
+            [
+              "Lòng dân, vận nước",
+              "Tư liệu liên hệ vua, người dân và đất nước, nhấn mạnh vai trò lòng dân. Ví dụ sinh hoạt chung khi dựng chùa Bảo Ninh Sùng Phúc, bài từ đền Hạ và câu đối chùa An Vinh."
+            ],
+            [
+              "Phong tục và tín ngưỡng",
+              "Văn bia Hương Nghiêm ghi sinh hoạt thờ tự, cầu mưa nắng. Phú và truyện Nguyễn Hàng gợi ăn trầu, nghi thức, lễ hội, ẩm thực, ứng xử và sự giao thoa tín ngưỡng."
+            ]
+          ],
+          "source": "TQ11, tr. 6–8"
+        },
+        {
+          "id": "the-loai",
+          "type": "table",
+          "head": [
+            "Thể loại",
+            "Chức năng và ví dụ"
+          ],
+          "rows": [
+            [
+              "Bi kí",
+              "Văn khắc bia thường kể sự tích danh lam hoặc công đức. Ví dụ Bảo Ninh Sùng Phúc tự bi, Hương Nghiêm tự bi kí, Cổ tích danh lam minh viết, Sâm Sơn Phật tự bi kí."
+            ],
+            [
+              "Thi, từ, minh",
+              "Các dạng thơ hoặc văn vần trong bia, thần phả, đình miếu; đoạn văn vần cũng có thể kết một bài bi kí văn xuôi."
+            ],
+            [
+              "Câu đối",
+              "Hai vế đối, nêu cảnh, ý, đạo lý; sách dẫn câu đối thành Tuyên, An Vinh, Hồng Thái, Bắc Mục."
+            ],
+            [
+              "Phú",
+              "Thể văn vần hoặc xen văn xuôi, câu dài và có vế đối; sách nêu Đại Đồng phong cảnh phú, Tịch cư ninh thể phú, Tam Ngung động phú."
+            ],
+            [
+              "Sắc phong, thần phả",
+              "Sắc phong ở các địa điểm như Hiệp Thuận, đền Thượng, Cảnh Sanh, Minh Cầm. Thần phả lưu truyền về thần tích, nhân vật thờ tự; đọc theo đặc trưng thể loại."
+            ],
+            [
+              "Đề từ",
+              "Văn tự chữ Hán ghi tên, lời đề hoặc niên đại ở đình, đền, chùa. Ví dụ tên chữ Hiệp Thuận linh từ, Thượng tự linh từ, An Vinh thiền tự, tư liệu tại Ngọc Hội, Thác Cái, Bắc Mục, Quang Kiều, Ỷ La và Thọ Vực."
+            ]
+          ],
+          "source": "TQ11, tr. 8–9"
+        },
+        {
+          "id": "khai-quat-noi-dung",
+          "type": "question",
+          "text": "Trình bày ngắn các mạch đề tài và một dẫn chứng cho mỗi mạch được chọn.",
+          "source": "TQ11, tr. 9"
+        },
+        {
+          "id": "phan-biet-the-loai",
+          "type": "question",
+          "text": "Nêu các thể loại trong phần khái quát, đối chiếu dấu hiệu nhận biết và ví dụ. Phân biệt tên văn bản với tên thể loại.",
+          "source": "TQ11, tr. 9"
+        }
+      ]
+    },
+    {
+      "id": "tac-gia-tac-pham",
+      "title": "3. Tác giả, tác phẩm tiêu biểu",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "bon-tac-gia",
+          "type": "table",
+          "head": [
+            "Tác giả",
+            "Tác phẩm và nội dung đọc"
+          ],
+          "rows": [
+            [
+              "Lý Thừa Ân",
+              "Quan thời Lý, cuối thế kỉ XI, đầu XII theo sách. Văn bia chùa Bảo Ninh Sùng Phúc viết chữ Hán, gắn việc dựng chùa, đời sống cộng đồng, đạo lý và trách nhiệm gìn giữ bờ cõi."
+            ],
+            [
+              "Ngô Hoành",
+              "Tác giả thời Lê theo sách Các nhà khoa bảng Việt Nam. Hương Nghiêm tự bi kí thấm đẫm mỹ cảm sơn thủy và lưu dấu sinh hoạt tâm linh. Trang 10–11 có nguyên văn, phiên âm, dịch nghĩa và dịch thơ."
+            ],
+            [
+              "Nguyễn Hàng",
+              "Hiệu Nại Hiên, sáng tác tại xứ Tuyên, quê làng Xuân Lũng trong tư liệu. Có Tịch cư ninh thể phú, Đại Đồng phong cảnh phú và Thiên Nam vân lục liệt truyện. Sách nêu tập gồm 39 truyện về nguồn gốc dân tộc, anh hùng, địa linh nhân kiệt và phong tục."
+            ],
+            [
+              "Nguyễn Bính",
+              "Nhà biên khảo thần phả thế kỉ XVI, thời Lê Trung Hưng. Phép tế lễ ở bản Minh Cầm xưa kể Sơn Thánh, Cao Sơn và Quý Minh, đề cao việc hợp sức bảo vệ cộng đồng. Đọc là tư liệu văn học và tín ngưỡng theo ngữ cảnh."
+            ]
+          ],
+          "source": "TQ11, tr. 9–12"
+        },
+        {
+          "id": "anh-van-bia",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq11-13-1.svg",
+              "caption": "Hình 1.1. Bia chùa Bảo Ninh Sùng Phúc, mặt văn bản chữ Hán. Ảnh: Huy Hoàng, Báo Tuyên Quang.",
+              "source": "TQ11",
+              "pdf": 13,
+              "bbox": [
+                100.5,
+                180.0,
+                284.8,
+                415.5
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-13-2.svg",
+              "caption": "Hình 1.2. Bảng giới thiệu bản dịch văn bia chùa Bảo Ninh Sùng Phúc. Ảnh: Huy Hoàng, Báo Tuyên Quang.",
+              "source": "TQ11",
+              "pdf": 13,
+              "bbox": [
+                300.8,
+                179.0,
+                478.5,
+                414.8
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "bao-vat-quoc-gia",
+          "type": "updated_evidence",
+          "title": "📚 Hồ sơ văn bia và mốc ghi danh",
+          "text": "Hồ sơ Cục Di sản văn hóa mô tả bia chùa Bảo Ninh Sùng Phúc là hiện vật thời Lý. Quyết định 2599/QĐ-TTg ngày 30/12/2013 công nhận là bảo vật quốc gia. Mốc này khác năm 1107 được nêu cho văn bia.",
+          "source_url": "https://dsvh.gov.vn/bia-chua-bao-ninh-sung-phuc-3042",
+          "source_name": "Cục Di sản văn hóa, hồ sơ Bia chùa Bảo Ninh Sùng Phúc",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "id": "doi-chieu-yen-nguyen",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Di tích ở địa bàn Yên Nguyên trong tư liệu. Xã Yên Nguyên giữ tên sau sắp xếp và có phạm vi mở rộng.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, Điều 1, khoản 18",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "id": "cach-doc-bia",
+          "type": "source_note",
+          "text": "Sách ghi khoảng 1107–2014 và tổng số 265 bảo vật trong đoạn giới thiệu. Không hiểu đó là năm lập bia kéo dài hoặc tổng số bảo vật ở thời điểm hiện tại. Đọc hồ sơ hiện vật và quyết định theo đúng phạm vi.",
+          "source": "TQ11, tr. 9–10"
+        },
+        {
+          "id": "ghep-tac-gia-tac-pham",
+          "type": "question",
+          "text": "Kể tên các tác giả và tác phẩm tiêu biểu. Chọn một tác phẩm và nói có thể đọc được điều gì về văn hóa hoặc lịch sử.",
+          "source": "TQ11, tr. 12"
+        }
+      ]
+    },
+    {
+      "id": "doc-bai-phu",
+      "title": "4. Đọc Đại Đồng phong cảnh phú",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "boi-canh-dai-dong",
+          "type": "p",
+          "text": "Sách đặt bài phú trong thế kỉ XVI, Đại Đồng thuộc phủ Yên Bình, Tuyên Quang theo cách gọi trong tư liệu. Tư liệu nhắc Vũ Văn Uyên, Vũ Văn Mật, cục diện Lê – Mạc, đô thị buôn bán phát triển và việc Vũ Văn Mật mời văn sĩ sáng tác. Giá trị nhuận bút 2.000 lượng bạc là giai thoại sách dẫn. Khi đọc, phân biệt việc ca ngợi phong cảnh, đời sống với lời tán tụng uy thế.",
+          "source": "TQ11, tr. 12"
+        },
+        {
+          "id": "doc-nguyen-tac",
+          "type": "source_note",
+          "text": "Mở bản đối chiếu trang in 13–15 để đọc đủ bài phú và chú giải. Nguồn văn bản sách ghi Hoàng Xuân Hãn, Thi văn Việt Nam, NXB Sông Nhị, 1951. Tên gọi địa danh Đại Đồng trong tác phẩm thuộc bối cảnh lịch sử; tra cứu riêng nếu dùng tên địa bàn ngày nay.",
+          "source": "TQ11, tr. 13–15"
+        },
+        {
+          "id": "ban-do-doc",
+          "type": "table",
+          "head": [
+            "Chặng đọc gợi ý",
+            "Hình ảnh, từ ngữ và câu hỏi"
+          ],
+          "rows": [
+            [
+              "Thiên nhiên và địa thế",
+              "Non Xuân Sơn, sông Lôi Thủy, thác Con Voi, hình cánh phượng và dáng rồng gợi thế núi sông. Tìm phép đối, từ láy và sự thay đổi nhịp."
+            ],
+            [
+              "Dinh thự và vườn",
+              "Lâu đài, hoa thược dược, mẫu đơn, đào, liễu và các hình ảnh hương sắc. Xem chúng gợi vẻ đẹp, giàu có hay thái độ tán tụng ở vị trí nào."
+            ],
+            [
+              "Thành thị và phiên chợ",
+              "Hình người từ bốn phương, xe ngựa và trang phục. Chú thích tán đầu khăn liên hệ người Dao trong bối cảnh bài. Đọc lời dẫn về tác giả dựa trên phạm vi tư liệu, tránh khẳng định vị trí “đầu tiên” khi chưa có đối chiếu rộng."
+            ],
+            [
+              "Điển tích và đoạn kết",
+              "Điển Chu Dịch nêu Kiền/Kiển và Sư; đoạn cuối liên hệ địa thế, người trị nước, ước vọng thái bình. Phân tích giọng điệu khi tác giả chuyển từ miêu tả sang bình luận và ca ngợi."
+            ]
+          ],
+          "source": "TQ11, tr. 13–15"
+        },
+        {
+          "id": "doc-chu-giai",
+          "type": "table",
+          "head": [
+            "Từ/cụm",
+            "Cách hiểu trong chú giải"
+          ],
+          "rows": [
+            [
+              "Quan tỏa",
+              "Hình ảnh cửa và khóa gợi thế phòng thủ."
+            ],
+            [
+              "Lâu đài",
+              "Chú giải liên hệ thành nhà Bầu thế kỉ XVI."
+            ],
+            [
+              "Yên chỉ",
+              "Sáp màu đỏ, có hương, dùng làm đồ trang sức theo chú giải."
+            ],
+            [
+              "Tán đầu khăn, quần sả, áo nghê",
+              "Khăn xếp, quần xanh biếc, áo màu như ráng mây."
+            ],
+            [
+              "Kiền, Sư",
+              "Điển Chu Dịch. Sách dùng dạng chữ không nhất quán ở lời văn và chú giải, nên đối chiếu khi trích."
+            ]
+          ],
+          "source": "TQ11, tr. 13–14"
+        },
+        {
+          "id": "hoi-dia-the",
+          "type": "question",
+          "text": "Tìm từ ngữ tạo cảm giác địa thế linh thiêng, kì vĩ và tươi đẹp. Nêu hình ảnh cụ thể và tác dụng.",
+          "source": "TQ11, tr. 13"
+        },
+        {
+          "id": "hoi-dinh-thu",
+          "type": "question",
+          "text": "Dinh thự, hoa cỏ gợi cảm xúc hoặc thái độ gì? Nêu một bằng chứng từ văn bản.",
+          "source": "TQ11, tr. 13"
+        },
+        {
+          "id": "hoi-phien-cho",
+          "type": "question",
+          "text": "Tìm chi tiết người đi chợ, đọc chú thích trang phục và giải thích tác dụng đối với bức tranh thành thị.",
+          "source": "TQ11, tr. 14"
+        },
+        {
+          "id": "hoi-dien-tich",
+          "type": "question",
+          "text": "Giải thích cách sử dụng điển Chu Dịch trong phần nói về địa thế và thời vận. Phân biệt lời ca ngợi với tư liệu lịch sử.",
+          "source": "TQ11, tr. 14"
+        },
+        {
+          "id": "bo-cuc-van-ban",
+          "type": "question",
+          "text": "Đề xuất cách chia đoạn, nêu nội dung mỗi đoạn và giải thích điểm chuyển.",
+          "source": "TQ11, tr. 15"
+        },
+        {
+          "id": "noi-dung-chinh",
+          "type": "question",
+          "text": "Nêu nội dung chính, chú ý thiên nhiên, đời sống, cảm xúc và cách đánh giá của tác giả.",
+          "source": "TQ11, tr. 15"
+        },
+        {
+          "id": "gia-tri-van-ban",
+          "type": "question",
+          "text": "Phân tích nội dung và nghệ thuật bằng dẫn chứng; xem các câu đối và hình ảnh làm nổi bật ý nào.",
+          "source": "TQ11, tr. 15"
+        },
+        {
+          "id": "nhip-va-tu-ngu",
+          "type": "question",
+          "text": "Nhận xét số câu, độ dài vế, cách ngắt nhịp và từ ngữ. Có thể trình bày hai cách đọc nếu nêu căn cứ.",
+          "source": "TQ11, tr. 15"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "5. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "ve-so-do",
+          "type": "question",
+          "text": "Vẽ sơ đồ tư duy ba nhánh: nội dung, thể loại, tác giả/tác phẩm. Mỗi nhánh có một dẫn chứng và trang đối chiếu.",
+          "source": "TQ11, tr. 15"
+        },
+        {
+          "id": "tom-tat-bai-phu",
+          "type": "question",
+          "text": "Tóm tắt nội dung, nghệ thuật bài phú bằng khoảng 200 chữ hoặc sơ đồ, có ví dụ cụ thể.",
+          "source": "TQ11, tr. 15"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "6. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "du-an",
+          "type": "question",
+          "text": "Lập dự án giới thiệu tác giả, tác phẩm. Phiếu nhóm gồm thành viên, nội dung, kế hoạch, thời gian, đầu việc và phân công.",
+          "source": "TQ11, tr. 16"
+        },
+        {
+          "id": "san-pham",
+          "type": "question",
+          "text": "Có thể chọn bài viết, đồ họa thông tin hoặc video giới thiệu. Giữ chính xác tên tác giả, tác phẩm, trích dẫn và nguồn hình.",
+          "source": "TQ11, tr. 16"
+        },
+        {
+          "id": "ket-thuc-kwl",
+          "type": "question",
+          "text": "Hoàn thành cột L và chia sẻ điều đã kiểm tra được, điều em muốn tìm hiểu tiếp.",
+          "source": "TQ11, tr. 16"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-the-loai",
+      "type": "single",
+      "q": "Đại Đồng phong cảnh của Nguyễn Hàng được giới thiệu theo thể loại nào?",
+      "options": [
+        "Phú",
+        "Sắc phong",
+        "Thần phả"
+      ],
+      "answer": 0,
+      "source": "TQ11, tr. 12–13",
+      "explain": "Bài đọc và chú giải nêu thể phú."
+    },
+    {
+      "id": "quiz-chu-de",
+      "type": "multiple",
+      "q": "Những đề tài nào được phần khái quát nêu?",
+      "options": [
+        "Thiên nhiên và quê hương",
+        "Lòng dân, vận nước",
+        "Phong tục, tín ngưỡng",
+        "Báo cáo kinh tế hiện đại"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "TQ11, tr. 6–8",
+      "explain": "Các mạch nội dung được minh họa bằng văn bản trung đại."
+    },
+    {
+      "id": "quiz-doc-tu-lieu",
+      "type": "tf",
+      "q": "Đánh giá cách đọc văn bản.",
+      "items": [
+        "Tên tác phẩm và tên thể loại có thể khác nhau.",
+        "Cần phân biệt mốc dựng bia và mốc công nhận bảo vật.",
+        "Mọi truyện trong thần phả đều là ghi chép lịch sử trực tiếp."
+      ],
+      "answer": [
+        "true",
+        "true",
+        "false"
+      ],
+      "source": "TQ11, tr. 8–11",
+      "explain": "Thể loại và nguồn quyết định cách dùng dẫn chứng."
+    },
+    {
+      "id": "quiz-ghep-tac-gia",
+      "type": "match",
+      "q": "Ghép tác giả với tác phẩm được giới thiệu.",
+      "items": [
+        {
+          "label": "Lý Thừa Ân"
+        },
+        {
+          "label": "Ngô Hoành"
+        },
+        {
+          "label": "Nguyễn Hàng"
+        }
+      ],
+      "choices": [
+        "Văn bia chùa Bảo Ninh Sùng Phúc",
+        "Hương Nghiêm tự bi kí",
+        "Đại Đồng phong cảnh phú"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2"
+      ],
+      "source": "TQ11, tr. 9–12",
+      "explain": "Bảng tác giả, tác phẩm phân biệt hai văn bia và bài phú."
+    }
+  ],
+  "assignment": {
+    "title": "Giới thiệu một tác giả hoặc tác phẩm trung đại",
+    "prompt": "Nộp sơ đồ hoặc sản phẩm giới thiệu có tên, bối cảnh, nội dung và nghệ thuật, ít nhất một dẫn chứng đối chiếu, nguồn ảnh và tự đánh giá.",
+    "source": "TQ11, tr. 5–16",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq11-13-1.svg",
+    "caption": "Hình 1.1. Bia chùa Bảo Ninh Sùng Phúc, mặt văn bản chữ Hán. Ảnh: Huy Hoàng, Báo Tuyên Quang.",
+    "source": "TQ11",
+    "pdf": 13,
+    "bbox": [
+      100.5,
+      180.0,
+      284.8,
+      415.5
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ11.1",
+      "source_activity": "TQ11, tr. 5 · Điền K và W trước khi đọc. Nếu chưa biết, viết câu hỏi về văn bia, câu đối hoặc ",
+      "target": "mo-dau-kwl",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.1",
+      "source_activity": "TQ11, tr. 9 · Trình bày ngắn các mạch đề tài và một dẫn chứng cho mỗi mạch được chọn.",
+      "target": "khai-quat-noi-dung",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.1",
+      "source_activity": "TQ11, tr. 9 · Nêu các thể loại trong phần khái quát, đối chiếu dấu hiệu nhận biết và ví dụ. Ph",
+      "target": "phan-biet-the-loai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.1",
+      "source_activity": "TQ11, tr. 12 · Kể tên các tác giả và tác phẩm tiêu biểu. Chọn một tác phẩm và nói có thể đọc đư",
+      "target": "ghep-tac-gia-tac-pham",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.1",
+      "source_activity": "TQ11, tr. 13 · Tìm từ ngữ tạo cảm giác địa thế linh thiêng, kì vĩ và tươi đẹp. Nêu hình ảnh cụ ",
+      "target": "hoi-dia-the",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.1",
+      "source_activity": "TQ11, tr. 13 · Dinh thự, hoa cỏ gợi cảm xúc hoặc thái độ gì? Nêu một bằng chứng từ văn bản.",
+      "target": "hoi-dinh-thu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.1",
+      "source_activity": "TQ11, tr. 14 · Tìm chi tiết người đi chợ, đọc chú thích trang phục và giải thích tác dụng đối v",
+      "target": "hoi-phien-cho",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.1",
+      "source_activity": "TQ11, tr. 14 · Giải thích cách sử dụng điển Chu Dịch trong phần nói về địa thế và thời vận. Phâ",
+      "target": "hoi-dien-tich",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.1",
+      "source_activity": "TQ11, tr. 15 · Đề xuất cách chia đoạn, nêu nội dung mỗi đoạn và giải thích điểm chuyển.",
+      "target": "bo-cuc-van-ban",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.1",
+      "source_activity": "TQ11, tr. 15 · Nêu nội dung chính, chú ý thiên nhiên, đời sống, cảm xúc và cách đánh giá của tá",
+      "target": "noi-dung-chinh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.1",
+      "source_activity": "TQ11, tr. 15 · Phân tích nội dung và nghệ thuật bằng dẫn chứng; xem các câu đối và hình ảnh làm",
+      "target": "gia-tri-van-ban",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.1",
+      "source_activity": "TQ11, tr. 15 · Nhận xét số câu, độ dài vế, cách ngắt nhịp và từ ngữ. Có thể trình bày hai cách ",
+      "target": "nhip-va-tu-ngu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.1",
+      "source_activity": "TQ11, tr. 15 · Vẽ sơ đồ tư duy ba nhánh: nội dung, thể loại, tác giả/tác phẩm. Mỗi nhánh có một",
+      "target": "ve-so-do",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.1",
+      "source_activity": "TQ11, tr. 15 · Tóm tắt nội dung, nghệ thuật bài phú bằng khoảng 200 chữ hoặc sơ đồ, có ví dụ cụ",
+      "target": "tom-tat-bai-phu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.1",
+      "source_activity": "TQ11, tr. 16 · Lập dự án giới thiệu tác giả, tác phẩm. Phiếu nhóm gồm thành viên, nội dung, kế ",
+      "target": "du-an",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.1",
+      "source_activity": "TQ11, tr. 16 · Có thể chọn bài viết, đồ họa thông tin hoặc video giới thiệu. Giữ chính xác tên ",
+      "target": "san-pham",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.1",
+      "source_activity": "TQ11, tr. 16 · Hoàn thành cột L và chia sẻ điều đã kiểm tra được, điều em muốn tìm hiểu tiếp.",
+      "target": "ket-thuc-kwl",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Đọc PDF 8–19, trang in 5–16; giữ hai ảnh tư liệu, hướng dẫn đọc lề trang, bốn câu đọc hiểu, luyện tập, dự án và KWL đầu/cuối. Nguyên tác đọc tại sách đối chiếu."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "lesson": "l11-van-hoc-trung-dai",
+  "images": [
+    {
+      "path": "assets/tq11-13-1.svg",
+      "caption": "Hình 1.1. Bia chùa Bảo Ninh Sùng Phúc, mặt văn bản chữ Hán. Ảnh: Huy Hoàng, Báo Tuyên Quang.",
+      "source": "TQ11",
+      "pdf": 13,
+      "bbox": [
+        100.5,
+        180.0,
+        284.8,
+        415.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-13-2.svg",
+      "caption": "Hình 1.2. Bảng giới thiệu bản dịch văn bia chùa Bảo Ninh Sùng Phúc. Ảnh: Huy Hoàng, Báo Tuyên Quang.",
+      "source": "TQ11",
+      "pdf": 13,
+      "bbox": [
+        300.8,
+        179.0,
+        478.5,
+        414.8
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

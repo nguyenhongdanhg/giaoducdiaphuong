@@ -16,8 +16,8 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 8 | 16 | 20 | 20 | Đủ phạm vi kiểm thử |
 | 9 | 13 | 17 | 17 | Đủ phạm vi kiểm thử |
 | 10 | 9 | 15 | 15 | Đủ phạm vi kiểm thử |
-| 11 | 3 | 3 | 13 | Đang biên tập kiểm thử |
-| 12 | 1 bài mẫu | 2 | 14 | Giữ mẫu bố cục; chưa đủ toàn khối |
+| 11 | 4 | 4 | 13 | Đang biên tập kiểm thử |
+| 12 | 2 | 3 | 14 | Có bài mẫu và bài biên tập mới |
 
 ## Đợt lớp 4–6
 
@@ -228,3 +228,8 @@ Lớp 10 có 9 bài, đủ 15/15 đơn vị nguồn, 110 hình và 38 câu luy�
 HG11.1, HG11.2 và TQ11.2 có 24 hình/sơ đồ, 12 câu luyện tập, hoạt động và bài nộp. Giữ phạm vi lịch sử, tách địa giới mới và mốc văn bản mới. Đối chiếu bản scan và hồ sơ chính thức ở các điểm khác biệt.
 
 Lớp 11 có 3/13 đơn vị nguồn. Các bài kiểm thử chưa thay sách hợp nhất toàn lớp. Lớp 12 giữ bài mẫu và đã kiểm kê ranh giới trang của các chủ đề cần biên tập. Chưa kiểm chứng hosting.
+
+
+### Lớp 11 và 12 – Văn học trung đại và chuyến thăm Hà Giang năm 1961
+
+Bổ sung TQ11.1 với hai hình văn bia, đọc Đại Đồng phong cảnh phú và sản phẩm KWL; lớp 11 đạt 4/13 đơn vị nguồn. Bổ sung HG12.1 với bảy hình, bốn câu luyện tập, bảng thời gian và lời căn dặn, đối chiếu ngày tổ chức tại Kỳ Đài. Lớp 12 đạt 3/14 đơn vị tính cả bài mẫu khí hậu. Các bài mới dùng cấu trúc chung ở mức kiểm thử kỹ thuật. Chưa xác minh triển khai hosting.

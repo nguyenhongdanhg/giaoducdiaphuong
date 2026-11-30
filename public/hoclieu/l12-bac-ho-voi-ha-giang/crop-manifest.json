@@ -1,0 +1,96 @@
+{
+  "lesson": "l12-bac-ho-voi-ha-giang",
+  "images": [
+    {
+      "path": "assets/hg12-5-1.svg",
+      "caption": "Hình 1.1. Bản vẽ tổng thể cụm tượng đài tại Quảng trường 26/3. Nguồn: Sách GDĐP Hà Giang, tr. 5.",
+      "source": "HG12",
+      "pdf": 5,
+      "bbox": [
+        123.9,
+        492.3,
+        431.9,
+        681.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-6-1.svg",
+      "caption": "Hình 1.2. Tư liệu thư gửi đồng bào xã Vô Điếm tháng 7/1949. Nguồn: Sách GDĐP Hà Giang, tr. 6.",
+      "source": "HG12",
+      "pdf": 6,
+      "bbox": [
+        290.4,
+        266.6,
+        490.5,
+        440.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-7-1.svg",
+      "caption": "Hình 1.4. Chủ tịch Hồ Chí Minh nói chuyện với đại biểu tại Hà Giang năm 1961. Nguồn: Báo Quân đội Nhân dân.",
+      "source": "HG12",
+      "pdf": 7,
+      "bbox": [
+        248.6,
+        493.5,
+        490.5,
+        649.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-8-1.svg",
+      "caption": "Hình 1.5. Cây đại trồng kỉ niệm chuyến thăm. Nguồn: Báo Hà Giang điện tử.",
+      "source": "HG12",
+      "pdf": 8,
+      "bbox": [
+        240.4,
+        64.5,
+        505.4,
+        287.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-10-1.svg",
+      "caption": "Hình 1.6. Nói chuyện với đồng bào tại sân vận động trung tâm tháng 3/1961. Nguồn: Ban Tuyên giáo Tỉnh ủy Hà Giang theo bảng nguồn hình.",
+      "source": "HG12",
+      "pdf": 10,
+      "bbox": [
+        100.9,
+        273.0,
+        450.7,
+        473.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-11-1.svg",
+      "caption": "Hình 1.7. Di tích Kỳ Đài trong ảnh tư liệu. Nguồn: Sách GDĐP Hà Giang, tr. 11.",
+      "source": "HG12",
+      "pdf": 11,
+      "bbox": [
+        275.0,
+        63.1,
+        491.3,
+        216.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-12-1.svg",
+      "caption": "Hình 1.8. Cụm tượng đài Bác Hồ với đồng bào các dân tộc Hà Giang. Nguồn: Sách GDĐP Hà Giang, tr. 12.",
+      "source": "HG12",
+      "pdf": 12,
+      "bbox": [
+        149.9,
+        492.5,
+        419.8,
+        682.3
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

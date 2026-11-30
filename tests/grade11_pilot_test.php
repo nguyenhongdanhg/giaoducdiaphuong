@@ -43,6 +43,11 @@ foreach ($review['completed_lessons'] as $key) {
     check_grade11(isset($images[$lesson['hero']['path']]), 'Hero image is traced');
     check_grade11(!empty($lesson['assignment']['rubric']), 'Assignment rubric exists');
     check_grade11(digital_page_key(['source_type'=>'nguon','grade_id'=>11], ['title'=>$entry['title']]) === null, 'Keep the original book route');
+    if ($key === 'l11-van-hoc-trung-dai') {
+        check_grade11($lesson['sources'][0]['pages'] === '5–16', 'Printed page offset preserved');
+        check_grade11(count($blocks['bon-tac-gia']['rows']) === 4, 'Complete author profiles');
+        check_grade11(isset($blocks['mo-dau-kwl'], $blocks['ket-thuc-kwl'], $blocks['bao-vat-quoc-gia']), 'KWL and museum source');
+    }
     if ($key === 'l11-bac-ho-voi-tuyen-quang') {
         check_grade11(count($blocks['dia-danh-khang-chien']['rows']) === 14, 'All historic location rows');
         check_grade11(count($blocks['hang-bong-hoat-dong']['rows']) === 9 && count($blocks['khuon-dien-hoat-dong']['rows']) === 7, 'Both activity timelines');

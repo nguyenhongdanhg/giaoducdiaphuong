@@ -1,0 +1,93 @@
+{
+  "grade": 12,
+  "status": "partial_pilot_test",
+  "checked_at": "2026-11-30",
+  "total_source_units": 14,
+  "sources": [
+    {
+      "id": "HG12",
+      "sha256": "b3c1e1d2b67ba7ab22653b194024ab790f1104994b6db37a87f8bcbffeac2a20"
+    },
+    {
+      "id": "TQ12",
+      "sha256": "12f8d91758dbf98dcf1e6705bb1aaaba0b5c91a0bf26613f800c9b4591871900"
+    }
+  ],
+  "source_page_ranges": {
+    "HG12.1": [
+      5,
+      13
+    ],
+    "HG12.2": [
+      14,
+      21
+    ],
+    "HG12.3": [
+      22,
+      38
+    ],
+    "HG12.4": [
+      39,
+      51
+    ],
+    "HG12.5": [
+      52,
+      60
+    ],
+    "HG12.6": [
+      61,
+      72
+    ],
+    "HG12.7": [
+      73,
+      83
+    ],
+    "HG12.8": [
+      84,
+      93
+    ],
+    "TQ12.1": [
+      6,
+      24
+    ],
+    "TQ12.2": [
+      25,
+      39
+    ],
+    "TQ12.3": [
+      40,
+      52
+    ],
+    "TQ12.4": [
+      53,
+      60
+    ],
+    "TQ12.5": [
+      61,
+      69
+    ],
+    "TQ12.6": [
+      70,
+      79
+    ]
+  },
+  "completed_lessons": [
+    "l12-bdkh",
+    "l12-bac-ho-voi-ha-giang"
+  ],
+  "completed_source_units": [
+    "HG12.8",
+    "TQ12.6",
+    "HG12.1"
+  ],
+  "new_lesson_review": [
+    "HG12.1 PDF 5–13: đọc toàn bài, cắt bảy hình xuất hiện, giữ hoạt động nguồn và bốn câu luyện tập. Giữ tám lời căn dặn theo tư liệu, bổ sung hướng dẫn đọc bài nói ngày 26/03 và phân biệt với buổi gặp đồng bào ngày 27/03.",
+    "Nguồn ngày 27/03/1961 và địa bàn phường Hà Giang 1 có ô đối chiếu. Địa danh trong thư 1950 được đọc theo thời điểm; Nghị quyết 1684 dùng để đối chiếu phạm vi nay.",
+    "Mục lục HG12 ghi trang 59, 75, 85 cho ba chủ đề cuối; PDF thực tế bắt đầu ở 61, 73, 84. TQ12 lệch một trang PDF so với số in.",
+    "Bài mẫu khí hậu l12-bdkh tiếp tục dùng dữ liệu và đường dẫn riêng."
+  ],
+  "unresolved": [
+    "Sách có mục nguồn của Hình 1.3 nhưng bài hiển thị 1.1, 1.2 và 1.4–1.8. Chưa tìm thấy hình đó trong phạm vi bài. Một câu ở mục Kỳ Đài ghi 27/01/1961, ghi rõ điểm khác khi đối chiếu."
+  ],
+  "next_step": "Lớp 11 còn 9 đơn vị: kinh tế HG11.3/TQ11.3; du lịch HG11.4; hướng nghiệp HG11.5/TQ11.4; bình đẳng giới HG11.6/TQ11.5; nông nghiệp xanh HG11.7/TQ11.6. Lớp 12 còn 11 đơn vị: đổi mới, văn học, dịch vụ, định hướng kinh tế, hướng nghiệp, an sinh, truyền thống và tổ chức lãnh thổ. Chưa kiểm chứng hosting."
+}

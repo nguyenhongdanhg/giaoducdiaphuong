@@ -1,0 +1,66 @@
+{
+  "questions": [
+    {
+      "id": "quiz-su-kien",
+      "type": "single",
+      "q": "Buổi nói chuyện với đồng bào tại sân Kỳ Đài diễn ra ngày nào theo nguồn đối chiếu?",
+      "options": [
+        "27/03/1961",
+        "27/01/1961",
+        "02/09/2005"
+      ],
+      "answer": 0,
+      "source": "HG12, tr. 7–10 và tư liệu triển lãm Bảo tàng tỉnh",
+      "explain": "Ngày 27/03/1961 gắn với buổi gặp đồng bào; ngày 26/03 có cuộc gặp đại biểu."
+    },
+    {
+      "id": "quiz-nhan-dien",
+      "type": "multiple",
+      "q": "Những mảng nào xuất hiện trong tám lời căn dặn?",
+      "options": [
+        "Đoàn kết và giúp đỡ",
+        "Sản xuất, tiết kiệm và bảo vệ rừng",
+        "Vệ sinh và học chữ",
+        "Định mức tuyển sinh các trường"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG12, tr. 8–9",
+      "explain": "Ba nhóm đầu nằm trong các nội dung sách dẫn."
+    },
+    {
+      "id": "quiz-tu-lieu",
+      "type": "tf",
+      "q": "Nhận xét cách dùng thông tin.",
+      "items": [
+        "Tên phường ở thời điểm sự kiện có thể khác địa chỉ hành chính hiện nay.",
+        "Bức thư nhập vai là nguồn gốc của sự kiện.",
+        "Chuyến thăm có hai buổi nói chuyện với hai nhóm người nghe."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "true"
+      ],
+      "source": "HG12, tr. 7–13",
+      "explain": "Phân biệt bài tập nhập vai và tư liệu lịch sử, giữ thời gian và đối tượng sự kiện."
+    },
+    {
+      "id": "quiz-tuong-dai",
+      "type": "single",
+      "q": "Ảnh Hình 1.8 có những ai ở quanh nhân vật trung tâm?",
+      "options": [
+        "Hai em nhỏ và các đại diện đồng bào, công nhân, bộ đội, cán bộ",
+        "Chỉ một người đứng cạnh",
+        "Hình vẽ cảnh mở đường"
+      ],
+      "answer": 0,
+      "source": "HG12, tr. 12",
+      "explain": "Sách mô tả bảy nhân vật, trong đó có Chủ tịch Hồ Chí Minh ở trung tâm.",
+      "image": "assets/hg12-12-1.svg"
+    }
+  ]
+}
