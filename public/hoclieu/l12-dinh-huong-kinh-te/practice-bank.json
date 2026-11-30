@@ -1,0 +1,88 @@
+{
+  "questions": [
+    {
+      "id": "dh12-match",
+      "type": "match",
+      "q": "Ghép hướng phát triển với ví dụ tương ứng.",
+      "items": [
+        "Kết nối hạ tầng",
+        "Nông nghiệp gắn du lịch",
+        "Sinh kế và việc làm"
+      ],
+      "choices": [
+        "Đào tạo gắn vị trí công việc",
+        "Đường và dịch vụ logistics",
+        "Trải nghiệm nông sản, văn hóa với cộng đồng"
+      ],
+      "answer": [
+        "1",
+        "2",
+        "0"
+      ],
+      "source": "HG12, tr. 55–56",
+      "explain": "Ba hướng liên hệ nhau; ghép theo trọng tâm ví dụ."
+    },
+    {
+      "id": "dh12-multiple",
+      "type": "multiple",
+      "q": "Chuẩn bị kế hoạch nghề nghiệp cần những thông tin nào?",
+      "options": [
+        "Chương trình, chi phí và nguồn công bố",
+        "Năng lực, sở thích và điều kiện bản thân",
+        "Chỉ mức lương cao nhất trên mạng",
+        "Yêu cầu an toàn và phương án điều chỉnh"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "source": "HG12, tr. 60",
+      "explain": "Cần nhiều căn cứ và kế hoạch phát triển, không quyết định chỉ từ một con số lương."
+    },
+    {
+      "id": "dh12-tf",
+      "type": "tf",
+      "q": "Phân biệt mục tiêu và kết quả: đúng hay sai?",
+      "items": [
+        "Mục tiêu quy hoạch tự chứng minh đã đạt được.",
+        "Ảnh hội chợ cho biết có một hoạt động tư vấn trong tư liệu.",
+        "Thu nhập 20–30 triệu trong một ví dụ là bảo đảm lương cho mọi học sinh hiện nay."
+      ],
+      "answer": [
+        "false",
+        "true",
+        "false"
+      ],
+      "source": "HG12, tr. 52–60",
+      "explain": "Mục tiêu, dẫn chứng theo thời điểm và thông tin tuyển dụng hiện tại là các loại thông tin khác nhau."
+    },
+    {
+      "id": "dh12-image",
+      "type": "single",
+      "q": "Ảnh Hình 5.4 minh họa hình thức nào?",
+      "image": "assets/hg12-59-2.svg",
+      "options": [
+        "Tham quan cơ sở đào tạo để tìm hiểu nghề",
+        "Kết quả tuyển dụng tất cả học sinh",
+        "Bản đồ khu công nghiệp"
+      ],
+      "answer": 0,
+      "source": "HG12, tr. 59, Hình 5.4",
+      "explain": "Chú thích nguồn ghi học sinh lớp 12 tham quan hướng nghiệp; ảnh không xác nhận kết quả việc làm."
+    },
+    {
+      "id": "dh12-gdp",
+      "type": "single",
+      "q": "GDP 2024 trong hộp đối chiếu có phạm vi nào?",
+      "options": [
+        "Cả nước, năm 2024, trạng thái ước của lần công bố",
+        "Chỉ Hà Giang năm hiện tại",
+        "Tổng hai tỉnh trước sắp xếp cộng lại"
+      ],
+      "answer": 0,
+      "source": "HG12, tr. 54; báo cáo thống kê quý IV và năm 2024",
+      "explain": "Giữ chỉ tiêu, địa bàn, năm và trạng thái; GDP cả nước không thay GRDP tỉnh."
+    }
+  ]
+}

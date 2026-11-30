@@ -1,0 +1,88 @@
+{
+  "questions": [
+    {
+      "id": "dv12-match",
+      "type": "match",
+      "q": "Ghép hoạt động với ngành trọng tâm.",
+      "items": [
+        "Vận chuyển hàng từ vùng sản xuất",
+        "Dịch vụ lưu trú và tham quan",
+        "Trao đổi hàng tại chợ"
+      ],
+      "choices": [
+        "Thương mại",
+        "Giao thông vận tải",
+        "Du lịch"
+      ],
+      "answer": [
+        "1",
+        "2",
+        "0"
+      ],
+      "source": "HG12, tr. 39–50",
+      "explain": "Các ngành hỗ trợ nhau; ghép theo chức năng chính của hoạt động."
+    },
+    {
+      "id": "dv12-multiple",
+      "type": "multiple",
+      "q": "Những việc nào hướng tới dịch vụ bền vững?",
+      "options": [
+        "Bảo tồn văn hóa đi cùng lợi ích cộng đồng",
+        "Đào tạo nhân lực, cải thiện chất lượng",
+        "Bỏ qua an toàn để tăng lượt khách",
+        "Cung cấp thông tin thị trường có nguồn"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "source": "HG12, tr. 45–51",
+      "explain": "Phát triển cần chất lượng, an toàn, bảo tồn, nguồn lực và thông tin; lượt khách không phải mục tiêu duy nhất."
+    },
+    {
+      "id": "dv12-tf",
+      "type": "tf",
+      "q": "Đọc cơ cấu kinh tế Hình 4.1: đúng hay sai?",
+      "items": [
+        "Tỉ trọng dịch vụ được ghi 40% ở cả 2020 và 2022.",
+        "Tỉ trọng không đổi chứng minh quy mô dịch vụ không tăng.",
+        "Phần thuế sản phẩm trừ trợ cấp cũng được tách trong biểu đồ."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "true"
+      ],
+      "source": "HG12, tr. 40, Hình 4.1",
+      "explain": "Hai tỉ trọng bằng nhau không cho biết giá trị tuyệt đối nếu thiếu tổng quy mô. Chú giải có bốn nhóm."
+    },
+    {
+      "id": "dv12-image",
+      "type": "single",
+      "q": "Hình thi công năm 2024 minh họa nội dung nào?",
+      "image": "assets/hg12-43-1.svg",
+      "options": [
+        "Đầu tư kết nối giao thông trong giai đoạn tư liệu",
+        "Chứng nhận toàn tuyến đã hoàn thành hiện nay",
+        "Ranh giới hành chính của xã mới"
+      ],
+      "answer": 0,
+      "source": "HG12, tr. 43, Hình 4.2",
+      "explain": "Ảnh chụp một công đoạn, địa điểm và thời điểm; không xác nhận trạng thái toàn tuyến hoặc ranh giới."
+    },
+    {
+      "id": "dv12-data",
+      "type": "single",
+      "q": "Biểu đồ và đoạn chữ khách du lịch khác nhau, nên làm gì?",
+      "options": [
+        "Chọn số lớn hơn để báo cáo",
+        "Giữ dấu vết nguồn, kiểm tra báo cáo gốc và chưa dùng chuỗi đó chấm tính toán",
+        "Tự chuyển dấu phẩy rồi xóa số gốc"
+      ],
+      "answer": 1,
+      "source": "HG12, tr. 44; bảng đối chiếu",
+      "explain": "Cần xác minh kì, đơn vị, tổng và nhóm thành phần; không tự sửa dữ liệu mâu thuẫn."
+    }
+  ]
+}

@@ -279,3 +279,12 @@ HG12.3 PDF 22–38 và TQ12.1 PDF 6–24 được đọc cùng scan; sửa các 
 Giữ rõ mốc lập hội khác lịch sử văn học, vai trò người kể/người ghi hồi kí, không đếm đôi tác giả chung, không quy nhân vật hư cấu cho cả cộng đồng. Công Đa đối chiếu nay thuộc Trung Sơn (Nghị quyết 1684, khoản 27). Hai điểm chưa thống nhất được gắn chờ xác minh: năm Bếp lửa nhà sàn (2009/2005), phần Đường lên cánh chuyển giữa mía/đổi nghèo và hi sinh vì độc lập. Không dùng các điểm này làm đáp án chấm tự động.
 
 Lớp 12 hiện có **4 bài, 6/14 đơn vị nguồn**; ba bài biên tập mới có **16 ảnh, 16 câu tự luyện**, ngoài bài mẫu khí hậu giữ nguyên. Kiểm thử riêng văn học và hồi quy đổi mới/lớp 11 qua; render sạch PHP, ID và đích đối chiếu/mục lục hợp lệ, giữ bố cục l12-bdkh, luyện tập tách bài nộp. Release toàn khối tiếp tục đóng. Còn tám đơn vị nguồn; chỉ lưu nhánh biên tập, chưa xác minh hosting hoặc nghiệm thu chuyên môn.
+
+
+### Lớp 12 – Dịch vụ và định hướng kinh tế
+
+HG12.4 PDF39–51 và HG12.5 PDF52–60 được biên tập thành hai bài độc lập trong hai chủ đề tương ứng; giữ10hình riêng,40ánh xạ nhóm hoạt động và10câu tự luyện. Bài dịch vụ có cơ cấu kinh tế đầy đủ phần thuế, mạng lưới đường, vận chuyển, tài nguyên/nhân lực/sản phẩm du lịch, danh sách làng/chợ, ẩm thực, thương mại, định hướng và vận dụng tiêu chí nghề. Bài định hướng giữ bối cảnh thế giới/trong nước, ba hướng đột phá theo đoạn nguồn, các ví dụ sinh kế, Đoàn/nhà trường, tiểu phẩm (chỉ tên, không giả video), tham quan, ba luyện tập và kế hoạch nghề.
+
+Các lỗi biểu đồ khách du lịch được đọc trực tiếp từ scan, không tự sửa:0,7/0,71triệu, tổng thành phần không khớp,2024biểu đồ3,29/2,89 so với đoạn chữ3,28/2,86. Hai bảng giữ nguyên nhãn để đối chiếu; không làm chuỗi tính toán chấm tự động. Giữ rõ các chỗ thiếu kì/mẫu số, khách sạn3/4sao, mức tăng bán lẻ68%, nguồn hình4.5, cấp cửa khẩu. Đối chiếu tên Then đầy đủ từ Cục DSVH; Đông Hà nay thuộc Lùng Tám, Bản Ngò nay thuộc Pà Vầy Sủ theo NQ1684. GDP2024 giữ sốước cả nước; Quyết định1339/2023 chỉ là căn cứ quy hoạch theo thời kì trong sách. Thu nhập20–30triệu không làm cam kết tuyển dụng hiện tại.
+
+Lớp12 đạt **6bài,8/14đơn vị nguồn**, năm bài biên tập mới có **26ảnh,26câu tự luyện** ngoài bài mẫu giữ nguyên. Kiểm thử mới và hồi quy văn học/đổi mới/lớp11 qua; render hai bài bằng shared renderer sạch PHP, ID/đích nguồn/mục lục hợp lệ, đúng bố cục l12-bdkh và tách luyện tập/bài nộp. Release toàn khối vẫn đóng; còn6đơn vị. Chỉ nhánh biên tập, chưa kiểm chứng hosting hoặc nghiệm thu chuyên môn.

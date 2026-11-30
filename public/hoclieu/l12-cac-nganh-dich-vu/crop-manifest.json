@@ -1,0 +1,70 @@
+{
+  "lesson": "l12-cac-nganh-dich-vu",
+  "images": [
+    {
+      "path": "assets/hg12-40-1.svg",
+      "caption": "Hình 4.1. Cơ cấu kinh tế Hà Giang năm 2020 và 2022, nguồn ghi Cục Thống kê Hà Giang; giữ chú giải cả phần thuế. Nguồn hình cuối sách: Báo Hà Giang điện tử.",
+      "source": "HG12",
+      "pdf": 40,
+      "bbox": [
+        84.5,
+        65.2,
+        471.1,
+        208.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-43-1.svg",
+      "caption": "Hình 4.2. Thi công cầu qua sông tại xã Tân Quang, tuyến cao tốc Tuyên Quang – Hà Giang, năm 2024; không phải ảnh hiện trạng công trình. Nguồn hình cuối sách: Báo Hà Giang điện tử.",
+      "source": "HG12",
+      "pdf": 43,
+      "bbox": [
+        100.5,
+        65.3,
+        444.7,
+        244.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-44-1.svg",
+      "caption": "Hình 4.3. Khách du lịch 2019–2024. Một số nhãn không khớp đoạn chữ hoặc tổng; đọc cùng bảng đối chiếu, không dùng làm chuỗi chuẩn để chấm tính toán. Nguồn hình cuối sách: Báo Hà Giang điện tử.",
+      "source": "HG12",
+      "pdf": 44,
+      "bbox": [
+        77.8,
+        284.2,
+        476.3,
+        483.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-47-1.svg",
+      "caption": "Hình 4.4. Trình diễn dù lượn tại thôn Sang Phàng, địa bàn xã Đông Hà trong tư liệu, nay thuộc xã Lùng Tám. Nguồn hình cuối sách: Báo Hà Giang điện tử.",
+      "source": "HG12",
+      "pdf": 47,
+      "bbox": [
+        289.7,
+        497,
+        491.7,
+        645.2
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-50-1.svg",
+      "caption": "Hình 4.5. Cơ cấu xuất/nhập khẩu 78%/22%, tổng ước 281,235 triệu USD năm 2023 trong sách; chưa đối chiếu báo cáo thống kê gốc. Nguồn hình cuối sách: Cổng TTĐT Sở Giao thông vận tải tỉnh Hà Giang.",
+      "source": "HG12",
+      "pdf": 50,
+      "bbox": [
+        83.5,
+        211,
+        472.8,
+        417.2
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-01",
+  "lesson": "l12-dinh-huong-kinh-te",
+  "source_unit": "HG12.5",
+  "source_ranges": [
+    {
+      "id": "HG12",
+      "unit": "HG12.5",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 12",
+      "pages": "52–60",
+      "pdf": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ]
+    }
+  ],
+  "source_hash": "b3c1e1d2b67ba7ab22653b194024ab790f1104994b6db37a87f8bcbffeac2a20",
+  "review": [
+    "Đọc toàn bộ HG12 PDF52–60, đối chiếu scan55,56,59,60 và credit96; giữ5ảnh, 17nhóm hoạt động,3luyện tập và kế hoạch. Không đưa PDF/OCR lên GitHub.",
+    "1339/QĐ-TTg đối chiếu hồ sơ ban hành13/11/2023; đây là quy hoạch tỉnh trước sắp xếp, không công bố như quy hoạch hiện hành toàn tỉnh mới. GDP2024 đối chiếu báo cáo thống kê gốc, giữ ước, giá hiện hành và phạm vi cả nước.",
+    "Bản Ngò nay thuộc Pà Vầy Sủ theo khoản101 NQ1684. Tên huyện, tổ chức, trường và ngành trong ví dụ giữ theo nguồn; không đổi cả huyện thành xã.",
+    "Số400,thu nhập20–30triệu và32đoàn viên thiếu kì/mẫu, không làm cam kết tuyển dụng. Mô tả1tiết/tuần và nhận xét dễ tìm việc không là quy định chương trình hoặc bảo đảm việc làm hiện tại.",
+    "Giữ tên ba tiểu phẩm như tư liệu; không tạo tệp video/audio giả. Nhận định FDI năng lượng2015–2023 thiếu bảng gốc, không làm đáp án xếp hạng."
+  ],
+  "activities": [
+    {
+      "unit": "HG12.5",
+      "source_activity": "Mục tiêu và mở đầu bốn khái niệm",
+      "target": "xanh-ban-sac",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Bối cảnh thế giới",
+      "target": "boi-canh-quoc-te",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Em có biết đầu tư chuyển đổi năng lượng",
+      "target": "dau-tu-nang-luong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Bối cảnh trong nước và số GDP2024",
+      "target": "gdp-2024-doi-chieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Điều kiện Hà Giang",
+      "target": "dieu-kien-ha-giang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Ba đột phá và Hình5.1",
+      "target": "dinh-huong-2030",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Em có biết Xín Mần và Táo Thượng",
+      "target": "vi-du-xin-man",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Hai câu hỏi bối cảnh/định hướng",
+      "target": "cac-dot-pha",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Huyện đoàn, ví dụ Đồng Văn và Hình5.2",
+      "target": "to-chuc-thanh-nien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Câu hỏi hoạt động Đoàn",
+      "target": "cau-hoi-doan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Trải nghiệm nhà trường, ba tiểu phẩm, Hình5.3–5.4",
+      "target": "trai-nghiem-truong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Em có biết Mèo Vạc và THCS Lũng Chinh",
+      "target": "meo-vac-lung-chinh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Câu hỏi trải nghiệm",
+      "target": "cau-hoi-trai-nghiem",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Luyện tập1 và Hình5.5",
+      "target": "tham-gia-tu-van",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Luyện tập2 sơ đồ",
+      "target": "so-do-xu-huong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Luyện tập3 yêu cầu nghề",
+      "target": "yeu-cau-mot-nghe",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Vận dụng kế hoạch",
+      "target": "ke-hoach-nghe-ca-nhan",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "figures": 5,
+  "practice": 5,
+  "source_images_visual_review": true,
+  "publication_scope": "Curated lesson, selected figure crops, audits and tests only; editorial branch, no main/cPanel verification."
+}

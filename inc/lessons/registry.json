@@ -2266,6 +2266,38 @@
       "enabled": true,
       "topic_id": "L12-vanhoc",
       "order": 4
+    },
+    {
+      "key": "l12-cac-nganh-dich-vu",
+      "grade": 12,
+      "group": "L12-dichvu",
+      "title": "Các ngành dịch vụ và kết nối phát triển",
+      "asset_path": "/hoclieu/l12-cac-nganh-dich-vu/",
+      "renderer": "structured",
+      "replace_title_pattern": "Các ngành dịch vụ và kết nối phát triển",
+      "source_units": [
+        "HG12.4"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L12-dichvu",
+      "order": 5
+    },
+    {
+      "key": "l12-dinh-huong-kinh-te",
+      "grade": 12,
+      "group": "L12-dinhhuongkinhte",
+      "title": "Định hướng kinh tế và cơ hội nghề nghiệp",
+      "asset_path": "/hoclieu/l12-dinh-huong-kinh-te/",
+      "renderer": "structured",
+      "replace_title_pattern": "Định hướng kinh tế và cơ hội nghề nghiệp",
+      "source_units": [
+        "HG12.5"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L12-dinhhuongkinhte",
+      "order": 6
     }
   ]
 }
