@@ -2298,6 +2298,23 @@
       "enabled": true,
       "topic_id": "L12-dinhhuongkinhte",
       "order": 6
+    },
+    {
+      "key": "l12-lua-chon-nghe-nghiep",
+      "grade": 12,
+      "group": "L12-huongnghiep",
+      "title": "Lựa chọn và chuẩn bị nghề nghiệp tương lai",
+      "asset_path": "/hoclieu/l12-lua-chon-nghe-nghiep/",
+      "renderer": "structured",
+      "replace_title_pattern": "Lựa chọn nghề nghiệp|Chuẩn bị cho nghề nghiệp",
+      "source_units": [
+        "HG12.6",
+        "TQ12.4"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L12-huongnghiep",
+      "order": 7
     }
   ]
 }

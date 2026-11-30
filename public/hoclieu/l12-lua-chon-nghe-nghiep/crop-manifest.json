@@ -1,0 +1,44 @@
+{
+  "lesson": "l12-lua-chon-nghe-nghiep",
+  "images": [
+    {
+      "path": "assets/hg12-66-1.svg",
+      "caption": "Hình 6.1. Quy trình ba câu hỏi có mũi tên hai chiều; đọc cùng bảng diễn giải để không mất nội dung trong sơ đồ.",
+      "source": "HG12",
+      "pdf": 66,
+      "bbox": [
+        29.9,
+        59,
+        491.9,
+        356.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-57-1.svg",
+      "caption": "Sáu bước lập kế hoạch rèn luyện phẩm chất, năng lực trong nguồn; bản chữ đầy đủ ở bảng ngay bên dưới.",
+      "source": "TQ12",
+      "pdf": 57,
+      "bbox": [
+        57,
+        384,
+        493,
+        649
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-59-1.svg",
+      "caption": "Hình 4.1. Trường Đại học Tân Trào trong tư liệu; ảnh không xác nhận chương trình tuyển sinh hiện nay.",
+      "source": "TQ12",
+      "pdf": 59,
+      "bbox": [
+        100.8,
+        143.2,
+        450.3,
+        393.6
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

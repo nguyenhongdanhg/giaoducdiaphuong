@@ -288,3 +288,12 @@ HG12.4 PDF39–51 và HG12.5 PDF52–60 được biên tập thành hai bài đ�
 Các lỗi biểu đồ khách du lịch được đọc trực tiếp từ scan, không tự sửa:0,7/0,71triệu, tổng thành phần không khớp,2024biểu đồ3,29/2,89 so với đoạn chữ3,28/2,86. Hai bảng giữ nguyên nhãn để đối chiếu; không làm chuỗi tính toán chấm tự động. Giữ rõ các chỗ thiếu kì/mẫu số, khách sạn3/4sao, mức tăng bán lẻ68%, nguồn hình4.5, cấp cửa khẩu. Đối chiếu tên Then đầy đủ từ Cục DSVH; Đông Hà nay thuộc Lùng Tám, Bản Ngò nay thuộc Pà Vầy Sủ theo NQ1684. GDP2024 giữ sốước cả nước; Quyết định1339/2023 chỉ là căn cứ quy hoạch theo thời kì trong sách. Thu nhập20–30triệu không làm cam kết tuyển dụng hiện tại.
 
 Lớp12 đạt **6bài,8/14đơn vị nguồn**, năm bài biên tập mới có **26ảnh,26câu tự luyện** ngoài bài mẫu giữ nguyên. Kiểm thử mới và hồi quy văn học/đổi mới/lớp11 qua; render hai bài bằng shared renderer sạch PHP, ID/đích nguồn/mục lục hợp lệ, đúng bố cục l12-bdkh và tách luyện tập/bài nộp. Release toàn khối vẫn đóng; còn6đơn vị. Chỉ nhánh biên tập, chưa kiểm chứng hosting hoặc nghiệm thu chuyên môn.
+
+
+### Lớp 12 – Lựa chọn và chuẩn bị nghề nghiệp
+
+HG12.6 PDF 61–72 và TQ12.4 PDF 53–60 hợp nhất thành bài có ba hình/sơ đồ, sáu câu tự luyện và 30 ánh xạ nhóm hoạt động. Giữ đủ bảy bước lập kế hoạch, quy trình ba câu hỏi có phản hồi hai chiều, sáu bước rèn luyện; khung sáu yếu tố/18 điểm, bảng chỉ tiêu bảy địa bàn, kế hoạch rèn luyện hướng dẫn du lịch, bảng trường viết tắt và phiếu bảy dòng. Trò chơi đoán 10 trường, các câu hỏi, luyện tập, trình bày, trao đổi, tham quan và hai lựa chọn vận dụng được giữ. Điểm tự đánh giá chỉ hỗ trợ thảo luận; không chấm nghề phù hợp tự động.
+
+Đối chiếu hồ sơ Chính phủ để sửa Quyết định 2239/QĐ-TTg ngày 30/12/2021, giai đoạn 2021–2030 (sách ghi sai số hiệu/giai đoạn). Cử tuyển có hộp đối chiếu trả lời Bộ GDĐT ngày 24/9/2026, phân biệt xét tuyển/bố trí việc làm với tự động có việc. Giữ rõ mục tiêu kế hoạch 2021–2025, số liệu thiếu kì/mẫu số và lỗi dẫn phụ lục 75/phiếu thực trang 72. Không giữ các khẳng định lương cao, dễ việc hoặc du học sáng suốt như bảo đảm cho mọi người. Tên viết tắt trường không tự mở rộng.
+
+Lớp 12 hiện có **7 bài, 10/14 đơn vị nguồn**; sáu bài biên tập mới có **29 ảnh, 32 câu tự luyện** ngoài bài mẫu khí hậu giữ nguyên. Kiểm thử riêng hướng nghiệp, hồi quy ba đợt trước và lớp 11 qua; render sạch PHP, ID và đích nguồn/mục lục hợp lệ, theo bố cục l12-bdkh, luyện tập đứng trước vận dụng/bài nộp. Còn bốn đơn vị nguồn; release cả khối đóng, chỉ nhánh biên tập, chưa xác minh hosting hoặc nghiệm thu chuyên môn.

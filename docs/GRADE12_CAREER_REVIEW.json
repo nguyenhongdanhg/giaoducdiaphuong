@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-01",
+  "lesson": "l12-lua-chon-nghe-nghiep",
+  "sources": [
+    {
+      "id": "HG12",
+      "unit": "HG12.6",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 12",
+      "pages": "61–72",
+      "pdf": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ]
+    },
+    {
+      "id": "TQ12",
+      "unit": "TQ12.4",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 12",
+      "pages": "52–59",
+      "pdf": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ]
+    }
+  ],
+  "source_hashes": [
+    {
+      "id": "HG12",
+      "sha256": "b3c1e1d2b67ba7ab22653b194024ab790f1104994b6db37a87f8bcbffeac2a20"
+    },
+    {
+      "id": "TQ12",
+      "sha256": "12f8d91758dbf98dcf1e6705bb1aaaba0b5c91a0bf26613f800c9b4591871900"
+    }
+  ],
+  "activities": [
+    {
+      "unit": "HG12.6",
+      "source_activity": "Mục tiêu, dự định mở đầu",
+      "target": "du-dinh-sau-thpt",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.6",
+      "source_activity": "Số liệu lao động2020",
+      "target": "lao-dong-hg-2020",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.6",
+      "source_activity": "Kế hoạch bảy bước, đủ các yếu tố",
+      "target": "bay-buoc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.6",
+      "source_activity": "Ví dụ du lịch và thị trường",
+      "target": "vi-du-du-lich-khong-bao-dam",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.6",
+      "source_activity": "Hộp gốc rễ nghề",
+      "target": "goc-re-nghe",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.6",
+      "source_activity": "Câu hỏi lập kế hoạch",
+      "target": "lap-ke-hoach-bay-buoc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.6",
+      "source_activity": "Quy trình ba bước, Hình6.1 và câu hỏi",
+      "target": "bang-quy-trinh-ca-nhan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.6",
+      "source_activity": "Đào tạo nghề, mô hình, vốn, số liệu",
+      "target": "ho-tro-hg-nguon",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.6",
+      "source_activity": "Chính sách ngoài tỉnh/nước ngoài và lỗi2239",
+      "target": "chinh-sua-2239",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.6",
+      "source_activity": "Các hướng việc và học",
+      "target": "cac-duong-di",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.6",
+      "source_activity": "Cử tuyển và kênh công bố",
+      "target": "cu-tuyen-nguon",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.6",
+      "source_activity": "Câu hỏi lựa chọn tương lai",
+      "target": "chon-huong-tuong-lai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.6",
+      "source_activity": "Luyện tập1 kế hoạch trình bày",
+      "target": "chia-se-ke-hoach",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.6",
+      "source_activity": "Luyện tập2 sơ đồ",
+      "target": "so-do-nghe-tu-lop10",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.6",
+      "source_activity": "Vận dụng1 kế hoạch",
+      "target": "ke-hoach-ca-nhan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.6",
+      "source_activity": "Vận dụng2 thu thập thông tin/thuyết trình",
+      "target": "ke-hoach-ca-nhan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.6",
+      "source_activity": "Phiếu bảy dòng PDF72",
+      "target": "phieu-hg72",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.4",
+      "source_activity": "Mục tiêu và trò chơi10trường",
+      "target": "tro-choi-truong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.4",
+      "source_activity": "Thông tin thị trường, kế hoạch và bảng1",
+      "target": "chi-tieu-tq-2021-2025",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.4",
+      "source_activity": "Chỉ tiêu bảy địa bàn",
+      "target": "chi-tieu-dia-ban-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.4",
+      "source_activity": "Hai nhiệm vụ bản tin/tuyển dụng",
+      "target": "nhiem-vu-thi-truong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.4",
+      "source_activity": "Khung lựa chọn sáu yếu tố/18điểm và hai câu hỏi",
+      "target": "dien-khung-nghe",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.4",
+      "source_activity": "Sáu bước rèn luyện",
+      "target": "quy-trinh-ren-luyen",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.4",
+      "source_activity": "Bảng mẫu hướng dẫn du lịch",
+      "target": "mau-huong-dan-du-lich",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.4",
+      "source_activity": "Thảo luận thuận lợi/khó khăn",
+      "target": "thuan-loi-kho-khan-ren",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.4",
+      "source_activity": "Lựa chọn cơ sở, ảnh4.1 và bảng viết tắt",
+      "target": "vi-du-co-so",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.4",
+      "source_activity": "Ba yêu cầu nghề/ngành/trường/chia sẻ",
+      "target": "nhiem-vu-chon-truong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.4",
+      "source_activity": "Luyện tập1 mô tả nghề",
+      "target": "mo-ta-nghe",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.4",
+      "source_activity": "Luyện tập2 gặp người trong nghề",
+      "target": "trao-doi-nguoi-lam-nghe",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.4",
+      "source_activity": "Vận dụng tham quan",
+      "target": "tham-quan-co-so",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "review": [
+    "Đọc HG12 PDF61–72, TQ12 PDF53–60; đối chiếu scan sơ đồ66, phiếu72, khung chọn nghề/bảng mẫu/cơ sở TQ56–59. Giữ3hình/sơ đồ, tái dựng đầy đủ bảng và phiếu bằng chữ; không crop nguyên trang.",
+    "Bảy bước lập kế hoạch, ba câu hỏi hướng nghiệp và sáu bước rèn luyện là ba công cụ bổ sung, không đổi số bước để gộp cưỡng bức. Khung sáu yếu tố/18điểm giữ cách dùng, không tự chấm nghề phù hợp.",
+    "HG12dẫn phụ lục tr75 nhưng phiếu thực ở72; nguồn2013không xác nhận được số2020; mẫu số49,6/50,4 và75% chưa rõ. Mục tiêu TQ2021–2025 không đổi thành kết quả.",
+    "Sửa2239/2021/QĐ-TTg thành2239/QĐ-TTg, giai đoạn2021–2030, theo hồ sơ Chính phủ; không tự xác nhận hiệu lực mọi hỗ trợ địa phương. Cử tuyển có đối chiếu trả lời Bộ GDĐT24/9/2026, không cam kết tự động có việc.",
+    "Giữ đủ hướng đi làm địa phương/trong nước/nước ngoài và học trung cấp/cao đẳng/đại học/du học/cử tuyển; không lặp khẳng định lương cao, dễ việc hay du học sáng suốt cho mọi người. Tên viết tắt trường không tự mở rộng."
+  ],
+  "figures": 3,
+  "practice": 6,
+  "scope": "Editorial branch technical pilot. No whole-source OCR/PDF uploaded; no main/cPanel or professional acceptance verification."
+}

@@ -63,7 +63,7 @@
     12
   ],
   "remaining_grade12": true,
-  "next_step": "Lớp12 còn6đơn vị: HG12.6/TQ12.4 hướng nghiệp, HG12.7/TQ12.5 an sinh, TQ12.2 truyền thống, TQ12.3 tổ chức lãnh thổ. Đọc nguồn và scan, giữ l12-bdkh; release cả khối đóng; chỉ nhánh biên tập, chưa kiểm chứng hosting.",
+  "next_step": "Lớp12 còn4đơn vị: HG12.7/TQ12.5 an sinh; TQ12.2 truyền thống; TQ12.3 tổ chức lãnh thổ. Đọc trọn nguồn và scan; giữ l12-bdkh. Release cả khối đóng, chỉ nhánh biên tập, chưa kiểm chứng hosting.",
   "production_deployment_verified": false,
   "source_access": "Recovered source corpus from authorized Library file and authenticated raw PDFs from Drive; keep raw source outside repository.",
   "base_commit": "bcace563286fcd891fca9f7c249fc9e49cd11292",
@@ -259,7 +259,9 @@
       "HG12.3",
       "TQ12.1",
       "HG12.4",
-      "HG12.5"
+      "HG12.5",
+      "HG12.6",
+      "TQ12.4"
     ],
     "expected_units": 14,
     "lessons": [
@@ -268,30 +270,30 @@
       "l12-doi-moi-hoi-nhap",
       "l12-van-hoc-hien-dai",
       "l12-cac-nganh-dich-vu",
-      "l12-dinh-huong-kinh-te"
+      "l12-dinh-huong-kinh-te",
+      "l12-lua-chon-nghe-nghiep"
     ],
-    "new_lesson_figures": 26,
-    "new_lesson_questions": 26,
+    "new_lesson_figures": 29,
+    "new_lesson_questions": 32,
     "existing_sample": "l12-bdkh",
     "validation": {
       "date": "2026-12-01",
-      "grade12_additional_test": "PASS 8/14 source units; sample renderer/ID preserved; whole-grade release closed",
+      "grade12_additional_test": "PASS 10/14 source units; sample renderer/ID preserved; whole-grade release closed",
       "shared_renderer_new_lesson": "PASS clean PHP render, unique IDs, valid navigation and coverage targets, l12-bdkh composition, practice/submission separation",
       "grade11_regression": "PASS grade11_pilot_test and grade11_final_units_test after registry addition",
       "scope": "Local data/PHP checks; no live hosting or database deployment verification",
       "grade12_literature_test": "PASS source ranges, 47 activity targets, 18 open reading questions, 3 decoded crop payloads, author/work metadata, uncertain details not quiz keys, practice mappings/types, submission payload, source routing",
-      "grade12_economy_test": "PASS services/orientation ranges, crops, 40 activity targets, source tables, historical/planning scope, valid varied answers, teacher assessment and source routing"
+      "grade12_economy_test": "PASS services/orientation ranges, crops, 40 activity targets, source tables, historical/planning scope, valid varied answers, teacher assessment and source routing",
+      "grade12_career_test": "PASS paired ranges, three tools and full tables,30source activity targets,3decoded crops,valid practice mappings,non-diagnostic self-assessment,teacher submission,source routing"
     }
   },
   "workflow": "Continue from branch bien-tap-gddp-lop-10-12. Automatic review rejected the default-branch update for the grade 10 release because direct publication authorization was missing.",
   "last_resume_check": {
     "date": "2026-12-01",
     "branch": "bien-tap-gddp-lop-10-12",
-    "head_sha": "a05dc2627646a7419366a4058d25e350d2bbcb8e",
-    "source_status": "HG12.4 and HG12.5 fully read with scans; selected crops reviewed, source contradictions retained and excluded from quiz calculation.",
+    "head_sha": "1f2b56b7a619139e61f3c5512756185ccc9d8f3a",
+    "source_status": "HG12.6/TQ12.4 read with scans. Full planning/self-reflection tables preserved; policy citation corrected from primary records.",
     "next_units": [
-      "HG12.6",
-      "TQ12.4",
       "HG12.7",
       "TQ12.5",
       "TQ12.2",

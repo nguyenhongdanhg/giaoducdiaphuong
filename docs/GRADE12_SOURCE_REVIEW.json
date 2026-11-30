@@ -77,7 +77,8 @@
     "l12-doi-moi-hoi-nhap",
     "l12-van-hoc-hien-dai",
     "l12-cac-nganh-dich-vu",
-    "l12-dinh-huong-kinh-te"
+    "l12-dinh-huong-kinh-te",
+    "l12-lua-chon-nghe-nghiep"
   ],
   "completed_source_units": [
     "HG12.8",
@@ -87,7 +88,9 @@
     "HG12.3",
     "TQ12.1",
     "HG12.4",
-    "HG12.5"
+    "HG12.5",
+    "HG12.6",
+    "TQ12.4"
   ],
   "new_lesson_review": [
     "HG12.1 PDF 5–13: đọc toàn bài, cắt bảy hình xuất hiện, giữ hoạt động nguồn và bốn câu luyện tập. Giữ tám lời căn dặn theo tư liệu, bổ sung hướng dẫn đọc bài nói ngày 26/03 và phân biệt với buổi gặp đồng bào ngày 27/03.",
@@ -98,7 +101,8 @@
     "Bản tin Báo Hà Giang 29/11/2020 ghi 1,5 triệu lượt khách là ước tính và mức tăng 14,6%/năm; sách ghi 15%. Tách hộp đối chiếu, giữ trạng thái ước tính, không biến số lịch sử thành hiện trạng. Ngam La nay thuộc Mậu Duệ, đối chiếu khoản 58 Nghị quyết 1684.",
     "HG12.3 PDF 22–38 và TQ12.1 PDF 6–24: đọc trọn hai đơn vị, đối chiếu scan các tên tác giả/tác phẩm lỗi ligature Th, bảng kí và hồ sơ Mai Liễu. Một bài hợp nhất theo chủ đề có 3 ảnh riêng, 7 câu tự luyện, 47 ánh xạ hoạt động. Giữ riêng các danh mục, 18 câu đọc hiểu, bốn văn bản qua hướng dẫn và sách gốc đối chiếu, KWL, sơ đồ, nhật kí và báo cáo ba bước. Không tải toàn văn truyện/thơ/OCR lên GitHub.",
     "HG12.4 PDF39–51: dịch vụ,5hình,23nhóm hoạt động,5câu tự luyện. Đọc biểu đồ4.1/4.3/4.5 trực tiếp từ scan, giữ bảng số có giới hạn, danh mục làng/chợ, các sản phẩm, hộp hợp tác, định hướng và bảng tiêu chí nghề.",
-    "HG12.5 PDF52–60: định hướng kinh tế theo kì nguồn,5hình,17nhóm hoạt động,5câu tự luyện. Đối chiếu hồ sơ1339/QĐ-TTg, số GDP2024 ước của cả nước; giữ toàn bộ ví dụ, hoạt động Đoàn/trường, ba luyện tập và kế hoạch nghề."
+    "HG12.5 PDF52–60: định hướng kinh tế theo kì nguồn,5hình,17nhóm hoạt động,5câu tự luyện. Đối chiếu hồ sơ1339/QĐ-TTg, số GDP2024 ước của cả nước; giữ toàn bộ ví dụ, hoạt động Đoàn/trường, ba luyện tập và kế hoạch nghề.",
+    "HG12.6 PDF61–72 và TQ12.4 PDF53–60: đọc trọn, đối chiếu sơ đồ/khung/bảng/phiếu; giữ bảy bước kế hoạch, ba câu hỏi hướng nghiệp, sáu bước rèn luyện, khung sáu yếu tố/18 điểm, ba đường việc và các đường học, đầy đủ hoạt động. Ba hình/sơ đồ, sáu câu tự luyện,30ánh xạ nhóm hoạt động. Sửa số hiệu/thời kì2239 theo hồ sơ Chính phủ, đối chiếu trách nhiệm cử tuyển từ trả lời Bộ GDĐT24/9/2026."
   ],
   "unresolved": [
     "Sách có mục nguồn của Hình 1.3 nhưng bài hiển thị 1.1, 1.2 và 1.4–1.8. Chưa tìm thấy hình đó trong phạm vi bài. Một câu ở mục Kỳ Đài ghi 27/01/1961, ghi rõ điểm khác khi đối chiếu.",
@@ -107,9 +111,10 @@
     "Khái quát TQ12 trước 1945 quá rộng về tính cách mạng; biên tập phân biệt mạch tâm lí xã hội, lịch sử, đường rừng, khảo cứu theo danh mục trong chính nguồn; không lấy khái quát đó làm kết luận cho mọi tác phẩm.",
     "HG12.4 Hình4.3: nhãn quốc tế2020=0,7 và2022=0,71 triệu; thành phần không bằng tổng.2022đoạn chữ71nghìn khác0,71;2024biểu đồ3,29/2,89 khác đoạn chữ3,28/2,86. Giữ dấu vết, không tự sửa số/không chấm tính toán từ chuỗi.",
     "HG12.4 dòng khách sạn3sao/4sao thiếu rõ số; lao động/đào tạo thiếu mốc cuối; tăng bán lẻ68% cần báo cáo gốc; Hình4.5 credit Sở GTVT cần đối chiếu thống kê. Thanh Thủy ghi quốc gia/quốc tế khác giữa đoạn. Kiểm kê văn hóa trộn loại hình; tách và đối chiếu Then từ Cục DSVH.",
-    "HG12.5 số400người, thu nhập20–30triệu/tháng,32đoàn viên và số1tiết/tuần là tư liệu thiếu kì/điều kiện, không làm thông tin tuyển dụng hoặc quy định hiện hành; xếp hạng FDI chuyển đổi năng lượng thiếu chuỗi gốc."
+    "HG12.5 số400người, thu nhập20–30triệu/tháng,32đoàn viên và số1tiết/tuần là tư liệu thiếu kì/điều kiện, không làm thông tin tuyển dụng hoặc quy định hiện hành; xếp hạng FDI chuyển đổi năng lượng thiếu chuỗi gốc.",
+    "HG12.6 chú thích2013 không tự xác nhận số lao động2020;49,6/50,4 và75% chưa rõ mẫu số, nhiều kết quả từ2016 thiếu mốc cuối. Tr.71 dẫn phụ lục75 nhưng phiếu thực ở72. Tên viết tắt trường không tự mở rộng; số liệu kế hoạchTQ2021–2025 không là kết quả. Các hỗ trợ địa phương chưa đủ số hiệu/điều kiện để khẳng định quyền lợi hiện tại."
   ],
-  "next_step": "Lớp12 còn6đơn vị: HG12.6/TQ12.4 hướng nghiệp, HG12.7/TQ12.5 an sinh, TQ12.2 truyền thống, TQ12.3 tổ chức lãnh thổ. Đọc nguồn và scan, giữ l12-bdkh; release cả khối đóng; chỉ nhánh biên tập, chưa kiểm chứng hosting.",
+  "next_step": "Lớp12 còn4đơn vị: HG12.7/TQ12.5 an sinh; TQ12.2 truyền thống; TQ12.3 tổ chức lãnh thổ. Đọc trọn nguồn và scan; giữ l12-bdkh. Release cả khối đóng, chỉ nhánh biên tập, chưa kiểm chứng hosting.",
   "source_access_recovery": {
     "date": "2026-12-01",
     "corpus_file_id": "file_0000000033a88211a33a2b780d2db406",
@@ -127,11 +132,12 @@
   },
   "validation": {
     "date": "2026-12-01",
-    "grade12_additional_test": "PASS 8/14 source units; sample renderer/ID preserved; whole-grade release closed",
+    "grade12_additional_test": "PASS 10/14 source units; sample renderer/ID preserved; whole-grade release closed",
     "shared_renderer_new_lesson": "PASS clean PHP render, unique IDs, valid navigation and coverage targets, l12-bdkh composition, practice/submission separation",
     "grade11_regression": "PASS grade11_pilot_test and grade11_final_units_test after registry addition",
     "scope": "Local data/PHP checks; no live hosting or database deployment verification",
     "grade12_literature_test": "PASS source ranges, 47 activity targets, 18 open reading questions, 3 decoded crop payloads, author/work metadata, uncertain details not quiz keys, practice mappings/types, submission payload, source routing",
-    "grade12_economy_test": "PASS services/orientation ranges, crops, 40 activity targets, source tables, historical/planning scope, valid varied answers, teacher assessment and source routing"
+    "grade12_economy_test": "PASS services/orientation ranges, crops, 40 activity targets, source tables, historical/planning scope, valid varied answers, teacher assessment and source routing",
+    "grade12_career_test": "PASS paired ranges, three tools and full tables,30source activity targets,3decoded crops,valid practice mappings,non-diagnostic self-assessment,teacher submission,source routing"
   }
 }
