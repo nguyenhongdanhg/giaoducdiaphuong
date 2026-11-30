@@ -62,7 +62,7 @@
     11
   ],
   "remaining_grade12": true,
-  "next_step": "Lớp 11 còn 10 đơn vị và lớp 12 còn 8 đơn vị chưa biên tập, ngoài các bài đang chờ duyệt. Phần lớp 10 còn lại giữ theo checkpoint trước.",
+  "next_step": "Tiếp tục chín đơn vị lớp 11 và hai đơn vị văn học hiện đại lớp 12. Các bản mới chờ duyệt chuyên môn và xác minh quy trình trên hosting.",
   "production_deployment_verified": false,
   "source_access": "Đã tìm được bốn sách nguồn lớp 11–12 trên Google Drive. Tệp nguồn và OCR lưu trong thư mục riêng của phiên biên tập. Các đường đối chiếu trong bài dùng ảnh trang đã có trong kho.",
   "base_commit": "c12f96caaf982b24f81ba75f0056a996474a3704",
@@ -135,48 +135,38 @@
   "grade11_12_editorial_review": {
     "checked_at": "2026-12-01",
     "lessons": [
+      "l11-bac-ho-tuyen-quang",
       "l11-lang-xa",
       "l11-nghi-le-truyen-thong",
       "l11-van-hoc-trung-dai",
       "l12-bac-ho-ha-giang",
+      "l12-bao-hiem-an-sinh",
+      "l12-cac-nganh-dich-vu",
       "l12-chuan-bi-nghe-nghiep",
-      "l12-doi-moi-hoi-nhap"
+      "l12-dinh-huong-kinh-te",
+      "l12-doi-moi-hoi-nhap",
+      "l12-to-chuc-lanh-tho",
+      "l12-truyen-thong-que-huong"
     ],
     "source_units": [
       "HG11.1",
       "HG11.2",
       "HG12.1",
       "HG12.2",
+      "HG12.4",
+      "HG12.5",
       "HG12.6",
+      "HG12.7",
       "TQ11.1",
-      "TQ12.4"
+      "TQ11.2",
+      "TQ12.2",
+      "TQ12.3",
+      "TQ12.4",
+      "TQ12.5"
     ],
-    "figures": 29,
-    "questions": 21,
+    "figures": 88,
+    "questions": 39,
     "status": "editorial_review",
-    "source_note": "Đã phục hồi bốn sách từ Drive để đối chiếu trong thư mục làm việc riêng. Đã xác định bản TQ12 83 trang khớp ảnh đối chiếu GitHub. Bản TQ12 81 trang phân trang khác.",
-    "base_commit": "b5eebaad567b20f36489d36b469269289d0fe1dc",
-    "sources": [
-      {
-        "id": "HG11",
-        "pages": 124,
-        "sha256": "6802697dd4ab84e947084546cd59cf2c2ae265d9c9253e98cce33ad33d58b3d2"
-      },
-      {
-        "id": "TQ11",
-        "pages": 85,
-        "sha256": "02217e89bd8211ce50ca73a1ffcb0406c6a99f35be6de67438f83570ce3aab44"
-      },
-      {
-        "id": "HG12",
-        "pages": 96,
-        "sha256": "b3c1e1d2b67ba7ab22653b194024ab790f1104994b6db37a87f8bcbffeac2a20"
-      },
-      {
-        "id": "TQ12",
-        "pages": 83,
-        "sha256": "12f8d91758dbf98dcf1e6705bb1aaaba0b5c91a0bf26613f800c9b4591871900"
-      }
-    ]
+    "source_note": "Đã phục hồi bốn sách từ Drive để đối chiếu trong thư mục làm việc riêng. Đã xác định bản TQ12 83 trang khớp ảnh đối chiếu GitHub. Bản TQ12 81 trang phân trang khác."
   }
 }

@@ -1,0 +1,52 @@
+{
+  "questions": [
+    {
+      "id": "quiz-co-cau",
+      "type": "single",
+      "q": "Theo biểu đồ 4.1, tỉ trọng dịch vụ thay đổi thế nào từ 2020 đến 2022?",
+      "options": [
+        "Giữ ở 40%",
+        "Tăng từ 22% lên 24%",
+        "Giảm từ 32% xuống 30%"
+      ],
+      "answer": 0,
+      "source": "HG12, tr. 40",
+      "explain": "40% là tỉ trọng dịch vụ ở cả hai năm. Hai cặp còn lại thuộc công nghiệp và nông, lâm, thuỷ sản."
+    },
+    {
+      "id": "quiz-tran-du-lieu",
+      "type": "multiple",
+      "q": "Điều gì cần kiểm tra khi đoạn văn và biểu đồ lượt khách cho số khác nhau?",
+      "options": [
+        "Đơn vị của biểu đồ",
+        "Kỳ và phạm vi thu thập",
+        "Nguồn số liệu gốc",
+        "Chọn một giá trị rồi sửa thẳng số còn lại"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG12, tr. 44",
+      "explain": "Kiểm tra đơn vị, phạm vi và nguồn gốc trước khi đối chiếu."
+    },
+    {
+      "id": "quiz-kim-ngach",
+      "type": "tf",
+      "q": "Phân biệt định hướng và kết quả.",
+      "items": [
+        "78% trong hình 4.5 là tỉ trọng xuất khẩu.",
+        "Nghiên cứu tổ chức tuyến xe buýt là định hướng trong tài liệu.",
+        "Số 281,235 triệu USD là giá trị xuất khẩu riêng."
+      ],
+      "answer": [
+        "true",
+        "true",
+        "false"
+      ],
+      "source": "HG12, tr. 43, 50",
+      "explain": "Số 281,235 triệu USD là tổng kim ngạch, với hai thành phần xuất và nhập."
+    }
+  ]
+}

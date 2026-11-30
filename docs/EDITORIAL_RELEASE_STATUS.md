@@ -222,3 +222,9 @@ Lớp 10 hiện có 7 bài, 11/15 đơn vị nguồn, 83 hình và 30 câu luy�
 - Sáu bản mới có 29 hình cắt riêng và 21 câu tự luyện. Hồ sơ mỗi bài có ma trận tới từng trang PDF, tiêu chí bài nộp và ghi chú những dữ kiện cần giáo viên xác minh. Các tệp nguồn và bản OCR dùng trong thư mục biên tập riêng.
 - Kiểm thử sáu bản bằng trình dựng PHP trong Chromium ở chiều rộng 390 và 1.440 px. Đã kiểm tra đường dẫn đối chiếu, mục lục, ảnh, cỡ chữ, phản hồi và đặt lại tự luyện. Các trạng thái khách, lưu nháp, xung đột phiên bản và nộp bài được kiểm thử trên giao diện với phản hồi API mô phỏng. Chưa xác nhận quy trình nộp bài với tài khoản thật trên hệ thống triển khai.
 - Các mục mới trong registry ở trạng thái `editorial_review` và tắt kích hoạt. Cần giáo viên duyệt nội dung, đáp án và phạm vi sử dụng hình trước khi mở cho học sinh. Giao diện React/Supabase trên nhánh gốc chưa có đường vào trình dựng này hoặc quy trình nộp bài tương ứng.
+
+### Cập nhật phạm vi bản chờ duyệt
+
+Đã bổ sung Bác Hồ với Tuyên Quang, Định hướng phát triển kinh tế, Các ngành dịch vụ, Tổ chức lãnh thổ nông nghiệp và công nghiệp, Giữ gìn truyền thống tốt đẹp của quê hương và Bảo hiểm và chính sách an sinh xã hội. Tổng cộng có 12 bản mới bao phủ 14 đơn vị nguồn, 88 hình và 39 câu tự luyện. Tính cả bài mẫu Biến đổi khí hậu, phạm vi đạt 4/13 đơn vị lớp 11 và 12/14 đơn vị lớp 12.
+
+Cả 12 bản đã qua kiểm thử Chromium ở 390 và 1.440 px và kiểm thử tích hợp PHP/MariaDB trên máy cục bộ với tài khoản giả lập. Kiểm thử xác nhận chấm tự luyện, phân quyền lớp/khối, lưu nháp và nộp, xử lý hạn nộp và xung đột phiên bản, nhận xét của giáo viên được phân công, mở lại và nộp lại, cùng nhật ký thay đổi. Hosting máy chủ chưa được kiểm thử với tài khoản có quyền.

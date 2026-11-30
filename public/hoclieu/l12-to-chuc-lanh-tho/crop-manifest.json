@@ -1,0 +1,82 @@
+{
+  "items": [
+    {
+      "path": "assets/tq12-43-1.jpg",
+      "caption": "Hình 3.1. Trang trại cam hữu cơ ở Yên Lâm theo sách. Nguồn ảnh: Báo Tuyên Quang, theo bảng nguồn ảnh.",
+      "source": "TQ12",
+      "pdf": 43,
+      "bbox": [
+        62.3,
+        386,
+        270.7,
+        529.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-43-2.jpg",
+      "caption": "Hình 3.2. Trang trại lợn ở Đông Thọ theo sách. Nguồn ảnh: Sở Giáo dục và Đào tạo, theo bảng nguồn ảnh.",
+      "source": "TQ12",
+      "pdf": 43,
+      "bbox": [
+        282.9,
+        386,
+        490.4,
+        529.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-45-1.jpg",
+      "caption": "Hình 3.3. Vùng rau an toàn ở phường Hưng Thành theo sách (nay thuộc phường An Tường). Nguồn ảnh: Sở Giáo dục và Đào tạo, theo bảng nguồn ảnh.",
+      "source": "TQ12",
+      "pdf": 45,
+      "bbox": [
+        149.4,
+        404.2,
+        400.7,
+        562.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-47-1.jpg",
+      "caption": "Hình 3.4. Khu công nghiệp Long Bình An. Nguồn ảnh: Sở Giáo dục và Đào tạo, theo bảng nguồn ảnh.",
+      "source": "TQ12",
+      "pdf": 47,
+      "bbox": [
+        231.8,
+        155.1,
+        485.6,
+        315.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-47-2.jpg",
+      "caption": "Hình 3.5. Doanh nghiệp khu công nghiệp Long Bình An giới thiệu sản phẩm. Nguồn ảnh: Báo Tuyên Quang, theo bảng nguồn ảnh.",
+      "source": "TQ12",
+      "pdf": 47,
+      "bbox": [
+        231.6,
+        498,
+        485.4,
+        670.3
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-49-1.jpg",
+      "caption": "Hình 3.6. Doanh nghiệp giày da tại cụm công nghiệp Phúc Ứng. Nguồn ảnh: Báo Tuyên Quang, theo bảng nguồn ảnh.",
+      "source": "TQ12",
+      "pdf": 49,
+      "bbox": [
+        256.9,
+        413.4,
+        490.7,
+        569.4
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

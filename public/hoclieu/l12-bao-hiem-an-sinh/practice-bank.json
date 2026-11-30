@@ -1,0 +1,50 @@
+{
+  "questions": [
+    {
+      "id": "quiz-phan-biet",
+      "type": "single",
+      "q": "Khoản vay ưu đãi để phát triển sinh kế trong tình huống được xếp gần nhất với nhóm nào?",
+      "options": [
+        "Hỗ trợ giảm nghèo và sinh kế",
+        "Chi phí khám BHYT",
+        "Chế độ thai sản"
+      ],
+      "answer": 0,
+      "source": "TQ12, tr. 64",
+      "explain": "Trường hợp sử dụng tín dụng chính sách để chăn nuôi và trồng rừng."
+    },
+    {
+      "id": "quiz-doc-nguon",
+      "type": "tf",
+      "q": "Xác định điều kiện trước khi kết luận.",
+      "items": [
+        "Cần ghi năm và địa bàn khi so sánh chính sách.",
+        "Có thể dùng số cuộc gọi để khẳng định số nạn nhân.",
+        "Mức hưởng BHYT cần kiểm tra nhóm, phạm vi và cơ sở theo quy định."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "true"
+      ],
+      "source": "HG12, tr. 76, 81 · TQ12, tr. 63–65",
+      "explain": "Cuộc gọi khác số người. Quyền lợi và chỉ tiêu thống kê luôn có điều kiện và phạm vi."
+    },
+    {
+      "id": "quiz-trach-nhiem",
+      "type": "multiple",
+      "q": "Những hành động nào phù hợp khi làm sản phẩm tuyên truyền ở lớp?",
+      "options": [
+        "Ghi nguồn, ngày và nơi có thể hỏi",
+        "Giải thích quyền và nghĩa vụ theo nhóm",
+        "Đăng ảnh hồ sơ y tế của bạn để minh hoạ"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG12, tr. 82–83 · TQ12, tr. 65–68",
+      "explain": "Sản phẩm cần căn cứ dễ tra cứu và bảo vệ thông tin riêng."
+    }
+  ]
+}

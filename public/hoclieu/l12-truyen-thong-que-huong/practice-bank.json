@@ -1,0 +1,52 @@
+{
+  "questions": [
+    {
+      "id": "quiz-co-so",
+      "type": "single",
+      "q": "Theo bài, yếu tố nào giúp truyền thống được lưu truyền?",
+      "options": [
+        "Gia đình, giáo dục và sinh hoạt cộng đồng",
+        "Chỉ sự thay đổi địa giới hành chính",
+        "Chỉ các giải thi học sinh giỏi"
+      ],
+      "answer": 0,
+      "source": "TQ12, tr. 25–26",
+      "explain": "Truyền thống được tiếp nối qua nhiều môi trường như gia đình, giáo dục, lễ hội và giao tiếp."
+    },
+    {
+      "id": "quiz-hieu-hoc",
+      "type": "multiple",
+      "q": "Ví dụ nào được dùng trong mục hiếu học?",
+      "options": [
+        "Trường Thi Sách sau đổi thành Tân Trào",
+        "Dòng họ học tập",
+        "Kết quả thi học sinh giỏi năm học 2023–2024",
+        "Tuyến vận tải qua cửa khẩu"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "TQ12, tr. 36–37",
+      "explain": "Bài dùng các ví dụ về nhà trường, dòng họ và thành tích học tập."
+    },
+    {
+      "id": "quiz-di-san",
+      "type": "tf",
+      "q": "Đọc nhận định theo phạm vi tư liệu.",
+      "items": [
+        "Tập quán và giá trị có thể được truyền qua lễ hội.",
+        "54 giải trong tư liệu được ghi cho năm học 2023–2024.",
+        "Ảnh Then của một cộng đồng đủ để xác định phạm vi ghi danh cho toàn bộ di sản."
+      ],
+      "answer": [
+        "true",
+        "true",
+        "false"
+      ],
+      "source": "TQ12, tr. 25, 36, 38",
+      "explain": "Cần phân biệt ví dụ trong hình với phạm vi của hồ sơ ghi danh."
+    }
+  ]
+}

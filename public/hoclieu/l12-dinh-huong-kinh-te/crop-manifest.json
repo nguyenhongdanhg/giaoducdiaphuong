@@ -1,0 +1,69 @@
+{
+  "items": [
+    {
+      "path": "assets/hg12-55-1.jpg",
+      "caption": "Hình 5.1. Cửa khẩu quốc tế Thanh Thuỷ. Nguồn ảnh: Báo Hà Giang điện tử, theo bảng nguồn cuối sách.",
+      "source": "HG12",
+      "pdf": 55,
+      "bbox": [
+        248.7,
+        439.6,
+        490.5,
+        612.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-56-1.jpg",
+      "caption": "Hình 5.2. Hội chợ việc làm tại huyện Đồng Văn theo tư liệu. Nguồn ảnh: Báo Hà Giang điện tử, theo bảng nguồn cuối sách.",
+      "source": "HG12",
+      "pdf": 56,
+      "bbox": [
+        264.5,
+        456.3,
+        490.6,
+        623.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-59-1.jpg",
+      "caption": "Hình 5.3. Một buổi ngoại khoá lồng ghép chiếu tiểu phẩm tại trường ở huyện Yên Minh theo tư liệu. Nguồn ảnh: Báo Hà Giang điện tử, theo bảng nguồn cuối sách.",
+      "source": "HG12",
+      "pdf": 59,
+      "bbox": [
+        98.8,
+        64.1,
+        452.1,
+        285.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-59-2.jpg",
+      "caption": "Hình 5.4. Học sinh Trường THPT Xín Mần tham quan hướng nghiệp tại Trường Kinh tế và Quản trị Kinh doanh (Thái Nguyên). Nguồn ảnh: Báo Hà Giang điện tử, theo bảng nguồn cuối sách.",
+      "source": "HG12",
+      "pdf": 59,
+      "bbox": [
+        246.6,
+        328.4,
+        491.1,
+        502.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-60-1.jpg",
+      "caption": "Hình 5.5. Hội nghị tư vấn hướng nghiệp ở Trường THPT Hoàng Su Phì. Nguồn ảnh: Trang thông tin điện tử Sở Lao động – Thương binh và Xã hội tỉnh Hà Giang, theo bảng nguồn cuối sách.",
+      "source": "HG12",
+      "pdf": 60,
+      "bbox": [
+        247.7,
+        151,
+        491.9,
+        276.2
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

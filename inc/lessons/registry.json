@@ -2132,6 +2132,103 @@
       "enabled": false,
       "topic_id": "L11-nghile",
       "order": 1
+    },
+    {
+      "key": "l12-dinh-huong-kinh-te",
+      "grade": 12,
+      "group": "L12-dinhhuongkinhte",
+      "title": "Định hướng phát triển kinh tế Hà Giang đến năm 2030",
+      "asset_path": "/hoclieu/l12-dinh-huong-kinh-te/",
+      "renderer": "structured",
+      "replace_title_pattern": "Định hướng phát triển kinh tế Hà Giang đến năm 2030",
+      "source_units": [
+        "HG12.5"
+      ],
+      "review_status": "editorial_review",
+      "enabled": false,
+      "topic_id": "L12-dinhhuongkinhte",
+      "order": 1
+    },
+    {
+      "key": "l11-bac-ho-tuyen-quang",
+      "grade": 11,
+      "group": "L11-bacHo",
+      "title": "Bác Hồ với Tuyên Quang trong Cách mạng tháng Tám và kháng chiến",
+      "asset_path": "/hoclieu/l11-bac-ho-tuyen-quang/",
+      "renderer": "structured",
+      "replace_title_pattern": "Bác Hồ với Tuyên Quang trong Cách mạng tháng Tám và kháng chiến",
+      "source_units": [
+        "TQ11.2"
+      ],
+      "review_status": "editorial_review",
+      "enabled": false,
+      "topic_id": "L11-bacHo",
+      "order": 1
+    },
+    {
+      "key": "l12-cac-nganh-dich-vu",
+      "grade": 12,
+      "group": "L12-dichvu",
+      "title": "Giao thông vận tải, du lịch và thương mại",
+      "asset_path": "/hoclieu/l12-cac-nganh-dich-vu/",
+      "renderer": "structured",
+      "replace_title_pattern": "Giao thông vận tải, du lịch và thương mại",
+      "source_units": [
+        "HG12.4"
+      ],
+      "review_status": "editorial_review",
+      "enabled": false,
+      "topic_id": "L12-dichvu",
+      "order": 1
+    },
+    {
+      "key": "l12-to-chuc-lanh-tho",
+      "grade": 12,
+      "group": "L12-lanhthokinhte",
+      "title": "Tổ chức lãnh thổ nông nghiệp và công nghiệp",
+      "asset_path": "/hoclieu/l12-to-chuc-lanh-tho/",
+      "renderer": "structured",
+      "replace_title_pattern": "Tổ chức lãnh thổ nông nghiệp và công nghiệp",
+      "source_units": [
+        "TQ12.3"
+      ],
+      "review_status": "editorial_review",
+      "enabled": false,
+      "topic_id": "L12-lanhthokinhte",
+      "order": 1
+    },
+    {
+      "key": "l12-truyen-thong-que-huong",
+      "grade": 12,
+      "group": "L12-truyenthong",
+      "title": "Giữ gìn truyền thống tốt đẹp của quê hương",
+      "asset_path": "/hoclieu/l12-truyen-thong-que-huong/",
+      "renderer": "structured",
+      "replace_title_pattern": "Giữ gìn truyền thống tốt đẹp của quê hương",
+      "source_units": [
+        "TQ12.2"
+      ],
+      "review_status": "editorial_review",
+      "enabled": false,
+      "topic_id": "L12-truyenthong",
+      "order": 1
+    },
+    {
+      "key": "l12-bao-hiem-an-sinh",
+      "grade": 12,
+      "group": "L12-ansinh",
+      "title": "Bảo hiểm và chính sách an sinh xã hội",
+      "asset_path": "/hoclieu/l12-bao-hiem-an-sinh/",
+      "renderer": "structured",
+      "replace_title_pattern": "Bảo hiểm và chính sách an sinh xã hội",
+      "source_units": [
+        "HG12.7",
+        "TQ12.5"
+      ],
+      "review_status": "editorial_review",
+      "enabled": false,
+      "topic_id": "L12-ansinh",
+      "order": 1
     }
   ]
 }

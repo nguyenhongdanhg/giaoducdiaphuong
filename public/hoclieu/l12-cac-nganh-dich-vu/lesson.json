@@ -1,0 +1,655 @@
+{
+  "schema": 2,
+  "key": "l12-cac-nganh-dich-vu",
+  "grade": 12,
+  "title": "Giao thông vận tải, du lịch và thương mại",
+  "topic_id": "L12-dichvu",
+  "category": "",
+  "subtitle": "Đọc biểu đồ dịch vụ, phân tích mạng lưới và đánh giá định hướng phát triển.",
+  "review_status": "editorial_review",
+  "sources": [
+    {
+      "id": "HG12",
+      "unit": "HG12.4",
+      "title": "Tài liệu GDĐP Hà Giang cũ – Lớp 12",
+      "pages": "39–51",
+      "pdf": [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Phân tích vai trò, tình hình phát triển và định hướng của các ngành dịch vụ qua tư liệu Hà Giang. Liên hệ dịch vụ với kinh tế, xã hội và lựa chọn nghề nghiệp tại địa phương.",
+          "source": "HG12, tr. 39"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Chọn một dịch vụ em từng sử dụng. Nêu người sử dụng, mục đích và điều kiện để dịch vụ vận hành.",
+          "source": "HG12, tr. 39"
+        }
+      ]
+    },
+    {
+      "id": "kham-pha",
+      "title": "2. Vai trò và cơ cấu",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "vai-tro",
+          "type": "p",
+          "text": "Dịch vụ giúp lưu chuyển hàng hoá, liên kết sản xuất, tạo việc làm và cải thiện khả năng tiếp cận thị trường. Địa hình cao và chia cắt, điểm dân cư phân tán làm giao thông có vai trò đặc biệt. Nguồn nêu giao thông, du lịch, thương mại và bưu chính viễn thông, rồi đi sâu ba ngành đầu. Việc sử dụng tài nguyên và bảo vệ môi trường phụ thuộc vào cách tổ chức dịch vụ.",
+          "source": "HG12, tr. 39–40"
+        },
+        {
+          "id": "bieu-do-co-cau",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg12-40-1.jpg",
+              "caption": "Hình 4.1. Cơ cấu kinh tế Hà Giang năm 2020 và 2022. Nguồn số liệu: Cục Thống kê Hà Giang. Bảng nguồn ảnh ghi Báo Hà Giang điện tử.",
+              "source": "HG12",
+              "pdf": 40,
+              "bbox": [
+                84.5,
+                65.2,
+                471.1,
+                208.7
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "so-lieu-co-cau",
+          "type": "table",
+          "head": [
+            "Thành phần",
+            "2020",
+            "2022"
+          ],
+          "rows": [
+            [
+              "Nông, lâm, thuỷ sản",
+              "32%",
+              "30%"
+            ],
+            [
+              "Công nghiệp và xây dựng",
+              "22%",
+              "24%"
+            ],
+            [
+              "Dịch vụ",
+              "40%",
+              "40%"
+            ],
+            [
+              "Thuế sản phẩm trừ trợ cấp sản phẩm",
+              "6%",
+              "6%"
+            ]
+          ],
+          "source": "HG12, tr. 40"
+        },
+        {
+          "id": "doc-co-cau",
+          "type": "question",
+          "text": "So sánh tỉ trọng của bốn thành phần. Nếu tỉ trọng dịch vụ giữ nguyên, cần thêm dữ liệu gì để biết giá trị dịch vụ có tăng hay không?",
+          "source": "HG12, tr. 39–40"
+        }
+      ]
+    },
+    {
+      "id": "giao-thong",
+      "title": "3. Giao thông vận tải",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "tuyen-duong",
+          "type": "table",
+          "head": [
+            "Tuyến theo nguồn",
+            "Vai trò và phạm vi"
+          ],
+          "rows": [
+            [
+              "Quốc lộ 2",
+              "Kết nối các địa bàn Vĩnh Phúc, Phú Thọ, Tuyên Quang theo địa giới nguồn và tới cửa khẩu Thanh Thuỷ."
+            ],
+            [
+              "Quốc lộ 279",
+              "Nguồn ghi 72 km trong địa bàn Hà Giang, gồm đoạn Việt Vinh – Nghĩa Đô và Pắc Há – Liên Hiệp."
+            ],
+            [
+              "Quốc lộ 34",
+              "Nối Hà Giang với Cao Bằng, nguồn ghi khoảng 260 km toàn tuyến. Địa hình, điều kiện sông suối và mùa mưa làm tăng nguy cơ gián đoạn."
+            ],
+            [
+              "Hệ thống quốc lộ 4 và 4C",
+              "Nhiều nhánh dọc biên giới phía Bắc. Sách ghi 4C dài khoảng 185 km, nối vùng trung tâm Hà Giang qua Quản Bạ, Yên Minh, Đồng Văn, Mèo Vạc tới Bảo Lâm. Tư liệu liên hệ lịch sử Con đường Hạnh Phúc."
+            ],
+            [
+              "Đường tỉnh, cửa khẩu và nông thôn",
+              "Ví dụ 176, 177, 178, 183, 184 và các tuyến đến Thanh Thuỷ, Săm Pun, Xín Mần, Nghĩa Thuận, Bạch Đích, Phó Bảng."
+            ]
+          ],
+          "source": "HG12, tr. 41–42"
+        },
+        {
+          "id": "van-chuyen",
+          "type": "p",
+          "text": "Với vận chuyển hành khách năm 2022, sách nêu 101.506 chuyến liên tỉnh và 1.944 chuyến hợp đồng. Mô tả hình thức vận tải và nhận định về xe buýt, xe du lịch thuộc bối cảnh nguồn. Đoạn này không cho khối lượng vận chuyển hàng hoá.",
+          "source": "HG12, tr. 42"
+        },
+        {
+          "id": "phan-tich-tuyen",
+          "type": "question",
+          "text": "Chọn một tuyến, nêu điểm kết nối, đối tượng sử dụng, vai trò và khó khăn trong điều kiện địa hình, thiên tai. Ghi chú địa danh theo thời kỳ.",
+          "source": "HG12, tr. 42"
+        },
+        {
+          "id": "dinh-huong-giao-thong",
+          "type": "p",
+          "text": "Các hướng gồm cao tốc Tuyên Quang – Hà Giang (CT.15), kết nối Hà Nội – Lào Cai (CT.12), các đoạn quốc lộ 4, 280 và 2C, đấu nối mạng lưới quốc gia với đường địa phương. Sách nêu cải tạo đường tỉnh, như ĐT 177, bến xe, đường đô thị và đường biên giới. Các ý về sân bay, tuyến thuỷ Bắc Mê – Na Hang, xe buýt và thiết bị điều tiết là nội dung định hướng hoặc nghiên cứu trong tài liệu.",
+          "source": "HG12, tr. 42–43"
+        },
+        {
+          "id": "anh-cau",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg12-43-1.jpg",
+              "caption": "Hình 4.2. Thi công cầu thuộc tuyến cao tốc Tuyên Quang – Hà Giang, đoạn Tân Quang theo sách, năm 2024. Nguồn ảnh: Báo Hà Giang điện tử.",
+              "source": "HG12",
+              "pdf": 43,
+              "bbox": [
+                100.5,
+                65.3,
+                444.7,
+                244.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "vai-tro-giao-thong",
+          "type": "question",
+          "text": "So sánh lợi ích của cải tạo đường tỉnh và tăng kết nối liên vùng. Chỉ ra bằng chứng cần có để đánh giá tiến độ và an toàn của một dự án.",
+          "source": "HG12, tr. 43"
+        }
+      ]
+    },
+    {
+      "id": "du-lich",
+      "title": "4. Du lịch",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "tai-nguyen",
+          "type": "p",
+          "text": "Địa hình, hang động, sông, hồ, hệ sinh thái rừng, khoáng nóng và di sản địa chất tạo tiềm năng du lịch sinh thái, nghỉ dưỡng và trải nghiệm. Sách nêu bản sắc cộng đồng và Công viên địa chất toàn cầu UNESCO Cao nguyên đá Đồng Văn. Khi mô tả tài nguyên, phân biệt giá trị cảnh quan, điều kiện khai thác và trách nhiệm bảo tồn.",
+          "source": "HG12, tr. 43–44"
+        },
+        {
+          "id": "bieu-do-khach",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg12-44-1.jpg",
+              "caption": "Hình 4.3. Lượt khách du lịch 2019–2024. Nguồn số liệu theo chú thích: Sở Văn hoá, Thể thao và Du lịch Hà Giang. Bảng nguồn ảnh ghi Báo Hà Giang điện tử.",
+              "source": "HG12",
+              "pdf": 44,
+              "bbox": [
+                77.8,
+                284.3,
+                476.2,
+                483.8
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "so-lieu-khach",
+          "type": "table",
+          "head": [
+            "Năm",
+            "Tổng lượt trên hình, triệu",
+            "Tổng lượt trong đoạn văn, triệu",
+            "Doanh thu ước, nghìn tỉ đồng"
+          ],
+          "rows": [
+            [
+              "2019",
+              "1,4",
+              "Không nêu",
+              "Không nêu"
+            ],
+            [
+              "2020",
+              "1,5",
+              "Không nêu",
+              "Không nêu"
+            ],
+            [
+              "2021",
+              "0,9",
+              "Không nêu",
+              "Không nêu"
+            ],
+            [
+              "2022",
+              "2,26",
+              "Khoảng 2,27",
+              "4,5"
+            ],
+            [
+              "2023",
+              "3,01",
+              "Hơn 3",
+              "7,1"
+            ],
+            [
+              "2024",
+              "3,29",
+              "3,28",
+              "8,1"
+            ]
+          ],
+          "source": "HG12, tr. 44"
+        },
+        {
+          "id": "khac-biet-bieu-do",
+          "type": "source_note",
+          "text": "Nhãn quốc tế và nội địa theo hình lần lượt là 0,23/1,18 (2019), 0,7/1,43 (2020), 0,04/0,9 (2021), 0,71/2,2 (2022), 0,3/2,71 (2023), 0,4/2,89 (2024), tính theo triệu lượt. Một số nhãn không cộng khớp tổng và không khớp đoạn văn. Ví dụ, đoạn văn ghi khoảng 71 nghìn quốc tế năm 2022 trong khi hình ghi 0,71 triệu. Đoạn văn năm 2024 ghi 400.340 lượt quốc tế và 2,86 triệu nội địa. Giữ tách hai cách ghi, chưa dùng để tính tăng trưởng hoặc chấm đáp án sai khác.",
+          "source": "HG12, tr. 44"
+        },
+        {
+          "id": "doc-du-lich",
+          "type": "question",
+          "text": "Nhận xét xu hướng theo tổng lượt và doanh thu. Chọn một cặp số khác nhau giữa hình và đoạn văn, nêu nguồn thống kê cần tìm để xác minh.",
+          "source": "HG12, tr. 44"
+        },
+        {
+          "id": "luu-tru-nhan-luc",
+          "type": "p",
+          "text": "Cuối năm 2024, sách ghi 1.005 cơ sở lưu trú, tăng 84 so với 2023. Có 27 khách sạn một sao, 20 hai sao, 2 ba sao, 70 khách sạn đạt tiêu chuẩn và nhiều nhà nghỉ, homestay. Cụm bốn sao thiếu số lượng rõ. Nguồn ghi khoảng 12.000 lao động du lịch, 6.000 trực tiếp, và 55 lớp cho 2.075 lượt học từ đề án triển khai năm 2017, chưa ghi điểm kết thúc. Nội dung gồm lễ tân, buồng, bàn, bar, tiếng Anh, vận tải khách, quản lý lưu trú và quảng bá số.",
+          "source": "HG12, tr. 45"
+        },
+        {
+          "id": "nhom-san-pham",
+          "type": "table",
+          "head": [
+            "Sản phẩm",
+            "Ví dụ và cách đọc"
+          ],
+          "rows": [
+            [
+              "Cộng đồng",
+              "Chương trình 2021–2025 nêu 40 làng được đầu tư, 16 làng được công nhận tiêu biểu và 8 làng có OCOP 3–4 sao theo sách. Ví dụ Nặm Đăm, Lô Lô Chải, Lũng Cẩm Trên, thôn Tha, Pả Vi Hạ, Nậm Hồng, Bản Lạn, Nà Ràng, Quảng Hạ. Phụ chú danh mục ở trang 45 cần đối chiếu tiêu chí và số lượng với hồ sơ."
+            ],
+            [
+              "Văn hoá",
+              "Theo sách, đến 31/12/2024 có 61 di tích xếp hạng, 33 cấp quốc gia, 28 cấp tỉnh, 3 bảo vật quốc gia và 32 di sản phi vật thể trong danh mục quốc gia. Thực hành Then là ví dụ di sản phi vật thể."
+            ],
+            [
+              "Sinh thái và nghỉ dưỡng",
+              "Trải nghiệm canh tác, chè Shan Tuyết, cam và hệ sinh thái. Sách nêu bốn đề án 2024–2030 tại Tây Côn Lĩnh, Phong Quang, Du Già – Cao nguyên đá Đồng Văn, Bát Đại Sơn."
+            ],
+            [
+              "Thể thao",
+              "Ví dụ chèo thuyền, chạy trên Con đường Hạnh Phúc và trình diễn dù lượn. Tìm điều kiện tổ chức và an toàn theo đơn vị có thẩm quyền."
+            ],
+            [
+              "Biên giới, mua sắm và ẩm thực",
+              "Kết nối Thanh Thuỷ – Thiên Bảo, Săm Pun – Điền Bồng, chợ phiên, thổ cẩm, chạm bạc, chè và mật ong. Sách nêu ba món được vinh danh ngày 29/9/2023: cá bỗng, cháo ấu tẩu và phở ngô."
+            ]
+          ],
+          "source": "HG12, tr. 45–48"
+        },
+        {
+          "id": "anh-du-luon",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg12-47-1.jpg",
+              "caption": "Hình 4.4. Trình diễn dù lượn tại thôn Sang Phàng, xã Đông Hà theo sách (địa bàn xã Đông Hà nay thuộc xã Lùng Tám). Nguồn ảnh: Báo Hà Giang điện tử.",
+              "source": "HG12",
+              "pdf": 47,
+              "bbox": [
+                289.7,
+                497,
+                491.7,
+                645.2
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doi-chieu-then",
+          "type": "updated_evidence",
+          "title": "Tên hồ sơ quốc tế của thực hành Then",
+          "text": "UNESCO ghi danh thực hành Then của các nhóm dân tộc Tày, Nùng và Thái ở Việt Nam. Sách dùng tên rút gọn khi nêu dẫn chứng Hà Giang.",
+          "source_url": "https://ich.unesco.org/en/Decisions/14.COM/10.b.42",
+          "source_name": "UNESCO · Quyết định 14.COM 10.b.42",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "id": "doi-chieu-dia-danh",
+          "type": "updated_evidence",
+          "title": "Đối chiếu địa bàn ảnh",
+          "text": "Địa bàn Đông Hà trước sắp xếp nay thuộc xã Lùng Tám. Tân Quang là tên xã mới hình thành từ Tân Thành (huyện Bắc Quang), Tân Lập và Tân Quang. Chú thích công trình giữ mốc thời gian của ảnh.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Ủy ban Thường vụ Quốc hội · Nghị quyết 1684/NQ-UBTVQH15",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "id": "dinh-huong-du-lich",
+          "type": "p",
+          "text": "Các hướng gồm du lịch cộng đồng và văn hoá, du lịch địa chất và sinh thái, đầu tư chất lượng dịch vụ, chuỗi nông sản, quảng bá số và liên kết trong nước, quốc tế. Sách nêu Cao nguyên đá Đồng Văn, ruộng bậc thang Hoàng Su Phì và làng cộng đồng trong nhóm dự án ưu tiên. Xem xét lợi ích địa phương cùng tác động môi trường và văn hoá.",
+          "source": "HG12, tr. 48–49"
+        },
+        {
+          "id": "san-pham-em-biet",
+          "type": "question",
+          "text": "Nêu một sản phẩm địa phương thuộc một trong các nhóm. Chọn một món trong ví dụ và mô tả ý nghĩa ẩm thực dựa trên tư liệu. Với dịch vụ trải nghiệm, giải thích điều kiện để tổ chức an toàn và tôn trọng cộng đồng.",
+          "source": "HG12, tr. 45, 48"
+        }
+      ]
+    },
+    {
+      "id": "thuong-mai",
+      "title": "5. Thương mại",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "noi-thuong",
+          "type": "p",
+          "text": "Cuối năm 2021, sách ghi 261 doanh nghiệp thương mại với 2.649 lao động, tăng 15 doanh nghiệp so với 2020. Năm 2022, sách ghi hơn 11,6 nghìn tỉ đồng bán lẻ hàng hoá và 173 chợ, cùng hệ thống siêu thị và trung tâm thương mại. Mức tăng 68% so với 2021 trong sách cần kiểm tra phạm vi và dãy thống kê.",
+          "source": "HG12, tr. 49"
+        },
+        {
+          "id": "ngoai-thuong",
+          "type": "p",
+          "text": "Hoạt động cửa khẩu gắn với thông quan, đối thoại doanh nghiệp, hợp tác với Vân Nam và Quảng Tây, mở chợ biên giới, các cặp Xín Mần – Đô Long và Thanh Thuỷ – Thiên Bảo, cùng sự kiện xúc tiến thương mại ở Malipo năm 2023. Mặt hàng xuất khẩu nguồn nêu gồm chè, sắn thái lát và quặng, hàng nhập gồm quả tươi, hàng tiêu dùng, phân bón.",
+          "source": "HG12, tr. 49–50"
+        },
+        {
+          "id": "bieu-do-kim-ngach",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg12-50-1.jpg",
+              "caption": "Hình 4.5. Tổng kim ngạch xuất nhập khẩu Hà Giang năm 2023. Nguồn hình: Trang thông tin điện tử Sở Giao thông vận tải tỉnh Hà Giang theo bảng nguồn cuối sách.",
+              "source": "HG12",
+              "pdf": 50,
+              "bbox": [
+                83.6,
+                214.5,
+                472.7,
+                417.1
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "kim-ngach",
+          "type": "p",
+          "text": "Ước kim ngạch năm 2023 là 281,235 triệu USD theo sách, gấp 3,3 lần cùng kỳ và vượt 22,3% chỉ tiêu kế hoạch như tài liệu ghi. Biểu đồ thể hiện tỉ trọng xuất khẩu 78% và nhập khẩu 22%. Phân biệt tỉ trọng, giá trị tổng và mức vượt chỉ tiêu.",
+          "source": "HG12, tr. 50"
+        },
+        {
+          "id": "dinh-huong-thuong-mai",
+          "type": "p",
+          "text": "Các hướng gồm đầu tư và đổi mới quản lý chợ gắn với vệ sinh, hợp tác và đối thoại biên giới, hệ thống cảnh báo và dự báo thị trường, hội chợ, triển lãm và kết nối kênh phân phối. Phân tích một thuận lợi và một trở ngại theo thời điểm cụ thể.",
+          "source": "HG12, tr. 50–51"
+        },
+        {
+          "id": "thach-thuc-thuong-mai",
+          "type": "question",
+          "text": "Chọn một ví dụ nội thương và một ví dụ ngoại thương để giải thích khó khăn hoặc cơ hội. Nêu thông tin cần xác minh khi đưa ra nhận xét về thời điểm hiện nay.",
+          "source": "HG12, tr. 49–51"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "6. Luyện tập",
+      "icon": "quiz",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "luyen-tap",
+          "type": "question",
+          "text": "Dùng hai dẫn chứng có mốc thời gian để phân tích chuyển biến giao thông và du lịch. Giải thích một khó khăn thương mại và phân biệt bằng chứng đã có với kết luận cần thêm căn cứ.",
+          "source": "HG12, tr. 51"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "7. Vận dụng",
+      "icon": "pencil",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "bang-nghe",
+          "type": "question",
+          "text": "Tìm yêu cầu của một nghề dịch vụ. Lập bảng nhiệm vụ, kỹ năng, điều kiện học tập hoặc an toàn, bằng chứng về năng lực của em và việc cần rèn.",
+          "source": "HG12, tr. 51"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-co-cau",
+      "type": "single",
+      "q": "Theo biểu đồ 4.1, tỉ trọng dịch vụ thay đổi thế nào từ 2020 đến 2022?",
+      "options": [
+        "Giữ ở 40%",
+        "Tăng từ 22% lên 24%",
+        "Giảm từ 32% xuống 30%"
+      ],
+      "answer": 0,
+      "source": "HG12, tr. 40",
+      "explain": "40% là tỉ trọng dịch vụ ở cả hai năm. Hai cặp còn lại thuộc công nghiệp và nông, lâm, thuỷ sản."
+    },
+    {
+      "id": "quiz-tran-du-lieu",
+      "type": "multiple",
+      "q": "Điều gì cần kiểm tra khi đoạn văn và biểu đồ lượt khách cho số khác nhau?",
+      "options": [
+        "Đơn vị của biểu đồ",
+        "Kỳ và phạm vi thu thập",
+        "Nguồn số liệu gốc",
+        "Chọn một giá trị rồi sửa thẳng số còn lại"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG12, tr. 44",
+      "explain": "Kiểm tra đơn vị, phạm vi và nguồn gốc trước khi đối chiếu."
+    },
+    {
+      "id": "quiz-kim-ngach",
+      "type": "tf",
+      "q": "Phân biệt định hướng và kết quả.",
+      "items": [
+        "78% trong hình 4.5 là tỉ trọng xuất khẩu.",
+        "Nghiên cứu tổ chức tuyến xe buýt là định hướng trong tài liệu.",
+        "Số 281,235 triệu USD là giá trị xuất khẩu riêng."
+      ],
+      "answer": [
+        "true",
+        "true",
+        "false"
+      ],
+      "source": "HG12, tr. 43, 50",
+      "explain": "Số 281,235 triệu USD là tổng kim ngạch, với hai thành phần xuất và nhập."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ khảo sát một dịch vụ ở địa phương",
+    "prompt": "Nộp một hồ sơ chọn giao thông, du lịch hoặc thương mại. Dùng một bảng hay biểu đồ, ghi phạm vi và mốc, phân tích hai tác động, chỉ ra một dữ kiện cần xác minh. Kèm bảng yêu cầu nghề và kế hoạch rèn luyện cá nhân.",
+    "source": "HG12, tr. 39–51",
+    "rubric": "Dữ kiện, nguồn và đơn vị (4 điểm). Phân tích và kiểm chứng (4 điểm). Liên hệ nghề nghiệp rõ (2 điểm). Giáo viên đánh giá."
+  },
+  "hero": {
+    "path": "assets/hg12-43-1.jpg",
+    "caption": "Hình 4.2. Thi công cầu thuộc tuyến cao tốc Tuyên Quang – Hà Giang, đoạn Tân Quang theo sách, năm 2024. Nguồn ảnh: Báo Hà Giang điện tử.",
+    "source": "HG12",
+    "pdf": 43,
+    "bbox": [
+      100.5,
+      65.3,
+      444.7,
+      244.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG12.4",
+      "source_activity": "HG12, tr. 39 · Mục tiêu, mở đầu và vai trò",
+      "target": "vai-tro",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "HG12, tr. 40 · Cơ cấu và tác động kinh tế xã hội",
+      "target": "so-lieu-co-cau",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "HG12, tr. 41 · Quốc lộ, mạng lưới và địa bàn",
+      "target": "tuyen-duong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "HG12, tr. 42 · Tuyến khác, số chuyến, định hướng",
+      "target": "van-chuyen",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "HG12, tr. 43 · Ảnh thi công, phương thức vận tải và câu hỏi",
+      "target": "anh-cau",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "HG12, tr. 44 · Tài nguyên, biểu đồ lượt khách và khác biệt",
+      "target": "khac-biet-bieu-do",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "HG12, tr. 45 · Lưu trú, lao động, danh mục làng",
+      "target": "luu-tru-nhan-luc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "HG12, tr. 46 · Di tích, đề án sinh thái và trải nghiệm",
+      "target": "nhom-san-pham",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "HG12, tr. 47 · Thể thao, biên giới, chợ và ảnh dù lượn",
+      "target": "anh-du-luon",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "HG12, tr. 48 · Ẩm thực, thương hiệu, hợp tác",
+      "target": "dinh-huong-du-lich",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "HG12, tr. 49 · Nội thương, đối thoại và thông quan",
+      "target": "noi-thuong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "HG12, tr. 50 · Kim ngạch, biểu đồ, hàng hoá, hướng đầu tư",
+      "target": "kim-ngach",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "HG12, tr. 51 · Thị trường, luyện tập, bảng tiêu chí nghề",
+      "target": "bang-nghe",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "additional_sources": [
+    {
+      "title": "Nghị quyết 1684/NQ-UBTVQH15",
+      "agency": "Ủy ban Thường vụ Quốc hội",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+      "checked_at": "2026-12-01",
+      "scope": "Khoản 61 và 78 Điều 1 về Đông Hà và Tân Quang"
+    },
+    {
+      "title": "Quyết định 14.COM 10.b.42",
+      "agency": "UNESCO",
+      "url": "https://ich.unesco.org/en/Decisions/14.COM/10.b.42",
+      "checked_at": "2026-12-01",
+      "scope": "Tên và phạm vi ghi danh thực hành Then"
+    },
+    {
+      "title": "Công viên địa chất toàn cầu Cao nguyên đá Đồng Văn",
+      "agency": "UNESCO",
+      "url": "https://www.unesco.org/en/iggp/dong-van-karst-plateau-unesco-global-geopark",
+      "checked_at": "2026-12-01",
+      "scope": "Hồ sơ công viên địa chất và đặc trưng cảnh quan"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập chờ duyệt chuyên môn và đáp án.",
+    "Biểu đồ và đoạn văn về du lịch không đồng nhất ở một số nhãn, có nguồn đối chiếu theo trang. Không sửa bằng suy đoán.",
+    "Cụm “4 sao” và số chợ, doanh thu, địa điểm lưu trú thuộc dữ liệu trong sách. Những chỗ thiếu mốc hoặc khác nhau cần kiểm tra trước khi dùng làm hiện trạng."
+  ]
+}

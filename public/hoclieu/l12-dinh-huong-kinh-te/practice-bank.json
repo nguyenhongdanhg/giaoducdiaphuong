@@ -1,0 +1,52 @@
+{
+  "questions": [
+    {
+      "id": "quiz-gdp",
+      "type": "single",
+      "q": "Mức 7,09% theo thông cáo trong bài thuộc chỉ tiêu nào?",
+      "options": [
+        "Tăng GDP Việt Nam năm 2024 so với năm trước",
+        "Tăng GRDP Hà Giang năm 2024",
+        "Mục tiêu thu nhập năm 2030"
+      ],
+      "answer": 0,
+      "source": "HG12, tr. 54",
+      "explain": "Thông cáo của Tổng cục Thống kê nêu GDP cả nước năm 2024, trong lần công bố ước tính."
+    },
+    {
+      "id": "quiz-dinh-huong",
+      "type": "multiple",
+      "q": "Sách nhấn mạnh những nhóm định hướng nào?",
+      "options": [
+        "Kết nối hạ tầng và cửa khẩu",
+        "Nông nghiệp gắn với du lịch và bản sắc",
+        "Đào tạo, kết nối việc làm và tạo sinh kế",
+        "Xác định mọi hạng mục đã hoàn thành"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG12, tr. 55–56",
+      "explain": "Ba nhóm thuộc định hướng phát triển. Tiến độ thực hiện cần nguồn riêng."
+    },
+    {
+      "id": "quiz-huong-nghiep",
+      "type": "tf",
+      "q": "Đọc ví dụ về hoạt động hướng nghiệp.",
+      "items": [
+        "Phiên giao dịch việc làm giúp tiếp cận thông tin tuyển dụng.",
+        "Chuyến tham quan trường có thể giúp kiểm tra điều kiện học và trải nghiệm.",
+        "Một ví dụ thu nhập trong sách đủ để bảo đảm mọi học sinh sẽ đạt mức đó."
+      ],
+      "answer": [
+        "true",
+        "true",
+        "false"
+      ],
+      "source": "HG12, tr. 56–60",
+      "explain": "Các hoạt động giúp tìm hiểu lựa chọn. Thu nhập thay đổi theo công việc, kỳ và điều kiện cụ thể."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "questions": [
+    {
+      "id": "quiz-quoc-dan",
+      "type": "single",
+      "q": "Đình Tân Trào gắn với sự kiện nào ngày 16–17/8/1945?",
+      "options": [
+        "Quốc dân Đại hội",
+        "Đại hội II của Đảng",
+        "Đại hội thống nhất Việt Minh – Liên Việt"
+      ],
+      "answer": 0,
+      "source": "TQ11, tr. 22",
+      "explain": "Quốc dân Đại hội họp ở đình Tân Trào trong hai ngày 16–17/8/1945."
+    },
+    {
+      "id": "quiz-can-cu",
+      "type": "multiple",
+      "q": "Yếu tố nào trong bài giúp xây dựng căn cứ địa?",
+      "options": [
+        "Địa hình và khả năng liên lạc",
+        "Hỗ trợ của nhân dân",
+        "Nguồn lương thực và vật liệu dựng lán",
+        "Quy mô chợ đêm hiện nay"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "TQ11, tr. 18, 23–24",
+      "explain": "Vị trí, thông tin liên lạc và tiếp tế là những căn cứ được nêu trong tư liệu lịch sử."
+    },
+    {
+      "id": "quiz-hai-giai-doan",
+      "type": "tf",
+      "q": "Phân biệt hai thời kỳ và dữ liệu địa danh.",
+      "items": [
+        "Khu giải phóng Việt Bắc được thành lập năm 1945.",
+        "Làng Sảo là địa điểm trong giai đoạn kháng chiến từ năm 1947.",
+        "Các tên huyện ghi trong bảng tự động trở thành tên xã hiện nay."
+      ],
+      "answer": [
+        "true",
+        "true",
+        "false"
+      ],
+      "source": "TQ11, tr. 20, 25–27",
+      "explain": "Đối chiếu theo mốc lịch sử và điều khoản sắp xếp riêng cho mỗi địa bàn."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "questions": [
+    {
+      "id": "quiz-trang-trai-2020",
+      "type": "single",
+      "q": "Theo bảng toàn tỉnh 2020, nhóm nào có nhiều trang trại nhất?",
+      "options": [
+        "Trồng trọt",
+        "Chăn nuôi",
+        "Lâm nghiệp"
+      ],
+      "answer": 0,
+      "source": "TQ12, tr. 41",
+      "explain": "Trồng trọt có 229 trong tổng 378 trang trại theo bảng."
+    },
+    {
+      "id": "quiz-quy-hoach",
+      "type": "tf",
+      "q": "Phân biệt phạm vi và trạng thái.",
+      "items": [
+        "Sơn Nam được ghi nghiên cứu thành lập trong phương án cụm công nghiệp.",
+        "Diện tích dự kiến trong bảng là đo đạc đã chốt ranh giới cuối cùng.",
+        "Bảng năm 2022 ghi năm địa bàn theo phạm vi thống kê nguồn."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "true"
+      ],
+      "source": "TQ12, tr. 47–51",
+      "explain": "Phương án và số liệu theo phạm vi tài liệu. Ranh giới cần quy hoạch chi tiết."
+    },
+    {
+      "id": "quiz-tieu-chi",
+      "type": "multiple",
+      "q": "Thông tin nào phù hợp để so sánh hai mô hình sản xuất?",
+      "options": [
+        "Loại sản phẩm và quy mô",
+        "Mối liên kết với thị trường",
+        "Hiện trạng xử lý tác động môi trường",
+        "Chỉ tên khu hoặc cụm"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "TQ12, tr. 40–50",
+      "explain": "Các yếu tố cho thấy quy mô, liên kết và điều kiện hoạt động của từng mô hình."
+    }
+  ]
+}

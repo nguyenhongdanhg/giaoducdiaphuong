@@ -1,0 +1,173 @@
+{
+  "items": [
+    {
+      "path": "assets/hg12-73-1.jpg",
+      "caption": "Hình 7.1 phần mở đầu. Điểm truyền thông chính sách bảo hiểm. Nguồn: sách GDĐP Hà Giang cũ.",
+      "source": "HG12",
+      "pdf": 73,
+      "bbox": [
+        68.1,
+        416.1,
+        233.6,
+        528.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-73-2.jpg",
+      "caption": "Hình 7.2 phần mở đầu. Hội chợ việc làm. Nguồn: sách GDĐP Hà Giang cũ.",
+      "source": "HG12",
+      "pdf": 73,
+      "bbox": [
+        307.1,
+        416.1,
+        472.6,
+        527.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-73-3.jpg",
+      "caption": "Hình 7.3 phần mở đầu. Hoạt động tư vấn, chăm sóc sức khoẻ. Nguồn: sách GDĐP Hà Giang cũ.",
+      "source": "HG12",
+      "pdf": 73,
+      "bbox": [
+        68.1,
+        556.1,
+        233.6,
+        670.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-73-4.jpg",
+      "caption": "Hình 7.4 phần mở đầu. Đoàn tới địa điểm tưởng niệm. Nguồn: sách GDĐP Hà Giang cũ.",
+      "source": "HG12",
+      "pdf": 73,
+      "bbox": [
+        308.1,
+        556.1,
+        473.6,
+        671
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-74-1.jpg",
+      "caption": "Hình 7.1 phần kiến thức. Sơ đồ bốn trụ cột an sinh xã hội theo sách Hà Giang.",
+      "source": "HG12",
+      "pdf": 74,
+      "bbox": [
+        241.4,
+        318.4,
+        498.7,
+        666.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-78-1.jpg",
+      "caption": "Hình 7.2. Hỗ trợ sinh kế ở xã Thuận Hoà, theo sách Hà Giang.",
+      "source": "HG12",
+      "pdf": 78,
+      "bbox": [
+        114.5,
+        67.8,
+        432.4,
+        279.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-78-2.jpg",
+      "caption": "Hình 7.3. Trao học bổng tại huyện Xín Mần, năm 2023 theo sách Hà Giang.",
+      "source": "HG12",
+      "pdf": 78,
+      "bbox": [
+        99.2,
+        456.5,
+        452.5,
+        654.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-80-1.jpg",
+      "caption": "Hình 7.4. Dâng hương tại Đài hương 468, địa bàn Thanh Thuỷ theo sách Hà Giang.",
+      "source": "HG12",
+      "pdf": 80,
+      "bbox": [
+        98.7,
+        64.8,
+        452,
+        300.2
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-81-1.jpg",
+      "caption": "Hình 7.5. Hoạt động vẽ tranh về bảo vệ bản thân trước bạo lực tinh thần, theo sách Hà Giang.",
+      "source": "HG12",
+      "pdf": 81,
+      "bbox": [
+        138.2,
+        140.4,
+        420.8,
+        328.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-62-1.jpg",
+      "caption": "Hình 5.1. Hoạt động hỗ trợ nhà ở người có công ở địa bàn Hoàng Khai theo sách. Nguồn ảnh: Trang thông tin điện tử Sở Lao động, Thương binh và Xã hội tỉnh Tuyên Quang.",
+      "source": "TQ12",
+      "pdf": 62,
+      "bbox": [
+        139.7,
+        403.3,
+        411.5,
+        571.3
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-63-1.jpg",
+      "caption": "Hình 5.2. Trao đổi, hướng dẫn hộ vay vốn ở địa bàn Bình Yên theo sách. Ảnh: Thu Huyền.",
+      "source": "TQ12",
+      "pdf": 63,
+      "bbox": [
+        139.6,
+        352.1,
+        413,
+        506.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-64-1.jpg",
+      "caption": "Hình 5.3. Truyền thông chính sách bảo hiểm xã hội. Nguồn ảnh: Báo Nhân Dân.",
+      "source": "TQ12",
+      "pdf": 64,
+      "bbox": [
+        57.6,
+        298.2,
+        259.9,
+        425.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-64-2.jpg",
+      "caption": "Hình 5.4. Tư vấn bảo hiểm cho học sinh, sinh viên. Nguồn ảnh: Báo Nhân Dân.",
+      "source": "TQ12",
+      "pdf": 64,
+      "bbox": [
+        278.6,
+        298.6,
+        480.6,
+        426
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

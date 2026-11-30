@@ -1,0 +1,69 @@
+{
+  "items": [
+    {
+      "path": "assets/hg12-40-1.jpg",
+      "caption": "Hình 4.1. Cơ cấu kinh tế Hà Giang năm 2020 và 2022. Nguồn số liệu: Cục Thống kê Hà Giang. Bảng nguồn ảnh ghi Báo Hà Giang điện tử.",
+      "source": "HG12",
+      "pdf": 40,
+      "bbox": [
+        84.5,
+        65.2,
+        471.1,
+        208.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-43-1.jpg",
+      "caption": "Hình 4.2. Thi công cầu thuộc tuyến cao tốc Tuyên Quang – Hà Giang, đoạn Tân Quang theo sách, năm 2024. Nguồn ảnh: Báo Hà Giang điện tử.",
+      "source": "HG12",
+      "pdf": 43,
+      "bbox": [
+        100.5,
+        65.3,
+        444.7,
+        244.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-44-1.jpg",
+      "caption": "Hình 4.3. Lượt khách du lịch 2019–2024. Nguồn số liệu theo chú thích: Sở Văn hoá, Thể thao và Du lịch Hà Giang. Bảng nguồn ảnh ghi Báo Hà Giang điện tử.",
+      "source": "HG12",
+      "pdf": 44,
+      "bbox": [
+        77.8,
+        284.3,
+        476.2,
+        483.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-47-1.jpg",
+      "caption": "Hình 4.4. Trình diễn dù lượn tại thôn Sang Phàng, xã Đông Hà theo sách (địa bàn xã Đông Hà nay thuộc xã Lùng Tám). Nguồn ảnh: Báo Hà Giang điện tử.",
+      "source": "HG12",
+      "pdf": 47,
+      "bbox": [
+        289.7,
+        497,
+        491.7,
+        645.2
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-50-1.jpg",
+      "caption": "Hình 4.5. Tổng kim ngạch xuất nhập khẩu Hà Giang năm 2023. Nguồn hình: Trang thông tin điện tử Sở Giao thông vận tải tỉnh Hà Giang theo bảng nguồn cuối sách.",
+      "source": "HG12",
+      "pdf": 50,
+      "bbox": [
+        83.6,
+        214.5,
+        472.7,
+        417.1
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}
