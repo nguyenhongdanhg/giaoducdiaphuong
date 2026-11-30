@@ -1,6 +1,6 @@
 # Tiến độ biên tập học liệu
 
-Cập nhật: 30/11/2026.
+Cập nhật: 01/12/2026.
 
 Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thuật, không thay thế nghiệm thu chuyên môn. Giữ nguyên sách scan/HTML gốc để đối chiếu. Nội dung tổng hợp dùng nhãn “Nội dung tổng hợp (Tham khảo)”.
 
@@ -16,7 +16,7 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 8 | 16 | 20 | 20 | Đủ phạm vi kiểm thử |
 | 9 | 13 | 17 | 17 | Đủ phạm vi kiểm thử |
 | 10 | 9 | 15 | 15 | Đủ phạm vi kiểm thử |
-| 11 | 7 | 9 | 13 | Đang biên tập kiểm thử |
+| 11 | 9 | 13 | 13 | Đủ phạm vi kiểm thử |
 | 12 | 2 | 3 | 14 | Có bài mẫu và bài biên tập mới |
 
 ## Đợt lớp 4–6
@@ -248,3 +248,16 @@ HG11.4 giữ tài nguyên, bốn nhóm sản phẩm, lao động, liên kết, x
 ### Lớp 11 – Xu hướng và yêu cầu nghề nghiệp
 
 HG11.5 PDF 70–81 và TQ11.4 PDF 46–60: giữ biểu đồ, hai nhóm dữ liệu nhân lực, sáu nhóm nghề, tình huống, báo cáo, phỏng vấn và hội nghị tư vấn. Bảng hỏi 60 ý đọc tại trang nguồn với quy trình tính điểm rõ ràng. Thêm 7 hình/bảng và 4 câu luyện tập. Lớp 11 đạt 9/13 đơn vị nguồn, 7 bài, 68 hình/bảng và 28 câu luyện tập. Chưa xác minh hosting.
+
+
+
+### Lớp 11 – Hoàn tất phạm vi kiểm thử ngày 01/12/2026
+
+Khôi phục kho chữ đối chiếu từ tệp Library người dùng chỉ định và tải bản PDF nguyên gốc qua Drive đã được phép. SHA256 của HG11 và TQ11 trùng hồ sơ nguồn. Hai cặp còn lại HG11.6/TQ11.5 và HG11.7/TQ11.6 được đọc toàn bộ, đối chiếu scan; biên tập thành hai bài có 46 hình/sơ đồ/biểu đồ cắt riêng và 12 câu tự luyện, giữ 65 ánh xạ nhóm hoạt động nguồn.
+
+- Bình đẳng giới: giữ các khái niệm, lĩnh vực, tình huống riêng, bảng lịch sử và mục tiêu, tranh biện, khảo sát, truyền thông. Phục hồi hai chuỗi số liệu quy hoạch/tham gia ở TQ11; cột đầu biểu đồ Quốc hội HG11 đọc trực tiếp là 20%. Địa danh ảnh đối chiếu Nghị quyết 1684; văn bản hợp nhất luật 45/VBHN-VPQH năm 2026 có hộp tham chiếu riêng. Các câu phần trăm thiếu kì/mẫu số không dùng làm đáp án.
+- Nông nghiệp xanh: giữ tiềm năng, bốn nhóm mô hình, dẫn chứng lúa/củ cải, công nghệ, hai sơ đồ tuần hoàn, sáu tiêu chí so sánh, sáu bước dự án, bảng kế hoạch TQ11 và mẫu khởi nghiệp ba phần. Dừng HG11 ở PDF 120; PDF 121 bắt đầu tài liệu tham khảo. Không nhận chứng nhận cũ là còn hiệu lực; số trên 600 tấn củ cải còn cần báo cáo gốc, không suy năng suất hoặc doanh thu.
+
+Lớp 11: **9 bài, 13/13 đơn vị nguồn, 114 hình/sơ đồ/biểu đồ, 40 câu tự luyện**. `grade11_pilot_test.php` và `grade11_final_units_test.php` đều qua; render lại cả chín bài bằng shared renderer không có cảnh báo/lỗi PHP, đích nguồn và mục lục tồn tại, ID duy nhất, bố cục theo mẫu l12-bdkh, luyện tập đứng trước bài nộp. Kiểm tra ảnh giải mã được, manifest và ngân hàng câu hỏi đồng nhất, đáp án hợp lệ, payload giữ tiếng Việt và sách nguồn không đổi đường vào.
+
+Kích hoạt release lớp 11 chỉ trên nhánh biên tập `bien-tap-gddp-lop-10-12` ở mức technical pilot. Không đồng nghĩa nghiệm thu chuyên môn, hợp nhất main hoặc triển khai cPanel. Chưa xác minh hosting. Lớp 12 còn 11 đơn vị nguồn; tiếp tục từ checkpoint, giữ nguyên l12-bdkh và lịch sử bài nộp.

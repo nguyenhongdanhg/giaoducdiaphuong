@@ -1,0 +1,369 @@
+{
+  "lesson": "l11-nong-nghiep-xanh",
+  "images": [
+    {
+      "path": "assets/hg11-103-1.svg",
+      "caption": "Hình 7.1. Trồng dâu tây trên giá thể trong nhà lưới tại thôn Sảng Pả B, khu vực huyện Mèo Vạc (theo địa danh cũ trước sáp nhập). Nguồn: Tác giả.",
+      "source": "HG11",
+      "pdf": 103,
+      "bbox": [
+        253.9,
+        489,
+        490.7,
+        653.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-106-1.svg",
+      "caption": "Hình 7.2. Sơ đồ mô hình phát triển nông nghiệp xanh.",
+      "source": "HG11",
+      "pdf": 106,
+      "bbox": [
+        95,
+        79.9,
+        448.9,
+        328.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-107-1.svg",
+      "caption": "Hình 7.3. Ruộng bậc thang Nậm Ty, nay thuộc xã Nậm Dịch. Nguồn: Sở Văn hóa, Thể thao và Du lịch tỉnh Hà Giang theo thời điểm nguồn.",
+      "source": "HG11",
+      "pdf": 107,
+      "bbox": [
+        87.4,
+        95,
+        472.7,
+        353.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-110-1.svg",
+      "caption": "Hình 7.4. Cam sành VietGAP tại xã Vĩnh Hảo trong tư liệu, nay thuộc xã Vĩnh Tuy. Nguồn: Tác giả.",
+      "source": "HG11",
+      "pdf": 110,
+      "bbox": [
+        206.2,
+        79.4,
+        476.7,
+        251.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-111-1.svg",
+      "caption": "Hình 7.5. Rau thủy canh nhà lưới tại khu vực huyện Đồng Văn (theo địa danh cũ trước sáp nhập). Nguồn: My Ly.",
+      "source": "HG11",
+      "pdf": 111,
+      "bbox": [
+        229.6,
+        79.4,
+        490.9,
+        265.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-111-2.svg",
+      "caption": "Hình 7.6. Lúa hữu cơ Bế Triều, địa bàn xã Quang Minh trong tư liệu, nay thuộc xã Bắc Quang. Nguồn: Thanh Loan.",
+      "source": "HG11",
+      "pdf": 111,
+      "bbox": [
+        205.3,
+        391.2,
+        490.9,
+        569.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-112-1.svg",
+      "caption": "Hình 7.7. Củ cải hữu cơ tại khu vực Xín Mần theo tư liệu. Nguồn: Tác giả.",
+      "source": "HG11",
+      "pdf": 112,
+      "bbox": [
+        200.7,
+        284.5,
+        476.6,
+        462.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-113-1.svg",
+      "caption": "Hình 7.8. Trải nghiệm thu hoạch nông sản tại thôn Nặm Đăng, xã Quản Bạ. Nguồn: Tác giả.",
+      "source": "HG11",
+      "pdf": 113,
+      "bbox": [
+        215.5,
+        178.4,
+        490.9,
+        398.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-114-1.svg",
+      "caption": "Hình 7.9. Trồng dưa nhà lưới tại khu vực huyện Vị Xuyên (theo địa danh cũ trước sáp nhập). Nguồn: Biện Luận.",
+      "source": "HG11",
+      "pdf": 114,
+      "bbox": [
+        225.4,
+        79.4,
+        476.8,
+        265.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-114-2.svg",
+      "caption": "Hình 7.10. Ứng dụng công nghệ thông minh trong trồng rau tại khu vực Quản Bạ theo tư liệu. Nguồn: Tác giả.",
+      "source": "HG11",
+      "pdf": 114,
+      "bbox": [
+        182.2,
+        394,
+        476.7,
+        583.3
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-116-1.svg",
+      "caption": "Hình 7.11. Hai sơ đồ minh họa nông nghiệp tuần hoàn. Nguồn: Tác giả.",
+      "source": "HG11",
+      "pdf": 116,
+      "bbox": [
+        65.2,
+        255.2,
+        478.1,
+        439.3
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-70-1.svg",
+      "caption": "Hình 6.1. Chè Shan tuyết tại khu vực Na Hang theo tư liệu; tên sản phẩm giữ theo nguồn.",
+      "source": "TQ11",
+      "pdf": 70,
+      "bbox": [
+        166,
+        482,
+        473,
+        670
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-72-1.svg",
+      "caption": "Hình 6.2. Trồng rau ứng dụng công nghệ cao tại khu vực Sơn Dương theo tư liệu.",
+      "source": "TQ11",
+      "pdf": 72,
+      "bbox": [
+        93,
+        269,
+        294,
+        397
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-72-2.svg",
+      "caption": "Hình 6.3. Trồng dưa lưới tại khu vực Chiêm Hóa theo tư liệu.",
+      "source": "TQ11",
+      "pdf": 72,
+      "bbox": [
+        314,
+        267,
+        514,
+        395
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-72-3.svg",
+      "caption": "Hình 6.4. Trồng chè có tưới tự động tại khu vực Hàm Yên theo tư liệu.",
+      "source": "TQ11",
+      "pdf": 72,
+      "bbox": [
+        94,
+        453,
+        295,
+        573
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-72-4.svg",
+      "caption": "Hình 6.5. Trang trại bò sữa ứng dụng công nghệ cao tại khu vực Yên Sơn theo tư liệu.",
+      "source": "TQ11",
+      "pdf": 72,
+      "bbox": [
+        316,
+        442,
+        516,
+        572
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-73-1.svg",
+      "caption": "Hình 6.6. Cam sành theo hướng hữu cơ tại khu vực Hàm Yên theo tư liệu.",
+      "source": "TQ11",
+      "pdf": 73,
+      "bbox": [
+        80,
+        309,
+        283,
+        451
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-73-2.svg",
+      "caption": "Hình 6.7. Lợn đen bản địa theo hướng hữu cơ tại khu vực Yên Sơn theo tư liệu.",
+      "source": "TQ11",
+      "pdf": 73,
+      "bbox": [
+        305,
+        310,
+        508,
+        450
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-74-1.svg",
+      "caption": "Hình 6.8. Trải nghiệm hái chè tại địa bàn xã Mỹ Bằng trong tư liệu, nay thuộc phường Mỹ Lâm.",
+      "source": "TQ11",
+      "pdf": 74,
+      "bbox": [
+        82,
+        261,
+        288,
+        402
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-74-2.svg",
+      "caption": "Hình 6.9. Trải nghiệm vườn cam hơn 30 năm tuổi tại xã Phù Lưu, tuổi vườn theo thời điểm nguồn.",
+      "source": "TQ11",
+      "pdf": 74,
+      "bbox": [
+        301,
+        260,
+        507,
+        402
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-75-1.svg",
+      "caption": "Hình 6.10. Nông lâm kết hợp, chăn nuôi dưới tán rừng và thủy sản vùng lòng hồ Na Hang – Lâm Bình theo nguồn.",
+      "source": "TQ11",
+      "pdf": 75,
+      "bbox": [
+        83,
+        181,
+        293,
+        324
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-75-2.svg",
+      "caption": "Hình 6.11. Nuôi giun quế tại hợp tác xã ở khu vực Yên Sơn theo tư liệu.",
+      "source": "TQ11",
+      "pdf": 75,
+      "bbox": [
+        302,
+        182,
+        513,
+        325
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-76-1.svg",
+      "caption": "Hình 6.12. Rau thủy canh tại khu vực Sơn Dương theo tư liệu.",
+      "source": "TQ11",
+      "pdf": 76,
+      "bbox": [
+        95,
+        192,
+        300,
+        307
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-76-2.svg",
+      "caption": "Hình 6.13. Tưới nhỏ giọt tại khu vực Chiêm Hóa theo tư liệu.",
+      "source": "TQ11",
+      "pdf": 76,
+      "bbox": [
+        313,
+        190,
+        519,
+        307
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-77-1.svg",
+      "caption": "Hình 6.14. Sử dụng chế phẩm hữu cơ vi sinh tại vườn cam khu vực Hàm Yên theo nguồn.",
+      "source": "TQ11",
+      "pdf": 77,
+      "bbox": [
+        79,
+        62,
+        283,
+        194
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-77-2.svg",
+      "caption": "Hình 6.15. Sử dụng cám sinh học Libio trong mô hình tại khu vực Yên Sơn; tên thương mại theo tư liệu, không phải khuyến nghị mua sản phẩm.",
+      "source": "TQ11",
+      "pdf": 77,
+      "bbox": [
+        298,
+        62,
+        503,
+        194
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-77-3.svg",
+      "caption": "Hình 6.16. Mô hình cá – lúa tại khu vực Sơn Dương theo tư liệu.",
+      "source": "TQ11",
+      "pdf": 77,
+      "bbox": [
+        80,
+        504,
+        292,
+        641
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-77-4.svg",
+      "caption": "Hình 6.17. Hầm biogas xử lí chất thải chăn nuôi tại khu vực Yên Sơn theo tư liệu.",
+      "source": "TQ11",
+      "pdf": 77,
+      "bbox": [
+        310,
+        504,
+        495,
+        641
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

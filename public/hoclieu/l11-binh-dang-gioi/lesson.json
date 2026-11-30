@@ -1,0 +1,1208 @@
+{
+  "schema": 2,
+  "key": "l11-binh-dang-gioi",
+  "grade": 11,
+  "title": "Bình đẳng giới trong đời sống địa phương",
+  "topic_id": "L11-binhdanggioi",
+  "category": "",
+  "subtitle": "Nhận diện định kiến, đọc dẫn chứng và cùng tạo cơ hội bình đẳng trong gia đình, trường học, cộng đồng.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG11",
+      "unit": "HG11.6",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 11",
+      "pages": "83–102",
+      "pdf": [
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102
+      ]
+    },
+    {
+      "id": "TQ11",
+      "unit": "TQ11.5",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 11",
+      "pages": "58–66",
+      "pdf": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mục tiêu và mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu-gioi",
+          "type": "p",
+          "text": "Phân biệt các khái niệm về giới; trình bày biểu hiện, kết quả và khó khăn trong thực hiện bình đẳng giới; giải thích giá trị đối với mỗi người và cộng đồng; phân tích tình huống, tôn trọng bản thân và đề xuất hành động có trách nhiệm.",
+          "source": "HG11, tr. 83; TQ11, tr. 58"
+        },
+        {
+          "id": "pham-vi-tu-lieu",
+          "type": "source_note",
+          "text": "Các số liệu Hà Giang và Tuyên Quang trong bài có phạm vi hai tỉnh trước sắp xếp và kì được ghi ở từng bảng. Chỉ tiêu năm 2025, 2030 là mục tiêu trong tài liệu, không tự coi là kết quả hiện tại của tỉnh mới.",
+          "source": "HG11, tr. 83–102; TQ11, tr. 58–66"
+        },
+        {
+          "id": "boi-canh-2022",
+          "type": "p",
+          "text": "Báo cáo khoảng cách giới toàn cầu năm 2022 được sách dẫn xếp Việt Nam thứ 83/146, tăng 4 bậc so với 2021. Chiến lược quốc gia giai đoạn 2021–2030 đặt hướng thu hẹp khoảng cách, tăng cơ hội tham gia và thụ hưởng, ngăn chặn bạo lực trên cơ sở giới. Đây là bối cảnh nguồn, không phải bảng xếp hạng mới nhất.",
+          "source": "HG11, tr. 83–84; Diễn đàn Kinh tế thế giới, báo cáo 2022 theo sách"
+        },
+        {
+          "id": "anh-mo-dau",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-84-1.svg",
+              "caption": "Hình 6.1. Đại diện ngành du lịch Hà Giang nhận giải thưởng World Travel Awards, theo thời điểm tư liệu.",
+              "source": "HG11",
+              "pdf": 84,
+              "bbox": [
+                68,
+                366.2,
+                274,
+                500.7
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-84-2.svg",
+              "caption": "Hình 6.2. Cấy lúa. Nguồn: Tác giả theo sách.",
+              "source": "HG11",
+              "pdf": 84,
+              "bbox": [
+                282.6,
+                368.2,
+                473.6,
+                498.9
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-61-1.svg",
+              "caption": "Hình 5.1. Tranh cổ động về gia đình và bình đẳng giới.",
+              "source": "TQ11",
+              "pdf": 61,
+              "bbox": [
+                96,
+                398,
+                483,
+                605
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "thong-diep-mo-dau",
+          "type": "question",
+          "text": "Từ đoạn đọc và Hình 6.1, 6.2, 5.1, em hiểu gì về bình đẳng giới? Chia sẻ thông điệp của từng ảnh, tranh; nêu một câu hỏi muốn tìm hiểu.",
+          "source": "HG11, tr. 84; TQ11, tr. 58"
+        }
+      ]
+    },
+    {
+      "id": "khai-niem",
+      "title": "2. Nhận diện giới và bình đẳng giới",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "sau-khai-niem",
+          "type": "table",
+          "head": [
+            "Khái niệm",
+            "Nội dung cần nhận diện"
+          ],
+          "rows": [
+            [
+              "Giới",
+              "Vai trò, trách nhiệm, quan hệ xã hội, phân công lao động và tiếp cận nguồn lực của nam, nữ trong một bối cảnh; chịu tác động của giáo dục, văn hóa và có thể thay đổi."
+            ],
+            [
+              "Giới tính",
+              "Đặc điểm sinh học của nam, nữ; cần phân biệt với vai trò xã hội do cộng đồng gán cho mỗi người."
+            ],
+            [
+              "Bình đẳng giới",
+              "Cơ hội, vị trí, khả năng tiếp cận và sử dụng nguồn lực, phát triển tiềm năng, đóng góp và hưởng lợi trong đời sống."
+            ],
+            [
+              "Khoảng cách giới",
+              "Khác biệt trong điều kiện, tiếp cận và thụ hưởng giữa nam, nữ hoặc trẻ em trai, trẻ em gái trong trường hợp cụ thể; có thể thay đổi."
+            ],
+            [
+              "Định kiến và khuôn mẫu giới",
+              "Định kiến là đánh giá thiên lệch về vị trí, vai trò, năng lực. Khuôn mẫu là khái quát quá mức, như gán đồ chơi, tính cách hoặc nghề nghiệp theo giới."
+            ],
+            [
+              "Phân biệt đối xử về giới",
+              "Hạn chế, loại trừ, không công nhận hoặc không coi trọng vai trò, vị trí của nam hoặc nữ, gây bất bình đẳng và làm tăng nguy cơ bạo lực."
+            ]
+          ],
+          "source": "HG11, tr. 84–86"
+        },
+        {
+          "id": "so-do-gioi",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-87-1.svg",
+              "caption": "Sơ đồ 1. Cần thay đổi để đạt bình đẳng giới; cách diễn đạt của tài liệu nguồn.",
+              "source": "HG11",
+              "pdf": 87,
+              "bbox": [
+                82.3,
+                86.9,
+                488,
+                414.8
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "gioi-han-so-do",
+          "type": "source_note",
+          "text": "Sơ đồ gốc dùng các từ “bẩm sinh, đồng nhất” và ví dụ sinh học để phân biệt với vai trò xã hội. Không dùng sơ đồ để suy rằng mọi cá nhân có đặc điểm sinh học giống hệt nhau hoặc để phủ nhận sự đa dạng của mỗi người. Khi thảo luận, tập trung vào cơ hội và việc xóa định kiến.",
+          "source": "HG11, tr. 85, 87"
+        },
+        {
+          "id": "phan-biet-khai-niem",
+          "type": "question",
+          "text": "Lập bảng hai cột Giới – Giới tính, mô tả điểm khác biệt và lấy ví dụ. Nêu một trường hợp tiếp cận nguồn lực tại gia đình hoặc địa phương; xác định điều kiện, người được hưởng và người còn khó tiếp cận.",
+          "source": "HG11, tr. 86, câu 1–2"
+        },
+        {
+          "id": "dinh-kien-khuon-mau",
+          "type": "question",
+          "text": "Giải thích định kiến giới; tìm và phân tích một câu tục ngữ có định kiến. Trao đổi khuôn mẫu nào đang gây áp lực, điểm nào có thể là phẩm chất tốt nếu không áp đặt riêng cho một giới. Vì sao phân biệt đối xử làm tăng nguy cơ bạo lực? Cho ví dụ và thuyết minh Sơ đồ 1.",
+          "source": "HG11, tr. 86, câu 3–6"
+        }
+      ]
+    },
+    {
+      "id": "chinh-tri",
+      "title": "3. Tham gia quản lí và hoạt động xã hội",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "co-hoi-tham-gia",
+          "type": "p",
+          "text": "Hai nguồn nêu việc bảo đảm cơ hội tham gia quản lí, ứng cử, quy hoạch, đào tạo và bổ nhiệm cán bộ nữ. Tư liệu Hà Giang dẫn Điều 11 Luật Bình đẳng giới; tư liệu Tuyên Quang nhấn mạnh giao nhiệm vụ, phát huy sở trường, hỗ trợ cán bộ nữ và cán bộ dân tộc thiểu số học tập, rèn luyện. Các mô hình cấp huyện trong số liệu là bối cảnh lịch sử.",
+          "source": "HG11, tr. 87–89; TQ11, tr. 59–60"
+        },
+        {
+          "id": "anh-chinh-tri",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-88-1.svg",
+              "caption": "Hình 6.3. Gặp mặt cán bộ nữ lãnh đạo, quản lí tháng 3/2023. Chức danh nhân vật giữ theo thời điểm ảnh. Nguồn: Duy Tuấn.",
+              "source": "HG11",
+              "pdf": 88,
+              "bbox": [
+                191.8,
+                79.4,
+                476.8,
+                287.9
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-89-1.svg",
+              "caption": "Biểu đồ 1. Tỉ lệ nữ đại biểu Quốc hội tỉnh Hà Giang khóa X–XV, phạm vi tỉnh trước sắp xếp. Nguồn: Báo cáo kết quả bầu cử được sách dẫn.",
+              "source": "HG11",
+              "pdf": 89,
+              "bbox": [
+                79.4,
+                97.9,
+                490.9,
+                303.8
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-62-1.svg",
+              "caption": "Biểu đồ 5.1. Cán bộ nữ được quy hoạch Ban Chấp hành Đảng bộ, nhiệm kì 2010–2025. Nguồn: Báo cáo 266/BC-SLĐTBXH, 13/6/2022 được sách dẫn.",
+              "source": "TQ11",
+              "pdf": 62,
+              "bbox": [
+                95,
+                445,
+                517,
+                622
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-63-1.svg",
+              "caption": "Biểu đồ 5.2. Cán bộ nữ tham gia Ban Chấp hành Đảng bộ, nhiệm kì 2010–2025; phạm vi tỉnh Tuyên Quang trước sắp xếp.",
+              "source": "TQ11",
+              "pdf": 63,
+              "bbox": [
+                77,
+                53,
+                500,
+                256
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "can-bo-nu-hg",
+          "type": "table",
+          "head": [
+            "Chỉ tiêu theo tư liệu",
+            "Số in trong sách"
+          ],
+          "rows": [
+            [
+              "Chức danh thuộc diện Ban Thường vụ Tỉnh ủy quản lí",
+              "63/395 cán bộ nữ"
+            ],
+            [
+              "Ban Chấp hành Tỉnh ủy, nhiệm kì 2020–2025",
+              "7 cán bộ nữ"
+            ],
+            [
+              "Ban Thường vụ Tỉnh ủy, nhiệm kì 2020–2025",
+              "2 cán bộ nữ"
+            ],
+            [
+              "Lãnh đạo HĐND, UBND, Đoàn ĐBQH tỉnh",
+              "3/10 cán bộ nữ"
+            ],
+            [
+              "Ban Thường vụ Huyện ủy, Thành ủy, Đảng ủy trực thuộc, 2020–2025",
+              "23/161 cán bộ nữ"
+            ],
+            [
+              "Bí thư, phó bí thư, lãnh đạo HĐND, UBND cấp huyện",
+              "7/78 cán bộ nữ"
+            ],
+            [
+              "Xã có nữ lãnh đạo chủ chốt HĐND, UBND",
+              "117/193 xã"
+            ]
+          ],
+          "source": "HG11, tr. 88; địa bàn Hà Giang trước sắp xếp, các chỉ tiêu giữ theo nhóm sách nêu"
+        },
+        {
+          "id": "nu-dai-bieu-hg",
+          "type": "table",
+          "head": [
+            "Khóa Quốc hội",
+            "X",
+            "XI",
+            "XII",
+            "XIII",
+            "XIV",
+            "XV"
+          ],
+          "rows": [
+            [
+              "Tỉ lệ nữ đại biểu (%)",
+              "20",
+              "16,67",
+              "33,33",
+              "50,00",
+              "14,30",
+              "50"
+            ]
+          ],
+          "source": "HG11, tr. 89, đọc trực tiếp Biểu đồ 1. Dòng dẫn nguồn in X–XVI nhưng biểu đồ có sáu cột X–XV; giữ đúng sáu cột, không tự thêm khóa."
+        },
+        {
+          "id": "quy-hoach-tq",
+          "type": "table",
+          "head": [
+            "Nhiệm kì",
+            "BCH Đảng bộ tỉnh (%)",
+            "BCH Đảng bộ huyện, thành phố (%)"
+          ],
+          "rows": [
+            [
+              "2010–2015",
+              "21,6",
+              "19,3"
+            ],
+            [
+              "2015–2020",
+              "19,6",
+              "27"
+            ],
+            [
+              "2020–2025",
+              "22,6",
+              "30,9"
+            ]
+          ],
+          "source": "TQ11, tr. 59, Biểu đồ 5.1: tỉ lệ nữ được quy hoạch, không phải tỉ lệ nữ đã tham gia"
+        },
+        {
+          "id": "tham-gia-tq",
+          "type": "table",
+          "head": [
+            "Nhiệm kì",
+            "BCH Đảng bộ tỉnh (%)",
+            "BCH Đảng bộ huyện (%)"
+          ],
+          "rows": [
+            [
+              "2010–2015",
+              "29,09",
+              "19,76"
+            ],
+            [
+              "2015–2020",
+              "27,45",
+              "20,58"
+            ],
+            [
+              "2020–2025",
+              "29,20",
+              "21,50"
+            ]
+          ],
+          "source": "TQ11, tr. 60, Biểu đồ 5.2: tỉ lệ nữ tham gia"
+        },
+        {
+          "id": "doc-bieu-do-chinh-tri",
+          "type": "question",
+          "text": "Nhận xét việc thực hiện bình đẳng giới trong quy hoạch, đề bạt từ các dẫn chứng. Phân biệt hai biểu đồ của Tuyên Quang về quy hoạch và tham gia; không nối chúng thành một dãy chỉ tiêu. Tìm một tấm gương lãnh đạo nữ ở địa phương, ghi thời điểm và nguồn.",
+          "source": "HG11, tr. 88–89, câu 1–3; TQ11, tr. 63, câu 1"
+        }
+      ]
+    },
+    {
+      "id": "kinh-te-giao-duc",
+      "title": "4. Cơ hội trong lao động, học tập và đời sống",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "kinh-te-lao-dong",
+          "type": "p",
+          "text": "Nam, nữ cần cơ hội bình đẳng trong kinh doanh, quản lí, tiếp cận thông tin, vốn, thị trường và lao động. Hai nguồn dẫn hỗ trợ phụ nữ khởi nghiệp, đào tạo nghề, vốn ưu đãi và tạo việc làm; tư liệu Hà Giang nêu lồng ghép giới trong chương trình vùng dân tộc thiểu số, miền núi. Tuyên Quang còn nêu tư vấn, phiên giao dịch việc làm, tập huấn pháp luật cho doanh nghiệp nhiều lao động nữ, hỗ trợ người bị thu hồi đất.",
+          "source": "HG11, tr. 89–90; TQ11, tr. 60"
+        },
+        {
+          "id": "chi-tieu-lao-dong",
+          "type": "table",
+          "head": [
+            "Chỉ tiêu trong nguồn",
+            "Hà Giang 2025",
+            "Hà Giang 2030",
+            "Tuyên Quang 2025"
+          ],
+          "rows": [
+            [
+              "Lao động nữ làm công hưởng lương",
+              "40%",
+              "50%",
+              "50%"
+            ],
+            [
+              "Nữ làm việc trong nông nghiệp / tổng số nữ có việc làm",
+              "Dưới 68%",
+              "Dưới 60%",
+              "Dưới 30%"
+            ],
+            [
+              "Nữ giám đốc/chủ doanh nghiệp, hợp tác xã",
+              "Ít nhất 20%",
+              "30%",
+              "Ít nhất 27%"
+            ]
+          ],
+          "source": "HG11, tr. 90; TQ11, tr. 60. Mục tiêu thuộc hai địa bàn nguồn, không cộng hoặc nhận là kết quả thực hiện."
+        },
+        {
+          "id": "anh-lao-dong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-89-2.svg",
+              "caption": "Hình 6.4. Phụ nữ thôn Há Chế chăm sóc đàn bò; xã Tả Lủng thuộc huyện Mèo Vạc trong tư liệu, nay thuộc xã Mèo Vạc. Nguồn: Hà Linh.",
+              "source": "HG11",
+              "pdf": 89,
+              "bbox": [
+                202.7,
+                466.3,
+                490.9,
+                663.7
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-63-2.svg",
+              "caption": "Hình 5.2. Tập huấn nâng cao năng lực cho phụ nữ năm 2023 tại xã Lương Thiện trong tư liệu, nay thuộc xã Minh Thanh.",
+              "source": "TQ11",
+              "pdf": 63,
+              "bbox": [
+                293,
+                505,
+                504,
+                638
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "tinh-huong-chu",
+          "type": "question",
+          "text": "Phòng khám HM ở huyện YM (địa danh viết tắt của tình huống nguồn) cần 5 điều dưỡng, yêu cầu từ trung cấp. Anh Lò Mí Chử tốt nghiệp cao đẳng điều dưỡng, đủ điều kiện nhưng bị từ chối vì là nam. Phân tích cách tuyển dụng; tìm điều khoản liên quan trong Luật Bình đẳng giới, đối chiếu văn bản xử phạt sách dẫn và hiệu lực khi sử dụng. Nêu một ví dụ bình đẳng trong lao động tại địa phương.",
+          "source": "HG11, tr. 90–91, câu 1–3"
+        },
+        {
+          "id": "van-hoa-thong-tin",
+          "type": "p",
+          "text": "Bình đẳng còn là được tham gia, hưởng thụ văn hóa, thể dục, thể thao và tiếp cận thông tin. Tư liệu Hà Giang mô tả hội diễn, hội thi và lễ hội có tuyên truyền bình đẳng giới, thu hút người dân, du khách. Không gán năng lực nghệ thuật, thể thao theo giới.",
+          "source": "HG11, tr. 91–92"
+        },
+        {
+          "id": "chi-tieu-truyen-thong",
+          "type": "table",
+          "head": [
+            "Nội dung mục tiêu của tư liệu Tuyên Quang",
+            "Mức và kì"
+          ],
+          "rows": [
+            [
+              "Truyền thông, phổ biến pháp luật cho cơ quan, tổ chức, doanh nghiệp và người dân",
+              "Ít nhất 2 cuộc mỗi năm"
+            ],
+            [
+              "Sở, ngành, địa phương triển khai kế hoạch Tháng hành động",
+              "100% đến 2025"
+            ],
+            [
+              "Nhận thức của các nhóm cộng đồng",
+              "Phấn đấu tăng 10–15% năm 2030 so với 2025"
+            ],
+            [
+              "Cơ quan truyền thông áp dụng Bộ chỉ số về giới",
+              "Ít nhất 70% thí điểm đến 2025; 90% chính thức đến 2030"
+            ],
+            [
+              "Hương ước, quy ước đã thông qua không phân biệt đối xử về giới",
+              "95% đến 2025; 100% đến 2030"
+            ]
+          ],
+          "source": "TQ11, tr. 61, phần mô tả công tác năm 2022 và mục tiêu; chưa xác nhận kết quả năm 2025/2030"
+        },
+        {
+          "id": "anh-truyen-thong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq11-64-1.svg",
+              "caption": "Hình 5.3. Truyền thông về bình đẳng giới và phòng, chống bạo lực gia đình tại Công ty TNHH MSA YB năm 2022.",
+              "source": "TQ11",
+              "pdf": 64,
+              "bbox": [
+                269,
+                220,
+                515,
+                379
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "tinh-huong-hoa",
+          "type": "question",
+          "text": "Chị Hòa nghỉ việc sau kết hôn, chăm hai con và muốn tham gia câu lạc bộ hát Then. Chồng xúc phạm, chửi bới, ngăn vợ ra ngoài vì cho rằng phụ nữ chỉ nên chăm chồng con. Phân tích từng hành vi, đối chiếu quy định liên quan; nêu một biểu hiện bình đẳng trong sinh hoạt văn hóa tại địa phương.",
+          "source": "HG11, tr. 91–92, câu 1–3"
+        },
+        {
+          "id": "y-te",
+          "type": "p",
+          "text": "Tư liệu Tuyên Quang nêu phối hợp chăm sóc sức khỏe bà mẹ, trẻ em, sức khỏe sinh sản và vị thành niên, dinh dưỡng, phòng HIV/AIDS và bệnh lây truyền qua đường tình dục, tránh mang thai ngoài ý muốn, giảm mất cân bằng giới tính. Truyền thông lồng ghép với hội, đoàn thể; tư vấn, tiếp cận dịch vụ và các biện pháp tránh thai được nguồn mô tả theo chính sách thời điểm biên soạn.",
+          "source": "TQ11, tr. 61–62"
+        },
+        {
+          "id": "y-te-giao-duc-tq",
+          "type": "table",
+          "head": [
+            "Nội dung nguồn báo cáo",
+            "Giá trị/diễn giải"
+          ],
+          "rows": [
+            [
+              "Bà mẹ có con dưới 16 tuổi tham gia tập huấn",
+              "64.908 lượt"
+            ],
+            [
+              "Trẻ vị thành niên được phổ biến kiến thức, kĩ năng",
+              "19.471 trẻ"
+            ],
+            [
+              "Phụ nữ trong độ tuổi sinh đẻ được tư vấn, tiếp cận dịch vụ; phụ nữ sinh tại cơ sở y tế, chăm sóc sau sinh",
+              "Các câu nguồn ghi 100%; chưa nêu rõ kì và mẫu số, không suy rộng thành chỉ số hiện tại"
+            ],
+            [
+              "Khám, chăm sóc sức khỏe định kì học sinh; tiêm vaccine Covid-19 đúng độ tuổi",
+              "Các câu nguồn ghi 100%; giữ bối cảnh tài liệu, không phải hướng dẫn tiêm chủng hiện hành"
+            ],
+            [
+              "Tập huấn cán bộ phụ trách giới; nâng cao năng lực cán bộ quản lí, giáo viên chủ nhiệm, tư vấn",
+              "Các câu nguồn ghi 100%; theo mô tả trong tài liệu"
+            ],
+            [
+              "Đi học đúng độ tuổi, đến năm 2022",
+              "Mầm non 99,9%; tiểu học 100%; THCS, THPT hơn 99%, theo cách diễn đạt nguồn"
+            ]
+          ],
+          "source": "TQ11, tr. 62–63. Phần trăm thiếu kì/mẫu số cần kiểm tra báo cáo gốc, không dùng làm đáp án tự chấm."
+        },
+        {
+          "id": "anh-y-te-giao-duc",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-92-1.svg",
+              "caption": "Hình 6.5. Vinh danh nhà giáo tiêu biểu giai đoạn 2016–2020. Nguồn: Nguyễn Chiến.",
+              "source": "HG11",
+              "pdf": 92,
+              "bbox": [
+                249.9,
+                223.9,
+                476.8,
+                496.6
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-65-1.svg",
+              "caption": "Hình 5.4. Cán bộ Trạm Y tế xã Thành Long trong tư liệu tuyên truyền về dân số, kế hoạch hóa gia đình; địa bàn nay thuộc xã Thái Sơn.",
+              "source": "TQ11",
+              "pdf": 65,
+              "bbox": [
+                317,
+                355,
+                490,
+                482
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-66-1.svg",
+              "caption": "Hình 5.5. Hội nghị truyền thông về bình đẳng giới tại Trường THPT Yên Hoa.",
+              "source": "TQ11",
+              "pdf": 66,
+              "bbox": [
+                235,
+                131,
+                514,
+                311
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "giao-duc",
+          "type": "p",
+          "text": "Bình đẳng trong giáo dục gồm cơ hội đi học, lựa chọn ngành nghề, tiếp cận chính sách và môi trường an toàn. Tư liệu Hà Giang nêu xóa mù chữ, phổ cập, hỗ trợ phụ nữ và trẻ em vùng khó khăn, xây trường lớp, nhà công vụ, nước và vệ sinh; đa dạng hình thức học, xóa tư tưởng cản trẻ em gái, khuyến khích ngành kĩ thuật. Tuyên Quang nêu tích hợp nội dung giới, tập huấn cán bộ, hạn chế bỏ học và phòng ngừa, phát hiện, ngăn chặn, xử lí bạo lực, xâm hại, nhất là trong trường học.",
+          "source": "HG11, tr. 92–93; TQ11, tr. 62–63"
+        },
+        {
+          "id": "tinh-huong-may",
+          "type": "question",
+          "text": "Anh Máy và chị Mỷ có con gái năm 2007, con trai sau 5 năm. Anh thiên vị con trai, bắt con gái học giỏi nghỉ học vì cho rằng rồi sẽ lấy chồng. Phân tích hành vi, quyền học tập và quy định liên quan; giải thích vì sao cần quan tâm bình đẳng trong giáo dục. Lấy ví dụ ở trường hoặc nơi em sống.",
+          "source": "HG11, tr. 93–94, câu 1–4"
+        },
+        {
+          "id": "tong-hop-linh-vuc",
+          "type": "question",
+          "text": "Trình bày những nét cơ bản về công tác bình đẳng giới trong các nguồn. Nêu việc đã làm trong y tế và giáo dục, phân biệt kết quả được báo cáo với mục tiêu. Liệt kê việc nên và không nên làm để bảo đảm bình đẳng trong gia đình ở địa phương.",
+          "source": "TQ11, tr. 63, câu 1–3"
+        },
+        {
+          "id": "dia-danh-da-doi-chieu",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh sau sắp xếp",
+          "text": "Xã Tả Lủng thuộc huyện Mèo Vạc trong ảnh Hình 6.4 nay thuộc xã Mèo Vạc (khoản 51); không nhầm với xã Tả Lủng thuộc huyện Đồng Văn (khoản 45). Xã Lương Thiện nay thuộc xã Minh Thanh (khoản 35); xã Thành Long nay thuộc xã Thái Sơn (khoản 24). Căn cứ sắp xếp có hiệu lực năm 2025; không tự xác lập tọa độ chụp ảnh.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Ủy ban Thường vụ Quốc hội, Nghị quyết 1684/NQ-UBTVQH15; Cổng TTĐT Chính phủ",
+          "checked_at": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "gia-dinh-y-nghia",
+      "title": "5. Gia đình, ý nghĩa và những trở lực",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "quyen-gia-dinh",
+          "type": "p",
+          "text": "Vợ, chồng cùng bàn bạc, quyết định và chia sẻ nguồn lực, công việc; con trai, con gái được chăm sóc, học tập và phát triển. Tư liệu Hà Giang nêu truyền thông, hòa giải, già làng, trưởng bản và người có uy tín tham gia phòng, chống bạo lực. Năm 2022, nguồn báo cáo phát hiện, hỗ trợ 27 trẻ bị hoặc nghi bị xâm hại; 40/56 nạn nhân bạo lực gia đình được phát hiện nhận ít nhất một dịch vụ cơ bản. Đây là số vụ/người trong nguồn, không phải tổng hiện trạng tỉnh mới.",
+          "source": "HG11, tr. 94–95; Báo cáo hoạt động vì sự tiến bộ phụ nữ năm 2022 theo sách"
+        },
+        {
+          "id": "ten-mo-hinh-cu",
+          "type": "source_note",
+          "text": "Nguồn nêu các câu lạc bộ Trách nhiệm và chia sẻ; Gia đình nuôi con khỏe, dạy con ngoan; Phụ nữ không sinh con thứ 3. Tên cuối giữ để nhận diện mô hình trong tư liệu lịch sử, không chuyển thành yêu cầu dân số hiện hành.",
+          "source": "HG11, tr. 94"
+        },
+        {
+          "id": "tinh-huong-lan-son",
+          "type": "question",
+          "text": "Chị Lan làm việc ở cơ quan rồi đón con, nấu ăn, dọn dẹp, không còn thời gian sinh hoạt. Anh Sơn dành thời gian thể thao, bạn bè, điện thoại, phó mặc việc nhà và từ chối chia sẻ vì coi là việc của phụ nữ. Phân tích quyền và trách nhiệm; đề xuất cách phân công hợp lí. So sánh với tình huống chị H và anh K công tác tại cơ quan X nhưng anh K không làm việc nhà.",
+          "source": "HG11, tr. 94–95, câu 1–3; TQ11, tr. 65, tình huống b"
+        },
+        {
+          "id": "tinh-huong-chi-m",
+          "type": "question",
+          "text": "Chị M và anh K có 3 con gái. Mẹ chồng ép sinh thêm để có cháu trai. Chị M nhờ chi hội phụ nữ tư vấn, giúp bà dần thay đổi cách nghĩ để gia đình chăm sóc các con tốt hơn. Phân tích định kiến, cách hỗ trợ và ý nghĩa của bình đẳng trong gia đình.",
+          "source": "TQ11, tr. 63–64"
+        },
+        {
+          "id": "y-nghia-binh-dang",
+          "type": "p",
+          "text": "Bình đẳng giúp mỗi người phát triển năng lực, có cơ hội đóng góp, hưởng lợi và giảm khoảng cách. Đối với cộng đồng, đó là điều kiện củng cố ổn định, trật tự xã hội, phát triển nhân lực, giảm nghèo và phát triển kinh tế; đối với gia đình là tôn trọng, hạnh phúc, nuôi dưỡng văn hóa và hỗ trợ người bị bạo lực. Trong hội nhập, việc mở cơ hội cho mọi người góp phần nâng vị thế cá nhân và cộng đồng.",
+          "source": "HG11, tr. 95–97; TQ11, tr. 64"
+        },
+        {
+          "id": "anh-y-nghia",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-96-1.svg",
+              "caption": "Hình 6.6. Minh họa vai trò, năng lực của nam và nữ trong phát triển kinh tế.",
+              "source": "HG11",
+              "pdf": 96,
+              "bbox": [
+                207.6,
+                79.4,
+                476.7,
+                282.6
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-96-2.svg",
+              "caption": "Hình 6.7. Minh họa bình đẳng giới và hạnh phúc gia đình.",
+              "source": "HG11",
+              "pdf": 96,
+              "bbox": [
+                118.9,
+                414.4,
+                422.5,
+                671.4
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "phan-tich-y-nghia",
+          "type": "question",
+          "text": "Nhận diện giá trị bình đẳng trong chính trị, kinh tế, văn hóa và xã hội; minh họa bằng dẫn chứng trong bài và một ví dụ có nguồn. Giải thích mối liên hệ giữa cơ hội của mỗi người với sự phát triển của địa phương.",
+          "source": "HG11, tr. 97; TQ11, tr. 64"
+        },
+        {
+          "id": "tro-luc-hau-qua",
+          "type": "p",
+          "text": "Các trở lực nguồn nhận diện gồm trọng nam, áp đặt việc nội trợ cho phụ nữ, xem phụ nữ là điềm xui, đánh giá thấp năng lực nữ trong học tập và việc làm, tỉ lệ nữ quản lí còn hạn chế. Những định kiến ấy làm tăng nguy cơ bạo lực, mua bán người, bóc lột, xâm hại; tác động tâm lí trẻ em, duy trì bất bình đẳng qua thế hệ. Tâm lí chuộng con trai có thể góp phần gây mất cân bằng giới tính, tác động hôn nhân và cấu trúc gia đình. Đây là phân tích nguy cơ, không khẳng định mọi gia đình đều có hậu quả giống nhau.",
+          "source": "HG11, tr. 97–98"
+        },
+        {
+          "id": "anh-tro-luc",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-97-1.svg",
+              "caption": "Hình 6.8. Nỗ lực để đạt bình đẳng giới.",
+              "source": "HG11",
+              "pdf": 97,
+              "bbox": [
+                227,
+                306.2,
+                490.7,
+                503
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-98-1.svg",
+              "caption": "Hình 6.9. Bình đẳng giới là gì vậy cha mẹ?",
+              "source": "HG11",
+              "pdf": 98,
+              "bbox": [
+                202.5,
+                103.5,
+                476.7,
+                305.3
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "nhan-dien-tro-luc",
+          "type": "question",
+          "text": "Phân tích khó khăn nêu trong tư liệu; nhận diện biểu hiện tại địa phương dựa trên quan sát có căn cứ. Viết lời bình cho Hình 6.8, 6.9, thể hiện thái độ tôn trọng và cách hỗ trợ.",
+          "source": "HG11, tr. 98, câu 1–3"
+        }
+      ]
+    },
+    {
+      "id": "luyen-tap-nguon",
+      "title": "6. Luyện tập tình huống và đọc chứng cứ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "tinh-huong-va",
+          "type": "question",
+          "text": "Chị Vàng Thị Và, 25 tuổi, có 2 con gái, muốn ứng cử HĐND xã và tham gia câu lạc bộ trồng nấm, nuôi ong. Chồng bắt ở nhà chăm con và sinh con trai. Xác định từng lĩnh vực, tìm quy định liên quan, phân tích hậu quả có thể xảy ra; đóng vai tư vấn cho cả hai người, ưu tiên sự an toàn và quyền của chị.",
+          "source": "HG11, tr. 99, bài 1"
+        },
+        {
+          "id": "bao-cao-15-nam",
+          "type": "p",
+          "text": "Báo cáo đánh giá 15 năm thi hành Luật Bình đẳng giới ngày 23/5/2022 của UBND tỉnh Hà Giang được sách dẫn ghi nhận mở rộng cơ hội tiếp cận, thụ hưởng; góp phần phát triển kinh tế, giảm nghèo; cải thiện dân trí, giảm dần một số định kiến, hủ tục, bạo lực, tảo hôn và hôn nhân cận huyết; tăng tiếp cận nguồn lực, y tế, giáo dục cho phụ nữ nghèo, phụ nữ dân tộc thiểu số, phát huy sáng tạo và vai trò trong gia đình, xã hội. Đoạn này là nhận định báo cáo, không cung cấp chuỗi số để tính mức giảm.",
+          "source": "HG11, tr. 99–100"
+        },
+        {
+          "id": "doc-bao-cao-15-nam",
+          "type": "question",
+          "text": "Từ đoạn báo cáo, xác định nguyên tắc thực hiện bình đẳng, những giá trị được ghi nhận và bằng chứng cần có để kiểm tra một kết luận về mức tăng hoặc giảm.",
+          "source": "HG11, tr. 99–100, bài 2"
+        },
+        {
+          "id": "tinh-huong-bo-nhiem",
+          "type": "question",
+          "text": "Cơ quan A có một công chức nam và một công chức nữ đều đủ điều kiện cho vị trí phó chánh văn phòng; lãnh đạo chỉ giới thiệu nam vì cho rằng nữ vướng gia đình, thai sản. Phân tích quyết định và tìm căn cứ pháp luật, phân biệt định kiến với điều kiện, tiêu chuẩn của vị trí.",
+          "source": "TQ11, tr. 65, tình huống a"
+        },
+        {
+          "id": "trach-nhiem-anh-k",
+          "type": "question",
+          "text": "Anh K có chuyên môn, đăng kí đội tư vấn sức khỏe sinh sản, kế hoạch hóa gia đình của hội phụ nữ xã. Có người cho rằng không hợp nam giới. Em đánh giá ra sao? Liên hệ trách nhiệm học sinh ở gia đình, trường học, cộng đồng.",
+          "source": "TQ11, tr. 64"
+        },
+        {
+          "id": "nhan-dinh-nguon",
+          "type": "question",
+          "text": "Giải thích đồng ý hay không: nam, nữ cùng tiếp cận giáo dục, y tế, đào tạo nghề; bình đẳng là tôn trọng tương đồng và khác biệt; bình đẳng có phải lúc nào cũng ưu tiên nữ; có nên chia “việc lớn” cho nam, nội trợ cho nữ; có nên cấm phụ nữ làm khoa học, công nghệ? Phân biệt biện pháp thúc đẩy bình đẳng với đặc quyền tùy tiện.",
+          "source": "HG11, tr. 101; TQ11, tr. 65"
+        },
+        {
+          "id": "cau-hoi-luat-goc",
+          "type": "source_note",
+          "text": "Giữ câu hỏi nguồn về số chương, điều của Luật 73/2006/QH11 và cách xử lí vi phạm để tra cứu: so sánh 6 chương/44 điều, 6/46, 7/44, 7/48; phân biệt góp ý, cảnh cáo với xử lí kỉ luật, hành chính hoặc hình sự. Câu này hỏi bản luật năm 2006; không dùng số chương làm thước đo vận dụng pháp luật. Khẩu hiệu nguồn cần điền “cam chịu” trong ý phụ nữ không cam chịu phân biệt đối xử.",
+          "source": "HG11, tr. 100"
+        },
+        {
+          "id": "cap-nhat-van-ban-gioi",
+          "type": "updated_evidence",
+          "title": "📚 Đối chiếu văn bản pháp luật",
+          "text": "Văn phòng Quốc hội công bố Văn bản hợp nhất 45/VBHN-VPQH ngày 17/3/2026 về Luật Bình đẳng giới, ghi nhận sửa đổi bởi Luật Dân số 113/2025/QH15, có hiệu lực từ 1/7/2026. Khi sử dụng các tình huống và tên mô hình dân số trong sách, đọc văn bản hợp nhất và kiểm tra văn bản liên quan; không lấy chính sách dân số cũ làm yêu cầu hiện hành.",
+          "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/45-vbhn-vpqh.pdf",
+          "source_name": "Văn phòng Quốc hội; bản công bố trên Cổng TTĐT Chính phủ, kì cập nhật văn bản 2026",
+          "checked_at": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "7. Vận dụng và bài nộp",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "tranh-bien",
+          "type": "question",
+          "text": "Chia đội tranh biện: bình đẳng có lợi cho cả nam và nữ; hạ thấp nữ có gây hại cho nam không; con trai có cần luôn mạnh mẽ, không khóc; nội trợ có phải việc riêng của nữ; việc theo nghề nghệ thuật hay giáo viên mầm non có cho phép suy đoán xu hướng tính dục hoặc đánh giá phẩm chất của nam giới không? Nhận diện các nhãn miệt thị của tình huống nguồn để bác bỏ, không dùng để chế giễu bạn.",
+          "source": "HG11, tr. 101, vận dụng 1"
+        },
+        {
+          "id": "chia-se-viec-nha",
+          "type": "question",
+          "text": "Lập bảng việc nhà các thành viên có thể làm: bế, cho trẻ ăn, tắm, thay tã; nấu ăn, lau nhà; băm rau, nấu cám, xay ngô, cho vật nuôi ăn, dọn chuồng. Phân công theo sức khỏe, độ tuổi, điều kiện. Bổ sung chia sẻ chuyện hằng ngày, chăm sóc, giáo dục con, sức khỏe sinh sản, phòng bạo lực; cùng quyết định kinh tế, mua sắm và định hướng nghề cho con. Thuyết trình về sự chia sẻ.",
+          "source": "HG11, tr. 101, vận dụng 2; TQ11, tr. 66, bài 3"
+        },
+        {
+          "id": "khao-sat-va-ke-hoach",
+          "type": "question",
+          "text": "Khảo sát biểu hiện và nguyên nhân bất bình đẳng tại nơi sống; dùng tình huống ẩn danh, không thu thập hoặc công khai thông tin nhạy cảm. Chọn giải pháp: nâng hiểu biết; thực hiện và hướng dẫn hành vi tôn trọng; phê phán, ngăn phân biệt đối xử bằng cách an toàn; theo dõi việc bảo đảm bình đẳng. Lập kế hoạch có mục tiêu, người hỗ trợ, thời gian, sản phẩm và cách xem xét kết quả.",
+          "source": "HG11, tr. 102, vận dụng 3–4"
+        },
+        {
+          "id": "san-pham-truyen-thong",
+          "type": "question",
+          "text": "Thiết kế áp phích, tranh cổ động hoặc tờ rơi về bình đẳng giới cho địa phương; thông điệp ngắn, hình phù hợp, nguồn rõ. Trình bày lựa chọn nội dung và điều chỉnh sau góp ý.",
+          "source": "TQ11, tr. 66, vận dụng"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "gioi-match",
+      "type": "match",
+      "q": "Ghép khái niệm với biểu hiện phù hợp.",
+      "items": [
+        "Định kiến giới",
+        "Khoảng cách giới",
+        "Vai trò xã hội"
+      ],
+      "choices": [
+        "Chênh lệch cơ hội tiếp cận nguồn lực",
+        "Gán năng lực thấp hơn chỉ vì là nữ",
+        "Phân công công việc chịu tác động của bối cảnh"
+      ],
+      "answer": [
+        "1",
+        "0",
+        "2"
+      ],
+      "source": "HG11, tr. 84–86",
+      "explain": "Định kiến là đánh giá thiên lệch; khoảng cách liên quan điều kiện tiếp cận; vai trò xã hội có thể thay đổi."
+    },
+    {
+      "id": "quy-hoach-single",
+      "type": "single",
+      "q": "Hai biểu đồ 5.1 và 5.2 của TQ11 đo điều gì?",
+      "options": [
+        "Cùng một chỉ tiêu qua sáu kì liên tiếp",
+        "Hai chỉ tiêu khác nhau: quy hoạch và tham gia",
+        "Kết quả của tỉnh mới năm 2026"
+      ],
+      "answer": 1,
+      "source": "TQ11, tr. 59–60",
+      "explain": "Quy hoạch và tham gia có đối tượng khác; không nối hoặc cộng hai chuỗi."
+    },
+    {
+      "id": "viec-nha-tf",
+      "type": "tf",
+      "q": "Đánh giá các nhận định về chia sẻ công việc.",
+      "items": [
+        "Nam, nữ cùng có trách nhiệm với gia đình.",
+        "Mặc định việc chăm con chỉ của nữ là bình đẳng.",
+        "Nên bàn bạc phân công theo điều kiện của thành viên."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "true"
+      ],
+      "source": "HG11, tr. 94–95; TQ11, tr. 66",
+      "explain": "Cùng chịu trách nhiệm, bàn bạc và chia sẻ; không áp đặt theo giới."
+    },
+    {
+      "id": "hanh-dong-multiple",
+      "type": "multiple",
+      "q": "Chọn các cách hỗ trợ bình đẳng trong phạm vi nội dung bài.",
+      "options": [
+        "Tạo cơ hội học tập theo năng lực và nguyện vọng",
+        "Chỉ tuyển nam vì nghĩ nữ luôn vướng gia đình",
+        "Chia sẻ việc nhà",
+        "Tôn trọng quyền tham gia văn hóa của mỗi người"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "source": "HG11, tr. 90–95; TQ11, tr. 65–66",
+      "explain": "Cơ hội và trách nhiệm cùng được bảo đảm; quyết định dựa trên định kiến cần được nhận diện."
+    },
+    {
+      "id": "anh-tro-luc-image",
+      "type": "single",
+      "q": "Tranh Hình 6.8 gợi ra vấn đề gì?",
+      "image": "assets/hg11-97-1.svg",
+      "options": [
+        "Gánh nặng và cơ hội không cân bằng cần thay đổi",
+        "Bằng chứng mọi gia đình đều phân biệt đối xử",
+        "Số liệu thống kê mới về toàn tỉnh"
+      ],
+      "answer": 0,
+      "source": "HG11, tr. 97–98",
+      "explain": "Đây là tranh minh họa để thảo luận, không phải dữ liệu thống kê mọi gia đình."
+    },
+    {
+      "id": "pham-vi-single",
+      "type": "single",
+      "q": "Mức 40% lao động nữ làm công hưởng lương trong HG11 được trình bày thế nào?",
+      "options": [
+        "Kết quả hiện tại của tỉnh Tuyên Quang mới",
+        "Mục tiêu năm 2025 thuộc phạm vi Hà Giang trong nguồn",
+        "Tổng cộng kết quả của hai tỉnh"
+      ],
+      "answer": 1,
+      "source": "HG11, tr. 90",
+      "explain": "Giữ nguyên kì và phạm vi chỉ tiêu; không biến mục tiêu thành kết quả."
+    }
+  ],
+  "assignment": {
+    "title": "Đề xuất hành động vì cơ hội bình đẳng",
+    "prompt": "Nộp báo cáo khảo sát ẩn danh kèm kế hoạch hành động hoặc sản phẩm truyền thông; chỉ rõ vấn đề, dẫn chứng, phạm vi và kì nguồn, giải pháp, người hỗ trợ, cách theo dõi; tự đánh giá việc chia sẻ và phản hồi sau thảo luận.",
+    "source": "HG11, tr. 99–102; TQ11, tr. 64–66",
+    "rubric": "Giáo viên đánh giá: nhận diện đúng khái niệm và vấn đề; dẫn chứng có nguồn, không suy rộng số liệu; giải pháp phù hợp, an toàn, có phân công và cách kiểm chứng; sản phẩm rõ, tôn trọng con người; biết giải thích và điều chỉnh sau góp ý. Câu mở và xử lí tình huống do giáo viên nhận xét, không AI tự chấm."
+  },
+  "hero": {
+    "path": "assets/hg11-84-1.svg",
+    "caption": "Hình 6.1. Đại diện ngành du lịch Hà Giang nhận giải thưởng World Travel Awards, theo thời điểm tư liệu.",
+    "source": "HG11",
+    "pdf": 84,
+    "bbox": [
+      68,
+      366.2,
+      274,
+      500.7
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG11.6",
+      "source_activity": "Mục tiêu, mở đầu, thông tin 2022 và hai ảnh",
+      "target": "muc-tieu-gioi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.5",
+      "source_activity": "Mục tiêu, tranh và câu hỏi mở đầu",
+      "target": "thong-diep-mo-dau",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.6",
+      "source_activity": "Sáu nhóm khái niệm và câu hỏi 1–2",
+      "target": "phan-biet-khai-niem",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.6",
+      "source_activity": "Câu hỏi 3–6, Sơ đồ 1",
+      "target": "dinh-kien-khuon-mau",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.6",
+      "source_activity": "Chính trị, số cán bộ, Hình 6.3, Biểu đồ 1 và ba câu hỏi",
+      "target": "doc-bieu-do-chinh-tri",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.5",
+      "source_activity": "Chính trị và Biểu đồ 5.1, 5.2",
+      "target": "tham-gia-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.6",
+      "source_activity": "Kinh tế, Hình 6.4, chỉ tiêu, tình huống và ba câu hỏi",
+      "target": "tinh-huong-chu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.5",
+      "source_activity": "Kinh tế, chỉ tiêu 2025, Hình 5.2",
+      "target": "chi-tieu-lao-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.6",
+      "source_activity": "Văn hóa, câu lạc bộ hát Then và ba câu hỏi",
+      "target": "tinh-huong-hoa",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.5",
+      "source_activity": "Truyền thông, các chỉ tiêu, Hình 5.3",
+      "target": "chi-tieu-truyen-thong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.5",
+      "source_activity": "Y tế, số liệu, Hình 5.4",
+      "target": "y-te-giao-duc-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.6",
+      "source_activity": "Giáo dục, Hình 6.5, gia đình Máy–Mỷ, bốn câu hỏi",
+      "target": "tinh-huong-may",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.5",
+      "source_activity": "Giáo dục, Hình 5.5, ba câu hỏi tổng hợp",
+      "target": "tong-hop-linh-vuc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.6",
+      "source_activity": "Gia đình, số liệu hỗ trợ, các mô hình",
+      "target": "quyen-gia-dinh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.6",
+      "source_activity": "Tình huống Lan–Sơn, ba câu hỏi",
+      "target": "tinh-huong-lan-son",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.5",
+      "source_activity": "Tình huống H–K và câu hỏi",
+      "target": "tinh-huong-lan-son",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.5",
+      "source_activity": "Gia đình M–K, ý nghĩa và câu hỏi",
+      "target": "tinh-huong-chi-m",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.6",
+      "source_activity": "Ba nhóm giá trị, Hình 6.6, 6.7, câu hỏi",
+      "target": "phan-tich-y-nghia",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.5",
+      "source_activity": "Ý nghĩa bình đẳng đối với người dân",
+      "target": "y-nghia-binh-dang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.6",
+      "source_activity": "Khó khăn, hậu quả, Hình 6.8, 6.9, ba câu hỏi",
+      "target": "nhan-dien-tro-luc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.6",
+      "source_activity": "Luyện tập 1, Vàng Thị Và và bốn câu hỏi",
+      "target": "tinh-huong-va",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.6",
+      "source_activity": "Luyện tập 2, báo cáo 15 năm và câu hỏi",
+      "target": "doc-bao-cao-15-nam",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.6",
+      "source_activity": "Luyện tập 3, cấu trúc luật, xử lí vi phạm, khẩu hiệu",
+      "target": "cau-hoi-luat-goc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.6",
+      "source_activity": "Năm nhận định (ký hiệu C lặp trong bản in)",
+      "target": "nhan-dinh-nguon",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.5",
+      "source_activity": "Luyện tập 1, bốn nhận định",
+      "target": "nhan-dinh-nguon",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.5",
+      "source_activity": "Luyện tập 2a, bổ nhiệm",
+      "target": "tinh-huong-bo-nhiem",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.5",
+      "source_activity": "Trách nhiệm công dân, anh K và câu hỏi",
+      "target": "trach-nhiem-anh-k",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.6",
+      "source_activity": "Vận dụng 1, năm mệnh đề tranh biện",
+      "target": "tranh-bien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.6",
+      "source_activity": "Vận dụng 2, thống kê việc nhà",
+      "target": "chia-se-viec-nha",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.5",
+      "source_activity": "Luyện tập 3, trách nhiệm thành viên",
+      "target": "chia-se-viec-nha",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.6",
+      "source_activity": "Vận dụng 3–4, khảo sát, báo cáo và kế hoạch",
+      "target": "khao-sat-va-ke-hoach",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.5",
+      "source_activity": "Vận dụng, áp phích, tranh hoặc tờ rơi",
+      "target": "san-pham-truyen-thong",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Đọc toàn bộ HG11 PDF 83–102 và TQ11 PDF 61–69, đối chiếu scan, cắt 18 hình/biểu đồ/sơ đồ; bản gốc không sửa.",
+    "Gộp ý chung, giữ tình huống, chỉ tiêu và hoạt động riêng. Không cộng số liệu tỉnh cũ, không tự quy đổi phạm vi huyện thành xã.",
+    "TQ11 chưa ghi rõ kì/mẫu số một số câu 100%; chưa dùng làm đáp án. Biểu đồ quy hoạch và tham gia được tách. HG11 Biểu đồ 1 đọc số trên hình, ghi sai khác dòng dẫn khóa.",
+    "Bản in HG11 lặp mục 2 và phương án C; đề mục mới liên tục, câu hỏi mở giữ đủ ý.",
+    "Phân tích tình huống pháp luật do giáo viên hướng dẫn, không tự chấm mức xử phạt; kiểm tra văn bản khi sử dụng."
+  ]
+}

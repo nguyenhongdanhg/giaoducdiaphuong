@@ -176,6 +176,20 @@
         "l10-kien-truc-truyen-thong",
         "l10-tieu-chi-phat-trien-kinh-te"
       ]
+    },
+    "11": {
+      "status": "pilot_test",
+      "lessons": [
+        "l11-lang-xa",
+        "l11-nghi-le-truyen-thong",
+        "l11-bac-ho-voi-tuyen-quang",
+        "l11-van-hoc-trung-dai",
+        "l11-kinh-te-hoi-nhap",
+        "l11-phat-trien-du-lich",
+        "l11-xu-huong-va-yeu-cau-nghe",
+        "l11-binh-dang-gioi",
+        "l11-nong-nghiep-xanh"
+      ]
     }
   }
 }

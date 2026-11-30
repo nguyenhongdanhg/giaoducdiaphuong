@@ -2199,6 +2199,40 @@
       "enabled": true,
       "topic_id": "L11-huongnghiep",
       "order": 7
+    },
+    {
+      "key": "l11-binh-dang-gioi",
+      "grade": 11,
+      "group": "L11-binhdanggioi",
+      "title": "Bình đẳng giới trong đời sống địa phương",
+      "asset_path": "/hoclieu/l11-binh-dang-gioi/",
+      "renderer": "structured",
+      "replace_title_pattern": "Bình đẳng giới trong đời sống địa phương",
+      "source_units": [
+        "HG11.6",
+        "TQ11.5"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L11-binhdanggioi",
+      "order": 8
+    },
+    {
+      "key": "l11-nong-nghiep-xanh",
+      "grade": 11,
+      "group": "L11-nongnghiepxanh",
+      "title": "Phát triển nông nghiệp xanh",
+      "asset_path": "/hoclieu/l11-nong-nghiep-xanh/",
+      "renderer": "structured",
+      "replace_title_pattern": "Phát triển nông nghiệp xanh",
+      "source_units": [
+        "HG11.7",
+        "TQ11.6"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L11-nongnghiepxanh",
+      "order": 9
     }
   ]
 }

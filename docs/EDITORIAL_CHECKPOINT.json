@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "completed_pilot_grades": [
     1,
     2,
@@ -10,7 +10,8 @@
     7,
     8,
     9,
-    10
+    10,
+    11
   ],
   "grade8": {
     "completed_source_units": [
@@ -58,13 +59,11 @@
     "figures": 151,
     "questions": 59
   },
-  "pending_grades": [
-    11
-  ],
+  "pending_grades": [],
   "remaining_grade12": true,
-  "next_step": "Đã tìm và đọc trực tiếp HG11.pdf qua Drive; TQ11 bản PDF chưa trả về văn bản qua connector. Tiếp tục đối chiếu HG11.6/TQ11.5 về bình đẳng giới và HG11.7/TQ11.6 về nông nghiệp xanh; không bịa bài hoặc đánh dấu hoàn thành trước khi đọc đủ bản in hai nguồn. Lớp 12 còn 11 đơn vị. Chưa kiểm chứng hosting.",
+  "next_step": "Lớp 11 đủ 13/13 đơn vị ở mức technical pilot; cần giáo viên nghiệm thu chuyên môn. Tiếp tục 11 đơn vị nguồn lớp 12; giữ nguyên bài l12-bdkh. Chưa kiểm chứng hosting.",
   "production_deployment_verified": false,
-  "source_access": "Source books and local work are currently in /workspace/scratch/c87f1cab3502; if unavailable, recover authorized Drive sources, not raw OCR in GitHub.",
+  "source_access": "Recovered source corpus from authorized Library file and authenticated raw PDFs from Drive; keep raw source outside repository.",
   "base_commit": "bcace563286fcd891fca9f7c249fc9e49cd11292",
   "grade9": {
     "status": "pilot_test",
@@ -140,7 +139,7 @@
     "expected_units": 15
   },
   "grade11": {
-    "status": "partial_pilot_test",
+    "status": "pilot_test",
     "completed_source_units": [
       "HG11.1",
       "HG11.2",
@@ -150,7 +149,11 @@
       "TQ11.3",
       "HG11.4",
       "HG11.5",
-      "TQ11.4"
+      "TQ11.4",
+      "HG11.6",
+      "TQ11.5",
+      "HG11.7",
+      "TQ11.6"
     ],
     "expected_units": 13,
     "lessons": [
@@ -160,18 +163,31 @@
       "l11-van-hoc-trung-dai",
       "l11-kinh-te-hoi-nhap",
       "l11-phat-trien-du-lich",
-      "l11-xu-huong-va-yeu-cau-nghe"
+      "l11-xu-huong-va-yeu-cau-nghe",
+      "l11-binh-dang-gioi",
+      "l11-nong-nghiep-xanh"
     ],
-    "figures": 68,
-    "questions": 28,
+    "figures": 114,
+    "questions": 40,
     "completed_lessons": [
       "l11-lang-xa",
       "l11-nghi-le-truyen-thong",
       "l11-bac-ho-voi-tuyen-quang",
       "l11-van-hoc-trung-dai",
       "l11-kinh-te-hoi-nhap",
-      "l11-phat-trien-du-lich"
-    ]
+      "l11-phat-trien-du-lich",
+      "l11-xu-huong-va-yeu-cau-nghe",
+      "l11-binh-dang-gioi",
+      "l11-nong-nghiep-xanh"
+    ],
+    "validation": {
+      "date": "2026-12-01",
+      "php": "8.4.28",
+      "grade11_pilot_test": "PASS 13/13 source units",
+      "grade11_final_units_test": "PASS content, inventory, decoded crop payload, source pair, tables, practice answer bounds/types, submission payload",
+      "shared_renderer": "PASS all 9 grade11 lessons: clean PHP output, unique IDs, valid anchors and coverage destinations, l12-bdkh layout marker, practice before application",
+      "scope": "Local PHP render and data checks only; no live hosting or database deployment verification"
+    }
   },
   "grade12_source_page_ranges": {
     "HG12.1": [
@@ -249,17 +265,23 @@
   },
   "workflow": "Continue from branch bien-tap-gddp-lop-10-12. Automatic review rejected the default-branch update for the grade 10 release because direct publication authorization was missing.",
   "last_resume_check": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "branch": "bien-tap-gddp-lop-10-12",
-    "head_sha": "4d298c3029a76eab075c8429c9c7ffe3c2bc19b4",
-    "verified_source_hg11": "https://drive.google.com/file/d/181zF9OMbg_xk6Mx1mEecng98kX7TFtxH/view",
-    "tq11_source_status": "Four Drive TQ11 PDF copies return empty parsed text; requires page/binary verification before content editing.",
+    "head_sha": "b69d548adf412e0add9556593b0c846711927787",
+    "source_status": "HG11 and TQ11 raw PDFs recovered; exact hashes match source audit; last four grade11 units read against scans.",
     "next_units": [
-      "HG11.6",
-      "TQ11.5",
-      "HG11.7",
-      "TQ11.6"
+      "HG12.2",
+      "HG12.3",
+      "HG12.4",
+      "HG12.5",
+      "HG12.6",
+      "HG12.7",
+      "TQ12.1",
+      "TQ12.2",
+      "TQ12.3",
+      "TQ12.4",
+      "TQ12.5"
     ],
-    "policy": "Do not infer missing textbook content; no publishing to main or hosting without separately verified authorization."
+    "policy": "Editorial branch only; no claim of hosting deployment or professional acceptance."
   }
 }

@@ -1,7 +1,7 @@
 {
   "grade": 11,
-  "status": "partial_pilot_test",
-  "checked_at": "2026-11-30",
+  "status": "pilot_test",
+  "checked_at": "2026-12-01",
   "total_source_units": 13,
   "sources": [
     {
@@ -76,7 +76,11 @@
     "TQ11.3",
     "HG11.4",
     "HG11.5",
-    "TQ11.4"
+    "TQ11.4",
+    "HG11.6",
+    "TQ11.5",
+    "HG11.7",
+    "TQ11.6"
   ],
   "completed_lessons": [
     "l11-lang-xa",
@@ -85,7 +89,9 @@
     "l11-van-hoc-trung-dai",
     "l11-kinh-te-hoi-nhap",
     "l11-phat-trien-du-lich",
-    "l11-xu-huong-va-yeu-cau-nghe"
+    "l11-xu-huong-va-yeu-cau-nghe",
+    "l11-binh-dang-gioi",
+    "l11-nong-nghiep-xanh"
   ],
   "review": [
     "HG11.1 đọc toàn bộ PDF 7–16. Giữ nội dung làng/xã, hai tư liệu lịch sử, ba loại hình, vai trò, hiện trạng trong sách, khảo sát, sơ đồ, áp phích, đóng vai và báo cáo. Tách mô hình hành chính theo Luật 72/2025/QH15 và ngày hiệu lực văn bản sửa đổi hương ước.",
@@ -94,7 +100,9 @@
     "TQ11.1 PDF 8–19, trang in 5–16. Bốn hồ sơ tác giả, bảng đề tài và thể loại, hai hình văn bia có nguồn, tám câu hỏi theo văn bản, dự án và KWL đầu/cuối. Phân biệt niên đại bia và mốc công nhận bảo vật.",
     "HG11.3 PDF 32–47 và TQ11.3 PDF 37–45. Giữ bảng, chuỗi biểu đồ, hình minh họa có nguồn, hoạt động lược đồ, thảo luận, thực hành số liệu và SWOT. Đọc lại bản scan để phục hồi các số liệu FDI và bảng chỉ tiêu vùng biên.",
     "HG11.4 PDF 48–69: đủ 21 hình, biểu đồ và sơ đồ; giữ các bảng, hồ sơ tài nguyên, bốn loại hình, lao động, xu hướng, phiếu khảo sát và hướng dẫn dự án. Hình 4.12 đọc trực tiếp nhãn; đối chiếu tên chương trình UNESCO và địa danh có căn cứ.",
-    "HG11.5 PDF 70–81 và TQ11.4 PDF 46–60: giữ biểu đồ, hai nhóm dữ liệu nhân lực, sáu nhóm nghề, tình huống, báo cáo, phỏng vấn và hội nghị tư vấn. Bảng hỏi 60 ý đọc tại trang nguồn với quy trình tính điểm rõ ràng."
+    "HG11.5 PDF 70–81 và TQ11.4 PDF 46–60: giữ biểu đồ, hai nhóm dữ liệu nhân lực, sáu nhóm nghề, tình huống, báo cáo, phỏng vấn và hội nghị tư vấn. Bảng hỏi 60 ý đọc tại trang nguồn với quy trình tính điểm rõ ràng.",
+    "HG11.6 PDF 83–102 và TQ11.5 PDF 61–69: đọc chữ và toàn bộ scan, 18 ảnh/biểu đồ/sơ đồ. Phục hồi đủ hai chuỗi quy hoạch/tham gia ở TQ11; tách chỉ tiêu lao động theo địa bàn, giữ đầy đủ tình huống, nhận định, tranh biện, khảo sát và dự án truyền thông.",
+    "HG11.7 PDF 103–120 và TQ11.6 PDF 70–80: đọc chữ và scan, 28 ảnh/sơ đồ; giữ khái niệm, tiềm năng, mô hình, bảng dữ liệu lúa/củ cải, 9 nhóm công nghệ, bảng so sánh 6 tiêu chí, sáu bước dự án, mẫu khởi nghiệp ba phần. PDF 121 HG11 bắt đầu tài liệu tham khảo nên không tính là kiến thức bài."
   ],
   "unresolved": [
     "HG11.1 số 193 đơn vị cấp xã và 2.069 thôn, tổ dân phố chỉ dùng theo địa giới và mốc 2023.",
@@ -103,7 +111,35 @@
     "TQ11.1 cách viết Kiền/Kiển, mốc quy ước 1107–2014 và tổng số bảo vật trong sách không dùng để tự suy hiện trạng. Bản đầy đủ bài phú đọc tại nguồn đối chiếu.",
     "Bảng 2 HG11 thiếu kỳ cho các chỉ tiêu so sánh; ô trống không đổi thành 0. TQ11 giữ khác biệt dự án còn hiệu lực, vốn đăng kí theo kỳ và vốn thực hiện. Phạm vi quy hoạch, cửa khẩu và hạ tầng trình bày theo nguồn.",
     "HG11.4 Hình 4.12 còn sai khác phạm vi và mức tăng so với đoạn văn; Bảng 4.2 là lượt do cơ sở phục vụ. Giữ số in và không dùng chênh lệch chưa rõ làm đáp án. Số 20 lễ hội và 13 trong bảng di sản có phạm vi khác cần xác minh.",
-    "Đoạn chỉ tiêu y tế 2030 in “26,1 người” không đủ căn cứ đổi đơn vị. Số đào tạo, đề án và thông tin tuyển sinh giữ phạm vi và kì nguồn."
+    "Đoạn chỉ tiêu y tế 2030 in “26,1 người” không đủ căn cứ đổi đơn vị. Số đào tạo, đề án và thông tin tuyển sinh giữ phạm vi và kì nguồn.",
+    "HG11 Biểu đồ 1 tr.89 có cột X–XV, dòng nguồn lại in X–XVI; cột X đọc trực tiếp là 20%, không lấy lỗi OCR làm số. TQ11 một số câu 100% và đi học đúng tuổi thiếu kì/mẫu số chi tiết; không dùng làm đáp án tự chấm.",
+    "HG11.7 số trên 600 tấn củ cải vụ đông 2022 cần báo cáo gốc để xác minh phạm vi, không tự tính năng suất/doanh thu. Chứng nhận và mô hình chỉ xác nhận theo thời điểm sách, chưa kiểm chứng tình trạng hoạt động/chứng nhận hiện nay."
   ],
-  "next_step": "Lớp 11 còn 4 đơn vị nguồn: HG11.6, HG11.7, TQ11.5, TQ11.6. Lớp 12 còn 11 đơn vị nguồn. Chưa kiểm chứng hosting."
+  "next_step": "Lớp 11 đủ 13/13 đơn vị ở mức technical pilot; cần giáo viên nghiệm thu chuyên môn. Tiếp tục 11 đơn vị nguồn lớp 12; giữ nguyên bài l12-bdkh. Chưa kiểm chứng hosting.",
+  "figures": 114,
+  "questions": 40,
+  "source_access_recovery": {
+    "date": "2026-12-01",
+    "corpus_file_id": "file_0000000033a88211a33a2b780d2db406",
+    "corpus_sha256": "2ff1148e51310bdaa26698608e85d979590edad41d6fddb7cd2209818f6c8dce",
+    "HG11": {
+      "drive_id": "1kw9wAcmTVbNKq8LtLSRjAEP7FwMnfsSv",
+      "sha256": "6802697dd4ab84e947084546cd59cf2c2ae265d9c9253e98cce33ad33d58b3d2",
+      "pages": 124
+    },
+    "TQ11": {
+      "drive_id": "1ZG-rpREYfFx6WQ08cujUg4dpSj7WS61t",
+      "sha256": "02217e89bd8211ce50ca73a1ffcb0406c6a99f35be6de67438f83570ce3aab44",
+      "pages": 85
+    },
+    "method": "Authenticated raw PDF download from Drive; scan review and hash match against recovered source corpus. No full source uploaded to GitHub."
+  },
+  "validation": {
+    "date": "2026-12-01",
+    "php": "8.4.28",
+    "grade11_pilot_test": "PASS 13/13 source units",
+    "grade11_final_units_test": "PASS content, inventory, decoded crop payload, source pair, tables, practice answer bounds/types, submission payload",
+    "shared_renderer": "PASS all 9 grade11 lessons: clean PHP output, unique IDs, valid anchors and coverage destinations, l12-bdkh layout marker, practice before application",
+    "scope": "Local PHP render and data checks only; no live hosting or database deployment verification"
+  }
 }
