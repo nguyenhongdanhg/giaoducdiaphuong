@@ -74,13 +74,16 @@
   "completed_lessons": [
     "l12-bdkh",
     "l12-bac-ho-voi-ha-giang",
-    "l12-doi-moi-hoi-nhap"
+    "l12-doi-moi-hoi-nhap",
+    "l12-van-hoc-hien-dai"
   ],
   "completed_source_units": [
     "HG12.8",
     "TQ12.6",
     "HG12.1",
-    "HG12.2"
+    "HG12.2",
+    "HG12.3",
+    "TQ12.1"
   ],
   "new_lesson_review": [
     "HG12.1 PDF 5–13: đọc toàn bài, cắt bảy hình xuất hiện, giữ hoạt động nguồn và bốn câu luyện tập. Giữ tám lời căn dặn theo tư liệu, bổ sung hướng dẫn đọc bài nói ngày 26/03 và phân biệt với buổi gặp đồng bào ngày 27/03.",
@@ -88,13 +91,16 @@
     "Mục lục HG12 ghi trang 59, 75, 85 cho ba chủ đề cuối; PDF thực tế bắt đầu ở 61, 73, 84. TQ12 lệch một trang PDF so với số in.",
     "Bài mẫu khí hậu l12-bdkh tiếp tục dùng dữ liệu và đường dẫn riêng.",
     "HG12.2 PDF 14–21: đọc toàn văn nguồn, scan và nguồn ảnh PDF 96; giữ sáu hình 2.1–2.6, bối cảnh, ba nhóm thành tựu, thách thức, hội nhập, toàn bộ câu hỏi, báo cáo và hai lựa chọn vận dụng. Biên tập riêng trong chủ đề Đổi mới và hội nhập; 5 câu tự luyện đa dạng có giải thích.",
-    "Bản tin Báo Hà Giang 29/11/2020 ghi 1,5 triệu lượt khách là ước tính và mức tăng 14,6%/năm; sách ghi 15%. Tách hộp đối chiếu, giữ trạng thái ước tính, không biến số lịch sử thành hiện trạng. Ngam La nay thuộc Mậu Duệ, đối chiếu khoản 58 Nghị quyết 1684."
+    "Bản tin Báo Hà Giang 29/11/2020 ghi 1,5 triệu lượt khách là ước tính và mức tăng 14,6%/năm; sách ghi 15%. Tách hộp đối chiếu, giữ trạng thái ước tính, không biến số lịch sử thành hiện trạng. Ngam La nay thuộc Mậu Duệ, đối chiếu khoản 58 Nghị quyết 1684.",
+    "HG12.3 PDF 22–38 và TQ12.1 PDF 6–24: đọc trọn hai đơn vị, đối chiếu scan các tên tác giả/tác phẩm lỗi ligature Th, bảng kí và hồ sơ Mai Liễu. Một bài hợp nhất theo chủ đề có 3 ảnh riêng, 7 câu tự luyện, 47 ánh xạ hoạt động. Giữ riêng các danh mục, 18 câu đọc hiểu, bốn văn bản qua hướng dẫn và sách gốc đối chiếu, KWL, sơ đồ, nhật kí và báo cáo ba bước. Không tải toàn văn truyện/thơ/OCR lên GitHub."
   ],
   "unresolved": [
     "Sách có mục nguồn của Hình 1.3 nhưng bài hiển thị 1.1, 1.2 và 1.4–1.8. Chưa tìm thấy hình đó trong phạm vi bài. Một câu ở mục Kỳ Đài ghi 27/01/1961, ghi rõ điểm khác khi đối chiếu.",
-    "HG12.2 các chỉ tiêu tăng trưởng, sản phẩm bình quân, 98% đường, 98% thủ tục, giáo dục/y tế thiếu mã báo cáo, kì hoặc mẫu số/cách tính chi tiết; giữ bảng đối chiếu, không dùng làm đáp án hoặc kết luận hiện trạng. Số nghèo cần kiểm tra chuẩn và phương pháp trước khi so mức giảm."
+    "HG12.2 các chỉ tiêu tăng trưởng, sản phẩm bình quân, 98% đường, 98% thủ tục, giáo dục/y tế thiếu mã báo cáo, kì hoặc mẫu số/cách tính chi tiết; giữ bảng đối chiếu, không dùng làm đáp án hoặc kết luận hiện trạng. Số nghèo cần kiểm tra chuẩn và phương pháp trước khi so mức giảm.",
+    "TQ12 tr. 20–21 ghi Bếp lửa nhà sàn 2009 trong danh mục và 2005 ở đoạn giải thưởng, chưa rõ lần in hay lỗi; tr. 13 giới thiệu Đường lên cánh về mía/đổi nghèo nhưng phân tích chuyển sang hi sinh vì độc lập. Cả hai giữ chờ xác minh, không làm đáp án.",
+    "Khái quát TQ12 trước 1945 quá rộng về tính cách mạng; biên tập phân biệt mạch tâm lí xã hội, lịch sử, đường rừng, khảo cứu theo danh mục trong chính nguồn; không lấy khái quát đó làm kết luận cho mọi tác phẩm."
   ],
-  "next_step": "Lớp 11 đủ technical pilot 13/13. Lớp 12 còn 10 đơn vị: HG12.3–HG12.7 và TQ12.1–TQ12.5. Tiếp tục cặp văn học HG12.3/TQ12.1, giữ văn bản nguồn để đối chiếu, không tải toàn văn/OCR lên GitHub; không đổi l12-bdkh. Chưa kiểm chứng hosting.",
+  "next_step": "Lớp 12 còn 8 đơn vị: HG12.4–HG12.7 và TQ12.2–TQ12.5. Tiếp tục dịch vụ/định hướng kinh tế/tổ chức lãnh thổ, cặp hướng nghiệp, cặp an sinh, truyền thống. Giữ l12-bdkh; release cả khối đóng; chỉ nhánh biên tập, chưa kiểm chứng hosting.",
   "source_access_recovery": {
     "date": "2026-12-01",
     "corpus_file_id": "file_0000000033a88211a33a2b780d2db406",
@@ -112,9 +118,10 @@
   },
   "validation": {
     "date": "2026-12-01",
-    "grade12_additional_test": "PASS 4/14 source units; original sample renderer/ID preserved; whole-grade release closed; new crop payload, answer mappings, submission payload and source routing checked",
+    "grade12_additional_test": "PASS 6/14 source units; original sample renderer/ID preserved; whole-grade release closed",
     "shared_renderer_new_lesson": "PASS clean PHP render, unique IDs, valid navigation and coverage targets, l12-bdkh composition, practice/submission separation",
     "grade11_regression": "PASS grade11_pilot_test and grade11_final_units_test after registry addition",
-    "scope": "Local data/PHP checks; no live hosting or database deployment verification"
+    "scope": "Local data/PHP checks; no live hosting or database deployment verification",
+    "grade12_literature_test": "PASS source ranges, 47 activity targets, 18 open reading questions, 3 decoded crop payloads, author/work metadata, uncertain details not quiz keys, practice mappings/types, submission payload, source routing"
   }
 }

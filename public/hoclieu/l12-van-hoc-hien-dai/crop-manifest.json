@@ -1,0 +1,44 @@
+{
+  "lesson": "l12-van-hoc-hien-dai",
+  "images": [
+    {
+      "path": "assets/hg12-22-1.svg",
+      "caption": "Ô chữ tìm tên tác giả: giữ lưới gốc để quan sát, không suy đáp án từ chữ OCR.",
+      "source": "HG12",
+      "pdf": 22,
+      "bbox": [
+        119.9,
+        389.8,
+        426.5,
+        691.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-27-1.svg",
+      "caption": "Minh họa cho truyện Sau những mùa trăng. Đây là tranh trong sách, không phải ảnh tư liệu về nhân vật thật.",
+      "source": "HG12",
+      "pdf": 27,
+      "bbox": [
+        9.5,
+        175.8,
+        547,
+        408.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-21-1.svg",
+      "caption": "Nhà thơ Mai Liễu (1949–2020); ảnh chân dung trong sách, chưa xác định tác giả ảnh.",
+      "source": "TQ12",
+      "pdf": 21,
+      "bbox": [
+        374.3,
+        253.9,
+        495.4,
+        392.9
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

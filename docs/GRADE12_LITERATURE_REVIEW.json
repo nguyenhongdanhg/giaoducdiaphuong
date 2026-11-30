@@ -1,0 +1,328 @@
+{
+  "date": "2026-12-01",
+  "lesson": "l12-van-hoc-hien-dai",
+  "source_units": [
+    "HG12.3",
+    "TQ12.1"
+  ],
+  "source_ranges": {
+    "HG12": [
+      22,
+      38
+    ],
+    "TQ12": [
+      6,
+      24
+    ]
+  },
+  "source_hashes": [
+    {
+      "id": "HG12",
+      "sha256": "b3c1e1d2b67ba7ab22653b194024ab790f1104994b6db37a87f8bcbffeac2a20"
+    },
+    {
+      "id": "TQ12",
+      "sha256": "12f8d91758dbf98dcf1e6705bb1aaaba0b5c91a0bf26613f800c9b4591871900"
+    }
+  ],
+  "activities": [
+    {
+      "unit": "HG12.3",
+      "source_activity": "Mục tiêu",
+      "target": "muc-tieu-van-hoc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "Ô chữ mở đầu",
+      "target": "tim-ten-o-chu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "Khái quát văn xuôi, thơ, tuyển tập",
+      "target": "moc-van-hoc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "Kí, truyện ngắn, tiểu thuyết, thiếu nhi: tác giả/tác phẩm",
+      "target": "hg-van-xuoi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "Thơ: tác giả/tác phẩm",
+      "target": "hg-tho",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "Bảng khái quát thể loại",
+      "target": "bang-the-loai-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "Sau những mùa trăng: văn bản, minh họa, hồ sơ, mạch truyện",
+      "target": "mach-truyen",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "Sau những mùa trăng: câu 1",
+      "target": "truyen-cau-1",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "Sau những mùa trăng: câu 2",
+      "target": "truyen-cau-2",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "Sau những mùa trăng: câu 3",
+      "target": "truyen-cau-3",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "Sau những mùa trăng: câu 4",
+      "target": "truyen-cau-4",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "Sau những mùa trăng: câu 5",
+      "target": "truyen-cau-5",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "Sau những mùa trăng: câu 6",
+      "target": "truyen-cau-6",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "Những ngôi nhà trên đá: hồ sơ, bài đọc",
+      "target": "mach-tho-da",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "Những ngôi nhà trên đá: câu 1",
+      "target": "tho-da-cau-1",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "Những ngôi nhà trên đá: câu 2",
+      "target": "tho-da-cau-2",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "Những ngôi nhà trên đá: câu 3",
+      "target": "tho-da-cau-3",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "Những ngôi nhà trên đá: câu 4",
+      "target": "tho-da-cau-4",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "Những ngôi nhà trên đá: câu 5",
+      "target": "tho-da-cau-5",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "Những ngôi nhà trên đá: câu 6",
+      "target": "tho-da-cau-6",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "Báo cáo bốn gợi ý",
+      "target": "bao-cao-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "Nhật kí đọc",
+      "target": "nhat-ki-doc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "Đọc thêm Dáng núi biên thuỳ",
+      "target": "dang-nui-doc-them",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "Mục tiêu",
+      "target": "muc-tieu-van-hoc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "Bảng KWL mở đầu",
+      "target": "khoi-dong-kwl",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "Khái quát 1900–1945",
+      "target": "moc-van-hoc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "Tác giả/tác phẩm trước 1945 và hai câu hỏi",
+      "target": "dac-diem-1900-1945",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "Thơ sau 1945, tác giả và hai câu hỏi",
+      "target": "cau-hoi-tho-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "Thơ thiếu nhi",
+      "target": "tho-thieu-nhi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "Kí, chín dòng tác phẩm và hai câu hỏi",
+      "target": "cau-hoi-ki-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "Truyện ngắn, tác giả và hai câu hỏi",
+      "target": "cau-hoi-truyen-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "Tiểu thuyết và câu hỏi",
+      "target": "cau-hoi-tieu-thuyet-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "Kịch và hai câu hỏi",
+      "target": "cau-hoi-kich",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "Nghiên cứu, sưu tầm, dịch thuật và câu hỏi",
+      "target": "cau-hoi-nghien-cuu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "Bồng bềnh phố huyện, chân dung, tiểu sử, thư mục, giải thưởng, phong cách",
+      "target": "mai-lieu-thu-muc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "Bồng bềnh phố huyện: câu 1",
+      "target": "bong-benh-cau-1",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "Bồng bềnh phố huyện: câu 2",
+      "target": "bong-benh-cau-2",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "Bồng bềnh phố huyện: câu 3",
+      "target": "bong-benh-cau-3",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "Bồng bềnh phố huyện: câu 4",
+      "target": "bong-benh-cau-4",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "Bồng bềnh phố huyện: câu 5",
+      "target": "bong-benh-cau-5",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "Bồng bềnh phố huyện: câu 6",
+      "target": "bong-benh-cau-6",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "Luyện tập 1 sơ đồ kiến thức",
+      "target": "so-do-tien-trinh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "Luyện tập 2 sơ đồ bài thơ",
+      "target": "so-do-bong-benh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "Luyện tập 3 tác động sự kiện lịch sử",
+      "target": "lich-su-van-hoc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "Vận dụng 1 sổ tay",
+      "target": "nhat-ki-doc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "Vận dụng 2 chuẩn bị, nhóm, thuyết trình",
+      "target": "quy-trinh-bao-cao",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "Hoàn thành KWL cuối bài",
+      "target": "hoan-thanh-kwl",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "figures": 3,
+  "practice": 7,
+  "open_reading_questions": 18,
+  "source_scan_checks": [
+    "HG12 22: full wordsearch grid",
+    "HG12 27: illustration and author footnote",
+    "HG12 30–31: narration and memories",
+    "HG12 36–38: poem, questions, extra reading",
+    "TQ12 8,10–11,14,18–19: Th ligature names, titles and table",
+    "TQ12 20–24: poem, portrait, biography, bibliography/awards, questions, project"
+  ],
+  "uncertainties": [
+    "TQ12 tr. 20–21 ghi Bếp lửa nhà sàn 2009 trong danh mục và 2005 ở đoạn giải thưởng, chưa rõ lần in hay lỗi; tr. 13 giới thiệu Đường lên cánh về mía/đổi nghèo nhưng phân tích chuyển sang hi sinh vì độc lập. Cả hai giữ chờ xác minh, không làm đáp án.",
+    "Khái quát TQ12 trước 1945 quá rộng về tính cách mạng; biên tập phân biệt mạch tâm lí xã hội, lịch sử, đường rừng, khảo cứu theo danh mục trong chính nguồn; không lấy khái quát đó làm kết luận cho mọi tác phẩm."
+  ],
+  "publication_scope": "Curated text, selected figure crops, metadata and activity guides only. Full original creative texts remain in source reader. No main/cPanel deployment verified."
+}

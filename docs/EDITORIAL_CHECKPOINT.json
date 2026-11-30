@@ -63,7 +63,7 @@
     12
   ],
   "remaining_grade12": true,
-  "next_step": "Lớp 11 đủ technical pilot 13/13. Lớp 12 còn 10 đơn vị: HG12.3–HG12.7 và TQ12.1–TQ12.5. Tiếp tục cặp văn học HG12.3/TQ12.1, giữ văn bản nguồn để đối chiếu, không tải toàn văn/OCR lên GitHub; không đổi l12-bdkh. Chưa kiểm chứng hosting.",
+  "next_step": "Lớp 12 còn 8 đơn vị: HG12.4–HG12.7 và TQ12.2–TQ12.5. Tiếp tục dịch vụ/định hướng kinh tế/tổ chức lãnh thổ, cặp hướng nghiệp, cặp an sinh, truyền thống. Giữ l12-bdkh; release cả khối đóng; chỉ nhánh biên tập, chưa kiểm chứng hosting.",
   "production_deployment_verified": false,
   "source_access": "Recovered source corpus from authorized Library file and authenticated raw PDFs from Drive; keep raw source outside repository.",
   "base_commit": "bcace563286fcd891fca9f7c249fc9e49cd11292",
@@ -255,42 +255,44 @@
       "HG12.8",
       "TQ12.6",
       "HG12.1",
-      "HG12.2"
+      "HG12.2",
+      "HG12.3",
+      "TQ12.1"
     ],
     "expected_units": 14,
     "lessons": [
       "l12-bdkh",
       "l12-bac-ho-voi-ha-giang",
-      "l12-doi-moi-hoi-nhap"
+      "l12-doi-moi-hoi-nhap",
+      "l12-van-hoc-hien-dai"
     ],
-    "new_lesson_figures": 13,
-    "new_lesson_questions": 9,
+    "new_lesson_figures": 16,
+    "new_lesson_questions": 16,
     "existing_sample": "l12-bdkh",
     "validation": {
       "date": "2026-12-01",
-      "grade12_additional_test": "PASS 4/14 source units; original sample renderer/ID preserved; whole-grade release closed; new crop payload, answer mappings, submission payload and source routing checked",
+      "grade12_additional_test": "PASS 6/14 source units; original sample renderer/ID preserved; whole-grade release closed",
       "shared_renderer_new_lesson": "PASS clean PHP render, unique IDs, valid navigation and coverage targets, l12-bdkh composition, practice/submission separation",
       "grade11_regression": "PASS grade11_pilot_test and grade11_final_units_test after registry addition",
-      "scope": "Local data/PHP checks; no live hosting or database deployment verification"
+      "scope": "Local data/PHP checks; no live hosting or database deployment verification",
+      "grade12_literature_test": "PASS source ranges, 47 activity targets, 18 open reading questions, 3 decoded crop payloads, author/work metadata, uncertain details not quiz keys, practice mappings/types, submission payload, source routing"
     }
   },
   "workflow": "Continue from branch bien-tap-gddp-lop-10-12. Automatic review rejected the default-branch update for the grade 10 release because direct publication authorization was missing.",
   "last_resume_check": {
     "date": "2026-12-01",
     "branch": "bien-tap-gddp-lop-10-12",
-    "head_sha": "eb10eab4fcb362765f65dcf3b5db01598064e8cc",
-    "source_status": "HG11/TQ11 and HG12/TQ12 PDFs recovered with matching hashes. Grade11 technical pilot complete; HG12.2 edited from full chapter and scans.",
+    "head_sha": "64f169a632294a99eba41dda1a3d6fc610bdde83",
+    "source_status": "HG12.3/TQ12.1 read with original scans; literary texts remain in original source readers. Curated paired lesson and source audit added.",
     "next_units": [
-      "HG12.3",
-      "TQ12.1",
       "HG12.4",
       "HG12.5",
+      "TQ12.3",
       "HG12.6",
       "TQ12.4",
       "HG12.7",
       "TQ12.5",
-      "TQ12.2",
-      "TQ12.3"
+      "TQ12.2"
     ],
     "policy": "Editorial branch only; no claim of hosting deployment or professional acceptance."
   }

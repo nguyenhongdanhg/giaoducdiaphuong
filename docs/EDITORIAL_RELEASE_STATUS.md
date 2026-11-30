@@ -270,3 +270,12 @@ HG12.2 PDF 14–21 đã được đọc toàn bộ cùng bản scan, đối chi�
 Lớp 12 hiện có **3 bài, 4/14 đơn vị nguồn** (tính cả bài mẫu khí hậu giữ nguyên), hai bài biên tập mới có 13 ảnh và chín câu tự luyện. `grade12_additional_test.php` qua: độ phủ từng đơn vị, ảnh, đáp án, payload, đường vào sách gốc và bảo toàn ID/trình dựng bài mẫu. Render bài mới qua shared renderer sạch PHP, không trùng ID, các đích mục lục và đối chiếu tồn tại. Hồi quy hai bài cuối lớp 11 vẫn qua. Release cả khối 12 tiếp tục đóng vì còn thiếu **10 đơn vị nguồn**.
 
 Nguồn HG12 và TQ12 đã tải nguyên gốc qua Drive được phép, SHA256 trùng kho chữ phục hồi. Tệp PDF/chữ nguồn không đưa lên GitHub. Bước tiếp: HG12.3/TQ12.1 về văn học, sau đó dịch vụ, định hướng kinh tế, hướng nghiệp, an sinh, truyền thống và tổ chức lãnh thổ. Chỉ lưu trên nhánh biên tập; chưa kiểm chứng hosting hoặc nghiệm thu chuyên môn.
+
+
+### Lớp 12 – Văn học hiện đại hai miền quê hương
+
+HG12.3 PDF 22–38 và TQ12.1 PDF 6–24 được đọc cùng scan; sửa các tên mất ligature Th theo bản in. Bài `l12-van-hoc-hien-dai` hợp nhất tiến trình và phương pháp nghiên cứu, giữ danh mục riêng theo nguồn, ba văn bản đọc chính và bài đọc thêm Dáng núi biên thuỳ qua hướng dẫn đọc gắn sách gốc đối chiếu. Không tải toàn văn truyện/thơ hoặc OCR lên GitHub. Giữ 18 câu đọc hiểu mở, các câu khái quát từng thể loại, ô chữ, KWL đầu/cuối, sơ đồ, nhật kí, báo cáo và quy trình dự án ba bước; có 47 ánh xạ hoạt động, 3 ảnh cắt riêng và 7 câu tự luyện thuộc bốn dạng. Hình truyện được ghi là minh họa, chân dung và ô chữ có vị trí nguồn.
+
+Giữ rõ mốc lập hội khác lịch sử văn học, vai trò người kể/người ghi hồi kí, không đếm đôi tác giả chung, không quy nhân vật hư cấu cho cả cộng đồng. Công Đa đối chiếu nay thuộc Trung Sơn (Nghị quyết 1684, khoản 27). Hai điểm chưa thống nhất được gắn chờ xác minh: năm Bếp lửa nhà sàn (2009/2005), phần Đường lên cánh chuyển giữa mía/đổi nghèo và hi sinh vì độc lập. Không dùng các điểm này làm đáp án chấm tự động.
+
+Lớp 12 hiện có **4 bài, 6/14 đơn vị nguồn**; ba bài biên tập mới có **16 ảnh, 16 câu tự luyện**, ngoài bài mẫu khí hậu giữ nguyên. Kiểm thử riêng văn học và hồi quy đổi mới/lớp 11 qua; render sạch PHP, ID và đích đối chiếu/mục lục hợp lệ, giữ bố cục l12-bdkh, luyện tập tách bài nộp. Release toàn khối tiếp tục đóng. Còn tám đơn vị nguồn; chỉ lưu nhánh biên tập, chưa xác minh hosting hoặc nghiệm thu chuyên môn.

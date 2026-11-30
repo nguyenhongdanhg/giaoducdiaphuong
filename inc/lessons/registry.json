@@ -2249,6 +2249,23 @@
       "enabled": true,
       "topic_id": "L12-doimoi",
       "order": 3
+    },
+    {
+      "key": "l12-van-hoc-hien-dai",
+      "grade": 12,
+      "group": "L12-vanhoc",
+      "title": "Văn học hiện đại trên hai miền quê hương",
+      "asset_path": "/hoclieu/l12-van-hoc-hien-dai/",
+      "renderer": "structured",
+      "replace_title_pattern": "Văn học hiện đại|văn học hiện đại|Văn học địa phương",
+      "source_units": [
+        "HG12.3",
+        "TQ12.1"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L12-vanhoc",
+      "order": 4
     }
   ]
 }
