@@ -9,7 +9,8 @@
     6,
     7,
     8,
-    9
+    9,
+    10
   ],
   "grade8": {
     "completed_source_units": [
@@ -58,14 +59,13 @@
     "questions": 59
   },
   "pending_grades": [
-    10,
     11
   ],
   "remaining_grade12": true,
-  "next_step": "Lớp 10 còn HG10.5/TQ10.6 về hướng nghiệp (PDF 50–66/53–66) và HG10.6/TQ10.7 về giáo dục pháp luật (PDF 67–75/67–76). Lớp 11 và phần còn lại lớp 12 chưa hoàn tất. Chưa kiểm chứng hosting.",
+  "next_step": "Biên tập lớp 11 (13 đơn vị nguồn), bắt đầu HG11.1 (PDF 7–16) và TQ11.2 sau khi kiểm tra trang đầu/cuối bản scan. Tiếp theo phần còn lại lớp 12. Chưa kiểm chứng hosting.",
   "production_deployment_verified": false,
   "source_access": "Source books and local work are currently in /workspace/scratch/c87f1cab3502; if unavailable, recover authorized Drive sources, not raw OCR in GitHub.",
-  "base_commit": "c12f96caaf982b24f81ba75f0056a996474a3704",
+  "base_commit": "4dd49f5748022d4463be70db943ce8386fd1b139",
   "grade9": {
     "status": "pilot_test",
     "completed_source_units": [
@@ -106,7 +106,7 @@
     "questions": 56
   },
   "grade10": {
-    "status": "partial_pilot_test",
+    "status": "pilot_test",
     "completed_source_units": [
       "TQ10.1",
       "TQ10.5",
@@ -118,7 +118,11 @@
       "HG10.7",
       "TQ10.8",
       "HG10.3",
-      "TQ10.4"
+      "TQ10.4",
+      "HG10.5",
+      "TQ10.6",
+      "HG10.6",
+      "TQ10.7"
     ],
     "lessons": [
       "l10-kien-truc-truyen-thong",
@@ -127,9 +131,12 @@
       "l10-di-tich-danh-thang",
       "l10-van-hoc-dan-gian",
       "l10-bao-ton-canh-quan",
-      "l10-nguon-luc-phat-trien"
+      "l10-nguon-luc-phat-trien",
+      "l10-nghe-nghiep-dia-phuong",
+      "l10-giao-duc-phap-luat"
     ],
-    "figures": 83,
-    "questions": 30
+    "figures": 110,
+    "questions": 38,
+    "expected_units": 15
   }
 }

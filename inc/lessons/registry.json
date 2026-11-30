@@ -2035,6 +2035,40 @@
       "enabled": true,
       "topic_id": "L10-nguonluc",
       "order": 2
+    },
+    {
+      "key": "l10-giao-duc-phap-luat",
+      "grade": 10,
+      "group": "L10-phapluat",
+      "title": "Phổ biến, giáo dục pháp luật ở địa phương",
+      "asset_path": "/hoclieu/l10-giao-duc-phap-luat/",
+      "renderer": "structured",
+      "replace_title_pattern": "Phổ biến, giáo dục pháp luật ở địa phương",
+      "source_units": [
+        "HG10.6",
+        "TQ10.7"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L10-phapluat",
+      "order": 3
+    },
+    {
+      "key": "l10-nghe-nghiep-dia-phuong",
+      "grade": 10,
+      "group": "L10-huongnghiep",
+      "title": "Tìm hiểu nghề nghiệp ở địa phương",
+      "asset_path": "/hoclieu/l10-nghe-nghiep-dia-phuong/",
+      "renderer": "structured",
+      "replace_title_pattern": "Tìm hiểu nghề nghiệp ở địa phương",
+      "source_units": [
+        "HG10.5",
+        "TQ10.6"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L10-huongnghiep",
+      "order": 4
     }
   ]
 }

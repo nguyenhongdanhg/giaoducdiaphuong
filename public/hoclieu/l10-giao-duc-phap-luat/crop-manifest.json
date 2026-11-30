@@ -1,0 +1,200 @@
+{
+  "lesson": "l10-giao-duc-phap-luat",
+  "images": [
+    {
+      "path": "assets/hg10-68-1.svg",
+      "caption": "Hình 6.1. Tư liệu thu giữ cây thuốc phiện trồng trái phép. Nguồn: Báo Hà Giang.",
+      "source": "HG10",
+      "pdf": 68,
+      "bbox": [
+        56.7,
+        469.2,
+        256.5,
+        617.3
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-68-2.svg",
+      "caption": "Hình 6.2. Tư liệu thu giữ gỗ khai thác trái phép. Nguồn: Báo Hà Giang.",
+      "source": "HG10",
+      "pdf": 68,
+      "bbox": [
+        282.3,
+        469.5,
+        482.6,
+        617.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-69-1.svg",
+      "caption": "Hình 6.3. Tư liệu giáo dục về vi phạm giao thông ở tuổi thanh thiếu niên. Nguồn: Đài PT–TH Hà Giang.",
+      "source": "HG10",
+      "pdf": 69,
+      "bbox": [
+        56.9,
+        55.4,
+        256.7,
+        192.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-69-2.svg",
+      "caption": "Hình 6.4. Tư liệu về khởi tố vụ khai thác khoáng sản trái phép. Nguồn: Đài PT–TH Hà Giang.",
+      "source": "HG10",
+      "pdf": 69,
+      "bbox": [
+        282.5,
+        55.7,
+        482.8,
+        192.2
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-73-1.svg",
+      "caption": "Hình 6.5. Cán bộ xã và Đồn Biên phòng Nghĩa Thuận tuyên truyền pháp luật. Nguồn: Báo Hà Giang.",
+      "source": "HG10",
+      "pdf": 73,
+      "bbox": [
+        56.7,
+        55.6,
+        256.5,
+        177.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-73-2.svg",
+      "caption": "Hình 6.6. Phiên tòa giả định do học sinh Trường THPT Lê Hồng Phong thực hiện. Nguồn: Sở Tư pháp Hà Giang.",
+      "source": "HG10",
+      "pdf": 73,
+      "bbox": [
+        282.3,
+        55.7,
+        482.6,
+        176.2
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-73-3.svg",
+      "caption": "Hình 6.7. Tuyên truyền Luật Thú y tại huyện Xín Mần trong tư liệu. Nguồn: Cổng TTĐT tỉnh Hà Giang.",
+      "source": "HG10",
+      "pdf": 73,
+      "bbox": [
+        55.9,
+        251.1,
+        255.7,
+        373.2
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-73-4.svg",
+      "caption": "Hình 6.8. Phòng Tư pháp huyện Hoàng Su Phì và Đồn Biên phòng Bản Máy phát tờ rơi trong tư liệu. Nguồn: Báo Hà Giang.",
+      "source": "HG10",
+      "pdf": 73,
+      "bbox": [
+        281.5,
+        251.2,
+        481.8,
+        373.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-69-1.svg",
+      "caption": "Hình 7.1. Hội Luật gia tuyên truyền lưu động tại Thượng Lâm. Nguồn: Trang PBGDPL tỉnh Tuyên Quang.",
+      "source": "TQ10",
+      "pdf": 69,
+      "bbox": [
+        58.5,
+        510.8,
+        267.5,
+        654.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-69-2.svg",
+      "caption": "Hình 7.2. Cán bộ xã Tri Phú hướng dẫn tra cứu pháp luật trên báo chí. Ảnh: Hải Hương, Báo Tuyên Quang.",
+      "source": "TQ10",
+      "pdf": 69,
+      "bbox": [
+        272.1,
+        507.6,
+        479.1,
+        652.2
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-70-1.svg",
+      "caption": "Hình 7.3. Tuyên truyền phòng, chống ma túy tại huyện Na Hang trong tư liệu. Nguồn: Tuổi Trẻ.",
+      "source": "TQ10",
+      "pdf": 70,
+      "bbox": [
+        59.5,
+        164.0,
+        267.7,
+        297.2
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-70-2.svg",
+      "caption": "Hình 7.4. Công an huyện Lâm Bình tổ chức phổ biến pháp luật tại cộng đồng trong tư liệu. Nguồn: Cổng TTĐT tỉnh Tuyên Quang.",
+      "source": "TQ10",
+      "pdf": 70,
+      "bbox": [
+        272.1,
+        165.2,
+        479.1,
+        296.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-70-3.svg",
+      "caption": "Hình 7.5. Hội thi tiểu phẩm hưởng ứng Ngày Pháp luật Việt Nam tại thành phố Tuyên Quang trong tư liệu. Nguồn: Sở Nội vụ Tuyên Quang.",
+      "source": "TQ10",
+      "pdf": 70,
+      "bbox": [
+        165.8,
+        440.0,
+        372.8,
+        569.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-72-1.svg",
+      "caption": "Hình 7.6. Ngoại khóa an toàn giao thông năm học 2021–2022 của Trường THPT Nguyễn Văn Huyên. Nguồn: Cổng TTĐT tỉnh Tuyên Quang.",
+      "source": "TQ10",
+      "pdf": 72,
+      "bbox": [
+        130.4,
+        490.7,
+        408.2,
+        652.3
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-73-1.svg",
+      "caption": "Hình 7.7. Hỏi – đáp pháp luật tại Trường THPT Hà Lang. Nguồn: Báo Tuyên Quang.",
+      "source": "TQ10",
+      "pdf": 73,
+      "bbox": [
+        128.4,
+        160.6,
+        410.2,
+        317.8
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

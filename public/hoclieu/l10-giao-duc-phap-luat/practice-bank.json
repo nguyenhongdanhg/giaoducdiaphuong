@@ -1,0 +1,69 @@
+{
+  "questions": [
+    {
+      "id": "quiz-so-lieu",
+      "type": "single",
+      "q": "100.438 là đại lượng gì trong tư liệu Hà Giang năm 2021?",
+      "options": [
+        "Lượt nghe tuyên truyền trực tiếp",
+        "Số xã biên giới",
+        "Số cuộc thanh tra"
+      ],
+      "answer": 0,
+      "source": "HG10, tr. 70",
+      "explain": "Đơn vị là lượt người nghe, một người có thể xuất hiện ở nhiều lượt."
+    },
+    {
+      "id": "quiz-hinh-thuc",
+      "type": "multiple",
+      "q": "Hoạt động nào là hình thức phổ biến pháp luật được sách nêu?",
+      "options": [
+        "Tư vấn trực tiếp",
+        "Tuyên truyền qua loa hoặc báo chí",
+        "Thi tìm hiểu pháp luật",
+        "Tự áp mức xử phạt chưa tra cứu"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG10, tr. 72–74; TQ10, tr. 69–73",
+      "explain": "Hai nguồn có hình thức trực tiếp, truyền thông và hoạt động trải nghiệm."
+    },
+    {
+      "id": "quiz-doc-can-cu",
+      "type": "tf",
+      "q": "Đánh giá cách dùng tư liệu.",
+      "items": [
+        "Các số liệu năm 2021 tự động mô tả thực trạng hiện nay.",
+        "Tuổi, hành vi và thời điểm là dữ kiện cần kiểm tra khi đóng vai giao thông.",
+        "Có thể ghi rõ ảnh, phạm vi cũ và tên nơi hiện nay đã đối chiếu."
+      ],
+      "answer": [
+        "false",
+        "true",
+        "true"
+      ],
+      "source": "HG10, tr. 68–70, 75; TQ10, tr. 76",
+      "explain": "Giữ đúng bối cảnh và dùng căn cứ tương ứng với tình huống."
+    },
+    {
+      "id": "quiz-trung-bay",
+      "type": "order",
+      "q": "Sắp xếp các bước thực hiện áp phích trong sách.",
+      "items": [
+        "Chuẩn bị tư liệu có nguồn",
+        "Thảo luận nhóm và trình bày sản phẩm",
+        "Trưng bày và giới thiệu"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2"
+      ],
+      "source": "TQ10, tr. 76",
+      "explain": "Hoạt động đi từ chuẩn bị đến thiết kế rồi giới thiệu sản phẩm."
+    }
+  ]
+}

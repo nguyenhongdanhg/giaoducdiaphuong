@@ -162,6 +162,20 @@
         "l9-van-hoc-hien-dai",
         "l9-lich-su-que-huong"
       ]
+    },
+    "10": {
+      "status": "pilot_test",
+      "lessons": [
+        "l10-di-tich-danh-thang",
+        "l10-van-hoc-dan-gian",
+        "l10-nguon-luc-phat-trien",
+        "l10-lao-dong-viec-lam",
+        "l10-nghe-nghiep-dia-phuong",
+        "l10-giao-duc-phap-luat",
+        "l10-bao-ton-canh-quan",
+        "l10-kien-truc-truyen-thong",
+        "l10-tieu-chi-phat-trien-kinh-te"
+      ]
     }
   }
 }

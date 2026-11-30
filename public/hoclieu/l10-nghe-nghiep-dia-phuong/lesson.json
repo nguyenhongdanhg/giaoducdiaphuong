@@ -1,0 +1,1023 @@
+{
+  "schema": 2,
+  "key": "l10-nghe-nghiep-dia-phuong",
+  "grade": 10,
+  "title": "Tìm hiểu nghề nghiệp ở địa phương",
+  "topic_id": "L10-huongnghiep",
+  "category": "",
+  "subtitle": "Tìm hiểu nghề ở địa phương và chuẩn bị lộ trình học tập.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG10",
+      "unit": "HG10.5",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 10",
+      "pages": "50–66",
+      "pdf": [
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66
+      ]
+    },
+    {
+      "id": "TQ10",
+      "unit": "TQ10.6",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 10",
+      "pages": "53–66",
+      "pdf": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận biết hoạt động sản xuất, kinh doanh, dịch vụ. Tìm hiểu điều kiện làm việc an toàn, đánh giá sở thích và năng lực, lựa chọn cơ sở đào tạo và lập kế hoạch học tập phù hợp.",
+          "source": "HG10, tr. 50; TQ10, tr. 53"
+        },
+        {
+          "id": "khoi-dong-hg",
+          "type": "question",
+          "text": "Thi hát tiếp sức hoặc nghe một đoạn bài hát về nghề nghiệp. Ghi nghề xuất hiện trong lời hát mà em biết có trong địa bàn nguồn.",
+          "source": "HG10, tr. 50"
+        },
+        {
+          "id": "khoi-dong-tq",
+          "type": "question",
+          "text": "Kể tên bài hát về nghề nghiệp. Ghi nghề được nhắc đến và chia sẻ một ví dụ tại Tuyên Quang.",
+          "source": "TQ10, tr. 53"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "khai-niem",
+          "type": "table",
+          "head": [
+            "Hoạt động",
+            "Cách nhận diện và ví dụ"
+          ],
+          "rows": [
+            [
+              "Sản xuất",
+              "Tạo sản phẩm qua nuôi trồng, thu hoạch, khai thác, gia công hoặc lắp ráp. Hai sách dẫn Thông tư 03/2019/TT-BCT trong bối cảnh quy tắc xuất xứ hàng hóa."
+            ],
+            [
+              "Kinh doanh",
+              "Tổ chức liên tục một hay nhiều khâu đầu tư, sản xuất và tiêu thụ hoặc cung ứng dịch vụ trên thị trường nhằm tìm lợi nhuận. Một cơ sở có thể vừa sản xuất, vừa bán hoặc cung ứng dịch vụ."
+            ],
+            [
+              "Dịch vụ",
+              "Cung ứng hoạt động có tính vô hình. Ví dụ: ăn uống, sửa chữa, dịch vụ công cộng, ngân hàng, bảo hiểm, vận tải, giáo dục và tư vấn. Hai sách dẫn Luật Giá 2012 theo thời điểm biên soạn."
+            ]
+          ],
+          "source": "HG10, tr. 50–51; TQ10, tr. 53–56"
+        },
+        {
+          "id": "san-xuat-hg",
+          "type": "table",
+          "head": [
+            "Chuỗi",
+            "Dữ liệu và ví dụ trong sách Hà Giang"
+          ],
+          "rows": [
+            [
+              "Chè",
+              "Diện tích 20.353,4 ha, khoảng 257 cơ sở chế biến, gồm 11 công ty và 22 HTX, tổng công suất 14.320 tấn/năm. Nguồn ghi năm 2020 kèm chú thích 1 về Kế hoạch 269/KH-UBND ngày 05/11/2021. Có chè đen, xanh, vàng, Phổ Nhĩ và các cơ sở Hùng Cường, Hùng An, Hoàng Long, Cao Bồ."
+            ],
+            [
+              "Gỗ",
+              "31.011,1 ha rừng trồng đến kỳ khai thác, sản lượng khai thác 128.500 m³. Khoảng 190 cơ sở, tập trung ở Bắc Quang, Quang Bình, Vị Xuyên trong nguồn. Ván ép, viên nén, gỗ xẻ, gỗ bóc, giấy và đồ gia dụng. Ví dụ công suất: gỗ thanh sấy 2.500 m³/năm, viên nén 20.000 tấn/năm và ván ép xuất khẩu 15.000 m³/năm."
+            ],
+            [
+              "Cam",
+              "8.610 ha trồng, 7.418 ha thu hoạch, khoảng 80.979 tấn. Sách dẫn cơ sở Bảo Châu có công suất chế biến nước quả 190.000 lít/năm, cơ sở Cam Ta 2 tấn cam/ngày và HTX Phú Vinh 5 tấn cam/ngày. Ghi nhận danh hiệu ẩm thực thuộc tư liệu."
+            ]
+          ],
+          "source": "HG10, tr. 51–53"
+        },
+        {
+          "id": "anh-san-xuat-hg",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg10-52-1.svg",
+              "caption": "Hình 5.1. Chè Shan tuyết cổ thụ ở thôn Nà Thác, xã Phương Độ theo tư liệu. Nguồn: Cổng thông tin thành phố Hà Giang.",
+              "source": "HG10",
+              "pdf": 52,
+              "bbox": [
+                128.1,
+                201.0,
+                411.6,
+                380.9
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg10-53-1.svg",
+              "caption": "Hình 5.2. Sản xuất ván dán tại nhà máy chế biến gỗ công nghiệp Vị Xuyên. Nguồn: Báo Hà Giang.",
+              "source": "HG10",
+              "pdf": 53,
+              "bbox": [
+                127.6,
+                55.1,
+                411.0,
+                223.1
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg10-53-2.svg",
+              "caption": "Hình 5.3. Trồng cam theo VietGAP tại thị trấn Vĩnh Tuy trong tư liệu. Nguồn: Báo Hà Giang.",
+              "source": "HG10",
+              "pdf": 53,
+              "bbox": [
+                128.1,
+                476.9,
+                411.6,
+                646.5
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "san-xuat-tq",
+          "type": "table",
+          "head": [
+            "Chuỗi",
+            "Dữ liệu và ví dụ trong sách Tuyên Quang"
+          ],
+          "rows": [
+            [
+              "Hợp tác xã",
+              "Sách ghi 452 HTX nhưng không nêu năm chốt tại đoạn này. Ví dụ HTX cá Thái Hòa, HTX chăn nuôi trâu bò Thái Sơn và HTX Dược liệu Thuận Hằng."
+            ],
+            [
+              "Cá chiên",
+              "Tư liệu nêu lãi 100–350 triệu đồng/hộ/năm, chứng nhận đăng ký nhãn hiệu tháng 5/2020. Đây là ví dụ trong sách, không phải mức thu nhập dự báo."
+            ],
+            [
+              "Dược liệu",
+              "Thuận Hằng liên kết HTX, doanh nghiệp và người dân; phối hợp 7 nhóm/hộ trên địa bàn Thái Hòa và Thái Sơn, trồng trên 4 ha gồm 1 ha sâm bố chính, 3 ha cát sâm và phần còn lại là khôi nhung. Sách nêu liên kết tiêu thụ với doanh nghiệp ở Quảng Bình."
+            ],
+            [
+              "Chè Shan tuyết",
+              "Sách nêu chỉ dẫn địa lý, nhãn hiệu, tem truy xuất, mức thu nhập 28 triệu đồng/ha/năm và OCOP 4 sao theo thời điểm nguồn. Các loại công nhận và chỉ tiêu thu nhập cần phân biệt khi tra cứu."
+            ]
+          ],
+          "source": "TQ10, tr. 53–55"
+        },
+        {
+          "id": "anh-san-xuat-tq",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-54-1.svg",
+              "caption": "Hình 6.1. Hợp tác xã sản xuất, kinh doanh cá đặc sản Thái Hòa. Nguồn: Cổng TTĐT huyện Hàm Yên.",
+              "source": "TQ10",
+              "pdf": 54,
+              "bbox": [
+                45.6,
+                469.4,
+                260.5,
+                620.7
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-54-2.svg",
+              "caption": "Hình 6.2. Hợp tác xã Dược liệu Thuận Hằng. Nguồn: Báo Tuyên Quang.",
+              "source": "TQ10",
+              "pdf": 54,
+              "bbox": [
+                275.6,
+                469.4,
+                490.3,
+                621.8
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-55-1.svg",
+              "caption": "Hình 6.3. Thu hoạch chè Shan tuyết tại địa bàn Sơn Phú trong tư liệu. Nguồn: Báo Tuyên Quang.",
+              "source": "TQ10",
+              "pdf": 55,
+              "bbox": [
+                166.3,
+                85.0,
+                372.3,
+                337.7
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "kinh-doanh-dich-vu",
+          "type": "table",
+          "head": [
+            "Mảng",
+            "Dẫn chứng"
+          ],
+          "rows": [
+            [
+              "Kinh doanh, địa bàn Hà Giang trong nguồn",
+              "Chè Shan tuyết, trà tam giác mạch, cam sành, mật ong bạc hà, dược liệu, đồ gỗ, hàng tiêu dùng, điện máy và du lịch. Sách ghi 48 sản phẩm OCOP 4 sao, 98 sản phẩm 3 sao và hai sản phẩm 5 sao của HTX chè Phìn Hồ. Gạo Già Dui, Khẩu Mang, ngô nếp núi đá, thịt bò Vàng và lợn đen Lũng Pù là ví dụ sách dẫn. Cam sành, chè Shan tuyết, bò Vàng và mật ong bạc hà được nêu trong nhóm chỉ dẫn địa lý theo nguồn."
+            ],
+            [
+              "Kinh doanh, địa bàn Tuyên Quang trong nguồn",
+              "Cam sành Hàm Yên, na, bưởi, chè, lạc Chiêm Hóa, vịt bầu Minh Hương, rượu chuối Kim Bình, rượu ngô Na Hang và miến dong Hợp Thành. Cách dùng từ “bản quyền” trong sách không xác định loại văn bằng của từng sản phẩm."
+            ],
+            [
+              "Dịch vụ, địa bàn Hà Giang trong nguồn",
+              "Du lịch ở Lũng Cú, Nhà Vương, Cao nguyên đá Đồng Văn, Mã Pì Lèng và Pả Vi. Doanh thu dịch vụ du lịch giai đoạn 2015–2020 tăng bình quân trên 17,84% theo sách. Bình chọn CNN năm 2021 được nêu như thông tin trong nguồn."
+            ],
+            [
+              "Dịch vụ, địa bàn Tuyên Quang trong nguồn",
+              "Du lịch lịch sử, sinh thái, tâm linh và cộng đồng qua Tân Trào, Na Hang, Mỹ Lâm. Số 658 di tích là số được sách nêu, giữ đúng phạm vi và chưa xác định cùng mốc với các kiểm kê khác."
+            ]
+          ],
+          "source": "HG10, tr. 54–55; TQ10, tr. 55–56"
+        },
+        {
+          "id": "anh-kinh-doanh-dich-vu",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg10-54-1.svg",
+              "caption": "Hình 5.4. Trưng bày, bán các sản phẩm đặc trưng. Nguồn: Đài PT–TH Hà Giang.",
+              "source": "HG10",
+              "pdf": 54,
+              "bbox": [
+                83.5,
+                363.8,
+                457.3,
+                545.1
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg10-55-1.svg",
+              "caption": "Hình 5.5. Làng H’Mông Pả Vi trong tư liệu. Nguồn: Bộ Văn hóa, Thể thao và Du lịch.",
+              "source": "HG10",
+              "pdf": 55,
+              "bbox": [
+                76.5,
+                271.4,
+                459.9,
+                487.1
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "muc-tieu-du-lich",
+          "type": "table",
+          "head": [
+            "Mốc định hướng",
+            "Lượt khách",
+            "Tổng thu",
+            "Đóng góp",
+            "Việc làm"
+          ],
+          "rows": [
+            [
+              "2025",
+              "3 triệu",
+              "7.800 tỉ đồng",
+              "10,34%",
+              "28.200, gồm 14.100 trực tiếp"
+            ],
+            [
+              "2030",
+              "5 triệu",
+              "20.600 tỉ đồng",
+              "14,34%",
+              "Trên 20.000 trực tiếp"
+            ]
+          ],
+          "source": "HG10, tr. 55. Mục tiêu trong tư liệu gắn định hướng khu du lịch quốc gia tại Cao nguyên đá Đồng Văn."
+        },
+        {
+          "id": "dia-danh-doi-chieu",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Địa bàn Sơn Phú trong ảnh thu hoạch chè nay thuộc xã Hồng Thái. Địa bàn xã Phương Độ nay thuộc phường Hà Giang 1; Pả Vi nay thuộc xã Mèo Vạc. Vĩnh Tuy, Thái Hòa và Thái Sơn giữ tên với phạm vi mở rộng. Giữ tên sản phẩm, phạm vi thống kê và tên cơ sở theo tư liệu.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, Điều 1, các khoản 8, 24, 25, 51, 84 và 110",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "vi-du-phan-loai",
+          "type": "table",
+          "head": [
+            "Sản xuất",
+            "Kinh doanh",
+            "Dịch vụ"
+          ],
+          "rows": [
+            [
+              "Trồng, chế biến chè và gỗ ván ép",
+              "Bán hàng điện tử, điện lạnh",
+              "Sửa chữa, cho thuê xe máy"
+            ],
+            [
+              "Sản xuất miến dong",
+              "Mua bán nông sản sạch",
+              "Vận chuyển hành khách, hàng hóa"
+            ]
+          ],
+          "source": "HG10, tr. 56; TQ10, tr. 56"
+        },
+        {
+          "id": "phan-loai-hg",
+          "type": "question",
+          "text": "Điền thêm hai ví dụ vào bảng, chọn một hoạt động giới thiệu trước lớp và phân tích thuận lợi, khó khăn về nhân lực, giao thông, đầu ra, quảng bá hoặc thương hiệu.",
+          "source": "HG10, tr. 56"
+        },
+        {
+          "id": "phan-loai-tq",
+          "type": "question",
+          "text": "Trao đổi ví dụ hoạt động ở địa phương và bổ sung bảng. Khi một cơ sở làm nhiều việc, phân loại theo việc cụ thể.",
+          "source": "TQ10, tr. 56"
+        }
+      ]
+    },
+    {
+      "id": "an-toan-nghe",
+      "title": "3. An toàn và sức khỏe nghề nghiệp",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "an-toan",
+          "type": "p",
+          "text": "Hai sách dẫn Luật An toàn, vệ sinh lao động năm 2015 để giải thích phòng ngừa yếu tố nguy hiểm trong lao động. Doanh nghiệp tổ chức huấn luyện, có quy trình, kiểm tra máy móc, giám sát, trang bị bảo hộ và khám sức khỏe định kỳ. Người lao động chấp hành quy trình, sử dụng và bảo quản thiết bị bảo vệ, báo nguy cơ với người có trách nhiệm, tham gia ứng cứu theo phân công và phương án.",
+          "source": "HG10, tr. 56–59; TQ10, tr. 57–59"
+        },
+        {
+          "id": "luat-an-toan",
+          "type": "updated_evidence",
+          "title": "📚 Căn cứ về an toàn lao động",
+          "text": "Luật số 84/2015/QH13 có hiệu lực từ 01/07/2016. Tra cứu Điều 3 về khái niệm và Điều 6 về quyền, nghĩa vụ người lao động. Hoạt động học tập sử dụng quan sát hoặc mô phỏng có hướng dẫn.",
+          "source_url": "https://vanban.chinhphu.vn/?docid=180606&pageid=27160",
+          "source_name": "Cổng TTĐT Chính phủ, Luật 84/2015/QH13",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "id": "lao-dong-tq",
+          "type": "table",
+          "head": [
+            "Phạm vi nguồn",
+            "Số liệu sách dẫn Báo Dân sinh"
+          ],
+          "rows": [
+            [
+              "Doanh nghiệp",
+              "2.086 doanh nghiệp, gần 40.000 lao động"
+            ],
+            [
+              "Tư nhân",
+              "28.671 lao động (72,4%)"
+            ],
+            [
+              "Doanh nghiệp nhà nước",
+              "3.065 lao động"
+            ],
+            [
+              "Doanh nghiệp có vốn đầu tư nước ngoài",
+              "7.845 lao động"
+            ]
+          ],
+          "source": "TQ10, tr. 57. Đoạn sách không nêu năm chốt, phạm vi là tỉnh Tuyên Quang tại thời điểm nguồn."
+        },
+        {
+          "id": "anh-an-toan-hg",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg10-57-1.svg",
+              "caption": "Hình 5.6. Trang bị bảo hộ trong môi trường bụi, tiếng ồn. Nguồn: Đài PT–TH Hà Giang.",
+              "source": "HG10",
+              "pdf": 57,
+              "bbox": [
+                72.6,
+                289.5,
+                463.5,
+                445.3
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg10-58-1.svg",
+              "caption": "Hình 5.7. Tư liệu nhận diện nguy cơ khi làm việc trên cao. Nguồn: Báo Hà Giang.",
+              "source": "HG10",
+              "pdf": 58,
+              "bbox": [
+                128.1,
+                191.6,
+                411.6,
+                399.4
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "anh-an-toan-tq",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-57-1.svg",
+              "caption": "Hình 6.4. Công nhân tại Công ty TNHH Gang thép Tuyên Quang trong tư liệu. Nguồn: Cổng TTĐT thành phố Tuyên Quang.",
+              "source": "TQ10",
+              "pdf": 57,
+              "bbox": [
+                72.3,
+                370.3,
+                466.3,
+                631.4
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-58-1.svg",
+              "caption": "Hình 6.5. Người lao động tại Công ty Cổ phần Woodsland Tuyên Quang trong tư liệu. Nguồn: Cổng TTĐT tỉnh Tuyên Quang.",
+              "source": "TQ10",
+              "pdf": 58,
+              "bbox": [
+                73.1,
+                316.9,
+                465.1,
+                566.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "han-che",
+          "type": "p",
+          "text": "Tư liệu hai vùng nêu hạn chế ở việc tuân thủ quy trình, tự kiểm tra, giám sát của đơn vị và công đoàn, nhất là ở một số cơ sở nhỏ, mới và hộ sản xuất. Khi xem ảnh, xác định nguy cơ nhìn thấy và thông tin còn thiếu trước khi đánh giá.",
+          "source": "HG10, tr. 57–59; TQ10, tr. 58–59"
+        },
+        {
+          "id": "quan-sat-hg",
+          "type": "question",
+          "text": "Xác định việc doanh nghiệp làm, biểu hiện mất an toàn và việc cần làm khi quan sát hoặc tham gia hoạt động phù hợp ở địa phương. Nêu cách báo nguy cơ và người phụ trách.",
+          "source": "HG10, tr. 59"
+        },
+        {
+          "id": "quan-sat-tq",
+          "type": "question",
+          "text": "Mô tả một nghề và biện pháp của cơ sở. Với ví dụ nấu ăn, xem thiết bị, phòng cháy, vệ sinh, độ thông thoáng và tổ chức ca làm. Mốc giờ trong ví dụ cần xem theo hoàn cảnh, độ tuổi và văn bản áp dụng.",
+          "source": "TQ10, tr. 59"
+        }
+      ]
+    },
+    {
+      "id": "lua-chon-nghe",
+      "title": "4. Tìm hiểu bản thân và lập kế hoạch",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "tu-tim-hieu",
+          "type": "p",
+          "text": "Sở thích là việc thu hút sự chú ý, tạo động lực và muốn tiếp tục. Năng lực thể hiện qua việc làm thành thạo, có kết quả và có thể phát triển qua rèn luyện. Bảng hỏi ILO, Holland và MBTI được sách nêu như tài liệu tham khảo, kết hợp với minh chứng từ trải nghiệm.",
+          "source": "HG10, tr. 59–60; TQ10, tr. 60–61"
+        },
+        {
+          "id": "so-thich-hg",
+          "type": "question",
+          "text": "Liệt kê ít nhất 5 sở thích, 5 điểm mạnh; chia sẻ điều em muốn và đề xuất 3–5 nghề phù hợp tại địa bàn nguồn. Nêu ví dụ hoạt động em từng làm để minh họa.",
+          "source": "HG10, tr. 60"
+        },
+        {
+          "id": "so-thich-tq",
+          "type": "question",
+          "text": "Đối chiếu 3–5 nghề em quan tâm với sở thích, năng lực và cơ sở đào tạo ở Tuyên Quang. Ghi môn hoặc việc em cần tìm hiểu thêm.",
+          "source": "TQ10, tr. 61"
+        },
+        {
+          "id": "sau-buoc",
+          "type": "p",
+          "text": "Nhận diện sở thích và thế mạnh → chọn nghề dự định → tìm ngành và cơ sở → kiểm tra môn, phương thức xét tuyển → đối chiếu kết quả học → lập kế hoạch, theo dõi và điều chỉnh.",
+          "source": "HG10, tr. 60–62; TQ10, tr. 61–63"
+        },
+        {
+          "id": "ke-hoach-mau",
+          "type": "table",
+          "head": [
+            "Ví dụ",
+            "Môn",
+            "Hiện tại → mục tiêu",
+            "Thời gian",
+            "Biện pháp"
+          ],
+          "rows": [
+            [
+              "Sửa chữa ô tô (HG)",
+              "Vật lí",
+              "Khá → Giỏi",
+              "Cả năm",
+              "Tăng thời gian học, trao đổi với bạn, tập trung nghe giảng"
+            ],
+            [
+              "Sửa chữa ô tô (HG)",
+              "Hóa học",
+              "Trung bình → Khá",
+              "Cả năm",
+              "Học nhóm, đọc thêm, tra cứu"
+            ],
+            [
+              "Sửa chữa ô tô (HG)",
+              "Toán",
+              "Trung bình → Khá",
+              "Cả năm",
+              "Học nhóm, học trực tuyến và đọc tài liệu"
+            ],
+            [
+              "Cơ khí (TQ)",
+              "Vật lí",
+              "Khá → Giỏi",
+              "Học kì I",
+              "Tăng thời gian học, trao đổi với bạn, tập trung nghe giảng"
+            ],
+            [
+              "Cơ khí (TQ)",
+              "Hóa học",
+              "Trung bình → Khá",
+              "Cả năm",
+              "Học nhóm, đọc thêm, tra cứu"
+            ],
+            [
+              "Cơ khí (TQ)",
+              "Toán",
+              "Khá → Giỏi",
+              "Cả năm",
+              "Học nhóm, học trực tuyến và đọc tài liệu"
+            ]
+          ],
+          "source": "HG10, tr. 61; TQ10, tr. 62. Ví dụ thuộc thời điểm xuất bản."
+        },
+        {
+          "id": "doc-duong-hoc",
+          "type": "source_note",
+          "text": "Ví dụ Hà Giang gắn Công nghệ ô tô với trường cao đẳng và xét học bạ theo hệ tương ứng. Ví dụ Tuyên Quang dùng cách gọi thợ/kĩ sư cơ khí và nêu xét học bạ các môn Ngữ văn, Toán, Vật lí, Hóa học lớp 12 cho chương trình Công nghệ kĩ thuật cơ khí. Phân biệt nghề dự định, trình độ đào tạo, văn bằng với chức danh.",
+          "source": "HG10, tr. 61–62; TQ10, tr. 62–63"
+        },
+        {
+          "id": "ke-hoach-hg",
+          "type": "question",
+          "text": "Xác định nghề, ngành và cơ sở tại Hà Giang trong nguồn hoặc nơi khác. Chia sẻ cách kiểm tra điều kiện tuyển sinh.",
+          "source": "HG10, tr. 62"
+        },
+        {
+          "id": "ke-hoach-tq",
+          "type": "question",
+          "text": "Chọn một cơ sở ở Tuyên Quang hoặc địa phương khác, chia sẻ dự định ngành học và nhu cầu điều chỉnh kế hoạch.",
+          "source": "TQ10, tr. 63"
+        },
+        {
+          "id": "co-so-dao-tao",
+          "type": "table",
+          "head": [
+            "Cơ sở và hệ trong sách",
+            "Danh mục ngành ở thời điểm nguồn",
+            "Điều kiện và thời lượng theo nguồn"
+          ],
+          "rows": [
+            [
+              "CĐ Kĩ thuật và Công nghệ Hà Giang – trung cấp",
+              "Vận hành nhà máy thủy điện, Thú y, Quản trị cơ sở dữ liệu, Kĩ thuật xây dựng, Công nghệ ô tô, Chăn nuôi gia súc gia cầm, Điện công nghiệp, Điện dân dụng, Điện tử dân dụng, May thời trang, Gia công và thiết kế sản phẩm mộc, Trồng cây lương thực thực phẩm, Kế toán doanh nghiệp, Chăn nuôi – Thú y, Trồng trọt, Quản lí đất đai, Lâm sinh, Pháp luật.",
+              "Xét tuyển từ THCS, 18 tháng."
+            ],
+            [
+              "CĐ Kĩ thuật và Công nghệ Hà Giang – cao đẳng",
+              "Vận hành nhà máy thủy điện, Thú y, Quản trị cơ sở dữ liệu, Kĩ thuật xây dựng, Công nghệ ô tô, Kế toán doanh nghiệp, Điện công nghiệp.",
+              "Xét tuyển từ THPT hoặc tương đương, 30 tháng."
+            ],
+            [
+              "Trung cấp Y tế Hà Giang",
+              "Y sĩ, Dược sĩ.",
+              "Xét tuyển; tốt nghiệp THPT học 2 năm, tốt nghiệp THCS học 3 năm."
+            ],
+            [
+              "CĐ nghề Kĩ thuật – Công nghệ Tuyên Quang – trung cấp",
+              "Hàn, Công nghệ ô tô, Công nghệ kĩ thuật cơ khí, Điện công nghiệp, Vận hành máy thi công nền, Kế toán doanh nghiệp, Kinh doanh thương mại và dịch vụ, Pháp luật, CNTT ứng dụng phần mềm, Kĩ thuật xây dựng, Chăn nuôi thú y, Quản lí kinh doanh nông nghiệp, Quản lí đất đai.",
+              "Xét điểm các môn Văn, Toán, Lí, Hóa lớp 9 hoặc 12. Đầu vào THCS học 2 năm, THPT học 1,5 năm."
+            ],
+            [
+              "CĐ nghề Kĩ thuật – Công nghệ Tuyên Quang – cao đẳng",
+              "Hàn, Công nghệ ô tô, Công nghệ kĩ thuật cơ khí, Điện công nghiệp, CNTT ứng dụng phần mềm, Kế toán doanh nghiệp, Kinh doanh thương mại.",
+              "Tốt nghiệp THPT; xét các môn Văn, Toán, Lí, Hóa lớp 12; 2,5 năm."
+            ],
+            [
+              "Đại học Tân Trào – cao đẳng, đề án 2022",
+              "Giáo dục Mầm non.",
+              "Tốt nghiệp THPT, 3 năm. Sách nêu tuyển thẳng, điểm thi 2022, điểm thi trước 2022, học bạ lớp 12 và phương thức dựa trên đánh giá năng lực hoặc chứng chỉ tiếng Anh kết hợp điểm thi."
+            ],
+            [
+              "Đại học Tân Trào – đại học, đề án 2022",
+              "Điều dưỡng, Dược học, Giáo dục Mầm non, Giáo dục Tiểu học, Sư phạm Toán học, Sư phạm Sinh học, CNTT, Lâm sinh, Kế toán, Kinh tế đầu tư, Quản trị dịch vụ du lịch và lữ hành, Giáo dục học, Quản lí văn hóa, Chính trị học, Quản lí đất đai, Tâm lí học, Công tác xã hội, Sinh học ứng dụng, Chăn nuôi, Vật lí học, Khoa học cây trồng, Văn học, Kinh tế nông nghiệp.",
+              "Tìm thông báo riêng theo ngành và năm tuyển sinh."
+            ]
+          ],
+          "source": "HG10, tr. 62–63; TQ10, tr. 63–64. Tất cả tên, ngành và điều kiện thuộc thời điểm nguồn."
+        },
+        {
+          "id": "so-do-hg",
+          "type": "question",
+          "text": "Liệt kê ngành liên quan và trình bày thông tin về một nghề dự định; nêu yêu cầu cần kiểm tra trong công bố tuyển sinh gần nhất.",
+          "source": "HG10, tr. 63"
+        },
+        {
+          "id": "so-do-tq",
+          "type": "question",
+          "text": "Lập sơ đồ ngành đào tạo, mô tả công việc, phẩm chất, năng lực, môi trường làm việc. Ghi nguồn và năm tuyển sinh khi nghiên cứu.",
+          "source": "TQ10, tr. 64"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "5. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "tu-hao-san-pham",
+          "type": "question",
+          "text": "Nhóm chọn sản phẩm đặc trưng, ghi nguyên liệu, sự hình thành, chế biến, chất lượng, thương hiệu và dịch vụ. Trình bày bằng tiểu phẩm, thơ, tranh hoặc thuyết trình rồi nhận xét sản phẩm của các nhóm.",
+          "source": "HG10, tr. 64"
+        },
+        {
+          "id": "tu-hao-nghe",
+          "type": "question",
+          "text": "Nhóm chọn nghề đặc trưng, phân loại, tìm đặc điểm và trình bày. Cả lớp ghi nhận cách trình bày độc đáo, sáng tạo.",
+          "source": "TQ10, tr. 64–65"
+        },
+        {
+          "id": "thong-diep-hg",
+          "type": "question",
+          "text": "Thi xây dựng thông điệp ngắn gọn, dễ nhớ về an toàn nghề nghiệp. Nhóm thuyết minh và lớp chọn thông điệp phù hợp nhất.",
+          "source": "HG10, tr. 64"
+        },
+        {
+          "id": "thong-diep-tq",
+          "type": "question",
+          "text": "Thi và trình bày thông điệp, đối chiếu nguy cơ và việc cần làm, chọn ba thông điệp có nội dung rõ nhất.",
+          "source": "TQ10, tr. 65"
+        },
+        {
+          "id": "tu-danh-gia-hg",
+          "type": "question",
+          "text": "Thử một bảng hỏi hướng nghiệp như Holland hoặc ILO rồi chia sẻ phần kết quả em muốn và đối chiếu với một trải nghiệm của bản thân.",
+          "source": "HG10, tr. 65"
+        },
+        {
+          "id": "tu-danh-gia-tq",
+          "type": "question",
+          "text": "Chọn bảng hỏi phù hợp và ghi một sở thích, một điểm mạnh cùng căn cứ quan sát.",
+          "source": "TQ10, tr. 65"
+        },
+        {
+          "id": "phieu-chon-nghe-hg",
+          "type": "question",
+          "text": "Chuẩn bị phiếu nghề phù hợp, lí do về sở thích, năng lực và căn cứ khác. Mời bạn đề xuất ngành đào tạo và thảo luận về ý kiến đó.",
+          "source": "HG10, tr. 65"
+        },
+        {
+          "id": "phieu-chon-nghe-tq",
+          "type": "question",
+          "text": "Viết 1–3 nghề, giải thích sở thích, năng lực và lí do khác rồi trao đổi với bạn về cơ hội học và nghề ở Tuyên Quang.",
+          "source": "TQ10, tr. 65–66"
+        },
+        {
+          "id": "lap-ke-hoach-hg",
+          "type": "question",
+          "text": "Tìm thông tin nhu cầu nhân lực có thời điểm. Ghi nghề, ngành, điểm mạnh và hạn chế, lập kế hoạch theo môn học, phẩm chất và năng lực: kết quả hiện tại, thời gian, điều kiện, kết quả dự kiến. Chỉ ra thuận lợi và khó khăn.",
+          "source": "HG10, tr. 65–66"
+        },
+        {
+          "id": "lap-ke-hoach-tq",
+          "type": "question",
+          "text": "Lập kế hoạch học tập và rèn luyện có cùng các cột, ghi điểm mạnh/hạn chế và nguồn kiểm tra. Trình bày thuận lợi, khó khăn khi thực hiện.",
+          "source": "TQ10, tr. 66"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "6. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "ren-luyen-hg",
+          "type": "question",
+          "text": "Chọn một yêu cầu nghề em còn cần rèn như tỉ mỉ, giao tiếp hoặc tổ chức, ghi hành động và thời hạn. Chia sẻ kế hoạch với người thân.",
+          "source": "HG10, tr. 66"
+        },
+        {
+          "id": "ren-luyen-tq",
+          "type": "question",
+          "text": "Lập kế hoạch rèn phẩm chất và năng lực cho nghề dự định. Nếu trường có hoạt động tham quan, tìm hiểu một cơ sở đào tạo; chuẩn bị câu hỏi và ghi thông tin xác minh được.",
+          "source": "TQ10, tr. 66"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-cong-suat",
+      "type": "single",
+      "q": "20.000 tấn/năm tại ví dụ nhà máy viên gỗ nén biểu thị điều gì?",
+      "options": [
+        "Công suất được nêu trong nguồn",
+        "Sản lượng thực tế của cả tỉnh",
+        "Tổng diện tích khai thác"
+      ],
+      "answer": 0,
+      "source": "HG10, tr. 52",
+      "explain": "Công suất, sản lượng và diện tích là ba đại lượng khác nhau."
+    },
+    {
+      "id": "quiz-an-toan",
+      "type": "tf",
+      "q": "Xét các cách ứng xử về an toàn.",
+      "items": [
+        "Có thể báo người phụ trách khi nhận thấy nguy cơ.",
+        "Quan sát ảnh đủ thay thế đánh giá an toàn tại nơi làm việc.",
+        "Cơ sở và người lao động đều có vai trò trong phòng ngừa."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "true"
+      ],
+      "source": "HG10, tr. 56–59; TQ10, tr. 57–59",
+      "explain": "Quy trình, giám sát và báo nguy cơ giúp phòng ngừa."
+    },
+    {
+      "id": "quiz-doi-chieu",
+      "type": "multiple",
+      "q": "Khi tìm một chương trình phù hợp cần kiểm tra gì từ thông báo tuyển sinh?",
+      "options": [
+        "Năm tuyển sinh",
+        "Tên ngành và trình độ",
+        "Phương thức và điều kiện đầu vào",
+        "Chỉ số người thích một nghề"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG10, tr. 62–63; TQ10, tr. 63–64",
+      "explain": "Đối chiếu đúng cơ sở, năm, ngành, hệ và điều kiện."
+    },
+    {
+      "id": "quiz-sau-buoc",
+      "type": "order",
+      "q": "Xếp các việc theo quá trình chuẩn bị nghề.",
+      "items": [
+        "Xác định sở thích và điểm mạnh",
+        "Dự định nghề",
+        "Tìm ngành và cơ sở",
+        "Kiểm tra môn và yêu cầu",
+        "Đối chiếu kết quả hiện tại",
+        "Lập kế hoạch và theo dõi"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "source": "HG10, tr. 60–62; TQ10, tr. 61–63",
+      "explain": "Kế hoạch gắn với sở thích, năng lực và yêu cầu đào tạo đã tra cứu."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ tìm hiểu nghề và kế hoạch rèn luyện",
+    "prompt": "Nộp phiếu nghề, một bảng kiểm điều kiện an toàn, thông tin cơ sở đào tạo theo nguồn có năm và kế hoạch rèn luyện. Nêu tiêu chí theo dõi tiến độ, một trở ngại và cách điều chỉnh.",
+    "source": "HG10, tr. 50–66; TQ10, tr. 53–66",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg10-52-1.svg",
+    "caption": "Hình 5.1. Chè Shan tuyết cổ thụ ở thôn Nà Thác, xã Phương Độ theo tư liệu. Nguồn: Cổng thông tin thành phố Hà Giang.",
+    "source": "HG10",
+    "pdf": 52,
+    "bbox": [
+      128.1,
+      201.0,
+      411.6,
+      380.9
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG10.5",
+      "source_activity": "HG10, tr. 50 · Thi hát tiếp sức hoặc nghe một đoạn bài hát về nghề nghiệp. Ghi nghề xuất hiện t",
+      "target": "khoi-dong-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.6",
+      "source_activity": "TQ10, tr. 53 · Kể tên bài hát về nghề nghiệp. Ghi nghề được nhắc đến và chia sẻ một ví dụ tại T",
+      "target": "khoi-dong-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.5",
+      "source_activity": "HG10, tr. 56 · Điền thêm hai ví dụ vào bảng, chọn một hoạt động giới thiệu trước lớp và phân tí",
+      "target": "phan-loai-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.6",
+      "source_activity": "TQ10, tr. 56 · Trao đổi ví dụ hoạt động ở địa phương và bổ sung bảng. Khi một cơ sở làm nhiều v",
+      "target": "phan-loai-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.5",
+      "source_activity": "HG10, tr. 59 · Xác định việc doanh nghiệp làm, biểu hiện mất an toàn và việc cần làm khi quan s",
+      "target": "quan-sat-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.6",
+      "source_activity": "TQ10, tr. 59 · Mô tả một nghề và biện pháp của cơ sở. Với ví dụ nấu ăn, xem thiết bị, phòng chá",
+      "target": "quan-sat-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.5",
+      "source_activity": "HG10, tr. 60 · Liệt kê ít nhất 5 sở thích, 5 điểm mạnh; chia sẻ điều em muốn và đề xuất 3–5 ngh",
+      "target": "so-thich-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.6",
+      "source_activity": "TQ10, tr. 61 · Đối chiếu 3–5 nghề em quan tâm với sở thích, năng lực và cơ sở đào tạo ở Tuyên Q",
+      "target": "so-thich-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.5",
+      "source_activity": "HG10, tr. 62 · Xác định nghề, ngành và cơ sở tại Hà Giang trong nguồn hoặc nơi khác. Chia sẻ cá",
+      "target": "ke-hoach-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.6",
+      "source_activity": "TQ10, tr. 63 · Chọn một cơ sở ở Tuyên Quang hoặc địa phương khác, chia sẻ dự định ngành học và ",
+      "target": "ke-hoach-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.5",
+      "source_activity": "HG10, tr. 63 · Liệt kê ngành liên quan và trình bày thông tin về một nghề dự định; nêu yêu cầu ",
+      "target": "so-do-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.6",
+      "source_activity": "TQ10, tr. 64 · Lập sơ đồ ngành đào tạo, mô tả công việc, phẩm chất, năng lực, môi trường làm vi",
+      "target": "so-do-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.5",
+      "source_activity": "HG10, tr. 64 · Nhóm chọn sản phẩm đặc trưng, ghi nguyên liệu, sự hình thành, chế biến, chất lượ",
+      "target": "tu-hao-san-pham",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.6",
+      "source_activity": "TQ10, tr. 64–65 · Nhóm chọn nghề đặc trưng, phân loại, tìm đặc điểm và trình bày. Cả lớp ghi nhận ",
+      "target": "tu-hao-nghe",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.5",
+      "source_activity": "HG10, tr. 64 · Thi xây dựng thông điệp ngắn gọn, dễ nhớ về an toàn nghề nghiệp. Nhóm thuyết min",
+      "target": "thong-diep-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.6",
+      "source_activity": "TQ10, tr. 65 · Thi và trình bày thông điệp, đối chiếu nguy cơ và việc cần làm, chọn ba thông đi",
+      "target": "thong-diep-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.5",
+      "source_activity": "HG10, tr. 65 · Thử một bảng hỏi hướng nghiệp như Holland hoặc ILO rồi chia sẻ phần kết quả em m",
+      "target": "tu-danh-gia-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.6",
+      "source_activity": "TQ10, tr. 65 · Chọn bảng hỏi phù hợp và ghi một sở thích, một điểm mạnh cùng căn cứ quan sát.",
+      "target": "tu-danh-gia-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.5",
+      "source_activity": "HG10, tr. 65 · Chuẩn bị phiếu nghề phù hợp, lí do về sở thích, năng lực và căn cứ khác. Mời bạn",
+      "target": "phieu-chon-nghe-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.6",
+      "source_activity": "TQ10, tr. 65–66 · Viết 1–3 nghề, giải thích sở thích, năng lực và lí do khác rồi trao đổi với bạn ",
+      "target": "phieu-chon-nghe-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.5",
+      "source_activity": "HG10, tr. 65–66 · Tìm thông tin nhu cầu nhân lực có thời điểm. Ghi nghề, ngành, điểm mạnh và hạn c",
+      "target": "lap-ke-hoach-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.6",
+      "source_activity": "TQ10, tr. 66 · Lập kế hoạch học tập và rèn luyện có cùng các cột, ghi điểm mạnh/hạn chế và nguồ",
+      "target": "lap-ke-hoach-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.5",
+      "source_activity": "HG10, tr. 66 · Chọn một yêu cầu nghề em còn cần rèn như tỉ mỉ, giao tiếp hoặc tổ chức, ghi hành",
+      "target": "ren-luyen-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.6",
+      "source_activity": "TQ10, tr. 66 · Lập kế hoạch rèn phẩm chất và năng lực cho nghề dự định. Nếu trường có hoạt động",
+      "target": "ren-luyen-tq",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Đối chiếu scan HG10 trang 64: giữ các hoạt động hiển thị là giới thiệu sản phẩm và viết thông điệp. Lớp chữ PDF lẫn đoạn của một bản khác.",
+    "Tên ngành, số liệu OCOP, cơ sở và điều kiện tuyển sinh có bối cảnh nguồn. Mục tiêu du lịch được ghi riêng với kết quả."
+  ]
+}

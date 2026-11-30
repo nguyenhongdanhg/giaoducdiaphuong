@@ -15,7 +15,7 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 7 | 15 | 19 | 19 | Đủ phạm vi kiểm thử |
 | 8 | 16 | 20 | 20 | Đủ phạm vi kiểm thử |
 | 9 | 13 | 17 | 17 | Đủ phạm vi kiểm thử |
-| 10 | 7 | 11 | 15 | Đang biên tập kiểm thử |
+| 10 | 9 | 15 | 15 | Đủ phạm vi kiểm thử |
 | 11 | 0 | 0 | 13 | Chưa hoàn thành biên tập |
 | 12 | 1 bài mẫu | 2 | 14 | Giữ mẫu bố cục; chưa đủ toàn khối |
 
@@ -214,3 +214,10 @@ HG10.7 PDF76–87/TQ10.8 PDF77–84 dừng trước thuật ngữ/credits, giữ
 HG10.3 (PDF 36–44) và TQ10.4 (PDF 33–48) được hợp nhất theo các nhóm vị trí, tự nhiên, kinh tế–xã hội. Bài giữ ba bản đồ lịch sử đủ chú giải, bảng và chuỗi số liệu có kì và phạm vi, các hoạt động đọc bảng, sơ đồ, tranh luận và báo cáo. Có 18 hình cắt riêng và 4 câu luyện tập. Ghi rõ sai khác số kiểm kê di tích giữa các chương và các mốc FDI.
 
 Lớp 10 hiện có 7 bài, 11/15 đơn vị nguồn, 83 hình và 30 câu luyện tập. Còn hai cặp về hướng nghiệp và giáo dục pháp luật. Chưa kiểm chứng hosting.
+
+
+### Lớp 10 – Hướng nghiệp và giáo dục pháp luật
+
+HG10.5/TQ10.6 giữ ví dụ sản xuất, kinh doanh và dịch vụ, an toàn lao động, danh mục ngành và hai kế hoạch mẫu, các bước thực hành và vận dụng riêng. Đọc lại bản scan HG10 trang 52 và 64 để tách dấu chú thích và chữ lẫn trong lớp văn bản. HG10.6/TQ10.7 giữ số liệu theo kì, các hình thức tuyên truyền, tình huống, trách nhiệm và hồ sơ dự án. Dẫn Công báo để phân biệt văn bản đã ban hành với ngày có hiệu lực.
+
+Lớp 10 có 9 bài, đủ 15/15 đơn vị nguồn, 110 hình và 38 câu luyện tập. Mở ở mức kiểm thử kỹ thuật. Lớp 11 và phần còn lại lớp 12 chưa hoàn tất. Chưa nghiệm thu chuyên môn hoặc kiểm chứng triển khai hosting.

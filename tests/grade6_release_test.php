@@ -15,6 +15,6 @@ foreach($r['grades']['6']['lessons'] as $key){
  $photos+=count($images);g6check(isset($images[$l['hero']['path']]),'Hero belongs to lesson');g6check(is_string($l['assignment']['rubric']),'Rubric render type');g6check($l['review_status']==='pilot_test','Status');
  g6check(digital_page_key(['source_type'=>'nguon','grade_id'=>6],['title'=>$e['title']])===null,'Source reference preserved');
 }
-$expected=array_merge(array_map(fn($i)=>'HG6.'.$i,range(1,9)),array_map(fn($i)=>'TQ6.'.$i,range(1,10)));sort($expected);sort($units);g6check($units===$expected,'All19 source units exactly once');g6check(count($types)===5&&$hasImage,'Six question formats');g6check(digital_grade_release(6)&&!digital_grade_release(10),'Release gate');
+$expected=array_merge(array_map(fn($i)=>'HG6.'.$i,range(1,9)),array_map(fn($i)=>'TQ6.'.$i,range(1,10)));sort($expected);sort($units);g6check($units===$expected,'All19 source units exactly once');g6check(count($types)===5&&$hasImage,'Six question formats');g6check(digital_grade_release(6),'Release gate');
 $m=json_decode(file_get_contents(__DIR__.'/../inc/editorial/manifest.json'),true);$u=array_column($m['units'],null,'id');g6check(end($u['HG6.9']['segments'])['pdf']===73&&end($u['TQ6.10']['segments'])['pdf']===83,'Source boundaries exclude appendices');
 echo "PASS grade6: 16 lessons, 19 source units, $photos figures, $questions questions, six formats\n";

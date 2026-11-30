@@ -1,6 +1,6 @@
 {
   "grade": 10,
-  "status": "partial_pilot_test",
+  "status": "pilot_test",
   "checked_at": "2026-11-29",
   "completed_lessons": [
     "l10-kien-truc-truyen-thong",
@@ -9,7 +9,9 @@
     "l10-di-tich-danh-thang",
     "l10-van-hoc-dan-gian",
     "l10-bao-ton-canh-quan",
-    "l10-nguon-luc-phat-trien"
+    "l10-nguon-luc-phat-trien",
+    "l10-nghe-nghiep-dia-phuong",
+    "l10-giao-duc-phap-luat"
   ],
   "completed_source_units": [
     "TQ10.1",
@@ -22,7 +24,11 @@
     "HG10.7",
     "TQ10.8",
     "HG10.3",
-    "TQ10.4"
+    "TQ10.4",
+    "HG10.5",
+    "TQ10.6",
+    "HG10.6",
+    "TQ10.7"
   ],
   "total_source_units": 15,
   "sources": [
@@ -53,7 +59,9 @@
     "Read UNESCOofficialgeoparkpage:234500ha andDesignationdate2015 versusbook2010 explicitlyseparated; notequatedUNESCOgeoparkwithWorldHeritagelisting. ReadGovernmentNews16Apr2025 explainingDecision763:132142.59haresearcharea versus61349.11haprotectionI/II, taskapprovalnotcompletedplan/listing. No newpopulation/speciesclaimsfromwebpage.",
     "SourceNaHanglists88mammals plus40bats, notadded; “thousandsoffish” lacksinventorybasis; oldThacTienbigcatlistsnotclaimedcurrentrecords. Broadreserves/landscapesnotreassignedtonewsame-namecommunes. NQ1684specificcommunecomparisononly.",
     "Read HG90–91/TQ87–88 photocredits and addedcreditednames toearliergrade10selectedphoto captions/manifests/hero. TQ3.7creditsconflict documented; HGthreeunnumberedliteratureillustrationsnotassignedinventedphotographer. Thương2001bodyversus2000bibliography notedfororiginaleditionreview.",
-    "Hợp nhất theo vị trí, nguồn lực tự nhiên và kinh tế–xã hội. Giữ ba bản đồ đủ chú giải, toàn chuỗi nhãn biểu đồ dân số, bảng thu nhập và FDI, các nhiệm vụ đọc, tranh luận, sơ đồ và báo cáo. Giữ địa giới, kì và mẫu số riêng cho từng tư liệu."
+    "Hợp nhất theo vị trí, nguồn lực tự nhiên và kinh tế–xã hội. Giữ ba bản đồ đủ chú giải, toàn chuỗi nhãn biểu đồ dân số, bảng thu nhập và FDI, các nhiệm vụ đọc, tranh luận, sơ đồ và báo cáo. Giữ địa giới, kì và mẫu số riêng cho từng tư liệu.",
+    "Hướng nghiệp hợp nhất chuỗi sản xuất, an toàn nghề nghiệp và lộ trình học, giữ riêng dữ liệu hai sách, danh mục ngành và hoạt động vận dụng. HG10 PDF 52 xác nhận 2020 kèm chú thích 1. PDF 64 có chữ ẩn của bản khác, giữ đúng hai hoạt động nhìn thấy trong scan. 12 hình có nguồn và 4 câu luyện tập.",
+    "Giáo dục pháp luật giữ số liệu, hình thức, đối tượng, ví dụ và hoạt động riêng. 15 hình có nguồn và 4 câu luyện tập. Đối chiếu Công báo về Luật 12/2026/QH16 có hiệu lực 01/03/2027, tách khỏi văn bản đang dùng ở thời điểm rà soát. Tình huống giao thông có căn cứ tra cứu hiện hành; phần đóng vai và nhận xét do giáo viên đánh giá."
   ],
   "page_mapping": {
     "TQ10.1": "PDF5–11=printed5–11; nextliteraturePDF12",
@@ -66,7 +74,11 @@
     "HG10.7": "PDF76–87; glossary88–89,credits90–91 andcolophon92excluded",
     "TQ10.8": "PDF77–84;glossary85–86,credits87–88,colophon89excluded",
     "HG10.3": "PDF 36–44",
-    "TQ10.4": "PDF 33–48"
+    "TQ10.4": "PDF 33–48",
+    "HG10.5": "PDF 50–66",
+    "TQ10.6": "PDF 53–66",
+    "HG10.6": "PDF 67–75",
+    "TQ10.7": "PDF 67–76"
   },
   "unresolved": [
     "KimPhu house exact location notidentified; oldcommune split between MyLam/MinhXuan.",
@@ -78,7 +90,9 @@
     "HG10.2:Cau/CâuCuông/Cựa spelling requiresoriginalPuPéotranscription;miếu“nearĐồngVăn”unlocated. BảnBatraditionnotindependentgeographicboundaryevidence.",
     "HG10.7UNESCO2010/2015designationhistory notcollapsed;sourceDuGiareserve/nationalparknames andunspecifiedhydropowerlake notresolvedthroughguessing. Sourceplant/bigcatlistnotcurrentinventory.",
     "TQ10.8figure8.1captionChiêmHoáangleunlocated;fish“thousands”scope/dateunclear. PresentWorldHeritagestatusnotinferredfrom2025proposal.",
-    "Giữ sai khác số kiểm kê di tích giữa các chương TQ10, nhận xét xu hướng FDI và bất nhất số liệu địa giới, diện tích rừng như ghi trong bài. Không dùng các điểm này làm đáp án."
+    "Giữ sai khác số kiểm kê di tích giữa các chương TQ10, nhận xét xu hướng FDI và bất nhất số liệu địa giới, diện tích rừng như ghi trong bài. Không dùng các điểm này làm đáp án.",
+    "Tên cơ sở, ngành và điều kiện tuyển sinh ở hai sách là dữ liệu nguồn; cần kiểm tra từng thông báo hiện hành trước khi chọn ngành. Các nhận định hiện trạng, chứng nhận OCOP và chỉ dẫn địa lý giữ phạm vi tư liệu.",
+    "Số phiên, lượt nghe và nhóm đối tượng trong thống kê giáo dục pháp luật khác phạm vi và có thể chồng lấn. Không suy tác động nhân quả hoặc tình hình vi phạm hiện hành."
   ],
-  "next_step": "Lớp 10 còn HG10.5/TQ10.6 về hướng nghiệp (PDF 50–66/53–66) và HG10.6/TQ10.7 về giáo dục pháp luật (PDF 67–75/67–76). Lớp 11 và phần còn lại lớp 12 chưa hoàn tất. Chưa kiểm chứng hosting."
+  "next_step": "Biên tập lớp 11 (13 đơn vị nguồn), bắt đầu HG11.1 (PDF 7–16) và TQ11.2 sau khi kiểm tra trang đầu/cuối bản scan. Tiếp theo phần còn lại lớp 12. Chưa kiểm chứng hosting."
 }
