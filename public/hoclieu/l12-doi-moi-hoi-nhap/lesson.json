@@ -1,0 +1,592 @@
+{
+  "schema": 2,
+  "key": "l12-doi-moi-hoi-nhap",
+  "grade": 12,
+  "title": "Đổi mới và hội nhập trên địa bàn Hà Giang",
+  "topic_id": "L12-doimoi",
+  "category": "",
+  "subtitle": "Đọc bối cảnh từ năm 1986, thành tựu theo kì tư liệu và những vấn đề phát triển bền vững.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG12",
+      "unit": "HG12.2",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 12",
+      "pages": "14–21",
+      "pdf": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mục tiêu và mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu-doi-moi",
+          "type": "p",
+          "text": "Mô tả bối cảnh và yếu tố thúc đẩy Đổi mới; phân tích thành tựu kinh tế, chính trị, văn hóa, xã hội; đánh giá khó khăn và đề xuất giải pháp; trình bày các hoạt động hội nhập, giải thích điều kiện phát triển hiệu quả và bền vững.",
+          "source": "HG12, tr. 14"
+        },
+        {
+          "id": "hieu-doi-moi",
+          "type": "question",
+          "text": "Em hiểu thế nào là Đổi mới và hội nhập quốc tế? Nêu một thay đổi ở quê hương mà em muốn tìm hiểu bằng dẫn chứng.",
+          "source": "HG12, tr. 14, mở đầu"
+        },
+        {
+          "id": "pham-vi-doi-moi",
+          "type": "source_note",
+          "text": "Bài tìm hiểu địa bàn Hà Giang qua các thời kì lịch sử. “Đến nay”, “gần 40 năm” trong tên và đoạn nguồn được hiểu theo thời điểm biên soạn, với số liệu có mốc đến 2024; không phải dữ liệu hiện tại của tỉnh Tuyên Quang sau sắp xếp. Tên thương hiệu, tác phẩm, cơ quan và phạm vi số liệu giữ bối cảnh nguồn.",
+          "source": "HG12, tr. 14–21"
+        }
+      ]
+    },
+    {
+      "id": "boi-canh",
+      "title": "2. Bối cảnh và động lực Đổi mới",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "kho-khan-truoc-doi-moi",
+          "type": "p",
+          "text": "Địa hình núi cao, chia cắt, giao thông hạn chế và nguồn đầu tư ít gây trở ngại phát triển. Sản xuất nông nghiệp tự cung, tự cấp, manh mún, năng suất thấp, chịu thiên tai; lâm nghiệp, công nghiệp, thủ công còn khó khăn. Việc tiếp cận giáo dục, y tế, dịch vụ công hạn chế và một số tập quán lạc hậu ảnh hưởng đời sống các dân tộc. Địa bàn còn chịu thiệt hại lớn trong chiến đấu bảo vệ biên giới phía Bắc giai đoạn 1979–1989. Đường lối Đổi mới năm 1986 mở cơ hội cải thiện sản xuất và đời sống.",
+          "source": "HG12, tr. 14–15"
+        },
+        {
+          "id": "dia-ban-lich-su",
+          "type": "updated_evidence",
+          "title": "🗓 Đối chiếu địa giới theo thời kì",
+          "text": "Khi dùng tên Hà Giang cho giai đoạn đầu Đổi mới, cần phân biệt địa bàn với đơn vị hành chính tỉnh: giai đoạn 1976–1991 thuộc tỉnh Hà Tuyên; Quốc hội quyết định chia tỉnh ngày 12/8/1991. Không hiểu tỉnh Hà Giang tồn tại độc lập suốt toàn bộ giai đoạn từ 1986.",
+          "source_url": "https://baotuyenquang.com.vn/xa-hoi/202010/vung-buoc-tu-truyen-thong-ha-tuyen-anh-hung-nam-xua-766518/",
+          "source_name": "Báo Hà Giang, bài “Vững bước từ truyền thống Hà Tuyên Anh hùng năm xưa”, 14/10/2020; đối chiếu lịch sử địa giới",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "id": "phan-tich-dong-luc",
+          "type": "question",
+          "text": "Xác định khó khăn chính trước Đổi mới và những yếu tố thúc đẩy thay đổi. Phân biệt điều kiện tự nhiên, tổ chức sản xuất, hạ tầng, dịch vụ xã hội, hậu quả chiến tranh và tác động của đường lối Đổi mới.",
+          "source": "HG12, tr. 15, câu hỏi mục 1"
+        }
+      ]
+    },
+    {
+      "id": "thanh-tuu-kinh-te",
+      "title": "3. Chuyển biến kinh tế và sinh kế",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "chuyen-dich-kinh-te",
+          "type": "p",
+          "text": "Nguồn mô tả xu hướng giảm tỉ trọng nông, lâm nghiệp, tăng công nghiệp – xây dựng, thương mại – dịch vụ; nông nghiệp chuyển dần sang hàng hóa, phát triển cây, con đặc sản và thương hiệu chè Shan tuyết, mật ong bạc hà, cam sành. Chế biến nông sản, dược liệu được đầu tư, dệt lanh, đan lát được khôi phục. Không đồng nhất chuyển dịch cơ cấu với việc nông nghiệp mất vai trò.",
+          "source": "HG12, tr. 15"
+        },
+        {
+          "id": "nong-san-doi-moi",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg12-15-1.svg",
+              "caption": "Hình 2.1. Đồi chè Shan tuyết trên địa bàn Hà Giang theo tư liệu.",
+              "source": "HG12",
+              "pdf": 15,
+              "bbox": [
+                276.7,
+                402.4,
+                491.7,
+                550.7
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg12-16-1.svg",
+              "caption": "Hình 2.2. Gạo Già Dui Xín Mần; tên sản phẩm theo nguồn.",
+              "source": "HG12",
+              "pdf": 16,
+              "bbox": [
+                65.9,
+                528.7,
+                277.8,
+                666.8
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg12-16-2.svg",
+              "caption": "Hình 2.3. Cam sành Hà Giang; tên sản phẩm theo nguồn.",
+              "source": "HG12",
+              "pdf": 16,
+              "bbox": [
+                301,
+                528.7,
+                490.4,
+                667.1
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg12-17-1.svg",
+              "caption": "Hình 2.4. Hồng không hạt Quản Bạ; tên sản phẩm theo nguồn.",
+              "source": "HG12",
+              "pdf": 17,
+              "bbox": [
+                132.3,
+                65.2,
+                417.2,
+                266.6
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "chi-tieu-kinh-te-nguon",
+          "type": "table",
+          "head": [
+            "Chỉ tiêu được đoạn nguồn nêu",
+            "Giá trị và kì in trong sách",
+            "Giới hạn sử dụng"
+          ],
+          "rows": [
+            [
+              "Tăng trưởng kinh tế",
+              "6,8%, giai đoạn 2015–2020",
+              "Nguồn chưa nêu rõ cách tính bình quân; không so với tăng trưởng một năm nếu chưa đồng nhất phương pháp."
+            ],
+            [
+              "Tổng sản phẩm bình quân đầu người",
+              "30 triệu đồng năm 2020; gần 40 triệu đồng năm 2024",
+              "Không đổi thành thu nhập bình quân; cần báo cáo thống kê gốc và cách tính."
+            ],
+            [
+              "Đường ô tô đến trung tâm xã",
+              "100% xã đến năm 2024; nguồn ghi 98% tuyến được nhựa/bê tông hóa",
+              "Giữ phạm vi tỉnh trước sắp xếp; mẫu số của “tuyến đường” cần kiểm tra, không suy thành 98% mọi đường."
+            ],
+            [
+              "Khách du lịch",
+              "Tăng trung bình 15%/năm giai đoạn 2015–2020; 1,5 triệu lượt năm 2020",
+              "Đối chiếu bản tin 29/11/2020: 1,5 triệu là số ước; bản tin ghi mức tăng 14,6%/năm. Không chấm hai cách làm tròn là một chuỗi số chính xác."
+            ]
+          ],
+          "source": "HG12, tr. 15–16. Các chỉ tiêu được giữ để đối chiếu, không tự xác nhận là số hiện trạng."
+        },
+        {
+          "id": "du-lich-ha-tang",
+          "type": "p",
+          "text": "Hạ tầng giao thông tạo điều kiện đi lại, trao đổi hàng hóa. Nguồn nêu cao nguyên đá Đồng Văn, cột cờ Lũng Cú, đèo Mã Pì Lèng, lễ hội và homestay là những điểm, loại hình du lịch góp phần tạo việc làm, cải thiện sinh kế. Xúc tiến đầu tư, thương mại, giao lưu văn hóa, hợp tác du lịch và đầu tư khu kinh tế cửa khẩu Thanh Thủy hỗ trợ kết nối thị trường.",
+          "source": "HG12, tr. 16"
+        },
+        {
+          "id": "hem-tu-san",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg12-16-3.svg",
+              "caption": "Hình 2.5. Du lịch trên hẻm Tu Sản. Số hình giữ nguyên bản in.",
+              "source": "HG12",
+              "pdf": 16,
+              "bbox": [
+                291.7,
+                147.2,
+                490,
+                294.9
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doi-chieu-du-lich-2020",
+          "type": "updated_evidence",
+          "title": "📊 Đối chiếu số liệu lịch sử",
+          "text": "Bản tin ngày 29/11/2020 ghi lượng khách năm 2020 ước đạt 1,5 triệu lượt và tăng trưởng giai đoạn 2015–2020 là 14,6%/năm. Đoạn sách ghi 15%/năm và bỏ chữ “ước”. Giữ rõ trạng thái ước tính, kì và sai khác cách diễn đạt; đây không phải số du lịch hiện tại.",
+          "source_url": "https://baotuyenquang.com.vn/van-hoa/202011/mot-ha-giang-ky-vi-nen-tho-va-phat-trien-768700/",
+          "source_name": "Báo Hà Giang, bài ghi chép sự kiện 29/11/2020, lưu tại Báo và phát thanh, truyền hình Tuyên Quang",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "id": "minh-chung-kinh-te",
+          "type": "question",
+          "text": "Dùng đoạn đọc và hình ảnh để minh họa chuyển biến kinh tế; tách nhận xét định tính và chỉ tiêu định lượng. Thiết kế áp phích giới thiệu sản phẩm hoặc điểm du lịch, ghi nguồn và kì; không biến ảnh thành chứng nhận hoặc số liệu mới.",
+          "source": "HG12, tr. 17, hai câu hỏi mục 2.1"
+        }
+      ]
+    },
+    {
+      "id": "chinh-tri-xa-hoi",
+      "title": "4. Chính trị, văn hóa và xã hội",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "chinh-tri-doi-ngoai",
+          "type": "p",
+          "text": "Nguồn nhấn mạnh ổn định chính trị, cải cách hành chính, đơn giản thủ tục và chất lượng phục vụ; người dân tham gia quản lí, giám sát, củng cố đại đoàn kết dân tộc. Quan hệ hữu nghị với Vân Nam, Quảng Tây gắn bảo vệ an ninh biên giới và giao lưu kinh tế, văn hóa. Dòng “98% thủ tục đúng hạn” chưa kèm kì và mẫu số chi tiết, không dùng như chỉ số hiện tại.",
+          "source": "HG12, tr. 17–18"
+        },
+        {
+          "id": "phan-tich-chinh-tri",
+          "type": "question",
+          "text": "Những yếu tố nào được nguồn gắn với ổn định và phát triển? Tìm một dẫn chứng về đối ngoại, ghi cơ quan, ngày, phạm vi và phân tích ý nghĩa; phân biệt nhận định của em với thông tin được nguồn xác nhận.",
+          "source": "HG12, tr. 18, hai câu hỏi mục 2.2"
+        },
+        {
+          "id": "chi-tieu-xa-hoi-nguon",
+          "type": "table",
+          "head": [
+            "Lĩnh vực",
+            "Giá trị in trong sách",
+            "Điểm cần đối chiếu"
+          ],
+          "rows": [
+            [
+              "Giáo dục",
+              "100% xã đạt chuẩn phổ cập; 99,9% trẻ 6 tuổi vào lớp 1; trường chuẩn tăng 20,7% so với 2015",
+              "Thiếu kì cuối, cấp độ phổ cập, mẫu số và cách hiểu tăng phần trăm/điểm phần trăm; chưa dùng để chấm tính toán."
+            ],
+            [
+              "Y tế",
+              "98,5% bao phủ BHYT; 100% xã đạt chuẩn quốc gia y tế",
+              "Thiếu kì, bộ tiêu chí và mẫu số cụ thể; không suy rộng sang tỉnh mới."
+            ],
+            [
+              "Giảm nghèo, việc làm",
+              "Hộ nghèo 43,65% năm 2015, 22,53% năm 2020; hơn 91.000 việc làm mới trong 2015–2020",
+              "Đối chiếu chuẩn nghèo, phương pháp và báo cáo gốc trước khi tính mức thay đổi, kết luận nguyên nhân."
+            ]
+          ],
+          "source": "HG12, tr. 18; chú thích chung Cục Thống kê tỉnh Hà Giang trong bản in, chưa có mã báo cáo chi tiết"
+        },
+        {
+          "id": "doi-song-van-hoa",
+          "type": "p",
+          "text": "Bài nguồn mô tả cải thiện tiếp cận điện, nước sạch, thông tin, chăm sóc sức khỏe và giáo dục, nhất là vùng dân tộc thiểu số; hỗ trợ sinh kế, việc làm; vận động xóa bỏ hủ tục đồng thời gìn giữ lễ hội, dân ca và các giá trị văn hóa. Khi đánh giá tác động, cần dẫn chứng và phân biệt bảo tồn văn hóa với duy trì tập quán gây hại.",
+          "source": "HG12, tr. 18"
+        },
+        {
+          "id": "thanh-tuu-noi-bat",
+          "type": "question",
+          "text": "Tìm thêm ví dụ có nguồn cho từng lĩnh vực trong thời kì Đổi mới; chọn thành tựu em thấy nổi bật và giải thích bằng dẫn chứng, tiêu chí đánh giá. Không có một lĩnh vực duy nhất làm đáp án chấm tự động.",
+          "source": "HG12, tr. 18, hai câu hỏi mục 2.3"
+        }
+      ]
+    },
+    {
+      "id": "thach-thuc-hoi-nhap",
+      "title": "5. Thách thức, giải pháp và hội nhập",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "thach-thuc-giai-phap",
+          "type": "table",
+          "head": [
+            "Thách thức được nguồn nhận diện",
+            "Hướng giải pháp để thảo luận"
+          ],
+          "rows": [
+            [
+              "Địa hình khó, hạ tầng yếu, thiếu kết nối sân bay/cảng/đường sắt theo thời điểm nguồn",
+              "Đầu tư giao thông, cơ sở vật chất và kết nối vùng phù hợp."
+            ],
+            [
+              "Xuất phát điểm thấp, phụ thuộc nông nghiệp, công nghiệp còn hạn chế, nghèo cao",
+              "Chuyển giao công nghệ, chế biến nông sản, liên kết thị trường và giá trị gia tăng."
+            ],
+            [
+              "Thiếu lao động tay nghề và chuyên gia",
+              "Đào tạo nghề, chú trọng người trẻ và phụ nữ; kết nối cơ sở đào tạo, doanh nghiệp."
+            ],
+            [
+              "Biến đổi khí hậu, thiên tai và dịch bệnh",
+              "Lồng ghép giảm rủi ro và bảo vệ môi trường trong dự án, có nguồn lực và cách theo dõi."
+            ]
+          ],
+          "source": "HG12, tr. 19; giải pháp môi trường được nối với mục hội nhập tr. 20"
+        },
+        {
+          "id": "giai-phap-nhan-luc-che-bien",
+          "type": "question",
+          "text": "Đề xuất cách khắc phục thiếu nhân lực có tay nghề và phát triển chế biến nông sản hiệu quả. Chỉ rõ vấn đề, đối tượng, bên cùng thực hiện, nguồn lực, rủi ro và cách nhận biết kết quả.",
+          "source": "HG12, tr. 19, hai câu hỏi mục 3.2"
+        },
+        {
+          "id": "tien-trinh-hoi-nhap",
+          "type": "p",
+          "text": "Nguồn mô tả mở rộng hợp tác kinh tế, giáo dục, văn hóa; liên kết du lịch với địa phương trong nước và quốc tế; phối hợp tổ chức quốc tế, phi chính phủ để hỗ trợ đời sống và năng lực quản lí. Các hướng đề xuất gồm hạ tầng du lịch đi cùng bảo tồn, hợp tác bảo vệ môi trường và ứng phó khí hậu, thu hút đầu tư phù hợp vào sản xuất, chế biến, tạo việc làm. Không tự đồng nhất mọi thỏa thuận địa phương với hiệp định quốc tế cấp nhà nước.",
+          "source": "HG12, tr. 20"
+        },
+        {
+          "id": "anh-hop-tac-quoc-te",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg12-20-1.svg",
+              "caption": "Hình 2.6. Khánh thành đường giao thông nông thôn tại xã Ngam La trong tư liệu, nay thuộc xã Mậu Duệ; Chương trình Phát triển Liên hợp quốc tại Việt Nam tài trợ theo chú thích sách.",
+              "source": "HG12",
+              "pdf": 20,
+              "bbox": [
+                65.2,
+                220.8,
+                490.4,
+                486.1
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "ngam-la-nay",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh trong ảnh đối chiếu",
+          "text": "Địa bàn xã Ngam La trong Hình 2.6 nay thuộc xã Mậu Duệ theo khoản 58, Điều 1, Nghị quyết 1684/NQ-UBTVQH15 năm 2025. Việc đối chiếu này xác định quan hệ địa bàn, không xác nhận tọa độ công trình hoặc thời điểm chụp.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Ủy ban Thường vụ Quốc hội; Cổng TTĐT Chính phủ",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "id": "vai-tro-hoi-nhap",
+          "type": "question",
+          "text": "Phân tích vai trò tổ chức quốc tế qua dẫn chứng; xác định các biện pháp hội nhập và thu hút quan tâm của đối tác. Đề xuất chiến lược bền vững, nêu lợi ích, điều kiện và rủi ro cần kiểm soát.",
+          "source": "HG12, tr. 21, ba câu hỏi mục 4"
+        }
+      ]
+    },
+    {
+      "id": "luyen-tap-bao-cao",
+      "title": "6. Luyện tập báo cáo theo nhóm",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "bao-cao-mot-linh-vuc",
+          "type": "question",
+          "text": "Chọn một lĩnh vực như kinh tế, giáo dục, văn hóa, du lịch để đánh giá chuyển biến trên địa bàn Hà Giang từ 1986 theo phạm vi tài liệu. Lập mốc thời gian; thu thập và đối chiếu nguồn; phân tích thành tựu, khó khăn, hạn chế dữ liệu; đề xuất giải pháp bền vững. Phân biệt chỉ tiêu, ước tính, kết quả và nhận định.",
+          "source": "HG12, tr. 21, luyện tập"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "7. Vận dụng và bài nộp",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "phong-van-doi-thay",
+          "type": "question",
+          "text": "Lựa chọn 1: trao đổi với người lớn tuổi trong gia đình hoặc cộng đồng về những thay đổi qua các giai đoạn; xin phép ghi chép, ghi hình nếu có. Viết cảm nhận, phân biệt kí ức cá nhân với sự kiện đã kiểm chứng; nêu trách nhiệm và hành động bản thân.",
+          "source": "HG12, tr. 21, vận dụng 1"
+        },
+        {
+          "id": "tham-quan-du-an",
+          "type": "question",
+          "text": "Lựa chọn 2: cùng giáo viên/người phụ trách chuẩn bị tham quan một dự án du lịch, giao thông hoặc bảo tồn văn hóa. Thu thập thông tin có phép và có nguồn, kiểm tra hiện trạng; làm áp phích, infographic hoặc video thật để giới thiệu, phân biệt quảng bá với đánh giá bằng chứng.",
+          "source": "HG12, tr. 21, vận dụng 2"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "doimoi-match",
+      "type": "match",
+      "q": "Ghép nhóm nội dung với dẫn chứng trong bài.",
+      "items": [
+        "Kinh tế",
+        "Đối ngoại",
+        "Văn hóa – xã hội"
+      ],
+      "choices": [
+        "Hợp tác hữu nghị, giao lưu với đối tác",
+        "Hỗ trợ sinh kế, tiếp cận giáo dục, bảo tồn dân ca",
+        "Chuyển sang hàng hóa, phát triển chế biến"
+      ],
+      "answer": [
+        "2",
+        "0",
+        "1"
+      ],
+      "source": "HG12, tr. 15–20",
+      "explain": "Các lĩnh vực có quan hệ với nhau; ghép theo trọng tâm của dẫn chứng."
+    },
+    {
+      "id": "doimoi-tf",
+      "type": "tf",
+      "q": "Đọc dữ liệu lịch sử thế nào?",
+      "items": [
+        "Số của tỉnh Hà Giang trong sách tự động là số tỉnh Tuyên Quang hiện nay.",
+        "Cần ghi rõ ước tính và mốc của dữ liệu.",
+        "Tổng sản phẩm bình quân đầu người luôn đồng nghĩa thu nhập bình quân."
+      ],
+      "answer": [
+        "false",
+        "true",
+        "false"
+      ],
+      "source": "HG12, tr. 15–18; hộp phạm vi và đối chiếu",
+      "explain": "Giữ đúng chỉ tiêu, kì, phạm vi và trạng thái; không đổi tên chỉ tiêu hoặc mẫu số."
+    },
+    {
+      "id": "doimoi-multiple",
+      "type": "multiple",
+      "q": "Chọn các hướng giải pháp được bài nêu.",
+      "options": [
+        "Đầu tư kết nối hạ tầng",
+        "Phát triển chế biến gắn thị trường",
+        "Đào tạo nghề",
+        "Bỏ qua bảo tồn để thu hút du lịch"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG12, tr. 19–20",
+      "explain": "Hạ tầng, công nghệ, nhân lực cần gắn môi trường và bảo tồn; bỏ qua bảo tồn không phù hợp hướng bền vững."
+    },
+    {
+      "id": "doimoi-image",
+      "type": "single",
+      "q": "Hình 2.6 được dùng minh họa nội dung nào?",
+      "image": "assets/hg12-20-1.svg",
+      "options": [
+        "Hợp tác hỗ trợ phát triển hạ tầng trong tư liệu",
+        "Chứng minh mọi dự án quốc tế đều thành công",
+        "Số liệu mới về toàn bộ đường giao thông tỉnh"
+      ],
+      "answer": 0,
+      "source": "HG12, tr. 20, Hình 2.6",
+      "explain": "Ảnh và chú thích là một dẫn chứng cụ thể, không thay đánh giá toàn bộ dự án hoặc thống kê toàn tỉnh."
+    },
+    {
+      "id": "doimoi-bang-chung",
+      "type": "single",
+      "q": "Muốn kết luận một giải pháp đã hiệu quả, em cần gì?",
+      "options": [
+        "Chỉ một khẩu hiệu",
+        "Nguồn, chỉ tiêu và dữ liệu trước/sau có thể so sánh, kèm giới hạn",
+        "Một ảnh đẹp không rõ thời điểm"
+      ],
+      "answer": 1,
+      "source": "HG12, tr. 19–21; yêu cầu báo cáo",
+      "explain": "Báo cáo cần căn cứ, bối cảnh và giới hạn; hình minh họa hoặc cảm nhận riêng chưa đủ để kết luận tác động."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ tìm hiểu đổi thay và phát triển bền vững",
+    "prompt": "Nộp báo cáo nhóm về một lĩnh vực cùng một sản phẩm vận dụng: bài chia sẻ từ phỏng vấn hoặc truyền thông dự án qua tham quan. Nêu phạm vi, giai đoạn, nguồn, dẫn chứng, phần chưa xác minh, đề xuất và trách nhiệm của bản thân; ghi rõ phân công, đóng góp.",
+    "source": "HG12, tr. 21",
+    "rubric": "Giáo viên đánh giá: đúng bối cảnh, phạm vi và chỉ tiêu; dẫn chứng đủ nguồn, không nhầm ước tính với kết quả; phân tích thành tựu, thách thức, giải pháp có lí; phương pháp thu thập phù hợp, tôn trọng người được hỏi; trình bày rõ và hợp tác có minh chứng. Không AI tự chấm câu mở hoặc ép một kết luận về lĩnh vực nổi bật nhất."
+  },
+  "hero": {
+    "path": "assets/hg12-16-3.svg",
+    "caption": "Hình 2.5. Du lịch trên hẻm Tu Sản. Số hình giữ nguyên bản in.",
+    "source": "HG12",
+    "pdf": 16,
+    "bbox": [
+      291.7,
+      147.2,
+      490,
+      294.9
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG12.2",
+      "source_activity": "Mục tiêu và câu hỏi mở đầu",
+      "target": "hieu-doi-moi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.2",
+      "source_activity": "Bối cảnh và hai câu hỏi",
+      "target": "phan-tich-dong-luc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.2",
+      "source_activity": "Kinh tế, chỉ tiêu và Hình 2.1–2.5",
+      "target": "chi-tieu-kinh-te-nguon",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.2",
+      "source_activity": "Hai câu hỏi kinh tế, áp phích",
+      "target": "minh-chung-kinh-te",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.2",
+      "source_activity": "Chính trị và hai câu hỏi",
+      "target": "phan-tich-chinh-tri",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.2",
+      "source_activity": "Văn hóa – xã hội, số liệu và hai câu hỏi",
+      "target": "thanh-tuu-noi-bat",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.2",
+      "source_activity": "Bốn nhóm thách thức và giải pháp",
+      "target": "thach-thuc-giai-phap",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.2",
+      "source_activity": "Hai câu hỏi nhân lực, chế biến",
+      "target": "giai-phap-nhan-luc-che-bien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.2",
+      "source_activity": "Hội nhập, Hình 2.6 và ba câu hỏi",
+      "target": "vai-tro-hoi-nhap",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.2",
+      "source_activity": "Luyện tập báo cáo nhóm",
+      "target": "bao-cao-mot-linh-vuc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.2",
+      "source_activity": "Vận dụng 1 phỏng vấn, chia sẻ, trách nhiệm",
+      "target": "phong-van-doi-thay",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.2",
+      "source_activity": "Vận dụng 2 tham quan và sản phẩm truyền thông",
+      "target": "tham-quan-du-an",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Đọc toàn bộ HG12 PDF 14–21, đối chiếu scan; giữ sáu ảnh có số hình 2.1–2.6, thứ tự 2.5 trong bản in không đổi chú thích.",
+    "Giữ bài độc lập trong chủ đề Đổi mới và hội nhập; không ghép cưỡng bức vào bài truyền thống hoặc dịch vụ.",
+    "Các chỉ tiêu thiếu báo cáo gốc, kì, mẫu số hoặc cách tính được tách trong bảng đối chiếu; không lấy làm đáp án hoặc số hiện trạng.",
+    "Phân biệt địa bàn Hà Giang với tên tỉnh trong từng giai đoạn, không áp tỉnh mới cho dữ liệu trước sắp xếp.",
+    "Tư liệu cuối sách ghi nguồn ảnh không đầy đủ; không tự gán tác giả. Ảnh chỉ cắt từ bản scan người dùng cung cấp, có tọa độ và trang đối chiếu."
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "questions": [
+    {
+      "id": "doimoi-match",
+      "type": "match",
+      "q": "Ghép nhóm nội dung với dẫn chứng trong bài.",
+      "items": [
+        "Kinh tế",
+        "Đối ngoại",
+        "Văn hóa – xã hội"
+      ],
+      "choices": [
+        "Hợp tác hữu nghị, giao lưu với đối tác",
+        "Hỗ trợ sinh kế, tiếp cận giáo dục, bảo tồn dân ca",
+        "Chuyển sang hàng hóa, phát triển chế biến"
+      ],
+      "answer": [
+        "2",
+        "0",
+        "1"
+      ],
+      "source": "HG12, tr. 15–20",
+      "explain": "Các lĩnh vực có quan hệ với nhau; ghép theo trọng tâm của dẫn chứng."
+    },
+    {
+      "id": "doimoi-tf",
+      "type": "tf",
+      "q": "Đọc dữ liệu lịch sử thế nào?",
+      "items": [
+        "Số của tỉnh Hà Giang trong sách tự động là số tỉnh Tuyên Quang hiện nay.",
+        "Cần ghi rõ ước tính và mốc của dữ liệu.",
+        "Tổng sản phẩm bình quân đầu người luôn đồng nghĩa thu nhập bình quân."
+      ],
+      "answer": [
+        "false",
+        "true",
+        "false"
+      ],
+      "source": "HG12, tr. 15–18; hộp phạm vi và đối chiếu",
+      "explain": "Giữ đúng chỉ tiêu, kì, phạm vi và trạng thái; không đổi tên chỉ tiêu hoặc mẫu số."
+    },
+    {
+      "id": "doimoi-multiple",
+      "type": "multiple",
+      "q": "Chọn các hướng giải pháp được bài nêu.",
+      "options": [
+        "Đầu tư kết nối hạ tầng",
+        "Phát triển chế biến gắn thị trường",
+        "Đào tạo nghề",
+        "Bỏ qua bảo tồn để thu hút du lịch"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG12, tr. 19–20",
+      "explain": "Hạ tầng, công nghệ, nhân lực cần gắn môi trường và bảo tồn; bỏ qua bảo tồn không phù hợp hướng bền vững."
+    },
+    {
+      "id": "doimoi-image",
+      "type": "single",
+      "q": "Hình 2.6 được dùng minh họa nội dung nào?",
+      "image": "assets/hg12-20-1.svg",
+      "options": [
+        "Hợp tác hỗ trợ phát triển hạ tầng trong tư liệu",
+        "Chứng minh mọi dự án quốc tế đều thành công",
+        "Số liệu mới về toàn bộ đường giao thông tỉnh"
+      ],
+      "answer": 0,
+      "source": "HG12, tr. 20, Hình 2.6",
+      "explain": "Ảnh và chú thích là một dẫn chứng cụ thể, không thay đánh giá toàn bộ dự án hoặc thống kê toàn tỉnh."
+    },
+    {
+      "id": "doimoi-bang-chung",
+      "type": "single",
+      "q": "Muốn kết luận một giải pháp đã hiệu quả, em cần gì?",
+      "options": [
+        "Chỉ một khẩu hiệu",
+        "Nguồn, chỉ tiêu và dữ liệu trước/sau có thể so sánh, kèm giới hạn",
+        "Một ảnh đẹp không rõ thời điểm"
+      ],
+      "answer": 1,
+      "source": "HG12, tr. 19–21; yêu cầu báo cáo",
+      "explain": "Báo cáo cần căn cứ, bối cảnh và giới hạn; hình minh họa hoặc cảm nhận riêng chưa đủ để kết luận tác động."
+    }
+  ]
+}

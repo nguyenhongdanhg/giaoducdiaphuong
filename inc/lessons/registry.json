@@ -2233,6 +2233,22 @@
       "enabled": true,
       "topic_id": "L11-nongnghiepxanh",
       "order": 9
+    },
+    {
+      "key": "l12-doi-moi-hoi-nhap",
+      "grade": 12,
+      "group": "L12-doimoi",
+      "title": "Đổi mới và hội nhập trên địa bàn Hà Giang",
+      "asset_path": "/hoclieu/l12-doi-moi-hoi-nhap/",
+      "renderer": "structured",
+      "replace_title_pattern": "Đổi mới và hội nhập trên địa bàn Hà Giang",
+      "source_units": [
+        "HG12.2"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L12-doimoi",
+      "order": 3
     }
   ]
 }

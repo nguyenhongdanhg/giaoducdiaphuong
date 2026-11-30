@@ -17,7 +17,7 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 9 | 13 | 17 | 17 | Đủ phạm vi kiểm thử |
 | 10 | 9 | 15 | 15 | Đủ phạm vi kiểm thử |
 | 11 | 9 | 13 | 13 | Đủ phạm vi kiểm thử |
-| 12 | 2 | 3 | 14 | Có bài mẫu và bài biên tập mới |
+| 12 | 3 | 4 | 14 | Đang biên tập kiểm thử |
 
 ## Đợt lớp 4–6
 
@@ -261,3 +261,12 @@ Khôi phục kho chữ đối chiếu từ tệp Library người dùng chỉ đ
 Lớp 11: **9 bài, 13/13 đơn vị nguồn, 114 hình/sơ đồ/biểu đồ, 40 câu tự luyện**. `grade11_pilot_test.php` và `grade11_final_units_test.php` đều qua; render lại cả chín bài bằng shared renderer không có cảnh báo/lỗi PHP, đích nguồn và mục lục tồn tại, ID duy nhất, bố cục theo mẫu l12-bdkh, luyện tập đứng trước bài nộp. Kiểm tra ảnh giải mã được, manifest và ngân hàng câu hỏi đồng nhất, đáp án hợp lệ, payload giữ tiếng Việt và sách nguồn không đổi đường vào.
 
 Kích hoạt release lớp 11 chỉ trên nhánh biên tập `bien-tap-gddp-lop-10-12` ở mức technical pilot. Không đồng nghĩa nghiệm thu chuyên môn, hợp nhất main hoặc triển khai cPanel. Chưa xác minh hosting. Lớp 12 còn 11 đơn vị nguồn; tiếp tục từ checkpoint, giữ nguyên l12-bdkh và lịch sử bài nộp.
+
+
+### Lớp 12 – Đổi mới và hội nhập
+
+HG12.2 PDF 14–21 đã được đọc toàn bộ cùng bản scan, đối chiếu bảng nguồn ảnh PDF 96. Bài mới `l12-doi-moi-hoi-nhap` giữ sáu ảnh riêng, 12 ánh xạ nhóm hoạt động nguồn, báo cáo nhóm và hai lựa chọn vận dụng; có năm câu tự luyện thuộc bốn dạng, phản hồi có nguồn và bài nộp do giáo viên đánh giá. Nêu rõ địa bàn Hà Giang trong tỉnh Hà Tuyên ở giai đoạn đầu Đổi mới, Ngam La nay thuộc Mậu Duệ, trạng thái ước của số khách năm 2020 và khác biệt 14,6%/15% giữa bản tin và sách. Các chỉ tiêu chưa đủ kì, mẫu số hoặc phương pháp được giữ ở bảng đối chiếu, không biến thành số hiện trạng hay đáp án chấm tự động.
+
+Lớp 12 hiện có **3 bài, 4/14 đơn vị nguồn** (tính cả bài mẫu khí hậu giữ nguyên), hai bài biên tập mới có 13 ảnh và chín câu tự luyện. `grade12_additional_test.php` qua: độ phủ từng đơn vị, ảnh, đáp án, payload, đường vào sách gốc và bảo toàn ID/trình dựng bài mẫu. Render bài mới qua shared renderer sạch PHP, không trùng ID, các đích mục lục và đối chiếu tồn tại. Hồi quy hai bài cuối lớp 11 vẫn qua. Release cả khối 12 tiếp tục đóng vì còn thiếu **10 đơn vị nguồn**.
+
+Nguồn HG12 và TQ12 đã tải nguyên gốc qua Drive được phép, SHA256 trùng kho chữ phục hồi. Tệp PDF/chữ nguồn không đưa lên GitHub. Bước tiếp: HG12.3/TQ12.1 về văn học, sau đó dịch vụ, định hướng kinh tế, hướng nghiệp, an sinh, truyền thống và tổ chức lãnh thổ. Chỉ lưu trên nhánh biên tập; chưa kiểm chứng hosting hoặc nghiệm thu chuyên môn.

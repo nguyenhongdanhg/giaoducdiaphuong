@@ -1,0 +1,83 @@
+{
+  "lesson": "l12-doi-moi-hoi-nhap",
+  "images": [
+    {
+      "path": "assets/hg12-15-1.svg",
+      "caption": "Hình 2.1. Đồi chè Shan tuyết trên địa bàn Hà Giang theo tư liệu.",
+      "source": "HG12",
+      "pdf": 15,
+      "bbox": [
+        276.7,
+        402.4,
+        491.7,
+        550.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-16-1.svg",
+      "caption": "Hình 2.2. Gạo Già Dui Xín Mần; tên sản phẩm theo nguồn.",
+      "source": "HG12",
+      "pdf": 16,
+      "bbox": [
+        65.9,
+        528.7,
+        277.8,
+        666.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-16-2.svg",
+      "caption": "Hình 2.3. Cam sành Hà Giang; tên sản phẩm theo nguồn.",
+      "source": "HG12",
+      "pdf": 16,
+      "bbox": [
+        301,
+        528.7,
+        490.4,
+        667.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-16-3.svg",
+      "caption": "Hình 2.5. Du lịch trên hẻm Tu Sản. Số hình giữ nguyên bản in.",
+      "source": "HG12",
+      "pdf": 16,
+      "bbox": [
+        291.7,
+        147.2,
+        490,
+        294.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-17-1.svg",
+      "caption": "Hình 2.4. Hồng không hạt Quản Bạ; tên sản phẩm theo nguồn.",
+      "source": "HG12",
+      "pdf": 17,
+      "bbox": [
+        132.3,
+        65.2,
+        417.2,
+        266.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-20-1.svg",
+      "caption": "Hình 2.6. Khánh thành đường giao thông nông thôn tại xã Ngam La trong tư liệu, nay thuộc xã Mậu Duệ; Chương trình Phát triển Liên hợp quốc tại Việt Nam tài trợ theo chú thích sách.",
+      "source": "HG12",
+      "pdf": 20,
+      "bbox": [
+        65.2,
+        220.8,
+        490.4,
+        486.1
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

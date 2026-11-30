@@ -59,9 +59,11 @@
     "figures": 151,
     "questions": 59
   },
-  "pending_grades": [],
+  "pending_grades": [
+    12
+  ],
   "remaining_grade12": true,
-  "next_step": "Lớp 11 đủ 13/13 đơn vị ở mức technical pilot; cần giáo viên nghiệm thu chuyên môn. Tiếp tục 11 đơn vị nguồn lớp 12; giữ nguyên bài l12-bdkh. Chưa kiểm chứng hosting.",
+  "next_step": "Lớp 11 đủ technical pilot 13/13. Lớp 12 còn 10 đơn vị: HG12.3–HG12.7 và TQ12.1–TQ12.5. Tiếp tục cặp văn học HG12.3/TQ12.1, giữ văn bản nguồn để đối chiếu, không tải toàn văn/OCR lên GitHub; không đổi l12-bdkh. Chưa kiểm chứng hosting.",
   "production_deployment_verified": false,
   "source_access": "Recovered source corpus from authorized Library file and authenticated raw PDFs from Drive; keep raw source outside repository.",
   "base_commit": "bcace563286fcd891fca9f7c249fc9e49cd11292",
@@ -252,35 +254,43 @@
     "completed_source_units": [
       "HG12.8",
       "TQ12.6",
-      "HG12.1"
+      "HG12.1",
+      "HG12.2"
     ],
     "expected_units": 14,
     "lessons": [
       "l12-bdkh",
-      "l12-bac-ho-voi-ha-giang"
+      "l12-bac-ho-voi-ha-giang",
+      "l12-doi-moi-hoi-nhap"
     ],
-    "new_lesson_figures": 7,
-    "new_lesson_questions": 4,
-    "existing_sample": "l12-bdkh"
+    "new_lesson_figures": 13,
+    "new_lesson_questions": 9,
+    "existing_sample": "l12-bdkh",
+    "validation": {
+      "date": "2026-12-01",
+      "grade12_additional_test": "PASS 4/14 source units; original sample renderer/ID preserved; whole-grade release closed; new crop payload, answer mappings, submission payload and source routing checked",
+      "shared_renderer_new_lesson": "PASS clean PHP render, unique IDs, valid navigation and coverage targets, l12-bdkh composition, practice/submission separation",
+      "grade11_regression": "PASS grade11_pilot_test and grade11_final_units_test after registry addition",
+      "scope": "Local data/PHP checks; no live hosting or database deployment verification"
+    }
   },
   "workflow": "Continue from branch bien-tap-gddp-lop-10-12. Automatic review rejected the default-branch update for the grade 10 release because direct publication authorization was missing.",
   "last_resume_check": {
     "date": "2026-12-01",
     "branch": "bien-tap-gddp-lop-10-12",
-    "head_sha": "b69d548adf412e0add9556593b0c846711927787",
-    "source_status": "HG11 and TQ11 raw PDFs recovered; exact hashes match source audit; last four grade11 units read against scans.",
+    "head_sha": "eb10eab4fcb362765f65dcf3b5db01598064e8cc",
+    "source_status": "HG11/TQ11 and HG12/TQ12 PDFs recovered with matching hashes. Grade11 technical pilot complete; HG12.2 edited from full chapter and scans.",
     "next_units": [
-      "HG12.2",
       "HG12.3",
+      "TQ12.1",
       "HG12.4",
       "HG12.5",
       "HG12.6",
-      "HG12.7",
-      "TQ12.1",
-      "TQ12.2",
-      "TQ12.3",
       "TQ12.4",
-      "TQ12.5"
+      "HG12.7",
+      "TQ12.5",
+      "TQ12.2",
+      "TQ12.3"
     ],
     "policy": "Editorial branch only; no claim of hosting deployment or professional acceptance."
   }
