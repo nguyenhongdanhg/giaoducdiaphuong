@@ -62,7 +62,7 @@
     11
   ],
   "remaining_grade12": true,
-  "next_step": "Lớp 11 còn 4 đơn vị nguồn: HG11.6, HG11.7, TQ11.5, TQ11.6. Lớp 12 còn 11 đơn vị nguồn. Chưa kiểm chứng hosting.",
+  "next_step": "Đã tìm và đọc trực tiếp HG11.pdf qua Drive; TQ11 bản PDF chưa trả về văn bản qua connector. Tiếp tục đối chiếu HG11.6/TQ11.5 về bình đẳng giới và HG11.7/TQ11.6 về nông nghiệp xanh; không bịa bài hoặc đánh dấu hoàn thành trước khi đọc đủ bản in hai nguồn. Lớp 12 còn 11 đơn vị. Chưa kiểm chứng hosting.",
   "production_deployment_verified": false,
   "source_access": "Source books and local work are currently in /workspace/scratch/c87f1cab3502; if unavailable, recover authorized Drive sources, not raw OCR in GitHub.",
   "base_commit": "bcace563286fcd891fca9f7c249fc9e49cd11292",
@@ -247,5 +247,19 @@
     "new_lesson_questions": 4,
     "existing_sample": "l12-bdkh"
   },
-  "workflow": "Continue from branch bien-tap-gddp-lop-10-12. Automatic review rejected the default-branch update for the grade 10 release because direct publication authorization was missing."
+  "workflow": "Continue from branch bien-tap-gddp-lop-10-12. Automatic review rejected the default-branch update for the grade 10 release because direct publication authorization was missing.",
+  "last_resume_check": {
+    "date": "2026-11-30",
+    "branch": "bien-tap-gddp-lop-10-12",
+    "head_sha": "4d298c3029a76eab075c8429c9c7ffe3c2bc19b4",
+    "verified_source_hg11": "https://drive.google.com/file/d/181zF9OMbg_xk6Mx1mEecng98kX7TFtxH/view",
+    "tq11_source_status": "Four Drive TQ11 PDF copies return empty parsed text; requires page/binary verification before content editing.",
+    "next_units": [
+      "HG11.6",
+      "TQ11.5",
+      "HG11.7",
+      "TQ11.6"
+    ],
+    "policy": "Do not infer missing textbook content; no publishing to main or hosting without separately verified authorization."
+  }
 }
