@@ -1,12 +1,33 @@
-sachgddp-drive/
-sachgddp-xuly/lop*/
-sachgddp-xuly/ocr/
-sachgddp-xuly/*.py
-sachgddp-xuly/*.sh
-config/config.local.php
-# Private source evidence is kept outside the public repository.
-private-editorial-corpus/
-source-books/
-editorial-work/ocr/
-inc/editorial/HG*.json
-inc/editorial/TQ*.json
+# dependencies
+node_modules/
+
+# build output
+dist/
+
+# environment
+.env
+.env.local
+.env.*.local
+
+# bolt internal
+.bolt/
+.v3/
+
+# typescript build info
+*.tsbuildinfo
+
+# compiled vite config
+vite.config.d.ts
+vite.config.js
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
+.idea/
+
+# logs
+*.log
+npm-debug.log*
