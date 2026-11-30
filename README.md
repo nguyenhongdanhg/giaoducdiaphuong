@@ -1,40 +1,65 @@
-# Giáo dục địa phương — Nền tảng sách điện tử tương tác (Tuyên Quang)
+# Giáo dục địa phương Tuyên Quang
 
-Nền tảng PHP/MySQL cho sách điện tử giáo dục địa phương, lớp 1–12, chạy trên cPanel.
+Nền tảng học liệu số giáo dục địa phương Tuyên Quang — sách theo lớp 1–12,
+bản đồ di sản, ngân hàng câu hỏi.
 
-> ⚠️ Dữ liệu hiện tại là **dữ liệu mẫu** để kiểm thử. Nội dung học liệu thật phải được
-> đối chiếu với nguồn gốc (sách, phiên bản, trang) và đi qua quy trình duyệt trước khi xuất bản.
+## Công nghệ
 
-## Tính năng (giai đoạn 1)
-- Trang chủ: chọn lớp 1–12, sách nổi bật
-- Thư viện sách: tìm kiếm, lọc theo lớp, phân biệt **tài liệu nguồn** / **nội dung hợp nhất**
-- Trình đọc: mục lục, chuyển trang, hiển thị media, đánh dấu nội dung "cần kiểm tra"
-- Khu quản trị: đăng nhập, quy trình duyệt **nháp → chờ duyệt → đã duyệt → xuất bản**
-- Lịch sử thao tác (audit log), lưu phiên bản sách (book_versions)
+- **Frontend:** React + Vite + TypeScript + Tailwind CSS
+- **Backend:** Supabase (database, auth, RLS)
+- **Font:** Be Vietnam Pro
+
+## Phát triển
+
+```bash
+npm install
+npm run dev      # chạy local ở port 5173
+npm run build    # build production → thư mục dist/
+```
+
+## Deploy lên cPanel
+
+1. Chạy `npm run build` trên máy local.
+2. Tải toàn bộ nội dung trong thư mục `dist/` lên cPanel
+   (vào File Manager → `public_html/` hoặc subdomain).
+3. Đảm bảo file `.htaccess` nằm cùng thư mục với `index.html`
+   (file này đã có trong `dist/` sau khi build).
+4. Truy cập `giaoducdiaphuong.com` — trang web sẽ chạy.
+
+### Lưu ý
+
+- **Không cần Node.js trên cPanel** — chỉ cần upload thư mục `dist/`.
+- File `.htaccess` đảm bảo React Router hoạt động đúng trên Apache
+  (các route như `/thu-vien`, `/admin` sẽ không bị 404).
+- Biến môi trường (`VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`)
+  đã được nhúng vào code khi build, không cần cấu hình thêm trên cPanel.
 
 ## Cấu trúc
+
 ```
-config/config.php   — cấu hình DB, hàm chung
-public/             — trang chủ, thư viện, trình đọc
-admin/              — khu quản trị
-sql/schema.sql      — cấu trúc cơ sở dữ liệu
-sql/seed.sql        — dữ liệu mẫu (không phải học liệu thật)
-assets/             — CSS, JS, hình ảnh
-storage/uploads/    — media tải lên
+src/
+  components/     — header, footer, aurora background, protected route
+  lib/            — supabase client, types, auth context
+  pages/          — trang công khai (Home, Library, BookReader, Places, Practice)
+  pages/admin/    — khu quản trị (Dashboard, Books, Pages, Questions, Places, Home, Users, Audit)
 ```
 
-## Cài đặt trên cPanel
-1. Tạo database MySQL trong cPanel, ghi lại tên DB, user, mật khẩu.
-2. Tải mã nguồn lên `public_html/` (hoặc tạo subdomain).
-3. Import `sql/schema.sql` rồi `sql/seed.sql` qua phpMyAdmin.
-4. Sửa `config/config.php` với thông tin DB thật (hoặc đặt biến môi trường).
-5. Đảm bảo PHP ≥ 8.0, bật extension `pdo_mysql`.
-6. Truy cập tên miền — trang chủ chạy ngay; vào `/admin/` để đăng nhập
-   (tài khoản mẫu `admin / matkhau1` — **đổi mật khẩu ngay**).
+## Tính năng
 
-## Lộ trình tiếp theo
-- Bộ soạn thảo kéo-thả theo khối
-- Bản đồ địa điểm (tọa độ đã kiểm chứng)
-- Ngân hàng câu hỏi + luyện tập
-- Trợ lý AI trên học liệu đã duyệt
-- Upload media, xuất bản đã kiểm duyệt với phiên bản hóa đầy đủ
+### Trang công khai
+- Trang chủ với bộ chọn lớp 1–12, sách nổi bật, thống kê
+- Thư viện học liệu: lọc theo lớp, chủ đề, loại nguồn, trạng thái; sắp xếp; tìm kiếm
+- Trình đọc sách: mục lục, chuyển trang, khối nội dung, câu hỏi luyện tập
+- Bản đồ di sản: danh sách địa danh, trạng thái kiểm chứng
+- Học tập: ngân hàng câu hỏi, lọc theo lớp
+
+### Khu quản trị
+- Đăng nhập / đăng ký (Supabase Auth)
+- Tổng quan: thống kê, sách gần đây, chờ duyệt, lịch sử
+- Quản lý học liệu: CRUD sách, quy trình duyệt (nháp → chờ duyệt → đã duyệt → xuất bản)
+- Soạn bài: trình soạn khối, sắp xếp trang, đánh dấu cần kiểm tra
+- Ngân hàng câu hỏi: CRUD, liên kết sách
+- Địa danh: CRUD, tọa độ, kiểm chứng
+- Nội dung trang chủ: quản lý section, sắp xếp, ẩn/hiện
+- Tài khoản & quyền: admin / biên tập / kiểm duyệt
+- Lịch sử thao tác: audit log phân trang

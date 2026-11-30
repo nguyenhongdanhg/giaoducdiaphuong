@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl font-medium transition-all duration-200 cursor-pointer select-none;
+  }
+
+  .btn-primary {
+    @apply btn bg-white text-brand-700 hover:bg-brand-50 shadow-lg hover:shadow-xl;
+  }
+
+  .btn-secondary {
+    @apply btn bg-white/15 text-white border border-white/30 backdrop-blur hover:bg-white/25;
+  }
+
+  .btn-dark {
+    @apply btn bg-brand-700 text-white hover:bg-brand-800 shadow-lg;
+  }
+
+  .btn-ghost {
+    @apply btn text-white/80 hover:text-white hover:bg-white/10;
+  }
+
+  .btn-sm {
+    @apply px-3 py-1.5 text-sm rounded-lg;
+  }
+
+  .input {
+    @apply w-full px-4 py-2.5 rounded-xl border border-white/20 bg-white/10 text-white placeholder-white/50
+           focus:outline-none focus:ring-2 focus:ring-white/40 focus:border-transparent transition;
+  }
+
+  .input-dark {
+    @apply w-full px-4 py-2.5 rounded-xl border border-gray-300 bg-white text-gray-900 placeholder-gray-400
+           focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-transparent transition;
+  }
+
+  .card {
+    @apply rounded-2xl bg-white/10 border border-white/20 backdrop-blur-md p-6 transition-all duration-300;
+  }
+
+  .card-hover {
+    @apply card hover:bg-white/15 hover:border-white/30 hover:shadow-2xl hover:-translate-y-1;
+  }
+
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+
+  .badge-nhap {
+    @apply badge bg-gray-500/20 text-gray-300;
+  }
+
+  .badge-cho_duyet {
+    @apply badge bg-yellow-500/20 text-yellow-300;
+  }
+
+  .badge-da_duyet {
+    @apply badge bg-green-500/20 text-green-300;
+  }
+
+  .badge-da_xuat_ban {
+    @apply badge bg-blue-500/20 text-blue-300;
+  }
+}
+
+/* Aurora background */
+.aurora-bg {
+  background: linear-gradient(135deg, #1a2c8f 0%, #1535e1 45%, #7e1b11 100%);
+}
+
+.blob {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.45;
+  z-index: -1;
+  animation: drift 18s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+@keyframes drift {
+  0% { transform: translate(0, 0); }
+  100% { transform: translate(40px, 30px); }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Light scrollbar for admin */
+.scrollbar-light::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.15);
+}
+.scrollbar-light::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.25);
+}
