@@ -297,3 +297,12 @@ HG12.6 PDF 61–72 và TQ12.4 PDF 53–60 hợp nhất thành bài có ba hình/
 Đối chiếu hồ sơ Chính phủ để sửa Quyết định 2239/QĐ-TTg ngày 30/12/2021, giai đoạn 2021–2030 (sách ghi sai số hiệu/giai đoạn). Cử tuyển có hộp đối chiếu trả lời Bộ GDĐT ngày 24/9/2026, phân biệt xét tuyển/bố trí việc làm với tự động có việc. Giữ rõ mục tiêu kế hoạch 2021–2025, số liệu thiếu kì/mẫu số và lỗi dẫn phụ lục 75/phiếu thực trang 72. Không giữ các khẳng định lương cao, dễ việc hoặc du học sáng suốt như bảo đảm cho mọi người. Tên viết tắt trường không tự mở rộng.
 
 Lớp 12 hiện có **7 bài, 10/14 đơn vị nguồn**; sáu bài biên tập mới có **29 ảnh, 32 câu tự luyện** ngoài bài mẫu khí hậu giữ nguyên. Kiểm thử riêng hướng nghiệp, hồi quy ba đợt trước và lớp 11 qua; render sạch PHP, ID và đích nguồn/mục lục hợp lệ, theo bố cục l12-bdkh, luyện tập đứng trước vận dụng/bài nộp. Còn bốn đơn vị nguồn; release cả khối đóng, chỉ nhánh biên tập, chưa xác minh hosting hoặc nghiệm thu chuyên môn.
+
+
+### Lớp 12 – Bảo hiểm và an sinh xã hội
+
+HG12.7 PDF 73–83 và TQ12.5 PDF 61–69 đã đọc cùng scan, hợp nhất thành bài giữ 13 ảnh/sơ đồ riêng (kể cả ảnh/sơ đồ trùng số), 31 ánh xạ nhóm hoạt động và sáu câu tự luyện. Giữ bốn trụ cột, tám mảng chính sách, dữ liệu việc làm/đào tạo/bảo hiểm/giảm nghèo/trợ giúp theo kì, ba thông tin, hai tình huống, bốn ý kiến, trách nhiệm, phiếu thăm dò ba câu, báo cáo, kế hoạch hành động và quy trình poster. Khảo sát tự nguyện, tổng hợp ẩn danh, không buộc công khai hồ sơ bệnh hoặc số thẻ.
+
+Đọc Luật 41/2024 và 51/2024 bản Công báo để tách nội dung mới khỏi sơ đồ BHXH và cách tóm tắt mức BHYT/hệ tuyến cũ; không chấm tự động viện phí/quyền lợi cá nhân. Giữ mâu thuẫn số hộ nghèo 8.103/42,74%, hai chuỗi việc làm, đạt/vượt 109,91%, mẫu số và người/lượt; không tự sửa số hoặc cộng trùng. Tình huống tín dụng có hai năm thoát nghèo 2020/2021. Đối chiếu địa bàn Hoàng Khai, Bình Yên, Xuân Quang, Quý Quân bằng Nghị quyết 1684; không thay huyện bằng xã.
+
+Lớp 12 hiện **8 bài, 12/14 đơn vị nguồn**, bảy bài mới có **42 ảnh và 38 câu tự luyện**, ngoài bài mẫu khí hậu giữ nguyên. Kiểm thử an sinh và hồi quy các bài lớp 12 trước đó/lớp 11 qua; render sạch PHP, ID và đích mục lục/đối chiếu hợp lệ, bố cục l12-bdkh và tách tự luyện/bài nộp. Còn TQ12.2 và TQ12.3; release cả khối đóng. Chỉ nhánh biên tập, chưa xác minh hosting hoặc nghiệm thu chuyên môn.

@@ -2315,6 +2315,23 @@
       "enabled": true,
       "topic_id": "L12-huongnghiep",
       "order": 7
+    },
+    {
+      "key": "l12-bao-hiem-an-sinh",
+      "grade": 12,
+      "group": "L12-ansinh",
+      "title": "Bảo hiểm, an sinh xã hội và trách nhiệm công dân",
+      "asset_path": "/hoclieu/l12-bao-hiem-an-sinh/",
+      "renderer": "structured",
+      "replace_title_pattern": "Bảo hiểm và chính sách an sinh|Chính sách an sinh xã hội",
+      "source_units": [
+        "HG12.7",
+        "TQ12.5"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L12-ansinh",
+      "order": 8
     }
   ]
 }

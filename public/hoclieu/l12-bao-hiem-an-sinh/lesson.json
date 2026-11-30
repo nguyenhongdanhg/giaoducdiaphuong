@@ -1,0 +1,1305 @@
+{
+  "schema": 2,
+  "key": "l12-bao-hiem-an-sinh",
+  "grade": 12,
+  "title": "Bảo hiểm, an sinh xã hội và trách nhiệm công dân",
+  "topic_id": "L12-ansinh",
+  "category": "",
+  "subtitle": "Hiểu các trụ cột, đọc đúng dữ liệu và cùng xây hoạt động hỗ trợ có trách nhiệm.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG12",
+      "unit": "HG12.7",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 12",
+      "pages": "73–83",
+      "pdf": [
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83
+      ]
+    },
+    {
+      "id": "TQ12",
+      "unit": "TQ12.5",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 12",
+      "pages": "60–68",
+      "pdf": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mục tiêu và cùng quan sát",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu-an-sinh",
+          "type": "p",
+          "text": "Khái quát hệ thống an sinh, nhận diện chính sách và các loại bảo hiểm; giải thích ý nghĩa với người dân, đời sống và phát triển; phân tích kết quả theo kì nguồn; thực hiện trách nhiệm bằng việc làm cụ thể, phù hợp.",
+          "source": "HG12, tr. 73; TQ12, tr. 60"
+        },
+        {
+          "id": "anh-mo-dau-an-sinh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg12-73-1.svg",
+              "caption": "Mở đầu, Hình 7.1: quan sát hoạt động tuyên truyền bảo hiểm trong ảnh.",
+              "source": "HG12",
+              "pdf": 73,
+              "bbox": [
+                68.1,
+                416.1,
+                233.7,
+                528.6
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg12-73-2.svg",
+              "caption": "Mở đầu, Hình 7.2: hội chợ việc làm trong ảnh nguồn.",
+              "source": "HG12",
+              "pdf": 73,
+              "bbox": [
+                307.1,
+                416.1,
+                472.7,
+                527.5
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg12-73-3.svg",
+              "caption": "Mở đầu, Hình 7.3: hoạt động chăm sóc sức khỏe trong ảnh nguồn.",
+              "source": "HG12",
+              "pdf": 73,
+              "bbox": [
+                68.1,
+                556.1,
+                233.7,
+                671
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg12-73-4.svg",
+              "caption": "Mở đầu, Hình 7.4: hoạt động tri ân trong ảnh nguồn.",
+              "source": "HG12",
+              "pdf": 73,
+              "bbox": [
+                308.1,
+                556.1,
+                473.7,
+                671
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khoi-dong-an-sinh",
+          "type": "question",
+          "text": "Quan sát ảnh, nhận xét việc thực hiện an sinh; kể chính sách và loại bảo hiểm em biết, ý nghĩa của chúng. Có thể nêu ví dụ chung, không phải công khai bệnh, số thẻ, mức thu nhập hoặc tình trạng nhận trợ cấp của gia đình.",
+          "source": "HG12, tr. 73; TQ12, tr. 60"
+        },
+        {
+          "id": "pham-vi-an-sinh",
+          "type": "source_note",
+          "text": "Số liệu, cơ quan, phạm vi huyện và chương trình trong hai nguồn chủ yếu thuộc giai đoạn 2021–2024 của hai tỉnh trước sắp xếp. Các con số “1 thành phố, 6 huyện, 138 đơn vị” ở đầu nguồn Tuyên Quang và “193 xã/phường/thị trấn” ở nguồn Hà Giang không phải đơn vị hành chính hiện tại. Không cộng nhóm bảo hiểm, hộ/lượt hộ hay hai tỉnh thành hiện trạng tỉnh mới. Quyền lợi cá nhân phải căn cứ quy định và hồ sơ tại thời điểm phát sinh.",
+          "source": "HG12, tr. 73–83; TQ12, tr. 60–68"
+        }
+      ]
+    },
+    {
+      "id": "khai-niem-he-thong",
+      "title": "2. An sinh xã hội và các trụ cột",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "khai-niem-an-sinh",
+          "type": "p",
+          "text": "An sinh là hệ thống chính sách, chương trình của Nhà nước cùng đối tác xã hội để bảo đảm mức sống, thu nhập, sức khỏe, tiếp cận dịch vụ cơ bản và khả năng ứng phó rủi ro như mất việc, tuổi già, ốm đau, thiên tai, khủng hoảng. Chú ý người có công, người cần trợ giúp, vùng khó khăn, giảm chênh lệch và tăng gắn kết cộng đồng; người được hỗ trợ có quyền và phẩm giá.",
+          "source": "HG12, tr. 74; TQ12, tr. 61, 65"
+        },
+        {
+          "id": "neu-khai-niem",
+          "type": "question",
+          "text": "Nêu khái niệm và ví dụ: rủi ro nào, ai cùng tham gia giải quyết, chính sách giúp tiếp cận điều gì?",
+          "source": "HG12, tr. 74"
+        },
+        {
+          "id": "so-do-tru-cot",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg12-74-1.svg",
+              "caption": "Sơ đồ cũng mang số 7.1 ở mục kiến thức: bốn trụ cột trong tài liệu, không phải toàn bộ cấu trúc pháp luật hiện hành.",
+              "source": "HG12",
+              "pdf": 74,
+              "bbox": [
+                241.3,
+                318.4,
+                498.8,
+                666.6
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "bon-tru-cot",
+          "type": "table",
+          "head": [
+            "Trụ cột trong sơ đồ nguồn",
+            "Thành phần giữ từ sơ đồ"
+          ],
+          "rows": [
+            [
+              "Việc làm, thu nhập tối thiểu và giảm nghèo",
+              "Tạo việc làm, tín dụng ưu đãi, học nghề, tìm việc trong/ngoài nước, việc làm công, giảm nghèo."
+            ],
+            [
+              "Bảo hiểm trong hệ thống",
+              "BHXH bắt buộc: ốm đau, thai sản, tai nạn lao động/bệnh nghề nghiệp, hưu trí, tử tuất; tự nguyện: hưu trí, tử tuất theo sơ đồ cũ; còn nêu BHTN và hưu trí bổ sung. Đọc hộp cập nhật, không coi sơ đồ là bản tổng hợp luật mới."
+            ],
+            [
+              "Trợ giúp các nhóm đặc thù",
+              "Thường xuyên, chăm sóc tại cơ sở bảo trợ/cộng đồng, tiền mặt và đột xuất."
+            ],
+            [
+              "Dịch vụ xã hội cơ bản",
+              "Giáo dục, y tế gồm BHYT, nhà ở, nước sạch, thông tin."
+            ]
+          ],
+          "source": "HG12, tr. 74, sơ đồ mang số 7.1 trùng số ảnh mở đầu nhưng là hai tư liệu khác"
+        },
+        {
+          "id": "khai-quat-he-thong",
+          "type": "question",
+          "text": "Khái quát bốn trụ cột; nối một hoạt động trong ảnh với trụ cột phù hợp và giải thích. Phân biệt bảo hiểm có cơ chế đóng/góp, trợ giúp và dịch vụ; một hoạt động có thể hỗ trợ nhiều mục tiêu.",
+          "source": "HG12, tr. 75"
+        }
+      ]
+    },
+    {
+      "id": "bao-hiem-y-nghia",
+      "title": "3. Phân biệt bảo hiểm và đọc quy định mới",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "loai-bao-hiem",
+          "type": "table",
+          "head": [
+            "Tên",
+            "Vai trò khái quát và giới hạn"
+          ],
+          "rows": [
+            [
+              "BHXH bắt buộc, tự nguyện",
+              "Gắn bảo đảm thu nhập khi gặp sự kiện thuộc chế độ và đủ điều kiện; BHXH không chỉ cho người làm cơ quan nhà nước."
+            ],
+            [
+              "BHYT",
+              "Chia sẻ chi phí khám chữa bệnh trong phạm vi/quyền lợi theo quy định; không chỉ dành học sinh, sinh viên, không phải cứ khỏe thì không cần."
+            ],
+            [
+              "BHTN",
+              "Hỗ trợ rủi ro việc làm theo pháp luật việc làm; không dùng từ thất nghiệp để suy rằng mọi loại BHXH đều trả cùng chế độ."
+            ]
+          ],
+          "source": "HG12, tr. 74, 76; TQ12, tr. 62–65; phân biệt để tránh trộn khái niệm trong đoạn nguồn"
+        },
+        {
+          "id": "bhxh-2024-doi-chieu",
+          "type": "updated_evidence",
+          "title": "📄 Đối chiếu Luật BHXH từ 01/7/2025",
+          "text": "Luật 41/2024/QH15, Điều 2–5, phân biệt bắt buộc, tự nguyện và các chế độ. BHXH tự nguyện có trợ cấp thai sản, hưu trí, tử tuất và nội dung tai nạn lao động theo luật an toàn, vệ sinh lao động; vì vậy sơ đồ cũ chỉ hưu trí/tử tuất chưa đầy đủ. Thời gian bắt buộc và tự nguyện được tính theo quy định, trừ thời gian đã tính hưởng một lần.",
+          "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/9/41-2024-qh15.pdf",
+          "source_name": "Quốc hội, Luật 41/2024/QH15; hiệu lực 01/7/2025; Công báo",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "id": "muc-huong-nguon-cu",
+          "type": "table",
+          "head": [
+            "Đoạn sách TQ12 tr. 65 ghi",
+            "Cách sử dụng trong bài"
+          ],
+          "rows": [
+            [
+              "Đúng tuyến 80% chi phí trong phạm vi quyền lợi",
+              "Không là mức chung cho mọi người; nhóm đối tượng, phạm vi, trường hợp được hưởng khác nhau."
+            ],
+            [
+              "Trái tuyến: trung ương 40% nội trú, tỉnh 100% nội trú, huyện 100%",
+              "Đây là cách tóm tắt theo hệ tuyến cũ, không dùng làm hướng dẫn thanh toán hiện tại hoặc đáp án tính viện phí. Cần phân biệt phần trăm mức hưởng với phần trăm toàn bộ hóa đơn."
+            ]
+          ],
+          "source": "TQ12, tr. 65; giữ để đối chiếu sai khác, không công bố như quy định hiện hành"
+        },
+        {
+          "id": "bhyt-2024-doi-chieu",
+          "type": "updated_evidence",
+          "title": "🏥 Đọc đúng phạm vi và mức hưởng BHYT",
+          "text": "Luật 51/2024/QH15 sửa Điều 22 có mức 100%, 95%, 80% tùy đối tượng/trường hợp và phần trăm của mức hưởng khi khám không đúng nơi đăng kí/chuyển bệnh. Cấp chuyên môn, nội/ngoại trú và phạm vi chi phí đều quan trọng. Luật hiệu lực chung 01/7/2025, một số nội dung từ 01/01/2025. Không áp bảng hệ tuyến cũ trong sách cho mọi ca bệnh.",
+          "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat51.pdf",
+          "source_name": "Quốc hội, Luật 51/2024/QH15, Điều 1 khoản 17 và Điều 3; Công báo",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "id": "y-nghia-cong-dong",
+          "type": "p",
+          "text": "Bảo hiểm và an sinh giúp giảm gánh nặng rủi ro, có điều kiện tiếp tục học, lao động, hòa nhập; tăng đoàn kết, tương trợ và ổn định phát triển. Không coi người được giúp là kém giá trị hoặc chỉ là đối tượng từ thiện; chính sách và sự tham gia của cộng đồng đi cùng quyền, trách nhiệm.",
+          "source": "TQ12, tr. 64–65; HG12, tr. 74"
+        }
+      ]
+    },
+    {
+      "id": "viec-lam-giao-duc",
+      "title": "4. Chính sách việc làm và giáo dục nghề nghiệp",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "viec-lam-hg",
+          "type": "table",
+          "head": [
+            "Đoạn số liệu HG12 về 2023",
+            "Giá trị ghi",
+            "Điểm cần xác minh"
+          ],
+          "rows": [
+            [
+              "Nhóm thứ nhất",
+              "27.357 người có việc, 153,7% kế hoạch; 18.125 làm ngoại tỉnh/nước ngoài, trong đó 310 đi nước ngoài; 270 hội nghị, 17.204 người, 149,6% kế hoạch; 1.008 tìm được việc",
+              "Phân biệt số người, hội nghị và tỉ lệ hoàn thành."
+            ],
+            [
+              "Nhóm tiếp theo cùng mục",
+              "17.367 đào tạo; 17.350 làm ngoại tỉnh/nước ngoài, trong đó 294 đi nước ngoài; 259 hội nghị, 16.369 người, 877 có việc",
+              "Không rõ khác thời điểm/chỉ tiêu hay lặp; không cộng hai nhóm hoặc tự chọn nhóm lớn hơn."
+            ],
+            [
+              "GDNN số tại đoạn báo cáo",
+              "19.644/10.500, 187% kế hoạch; 193 cao đẳng, 1.240 trung cấp, 18.211 sơ cấp/dưới 3 tháng (16.639 hỗ trợ, 1.572 tự đóng)",
+              "Số tại thời điểm báo cáo khác dự kiến cuối năm."
+            ],
+            [
+              "GDNN dự kiến cuối 2023",
+              "21.950/10.500, 209%, tăng 48% so cùng kì; 213 cao đẳng, 1.353 trung cấp, 20.384 sơ cấp/dưới 3 tháng (18.713 hỗ trợ, 1.671 tự đóng)",
+              "Giữ chữ dự kiến; không đổi thành kết quả."
+            ],
+            [
+              "Khác",
+              "Duy trì 2.102 người: 349 cao đẳng, 1.753 trung cấp; qua đào tạo 58,8%; một hồ sơ sơ cấp thẩm định, hai giấy chứng nhận, bốn nghề công nhận chương trình/giáo trình",
+              "Cần báo cáo gốc và mẫu số 58,8%; không cộng các lớp đang học vào tuyển mới."
+            ]
+          ],
+          "source": "HG12, tr. 75–76; nguồn dẫn báo cáo công tác lao động/người có công/xã hội 2023, nhiệm vụ 2024"
+        },
+        {
+          "id": "viec-lam-tq2023",
+          "type": "table",
+          "head": [
+            "Chỉ tiêu năm 2023",
+            "Giá trị nguồn"
+          ],
+          "rows": [
+            [
+              "Tạo việc làm tổng",
+              "25.953 lượt lao động"
+            ],
+            [
+              "Tại tỉnh; tỉnh/thành khác; nước ngoài theo hợp đồng",
+              "16.610; 8.282; 1.061"
+            ],
+            [
+              "So kế hoạch và 2022",
+              "117% kế hoạch, tăng 4% so cùng kì"
+            ]
+          ],
+          "source": "TQ12, tr. 62; không đổi lượt thành số người duy nhất hay cộng với Hà Giang"
+        },
+        {
+          "id": "cach-tao-viec",
+          "type": "p",
+          "text": "Các hoạt động gồm giao dịch, tư vấn, giới thiệu, định hướng, kết nối doanh nghiệp, đào tạo và hỗ trợ vốn, tạo việc trong/ngoài địa bàn. Giáo dục nghề nghiệp hỗ trợ sinh kế nhưng cần chất lượng, điều kiện việc làm và nhu cầu thực; không suy mọi người học đều có cùng kết quả.",
+          "source": "HG12, tr. 75; TQ12, tr. 61–62"
+        }
+      ]
+    },
+    {
+      "id": "so-lieu-bao-hiem",
+      "title": "5. Thực hiện bảo hiểm trong tư liệu",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "truyen-thong-bao-hiem",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq12-64-1.svg",
+              "caption": "Hình 5.3: ra quân truyền thông chính sách BHXH trong tư liệu.",
+              "source": "TQ12",
+              "pdf": 64,
+              "bbox": [
+                57.5,
+                298.1,
+                260,
+                425.6
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq12-64-2.svg",
+              "caption": "Hình 5.4: tư vấn bảo hiểm cho học sinh, sinh viên trong tư liệu.",
+              "source": "TQ12",
+              "pdf": 64,
+              "bbox": [
+                278.5,
+                298.6,
+                480.7,
+                426
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "truyen-thong-bao-hiem-text",
+          "type": "p",
+          "text": "Nguồn mô tả tuyên truyền BHXH tự nguyện, BHTN, BHYT hộ gia đình và học sinh/sinh viên qua báo, phát thanh/truyền hình, website, bưu điện, hội đoàn và gặp dân. Nội dung cần đúng, dễ hiểu, giúp tiếp cận cơ quan giải đáp và thủ tục; không coi hình thức mới tự bảo đảm người dân hiểu hoặc mọi quyền lợi đã được thực hiện.",
+          "source": "HG12, tr. 76; TQ12, tr. 62–63"
+        },
+        {
+          "id": "bao-hiem-hg2024",
+          "type": "table",
+          "head": [
+            "Chỉ tiêu nguồn",
+            "Số ghi tháng 12/năm 2024",
+            "Giới hạn"
+          ],
+          "rows": [
+            [
+              "Tham gia BHXH/BHYT/BHTN",
+              "889.014; tăng 10.907 (1,24%); BHYT bao phủ 97,25%",
+              "Một người có thể nhiều loại; chưa rõ tổng đã loại trùng, không gọi tổng dân số duy nhất."
+            ],
+            [
+              "Thu",
+              "2.179,8 tỉ; sách ghi vượt 109,91% kế hoạch; tăng 336 tỉ",
+              "Cần kiểm tra “đạt” hay “vượt”; không dùng tính thu kế hoạch."
+            ],
+            [
+              "Chi BHXH/BHTN",
+              "1.460,75 tỉ; tăng 18,2%; 5.923 hồ sơ (5.344 một lần, 579 hằng tháng); 3.480 lượt ốm đau/thai sản",
+              "Phân biệt tiền, hồ sơ, người/lượt; không cộng làm tổng người thụ hưởng."
+            ],
+            [
+              "Khám BHYT",
+              "981.468 lượt, 876,08 tỉ đồng",
+              "Giữ lượt khám và phạm vi; không phải số bệnh nhân duy nhất."
+            ]
+          ],
+          "source": "HG12, tr. 76, dẫn BHXH tỉnh tổng kết 2024 ngày 09/01/2025"
+        },
+        {
+          "id": "bao-hiem-tq2023",
+          "type": "table",
+          "head": [
+            "Chỉ tiêu nguồn tại 31/12/2023",
+            "Số ghi",
+            "Điểm đọc"
+          ],
+          "rows": [
+            [
+              "BHXH",
+              "142.136 người; 31,05% kế hoạch theo câu nguồn",
+              "Cụm “kế hoạch” và mẫu số cần kiểm tra; không tự sửa thành lực lượng lao động."
+            ],
+            [
+              "BHTN",
+              "117.559 người; 25,68%",
+              "Thiếu mẫu số chi tiết, không cộng với BHXH thành người duy nhất."
+            ]
+          ],
+          "source": "TQ12, tr. 63"
+        },
+        {
+          "id": "ke-chinh-sach-bao-hiem",
+          "type": "question",
+          "text": "Kể chính sách và loại bảo hiểm được hai nguồn mô tả; phân biệt bảo hiểm, trợ giúp, người có công, dịch vụ. Nếu liên hệ hiện nay, ghi nguồn và kì mới, không dùng số cũ thay hiện trạng.",
+          "source": "TQ12, tr. 63; HG12, tr. 82"
+        }
+      ]
+    },
+    {
+      "id": "giam-ngheo",
+      "title": "6. Giảm nghèo, tín dụng và hạ tầng",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "bay-du-an",
+          "type": "p",
+          "text": "Nguồn Hà Giang nêu bảy nhóm dự án: hạ tầng vùng khó khăn; đa dạng sinh kế/mô hình; sản xuất và dinh dưỡng; GDNN/việc làm bền vững; nhà ở; truyền thông; nâng năng lực, giám sát, đánh giá. Nghị quyết 01/2023/NQ-HĐND và 02/2023/NQ-HĐND ngày 22/3/2023 được dẫn về phân bổ vốn, hồ sơ và hỗ trợ sản xuất theo giai đoạn. Dòng đầu ghi 2020–2025 khác tên chương trình 2021–2025 ngay sau; giữ để kiểm tra văn bản, không lấy làm thủ tục hiện hành.",
+          "source": "HG12, tr. 76–77"
+        },
+        {
+          "id": "ha-tang-tin-dung-hg",
+          "type": "table",
+          "head": [
+            "Mảng, kì trong nguồn",
+            "Số liệu và phạm vi giữ để đối chiếu"
+          ],
+          "rows": [
+            [
+              "Hạ tầng 2022",
+              "62 công trình: 47 giao thông, 1 điện, 8 trường, 1 y tế, 3 nước, 1 thủy lợi, 1 chợ."
+            ],
+            [
+              "Tín dụng từ 2021 đến thời điểm đoạn",
+              "19 chương trình; 72.409 lượt khách, doanh số 3.480,2 tỉ, dư nợ 4.581,7 tỉ, 93.123 khách; địa bàn 193 xã/phường/thị trấn trước sắp xếp, tiếp cận thôn bản theo nguồn."
+            ],
+            [
+              "Tín dụng “10 năm qua” chưa rõ điểm đầu/cuối",
+              "Trên 10.000 tỉ doanh số; 255.112 hộ/đối tượng vay; hơn 69.000 hộ thoát nghèo; 29.240 việc làm; 57.163 công trình nước; 1.268 nhà. Không tự coi hoàn toàn do tín dụng hoặc đổi lượt vay thành hộ duy nhất."
+            ]
+          ],
+          "source": "HG12, tr. 77; NQ10-NQ/TU và18/NQ-HĐND chưa đủ ngày, số hiệu chi tiết trong đoạn"
+        },
+        {
+          "id": "giam-ngheo-hg-doi-chieu",
+          "type": "table",
+          "head": [
+            "Chuỗi/đoạn trong sách",
+            "Số ghi",
+            "Vấn đề"
+          ],
+          "rows": [
+            [
+              "2016–2021",
+              "43,65% xuống 18,54%; bình quân khoảng 5%/năm",
+              "Chuẩn nghèo/phương pháp và % so điểm % chưa rõ."
+            ],
+            [
+              "2022–2023",
+              "42,08% xuống 31,12%",
+              "Không nối thẳng chuỗi khác chuẩn/giai đoạn."
+            ],
+            [
+              "Đoạn cuối 2023",
+              "8.103 hộ nghèo đa chiều, 42,74% tổng hộ, giảm 13.024 hộ tương đương7,21% so2022",
+              "Không khớp thông tin cùng trang; chưa rõ thiếu chữ số, mẫu số hoặc nhóm hộ nghèo/cận nghèo; không tự sửa số."
+            ],
+            [
+              "Đoạn kế hoạch/thu nhập",
+              "2021–2023 giảm nghèo đa chiều bình quân4,4%/năm,110% kế hoạch; thu nhập16,2→36,8 triệu/người,2014–2023",
+              "Cần kì, chuẩn, phương pháp và báo cáo gốc; không coi mức tăng là tác động riêng một chính sách."
+            ]
+          ],
+          "source": "HG12, tr. 77; dữ liệu chờ xác minh, không chấm tính toán"
+        },
+        {
+          "id": "giam-ngheo-tq",
+          "type": "table",
+          "head": [
+            "Mốc",
+            "Số liệu nguồn",
+            "Cách đọc"
+          ],
+          "rows": [
+            [
+              "Đầu2023",
+              "18,9%,40.522 hộ",
+              "Giữ tỉnh trước sắp xếp."
+            ],
+            [
+              "Đầu2024",
+              "14,03%,30.142 hộ",
+              "Nguồn mô tả giảm 4,87% và138% kế hoạch giảm 3,51%; chênh18,9–14,03 là4,87 điểm phần trăm, khác phần trăm tương đối."
+            ],
+            [
+              "Cuối2023",
+              "Nguồn nêu không còn hộ nghèo có thành viên người có công đang hưởng trợ cấp hằng tháng",
+              "Giữ đúng nhóm điều kiện, không khẳng định mọi gia đình người có công đều không khó khăn."
+            ]
+          ],
+          "source": "TQ12, tr. 62"
+        },
+        {
+          "id": "sinh-ke-vay-von",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg12-78-1.svg",
+              "caption": "Hình 7.2 trong mục kiến thức: hỗ trợ nuôi bò sinh sản ở Thuận Hòa từ ba Chương trình mục tiêu quốc gia theo tư liệu.",
+              "source": "HG12",
+              "pdf": 78,
+              "bbox": [
+                114.4,
+                67.7,
+                432.5,
+                279.8
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq12-63-1.svg",
+              "caption": "Hình 5.2: tổ tiết kiệm và vay vốn Hội Phụ nữ tại địa bàn Bình Yên, nay thuộc xã Minh Thanh, hướng dẫn hộ vay vốn.",
+              "source": "TQ12",
+              "pdf": 63,
+              "bbox": [
+                139.6,
+                352.1,
+                413.1,
+                506.9
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tro-giup-nguoi-co-cong",
+      "title": "7. Trợ giúp, người có công và bảo vệ trẻ em",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "tro-giup-hg",
+          "type": "table",
+          "head": [
+            "Nhóm tư liệu",
+            "Các thông tin nguồn"
+          ],
+          "rows": [
+            [
+              "Tết2023 và chăm sóc",
+              "106.285 suất quà, hơn 51 tỉ; trợ cấp cộng đồng56.355 đối tượng, cấp mới11.752, giảm 11.665, kinh phí375,6 tỉ;151 người chăm sóc/nuôi dưỡng."
+            ],
+            [
+              "Nhóm số tiếp cùng mục",
+              "Chế độ2.841 người,3.136 phát sinh, trên 45 tỉ; trợ cấp thường xuyên55.309 đối tượng; chưa rõ khác kì/nhóm với56.355. Không cộng chéo."
+            ],
+            [
+              "Khẩn cấp",
+              "503 hộ do thiên tai/hỏa hoạn; gạo Tết/giáp hạt26.654 lượt hộ; thăm quà306.627 lượt đối tượng, trên 133 tỉ. Các lượt có thể trùng."
+            ],
+            [
+              "Người có công2023",
+              "2.818 người/thân nhân trợ cấp tháng;1.218 phát sinh,18,7 tỉ; kế hoạch hộ nghèo/cận nghèo2023–2025, quỹ chăm sóc nghĩa trang."
+            ],
+            [
+              "Quà người có công",
+              "Tết:9.386 gia đình,4.398,35 triệu; kỉ niệm76 năm Thương binh–Liệt sĩ:15.121 gia đình, trên 6.249,3 triệu;60 nạn nhân da cam,90 triệu."
+            ],
+            [
+              "Chăm sóc khác",
+              "Quà249 người khuyết tật,130 người cao tuổi,110 hộ nghèo; tập huấn85 thành viên17 CLB liên thế hệ ở5 huyện; khám9 CLB ở3 huyện theo địa bàn cũ."
+            ]
+          ],
+          "source": "HG12, tr. 78–80; không coi các nhóm là tổng người duy nhất hoặc mức trợ cấp mỗi người"
+        },
+        {
+          "id": "tri-an-ho-tro",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg12-78-2.svg",
+              "caption": "Hình 7.3: trao học bổng trẻ em khó khăn tại lễ phát động Tháng hành động vì trẻ em 2023 trên địa bàn huyện Xín Mần trước sắp xếp.",
+              "source": "HG12",
+              "pdf": 78,
+              "bbox": [
+                99.2,
+                456.4,
+                452.6,
+                655
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg12-80-1.svg",
+              "caption": "Hình 7.4: dâng hương tại Đài hương 468, Thanh Thủy; tên địa điểm theo nguồn.",
+              "source": "HG12",
+              "pdf": 80,
+              "bbox": [
+                98.7,
+                64.8,
+                452.1,
+                300.3
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq12-62-1.svg",
+              "caption": "Hình 5.1: thăm, hỗ trợ vật liệu làm nhà cho gia đình mẹ liệt sĩ tại địa bàn Hoàng Khai trong tư liệu, nay thuộc phường An Tường.",
+              "source": "TQ12",
+              "pdf": 62,
+              "bbox": [
+                139.7,
+                403.3,
+                411.6,
+                571.4
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "tre-em-ho-tro",
+          "type": "table",
+          "head": [
+            "Hoạt động",
+            "Thông tin theo nguồn2023"
+          ],
+          "rows": [
+            [
+              "Tết và học bổng",
+              "1.000 trẻ khó khăn nhận gói quà ấm;50 học bổng trẻ khuyết tật/mồ côi tại địa bàn Bắc Mê."
+            ],
+            [
+              "Bảo trợ và điều kiện học",
+              "Bảo trợ dài hạn9 trẻ tại địa bàn Bắc Mê/Mèo Vạc,21,7 triệu;190 quà Tết, trên 95 triệu; thiết bị/cơ sở trường, khám chữa bệnh và xe đạp."
+            ],
+            [
+              "Bảo vệ",
+              "Xử lí vi phạm xâm hại, rà hồ sơ trợ giúp còn thiếu, phòng tai nạn/đuối nước; trẻ em có quyền được an toàn, không chỉ nhận quà."
+            ]
+          ],
+          "source": "HG12, tr. 80–81"
+        },
+        {
+          "id": "bao-ve-tre",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg12-81-1.svg",
+              "caption": "Hình 7.5: vẽ tranh tuyên truyền bảo vệ bản thân trước bạo lực tinh thần tại Ngày hội phát triển năng lực trẻ em.",
+              "source": "HG12",
+              "pdf": 81,
+              "bbox": [
+                138.1,
+                140.3,
+                420.9,
+                328.9
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "tq-nguoi-co-cong",
+          "type": "p",
+          "text": "Nguồn Tuyên Quang nêu trợ cấp đúng đối tượng, chăm sóc sức khỏe thương/bệnh binh, vốn, sửa/làm nhà; giảm nghèo và trợ giúp gắn tín dụng, chương trình mục tiêu và vùng khó khăn. Những biện pháp cần tiếp cận công bằng, đúng điều kiện; việc làm thiện nguyện không thay trách nhiệm thực hiện chính sách.",
+          "source": "TQ12, tr. 61–62"
+        },
+        {
+          "id": "dia-danh-an-sinh",
+          "type": "updated_evidence",
+          "title": "📍 Đối chiếu địa bàn trong ảnh, tình huống",
+          "text": "Theo Nghị quyết 1684/2025: Hoàng Khai nay thuộc phường An Tường (khoản 108); Bình Yên thuộc xã Minh Thanh (35); Xuân Quang thuộc xã Chiêm Hóa (13); Quý Quân thuộc xã Lực Hành (31). Giữ địa bàn gốc để nhận đúng ví dụ và quan hệ nay, không đổi toàn bộ phạm vi huyện thành xã.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Ủy ban Thường vụ Quốc hội; Cổng TTĐT Chính phủ",
+          "checked_at": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "binh-dang-phong-chong",
+      "title": "8. Bình đẳng và hỗ trợ người gặp rủi ro",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "binh-dang-pcmbn",
+          "type": "table",
+          "head": [
+            "Mảng nguồn2023",
+            "Nội dung"
+          ],
+          "rows": [
+            [
+              "Cai nghiện, hỗ trợ phục hồi",
+              "Nguồn dẫn NĐ116/2021, ghi58 tiếp nhận,25 bàn giao,87 duy trì quản lí,145% kế hoạch, tăng 18%so2022. Các luồng vào/ra/tồn khác nhau, không cộng thành tổng người."
+            ],
+            [
+              "Bình đẳng và truyền thông",
+              "Nguồn dẫn Chỉ thị21-CT/TW, tháng hành động, kiện toàn dự án, giám sát pháp luậtPCMBN 2015–2023 tại địa bàn Mèo Vạc/Quản Bạ;181 cuộc gọi được mô tả, không là181 vụ hoặc nạn nhân."
+            ],
+            [
+              "Phối hợp Trẻ em Rồng Xanh",
+              "Kế hoạch2023, khảo sát hỗ trợ sinh kế/nhà8 nạn nhân ở3 huyện;5 lớp203 cán bộ; hội thi pháp luật/di cư trái phép tại trung tâmGDNN–GDTX Quang Bình trong cơ cấu cũ."
+            ]
+          ],
+          "source": "HG12, tr. 81–82; tư liệu theo kì, không đưa thông tin nhận diện người được hỗ trợ"
+        },
+        {
+          "id": "ba-cau-chinh-sach",
+          "type": "question",
+          "text": "Chính sách an sinh được thực hiện như thế nào? Em/gia đình có thể liên hệ ví dụ nào và ý nghĩa ra sao? Được dùng tình huống giả định hoặc số liệu công khai thay thông tin riêng; ghi giới hạn tư liệu.",
+          "source": "HG12, tr. 82, ba câu hỏi"
+        }
+      ]
+    },
+    {
+      "id": "tinh-huong-y-nghia",
+      "title": "9. Đọc ba thông tin và hai tình huống",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "ba-thong-tin-tq",
+          "type": "table",
+          "head": [
+            "Thông tin",
+            "Dữ kiện nguồn và câu hỏi"
+          ],
+          "rows": [
+            [
+              "1. Chi phí điều trị2021",
+              "Một học sinh Hàm Yên gặp tai nạn, điều trị tại E/Việt Đức; nguồn ghi140 triệu, gia đình trả20%. Phân tích vai trò chia sẻ rủi ro; không suy mọi hóa đơn hiện nay đều trả20% hoặc tự tính phần BHYT thiếu phạm vi chi."
+            ],
+            [
+              "2. Hỗ trợ nhà2013",
+              "Ông K, thương binh4/4, người hoạt động kháng chiến bị nhiễm chất độc hóa học, ở địa bàn Xuân Quang được40 triệu làm nhà, kết hợp tích cóp/vay. Phân biệt hỗ trợ một phần và toàn bộ chi phí."
+            ],
+            [
+              "3. Tín dụng và sinh kế",
+              "Chị H ở địa bàn Quý Quân vay50 triệu năm 2018 nuôi trâu/trồng rừng; nguồn nêu5 con trâu, gần2 ha keo, lãi gần100 triệu/năm. Đoạn đầu ghi thoát nghèo2020, đoạn sau2021: giữ mâu thuẫn, chờ hồ sơ, không chọn một năm làm đáp án."
+            ]
+          ],
+          "source": "TQ12, tr. 63–64; tên nhân vật viết tắt theo cách dùng tình huống, không mở rộng dữ liệu cá nhân"
+        },
+        {
+          "id": "y-nghia-ba-thong-tin",
+          "type": "question",
+          "text": "Từ ba thông tin, phân tích ý nghĩa BHYT, ưu đãi người có công và tín dụng chính sách với gia đình/cộng đồng; phân biệt dẫn chứng, giới hạn và điều chưa thể kết luận.",
+          "source": "TQ12, tr. 64"
+        },
+        {
+          "id": "tinh-huong-anh-a",
+          "type": "question",
+          "text": "Anh A làm công ty may, đã đóng BHXH12 năm; công ty giải thể, anh muốn tiếp tục để có lương hưu. Có thể tiếp tục bằng hình thức nào, cần kiểm tra điều kiện gì? Thảo luận BHXH tự nguyện nếu không thuộc diện bắt buộc, đối chiếu hồ sơ đã đóng và quy định; không kết luận đã đủ điều kiện hưởng hưu chỉ từ 12 năm.",
+          "source": "TQ12, tr. 66, tình huống1; Luật 41/2024, Điều 2,3,5"
+        },
+        {
+          "id": "tinh-huong-gia-dinh-h",
+          "type": "question",
+          "text": "Hai con của gia đình H đang học THCS tại địa bàn Na Hang trong nguồn; bố cho rằng khỏe, không dùng thẻ năm trước thì tham gia BHYT lãng phí. Em trao đổi thế nào về chia sẻ rủi ro, tham gia đúng nhóm, khả năng hỗ trợ mức đóng và nơi hỏi? Tôn trọng khó khăn tài chính, không suy có bệnh mới tham gia.",
+          "source": "TQ12, tr. 67, tình huống2"
+        },
+        {
+          "id": "bon-y-kien",
+          "type": "table",
+          "head": [
+            "Ý kiến nguồn để thảo luận",
+            "Gợi ý kiểm tra, không ép trả lời bằng từ khóa"
+          ],
+          "rows": [
+            [
+              "a. An sinh bảo đảm chăm sóc y tế và trợ cấp gia đình đông con",
+              "Có chăm sóc y tế và hỗ trợ theo điều kiện; không phải mọi gia đình đông con tự được trợ cấp. Nêu chỗ khái quát quá rộng."
+            ],
+            [
+              "b. An sinh góp phần thu nhập/đời sống khi rủi ro, biến cố làm giảm hoặc ngừng thu nhập",
+              "Phân tích vai trò, điều kiện tiếp cận và ví dụ."
+            ],
+            [
+              "c. BHXH chỉ cho người làm cơ quan nhà nước",
+              "Đối chiếu đối tượng khác theo luật, không đồng ý với từ chỉ."
+            ],
+            [
+              "d. Chỉ học sinh, sinh viên mới tham gia BHYT",
+              "Đối chiếu các nhóm khác, không đồng ý với từ chỉ."
+            ]
+          ],
+          "source": "TQ12, tr. 67, luyện tập2"
+        }
+      ]
+    },
+    {
+      "id": "trach-nhiem-cong-dan",
+      "title": "10. Trách nhiệm và khảo sát có tôn trọng",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "trach-nhiem-cac-ben",
+          "type": "table",
+          "head": [
+            "Chủ thể",
+            "Công việc"
+          ],
+          "rows": [
+            [
+              "Cơ quan bảo hiểm/chính quyền/tổ chức",
+              "Thông tin dễ hiểu, cấp sổ/thẻ, thu/chi/giải quyết đúng quy định, thuận lợi, kịp thời; tiếp nhận phản ánh, công bằng đúng đối tượng."
+            ],
+            [
+              "Người sử dụng lao động",
+              "Kê khai, đóng và thực hiện trách nhiệm cho người lao động theo luật; không chuyển trách nhiệm bắt buộc thành vận động tự nguyện."
+            ],
+            [
+              "Công dân, gia đình",
+              "Tìm hiểu chính sách, đóng đúng trách nhiệm, thẻ dùng đúng mục đích, thực hiện thủ tục; gia đình tiến bộ, tôn trọng quyền và hoàn cảnh."
+            ],
+            [
+              "Học sinh và cộng đồng",
+              "Tham gia việc phù hợp:an toàn, phòng dịch/môi trường/PCCC, Chữ thập đỏ, tình nguyện, hỗ trợ thiên tai, Quỹ Vì người nghèo; biết đầu mối dịch vụ, truyền thông BHXH/BHYT, phản ánh bất cập."
+            ]
+          ],
+          "source": "HG12, tr. 82; TQ12, tr. 65–67"
+        },
+        {
+          "id": "trach-nhiem-ban-than",
+          "type": "question",
+          "text": "Là công dân, em có trách nhiệm gì khi tham gia, thụ hưởng bảo hiểm và an sinh? Nêu việc cụ thể và cách bảo đảm hỗ trợ đúng, công bằng, tôn trọng người được giúp.",
+          "source": "HG12, tr. 82; TQ12, tr. 66–67, câu hỏi và luyện tập3"
+        },
+        {
+          "id": "phieu-khao-sat-an-sinh",
+          "type": "table",
+          "head": [
+            "Câu hỏi trong phiếu",
+            "Cách thực hiện"
+          ],
+          "rows": [
+            [
+              "Gia đình đang hưởng gì từ chính sách?",
+              "Xin phép, tự nguyện, có thể dùng ví dụ công khai; không thu số thẻ, bệnh hay hồ sơ chi tiết."
+            ],
+            [
+              "Chính sách giúp ích gì?",
+              "Ghi theo lời người chia sẻ, không sửa thành kết luận nhân quả chắc chắn."
+            ],
+            [
+              "Có khuyến nghị gì?",
+              "Tóm tắt nhu cầu, khó khăn, đầu mối cần phản ánh; cho người trả lời kiểm tra."
+            ]
+          ],
+          "source": "HG12, tr. 83, luyện tập; nguồn có tên/lớp/địa chỉ, không bắt buộc công khai; tổng hợp ẩn danh khi chia sẻ"
+        },
+        {
+          "id": "thuc-hanh-phieu",
+          "type": "question",
+          "text": "Thăm dò một số bạn hoặc người dân có đồng ý bằng phiếu; có thể thay bằng phân tích thông tin công khai. Tổng hợp ẩn danh, có mẫu khảo sát và giới hạn, không đưa danh sách người nhận hỗ trợ lên bài công khai.",
+          "source": "HG12, tr. 83"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "11. Hành động và sản phẩm truyền thông",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "bao-cao-dia-phuong",
+          "type": "question",
+          "text": "Thu thập thông tin, số liệu, viết báo cáo ngắn chính sách an sinh tại địa phương; giữ rõ nguồn, kì, nhóm thụ hưởng, ước/kết quả và điều chưa xác minh; không cộng dữ liệu trùng.",
+          "source": "HG12, tr. 83, vận dụng1"
+        },
+        {
+          "id": "ke-hoach-ba-buoc",
+          "type": "table",
+          "head": [
+            "Bước",
+            "Hành động"
+          ],
+          "rows": [
+            [
+              "1. Tìm hiểu",
+              "Xác định chính sách trường/địa phương đang hưởng:điện, nước sạch, bảo hiểm…; nguồn, đối tượng, điều kiện và nhu cầu."
+            ],
+            [
+              "2. Đề xuất, thực hiện",
+              "Chọn hoạt động mỗi cá nhân có trách nhiệm sử dụng hiệu quả, cùng nhóm làm ý tưởng truyền thông hoặc hỗ trợ phù hợp; phân công, nguồn lực, an toàn."
+            ],
+            [
+              "3. Đánh giá, tổng kết",
+              "Ghi kết quả thực, phản hồi, điều chưa đạt, điều chỉnh; không suy lượt xem là tác động chắc chắn."
+            ]
+          ],
+          "source": "TQ12, tr. 67, vận dụng1; HG12, tr. 83, vận dụng2"
+        },
+        {
+          "id": "poster-ba-buoc",
+          "type": "table",
+          "head": [
+            "Bước",
+            "Sản phẩm"
+          ],
+          "rows": [
+            [
+              "Chuẩn bị",
+              "Vẽ hoặc sưu tầm tranh, ảnh, bài viết có nguồn; chọn thông điệp BHYT học đường đúng quy định, không dùng bảng mức hưởng cũ."
+            ],
+            [
+              "Hoạt động nhóm",
+              "Viết và trình bày trên giấy/trình chiếu; ghi nguồn, ngày, đầu mối chính thức đã kiểm tra."
+            ],
+            [
+              "Trưng bày, giới thiệu",
+              "Triển lãm, giải thích, nhận phản hồi; chỉ công bố tư liệu được phép, không thông tin cá nhân nhạy cảm."
+            ]
+          ],
+          "source": "TQ12, tr. 68, vận dụng2"
+        },
+        {
+          "id": "thuc-hien-y-tuong",
+          "type": "question",
+          "text": "Cùng nhóm thực hiện kế hoạch hoặc poster, vẽ tranh cổ động BHYT học đường/an sinh; ghi đóng góp, kết quả và phản hồi. Giữ thông tin chính sách đúng thời điểm, ngôn ngữ tôn trọng, không giả một chiến dịch đã thực hiện.",
+          "source": "HG12, tr. 83; TQ12, tr. 67–68"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "as12-match",
+      "type": "match",
+      "q": "Ghép hoạt động với trụ cột trọng tâm.",
+      "items": [
+        "Đào tạo nghề, tìm việc",
+        "Hỗ trợ khẩn cấp sau thiên tai",
+        "Nước sạch, giáo dục",
+        "BHYT"
+      ],
+      "choices": [
+        "Dịch vụ cơ bản:tiếp cận chăm sóc sức khỏe theo quyền lợi",
+        "Việc làm, thu nhập, giảm nghèo",
+        "Trợ giúp xã hội",
+        "Dịch vụ xã hội cơ bản"
+      ],
+      "answer": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "source": "HG12, tr. 74; TQ12, tr. 61–65",
+      "explain": "Ghép theo chức năng chính; các nhóm có thể cùng hỗ trợ một gia đình."
+    },
+    {
+      "id": "as12-tf",
+      "type": "tf",
+      "q": "Đọc số liệu an sinh đúng hay sai?",
+      "items": [
+        "Lượt khám luôn bằng số bệnh nhân duy nhất.",
+        "Có thể cộng người tham gia BHXH và BHYT mà không loại trùng.",
+        "Dữ liệu cần kì, phạm vi và định nghĩa chỉ tiêu."
+      ],
+      "answer": [
+        "false",
+        "false",
+        "true"
+      ],
+      "source": "HG12, tr. 75–79; TQ12, tr. 62–63",
+      "explain": "Một người có thể nhiều lượt khám hoặc nhiều loại bảo hiểm; không cộng cơ học."
+    },
+    {
+      "id": "as12-multiple",
+      "type": "multiple",
+      "q": "Những việc nào phù hợp khi truyền thông chính sách?",
+      "options": [
+        "Kiểm tra quy định và ngày áp dụng",
+        "Giữ kín số thẻ, hồ sơ bệnh của bạn",
+        "Dùng bảng tuyến cũ cho mọi ca hiện nay",
+        "Ghi nguồn và đầu mối chính thức"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "source": "HG12, tr. 82–83; TQ12, tr. 65–68; hộp đối chiếu luật",
+      "explain": "Truyền thông cần đúng, đủ điều kiện và tôn trọng riêng tư; nội dung pháp luật đã thay đổi phải đối chiếu."
+    },
+    {
+      "id": "as12-bao-hiem",
+      "type": "single",
+      "q": "BHXH chỉ dành người làm cơ quan nhà nước: nhận xét nào đúng?",
+      "options": [
+        "Đúng cho mọi trường hợp",
+        "Sai vì luật quy định nhiều nhóm đối tượng và hình thức tham gia",
+        "Đúng nếu không có bệnh"
+      ],
+      "answer": 1,
+      "source": "TQ12, tr. 67; Luật 41/2024, Điều 2",
+      "explain": "Nhiều nhóm người lao động, người tham gia tự nguyện có quy định tương ứng; không thu hẹp vào cơ quan nhà nước."
+    },
+    {
+      "id": "as12-anh",
+      "type": "single",
+      "q": "Ảnh học bổng2023 minh họa nội dung nào?",
+      "image": "assets/hg12-78-2.svg",
+      "options": [
+        "Hỗ trợ trẻ em có hoàn cảnh khó khăn trong tư liệu",
+        "Mức học bổng bắt buộc cho mọi trẻ hiện nay",
+        "Thống kê toàn bộ trẻ được hỗ trợ"
+      ],
+      "answer": 0,
+      "source": "HG12, tr. 78, Hình7.3",
+      "explain": "Ảnh minh họa một hoạt động theo thời điểm, không thay chính sách mức hưởng hoặc kiểm kê toàn tỉnh."
+    },
+    {
+      "id": "as12-so-lieu",
+      "type": "single",
+      "q": "Số hộ nghèo trong cùng trang chưa thống nhất, nên làm gì?",
+      "options": [
+        "Tự thêm một chữ số cho hợp lí",
+        "Giữ dấu vết, đánh dấu chờ xác minh và tìm báo cáo gốc",
+        "Chọn số có tỉ lệ cao nhất để chấm"
+      ],
+      "answer": 1,
+      "source": "HG12, tr. 77; bảng đối chiếu",
+      "explain": "Không suy đoán để sửa dữ liệu; kiểm tra chuẩn nghèo, kì, mẫu số, nhóm hộ và báo cáo gốc."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ tìm hiểu và hành động vì an sinh",
+    "prompt": "Nộp báo cáo ngắn có nguồn, kì, phạm vi và giới hạn; phiếu/ghi chép khảo sát tự nguyện hoặc thông tin công khai được tổng hợp ẩn danh; phân tích ba thông tin/hai tình huống; và kế hoạch kèm sản phẩm truyền thông thật có phân công, đánh giá. Không nộp hồ sơ bệnh, số thẻ hoặc thông tin riêng của người được hỗ trợ.",
+    "source": "HG12, tr. 82–83; TQ12, tr. 64–68",
+    "rubric": "Giáo viên đánh giá: hiểu trụ cột và loại bảo hiểm; phân biệt quyền, điều kiện, trách nhiệm; dẫn chứng đúng kì, không cộng trùng/giả số; chỉ rõ mâu thuẫn và quy định mới; xử lí tình huống có căn cứ, ngôn ngữ tôn trọng; kế hoạch/sản phẩm có thực, phù hợp và giữ riêng tư. Không AI tự chấm câu mở, không kết luận quyền lợi cá nhân chỉ bằng vài từ khóa."
+  },
+  "hero": {
+    "path": "assets/hg12-78-1.svg",
+    "caption": "Hình 7.2 trong mục kiến thức: hỗ trợ nuôi bò sinh sản ở Thuận Hòa từ ba Chương trình mục tiêu quốc gia theo tư liệu.",
+    "source": "HG12",
+    "pdf": 78,
+    "bbox": [
+      114.4,
+      67.7,
+      432.5,
+      279.8
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG12.7",
+      "source_activity": "Mục tiêu,4 ảnh mở đầu",
+      "target": "khoi-dong-an-sinh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.7",
+      "source_activity": "Khái niệm và câu hỏi",
+      "target": "neu-khai-niem",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.7",
+      "source_activity": "Sơ đồ4 trụ cột và câu hỏi",
+      "target": "khai-quat-he-thong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.7",
+      "source_activity": "Lao động, việc làm và GDNN",
+      "target": "viec-lam-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.7",
+      "source_activity": "Bảo hiểm2024",
+      "target": "bao-hiem-hg2024",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.7",
+      "source_activity": "Giảm nghèo7 dự án, nghị quyết, hạ tầng/tín dụng",
+      "target": "ha-tang-tin-dung-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.7",
+      "source_activity": "Chuỗi hộ nghèo/thu nhập, mâu thuẫn",
+      "target": "giam-ngheo-hg-doi-chieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.7",
+      "source_activity": "Hình7.2 sinh kế",
+      "target": "sinh-ke-vay-von",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.7",
+      "source_activity": "Trợ giúp, người có công và Hình7.3/7.4",
+      "target": "tro-giup-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.7",
+      "source_activity": "Trẻ em và Hình7.5",
+      "target": "tre-em-ho-tro",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.7",
+      "source_activity": "Bình đẳng, cai nghiện, PCMBN",
+      "target": "binh-dang-pcmbn",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.7",
+      "source_activity": "Ba câu hỏi chính sách/ý nghĩa",
+      "target": "ba-cau-chinh-sach",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.7",
+      "source_activity": "Trách nhiệm và câu hỏi",
+      "target": "trach-nhiem-ban-than",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.7",
+      "source_activity": "Luyện tập phiếu3 câu",
+      "target": "thuc-hanh-phieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.7",
+      "source_activity": "Vận dụng1 báo cáo",
+      "target": "bao-cao-dia-phuong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.7",
+      "source_activity": "Vận dụng2 ý tưởng tuyên truyền",
+      "target": "thuc-hien-y-tuong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.5",
+      "source_activity": "Mục tiêu, địa bàn và2 câu mở",
+      "target": "khoi-dong-an-sinh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.5",
+      "source_activity": "Người có công, Hình5.1",
+      "target": "tq-nguoi-co-cong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.5",
+      "source_activity": "Việc làm2023",
+      "target": "viec-lam-tq2023",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.5",
+      "source_activity": "Giảm nghèo2023, Hình5.2",
+      "target": "giam-ngheo-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.5",
+      "source_activity": "Tuyên truyền, Hình5.3/5.4, tham giaBH",
+      "target": "bao-hiem-tq2023",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.5",
+      "source_activity": "Câu hỏi kể chính sách/loạiBH",
+      "target": "ke-chinh-sach-bao-hiem",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.5",
+      "source_activity": "Ba thông tin riêng và câu hỏi",
+      "target": "y-nghia-ba-thong-tin",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.5",
+      "source_activity": "Khái quát ý nghĩa, mứcBHYT cũ",
+      "target": "muc-huong-nguon-cu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.5",
+      "source_activity": "Trách nhiệm các bên và câu hỏi",
+      "target": "trach-nhiem-ban-than",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.5",
+      "source_activity": "Luyện tập tình huống1",
+      "target": "tinh-huong-anh-a",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.5",
+      "source_activity": "Luyện tập tình huống2",
+      "target": "tinh-huong-gia-dinh-h",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.5",
+      "source_activity": "Luyện tập4 ý kiến",
+      "target": "bon-y-kien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.5",
+      "source_activity": "Luyện tập3 trách nhiệm",
+      "target": "trach-nhiem-ban-than",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.5",
+      "source_activity": "Vận dụng1 kế hoạch3 bước",
+      "target": "ke-hoach-ba-buoc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.5",
+      "source_activity": "Vận dụng2 poster3 bước",
+      "target": "poster-ba-buoc",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Đọc HG12 PDF 73–83 và TQ12 PDF 61–69 cùng scan hình, sơ đồ, bảng số, tình huống; giữ 13 ảnh/sơ đồ và 31 nhóm hoạt động. Không tính glossary/credits HG12 PDF 94–96 thành chương.",
+    "Ảnh mở đầu 7.1–7.4 và sơ đồ 7.1, các ảnh 7.2–7.4 phía sau là các đối tượng khác có số trùng. ID và đường ảnh phân biệt, không loại nhầm vì trùng số hình.",
+    "Dữ liệu lịch sử có bảng giới hạn: hai chuỗi việc làm, mẫu số bảo hiểm, đạt/vượt kế hoạch, số hộ nghèo 8.103 và 42,74% chưa khớp, chuỗi khác chuẩn. Không tự sửa chữ số hoặc tổng hợp thành số tỉnh mới.",
+    "TQ12 giảm 18,9% xuống 14,03% là chênh 4,87 điểm phần trăm; cụm 31,05% kế hoạch cần báo cáo gốc. Tình huống chị H có hai năm thoát nghèo 2020/2021, giữ chờ xác minh.",
+    "Đọc Luật 41/2024 và 51/2024 bản Công báo; không dùng sơ đồ BHXH, mức hưởng/hệ tuyến BHYT cũ như quy định hiện hành. Hai tình huống mở không chấm tự động quyền lợi cá nhân.",
+    "Địa danh đối chiếu Nghị quyết 1684: Hoàng Khai nay thuộc An Tường, Bình Yên thuộc Minh Thanh, Xuân Quang thuộc Chiêm Hóa, Quý Quân thuộc Lực Hành. Thuận Hòa và Thanh Thủy giữ tên phù hợp; không đổi cả huyện thành xã."
+  ]
+}
