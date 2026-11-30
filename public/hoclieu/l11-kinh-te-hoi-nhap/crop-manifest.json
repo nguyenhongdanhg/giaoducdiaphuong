@@ -1,0 +1,187 @@
+{
+  "lesson": "l11-kinh-te-hoi-nhap",
+  "images": [
+    {
+      "path": "assets/hg11-33-1.svg",
+      "caption": "Hình 3.1. Hội nghị thẩm định Quy hoạch tỉnh Hà Giang tháng 2/2023. Ảnh: Duy Tuấn.",
+      "source": "HG11",
+      "pdf": 33,
+      "bbox": [
+        216.1,
+        468.4,
+        488.7,
+        657.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-36-1.svg",
+      "caption": "Hình 3.2. Sản phẩm củ cải muối của huyện Xín Mần xuất sang Nhật Bản theo tư liệu. Ảnh: An Giang.",
+      "source": "HG11",
+      "pdf": 36,
+      "bbox": [
+        207.8,
+        413.3,
+        476.2,
+        605.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-37-1.svg",
+      "caption": "Hình 3.3. Cơ cấu nhóm hàng xuất và nhập khẩu năm 2020. Nguồn: Niên giám thống kê Hà Giang, theo chú thích sách.",
+      "source": "HG11",
+      "pdf": 37,
+      "bbox": [
+        82.8,
+        235.6,
+        487.4,
+        393.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-38-1.svg",
+      "caption": "Hình 3.4. Cơ cấu tổng kim ngạch theo xuất, nhập khẩu, các mốc 2001–2021. Nguồn: Niên giám thống kê Hà Giang.",
+      "source": "HG11",
+      "pdf": 38,
+      "bbox": [
+        86.6,
+        80.4,
+        455.7,
+        293.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-40-1.svg",
+      "caption": "Hình 3.1. Trị giá xuất, nhập khẩu tại các mốc 2015–2022. Nguồn: Sở Công Thương Tuyên Quang theo sách.",
+      "source": "TQ11",
+      "pdf": 40,
+      "bbox": [
+        86.0,
+        342.0,
+        511.0,
+        544.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-41-1.svg",
+      "caption": "Hình 3.2. Sản xuất giấy, bột giấy tại Công ty cổ phần Giấy An Hòa. Ảnh: Vũ Quang, TTXVN.",
+      "source": "TQ11",
+      "pdf": 41,
+      "bbox": [
+        72.0,
+        154.0,
+        280.0,
+        294.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-41-2.svg",
+      "caption": "Hình 3.3. Vùng chè Mỹ Bằng theo tư liệu. Ảnh: Vũ Quang, TTXVN.",
+      "source": "TQ11",
+      "pdf": 41,
+      "bbox": [
+        293.0,
+        186.0,
+        500.0,
+        293.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-39-1.svg",
+      "caption": "Hình 3.5. Hội nghị hợp tác với Quảng Tây và các tỉnh biên giới năm 2022. Ảnh: Thu Phương.",
+      "source": "HG11",
+      "pdf": 39,
+      "bbox": [
+        214.1,
+        79.4,
+        490.8,
+        273.2
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-39-2.svg",
+      "caption": "Hình 3.6. Khôi phục thông quan tại cửa khẩu Xín Mần – Đô Long trong tư liệu. Ảnh: Cao Cường.",
+      "source": "HG11",
+      "pdf": 39,
+      "bbox": [
+        216.7,
+        344.4,
+        491.3,
+        488.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-40-1.svg",
+      "caption": "Hình 3.8. Tư liệu nâng cấp cửa khẩu Thanh Thủy – Thiên Bảo. Ảnh: Khánh Toàn.",
+      "source": "HG11",
+      "pdf": 40,
+      "bbox": [
+        68.7,
+        124.6,
+        471.4,
+        399.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-42-1.svg",
+      "caption": "Hình 3.4. Cơ cấu FDI được cấp phép theo ngành năm 2020 và 2021, đủ chú giải. Nguồn ảnh: santuyenquang.gov.vn theo sách.",
+      "source": "TQ11",
+      "pdf": 42,
+      "bbox": [
+        86.0,
+        490.0,
+        512.0,
+        662.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-44-1.svg",
+      "caption": "Hình 3.7. Lễ hội khinh khí cầu quốc tế lần II tại Quảng trường Nguyễn Tất Thành năm 2023. Ảnh: Quốc Việt, Báo Tuyên Quang.",
+      "source": "TQ11",
+      "pdf": 44,
+      "bbox": [
+        247.0,
+        195.0,
+        512.0,
+        336.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-44-1.svg",
+      "caption": "Hình 3.9. Khởi công cao tốc Tuyên Quang – Hà Giang giai đoạn 1, tháng 5/2023. Ảnh: Tác giả theo sách.",
+      "source": "HG11",
+      "pdf": 44,
+      "bbox": [
+        64.6,
+        79.4,
+        476.6,
+        294.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-46-1.svg",
+      "caption": "Bảng 2. So sánh các thông số vùng biên giới phía Bắc. Nguồn ảnh bảng: VnEconomy theo sách, tr. 46.",
+      "source": "HG11",
+      "pdf": 46,
+      "bbox": [
+        72.9,
+        350.6,
+        469.3,
+        572.1
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

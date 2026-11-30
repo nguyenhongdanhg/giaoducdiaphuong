@@ -1,0 +1,65 @@
+{
+  "questions": [
+    {
+      "id": "quiz-bien-dong",
+      "type": "single",
+      "q": "Theo Bảng 1, nhập khẩu trong dữ liệu Hà Giang 2015–2020 biến động thế nào?",
+      "options": [
+        "Từ 77.190 xuống 60.400 nghìn USD",
+        "Tăng đều qua mọi mốc",
+        "Từ 60.400 lên 223.000 triệu USD"
+      ],
+      "answer": 0,
+      "source": "HG11, tr. 36",
+      "explain": "Đọc cột năm và đơn vị nghìn USD."
+    },
+    {
+      "id": "quiz-doc-nguon",
+      "type": "multiple",
+      "q": "Trước khi đối chiếu hai chuỗi ngoại thương, cần làm gì?",
+      "options": [
+        "Kiểm tra địa giới và năm",
+        "Đổi về cùng đơn vị",
+        "Kiểm tra các mốc thiếu",
+        "Dồn tất cả số liệu thành một năm giả định"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG11, tr. 36–38; TQ11, tr. 37–39",
+      "explain": "Các bảng có phạm vi, năm và đơn vị khác nhau."
+    },
+    {
+      "id": "quiz-dau-tu",
+      "type": "tf",
+      "q": "Đọc hai bảng FDI của sách Tuyên Quang.",
+      "items": [
+        "Bảng 3.1 là số lũy kế dự án còn hiệu lực.",
+        "Vốn thực hiện và vốn đăng kí có nghĩa giống nhau.",
+        "Biểu đồ hai năm mô tả tỉ trọng ngành."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "true"
+      ],
+      "source": "TQ11, tr. 39, 42",
+      "explain": "Phân biệt vốn cam kết, thực hiện, chuỗi lũy kế và cơ cấu."
+    },
+    {
+      "id": "quiz-bao-cao",
+      "type": "single",
+      "q": "Nội dung nào là cơ hội trong phân tích SWOT?",
+      "options": [
+        "Khả năng mở rộng thị trường do một thay đổi thuận lợi bên ngoài",
+        "Thiết bị cũ tại cơ sở sản xuất",
+        "Một kỹ năng đang có của người lao động"
+      ],
+      "answer": 0,
+      "source": "HG11, tr. 47",
+      "explain": "Cơ hội và thách thức liên quan điều kiện bên ngoài; điểm mạnh và yếu thuộc nội lực."
+    }
+  ]
+}

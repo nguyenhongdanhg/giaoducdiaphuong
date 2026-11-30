@@ -2149,6 +2149,23 @@
       "enabled": true,
       "topic_id": "L12-bacHo",
       "order": 2
+    },
+    {
+      "key": "l11-kinh-te-hoi-nhap",
+      "grade": 11,
+      "group": "L11-kinhte",
+      "title": "Kinh tế địa phương – Hội nhập và phát triển",
+      "asset_path": "/hoclieu/l11-kinh-te-hoi-nhap/",
+      "renderer": "structured",
+      "replace_title_pattern": "Kinh tế địa phương – Hội nhập và phát triển",
+      "source_units": [
+        "HG11.3",
+        "TQ11.3"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L11-kinhte",
+      "order": 5
     }
   ]
 }

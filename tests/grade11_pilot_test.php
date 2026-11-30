@@ -43,6 +43,12 @@ foreach ($review['completed_lessons'] as $key) {
     check_grade11(isset($images[$lesson['hero']['path']]), 'Hero image is traced');
     check_grade11(!empty($lesson['assignment']['rubric']), 'Assignment rubric exists');
     check_grade11(digital_page_key(['source_type'=>'nguon','grade_id'=>11], ['title'=>$entry['title']]) === null, 'Keep the original book route');
+    if ($key === 'l11-kinh-te-hoi-nhap') {
+        check_grade11($lesson['sources'][1]['pages'] === '34–42', 'Printed economic chapter range');
+        check_grade11(count($blocks['so-sanh-khu-vuc']['rows']) === 8 && count($images) === 14, 'Source tables and crop inventory');
+        check_grade11($blocks['fdi-tq']['rows'][1][2] === '338,5' && $blocks['fdi-thuc-hien']['rows'][3][2] === '5,6', 'Keep cumulative and period FDI separate');
+        check_grade11(isset($blocks['bao-cao-hg'], $blocks['bao-cao-tq'], $blocks['tang-truong-hg']), 'Both applications and timed exercise');
+    }
     if ($key === 'l11-van-hoc-trung-dai') {
         check_grade11($lesson['sources'][0]['pages'] === '5–16', 'Printed page offset preserved');
         check_grade11(count($blocks['bon-tac-gia']['rows']) === 4, 'Complete author profiles');

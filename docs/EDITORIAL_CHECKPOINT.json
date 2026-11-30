@@ -62,10 +62,10 @@
     11
   ],
   "remaining_grade12": true,
-  "next_step": "Lớp 11 còn 9 đơn vị: kinh tế HG11.3/TQ11.3; du lịch HG11.4; hướng nghiệp HG11.5/TQ11.4; bình đẳng giới HG11.6/TQ11.5; nông nghiệp xanh HG11.7/TQ11.6. Lớp 12 còn 11 đơn vị: đổi mới, văn học, dịch vụ, định hướng kinh tế, hướng nghiệp, an sinh, truyền thống và tổ chức lãnh thổ. Chưa kiểm chứng hosting.",
+  "next_step": "Lớp 11 còn 7 đơn vị nguồn: du lịch HG11.4; hướng nghiệp HG11.5/TQ11.4; bình đẳng giới HG11.6/TQ11.5; nông nghiệp xanh HG11.7/TQ11.6. Lớp 12 còn 11 đơn vị nguồn. Chưa kiểm chứng hosting.",
   "production_deployment_verified": false,
   "source_access": "Source books and local work are currently in /workspace/scratch/c87f1cab3502; if unavailable, recover authorized Drive sources, not raw OCR in GitHub.",
-  "base_commit": "4346b49b81963dba181b4734b6b4d05e8f7e81f8",
+  "base_commit": "0eaa5fd11d308a2bec5dcfb2131efc058e188c0f",
   "grade9": {
     "status": "pilot_test",
     "completed_source_units": [
@@ -145,7 +145,9 @@
       "HG11.1",
       "HG11.2",
       "TQ11.2",
-      "TQ11.1"
+      "TQ11.1",
+      "HG11.3",
+      "TQ11.3"
     ],
     "expected_units": 13,
     "lessons": [
@@ -153,13 +155,14 @@
       "l11-nghi-le-truyen-thong",
       "l11-bac-ho-voi-tuyen-quang"
     ],
-    "figures": 26,
-    "questions": 16,
+    "figures": 40,
+    "questions": 20,
     "completed_lessons": [
       "l11-lang-xa",
       "l11-nghi-le-truyen-thong",
       "l11-bac-ho-voi-tuyen-quang",
-      "l11-van-hoc-trung-dai"
+      "l11-van-hoc-trung-dai",
+      "l11-kinh-te-hoi-nhap"
     ]
   },
   "grade12_source_page_ranges": {
