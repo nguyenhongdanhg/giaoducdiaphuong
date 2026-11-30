@@ -1,0 +1,30 @@
+{
+  "items": [
+    {
+      "path": "assets/hg12-66-1.jpg",
+      "caption": "Hình 6.1. Sơ đồ ba bước trong quy trình hướng nghiệp. Nguồn: Tài liệu GDĐP Hà Giang cũ.",
+      "source": "HG12",
+      "pdf": 66,
+      "bbox": [
+        29.9,
+        59.0,
+        491.8,
+        356.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-59-1.jpg",
+      "caption": "Hình 4.1. Trường Đại học Tân Trào. Nguồn ảnh: Sở Giáo dục và Đào tạo, theo bảng nguồn ảnh.",
+      "source": "TQ12",
+      "pdf": 59,
+      "bbox": [
+        100.8,
+        143.2,
+        450.2,
+        393.6
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

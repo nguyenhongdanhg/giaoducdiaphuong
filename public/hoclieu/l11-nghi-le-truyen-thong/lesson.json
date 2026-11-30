@@ -1,0 +1,584 @@
+{
+  "schema": 2,
+  "key": "l11-nghi-le-truyen-thong",
+  "grade": 11,
+  "title": "Nghi lễ truyền thống trong đời sống cộng đồng",
+  "topic_id": "L11-nghile",
+  "category": "",
+  "subtitle": "Đọc các trường hợp cưới hỏi, tưởng nhớ tổ tiên và cúng rừng ở vùng Hà Giang.",
+  "review_status": "editorial_review",
+  "sources": [
+    {
+      "id": "HG11",
+      "unit": "HG11.2",
+      "title": "Tài liệu GDĐP Hà Giang cũ – Lớp 11",
+      "pages": "17–30",
+      "pdf": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Trình bày khái niệm, đặc trưng và nguồn gốc nghi lễ. Nhận diện trình tự và ý nghĩa của các ví dụ trong bài. Đề xuất cách gìn giữ các giá trị tốt đẹp trong đời sống hiện nay.",
+          "source": "HG11, tr. 17"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Nêu vài nghi lễ em biết trong gia đình hoặc cộng đồng. Chọn một ví dụ và nói rõ dịp tổ chức, những người tham gia và mục đích. Có thể dùng tư liệu công khai.",
+          "source": "HG11, tr. 17"
+        }
+      ]
+    },
+    {
+      "id": "kham-pha",
+      "title": "2. Khái niệm và đặc trưng",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "khai-niem",
+          "type": "p",
+          "text": "Nghi chỉ hình thức, quy thức thể hiện. Lễ là cách thực hiện phép tắc để bày tỏ sự kính trọng và tổ chức giao tiếp. Nghi lễ truyền thống là những quy thức được truyền lại, chẳng hạn khi tưởng nhớ tổ tiên, bày tỏ lòng biết ơn đối với tự nhiên hay thực hiện một sự kiện của gia đình. Nghi lễ có thể diễn đạt niềm tin, khát vọng và giá trị đạo đức của cộng đồng.",
+          "source": "HG11, tr. 17–18"
+        },
+        {
+          "id": "tinh-huong",
+          "type": "question",
+          "text": "Giải thích nghi lễ và nghi lễ truyền thống. Một người vái trước miếu có thể đang thực hành nghi lễ trong trường hợp nào? Cần biết thêm điều gì về hoàn cảnh và ý nghĩa hành động?",
+          "source": "HG11, tr. 18"
+        },
+        {
+          "id": "dac-trung",
+          "type": "p",
+          "text": "Sách dùng ba nhóm để tìm hiểu nghi lễ ở Hà Giang: ứng xử với tự nhiên, tôn kính tổ tiên, coi trọng gia đình và tình yêu đôi lứa. Từng nhóm dân cư có cách thực hành riêng và nghi lễ có thể thay đổi theo địa bàn, gia đình và thời gian.",
+          "source": "HG11, tr. 18"
+        },
+        {
+          "id": "vi-du-dac-trung",
+          "type": "question",
+          "text": "Tìm một đặc trưng xuất hiện trong nhiều trường hợp, rồi chọn một hình thức có nét riêng ở một cộng đồng. Dẫn ví dụ cụ thể và nêu phạm vi nhận xét.",
+          "source": "HG11, tr. 18"
+        }
+      ]
+    },
+    {
+      "id": "cuoi-hoi",
+      "title": "3. Nghi lễ cưới hỏi",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "nam-giai-doan",
+          "type": "p",
+          "text": "Sách nêu năm giai đoạn thường gặp: dạm ngõ, ăn hỏi, xin dâu, rước dâu và lại mặt. Trình tự, vai trò người đại diện và lời hát có thể khác theo cộng đồng. Các đoạn về lễ cưới trong bài mô tả phong tục, lễ vật và cách ứng xử trong tư liệu.",
+          "source": "HG11, tr. 18–19"
+        },
+        {
+          "id": "don-dau-mong",
+          "type": "p",
+          "text": "Trong trường hợp người Mông, sách nhắc dạm hỏi, dẫn cưới và lễ đón dâu, thường tổ chức vào mùa xuân ở ví dụ được mô tả. Đại diện nhà trai xin phép gia tiên và trời đất. Ông mối hát xin ô đen, nhận ô và túi vải rồi dẫn đoàn mang lễ vật. Ô dùng che cô dâu, túi dùng đựng tư trang. Sách ghi các lễ vật như thịt lợn, gà, rượu ngô, thuốc lào, tiền, mèn mén và xôi.",
+          "source": "HG11, tr. 19–20"
+        },
+        {
+          "id": "anh-don-dau",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-19-1.jpg",
+              "caption": "Hình 2.1. Tranh minh hoạ lễ đón dâu của người Mông trên địa bàn huyện Đồng Văn theo sách.",
+              "source": "HG11",
+              "pdf": 19,
+              "bbox": [
+                201.3,
+                177.2,
+                482.6,
+                369.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-19-2.jpg",
+              "caption": "Hình 2.2. Tranh minh hoạ hát xin dâu trong lễ cưới của người Mông theo sách.",
+              "source": "HG11",
+              "pdf": 19,
+              "bbox": [
+                208.3,
+                461,
+                490.9,
+                657.2
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "trinh-tu-mong",
+          "type": "p",
+          "text": "Đến nhà gái, lời hát xin mở cửa và xin bàn ghế giúp hai họ đáp lời, đón khách và trao lễ vật. Cặp đôi lạy gia tiên nhà gái. Đoàn đưa dâu dừng giữa đường để mời các vị thần chứng giám theo tín ngưỡng. Khi tới nhà trai, nhà trai làm lễ đón trước cửa rồi cặp đôi làm lễ gia tiên để nhập gia.",
+          "source": "HG11, tr. 20–21"
+        },
+        {
+          "id": "quan-lang",
+          "type": "p",
+          "text": "Hát Quan làng của người Tày ở nhiều địa phương diễn ra trong ba cung đoạn: đón, nộp và đưa dâu. Người đại diện hai họ thường có uy tín, chững chạc và biết ứng khẩu. Lời hát khuyên nhớ công ơn cha mẹ và ứng xử với gia đình hai bên. Bài hát gắn với từng bước: căng dây, xin nước rửa chân, giữ cửa, trải chiếu, mời nước hoặc trầu, xin đón dâu, đến nhà trai và trình lễ. Nét nghệ thuật nằm ở đối đáp và ứng biến bằng lời.",
+          "source": "HG11, tr. 21–22"
+        },
+        {
+          "id": "anh-quan-lang",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-22-1.jpg",
+              "caption": "Hình 2.3. Tranh tục căng dây chặn đường trong lễ cưới của người Tày. Nguồn: Tác giả sách.",
+              "source": "HG11",
+              "pdf": 22,
+              "bbox": [
+                184.6,
+                79.4,
+                476.9,
+                271.6
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doi-chieu-ket-hon",
+          "type": "updated_evidence",
+          "title": "Điều kiện kết hôn và đăng ký",
+          "text": "Luật Hôn nhân và gia đình quy định việc kết hôn do hai bên tự nguyện và phải đăng ký theo thẩm quyền. Đối chiếu Điều 8 và Điều 9 khi phân biệt phong tục cưới với điều kiện, thủ tục pháp lý.",
+          "source_url": "https://vanban.chinhphu.vn/?docid=215244&pageid=27160",
+          "source_name": "Văn phòng Quốc hội · Văn bản hợp nhất 121/VBHN-VPQH",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "id": "so-sanh-cuoi",
+          "type": "question",
+          "text": "So sánh lễ đón dâu người Mông và người Tày trong nguồn, hoặc đối chiếu với một trường hợp khác có tài liệu. Phân tích ý nghĩa nghệ thuật, đạo hiếu và tôn trọng bề trên. Nêu vai trò, phẩm chất và giá trị nghệ thuật của người hát Quan làng.",
+          "source": "HG11, tr. 22"
+        }
+      ]
+    },
+    {
+      "id": "to-tien",
+      "title": "4. Lễ cúng tổ tiên của người Lô Lô",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "le-to-tien",
+          "type": "p",
+          "text": "Sách mô tả lễ thường vào ngày 14 tháng Bảy âm lịch và tổ chức ở nhà trưởng họ. Lễ vật có gia súc, gia cầm, xôi, rượu, tiền vàng và đèn dầu. Đôi trống đồng và người nhảy lễ hoá trang Ma cỏ có vai trò trong nghi thức. Theo quan niệm được ghi lại, Ma cỏ liên hệ nguồn cội và dẫn đường trong thế giới tín ngưỡng.",
+          "source": "HG11, tr. 22–24"
+        },
+        {
+          "id": "so-do-lo-lo",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-23-1.jpg",
+              "caption": "Sơ đồ ba phần trong lễ cúng tổ tiên của người Lô Lô. Nguồn: Tài liệu GDĐP Hà Giang cũ.",
+              "source": "HG11",
+              "pdf": 23,
+              "bbox": [
+                77,
+                285,
+                491,
+                645
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-24-1.jpg",
+              "caption": "Hình 2.4. Tranh người hoá trang Ma cỏ nhảy lễ. Nguồn: Tác giả sách.",
+              "source": "HG11",
+              "pdf": 24,
+              "bbox": [
+                187.1,
+                243.8,
+                476.5,
+                445.4
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "ba-phan-to-tien",
+          "type": "p",
+          "text": "Ba phần gồm hiến tế, tưởng nhớ và tiễn đưa. Phần đầu mời tổ tiên về dự, có lời khấn, trống đồng và điệu múa. Phần tưởng nhớ có múa cộng đồng theo nhịp trống. Phần tiễn đưa thường vào đêm, có lời báo cáo việc đã làm và nghi thức tiễn. Trong nguồn, các hoạt động gắn với tri ân tổ tiên, gắn kết dòng họ và truyền dạy giá trị cộng đồng.",
+          "source": "HG11, tr. 23–24"
+        },
+        {
+          "id": "doi-chieu-di-san",
+          "type": "updated_evidence",
+          "title": "Ghi danh di sản phi vật thể",
+          "text": "Danh mục quốc gia ghi lễ cúng tổ tiên của người Lô Lô ở Lũng Cú tại Quyết định 5079/QĐ-BVHTTDL ngày 27/12/2012. Danh mục cũng ghi lễ cúng rừng của người Phù Lá tại Quyết định 3609/QĐ-BVHTTDL ngày 27/9/2018. Phạm vi ghi danh cần được đọc cùng địa bàn trong hồ sơ.",
+          "source_url": "https://dsvh.gov.vn/danh-muc-di-san-van-hoa-phi-vat-the-quoc-gia-1789",
+          "source_name": "Cục Di sản văn hoá · Danh mục Di sản văn hoá phi vật thể quốc gia",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "id": "hoi-to-tien",
+          "type": "question",
+          "text": "Phân tích nét riêng, trình tự ba phần và ý nghĩa đạo đức, xã hội. Thảo luận cách xem xét một tập quán cụ thể dựa trên tác động và ý kiến của cộng đồng, đồng thời giải thích giá trị có thể tiếp tục gìn giữ.",
+          "source": "HG11, tr. 24"
+        }
+      ]
+    },
+    {
+      "id": "cung-rung",
+      "title": "5. Lễ cúng rừng của người Phù Lá",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "rung-va-lang",
+          "type": "p",
+          "text": "Sách mô tả lễ cúng rừng ở cộng đồng Phù Lá tại Nàn Xỉn và Bản Máy trước sắp xếp. Rừng thiêng Sán sình khú gắn với tín ngưỡng và quy ước. Rừng trồng Lùng sáng khú được nguồn liên hệ với bảo vệ đầu nguồn, cung cấp nước và giảm tác động của thiên tai. Nghi lễ thể hiện mong muốn mưa thuận, mùa màng tốt, lòng biết ơn và trách nhiệm gìn giữ rừng.",
+          "source": "HG11, tr. 24–25"
+        },
+        {
+          "id": "doi-chieu-dia-ban",
+          "type": "updated_evidence",
+          "title": "Đối chiếu địa bàn Nàn Xỉn và Bản Máy",
+          "text": "Địa bàn xã Nàn Xỉn trước sắp xếp nay thuộc xã Xín Mần. Bản Máy là tên xã mới hình thành từ Bản Máy, Bản Phùng và Chiến Phố. Tên huyện trong tư liệu chỉ phạm vi hành chính lúc tài liệu mô tả.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Ủy ban Thường vụ Quốc hội · Nghị quyết 1684/NQ-UBTVQH15",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "id": "le-rung",
+          "type": "p",
+          "text": "Sách ghi dịp cuối tháng Giêng âm lịch. Các gia đình chuẩn bị trước 3–4 ngày, dựng đàn tre chính dưới gốc cây và đàn phụ cách khoảng 5–7 m. Đồ lễ gồm gà, thịt, rượu, hoa quả, hương và giấy màu. Ba phần của sơ đồ gồm báo cáo và mời thần rừng, lễ cúng chính, sau cùng dâng lễ và mời rượu. Người có uy tín dẫn lễ, dân bản nghe phổ biến quy ước bảo vệ rừng rồi sinh hoạt và hát dân ca.",
+          "source": "HG11, tr. 25–27"
+        },
+        {
+          "id": "hinh-le-rung",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-25-1.jpg",
+              "caption": "Hình 2.5. Tranh đàn cúng chính trong lễ cúng rừng của người Phù Lá. Nguồn: Tác giả sách.",
+              "source": "HG11",
+              "pdf": 25,
+              "bbox": [
+                202.8,
+                328.8,
+                490.9,
+                532.5
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-26-1.jpg",
+              "caption": "Sơ đồ ba phần nghi lễ cúng rừng của người Phù Lá. Nguồn: Tài liệu GDĐP Hà Giang cũ.",
+              "source": "HG11",
+              "pdf": 26,
+              "bbox": [
+                92.1,
+                197.5,
+                460,
+                570
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-27-1.jpg",
+              "caption": "Hình 2.6. Hát dân ca sau lễ cúng rừng của người Phù Lá (tranh minh hoạ). Nguồn: Tác giả sách.",
+              "source": "HG11",
+              "pdf": 27,
+              "bbox": [
+                195.9,
+                79.4,
+                490.8,
+                295.2
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "quy-uoc",
+          "type": "source_note",
+          "text": "Nguồn mô tả việc thu dọn đồ dùng sau ba ngày, dựng lại đàn vào mùa lễ sau và tục kiêng chân sau lễ. Sách cũng ghi những hạn chế tham dự đối với phụ nữ ở một số thời điểm sinh lý và hạn chế đi lại hoặc giao tiếp trong thời gian kiêng. Đọc những chi tiết này như mô tả phong tục. Thảo luận quyền tham gia, bình đẳng, việc tiếp cận trợ giúp khi cần và những cách thực hành có thể thay đổi.",
+          "source": "HG11, tr. 27"
+        },
+        {
+          "id": "hoi-rung",
+          "type": "question",
+          "text": "Dùng bản đồ hành chính nguồn và đối chiếu địa danh để xác định hai địa bàn được sách nêu. Trình bày cách cộng đồng ứng xử với rừng, các phần của buổi lễ, một giá trị cần giữ và cách xử lý một tập quán có tác động bất lợi. Lý giải bằng bằng chứng.",
+          "source": "HG11, tr. 28"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "6. Bảo tồn và phát huy",
+      "icon": "quiz",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "gia-tri",
+          "type": "p",
+          "text": "Có thể xem xét nghi lễ qua lòng biết ơn, ký ức lịch sử, bản sắc thể hiện ở trang phục và lời hát, sự gắn kết cộng đồng, việc giáo dục và tinh thần tương trợ. Tìm hiểu qua người thực hành và tư liệu, tham gia có trách nhiệm, nhận diện cách ứng xử có hại và đề xuất điều chỉnh cùng cộng đồng.",
+          "source": "HG11, tr. 28–30"
+        },
+        {
+          "id": "thuyet-minh",
+          "type": "question",
+          "text": "Viết một đoạn thuyết minh cho nhận định nghi lễ phản ánh giá trị đạo đức. Dùng một tiêu chí để phân tích nghi lễ em chọn. Kể tên một số nghi lễ trong bài và nêu việc nên làm khi tham gia, tìm hiểu hoặc ghi lại.",
+          "source": "HG11, tr. 29–30"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "7. Vận dụng",
+      "icon": "pencil",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "khao-sat",
+          "type": "question",
+          "text": "Khảo sát theo nhóm một hoặc nhiều nghi lễ qua tư liệu, quan sát được phép hoặc trao đổi tự nguyện. Lập bảng tên, dịp tổ chức, trình tự, giá trị, điểm cần xem xét và cách gìn giữ. Phân biệt điều thấy trực tiếp với thông tin được kể lại.",
+          "source": "HG11, tr. 30"
+        },
+        {
+          "id": "cam-nhan",
+          "type": "question",
+          "text": "Chọn cưới hỏi, cúng tổ tiên hoặc cúng rừng. Nêu điều em đồng tình hoặc muốn xem xét thêm, giải thích giá trị đạo đức và đề xuất cách vận dụng phù hợp cho bản thân, gia đình hoặc cộng đồng.",
+          "source": "HG11, tr. 30"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-quan-lang",
+      "type": "single",
+      "q": "Hát Quan làng trong đoạn đọc minh hoạ điều gì?",
+      "options": [
+        "Đối đáp giữa đại diện hai họ gắn với các chặng của lễ cưới",
+        "Lời mời thần rừng trong lễ của người Phù Lá",
+        "Trống đồng trong phần lễ tiễn tổ tiên"
+      ],
+      "answer": 0,
+      "source": "HG11, tr. 21–22",
+      "explain": "Người hát quan làng đối đáp trong các cung đoạn đón, nộp và đưa dâu."
+    },
+    {
+      "id": "quiz-gia-tri",
+      "type": "multiple",
+      "q": "Giá trị nào được bài nêu khi phân tích nghi lễ?",
+      "options": [
+        "Tưởng nhớ tổ tiên",
+        "Gắn kết gia đình và cộng đồng",
+        "Gìn giữ lời hát và nghệ thuật ứng xử",
+        "Áp dụng mọi điều kiêng như nghĩa vụ của tất cả học sinh"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG11, tr. 24, 28–30",
+      "explain": "Tư liệu dùng nghi lễ để tìm hiểu cội nguồn, gắn kết và bảo tồn cách thể hiện văn hoá."
+    },
+    {
+      "id": "quiz-lien-he-rung",
+      "type": "tf",
+      "q": "Đọc thông tin lễ cúng rừng trong bài.",
+      "items": [
+        "Sách phân biệt rừng thiêng và rừng trồng.",
+        "Sau phần lễ có việc nhắc quy ước bảo vệ rừng.",
+        "Ví dụ trong sách đủ để khẳng định mọi cộng đồng người Phù Lá thực hành giống nhau."
+      ],
+      "answer": [
+        "true",
+        "true",
+        "false"
+      ],
+      "source": "HG11, tr. 24–28",
+      "explain": "Bài mô tả các trường hợp cụ thể, với hương ước và sinh hoạt của cộng đồng."
+    },
+    {
+      "id": "quiz-ba-phan-to-tien",
+      "type": "order",
+      "q": "Sắp xếp ba phần của lễ cúng tổ tiên trong sơ đồ.",
+      "items": [
+        "Tiễn đưa",
+        "Hiến tế",
+        "Tưởng nhớ"
+      ],
+      "answer": [
+        "1",
+        "2",
+        "0"
+      ],
+      "source": "HG11, tr. 23–24",
+      "explain": "Phần đầu mời tổ tiên, tiếp đến lễ tưởng nhớ, sau cùng là tiễn đưa."
+    }
+  ],
+  "assignment": {
+    "title": "Báo cáo về một nghi lễ truyền thống",
+    "prompt": "Nộp bảng khảo sát và nhận xét. Ghi nguồn, địa bàn, thời gian, trình tự, giá trị và đề xuất. Bảo đảm quyền riêng tư và hỏi ý kiến trước khi dùng ảnh hoặc lời kể. Có thể chọn tư liệu công khai thay cho khảo sát thực địa.",
+    "source": "HG11, tr. 28–30",
+    "rubric": "Tư liệu và phạm vi rõ (3 điểm). Mô tả trình tự và phân tích giá trị (4 điểm). Đề xuất khả thi, tôn trọng cộng đồng (3 điểm). Giáo viên nhận xét và đánh giá."
+  },
+  "hero": {
+    "path": "assets/hg11-19-1.jpg",
+    "caption": "Hình 2.1. Tranh minh hoạ lễ đón dâu của người Mông trên địa bàn huyện Đồng Văn theo sách.",
+    "source": "HG11",
+    "pdf": 19,
+    "bbox": [
+      201.3,
+      177.2,
+      482.6,
+      369.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG11.2",
+      "source_activity": "HG11, tr. 17 · Mục tiêu, mở đầu và định nghĩa",
+      "target": "muc-tieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.2",
+      "source_activity": "HG11, tr. 18 · Khái niệm, tình huống và đặc trưng",
+      "target": "tinh-huong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.2",
+      "source_activity": "HG11, tr. 19 · Năm giai đoạn, mở đầu lễ Mông, hai hình",
+      "target": "anh-don-dau",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.2",
+      "source_activity": "HG11, tr. 20 · Lễ vật, hát xin dâu, lạy gia tiên, mời thần",
+      "target": "trinh-tu-mong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.2",
+      "source_activity": "HG11, tr. 21 · Nhập gia và trình tự hát Quan làng",
+      "target": "quan-lang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.2",
+      "source_activity": "HG11, tr. 22 · Hát đối đáp, hình 2.3, câu hỏi so sánh",
+      "target": "so-sanh-cuoi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.2",
+      "source_activity": "HG11, tr. 23 · Lễ vật, Ma cỏ, sơ đồ ba phần",
+      "target": "so-do-lo-lo",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.2",
+      "source_activity": "HG11, tr. 24 · Giá trị, câu hỏi và mở đầu lễ cúng rừng",
+      "target": "hoi-to-tien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.2",
+      "source_activity": "HG11, tr. 25 · Hai loại rừng, ước nguyện, đàn cúng",
+      "target": "rung-va-lang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.2",
+      "source_activity": "HG11, tr. 26 · Sơ đồ ba phần, hoạt động sau lễ",
+      "target": "hinh-le-rung",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.2",
+      "source_activity": "HG11, tr. 27 · Hát dân ca, kiêng và văn bản ghi danh",
+      "target": "quy-uoc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.2",
+      "source_activity": "HG11, tr. 28 · Bản đồ, câu hỏi về rừng, bảo tồn",
+      "target": "hoi-rung",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.2",
+      "source_activity": "HG11, tr. 29 · Giá trị, bảo tồn và thuyết minh",
+      "target": "thuyet-minh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.2",
+      "source_activity": "HG11, tr. 30 · Luyện tập, báo cáo nhóm, liên hệ",
+      "target": "khao-sat",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "additional_sources": [
+    {
+      "title": "Danh mục Di sản văn hoá phi vật thể quốc gia",
+      "agency": "Cục Di sản văn hoá",
+      "url": "https://dsvh.gov.vn/danh-muc-di-san-van-hoa-phi-vat-the-quoc-gia-1789",
+      "checked_at": "2026-12-01",
+      "scope": "Mục 25 và 257 về lễ cúng tổ tiên của người Lô Lô và lễ cúng rừng của người Phù Lá"
+    },
+    {
+      "title": "Nghị quyết 1684/NQ-UBTVQH15",
+      "agency": "Ủy ban Thường vụ Quốc hội",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+      "checked_at": "2026-12-01",
+      "scope": "Khoản 98 và 100 Điều 1 về Bản Máy và Xín Mần"
+    },
+    {
+      "title": "Văn bản hợp nhất 121/VBHN-VPQH",
+      "agency": "Văn phòng Quốc hội",
+      "url": "https://vanban.chinhphu.vn/?docid=215244&pageid=27160",
+      "checked_at": "2026-12-01",
+      "scope": "Luật Hôn nhân và gia đình, đối chiếu điều kiện và đăng ký kết hôn"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập chờ duyệt chuyên môn và đáp án.",
+    "PDF 31 là trang chuyển lĩnh vực. Hai sơ đồ ở PDF 23 và 26 được tách riêng và diễn giải bằng chữ.",
+    "Cụm “ngày 30 tháng Giêng” trong sách cần đối chiếu lịch cụ thể từng năm, nên dùng diễn đạt cuối tháng Giêng khi học và giữ nguyên nguồn để đối chiếu.",
+    "Hình 2.1 và 2.2 không ghi tác giả tại chú thích. Tên, mốc ghi danh và phạm vi giữ theo hồ sơ chính thức."
+  ]
+}

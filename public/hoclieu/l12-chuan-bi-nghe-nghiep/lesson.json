@@ -1,0 +1,726 @@
+{
+  "schema": 2,
+  "key": "l12-chuan-bi-nghe-nghiep",
+  "grade": 12,
+  "title": "Chuẩn bị nghề nghiệp sau khi tốt nghiệp THPT",
+  "topic_id": "L12-huongnghiep",
+  "category": "",
+  "subtitle": "Đối chiếu thông tin thị trường, tự đánh giá và lập lộ trình học tập hoặc việc làm.",
+  "review_status": "editorial_review",
+  "sources": [
+    {
+      "id": "HG12",
+      "unit": "HG12.6",
+      "title": "Tài liệu GDĐP Hà Giang cũ – Lớp 12",
+      "pages": "61–72",
+      "pdf": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ]
+    },
+    {
+      "id": "TQ12",
+      "unit": "TQ12.4",
+      "title": "Tài liệu GDĐP Tuyên Quang cũ – Lớp 12",
+      "pages": "52–59",
+      "pdf": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Tìm và đọc thông tin thị trường lao động. Đối chiếu đặc điểm bản thân với yêu cầu nghề, so sánh lựa chọn đào tạo hoặc việc làm sau THPT, lập và điều chỉnh kế hoạch rèn luyện.",
+          "source": "HG12, tr. 61 · TQ12, tr. 52"
+        },
+        {
+          "id": "du-dinh",
+          "type": "question",
+          "text": "Em đang cân nhắc hướng đi gì sau THPT? Ghi lý do và một điều em cần xác minh trước khi chọn.",
+          "source": "HG12, tr. 61"
+        },
+        {
+          "id": "doan-truong",
+          "type": "question",
+          "text": "Chia lớp thành hai nhóm. Mỗi nhóm chọn 10 cơ sở đào tạo trong một miền đã thống nhất. Khi lượt mình, nêu viết tắt, địa điểm hoặc ngành đào tạo để nhóm kia đoán. Mỗi câu đúng được 10 điểm, tối đa 100 điểm mỗi nhóm. Đổi vai sau lượt đầu.",
+          "source": "TQ12, tr. 52"
+        }
+      ]
+    },
+    {
+      "id": "kham-pha",
+      "title": "2. Đọc thông tin lao động và việc làm",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "doc-thi-truong",
+          "type": "p",
+          "text": "Tìm thông tin về việc làm, thất nghiệp, biến động theo ngành, tuyển dụng và dự báo bằng bản tin thống kê, thông báo của trung tâm dịch vụ việc làm và doanh nghiệp. Hỏi giáo viên, gia đình hoặc người đang làm nghề để hiểu yêu cầu thực tế. Khi ghi dữ liệu, xác định cơ quan, kỳ, địa bàn và loại chỉ tiêu.",
+          "source": "HG12, tr. 62 · TQ12, tr. 53–54"
+        },
+        {
+          "id": "hg-lao-dong",
+          "type": "source_note",
+          "text": "Sách ghi năm 2020, Hà Giang có 524,4 nghìn người có việc làm và 4,9 nghìn người thất nghiệp. Lực lượng lao động nông thôn 448,5 nghìn, thành thị 80,8 nghìn. Sách ghi cơ cấu nam và nữ 50,4% và 49,6%, đồng thời mô tả chênh lệch thành thị và nông thôn với cả nước là 17,8 điểm phần trăm. Chú dẫn ở trang này trỏ tới tài liệu năm 2013, vì vậy cần xác minh nguồn gốc và mẫu số của các số liệu năm 2020.",
+          "source": "HG12, tr. 61"
+        },
+        {
+          "id": "tq-chi-tieu",
+          "type": "table",
+          "head": [
+            "Lĩnh vực",
+            "Mục tiêu giai đoạn 2021–2025 theo sách"
+          ],
+          "rows": [
+            [
+              "Đào tạo",
+              "40.000 người, gồm 1.500 cao đẳng, 4.350 trung cấp, 34.150 sơ cấp và đào tạo thường xuyên."
+            ],
+            [
+              "Tỉ lệ qua đào tạo",
+              "Trên 72% vào năm 2025, trong đó 30% có bằng cấp, chứng chỉ."
+            ],
+            [
+              "Việc làm và thất nghiệp",
+              "Tạo việc làm cho hơn 110.000 người. Thất nghiệp chung dưới 2%, thành thị dưới 3%. Trong số được tạo việc làm, khoảng 45% là nữ, 55% là thanh niên."
+            ],
+            [
+              "Cơ cấu và tư vấn",
+              "42% lao động làm nông nghiệp vào năm 2025. 25% số được Trung tâm Dịch vụ việc làm tư vấn, giới thiệu có việc làm."
+            ],
+            [
+              "Đi làm việc ở nước ngoài theo hợp đồng",
+              "Chỉ tiêu 2.500 người trong giai đoạn, trung bình khoảng 500 người mỗi năm."
+            ]
+          ],
+          "source": "TQ12, tr. 53–54"
+        },
+        {
+          "id": "tq-bang-chi-tieu",
+          "type": "table",
+          "head": [
+            "Thành phố/huyện trong kế hoạch trước sắp xếp",
+            "Chỉ tiêu 2021–2025"
+          ],
+          "rows": [
+            [
+              "Thành phố Tuyên Quang",
+              "215"
+            ],
+            [
+              "Sơn Dương",
+              "585"
+            ],
+            [
+              "Yên Sơn",
+              "495"
+            ],
+            [
+              "Hàm Yên",
+              "305"
+            ],
+            [
+              "Chiêm Hoá",
+              "515"
+            ],
+            [
+              "Na Hang",
+              "240"
+            ],
+            [
+              "Lâm Bình",
+              "145"
+            ]
+          ],
+          "source": "TQ12, tr. 54"
+        },
+        {
+          "id": "noi-tra-cuu",
+          "type": "updated_evidence",
+          "title": "Đối chiếu nguồn thống kê",
+          "text": "Cổng dữ liệu thống kê có đầu mối dữ liệu Lao động việc làm. Khi dùng số mới, ghi kỳ điều tra và phạm vi. Đặt số liệu mới bên cạnh chỉ tiêu trong sách để xem chúng có thể so sánh theo cùng định nghĩa hay không.",
+          "source_url": "https://portal.thongke.gov.vn/",
+          "source_name": "Cơ quan Thống kê Quốc gia · Kho dữ liệu Lao động việc làm",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "id": "viec-lam",
+          "type": "question",
+          "text": "Dùng một bản tin lao động và một thông báo tuyển dụng có thời hạn xác định. Ghi nghề cần người, yêu cầu, quyền lợi và thông tin còn thiếu. Giải thích sự khác nhau giữa dự báo, chỉ tiêu và số đã thực hiện.",
+          "source": "TQ12, tr. 53–54"
+        }
+      ]
+    },
+    {
+      "id": "chon-nghe",
+      "title": "3. Tự đánh giá và chọn nghề",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "bay-buoc",
+          "type": "p",
+          "text": "Quy trình xây dựng kế hoạch trong nguồn Hà Giang gồm bảy bước: tìm hiểu bản thân, đọc thị trường, đối chiếu các yếu tố lựa chọn, xác định mục tiêu, quyết định, thực hiện và đánh giá lại. Đối chiếu học lực, năng khiếu, sở thích, tính cách, giá trị, kỹ năng, chi phí, chương trình, môi trường làm việc, thu nhập và đường phát triển nghề. Tìm trải nghiệm thực tế và ý kiến tham vấn, rồi đặt mốc kiểm tra lại.",
+          "source": "HG12, tr. 62–64"
+        },
+        {
+          "id": "so-do-huong-nghiep",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg12-66-1.jpg",
+              "caption": "Hình 6.1. Sơ đồ ba bước trong quy trình hướng nghiệp. Nguồn: Tài liệu GDĐP Hà Giang cũ.",
+              "source": "HG12",
+              "pdf": 66,
+              "bbox": [
+                29.9,
+                59.0,
+                491.8,
+                356.8
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "ba-cau-hoi",
+          "type": "p",
+          "text": "Dùng ba câu hỏi trong sơ đồ để trình bày gọn kế hoạch: Em là ai? Em muốn đến đâu? Em cần làm gì để đến đó? Sách minh hoạ sở thích xã hội, quản lý, kỹ thuật và kỹ năng làm việc nhóm hoặc trình bày. Ví dụ nghề tư vấn tâm lý và tổ chức sự kiện dẫn đến những ngành học khác nhau. Danh sách trường trong nguồn là ví dụ để kiểm tra lại.",
+          "source": "HG12, tr. 65–66"
+        },
+        {
+          "id": "khung-so-sanh",
+          "type": "table",
+          "head": [
+            "Yếu tố",
+            "Mức 1",
+            "Mức 2",
+            "Mức 3"
+          ],
+          "rows": [
+            [
+              "Sở thích",
+              "Thấp",
+              "Trung bình",
+              "Cao"
+            ],
+            [
+              "Năng lực",
+              "Thấp",
+              "Trung bình",
+              "Cao"
+            ],
+            [
+              "Nhu cầu xã hội",
+              "Ít",
+              "Vừa phải",
+              "Nhiều"
+            ],
+            [
+              "Điều kiện gia đình",
+              "Ít phù hợp",
+              "Phù hợp",
+              "Rất phù hợp"
+            ],
+            [
+              "Thông tin nghề",
+              "Biết ít",
+              "Biết khá",
+              "Biết nhiều"
+            ],
+            [
+              "Trải nghiệm nghề",
+              "Chưa từng",
+              "Ít",
+              "Nhiều"
+            ]
+          ],
+          "source": "TQ12, tr. 55–56"
+        },
+        {
+          "id": "tu-danh-gia",
+          "type": "question",
+          "text": "Liệt kê 3–5 lựa chọn. Chọn ba nghề để áp dụng bảng, tính tổng tối đa 18 điểm cho mỗi nghề và xếp thứ tự. Ghi căn cứ và điểm còn chưa chắc. Có thể làm lại trắc nghiệm sở thích đã học lớp 11. Chia sẻ lựa chọn với bạn bằng thông tin em thấy phù hợp.",
+          "source": "TQ12, tr. 55–56"
+        },
+        {
+          "id": "quy-trinh",
+          "type": "question",
+          "text": "Lập bảng ba câu hỏi và một kế hoạch bảy bước cho lựa chọn ưu tiên. Nêu việc làm cụ thể, thời hạn, điểm cần hỏi giáo viên và lúc đánh giá lại.",
+          "source": "HG12, tr. 64–66"
+        }
+      ]
+    },
+    {
+      "id": "phuong-an",
+      "title": "4. Con đường học tập hoặc làm việc",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "du-lich",
+          "type": "p",
+          "text": "Sách Hà Giang dùng ví dụ du lịch, nhà hàng và khách sạn gắn với phố cổ Đồng Văn, di tích nhà Vương, ruộng bậc thang Hoàng Su Phì, đèo Mã Pí Lèng và mùa hoa tam giác mạch, đồng thời gợi so sánh với thị trường trong nước và nước ngoài. Với từng vị trí, kiểm tra kỹ năng, bằng cấp, phạm vi công việc, chi phí và tin tuyển dụng cụ thể trước khi suy ra cơ hội.",
+          "source": "HG12, tr. 62"
+        },
+        {
+          "id": "dao-tao-ho-tro",
+          "type": "p",
+          "text": "Trong bối cảnh nguồn, Hà Giang tổ chức lớp nghề ngắn hạn theo cụm xã, mô hình nghề nông thôn và hoạt động kết nối tuyển dụng. Sách nêu mạng lưới 13 cơ sở gồm 1 cao đẳng, 2 trung cấp và 10 trung tâm GDNN–GDTX. Các ví dụ nghề gồm xây dựng, trồng trọt, chăn nuôi, cơ khí và may mặc. Hỗ trợ gắn với chính sách tín dụng việc làm, đào tạo, giới thiệu việc làm và hợp đồng theo đối tượng, kỳ áp dụng.",
+          "source": "HG12, tr. 66–68"
+        },
+        {
+          "id": "hg-so-lieu-nghe",
+          "type": "table",
+          "head": [
+            "Nội dung trong sách",
+            "Kết quả được ghi"
+          ],
+          "rows": [
+            [
+              "Người học nghề từ năm 2016 đến kỳ sách sử dụng",
+              "Hơn 57.000 người, gồm hơn 1.120 học cao đẳng nghề, hơn 4.200 học trung cấp nghề và hơn 52.000 học sơ cấp hoặc dưới ba tháng."
+            ],
+            [
+              "Đào tạo lao động trong độ tuổi thanh niên",
+              "Trên 75% theo nguồn. Mốc kết thúc cần xác minh."
+            ],
+            [
+              "Mô hình nghề nông thôn",
+              "143 mô hình. Sách nêu nuôi và chăm sóc trâu bò, trồng đậu tương, lạc, rau an toàn, nấm và cam VietGAP. Mức tăng thu nhập ghi nhận của hộ có người tham gia là 1,2–1,6 triệu đồng/tháng theo sách."
+            ],
+            [
+              "Kết nối việc làm từ năm 2016 đến kỳ sách sử dụng",
+              "Hơn 40.300 người làm việc tại khu công nghiệp trong nước và hơn 3.000 làm việc ở nước ngoài."
+            ],
+            [
+              "Vốn việc làm 2016–2020",
+              "Gần 7.000 dự án vay hơn 242 tỉ đồng. Sách ghi giải quyết việc làm cho hơn 8.000 người."
+            ]
+          ],
+          "source": "HG12, tr. 67"
+        },
+        {
+          "id": "doi-chieu-chien-luoc",
+          "type": "updated_evidence",
+          "title": "Tên và kỳ chiến lược giáo dục nghề nghiệp",
+          "text": "Cổng văn bản Chính phủ ghi quyết định mang số 2239/QĐ-TTg, ký ngày 30/12/2021, phê duyệt chiến lược giai đoạn 2021–2030, tầm nhìn đến năm 2045. Dòng trong sách Hà Giang ghi 2021–2025, cần đọc theo phạm vi văn bản chính thức khi viện dẫn.",
+          "source_url": "https://vanban.chinhphu.vn/default.aspx?docid=204883&pageid=27160",
+          "source_name": "Thủ tướng Chính phủ · Quyết định 2239/QĐ-TTg ngày 30/12/2021",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "id": "lua-chon",
+          "type": "table",
+          "head": [
+            "Lộ trình",
+            "Thông tin cần kiểm tra"
+          ],
+          "rows": [
+            [
+              "Làm việc ở địa phương hoặc trong nước",
+              "Yêu cầu nghề, cơ hội gần nhà hoặc ở địa bàn khác, hồ sơ, chi phí di chuyển, nơi làm việc và quyền lợi. Tìm thông báo của doanh nghiệp hoặc trung tâm việc làm."
+            ],
+            [
+              "Làm việc ở nước ngoài theo hợp đồng",
+              "Tổ chức được phép, điều kiện, hợp đồng, tiền lương, tổng chi phí, quyền lợi và quy định của nơi tiếp nhận."
+            ],
+            [
+              "Trung cấp hoặc cao đẳng",
+              "Trình độ, thực hành, điều kiện đầu vào, chương trình và khả năng học tiếp. Ví dụ nhóm kỹ thuật, du lịch dịch vụ và thiết kế."
+            ],
+            [
+              "Đại học",
+              "Ngành chuyên sâu, tiêu chí tuyển sinh, nội dung học và khả năng phát triển nghề."
+            ],
+            [
+              "Du học",
+              "Tài chính, ngôn ngữ, chương trình học, sinh hoạt và điều kiện việc làm ở địa bàn dự định."
+            ]
+          ],
+          "source": "HG12, tr. 68–71"
+        },
+        {
+          "id": "cu-tuyen",
+          "type": "p",
+          "text": "Sách giới thiệu chế độ cử tuyển dành cho người đáp ứng tiêu chuẩn, gắn với chỉ tiêu, nhu cầu nhân lực ở vùng khó khăn và quy trình bố trí sau tốt nghiệp. Tìm kế hoạch tuyển sinh và thông báo tại đúng năm em định nộp hồ sơ. Quy định và quyền lợi của từng trường hợp cần đối chiếu theo văn bản có hiệu lực.",
+          "source": "HG12, tr. 69–70"
+        },
+        {
+          "id": "doi-chieu-cu-tuyen",
+          "type": "updated_evidence",
+          "title": "Nguồn đối chiếu chế độ cử tuyển",
+          "text": "Nghị định 141/2020/NĐ-CP là văn bản được bài nguồn dẫn. Kiểm tra tiêu chuẩn, chỉ tiêu và thông báo của cơ quan có thẩm quyền tại thời điểm áp dụng.",
+          "source_url": "https://vanban.chinhphu.vn/?docid=201885&pageid=27160",
+          "source_name": "Chính phủ · Nghị định 141/2020/NĐ-CP ngày 8/12/2020",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "id": "dai-hoc-tan-trao",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq12-59-1.jpg",
+              "caption": "Hình 4.1. Trường Đại học Tân Trào. Nguồn ảnh: Sở Giáo dục và Đào tạo, theo bảng nguồn ảnh.",
+              "source": "TQ12",
+              "pdf": 59,
+              "bbox": [
+                100.8,
+                143.2,
+                450.2,
+                393.6
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "co-so",
+          "type": "question",
+          "text": "Chọn một ngành học gắn với nghề dự định. Tìm tối thiểu hai cơ sở, kiểm tra địa điểm, trình độ, hình thức và chỉ tiêu tuyển sinh, học phí, hỗ trợ và cơ hội thực hành. Ví dụ trong sách là nghề hướng dẫn du lịch và ngành Quản trị dịch vụ du lịch và lữ hành. Xếp ưu tiên và giải thích với bạn hoặc người thân.",
+          "source": "TQ12, tr. 57–59"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "5. Kế hoạch rèn luyện và tìm hiểu",
+      "icon": "quiz",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "sau-buoc-ren-luyen",
+          "type": "p",
+          "text": "Nguồn Tuyên Quang hướng dẫn sáu việc: chọn nghề, nhận diện phẩm chất và năng lực cần có, đối chiếu bản thân, chỉ ra điểm cần rèn, lập kế hoạch, rồi thực hiện. Ví dụ nghề hướng dẫn du lịch rèn cách tạo không khí thân thiện và giao tiếp rõ ràng bằng kể chuyện, sinh hoạt câu lạc bộ, trình bày và dẫn chứng trong nhóm. Sách minh hoạ với mốc một năm.",
+          "source": "TQ12, tr. 56–57"
+        },
+        {
+          "id": "thao-luan-ren-luyen",
+          "type": "question",
+          "text": "Lập bảng phẩm chất hoặc năng lực, kết quả mong muốn, thời gian và cách rèn luyện. Trao đổi với bạn về thuận lợi, khó khăn và cách điều chỉnh.",
+          "source": "TQ12, tr. 57"
+        },
+        {
+          "id": "phieu-ke-hoach",
+          "type": "table",
+          "head": [
+            "Việc cần làm",
+            "Minh chứng hoặc cách thực hiện"
+          ],
+          "rows": [
+            [
+              "Tìm hiểu bản thân",
+              "Trao đổi với người thân, giáo viên, xem lại kết quả học tập, làm trắc nghiệm và trải nghiệm."
+            ],
+            [
+              "Tìm hiểu nghề",
+              "Đọc các nguồn, trao đổi với người đang làm nghề và chuyên gia."
+            ],
+            [
+              "Tìm nhu cầu tuyển dụng và cơ hội tự tạo việc làm",
+              "Đọc mục tuyển dụng, so sánh nơi làm, hỏi tư vấn."
+            ],
+            [
+              "Tìm hiểu ngành, trường và phương thức tuyển sinh",
+              "Xem thông báo trường, hỏi giáo viên và tham quan nếu có điều kiện."
+            ],
+            [
+              "Trải nghiệm, ra quyết định và thực hiện",
+              "Ghi một trải nghiệm, quyết định đăng ký học hoặc đi làm, chuẩn bị và ghi mốc nộp hồ sơ."
+            ]
+          ],
+          "source": "HG12, tr. 72"
+        },
+        {
+          "id": "luong-thong-tin",
+          "type": "question",
+          "text": "Vẽ sơ đồ xu hướng nghề tại địa phương, dùng dữ liệu em kiểm chứng được. Viết bản mô tả một nghề gồm nhiệm vụ, phẩm chất, trình độ, nơi làm. Hỏi một người làm nghề về thuận lợi, khó khăn và cách khắc phục.",
+          "source": "HG12, tr. 71–72 · TQ12, tr. 59"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "6. Vận dụng",
+      "icon": "pencil",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "trai-nghiem",
+          "type": "question",
+          "text": "Tìm hiểu thực tế một cơ sở đào tạo nếu có điều kiện. Xem thông tin ngành học và trao đổi với sinh viên. Chuẩn bị câu hỏi trước và ghi lại nguồn, thời điểm sau hoạt động.",
+          "source": "TQ12, tr. 59"
+        },
+        {
+          "id": "trinh-bay",
+          "type": "question",
+          "text": "Hoàn thiện kế hoạch cá nhân, dùng bảng làm việc theo thời gian, rồi thuyết trình về nghề và cách em thu thập, kiểm tra thông tin. Nêu điều sẽ khiến em xem xét lại lựa chọn.",
+          "source": "HG12, tr. 71–72"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-doc-chi-tieu",
+      "type": "single",
+      "q": "Bảng 2.500 người trong TQ12 được dùng thế nào?",
+      "options": [
+        "Chỉ tiêu đi làm việc ở nước ngoài theo hợp đồng giai đoạn 2021–2025",
+        "Kết quả thực hiện toàn tỉnh sau sắp xếp",
+        "Số người đã được tuyển năm 2025"
+      ],
+      "answer": 0,
+      "source": "TQ12, tr. 54",
+      "explain": "Đây là mục tiêu của kế hoạch trong địa bàn và giai đoạn nguồn."
+    },
+    {
+      "id": "quiz-chon-co-so",
+      "type": "multiple",
+      "q": "Những thông tin nào giúp so sánh cơ sở đào tạo?",
+      "options": [
+        "Trình độ và chương trình đào tạo",
+        "Học phí, học bổng và điều kiện tuyển sinh",
+        "Màu của tờ quảng cáo tuyển sinh"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ12, tr. 57–59",
+      "explain": "Thông tin về chương trình, chi phí và đầu vào gắn trực tiếp với lựa chọn."
+    },
+    {
+      "id": "quiz-lap-ke-hoach",
+      "type": "tf",
+      "q": "Đánh giá cách lựa chọn nghề.",
+      "items": [
+        "Khung ba nghề dùng sáu yếu tố, tối đa 18 điểm mỗi nghề.",
+        "Việc đi làm hoặc đi học một thời gian có thể cung cấp căn cứ để điều chỉnh lựa chọn.",
+        "Một mẩu tuyển dụng đủ để kết luận mức lương của toàn ngành."
+      ],
+      "answer": [
+        "true",
+        "true",
+        "false"
+      ],
+      "source": "HG12, tr. 64 · TQ12, tr. 55–56",
+      "explain": "Điểm khung để tham khảo. Sau khi trải nghiệm cần đánh giá lại, và tin tuyển dụng chỉ phản ánh vị trí theo thông báo."
+    },
+    {
+      "id": "quiz-ba-buoc",
+      "type": "order",
+      "q": "Sắp xếp ba bước trong sơ đồ hướng nghiệp.",
+      "items": [
+        "Lập kế hoạch hành động",
+        "Xác định em là ai",
+        "Xác định em muốn đến đâu"
+      ],
+      "answer": [
+        "1",
+        "2",
+        "0"
+      ],
+      "source": "HG12, tr. 65–66",
+      "explain": "Từ hiểu bản thân, xác định đích đến, rồi mới lập kế hoạch hành động."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ lựa chọn nghề nghiệp",
+    "prompt": "Nộp bản mô tả một nghề, bảng so sánh lựa chọn, hai nguồn có mốc thời gian, kế hoạch rèn luyện và lộ trình học hoặc làm. Ghi một phương án dự phòng. Có thể mô tả điều kiện của mình bằng khoảng hoặc nhận xét chung thay cho thông tin tài chính gia đình.",
+    "source": "HG12, tr. 71–72 · TQ12, tr. 55–59",
+    "rubric": "Căn cứ về nghề và nguồn (3 điểm). So sánh phù hợp và biết đặt câu hỏi kiểm chứng (3 điểm). Kế hoạch có mốc, việc làm và tiêu chí đánh giá (4 điểm). Giáo viên nhận xét."
+  },
+  "hero": {
+    "path": "assets/hg12-66-1.jpg",
+    "caption": "Hình 6.1. Sơ đồ ba bước trong quy trình hướng nghiệp. Nguồn: Tài liệu GDĐP Hà Giang cũ.",
+    "source": "HG12",
+    "pdf": 66,
+    "bbox": [
+      29.9,
+      59.0,
+      491.8,
+      356.8
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG12.6",
+      "source_activity": "HG12, PDF 61 · Mục tiêu, tình huống và số liệu lao động",
+      "target": "hg-lao-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.6",
+      "source_activity": "HG12, PDF 62 · Bản thân, tuyển dụng, ví dụ du lịch",
+      "target": "du-lich",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.6",
+      "source_activity": "HG12, PDF 63 · Yếu tố lựa chọn và mục tiêu",
+      "target": "bay-buoc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.6",
+      "source_activity": "HG12, PDF 64 · Quyết định, thực hiện, đánh giá và gốc rễ",
+      "target": "quy-trinh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.6",
+      "source_activity": "HG12, PDF 65 · Ba câu hỏi hướng nghiệp",
+      "target": "ba-cau-hoi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.6",
+      "source_activity": "HG12, PDF 66 · Sơ đồ, bài thực hành và mạng lưới đào tạo",
+      "target": "so-do-huong-nghiep",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.6",
+      "source_activity": "HG12, PDF 67 · Mô hình, số liệu đào tạo, việc làm, vốn và chiến lược",
+      "target": "hg-so-lieu-nghe",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.6",
+      "source_activity": "HG12, PDF 68 · Hỗ trợ nghề và làm việc tại địa phương/trong nước",
+      "target": "dao-tao-ho-tro",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.6",
+      "source_activity": "HG12, PDF 69 · Lao động theo hợp đồng và cử tuyển",
+      "target": "cu-tuyen",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.6",
+      "source_activity": "HG12, PDF 70 · Thông tin cử tuyển, trung cấp/cao đẳng và đại học",
+      "target": "lua-chon",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.6",
+      "source_activity": "HG12, PDF 71 · Du học, sơ đồ nghề, luyện tập và vận dụng",
+      "target": "luong-thong-tin",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.6",
+      "source_activity": "HG12, PDF 72 · Thuyết trình và phiếu kế hoạch bảy việc",
+      "target": "phieu-ke-hoach",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.4",
+      "source_activity": "TQ12, PDF 53 · Mục tiêu và trò đoán cơ sở đào tạo",
+      "target": "doan-truong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.4",
+      "source_activity": "TQ12, PDF 54 · Nguồn thống kê, chỉ tiêu đào tạo và việc làm",
+      "target": "tq-chi-tieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.4",
+      "source_activity": "TQ12, PDF 55 · Chỉ tiêu hợp đồng theo bảy địa bàn và đọc tuyển dụng",
+      "target": "tq-bang-chi-tieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.4",
+      "source_activity": "TQ12, PDF 56 · Khung tự đánh giá ba nghề",
+      "target": "khung-so-sanh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.4",
+      "source_activity": "TQ12, PDF 57 · Xếp ưu tiên và sáu bước rèn luyện",
+      "target": "sau-buoc-ren-luyen",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.4",
+      "source_activity": "TQ12, PDF 58 · Ví dụ hai nhóm kỹ năng và chọn trường",
+      "target": "thao-luan-ren-luyen",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.4",
+      "source_activity": "TQ12, PDF 59 · Ảnh trường, ví dụ ngành và xếp ưu tiên",
+      "target": "co-so",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.4",
+      "source_activity": "TQ12, PDF 60 · Bản mô tả nghề, hỏi người làm và tham quan",
+      "target": "trai-nghiem",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "additional_sources": [
+    {
+      "title": "Quyết định 2239/QĐ-TTg ngày 30/12/2021",
+      "agency": "Thủ tướng Chính phủ",
+      "url": "https://vanban.chinhphu.vn/default.aspx?docid=204883&pageid=27160",
+      "checked_at": "2026-12-01",
+      "scope": "Số hiệu, ngày và kỳ chiến lược giáo dục nghề nghiệp chính thức"
+    },
+    {
+      "title": "Nghị định 141/2020/NĐ-CP ngày 8/12/2020",
+      "agency": "Chính phủ",
+      "url": "https://vanban.chinhphu.vn/?docid=201885&pageid=27160",
+      "checked_at": "2026-12-01",
+      "scope": "Văn bản về cử tuyển được bài nguồn dẫn"
+    },
+    {
+      "title": "Kho dữ liệu Lao động việc làm",
+      "agency": "Cơ quan Thống kê Quốc gia",
+      "url": "https://portal.thongke.gov.vn/",
+      "checked_at": "2026-12-01",
+      "scope": "Đầu mối tra cứu số liệu điều tra lao động việc làm"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập chờ duyệt chuyên môn và đáp án.",
+    "Phạm vi HG12.6 là PDF 61–72. PDF 59–60 còn thuộc chủ đề 5, PDF 73 mở chủ đề 7. Phạm vi TQ12.4 được đối chiếu với bản 83 trang.",
+    "Giữ riêng số liệu năm 2020 và các mô hình đào tạo Hà Giang, chỉ tiêu 2021–2025 Tuyên Quang, mẫu ba câu hỏi, bảy bước, sáu bước và mẫu so sánh nghề.",
+    "Sách Hà Giang hướng đến phụ lục trang 75 nhưng phiếu nằm ở PDF/trang in 72. Các tuyên bố chung về lương và bảo đảm có việc làm được chuyển thành tiêu chí kiểm tra nguồn."
+  ]
+}

@@ -12,7 +12,11 @@ try {
  learning_check_csrf();if((int)($_SERVER['CONTENT_LENGTH']??0)>500000)throw new RuntimeException('Dữ liệu quá lớn.',413);
  $in=json_decode(file_get_contents('php://input'),true,32,JSON_THROW_ON_ERROR);$action=$in['action']??'';
  if($action==='practice'){
-  $root=learning_root();$f=$root.'/hoclieu/'.$key.'/practice-bank.json';if(!is_file($f))$f=$root.'/public/hoclieu/'.$key.'/practice-bank.json';$qs=json_decode(file_get_contents($f),true,512,JSON_THROW_ON_ERROR);$q=null;foreach($qs as $candidate)if($candidate['id']===($in['question']??''))$q=$candidate;if(!$q)throw new RuntimeException('Câu hỏi không hợp lệ.',422);
+  $q=null;
+  foreach(learning_practice_bank($key) as $candidate){
+   if($candidate['id']===($in['question']??'')){$q=$candidate;break;}
+  }
+  if(!$q)throw new RuntimeException('Câu hỏi không hợp lệ.',422);
   $correct=learning_same_answer($q,$in['value']??null);db()->prepare('INSERT INTO learning_practice(student_id,lesson_key,question_id,answer_json,is_correct) VALUES(?,?,?,?,?)')->execute([$u['id'],$key,$q['id'],json_encode($in['value']),$correct?1:0]);echo json_encode(['ok'=>true,'correct'=>$correct]);exit;
  }
  if(!in_array($action,['draft','submit'],true))throw new RuntimeException('Thao tác không hợp lệ.',422);

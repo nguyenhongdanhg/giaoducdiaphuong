@@ -14,4 +14,6 @@ check(json_decode(learning_answer_payload(['text'=>'Bài làm','notes'=>['x'=>'�
 try{learning_answer_payload(['text'=>str_repeat('a',30001)]);throw new Exception('Guard failed');}catch(RuntimeException $e){check($e->getCode()===422,'Length');}
 try{learning_answer_payload(['notes'=>['x'=>['injected']]]);throw new Exception('Guard failed');}catch(RuntimeException $e){check($e->getCode()===422,'Structure');}
 check(count(learning_data('l12-bdkh')['sections'])===7,'Sections');check(strlen(learning_version('l12-bdkh'))===64,'Version');
+check((learning_practice_bank('l12-bdkh')[0]['id']??null)==='q1','Legacy list practice bank');
+check((learning_practice_bank('l10-nguon-luc-phat-trien')[0]['id']??null)==='quiz-phan-biet-von','Wrapped practice bank');
 echo "PASS original preservation, grade routing, exact grading, input validation and lesson version\n";

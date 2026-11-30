@@ -1,0 +1,52 @@
+{
+  "questions": [
+    {
+      "id": "quiz-bia",
+      "type": "single",
+      "q": "Cặp tác giả và tác phẩm nào được trình bày trong bài?",
+      "options": [
+        "Lý Thừa Ân – Bảo Ninh Sùng Phúc tự bi",
+        "Nguyễn Hàng – Hương Nghiêm tự bi kí",
+        "Ngô Hoành – Phép tế lễ ở bản Minh Cầm xưa"
+      ],
+      "answer": 0,
+      "source": "TQ11, tr. 9–11",
+      "explain": "Lý Thừa Ân gắn với văn bia Bảo Ninh Sùng Phúc. Hương Nghiêm tự bi kí được nêu với Ngô Hoành."
+    },
+    {
+      "id": "quiz-the-loai",
+      "type": "multiple",
+      "q": "Dẫn chứng nào được sách xếp vào thể phú?",
+      "options": [
+        "Đại Đồng phong cảnh phú",
+        "Tịch cư ninh thể phú",
+        "Tam Ngung động phú",
+        "Thần phả Phép tế lễ ở bản Minh Cầm xưa"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "TQ11, tr. 9",
+      "explain": "Ba nhan đề đầu là các bài phú của Nguyễn Hàng. Phép tế lễ ở bản Minh Cầm xưa thuộc thần phả."
+    },
+    {
+      "id": "quiz-nguon",
+      "type": "tf",
+      "q": "Phân biệt cách đọc tư liệu và tác phẩm.",
+      "items": [
+        "Văn bia giúp tìm hiểu cả lịch sử và văn chương.",
+        "Chú thích “tán đầu khăn” giúp nhận ra người Dao trong cảnh chợ.",
+        "Một chi tiết cầu mưa trong văn bia chứng minh nghi lễ làm thay đổi thời tiết."
+      ],
+      "answer": [
+        "true",
+        "true",
+        "false"
+      ],
+      "source": "TQ11, tr. 8–14",
+      "explain": "Chi tiết cầu mưa phản ánh thực hành tín ngưỡng trong văn bản. Chú thích về khăn và minh văn là căn cứ cho hai nhận định còn lại."
+    }
+  ]
+}

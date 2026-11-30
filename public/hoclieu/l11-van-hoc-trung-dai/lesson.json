@@ -1,0 +1,506 @@
+{
+  "schema": 2,
+  "key": "l11-van-hoc-trung-dai",
+  "grade": 11,
+  "title": "Văn học trung đại Tuyên Quang",
+  "topic_id": "L11-vanhoc",
+  "category": "",
+  "subtitle": "Tìm hiểu thơ phú, bi kí và thần phả qua hiện vật và văn bản.",
+  "review_status": "editorial_review",
+  "sources": [
+    {
+      "id": "TQ11",
+      "unit": "TQ11.1",
+      "title": "Tài liệu GDĐP Tuyên Quang cũ – Lớp 11",
+      "pages": "5–16",
+      "pdf": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Khái quát nội dung, thể loại và tác giả của văn học trung đại Tuyên Quang. Đọc và phân tích một văn bản, rồi giới thiệu, khảo sát hoặc sưu tầm di sản văn học địa phương.",
+          "source": "TQ11, tr. 5"
+        },
+        {
+          "id": "bang-kwl",
+          "type": "table",
+          "head": [
+            "K · Đã biết",
+            "W · Muốn biết",
+            "L · Đã học"
+          ],
+          "rows": [
+            [
+              "Ghi nội dung, thể loại, tác giả hoặc tác phẩm đã biết.",
+              "Đặt câu hỏi để tìm hiểu thêm.",
+              "Điền sau khi học và kiểm tra lại câu hỏi của mình."
+            ]
+          ],
+          "source": "TQ11, tr. 5"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Điền cột K và W. Sau bài học, trở lại bảng và chia sẻ ít nhất một điều em ghi ở cột L.",
+          "source": "TQ11, tr. 5, 16"
+        }
+      ]
+    },
+    {
+      "id": "kham-pha",
+      "title": "2. Nội dung và thể loại",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "tong-quan",
+          "type": "p",
+          "text": "Văn học trung đại xứ Tuyên gắn với văn học dân gian, phong tục và điều kiện lịch sử địa phương, đồng thời chịu ảnh hưởng của Nho giáo và Phật giáo. Tác phẩm còn lại viết bằng chữ Hán và chữ Nôm, phân bố không đều giữa các thời kỳ. Một số tác phẩm khuyết danh, nhưng giúp tìm hiểu lịch sử ngôn ngữ, văn chương và sinh hoạt văn hoá.",
+          "source": "TQ11, tr. 6"
+        },
+        {
+          "id": "que-huong",
+          "type": "p",
+          "text": "Câu đối đền Thượng gợi cảnh núi Sâm và sông Lô. Bài từ ở đền Hạ đặt ngôi đền giữa sông Lô và núi Là, từ phong cảnh chuyển sang suy ngẫm về lòng dân. Hình ảnh núi rừng, trong đó có núi Giùm (núi Dùm), góp phần tạo sắc thái riêng của xứ Tuyên.",
+          "source": "TQ11, tr. 6–7"
+        },
+        {
+          "id": "cong-dong",
+          "type": "p",
+          "text": "Thần phả bản Minh Cầm và ngọc phả đình Thọ Vực kết nối truyền thuyết nguồn gốc với ý thức cộng đồng. Các nhân vật Cao Sơn, Quý Minh, U Sơn và Ất Sơn thể hiện lý tưởng giúp dân chống ngoại xâm. Thần phả đền Bắc Mục ca ngợi Trần Hưng Đạo. Trùng tu bi kí đền Hiệp Thuận kể lại mất mát do binh đao vào thời Đồng Khánh (1886–1888) và việc phục dựng nơi thờ.",
+          "source": "TQ11, tr. 7"
+        },
+        {
+          "id": "long-dan",
+          "type": "p",
+          "text": "Các tác phẩm đặt lòng dân, tinh thần đoàn kết và quan hệ giữa nhà vua với người dân trong suy ngẫm về vận nước. Văn bia Bảo Ninh Sùng Phúc khắc hoạ nhiều người chung sức dựng chùa. Câu đối chùa An Vinh đặt sự bền vững của đất nước bên cạnh chiều dài của đạo Phật.",
+          "source": "TQ11, tr. 8"
+        },
+        {
+          "id": "phong-tuc",
+          "type": "p",
+          "text": "Văn bia chùa Hương Nghiêm ghi lễ rằm, mùng một và tục cầu mưa, cầu nắng. Đọc chi tiết cầu mưa trong bối cảnh tín ngưỡng được tác phẩm kể lại. Phú và truyện của Nguyễn Hàng gợi các thực hành như ăn trầu, ma chay, hội lễ, ẩm thực và phép đối nhân xử thế.",
+          "source": "TQ11, tr. 8"
+        },
+        {
+          "id": "the-loai",
+          "type": "table",
+          "head": [
+            "Thể loại",
+            "Dẫn chứng và chức năng"
+          ],
+          "rows": [
+            [
+              "Bi kí",
+              "Ghi lai lịch danh lam hoặc công đức. Ví dụ Bảo Ninh Sùng Phúc tự bi, Hương Nghiêm tự bi kí, Cổ tích danh lam minh viết, Sâm Sơn Phật tự bi kí và Viên Lâm thôn Hậu bi kí."
+            ],
+            [
+              "Thi, từ, minh",
+              "Tác phẩm thơ ghi trên bia, tại đình, đền, miếu, trong thần phả hoặc ở phần kết bài bi kí. Ví dụ phần thơ sau văn xuôi của bia chùa Bảo Ninh Sùng Phúc và chùa Hương Nghiêm."
+            ],
+            [
+              "Câu đối",
+              "Ví dụ ở thành Tuyên, chùa An Vinh, đình Hồng Thái, đền Bắc Mục."
+            ],
+            [
+              "Phú",
+              "Đại Đồng phong cảnh phú, Tịch cư ninh thể phú và Tam Ngung động phú của Nguyễn Hàng được sách ghi sáng tác tại xứ Tuyên."
+            ],
+            [
+              "Sắc phong",
+              "Sắc phong ở đền Hiệp Thuận, đền Thượng, đền Cảnh Sanh, đình Minh Cầm từ các triều Lê và Nguyễn."
+            ],
+            [
+              "Đề từ",
+              "Chữ ghi ở đền, đình, chùa để đề tên hoặc niên đại, như Hiệp Thuận linh từ, Thượng Tự linh từ và An Vinh thiền tự. Các nơi khác trong sách gồm Ngọc Hội, Thác Cái, Bắc Mục, Cảnh Sanh, Quang Kiều, Ỷ La, Minh Cầm và Thọ Vực."
+            ],
+            [
+              "Thần phả, ngọc phả",
+              "Ghi chuyện các nhân vật và truyền thống thờ phụng. Ví dụ Phép tế lễ ở bản Minh Cầm xưa, Ngọc phả đình Thọ Vực."
+            ]
+          ],
+          "source": "TQ11, tr. 6–9"
+        },
+        {
+          "id": "doi-chieu-den-ha",
+          "type": "updated_evidence",
+          "title": "Đền Hạ và tên Hiệp Thuận",
+          "text": "Đền Hạ còn được gọi là đền Hiệp Thuận. Địa điểm thuộc phường Minh Xuân, tỉnh Tuyên Quang. Tên gọi của tác phẩm và địa danh lịch sử vẫn dùng khi đọc tư liệu.",
+          "source_url": "https://mytuyenquang.vn/vi/denha",
+          "source_name": "Cổng thông tin du lịch Tuyên Quang · Đền Hạ",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "id": "khoi-quat",
+          "type": "question",
+          "text": "Trình bày các nhóm đề tài chính và liệt kê các thể loại. Chọn một tác phẩm để giải thích vì sao cùng một văn bản có thể có giá trị văn chương và giá trị tư liệu.",
+          "source": "TQ11, tr. 9"
+        }
+      ]
+    },
+    {
+      "id": "tac-gia",
+      "title": "3. Tác giả và tác phẩm tiêu biểu",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "ly-thua-an",
+          "type": "p",
+          "text": "Lý Thừa Ân làm quan thời Lý, vào khoảng cuối thế kỷ XI – đầu thế kỷ XII. Bảo Ninh Sùng Phúc tự bi được viết bằng chữ Hán. Nhan đề vừa định danh ngôi chùa vừa gợi cách hiểu về giữ yên vận nước. Minh văn cho thấy quan hệ giữa triều đình, thủ lĩnh địa phương, sinh hoạt Phật giáo và việc dựng chùa.",
+          "source": "TQ11, tr. 9–10"
+        },
+        {
+          "id": "bia-bao-ninh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq11-13-1.jpg",
+              "caption": "Hình 1.1. Văn bia chùa Bảo Ninh Sùng Phúc, nguyên văn chữ Hán. Ảnh: Huy Hoàng, Báo Tuyên Quang, theo bảng nguồn ảnh.",
+              "source": "TQ11",
+              "pdf": 13,
+              "bbox": [
+                100.0,
+                179.4,
+                282.1,
+                414.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-13-2.jpg",
+              "caption": "Hình 1.2. Bản dịch văn bia chùa Bảo Ninh Sùng Phúc. Ảnh: Huy Hoàng, Báo Tuyên Quang, theo bảng nguồn ảnh.",
+              "source": "TQ11",
+              "pdf": 13,
+              "bbox": [
+                301.7,
+                178.5,
+                477.4,
+                414.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doi-chieu-van-bia",
+          "type": "updated_evidence",
+          "title": "Đối chiếu niên đại văn bia",
+          "text": "Cục Di sản văn hoá xác định niên đại năm 1107, thời Lý Nhân Tông, và cung cấp bản dịch minh văn. Cụm “1107–2014” trong sách không được đọc như hai mốc niên đại của văn bia. Chùa thuộc xã Yên Nguyên, tỉnh Tuyên Quang.",
+          "source_url": "https://dsvh.gov.vn/bia-chua-bao-ninh-sung-phuc-3042",
+          "source_name": "Cục Di sản văn hoá · Bia chùa Bảo Ninh Sùng Phúc",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "id": "ngo-hoanh",
+          "type": "p",
+          "text": "Ngô Hoành là người đỗ Tiến sĩ thời Lê theo tài liệu Các nhà khoa bảng Việt Nam được sách dẫn. Hương Nghiêm tự bi kí gợi cảnh động sâu, núi có hương thơm, dựng chùa và tạc bia với ước vọng trường tồn. Đọc ba cách biểu đạt trong sách: nguyên văn và phiên âm ở trang in 10, dịch nghĩa và dịch thơ ở trang in 11.",
+          "source": "TQ11, tr. 10–11"
+        },
+        {
+          "id": "han-va-phien-am",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq11-13-3.jpg",
+              "caption": "Văn tự chữ Hán và phiên âm của đoạn Hương Nghiêm tự bi kí trong sách.",
+              "source": "TQ11",
+              "pdf": 13,
+              "bbox": [
+                92.5,
+                563.5,
+                449.3,
+                662.5
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "nguyen-hang",
+          "type": "p",
+          "text": "Nguyễn Hàng, hiệu Nại Hiên, sống và sáng tác ở xứ Tuyên vào cuối thời Lê, đầu thời Mạc, sau về quê Xuân Lũng. Bên cạnh các bài phú Nôm, sách nêu Thiên Nam vân lục liệt truyện gồm 39 truyện về nguồn gốc dân tộc, người có công giữ nước, địa linh nhân kiệt và phong tục.",
+          "source": "TQ11, tr. 11–12"
+        },
+        {
+          "id": "nguyen-binh",
+          "type": "p",
+          "text": "Nguyễn Bính biên khảo thần phả, thần tích và ngọc phả vào thế kỷ XVI. Phép tế lễ ở bản Minh Cầm xưa kể theo hình thức truyền thuyết về Sơn Thánh và hai anh em Cao Sơn, Quý Minh thời Hùng Duệ Vương, gắn với lịch sử thờ phụng và khát vọng an cư của cộng đồng.",
+          "source": "TQ11, tr. 11–12"
+        },
+        {
+          "id": "noi-tac-gia",
+          "type": "question",
+          "text": "Kể tên các tác giả và tác phẩm tiêu biểu. Chọn hai tác phẩm ở hai thể loại để nêu cách mỗi văn bản ghi lại dấu ấn địa phương.",
+          "source": "TQ11, tr. 12"
+        }
+      ]
+    },
+    {
+      "id": "doc-hieu",
+      "title": "4. Đọc Đại Đồng phong cảnh phú",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "boi-canh",
+          "type": "p",
+          "text": "Đại Đồng thời được miêu tả thuộc phủ Yên Bình, Tuyên Quang. Sách đặt tác phẩm vào bối cảnh anh em Vũ Văn Uyên, Vũ Văn Mật cai quản địa bàn và chống nhà Mạc. Gia quốc công Vũ Văn Mật mời văn sĩ làm thơ phú. Tác phẩm theo thể quốc âm, vừa có lời ca ngợi người bảo trợ vừa khắc hoạ phong cảnh, sinh hoạt và sự phồn vinh theo góc nhìn tác giả.",
+          "source": "TQ11, tr. 12"
+        },
+        {
+          "id": "phu",
+          "type": "p",
+          "text": "Phú có thể dùng văn vần hoặc xen văn vần và văn xuôi, với vế đối để tả cảnh, kể việc hay bàn luận. Bài đọc theo bản dẫn Hoàng Xuân Hãn, Thi văn Việt Nam, NXB Sông Nhị, 1951. Mở trang in 13–15 ở Hồ sơ đối chiếu để đọc văn bản và chú giải trước khi phân tích.",
+          "source": "TQ11, tr. 13–15"
+        },
+        {
+          "id": "thien-nhien",
+          "type": "question",
+          "text": "Đọc đoạn mở. Chép vào sổ tay một số từ ngữ và hình ảnh miêu tả địa thế. Phân tích cặp hình ảnh cánh phượng và hình rồng, hoặc núi yên ngựa và thác Con Voi. Chú giải “quan toả” gợi ý thế phòng thủ.",
+          "source": "TQ11, tr. 13"
+        },
+        {
+          "id": "dinh-thu",
+          "type": "question",
+          "text": "Nhận xét cách tác giả miêu tả dinh thự, vườn hoa và con người. Liên hệ “lâu đài” với thành nhà Bầu theo chú giải. Chi tiết yên chỉ, chất dùng để trang điểm, giúp hình dung điều gì về không gian miêu tả?",
+          "source": "TQ11, tr. 13"
+        },
+        {
+          "id": "cho-va-dien-tich",
+          "type": "question",
+          "text": "Ở cảnh chợ, đọc chú thích “tán đầu khăn” để xác định cộng đồng được gợi đến. Tìm tác dụng của các chi tiết trang phục, nhịp câu và hình ảnh khách bốn phương. Ở đoạn cuối, đọc chú giải Kiền và Sư để giải thích liên hệ giữa địa thế, trật tự chính trị và hình dung về thái bình.",
+          "source": "TQ11, tr. 14–15"
+        },
+        {
+          "id": "phan-tich-phu",
+          "type": "question",
+          "text": "Đề xuất cách chia đoạn và nêu ý chính mỗi phần. Phân tích giá trị nội dung và nghệ thuật, chú ý số câu, nhịp điệu, từ ngữ và vế đối. Dùng chứng cứ từ bản đọc.",
+          "source": "TQ11, tr. 15"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "5. Luyện tập",
+      "icon": "quiz",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "so-do",
+          "type": "question",
+          "text": "Vẽ sơ đồ tư duy với ba nhánh: nội dung, thể loại, tác giả và tác phẩm. Tóm tắt nội dung và nghệ thuật của bài phú bằng một đoạn khoảng 200 chữ hoặc một sơ đồ.",
+          "source": "TQ11, tr. 15"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "6. Vận dụng",
+      "icon": "pencil",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "du-an",
+          "type": "question",
+          "text": "Chọn lập dự án giới thiệu tác giả, tác phẩm hoặc làm một bài viết, infographic hay video. Với dự án nhóm, ghi tên nhóm, thành viên, mục đích, nội dung, thời gian, việc cụ thể và phân công. Bổ sung rồi chia sẻ cột L của bảng KWL.",
+          "source": "TQ11, tr. 16"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-bia",
+      "type": "single",
+      "q": "Cặp tác giả và tác phẩm nào được trình bày trong bài?",
+      "options": [
+        "Lý Thừa Ân – Bảo Ninh Sùng Phúc tự bi",
+        "Nguyễn Hàng – Hương Nghiêm tự bi kí",
+        "Ngô Hoành – Phép tế lễ ở bản Minh Cầm xưa"
+      ],
+      "answer": 0,
+      "source": "TQ11, tr. 9–11",
+      "explain": "Lý Thừa Ân gắn với văn bia Bảo Ninh Sùng Phúc. Hương Nghiêm tự bi kí được nêu với Ngô Hoành."
+    },
+    {
+      "id": "quiz-the-loai",
+      "type": "multiple",
+      "q": "Dẫn chứng nào được sách xếp vào thể phú?",
+      "options": [
+        "Đại Đồng phong cảnh phú",
+        "Tịch cư ninh thể phú",
+        "Tam Ngung động phú",
+        "Thần phả Phép tế lễ ở bản Minh Cầm xưa"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "TQ11, tr. 9",
+      "explain": "Ba nhan đề đầu là các bài phú của Nguyễn Hàng. Phép tế lễ ở bản Minh Cầm xưa thuộc thần phả."
+    },
+    {
+      "id": "quiz-nguon",
+      "type": "tf",
+      "q": "Phân biệt cách đọc tư liệu và tác phẩm.",
+      "items": [
+        "Văn bia giúp tìm hiểu cả lịch sử và văn chương.",
+        "Chú thích “tán đầu khăn” giúp nhận ra người Dao trong cảnh chợ.",
+        "Một chi tiết cầu mưa trong văn bia chứng minh nghi lễ làm thay đổi thời tiết."
+      ],
+      "answer": [
+        "true",
+        "true",
+        "false"
+      ],
+      "source": "TQ11, tr. 8–14",
+      "explain": "Chi tiết cầu mưa phản ánh thực hành tín ngưỡng trong văn bản. Chú thích về khăn và minh văn là căn cứ cho hai nhận định còn lại."
+    }
+  ],
+  "assignment": {
+    "title": "Giới thiệu di sản văn học trung đại",
+    "prompt": "Nộp bài viết, kịch bản video, bản mô tả infographic hoặc hồ sơ dự án. Nêu thể loại, tác giả nếu xác định được, tên văn bản, chứng cứ về nội dung và nghệ thuật, trang tham khảo. Nếu làm nhóm, kèm phân công và cột L của bảng KWL.",
+    "source": "TQ11, tr. 15–16",
+    "rubric": "Thông tin và căn cứ văn bản (4 điểm). Phân tích nội dung, nghệ thuật và liên hệ bối cảnh (4 điểm). Trình bày và ghi nguồn (2 điểm). Giáo viên nhận xét và đánh giá."
+  },
+  "hero": {
+    "path": "assets/tq11-13-1.jpg",
+    "caption": "Hình 1.1. Văn bia chùa Bảo Ninh Sùng Phúc, nguyên văn chữ Hán. Ảnh: Huy Hoàng, Báo Tuyên Quang, theo bảng nguồn ảnh.",
+    "source": "TQ11",
+    "pdf": 13,
+    "bbox": [
+      100.0,
+      179.4,
+      282.1,
+      414.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ11.1",
+      "source_activity": "TQ11, PDF 8 · Mục tiêu và bảng KWL",
+      "target": "bang-kwl",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.1",
+      "source_activity": "TQ11, PDF 9 · Đặc điểm, chữ viết, cảnh núi sông",
+      "target": "tong-quan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.1",
+      "source_activity": "TQ11, PDF 10 · Thiên nhiên, đoàn kết và nhân vật trong thần phả",
+      "target": "cong-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.1",
+      "source_activity": "TQ11, PDF 11 · Lòng dân, phong tục, tín ngưỡng và bi kí",
+      "target": "long-dan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.1",
+      "source_activity": "TQ11, PDF 12 · Thể loại, câu hỏi và Lý Thừa Ân",
+      "target": "the-loai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.1",
+      "source_activity": "TQ11, PDF 13 · Ảnh bia, bản dịch, Ngô Hoành và phiên âm",
+      "target": "bia-bao-ninh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.1",
+      "source_activity": "TQ11, PDF 14 · Dịch thơ, Nguyễn Hàng, Nguyễn Bính",
+      "target": "nguyen-hang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.1",
+      "source_activity": "TQ11, PDF 15 · Bối cảnh Đại Đồng và tác phẩm",
+      "target": "boi-canh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.1",
+      "source_activity": "TQ11, PDF 16 · Đọc địa thế, dinh thự và chú giải",
+      "target": "dinh-thu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.1",
+      "source_activity": "TQ11, PDF 17 · Cảnh chợ, người Dao và điển Chu Dịch",
+      "target": "cho-va-dien-tich",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.1",
+      "source_activity": "TQ11, PDF 18 · Kết bài, bốn câu đọc hiểu và hai bài luyện",
+      "target": "phan-tich-phu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.1",
+      "source_activity": "TQ11, PDF 19 · Kế hoạch nhóm, sản phẩm tự chọn và cột L",
+      "target": "du-an",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "additional_sources": [
+    {
+      "title": "Bia chùa Bảo Ninh Sùng Phúc",
+      "agency": "Cục Di sản văn hoá",
+      "url": "https://dsvh.gov.vn/bia-chua-bao-ninh-sung-phuc-3042",
+      "checked_at": "2026-12-01",
+      "scope": "Niên đại, hiện vật, nơi lưu giữ và bản dịch minh văn"
+    },
+    {
+      "title": "Nghị quyết 1684/NQ-UBTVQH15",
+      "agency": "Ủy ban Thường vụ Quốc hội",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+      "checked_at": "2026-12-01",
+      "scope": "Khoản 18, 106 Điều 1 về Yên Nguyên và Minh Xuân"
+    },
+    {
+      "title": "Đền Hạ",
+      "agency": "Cổng thông tin du lịch Tuyên Quang",
+      "url": "https://mytuyenquang.vn/vi/denha",
+      "checked_at": "2026-12-01",
+      "scope": "Tên gọi khác và địa chỉ di tích"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập chờ duyệt chuyên môn và đáp án.",
+    "Đã so sánh OCR với scan ở các chỗ tên riêng và chú giải. Bản đọc, phiên âm, dịch nghĩa, dịch thơ và chú giải đầy đủ mở ở các trang đối chiếu.",
+    "Số lượng bảo vật trong sách thiếu mốc thống kê. Giữ danh hiệu của hiện vật với nguồn đối chiếu. Chi tiết nhuận bút và nhận định “đầu tiên” về Nguyễn Hàng cần khảo cứu thêm nên không dùng làm đáp án."
+  ]
+}

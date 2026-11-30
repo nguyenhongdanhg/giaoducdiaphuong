@@ -1,0 +1,82 @@
+{
+  "items": [
+    {
+      "path": "assets/hg12-15-1.jpg",
+      "caption": "Hình 2.1. Đồi chè Shan Tuyết ở Hà Giang.",
+      "source": "HG12",
+      "pdf": 15,
+      "bbox": [
+        276.7,
+        402.4,
+        491.7,
+        550.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-16-1.jpg",
+      "caption": "Hình 2.2. Gạo Già Dui Xín Mần.",
+      "source": "HG12",
+      "pdf": 16,
+      "bbox": [
+        65.9,
+        528.7,
+        277.8,
+        666.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-16-2.jpg",
+      "caption": "Hình 2.3. Cam sành Hà Giang.",
+      "source": "HG12",
+      "pdf": 16,
+      "bbox": [
+        301.0,
+        528.7,
+        490.4,
+        667.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-17-1.jpg",
+      "caption": "Hình 2.4. Hồng không hạt Quản Bạ.",
+      "source": "HG12",
+      "pdf": 17,
+      "bbox": [
+        132.3,
+        65.2,
+        417.2,
+        266.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-16-3.jpg",
+      "caption": "Hình 2.5. Du lịch trên hẻm Tu Sản.",
+      "source": "HG12",
+      "pdf": 16,
+      "bbox": [
+        291.7,
+        147.2,
+        490.0,
+        294.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-20-1.jpg",
+      "caption": "Hình 2.6. Khánh thành đường giao thông nông thôn tại xã Ngam La, huyện Yên Minh theo sách. Dự án do Chương trình Phát triển Liên Hợp Quốc tại Việt Nam tài trợ.",
+      "source": "HG12",
+      "pdf": 20,
+      "bbox": [
+        65.2,
+        220.8,
+        490.4,
+        486.1
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

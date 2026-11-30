@@ -1,0 +1,43 @@
+{
+  "items": [
+    {
+      "path": "assets/hg11-08-1.svg",
+      "caption": "Hình 1.1. Làng Mông trên Cao nguyên đá Đồng Văn. Nguồn ảnh: Tác giả sách.",
+      "source": "HG11",
+      "pdf": 8,
+      "bbox": [
+        204.5,
+        79.4,
+        476.7,
+        283.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-11-1.svg",
+      "caption": "Hình 1.2. Làng người La Chí, thôn Na Léng, xã Bản Phùng, huyện Hoàng Su Phì theo sách (địa bàn xã Bản Phùng nay thuộc xã Bản Máy). Ảnh: Chu Việt Bắc.",
+      "source": "HG11",
+      "pdf": 11,
+      "bbox": [
+        206.7,
+        384.1,
+        490.9,
+        604.3
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-15-1.svg",
+      "caption": "Mẫu minh hoạ cho hoạt động làm poster. Sách không ghi nguồn riêng tại hình.",
+      "source": "HG11",
+      "pdf": 15,
+      "bbox": [
+        216.9,
+        184.5,
+        491.2,
+        420.8
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

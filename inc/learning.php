@@ -32,6 +32,17 @@ function learning_assignment(array $u,string $key): ?array {
  $l=digital_lesson($key);if(!$l||$u['role']!=='student'||(int)$u['grade']!==$l['grade'])return null;
  $s=db()->prepare('SELECT * FROM learning_assignments WHERE class_id=? AND lesson_key=? AND active=1');$s->execute([$u['class_id'],$key]);return $s->fetch()?:null;
 }
+/** Both textbook-style question banks and older standalone banks share this reader. */
+function learning_practice_bank(string $key): array {
+ if(!digital_lesson($key))throw new RuntimeException('Không có bài học.',404);
+ $root=learning_root();
+ $file=$root.'/hoclieu/'.$key.'/practice-bank.json';
+ if(!is_file($file))$file=$root.'/public/hoclieu/'.$key.'/practice-bank.json';
+ $bank=json_decode(file_get_contents($file),true,512,JSON_THROW_ON_ERROR);
+ $questions=$bank['questions']??$bank;
+ if(!is_array($questions)||!array_is_list($questions))throw new UnexpectedValueException('Sai định dạng ngân hàng câu hỏi.');
+ return $questions;
+}
 function learning_same_answer(array $q,$v): bool {
  if($q['type']==='multiple'){if(!is_array($v))return false;$a=$q['answer'];sort($a);$v=array_values(array_unique($v,SORT_REGULAR));sort($v);return $v===$a;}
  return $v===$q['answer'];

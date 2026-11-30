@@ -1,0 +1,64 @@
+{
+  "questions": [
+    {
+      "id": "quiz-lang",
+      "type": "multiple",
+      "q": "Dấu hiệu nào được dùng để nhận diện làng trong bài?",
+      "options": [
+        "Không gian cư trú và sản xuất chung",
+        "Các quan hệ gắn bó giữa cư dân",
+        "Mọi cư dân đều phải thuộc cùng một dòng họ",
+        "Địa danh làng phải trùng tên xã"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG11, tr. 7–8",
+      "explain": "Làng được nhận diện qua địa vực và quan hệ cộng đồng. Một làng có thể có nhiều dòng họ."
+    },
+    {
+      "id": "quiz-con-so",
+      "type": "single",
+      "q": "Số 193 trong số liệu Hà Giang năm 2023 chỉ đối tượng nào?",
+      "options": [
+        "Đơn vị hành chính cấp xã",
+        "Riêng số xã",
+        "Thôn và tổ dân phố"
+      ],
+      "answer": 0,
+      "source": "HG11, tr. 8",
+      "explain": "193 gồm 175 xã, 5 phường và 13 thị trấn trong phạm vi tỉnh tại năm 2023."
+    },
+    {
+      "id": "quiz-tu-lieu",
+      "type": "tf",
+      "q": "Phân biệt hai mốc tư liệu.",
+      "items": [
+        "Mốc Phùng Nguyên được dùng để nói về hình thành cộng đồng công xã nông thôn.",
+        "Mốc 907 trong tư liệu nói về tổ chức hành chính xã.",
+        "Hai tư liệu cùng xác định một năm ra đời của mọi làng."
+      ],
+      "answer": [
+        "true",
+        "true",
+        "false"
+      ],
+      "source": "HG11, tr. 9–10",
+      "explain": "Một mốc nói về hình thành cộng đồng cư trú, mốc còn lại nói về tổ chức hành chính."
+    },
+    {
+      "id": "quiz-phan-loai",
+      "type": "single",
+      "q": "Hoạt động chạm bạc và làm giấy bản là dẫn chứng cho tiêu chí phân loại nào trong bài?",
+      "options": [
+        "Địa vực",
+        "Nghề nghiệp và sở thích",
+        "Huyết thống"
+      ],
+      "answer": 1,
+      "source": "HG11, tr. 12",
+      "explain": "Dẫn chứng này minh hoạ cách phân loại theo nghề thủ công. Cùng làng vẫn có thể được tìm hiểu theo tiêu chí khác."
+    }
+  ]
+}

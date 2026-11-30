@@ -1,0 +1,521 @@
+{
+  "schema": 2,
+  "key": "l12-bac-ho-ha-giang",
+  "grade": 12,
+  "title": "Bác Hồ với Hà Giang",
+  "topic_id": "L12-bacHo",
+  "category": "",
+  "subtitle": "Từ những lá thư trong kháng chiến đến chuyến thăm tháng 3/1961 và các di tích lưu niệm.",
+  "review_status": "editorial_review",
+  "sources": [
+    {
+      "id": "HG12",
+      "unit": "HG12.1",
+      "title": "Tài liệu GDĐP Hà Giang cũ – Lớp 12",
+      "pages": "5–13",
+      "pdf": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Trình bày bối cảnh, hoạt động và ý nghĩa chuyến thăm tháng 3/1961. Phân tích những lời căn dặn dành cho cán bộ và đồng bào. Liên hệ với rèn luyện và hoạt động xây dựng, bảo vệ quê hương.",
+          "source": "HG12, tr. 5"
+        },
+        {
+          "id": "ban-ve",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg12-05-1.jpg",
+              "caption": "Hình 1.1. Bản vẽ tổng thể trong hoạt động mở đầu. Chưa xác định tác giả bản vẽ.",
+              "source": "HG12",
+              "pdf": 5,
+              "bbox": [
+                123.9,
+                492.3,
+                431.9,
+                681.4
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Quan sát bản vẽ. Theo em, bản vẽ thể hiện công trình nào? Công trình gắn với sự kiện gì và sự kiện có ý nghĩa như thế nào đối với đồng bào Hà Giang?",
+          "source": "HG12, tr. 5"
+        }
+      ]
+    },
+    {
+      "id": "kham-pha",
+      "title": "2. Những lá thư trong kháng chiến",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "thu-khang-chien",
+          "type": "p",
+          "text": "Tháng 7/1949, Chủ tịch Hồ Chí Minh gửi thư vận động đồng bào xã Vô Điếm, huyện Bắc Quang, góp lương thực hỗ trợ chiến sĩ. Ngày 1/5/1950, Người gửi thư khen đồng bào Thượng Lũng, Xuân Quang, Tiên Yên và Bằng Lang vì những đóng góp cho kháng chiến. Thư thứ hai ghi hai tên lịch sử Thượng Lũng và Xuân Quang mà sách liên hệ lần lượt với Vĩ Thượng và Xuân Giang trước sắp xếp năm 2025.",
+          "source": "HG12, tr. 6"
+        },
+        {
+          "id": "anh-thu",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg12-06-1.jpg",
+              "caption": "Hình 1.2. Thư của Chủ tịch Hồ Chí Minh gửi đồng bào xã Vô Điếm, huyện Bắc Quang, tháng 7/1949. Mục nguồn ảnh ghi Thư viện Quốc gia Việt Nam ở số hình 1.3, cần xác minh trước khi gán cho hình 1.2.",
+              "source": "HG12",
+              "pdf": 6,
+              "bbox": [
+                290.4,
+                266.6,
+                490.5,
+                440.1
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doi-chieu-thu",
+          "type": "updated_evidence",
+          "title": "Đối chiếu tên địa bàn trong thư",
+          "text": "Các địa bàn xã Vô Điếm và Vĩ Thượng trước sắp xếp nay lần lượt thuộc xã Bằng Hành và xã Tiên Yên. Xuân Giang và Bằng Lang là tên của các xã mới sau khi sắp xếp, với phạm vi được quy định tại các khoản 87 và 88 Điều 1.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Ủy ban Thường vụ Quốc hội · Nghị quyết 1684/NQ-UBTVQH15",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "id": "doc-thu",
+          "type": "question",
+          "text": "Tìm đọc thư khen bốn xã năm 1950. Chi tiết nào thể hiện cách Bác động viên đồng bào và thái độ của Người với đóng góp của nhân dân?",
+          "source": "HG12, tr. 6"
+        }
+      ]
+    },
+    {
+      "id": "chuyen-tham",
+      "title": "3. Chuyến thăm tháng 3/1961",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "boi-canh",
+          "type": "p",
+          "text": "Sau chiến thắng Điện Biên Phủ, Hà Giang đối mặt với giao thông cách trở, hạ tầng thiếu thốn và sản xuất nông nghiệp năng suất thấp. Tháng 3/1961, Đại hội Đảng bộ lần thứ III và Đại hội sản xuất đề ra nhiệm vụ phát triển địa phương. Nhân dân, thanh niên xung phong và dân công từ Khu tự trị Việt Bắc, Hải Hưng và Nam Định đang mở tuyến Hà Giang – Đồng Văn, còn gọi là Con đường Hạnh Phúc. Tên địa bàn trong đoạn này theo cách ghi của tài liệu nguồn.",
+          "source": "HG12, tr. 6–7"
+        },
+        {
+          "id": "hoi-boi-canh",
+          "type": "question",
+          "text": "Những nhiệm vụ và khó khăn nào của địa phương tạo nên bối cảnh chuyến thăm?",
+          "source": "HG12, tr. 7"
+        },
+        {
+          "id": "lich-trinh",
+          "type": "p",
+          "text": "Trưa 26/3, đoàn đến Hà Giang, đi từ khu vực Cầu Mè về trụ sở Tỉnh uỷ. Tối cùng ngày, Bác gặp đại biểu dự các đại hội, căn dặn cán bộ và đảng viên bốn điều theo sách. Sáng 27/3, Người gặp hơn một vạn cán bộ, chiến sĩ và đồng bào tại sân vận động thị xã, ghi nhận đóng góp và căn dặn tám điều. Bác cùng lãnh đạo tỉnh trồng cây đại lưu niệm trước trụ sở Tỉnh uỷ.",
+          "source": "HG12, tr. 7–8"
+        },
+        {
+          "id": "anh-hoat-dong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg12-07-1.jpg",
+              "caption": "Hình 1.4. Bác Hồ nói chuyện với đại biểu dự Đại hội Đảng bộ và Đại hội thi đua sản xuất tỉnh Hà Giang. Nguồn ảnh: Báo Quân đội Nhân dân.",
+              "source": "HG12",
+              "pdf": 7,
+              "bbox": [
+                248.6,
+                493.5,
+                490.5,
+                649.4
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg12-08-1.jpg",
+              "caption": "Hình 1.5. Cây đại lưu niệm dịp Bác Hồ thăm Hà Giang năm 1961. Nguồn ảnh: Báo Hà Giang điện tử.",
+              "source": "HG12",
+              "pdf": 8,
+              "bbox": [
+                240.4,
+                64.5,
+                505.4,
+                287.6
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg12-10-1.jpg",
+              "caption": "Hình 1.6. Bác Hồ nói chuyện với đồng bào tại sân vận động trung tâm, tháng 3/1961. Nguồn ảnh: Cổng thông tin điện tử Ban Tuyên giáo Tỉnh uỷ Hà Giang.",
+              "source": "HG12",
+              "pdf": 10,
+              "bbox": [
+                100.9,
+                273.0,
+                450.7,
+                473.7
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "tam-loi",
+          "type": "table",
+          "head": [
+            "Nhóm",
+            "Nội dung lời căn dặn tóm lược"
+          ],
+          "rows": [
+            [
+              "1",
+              "Đoàn kết các dân tộc và giúp đỡ nhau."
+            ],
+            [
+              "2",
+              "Tăng gia sản xuất, thực hành tiết kiệm."
+            ],
+            [
+              "3",
+              "Bảo đảm nước, phân bón và cải tiến nông cụ."
+            ],
+            [
+              "4",
+              "Phát triển chăn nuôi, tận dụng nguồn phân bón."
+            ],
+            [
+              "5",
+              "Bảo vệ và trồng rừng, trồng cây ăn quả và cây làm thuốc."
+            ],
+            [
+              "6",
+              "Giữ vệ sinh ăn, uống, mặc và ở để bảo vệ sức khoẻ."
+            ],
+            [
+              "7",
+              "Xoá mù chữ, học đọc và học viết."
+            ],
+            [
+              "8",
+              "Giúp đỡ đồng bào vùng cao. Cán bộ, đảng viên, đoàn viên củng cố tổ chức cơ sở, gương mẫu, phục vụ nhân dân và chống tham ô, lãng phí, quan liêu, mệnh lệnh."
+            ]
+          ],
+          "source": "HG12, tr. 8–9"
+        },
+        {
+          "id": "y-nghia",
+          "type": "p",
+          "text": "Chuyến thăm thể hiện sự quan tâm đối với đồng bào miền núi, khích lệ tinh thần đoàn kết và nhấn mạnh vai trò của người dân. Những lời căn dặn kết nối các việc làm cụ thể trong sản xuất, vệ sinh, học tập và phục vụ cộng đồng với công cuộc xây dựng miền Bắc và thống nhất đất nước.",
+          "source": "HG12, tr. 8–9"
+        },
+        {
+          "id": "nhan-chung",
+          "type": "question",
+          "text": "Sưu tầm một câu chuyện của người từng tham gia đón Bác. Lập kế hoạch và bộ câu hỏi để phỏng vấn hoặc để phân tích một lời kể đã công bố. Ghi nguồn và xin đồng ý trước khi ghi âm hay chia sẻ thông tin cá nhân.",
+          "source": "HG12, tr. 9"
+        },
+        {
+          "id": "loi-can-dan",
+          "type": "question",
+          "text": "Trình bày những lời căn dặn có trong tư liệu, giải thích ý nghĩa trong hoàn cảnh lúc đó và đề xuất việc em có thể rèn luyện. Phân biệt buổi gặp đại biểu 26/3 và buổi nói chuyện sáng 27/3.",
+          "source": "HG12, tr. 9–10"
+        }
+      ]
+    },
+    {
+      "id": "di-tich",
+      "title": "4. Kỳ Đài và cụm tượng đài",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "ky-dai",
+          "type": "p",
+          "text": "Trước năm 1959, địa điểm Kỳ Đài là khoảng đất sinh hoạt văn hoá và thể thao. Công trình xây năm 1959, diện tích sách ghi 113 m². Kỳ Đài được xếp hạng di tích lịch sử quốc gia năm 1993 theo sách. Quảng trường 26/3 được khởi công ngày 30/3/2001 trên nền sân trước đây. Không gian lưu giữ tư liệu về cuộc gặp, đồng thời phục vụ sinh hoạt cộng đồng và giáo dục truyền thống.",
+          "source": "HG12, tr. 10–11"
+        },
+        {
+          "id": "anh-ky-dai",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg12-11-1.jpg",
+              "caption": "Hình 1.7. Di tích Kỳ Đài ở thời điểm chụp. Chưa xác định nguồn ảnh riêng.",
+              "source": "HG12",
+              "pdf": 11,
+              "bbox": [
+                275.0,
+                63.1,
+                491.3,
+                216.1
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doi-chieu-ky-dai",
+          "type": "updated_evidence",
+          "title": "Mốc cuộc gặp tại sân vận động và địa chỉ di tích",
+          "text": "Bài viết của Sở Tài chính ghi buổi nói chuyện tại sân vận động là sáng 27/3/1961 và xác định Quảng trường 26/3 ở phường Hà Giang 1, tỉnh Tuyên Quang. Mốc 27/1/1961 ở đoạn cuối trang 10 của sách khác với đoạn đầu trang và tài liệu đối chiếu.",
+          "source_url": "https://sotaichinh.tuyenquang.gov.vn/DetailView/7991/44/Dau-an-lich-su-mua-xuan-nam-1961-Bac-Ho-len-tham-Ha-Giang-va-8-loi-can-dan-thieng-lieng.html",
+          "source_name": "Sở Tài chính tỉnh Tuyên Quang · Dấu ấn lịch sử mùa xuân năm 1961",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "id": "ky-dai-hoat-dong",
+          "type": "question",
+          "text": "Kể lại một hoạt động em từng tham gia tại Kỳ Đài hoặc tìm hiểu một hoạt động qua tư liệu. Sưu tầm ảnh nếu có quyền sử dụng và ghi chú thời điểm, người chụp.",
+          "source": "HG12, tr. 11"
+        },
+        {
+          "id": "tuong-dai",
+          "type": "p",
+          "text": "Nhà điêu khắc Nguyễn Phú Cường sáng tác, Công ty Mỹ thuật Trung ương thi công. Sách ghi công trình dùng đá núi Nhồi và có thợ đá Ninh Vân tham gia, khởi công 24/2/2005, hoàn thành 28/8/2005 và khánh thành dịp Quốc khánh 2/9/2005. Cụm tượng cao 11,7 m có bảy nhân vật. Bác Hồ ở giữa, quanh Người có hai em bé, một cô gái Tày, một cô công nhân, một anh bộ đội và một anh cán bộ.",
+          "source": "HG12, tr. 11–12"
+        },
+        {
+          "id": "anh-tuong-dai",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg12-12-1.jpg",
+              "caption": "Hình 1.8. Cụm tượng đài Bác Hồ với đồng bào các dân tộc Hà Giang tại Quảng trường 26/3. Chưa xác định nguồn ảnh riêng.",
+              "source": "HG12",
+              "pdf": 12,
+              "bbox": [
+                149.9,
+                492.5,
+                419.8,
+                682.3
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "nghe-thuat",
+          "type": "p",
+          "text": "Nhóm tượng dùng dáng đứng, cử chỉ và hướng nhìn để gợi sự gần gũi, tin cậy và đoàn kết. Công trình tưởng niệm chuyến thăm tháng 3/1961. Đặt công trình trong không gian quảng trường giúp liên hệ bố cục nghệ thuật với ký ức địa phương.",
+          "source": "HG12, tr. 12"
+        },
+        {
+          "id": "quan-sat-tuong",
+          "type": "question",
+          "text": "Mô tả bố cục và nhân vật trong hình 1.8, rồi giải thích ý nghĩa lịch sử, nghệ thuật qua hai chi tiết em quan sát.",
+          "source": "HG12, tr. 13"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "5. Luyện tập có thảo luận",
+      "icon": "quiz",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "bai-luyen",
+          "type": "question",
+          "text": "Mô tả kiến trúc Kỳ Đài qua ảnh. Đóng vai người tham gia đón Bác để viết thư bày tỏ suy nghĩ về chuyến thăm và lời căn dặn. Rút ra một bài học cho hiện nay, kèm ví dụ cụ thể.",
+          "source": "HG12, tr. 13"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "6. Vận dụng",
+      "icon": "pencil",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "ke-hoach",
+          "type": "question",
+          "text": "Chọn một trong hai nhiệm vụ. Lập kế hoạch tưởng nhớ Bác ở trường, với kể chuyện, ca hát, giới thiệu di tích và trò chơi giáo dục. Hoặc xây dựng chương trình cải thiện đời sống tại trường, khu dân cư hay thôn bản dựa trên 3–5 lời căn dặn. Nêu việc làm, người thực hiện và cách xem xét kết quả.",
+          "source": "HG12, tr. 13"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-buoi-gap",
+      "type": "single",
+      "q": "Hoạt động nào diễn ra sáng 27/3/1961?",
+      "options": [
+        "Nói chuyện với đồng bào tại sân vận động thị xã",
+        "Viết thư gửi xã Vô Điếm",
+        "Khánh thành cụm tượng đài"
+      ],
+      "answer": 0,
+      "source": "HG12, tr. 7–8",
+      "explain": "Thư Vô Điếm năm 1949. Cụm tượng đài khánh thành năm 2005."
+    },
+    {
+      "id": "quiz-bao-ve-rung",
+      "type": "multiple",
+      "q": "Những việc nào xuất hiện trong nhóm lời căn dặn về môi trường và sức khoẻ?",
+      "options": [
+        "Bảo vệ và trồng rừng",
+        "Giữ vệ sinh ăn, uống và nơi ở",
+        "Mở đường sắt",
+        "Xây cụm tượng đài"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG12, tr. 8–9",
+      "explain": "Trồng cây và giữ vệ sinh là hai nhóm nội dung trong buổi nói chuyện."
+    },
+    {
+      "id": "quiz-thoi-diem",
+      "type": "tf",
+      "q": "Phân biệt sự kiện và công trình lưu niệm.",
+      "items": [
+        "Thư khen bốn xã thuộc thời kháng chiến chống Pháp.",
+        "Cụm tượng đài hoàn thành trước chuyến thăm.",
+        "Người dân dùng Quảng trường 26/3 làm không gian sinh hoạt cộng đồng."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "true"
+      ],
+      "source": "HG12, tr. 6–12",
+      "explain": "Lá thư có mốc 1950, cuộc gặp năm 1961, cụm tượng hoàn thành năm 2005."
+    }
+  ],
+  "assignment": {
+    "title": "Kế hoạch hoạt động cộng đồng",
+    "prompt": "Nộp một trong hai kế hoạch ở mục Vận dụng. Nêu mục đích, nội dung, nguồn lịch sử, phân công, thời gian và cách ghi nhận kết quả. Nếu chọn chương trình hành động, giải thích 3–5 lời căn dặn gắn với việc làm cụ thể.",
+    "source": "HG12, tr. 13",
+    "rubric": "Căn cứ lịch sử và phạm vi chính xác (4 điểm). Kế hoạch khả thi và giải thích được liên hệ với nguồn (4 điểm). Trình bày và ghi nguồn rõ (2 điểm). Giáo viên đánh giá."
+  },
+  "hero": {
+    "path": "assets/hg12-12-1.jpg",
+    "caption": "Hình 1.8. Cụm tượng đài Bác Hồ với đồng bào các dân tộc Hà Giang tại Quảng trường 26/3. Chưa xác định nguồn ảnh riêng.",
+    "source": "HG12",
+    "pdf": 12,
+    "bbox": [
+      149.9,
+      492.5,
+      419.8,
+      682.3
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG12.1",
+      "source_activity": "HG12, tr. 5 · Mục tiêu, bản vẽ và câu hỏi mở đầu",
+      "target": "ban-ve",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.1",
+      "source_activity": "HG12, tr. 6 · Hai lá thư, ảnh và tìm đọc thư khen",
+      "target": "doc-thu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.1",
+      "source_activity": "HG12, tr. 7 · Bối cảnh, hành trình, buổi gặp tối 26 và sáng 27",
+      "target": "lich-trinh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.1",
+      "source_activity": "HG12, tr. 8 · Cây đại, bảy lời trong đoạn đầu và bối cảnh thực hiện",
+      "target": "tam-loi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.1",
+      "source_activity": "HG12, tr. 9 · Lời thứ tám, phỏng vấn và ý nghĩa chuyến thăm",
+      "target": "nhan-chung",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.1",
+      "source_activity": "HG12, tr. 10 · Câu hỏi vận dụng lời dạy, Kỳ Đài và ảnh cuộc gặp",
+      "target": "ky-dai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.1",
+      "source_activity": "HG12, tr. 11 · Xếp hạng, quảng trường, hoạt động và khởi công tượng đài",
+      "target": "tuong-dai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.1",
+      "source_activity": "HG12, tr. 12 · Bố cục, ý nghĩa nghệ thuật và ảnh cụm tượng",
+      "target": "anh-tuong-dai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.1",
+      "source_activity": "HG12, tr. 13 · Bài tập kiến trúc, thư, liên hệ và hai lựa chọn vận dụng",
+      "target": "ke-hoach",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "additional_sources": [
+    {
+      "title": "Nghị quyết 1684/NQ-UBTVQH15",
+      "agency": "Ủy ban Thường vụ Quốc hội",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+      "checked_at": "2026-12-01",
+      "scope": "Khoản 81, 86, 87, 88 và 110 Điều 1"
+    },
+    {
+      "title": "Dấu ấn lịch sử mùa xuân năm 1961",
+      "agency": "Sở Tài chính tỉnh Tuyên Quang",
+      "url": "https://sotaichinh.tuyenquang.gov.vn/DetailView/7991/44/Dau-an-lich-su-mua-xuan-nam-1961-Bac-Ho-len-tham-Ha-Giang-va-8-loi-can-dan-thieng-lieng.html",
+      "checked_at": "2026-12-01",
+      "scope": "Thời điểm cuộc gặp và địa chỉ Quảng trường 26/3"
+    },
+    {
+      "title": "Mục lục Hồ Chí Minh Toàn tập, tập 6",
+      "agency": "Thư viện Trung tâm, Đại học Quốc gia TP. Hồ Chí Minh",
+      "url": "https://tulieuhochiminh.vnulib.edu.vn/bitstream/VNUHCM/14107/2/b13611203.pdf",
+      "checked_at": "2026-12-01",
+      "scope": "Mục lục xác định tên, ngày 1/5/1950 và vị trí thư tại trang in 352"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập chờ duyệt chuyên môn và đáp án.",
+    "Trang 10 có hai mốc khác nhau về buổi nói chuyện. Đối chiếu nguồn chính thức để ghi mốc sáng 27/3/1961. Mốc 26/3 là ngày đoàn lên đến Hà Giang.",
+    "Nguồn ảnh cuối sách ghi số 1.3 trong khi hình lá thư ở trang 6 mang số 1.2. Cần giáo viên xác minh quy chiếu trước khi gán xuất xứ.",
+    "Sách nhắc bốn điều tại buổi tối nhưng không chép đủ tại bài. Tách khỏi tám lời căn dặn được dẫn ở trang 8–9."
+  ]
+}

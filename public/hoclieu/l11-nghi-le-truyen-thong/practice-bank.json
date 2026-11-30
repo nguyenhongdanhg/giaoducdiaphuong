@@ -1,0 +1,69 @@
+{
+  "questions": [
+    {
+      "id": "quiz-quan-lang",
+      "type": "single",
+      "q": "Hát Quan làng trong đoạn đọc minh hoạ điều gì?",
+      "options": [
+        "Đối đáp giữa đại diện hai họ gắn với các chặng của lễ cưới",
+        "Lời mời thần rừng trong lễ của người Phù Lá",
+        "Trống đồng trong phần lễ tiễn tổ tiên"
+      ],
+      "answer": 0,
+      "source": "HG11, tr. 21–22",
+      "explain": "Người hát quan làng đối đáp trong các cung đoạn đón, nộp và đưa dâu."
+    },
+    {
+      "id": "quiz-gia-tri",
+      "type": "multiple",
+      "q": "Giá trị nào được bài nêu khi phân tích nghi lễ?",
+      "options": [
+        "Tưởng nhớ tổ tiên",
+        "Gắn kết gia đình và cộng đồng",
+        "Gìn giữ lời hát và nghệ thuật ứng xử",
+        "Áp dụng mọi điều kiêng như nghĩa vụ của tất cả học sinh"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG11, tr. 24, 28–30",
+      "explain": "Tư liệu dùng nghi lễ để tìm hiểu cội nguồn, gắn kết và bảo tồn cách thể hiện văn hoá."
+    },
+    {
+      "id": "quiz-lien-he-rung",
+      "type": "tf",
+      "q": "Đọc thông tin lễ cúng rừng trong bài.",
+      "items": [
+        "Sách phân biệt rừng thiêng và rừng trồng.",
+        "Sau phần lễ có việc nhắc quy ước bảo vệ rừng.",
+        "Ví dụ trong sách đủ để khẳng định mọi cộng đồng người Phù Lá thực hành giống nhau."
+      ],
+      "answer": [
+        "true",
+        "true",
+        "false"
+      ],
+      "source": "HG11, tr. 24–28",
+      "explain": "Bài mô tả các trường hợp cụ thể, với hương ước và sinh hoạt của cộng đồng."
+    },
+    {
+      "id": "quiz-ba-phan-to-tien",
+      "type": "order",
+      "q": "Sắp xếp ba phần của lễ cúng tổ tiên trong sơ đồ.",
+      "items": [
+        "Tiễn đưa",
+        "Hiến tế",
+        "Tưởng nhớ"
+      ],
+      "answer": [
+        "1",
+        "2",
+        "0"
+      ],
+      "source": "HG11, tr. 23–24",
+      "explain": "Phần đầu mời tổ tiên, tiếp đến lễ tưởng nhớ, sau cùng là tiễn đưa."
+    }
+  ]
+}

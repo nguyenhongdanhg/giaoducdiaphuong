@@ -1,0 +1,67 @@
+{
+  "questions": [
+    {
+      "id": "quiz-doc-chi-tieu",
+      "type": "single",
+      "q": "Bảng 2.500 người trong TQ12 được dùng thế nào?",
+      "options": [
+        "Chỉ tiêu đi làm việc ở nước ngoài theo hợp đồng giai đoạn 2021–2025",
+        "Kết quả thực hiện toàn tỉnh sau sắp xếp",
+        "Số người đã được tuyển năm 2025"
+      ],
+      "answer": 0,
+      "source": "TQ12, tr. 54",
+      "explain": "Đây là mục tiêu của kế hoạch trong địa bàn và giai đoạn nguồn."
+    },
+    {
+      "id": "quiz-chon-co-so",
+      "type": "multiple",
+      "q": "Những thông tin nào giúp so sánh cơ sở đào tạo?",
+      "options": [
+        "Trình độ và chương trình đào tạo",
+        "Học phí, học bổng và điều kiện tuyển sinh",
+        "Màu của tờ quảng cáo tuyển sinh"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "TQ12, tr. 57–59",
+      "explain": "Thông tin về chương trình, chi phí và đầu vào gắn trực tiếp với lựa chọn."
+    },
+    {
+      "id": "quiz-lap-ke-hoach",
+      "type": "tf",
+      "q": "Đánh giá cách lựa chọn nghề.",
+      "items": [
+        "Khung ba nghề dùng sáu yếu tố, tối đa 18 điểm mỗi nghề.",
+        "Việc đi làm hoặc đi học một thời gian có thể cung cấp căn cứ để điều chỉnh lựa chọn.",
+        "Một mẩu tuyển dụng đủ để kết luận mức lương của toàn ngành."
+      ],
+      "answer": [
+        "true",
+        "true",
+        "false"
+      ],
+      "source": "HG12, tr. 64 · TQ12, tr. 55–56",
+      "explain": "Điểm khung để tham khảo. Sau khi trải nghiệm cần đánh giá lại, và tin tuyển dụng chỉ phản ánh vị trí theo thông báo."
+    },
+    {
+      "id": "quiz-ba-buoc",
+      "type": "order",
+      "q": "Sắp xếp ba bước trong sơ đồ hướng nghiệp.",
+      "items": [
+        "Lập kế hoạch hành động",
+        "Xác định em là ai",
+        "Xác định em muốn đến đâu"
+      ],
+      "answer": [
+        "1",
+        "2",
+        "0"
+      ],
+      "source": "HG12, tr. 65–66",
+      "explain": "Từ hiểu bản thân, xác định đích đến, rồi mới lập kế hoạch hành động."
+    }
+  ]
+}

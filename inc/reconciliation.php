@@ -8,7 +8,9 @@ function reconciliation_catalog(): array {
 function reconciliation_catalog_hash(): string { return hash_file('sha256',__DIR__.'/source_catalog.json'); }
 function reconciliation_source_image(string $source,int $number): string {
     if(!preg_match('/^(HG|TQ)([1-9]|1[0-2])$/D',$source)||$number<1)throw new InvalidArgumentException('Mã nguồn không hợp lệ.');
-    return '/assets/tham-khao/'.strtolower($source).'/p-'.str_pad((string)$number,2,'0',STR_PAD_LEFT).'.jpg';
+    // Preserve the filename width used by each reference edition.
+    $width=in_array($source,['HG11','TQ8'],true)?3:2;
+    return '/assets/tham-khao/'.strtolower($source).'/p-'.str_pad((string)$number,$width,'0',STR_PAD_LEFT).'.jpg';
 }
 function reconciliation_page_hash(array $page): string {
     return hash('sha256',json_encode([$page['title'],$page['content']],JSON_UNESCAPED_UNICODE|JSON_THROW_ON_ERROR));

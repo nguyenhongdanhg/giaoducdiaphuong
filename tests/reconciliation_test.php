@@ -7,6 +7,10 @@ foreach($cat['groups'] as $group){foreach($group['units'] as $uid){check(isset($
 check(count($assigned)===190&&count(array_unique($assigned))===190,'no source topic omitted or silently repeated');
 foreach($units as $u){check($u['pdf_start']>=1&&$u['pdf_end']>=$u['pdf_start']&&$u['pdf_end']<=$sources[$u['source']]['pages'],'source bounds within supplied PDF');}
 check(reconciliation_source_image('HG1',3)==='/assets/tham-khao/hg1/p-03.jpg','two-digit source filename');
+foreach(['HG11','TQ8'] as $source){
+    $path=reconciliation_source_image($source,7);
+    check(str_ends_with($path,'/p-007.jpg')&&is_file(__DIR__.'/..'.$path),'three-digit source filename for '.$source);
+}
 try{reconciliation_source_image('../HG1',1);throw new RuntimeException('path validation failed');}catch(InvalidArgumentException $e){echo 'PASS path validation'.PHP_EOL;}
 $g=8;$gradeUnits=reconciliation_grade_units($g);$book=['grade_id'=>$g,'source_type'=>'hop_nhat'];$p=['id'=>1,'grade_id'=>$g,'title'=>'Bài đã biên tập','content'=>'[{"type":"paragraph","text":"Nội dung bài học đã biên tập và đối chiếu đủ với tài liệu nguồn."}]','needs_review'=>0];$pages=[1=>$p];$r=['catalog_hash'=>reconciliation_catalog_hash(),'units'=>[]];
 check(count(reconciliation_gate($book,[$p],$r))>0,'missing topics block acceptance');

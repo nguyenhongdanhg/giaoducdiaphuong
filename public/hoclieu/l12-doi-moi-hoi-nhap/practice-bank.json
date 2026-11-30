@@ -1,0 +1,50 @@
+{
+  "questions": [
+    {
+      "id": "quiz-chi-tieu",
+      "type": "single",
+      "q": "30 triệu đồng năm 2020 chỉ đại lượng nào theo bài?",
+      "options": [
+        "Tổng sản phẩm bình quân đầu người",
+        "Thu nhập bình quân hộ gia đình",
+        "Doanh thu du lịch bình quân"
+      ],
+      "answer": 0,
+      "source": "HG12, tr. 15",
+      "explain": "Sách nêu tổng sản phẩm bình quân đầu người, một chỉ tiêu sản xuất."
+    },
+    {
+      "id": "quiz-huong-giai-phap",
+      "type": "multiple",
+      "q": "Những biện pháp nào được sách đề xuất để giải quyết khó khăn kinh tế?",
+      "options": [
+        "Đào tạo nghề",
+        "Chuyển giao công nghệ và phát triển chế biến",
+        "Giảm kết nối giao thông giữa vùng sản xuất và cơ sở chế biến"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG12, tr. 19",
+      "explain": "Đào tạo nâng tay nghề và công nghệ hỗ trợ sản xuất, chế biến, cùng với cải thiện hạ tầng."
+    },
+    {
+      "id": "quiz-pham-vi",
+      "type": "tf",
+      "q": "Đọc số liệu theo kỳ và địa bàn.",
+      "items": [
+        "43,65% là tỉ lệ hộ nghèo năm 2015 theo sách.",
+        "22,53% năm 2020 là số liệu của toàn tỉnh Tuyên Quang sau sắp xếp.",
+        "Hợp tác quốc tế trong bài có ví dụ tài trợ đường giao thông nông thôn."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "true"
+      ],
+      "source": "HG12, tr. 18–20",
+      "explain": "Các tỉ lệ hộ nghèo thuộc phạm vi cũ của Hà Giang. Hình 2.6 minh hoạ dự án hạ tầng."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Tiến độ biên tập học liệu
 
-Cập nhật: 30/11/2026.
+Cập nhật: 01/12/2026.
 
 Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thuật, không thay thế nghiệm thu chuyên môn. Giữ nguyên sách scan/HTML gốc để đối chiếu. Nội dung tổng hợp dùng nhãn “Nội dung tổng hợp (Tham khảo)”.
 
@@ -16,8 +16,8 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 8 | 16 | 20 | 20 | Đủ phạm vi kiểm thử |
 | 9 | 13 | 17 | 17 | Đủ phạm vi kiểm thử |
 | 10 | 7 | 11 | 15 | Đang biên tập kiểm thử |
-| 11 | 0 | 0 | 13 | Chưa hoàn thành biên tập |
-| 12 | 1 bài mẫu | 2 | 14 | Giữ mẫu bố cục; chưa đủ toàn khối |
+| 11 | 3 bản chờ duyệt | 3 | 13 | Còn 10 đơn vị chưa biên tập |
+| 12 | 1 bài mẫu và 3 bản chờ duyệt | 6 | 14 | Còn 8 đơn vị chưa biên tập |
 
 ## Đợt lớp 4–6
 
@@ -214,3 +214,11 @@ HG10.7 PDF76–87/TQ10.8 PDF77–84 dừng trước thuật ngữ/credits, giữ
 HG10.3 (PDF 36–44) và TQ10.4 (PDF 33–48) được hợp nhất theo các nhóm vị trí, tự nhiên, kinh tế–xã hội. Bài giữ ba bản đồ lịch sử đủ chú giải, bảng và chuỗi số liệu có kì và phạm vi, các hoạt động đọc bảng, sơ đồ, tranh luận và báo cáo. Có 18 hình cắt riêng và 4 câu luyện tập. Ghi rõ sai khác số kiểm kê di tích giữa các chương và các mốc FDI.
 
 Lớp 10 hiện có 7 bài, 11/15 đơn vị nguồn, 83 hình và 30 câu luyện tập. Còn hai cặp về hướng nghiệp và giáo dục pháp luật. Chưa kiểm chứng hosting.
+
+## Lớp 11–12, bản biên tập chờ duyệt ngày 01/12/2026
+
+- Lớp 11 gồm Làng, xã trong lịch sử và văn hoá (HG11.1), Nghi lễ truyền thống trong đời sống cộng đồng (HG11.2) và Văn học trung đại Tuyên Quang (TQ11.1).
+- Lớp 12 gồm Bác Hồ với Hà Giang (HG12.1), Hà Giang trong công cuộc Đổi mới và hội nhập (HG12.2) và Chuẩn bị nghề nghiệp sau khi tốt nghiệp THPT (HG12.6 và TQ12.4). Bài mẫu biến đổi khí hậu bao phủ HG12.8 và TQ12.6.
+- Sáu bản mới có 29 hình cắt riêng và 21 câu tự luyện. Hồ sơ mỗi bài có ma trận tới từng trang PDF, tiêu chí bài nộp và ghi chú những dữ kiện cần giáo viên xác minh. Các tệp nguồn và bản OCR dùng trong thư mục biên tập riêng.
+- Kiểm thử sáu bản bằng trình dựng PHP trong Chromium ở chiều rộng 390 và 1.440 px. Đã kiểm tra đường dẫn đối chiếu, mục lục, ảnh, cỡ chữ, phản hồi và đặt lại tự luyện. Các trạng thái khách, lưu nháp, xung đột phiên bản và nộp bài được kiểm thử trên giao diện với phản hồi API mô phỏng. Chưa xác nhận quy trình nộp bài với tài khoản thật trên hệ thống triển khai.
+- Các mục mới trong registry ở trạng thái `editorial_review` và tắt kích hoạt. Cần giáo viên duyệt nội dung, đáp án và phạm vi sử dụng hình trước khi mở cho học sinh. Giao diện React/Supabase trên nhánh gốc chưa có đường vào trình dựng này hoặc quy trình nộp bài tương ứng.

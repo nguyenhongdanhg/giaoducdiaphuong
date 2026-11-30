@@ -1,0 +1,51 @@
+{
+  "questions": [
+    {
+      "id": "quiz-buoi-gap",
+      "type": "single",
+      "q": "Hoạt động nào diễn ra sáng 27/3/1961?",
+      "options": [
+        "Nói chuyện với đồng bào tại sân vận động thị xã",
+        "Viết thư gửi xã Vô Điếm",
+        "Khánh thành cụm tượng đài"
+      ],
+      "answer": 0,
+      "source": "HG12, tr. 7–8",
+      "explain": "Thư Vô Điếm năm 1949. Cụm tượng đài khánh thành năm 2005."
+    },
+    {
+      "id": "quiz-bao-ve-rung",
+      "type": "multiple",
+      "q": "Những việc nào xuất hiện trong nhóm lời căn dặn về môi trường và sức khoẻ?",
+      "options": [
+        "Bảo vệ và trồng rừng",
+        "Giữ vệ sinh ăn, uống và nơi ở",
+        "Mở đường sắt",
+        "Xây cụm tượng đài"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "source": "HG12, tr. 8–9",
+      "explain": "Trồng cây và giữ vệ sinh là hai nhóm nội dung trong buổi nói chuyện."
+    },
+    {
+      "id": "quiz-thoi-diem",
+      "type": "tf",
+      "q": "Phân biệt sự kiện và công trình lưu niệm.",
+      "items": [
+        "Thư khen bốn xã thuộc thời kháng chiến chống Pháp.",
+        "Cụm tượng đài hoàn thành trước chuyến thăm.",
+        "Người dân dùng Quảng trường 26/3 làm không gian sinh hoạt cộng đồng."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "true"
+      ],
+      "source": "HG12, tr. 6–12",
+      "explain": "Lá thư có mốc 1950, cuộc gặp năm 1961, cụm tượng hoàn thành năm 2005."
+    }
+  ]
+}
