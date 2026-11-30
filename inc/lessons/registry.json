@@ -2069,6 +2069,54 @@
       "enabled": true,
       "topic_id": "L10-huongnghiep",
       "order": 4
+    },
+    {
+      "key": "l11-lang-xa",
+      "grade": 11,
+      "group": "L11-langxa",
+      "title": "Làng, xã trong lịch sử và văn hóa địa phương",
+      "asset_path": "/hoclieu/l11-lang-xa/",
+      "renderer": "structured",
+      "replace_title_pattern": "Làng, xã trong lịch sử và văn hóa địa phương",
+      "source_units": [
+        "HG11.1"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L11-langxa",
+      "order": 1
+    },
+    {
+      "key": "l11-nghi-le-truyen-thong",
+      "grade": 11,
+      "group": "L11-nghile",
+      "title": "Nghi lễ truyền thống trong đời sống văn hóa",
+      "asset_path": "/hoclieu/l11-nghi-le-truyen-thong/",
+      "renderer": "structured",
+      "replace_title_pattern": "Nghi lễ truyền thống trong đời sống văn hóa",
+      "source_units": [
+        "HG11.2"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L11-nghile",
+      "order": 2
+    },
+    {
+      "key": "l11-bac-ho-voi-tuyen-quang",
+      "grade": 11,
+      "group": "L11-bacHo",
+      "title": "Bác Hồ với Tuyên Quang trong Cách mạng tháng Tám và kháng chiến",
+      "asset_path": "/hoclieu/l11-bac-ho-voi-tuyen-quang/",
+      "renderer": "structured",
+      "replace_title_pattern": "Bác Hồ với Tuyên Quang trong Cách mạng tháng Tám và kháng chiến",
+      "source_units": [
+        "TQ11.2"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L11-bacHo",
+      "order": 3
     }
   ]
 }

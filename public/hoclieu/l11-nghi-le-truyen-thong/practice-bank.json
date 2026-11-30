@@ -1,0 +1,69 @@
+{
+  "questions": [
+    {
+      "id": "quiz-quan-lang",
+      "type": "single",
+      "q": "Quan làng trong tư liệu thực hiện vai trò nào?",
+      "options": [
+        "Đại diện họ nhà trai hoặc họ nhà gái trong cách giao tiếp nghi lễ",
+        "Người công nhận hương ước",
+        "Người phân loại rừng theo hiện trạng"
+      ],
+      "answer": 0,
+      "source": "HG11, tr. 21–22",
+      "explain": "Quan làng đại diện hai bên thông qua lời hát và cách ứng xử."
+    },
+    {
+      "id": "quiz-ba-phan",
+      "type": "order",
+      "q": "Xếp ba phần lễ cúng tổ tiên theo sơ đồ nguồn.",
+      "items": [
+        "Hiến tế",
+        "Tưởng nhớ",
+        "Tiễn đưa"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2"
+      ],
+      "source": "HG11, tr. 23",
+      "explain": "Sơ đồ trình bày ba phần theo trình tự này."
+    },
+    {
+      "id": "quiz-gia-tri",
+      "type": "multiple",
+      "q": "Ý nghĩa nào thuộc tư liệu về ứng xử với rừng?",
+      "options": [
+        "Tôn trọng nguồn nước và môi trường sống",
+        "Gắn quy ước cộng đồng với việc giữ rừng",
+        "Thể hiện lòng biết ơn và đoàn kết",
+        "Gán cùng một lịch cho mọi cộng đồng"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG11, tr. 24–29",
+      "explain": "Các giá trị gắn môi trường và cộng đồng; lịch cần kiểm tra theo địa bàn."
+    },
+    {
+      "id": "quiz-boi-canh",
+      "type": "tf",
+      "q": "Đọc các nhận định về tư liệu.",
+      "items": [
+        "Các gia đình có thể thực hành khác nhau.",
+        "Một hình ảnh đủ xác định mọi nơi đều có cùng phong tục.",
+        "Nên ghi nguồn khi trao đổi ý nghĩa và cách bảo tồn."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "true"
+      ],
+      "source": "HG11, tr. 18–30",
+      "explain": "Cần tình huống cụ thể, nguồn và ngôn ngữ tôn trọng."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "questions": [
+    {
+      "id": "quiz-moc-thang-tam",
+      "type": "order",
+      "q": "Sắp xếp các sự kiện theo thời gian.",
+      "items": [
+        "Ban bố Quân lệnh số 1",
+        "Quốc dân Đại hội",
+        "Khởi nghĩa thắng lợi ở thị xã Tuyên Quang",
+        "Tuyên ngôn Độc lập"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "source": "TQ11, tr. 21–24",
+      "explain": "Các mốc tương ứng 13/08, 16–17/08, 21/08 và 02/09/1945."
+    },
+    {
+      "id": "quiz-dong-gop",
+      "type": "multiple",
+      "q": "Tư liệu nêu những đóng góp nào của địa phương năm 1945?",
+      "options": [
+        "Xây dựng chính quyền cách mạng",
+        "Hỗ trợ lương thực và vật liệu",
+        "Bảo vệ cán bộ và hỗ trợ chuyển tin",
+        "Tổ chức Đại hội II trong năm 1945"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "TQ11, tr. 23–24",
+      "explain": "Đại hội II thuộc thời kì kháng chiến, năm 1951."
+    },
+    {
+      "id": "quiz-doc-bang",
+      "type": "tf",
+      "q": "Chọn đúng hoặc sai khi đọc hồ sơ địa danh.",
+      "items": [
+        "Bảng 1 có 14 dòng.",
+        "Mọi tên huyện trong bảng đều là địa chỉ hiện hành.",
+        "Một địa điểm có thể gắn nhiều mốc trong bảng."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "true"
+      ],
+      "source": "TQ11, tr. 25–26",
+      "explain": "Một số dòng có nhiều mốc; địa chỉ trong bảng phản ánh thời điểm tư liệu."
+    },
+    {
+      "id": "quiz-dinh-tan-trao",
+      "type": "single",
+      "q": "Hình 2.5 được chú thích là địa điểm gắn với sự kiện nào?",
+      "options": [
+        "Quốc dân Đại hội",
+        "Đại hội II tại Kim Bình",
+        "Hội nghị Giơ-ne-vơ"
+      ],
+      "answer": 0,
+      "source": "TQ11, tr. 22",
+      "explain": "Đình Tân Trào gắn với Quốc dân Đại hội ngày 16–17/08/1945.",
+      "image": "assets/tq11-25-1.svg"
+    }
+  ]
+}

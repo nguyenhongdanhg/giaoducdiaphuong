@@ -1,0 +1,174 @@
+{
+  "lesson": "l11-bac-ho-voi-tuyen-quang",
+  "images": [
+    {
+      "path": "assets/tq11-20-1.svg",
+      "caption": "Hình 2.1. Chủ tịch Hồ Chí Minh chụp ảnh cùng một gia đình người Dao ở huyện Yên Sơn năm 1952 theo tư liệu. Nguồn: Cổng TTĐT Đảng bộ tỉnh Tuyên Quang.",
+      "source": "TQ11",
+      "pdf": 20,
+      "bbox": [
+        223.0,
+        481.0,
+        507.0,
+        626.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-23-1.svg",
+      "caption": "Hình 2.2. Đình Hồng Thái tại Tân Trào. Ảnh: Lê Hồng Đức.",
+      "source": "TQ11",
+      "pdf": 23,
+      "bbox": [
+        144.0,
+        213.0,
+        438.0,
+        378.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-23-2.svg",
+      "caption": "Hình 2.3. Sơ đồ hoạt động năm 1945, theo sách Tuyên Quang, tr. 20.",
+      "source": "TQ11",
+      "pdf": 23,
+      "bbox": [
+        78.0,
+        422.0,
+        514.0,
+        543.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-24-1.svg",
+      "caption": "Hình 2.4. Lán Nà Nưa, còn gọi Nà Lừa trong hồ sơ Bảo tàng Hồ Chí Minh. Ảnh: Huy Hoàng, Báo Tuyên Quang.",
+      "source": "TQ11",
+      "pdf": 24,
+      "bbox": [
+        156.0,
+        444.0,
+        428.0,
+        593.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-25-1.svg",
+      "caption": "Hình 2.5. Đình Tân Trào, nơi diễn ra Quốc dân Đại hội. Ảnh: Huy Hoàng, Báo Tuyên Quang.",
+      "source": "TQ11",
+      "pdf": 25,
+      "bbox": [
+        121.0,
+        465.0,
+        467.0,
+        653.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-30-1.svg",
+      "caption": "Hình 2.6. Nhà bia di tích Làng Sảo. Ảnh: Thanh Phúc, Báo Tuyên Quang.",
+      "source": "TQ11",
+      "pdf": 30,
+      "bbox": [
+        292.5,
+        125.0,
+        510.2,
+        331.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-30-2.svg",
+      "caption": "Hình 2.7. Sơ đồ hoạt động tại Làng Sảo, theo sách Tuyên Quang, tr. 27.",
+      "source": "TQ11",
+      "pdf": 30,
+      "bbox": [
+        85.0,
+        388.0,
+        514.0,
+        590.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-31-1.svg",
+      "caption": "Hình 2.8. Chủ tịch Hồ Chí Minh và Tổng Bí thư Trường Chinh trao đổi về văn kiện Đại hội II. Nguồn: Địa chí Tuyên Quang (2014).",
+      "source": "TQ11",
+      "pdf": 31,
+      "bbox": [
+        173.0,
+        172.0,
+        417.0,
+        342.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-31-2.svg",
+      "caption": "Hình 2.9. Chủ tịch Hồ Chí Minh và các đại biểu tại Đại hội thống nhất Việt Minh – Liên Việt. Nguồn: Địa chí Tuyên Quang (2014).",
+      "source": "TQ11",
+      "pdf": 31,
+      "bbox": [
+        75.0,
+        462.0,
+        272.0,
+        646.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-32-1.svg",
+      "caption": "Hình 2.10. Chủ tịch Hồ Chí Minh và đại biểu dự Đại hội chiến sĩ thi đua và cán bộ gương mẫu toàn quốc, tháng 5/1952. Nguồn: Địa chí Tuyên Quang (2014).",
+      "source": "TQ11",
+      "pdf": 32,
+      "bbox": [
+        92.0,
+        427.0,
+        320.0,
+        617.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-33-1.svg",
+      "caption": "Hình 2.11. Tư liệu về lán Hang Bòng. Nguồn: Báo Nhân Dân.",
+      "source": "TQ11",
+      "pdf": 33,
+      "bbox": [
+        243.0,
+        83.2,
+        500.4,
+        245.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-34-1.svg",
+      "caption": "Hình 2.12. Di tích hầm an toàn của Trung ương Đảng. Ảnh: Lê Hồng Đức.",
+      "source": "TQ11",
+      "pdf": 34,
+      "bbox": [
+        81.5,
+        252.0,
+        283.4,
+        391.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-34-2.svg",
+      "caption": "Hình 2.13. Di tích hầm an toàn của Chính phủ. Ảnh: Lê Hồng Đức.",
+      "source": "TQ11",
+      "pdf": 34,
+      "bbox": [
+        306.5,
+        252.0,
+        506.6,
+        391.4
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

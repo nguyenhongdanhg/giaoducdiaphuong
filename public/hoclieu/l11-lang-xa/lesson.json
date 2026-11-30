@@ -1,0 +1,583 @@
+{
+  "schema": 2,
+  "key": "l11-lang-xa",
+  "grade": 11,
+  "title": "Làng, xã trong lịch sử và văn hóa địa phương",
+  "topic_id": "L11-langxa",
+  "category": "",
+  "subtitle": "Tìm hiểu làng, bản từ cư trú, sinh kế, tự quản đến bảo tồn văn hóa.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG11",
+      "unit": "HG11.1",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 11",
+      "pages": "7–16",
+      "pdf": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Trình bày khái niệm, nguồn gốc và đặc điểm làng, xã; nhận diện các loại hình làng; giải thích vai trò đối với cộng đồng và đề xuất việc gìn giữ giá trị địa phương.",
+          "source": "HG11, tr. 7"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Tìm một câu thơ, tục ngữ hoặc bài hát nói về làng, xã ở địa bàn Hà Giang trong nguồn. Chỉ ra hình ảnh trong tư liệu gắn với không gian hay sinh hoạt làng, xã.",
+          "source": "HG11, tr. 7"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "lang-va-xa",
+          "type": "table",
+          "head": [
+            "Khái niệm",
+            "Dấu hiệu"
+          ],
+          "rows": [
+            [
+              "Làng",
+              "Hình thức tụ cư hình thành qua lịch sử. Có không gian sinh sống, sản xuất, cảnh quan cộng đồng sử dụng; có quan hệ họ hàng, láng giềng, nghề nghiệp, tín ngưỡng và tương trợ. Sách liên hệ cấu trúc nhà – làng – nước."
+            ],
+            [
+              "Xã",
+              "Đơn vị hành chính cấp xã. Sách mô tả xã và thôn, bản trong mô hình quản lý tại thời điểm biên soạn. Thôn, bản là cộng đồng dân cư, có thể lưu giữ những giá trị văn hóa riêng."
+            ]
+          ],
+          "source": "HG11, tr. 7–8. Dẫn Từ điển Bách khoa Việt Nam (2002), tr. 637."
+        },
+        {
+          "id": "lang-mong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-8-1.svg",
+              "caption": "Hình 1.1. Làng người Mông trên Cao nguyên đá Đồng Văn. Ảnh: Tác giả theo chú thích sách.",
+              "source": "HG11",
+              "pdf": 8,
+              "bbox": [
+                204.5,
+                79.4,
+                476.7,
+                283.5
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "so-lieu-2023",
+          "type": "source_note",
+          "text": "Tư liệu ghi địa bàn tỉnh Hà Giang năm 2023 có 193 đơn vị cấp xã, gồm 5 phường, 13 thị trấn và 175 xã; có 2.069 thôn, tổ dân phố. Số thôn, tổ dân phố và số đơn vị cấp xã là hai đối tượng thống kê.",
+          "source": "HG11, tr. 8–9"
+        },
+        {
+          "id": "chinh-quyen-dia-phuong",
+          "type": "updated_evidence",
+          "title": "📍 Đơn vị hành chính sau sắp xếp",
+          "text": "Theo Điều 1 Luật số 72/2025/QH15, hệ thống đơn vị hành chính địa phương tổ chức thành cấp tỉnh và cấp xã. Cấp xã gồm xã, phường và đặc khu. Dùng mô hình hai cấp khi trình bày hiện nay; giữ mô hình ba cấp khi đọc tư liệu lịch sử.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-so-72-2025-qh15-to-chuc-chinh-quyen-dia-phuong-119250618161434371.htm",
+          "source_name": "Cổng TTĐT Chính phủ, Luật 72/2025/QH15, Điều 1",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "id": "nhan-dien",
+          "type": "question",
+          "text": "Giải thích làng, xã; nêu dấu hiệu cụ thể nơi em sống về địa vực và quan hệ cộng đồng.",
+          "source": "HG11, tr. 8–9"
+        },
+        {
+          "id": "doc-so-lieu",
+          "type": "question",
+          "text": "Trình bày số đơn vị cấp xã và thôn, tổ dân phố năm 2023 theo sách. Nếu tìm số hiện nay, ghi nguồn, năm và phạm vi mới cạnh từng đại lượng.",
+          "source": "HG11, tr. 8–9"
+        },
+        {
+          "id": "nguon-goc",
+          "type": "p",
+          "text": "Tư liệu Nguyễn Quang Ngọc bàn quá trình hình thành công xã nông thôn từ thời văn hóa Phùng Nguyên, khoảng 4.000 năm trước theo cách diễn đạt của tác giả. Nhu cầu làm nông và trị thủy góp phần gắn kết các gia đình theo không gian cư trú, láng giềng và dòng họ. Tư liệu Ngô Thì Sỹ nêu việc tổ chức xã dưới thời họ Khúc, mốc 907, với Chánh lệnh trưởng và Tá lệnh trưởng. Hai mốc nói về các quá trình khác nhau: hình thành làng và tổ chức hành chính xã.",
+          "source": "HG11, tr. 9–10. Nguyễn Quang Ngọc (2009), tr. 45; Đại Việt sử ký tiền biên (1997), tr. 138."
+        },
+        {
+          "id": "to-chuc-qua-thoi",
+          "type": "table",
+          "head": [
+            "Bối cảnh",
+            "Chi tiết trong tư liệu"
+          ],
+          "rows": [
+            [
+              "Cấp xã qua các triều đại",
+              "Sách kể Đại tư xã, Tiểu tư xã thời Trần; Lý trưởng trong thời Minh thuộc; xã quan và xã trưởng thời Lê sơ; Lý trưởng thời Minh Mạng."
+            ],
+            [
+              "Vùng núi biên giới trước năm 1945",
+              "Sách mô tả bộ máy thổ ty và tên gọi bản. Dẫn các chức danh Quằng, Chẩu bản ở người Tày; Quản chiểu, Động trưởng ở người Dao; Tổng giáp, Mã phài ở người Mông; Phường trưởng, Bang trưởng với các cộng đồng Kinh và Hoa. Thầy mo, thầy cúng có vai trò trong tín ngưỡng, nghi lễ theo bối cảnh được nêu."
+            ],
+            [
+              "Sau năm 1945 và thời kỳ mở rộng giao lưu",
+              "Nhiều thôn, làng gần gũi về cư trú, lịch sử và kinh tế hợp thành xã. Làng, bản giữ hoạt động cộng đồng và biến đổi cùng nông thôn mới, làng nghề và giao lưu văn hóa."
+            ]
+          ],
+          "source": "HG11, tr. 9–11"
+        },
+        {
+          "id": "sac-thai-dia-phuong",
+          "type": "p",
+          "text": "Các đặc điểm sách nhấn mạnh gồm liên hệ dân tộc và dòng họ, gìn giữ bản sắc, tương trợ và tự quản, duy trì phong tục, coi trọng hương ước và người có uy tín. Dùng những dấu hiệu này để quan sát từng cộng đồng, lưu ý sự khác nhau giữa các bản và các giai đoạn.",
+          "source": "HG11, tr. 10–11"
+        },
+        {
+          "id": "doi-chieu-tu-lieu",
+          "type": "question",
+          "text": "Đọc hai tư liệu, chỉ ra thời điểm được mô tả và điều từng tư liệu giúp giải thích về nguồn gốc làng, xã.",
+          "source": "HG11, tr. 11"
+        },
+        {
+          "id": "so-sanh-xua-nay",
+          "type": "question",
+          "text": "So sánh đặc điểm làng, xã Hà Giang xưa và nay với các đặc điểm chung sách nêu. Dùng một ví dụ để giải thích sự thay đổi.",
+          "source": "HG11, tr. 11"
+        }
+      ]
+    },
+    {
+      "id": "loai-hinh",
+      "title": "3. Các loại hình làng",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "ba-loai-hinh",
+          "type": "table",
+          "head": [
+            "Tiêu chí",
+            "Ví dụ theo sách"
+          ],
+          "rows": [
+            [
+              "Huyết thống, dòng họ và dân tộc",
+              "Vùng núi đá phía Bắc, vùng núi đất phía Tây. Có bản người Dao, Lô Lô, Mông, Tày hoặc La Chí; bản có thể gồm một hay nhiều dòng họ. Dấu hiệu qua kiến trúc, trang phục, lễ hội và tập quán sản xuất."
+            ],
+            [
+              "Địa vực",
+              "Cư dân cùng sống trong một không gian, có thể từ nhiều nơi hoặc thuộc nhiều dân tộc. Sách nêu vùng đồi núi thấp Bắc Quang, Vị Xuyên, Quang Bình theo địa giới lúc đó."
+            ],
+            [
+              "Nghề nghiệp, sở thích",
+              "Làng chăn nuôi hay nuôi ong, làng văn hóa du lịch, làng nghề. Ví dụ sách nêu: dệt lanh, rèn, làm khèn, chạm bạc, làm giấy bản, đan lát."
+            ]
+          ],
+          "source": "HG11, tr. 11–12"
+        },
+        {
+          "id": "lang-na-leng",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-11-1.svg",
+              "caption": "Hình 1.2. Làng người La Chí ở thôn Na Léng, xã Bản Phùng tại thời điểm nguồn. Ảnh: Chu Việt Bắc.",
+              "source": "HG11",
+              "pdf": 11,
+              "bbox": [
+                206.7,
+                384.1,
+                490.9,
+                604.3
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "ban-phung-ban-may",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Địa bàn xã Bản Phùng trong chú thích thôn Na Léng nay thuộc xã Bản Máy, tỉnh Tuyên Quang. Khu vực Hoàng Su Phì trong mô tả lịch sử giữ phạm vi của tư liệu.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, Điều 1, khoản 98",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "id": "nhan-dien-loai-hinh",
+          "type": "question",
+          "text": "Nêu ba tiêu chí phân loại. Xác định một loại hình ở nơi em sống và chỉ ra các dấu hiệu cụ thể.",
+          "source": "HG11, tr. 12"
+        },
+        {
+          "id": "giao-thoa-loai-hinh",
+          "type": "question",
+          "text": "Một làng có thể mang đặc điểm của hai loại hình không? Chọn một trường hợp và giải thích theo từng tiêu chí.",
+          "source": "HG11, tr. 12"
+        }
+      ]
+    },
+    {
+      "id": "vai-tro-lang-xa",
+      "title": "4. Vai trò của làng, xã",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "vai-tro",
+          "type": "table",
+          "head": [
+            "Vai trò",
+            "Ví dụ và ý nghĩa"
+          ],
+          "rows": [
+            [
+              "Liên kết cộng đồng",
+              "Gặp gỡ trong lễ hội, Tết, cưới hỏi, tang lễ và giỗ. Đổi công vụ mùa, làm nhà, làm cầu, giúp nhau khi gặp khó khăn, thiên tai hoặc trong công việc trị thủy."
+            ],
+            [
+              "Tự quản cộng đồng",
+              "Hương ước hoặc quy ước giúp thống nhất sinh hoạt, giữ phong tục tốt đẹp, phối hợp giải quyết việc chung trong khuôn khổ pháp luật."
+            ],
+            [
+              "Dựng nước, giữ nước và gìn giữ văn hóa",
+              "Làng, bản vùng biên góp phần xây dựng hậu phương trong lịch sử, bảo vệ quê hương, duy trì tiếng nói, sinh hoạt và bản sắc. Phân tích vai trò bằng ví dụ có bối cảnh."
+            ]
+          ],
+          "source": "HG11, tr. 12–15"
+        },
+        {
+          "id": "huong-uoc",
+          "type": "updated_evidence",
+          "title": "📚 Hương ước và quy ước",
+          "text": "Hương ước, quy ước là văn bản về quy tắc ứng xử do cộng đồng dân cư bàn và quyết định, phù hợp với pháp luật và đạo đức xã hội, phục vụ việc tự quản. Điều 2 Nghị định 61/2023/NĐ-CP nêu khái niệm và việc UBND cấp xã công nhận.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-ve-xay-dung-va-thuc-hien-huong-uoc-quy-uoc-cua-cong-dong-dan-cu-119230830100225852.htm",
+          "source_name": "Cổng TTĐT Chính phủ, Nghị định 61/2023/NĐ-CP",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "id": "sua-doi-huong-uoc",
+          "type": "updated_evidence",
+          "title": "📅 Mốc hiệu lực văn bản sửa đổi",
+          "text": "Nghị định số 420/2026/NĐ-CP sửa đổi một số điều của Nghị định 61/2023/NĐ-CP, có hiệu lực từ 10/01/2027. Khi tìm hiểu cách lập, công nhận hoặc sửa hương ước, kiểm tra văn bản ứng với thời điểm thực hiện.",
+          "source_url": "https://vanban.chinhphu.vn/?classid=1&docid=220358&orggroupid=2&pageid=27160",
+          "source_name": "Cổng TTĐT Chính phủ, Nghị định 420/2026/NĐ-CP",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "id": "gan-ket",
+          "type": "question",
+          "text": "Nêu dịp người dân nơi em sống gặp gỡ, hỗ trợ nhau. Phân tích ý nghĩa của một việc với em và với cộng đồng.",
+          "source": "HG11, tr. 14"
+        },
+        {
+          "id": "vai-tro-huong-uoc",
+          "type": "question",
+          "text": "Giải thích vai trò của hương ước. Lấy ví dụ từ một nội dung đã tra cứu và nêu giới hạn áp dụng.",
+          "source": "HG11, tr. 14"
+        },
+        {
+          "id": "dung-va-giu-nuoc",
+          "type": "question",
+          "text": "Phân tích vai trò của làng, xã trong dựng nước, giữ nước xưa và việc giữ gìn văn hóa, xây dựng địa phương nay.",
+          "source": "HG11, tr. 14"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "5. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "nha-lang-nuoc",
+          "type": "question",
+          "text": "Thảo luận vì sao làng là một thành tố của cấu trúc nhà – làng – nước. Dùng ví dụ để liên hệ sinh sống, lao động, sản xuất và lưu giữ truyền thống.",
+          "source": "HG11, tr. 14"
+        },
+        {
+          "id": "ve-so-do",
+          "type": "question",
+          "text": "Vẽ hai sơ đồ về tổ chức và liên kết làng, xã xưa và nay. Ghi mốc ở mỗi sơ đồ và phân biệt cấp hành chính với quan hệ cộng đồng.",
+          "source": "HG11, tr. 14"
+        },
+        {
+          "id": "khao-sat",
+          "type": "question",
+          "text": "Khảo sát một làng hoặc bản ở địa phương trong điều kiện được tổ chức phù hợp. Nhận diện loại hình, giá trị kinh tế–xã hội, tác động bất lợi và biện pháp bảo tồn. Dùng tư liệu có nguồn khi không thể khảo sát trực tiếp.",
+          "source": "HG11, tr. 14"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "6. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "ap-phich-mau",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-15-1.svg",
+              "caption": "Áp phích mẫu về nghề dệt, may ở huyện Quản Bạ trong sách, trang 15.",
+              "source": "HG11",
+              "pdf": 15,
+              "bbox": [
+                216.9,
+                184.5,
+                491.2,
+                420.8
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "thiet-ke-ap-phich",
+          "type": "question",
+          "text": "Thiết kế áp phích khổ A0, A1 hoặc A4 tùy điều kiện, giới thiệu một làng, xã tiêu biểu qua ảnh hoặc tranh, văn hóa, kiến trúc và trang phục. Ghi chú ảnh, nguồn, tên địa danh theo thời điểm.",
+          "source": "HG11, tr. 15"
+        },
+        {
+          "id": "huong-dan-vien",
+          "type": "question",
+          "text": "Đóng vai hướng dẫn viên và giới thiệu một số làng, xã tới khách, dựa trên tư liệu đã kiểm tra và tôn trọng sinh hoạt cộng đồng.",
+          "source": "HG11, tr. 15"
+        },
+        {
+          "id": "thuyet-minh",
+          "type": "question",
+          "text": "Làm việc nhóm, viết và thảo luận bài thuyết minh về vị trí vùng biên, vai trò hậu phương, gìn giữ bản sắc và đóng góp của cộng đồng xưa và nay.",
+          "source": "HG11, tr. 15"
+        },
+        {
+          "id": "bao-cao-bien-doi",
+          "type": "question",
+          "text": "Báo cáo các biến đổi về đất và nghề nông, dân cư, giao thông và nhà ở, gắn kết gia đình và xóm làng, di tích và lễ hội, cách tiếp cận thông tin và giải trí. Mỗi nhận xét ghi giai đoạn, dẫn chứng và giới hạn quan sát.",
+          "source": "HG11, tr. 16"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-phan-biet",
+      "type": "single",
+      "q": "Số 193 trong tư liệu năm 2023 chỉ điều gì?",
+      "options": [
+        "Đơn vị hành chính cấp xã ở Hà Giang theo địa giới lúc đó",
+        "Số làng nghề trong tỉnh mới",
+        "Số thôn và tổ dân phố"
+      ],
+      "answer": 0,
+      "source": "HG11, tr. 8",
+      "explain": "Số 193 gồm phường, thị trấn và xã theo thống kê năm 2023."
+    },
+    {
+      "id": "quiz-loai-hinh",
+      "type": "multiple",
+      "q": "Sách dùng những tiêu chí nào để nhận diện loại hình làng?",
+      "options": [
+        "Huyết thống, dân tộc",
+        "Địa vực cư trú",
+        "Nghề nghiệp, sở thích",
+        "Một thứ tự xếp hạng chung"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG11, tr. 11–12",
+      "explain": "Có thể phân tích một làng theo nhiều tiêu chí cùng lúc."
+    },
+    {
+      "id": "quiz-xu-ly-tu-lieu",
+      "type": "tf",
+      "q": "Đánh giá cách đọc nguồn.",
+      "items": [
+        "Mốc của hai tư liệu giải thích các quá trình khác nhau.",
+        "Số liệu năm 2023 áp dụng nguyên cho tỉnh Tuyên Quang hiện nay.",
+        "Hương ước gắn với việc tự quản của cộng đồng."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "true"
+      ],
+      "source": "HG11, tr. 8–10, 13",
+      "explain": "Giữ phạm vi và thời điểm khi giải thích số liệu, lịch sử và vai trò cộng đồng."
+    },
+    {
+      "id": "quiz-doc-anh",
+      "type": "single",
+      "q": "Dựa vào chú thích, ảnh do Chu Việt Bắc chụp ghi lại cộng đồng nào?",
+      "options": [
+        "Làng người La Chí ở thôn Na Léng",
+        "Làng người Mông trên Cao nguyên đá Đồng Văn",
+        "Một mô hình trồng cây trong nhà màng"
+      ],
+      "answer": 0,
+      "source": "HG11, tr. 11, hình 1.2",
+      "explain": "Chú thích ảnh chỉ rõ thôn Na Léng và tác giả; vị trí hành chính nay được ghi ở ô đối chiếu.",
+      "image": "assets/hg11-11-1.svg"
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ khảo sát làng, bản",
+    "prompt": "Nộp bản khảo sát, sơ đồ hoặc áp phích kèm nguồn, nhận diện loại hình, căn cứ về sự thay đổi và một việc có thể thực hiện để gìn giữ giá trị cộng đồng.",
+    "source": "HG11, tr. 7–16",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/hg11-8-1.svg",
+    "caption": "Hình 1.1. Làng người Mông trên Cao nguyên đá Đồng Văn. Ảnh: Tác giả theo chú thích sách.",
+    "source": "HG11",
+    "pdf": 8,
+    "bbox": [
+      204.5,
+      79.4,
+      476.7,
+      283.5
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG11.1",
+      "source_activity": "HG11, tr. 7 · Tìm một câu thơ, tục ngữ hoặc bài hát nói về làng, xã ở địa bàn Hà Giang trong n",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.1",
+      "source_activity": "HG11, tr. 8–9 · Giải thích làng, xã; nêu dấu hiệu cụ thể nơi em sống về địa vực và quan hệ cộng ",
+      "target": "nhan-dien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.1",
+      "source_activity": "HG11, tr. 8–9 · Trình bày số đơn vị cấp xã và thôn, tổ dân phố năm 2023 theo sách. Nếu tìm số hi",
+      "target": "doc-so-lieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.1",
+      "source_activity": "HG11, tr. 11 · Đọc hai tư liệu, chỉ ra thời điểm được mô tả và điều từng tư liệu giúp giải thíc",
+      "target": "doi-chieu-tu-lieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.1",
+      "source_activity": "HG11, tr. 11 · So sánh đặc điểm làng, xã Hà Giang xưa và nay với các đặc điểm chung sách nêu. D",
+      "target": "so-sanh-xua-nay",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.1",
+      "source_activity": "HG11, tr. 12 · Nêu ba tiêu chí phân loại. Xác định một loại hình ở nơi em sống và chỉ ra các dấ",
+      "target": "nhan-dien-loai-hinh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.1",
+      "source_activity": "HG11, tr. 12 · Một làng có thể mang đặc điểm của hai loại hình không? Chọn một trường hợp và gi",
+      "target": "giao-thoa-loai-hinh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.1",
+      "source_activity": "HG11, tr. 14 · Nêu dịp người dân nơi em sống gặp gỡ, hỗ trợ nhau. Phân tích ý nghĩa của một việ",
+      "target": "gan-ket",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.1",
+      "source_activity": "HG11, tr. 14 · Giải thích vai trò của hương ước. Lấy ví dụ từ một nội dung đã tra cứu và nêu gi",
+      "target": "vai-tro-huong-uoc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.1",
+      "source_activity": "HG11, tr. 14 · Phân tích vai trò của làng, xã trong dựng nước, giữ nước xưa và việc giữ gìn văn",
+      "target": "dung-va-giu-nuoc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.1",
+      "source_activity": "HG11, tr. 14 · Thảo luận vì sao làng là một thành tố của cấu trúc nhà – làng – nước. Dùng ví dụ",
+      "target": "nha-lang-nuoc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.1",
+      "source_activity": "HG11, tr. 14 · Vẽ hai sơ đồ về tổ chức và liên kết làng, xã xưa và nay. Ghi mốc ở mỗi sơ đồ và ",
+      "target": "ve-so-do",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.1",
+      "source_activity": "HG11, tr. 14 · Khảo sát một làng hoặc bản ở địa phương trong điều kiện được tổ chức phù hợp. Nh",
+      "target": "khao-sat",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.1",
+      "source_activity": "HG11, tr. 15 · Thiết kế áp phích khổ A0, A1 hoặc A4 tùy điều kiện, giới thiệu một làng, xã tiêu",
+      "target": "thiet-ke-ap-phich",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.1",
+      "source_activity": "HG11, tr. 15 · Đóng vai hướng dẫn viên và giới thiệu một số làng, xã tới khách, dựa trên tư liệ",
+      "target": "huong-dan-vien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.1",
+      "source_activity": "HG11, tr. 15 · Làm việc nhóm, viết và thảo luận bài thuyết minh về vị trí vùng biên, vai trò hậ",
+      "target": "thuyet-minh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.1",
+      "source_activity": "HG11, tr. 16 · Báo cáo các biến đổi về đất và nghề nông, dân cư, giao thông và nhà ở, gắn kết g",
+      "target": "bao-cao-bien-doi",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Giữ tỉnh Hà Giang trong phạm vi dữ liệu 2023 và các ví dụ thời điểm nguồn. Tách đối chiếu địa giới, mô hình hai cấp và mốc sửa đổi về hương ước."
+  ]
+}

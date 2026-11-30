@@ -16,7 +16,7 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 8 | 16 | 20 | 20 | Đủ phạm vi kiểm thử |
 | 9 | 13 | 17 | 17 | Đủ phạm vi kiểm thử |
 | 10 | 9 | 15 | 15 | Đủ phạm vi kiểm thử |
-| 11 | 0 | 0 | 13 | Chưa hoàn thành biên tập |
+| 11 | 3 | 3 | 13 | Đang biên tập kiểm thử |
 | 12 | 1 bài mẫu | 2 | 14 | Giữ mẫu bố cục; chưa đủ toàn khối |
 
 ## Đợt lớp 4–6
@@ -221,3 +221,10 @@ Lớp 10 hiện có 7 bài, 11/15 đơn vị nguồn, 83 hình và 30 câu luy�
 HG10.5/TQ10.6 giữ ví dụ sản xuất, kinh doanh và dịch vụ, an toàn lao động, danh mục ngành và hai kế hoạch mẫu, các bước thực hành và vận dụng riêng. Đọc lại bản scan HG10 trang 52 và 64 để tách dấu chú thích và chữ lẫn trong lớp văn bản. HG10.6/TQ10.7 giữ số liệu theo kì, các hình thức tuyên truyền, tình huống, trách nhiệm và hồ sơ dự án. Dẫn Công báo để phân biệt văn bản đã ban hành với ngày có hiệu lực.
 
 Lớp 10 có 9 bài, đủ 15/15 đơn vị nguồn, 110 hình và 38 câu luyện tập. Mở ở mức kiểm thử kỹ thuật. Lớp 11 và phần còn lại lớp 12 chưa hoàn tất. Chưa nghiệm thu chuyên môn hoặc kiểm chứng triển khai hosting.
+
+
+### Lớp 11 – Làng, xã, nghi lễ và Bác Hồ với Tuyên Quang
+
+HG11.1, HG11.2 và TQ11.2 có 24 hình/sơ đồ, 12 câu luyện tập, hoạt động và bài nộp. Giữ phạm vi lịch sử, tách địa giới mới và mốc văn bản mới. Đối chiếu bản scan và hồ sơ chính thức ở các điểm khác biệt.
+
+Lớp 11 có 3/13 đơn vị nguồn. Các bài kiểm thử chưa thay sách hợp nhất toàn lớp. Lớp 12 giữ bài mẫu và đã kiểm kê ranh giới trang của các chủ đề cần biên tập. Chưa kiểm chứng hosting.

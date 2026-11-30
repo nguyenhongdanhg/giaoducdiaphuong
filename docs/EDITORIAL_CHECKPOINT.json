@@ -62,10 +62,10 @@
     11
   ],
   "remaining_grade12": true,
-  "next_step": "Biên tập lớp 11 (13 đơn vị nguồn), bắt đầu HG11.1 (PDF 7–16) và TQ11.2 sau khi kiểm tra trang đầu/cuối bản scan. Tiếp theo phần còn lại lớp 12. Chưa kiểm chứng hosting.",
+  "next_step": "Lớp 11 còn 10 đơn vị nguồn: văn học trung đại TQ11.1; kinh tế HG11.3/TQ11.3; du lịch HG11.4; hướng nghiệp HG11.5/TQ11.4; bình đẳng giới HG11.6/TQ11.5; nông nghiệp xanh HG11.7/TQ11.6. Lớp 12 còn 12 đơn vị; giữ bài mẫu l12-bdkh. Chưa kiểm chứng hosting.",
   "production_deployment_verified": false,
   "source_access": "Source books and local work are currently in /workspace/scratch/c87f1cab3502; if unavailable, recover authorized Drive sources, not raw OCR in GitHub.",
-  "base_commit": "4dd49f5748022d4463be70db943ce8386fd1b139",
+  "base_commit": "cd2e928a78b7017f81e3e19bae31e218e154be0b",
   "grade9": {
     "status": "pilot_test",
     "completed_source_units": [
@@ -138,5 +138,79 @@
     "figures": 110,
     "questions": 38,
     "expected_units": 15
+  },
+  "grade11": {
+    "status": "partial_pilot_test",
+    "completed_source_units": [
+      "HG11.1",
+      "HG11.2",
+      "TQ11.2"
+    ],
+    "expected_units": 13,
+    "lessons": [
+      "l11-lang-xa",
+      "l11-nghi-le-truyen-thong",
+      "l11-bac-ho-voi-tuyen-quang"
+    ],
+    "figures": 24,
+    "questions": 12
+  },
+  "grade12_source_page_ranges": {
+    "HG12.1": [
+      5,
+      13
+    ],
+    "HG12.2": [
+      14,
+      21
+    ],
+    "HG12.3": [
+      22,
+      38
+    ],
+    "HG12.4": [
+      39,
+      51
+    ],
+    "HG12.5": [
+      52,
+      60
+    ],
+    "HG12.6": [
+      61,
+      72
+    ],
+    "HG12.7": [
+      73,
+      83
+    ],
+    "HG12.8": [
+      84,
+      93
+    ],
+    "TQ12.1": [
+      6,
+      24
+    ],
+    "TQ12.2": [
+      25,
+      39
+    ],
+    "TQ12.3": [
+      40,
+      52
+    ],
+    "TQ12.4": [
+      53,
+      60
+    ],
+    "TQ12.5": [
+      61,
+      69
+    ],
+    "TQ12.6": [
+      70,
+      79
+    ]
   }
 }

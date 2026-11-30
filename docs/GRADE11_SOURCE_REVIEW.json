@@ -1,0 +1,91 @@
+{
+  "grade": 11,
+  "status": "partial_pilot_test",
+  "checked_at": "2026-11-30",
+  "total_source_units": 13,
+  "sources": [
+    {
+      "id": "HG11",
+      "sha256": "6802697dd4ab84e947084546cd59cf2c2ae265d9c9253e98cce33ad33d58b3d2"
+    },
+    {
+      "id": "TQ11",
+      "sha256": "02217e89bd8211ce50ca73a1ffcb0406c6a99f35be6de67438f83570ce3aab44"
+    }
+  ],
+  "source_page_ranges": {
+    "HG11.1": [
+      7,
+      16
+    ],
+    "HG11.2": [
+      17,
+      30
+    ],
+    "HG11.3": [
+      32,
+      47
+    ],
+    "HG11.4": [
+      48,
+      69
+    ],
+    "HG11.5": [
+      70,
+      81
+    ],
+    "HG11.6": [
+      83,
+      102
+    ],
+    "HG11.7": [
+      103,
+      120
+    ],
+    "TQ11.1": [
+      8,
+      19
+    ],
+    "TQ11.2": [
+      20,
+      36
+    ],
+    "TQ11.3": [
+      37,
+      45
+    ],
+    "TQ11.4": [
+      46,
+      60
+    ],
+    "TQ11.5": [
+      61,
+      69
+    ],
+    "TQ11.6": [
+      70,
+      80
+    ]
+  },
+  "completed_source_units": [
+    "HG11.1",
+    "HG11.2",
+    "TQ11.2"
+  ],
+  "completed_lessons": [
+    "l11-lang-xa",
+    "l11-nghi-le-truyen-thong",
+    "l11-bac-ho-voi-tuyen-quang"
+  ],
+  "review": [
+    "HG11.1 đọc toàn bộ PDF 7–16. Giữ nội dung làng/xã, hai tư liệu lịch sử, ba loại hình, vai trò, hiện trạng trong sách, khảo sát, sơ đồ, áp phích, đóng vai và báo cáo. Tách mô hình hành chính theo Luật 72/2025/QH15 và ngày hiệu lực văn bản sửa đổi hương ước.",
+    "HG11.2 đọc toàn bộ PDF 17–30, đối chiếu sơ đồ PDF 23 và 26 vì lớp chữ không đọc đủ. Giữ các mô tả cưới Mông, hát Quan làng, cúng tổ tiên Lô Lô, cúng rừng Phù Lá, hoạt động và đối chiếu hồ sơ Cục Di sản văn hóa.",
+    "TQ11.2 đọc OCR với bản scan (PDF 20–36, trang in 17–33); cắt 11 ảnh và hai sơ đồ. Đọc bảng theo bản in, giữ 14, 9 và 7 dòng. Đối chiếu nguồn chính thức mốc Đại hội II (tháng 02/1951) và Đại hội thi đua (tháng 05/1952), ghi rõ chỗ sai khác."
+  ],
+  "unresolved": [
+    "HG11.1 số 193 đơn vị cấp xã và 2.069 thôn, tổ dân phố chỉ dùng theo địa giới và mốc 2023.",
+    "HG11.2 ngày 30 tháng Giêng trong sách cần đối chiếu lịch thực tế và cộng đồng, không chấm một ngày cố định.",
+    "TQ11.2 đoạn văn nêu 16 địa điểm nhưng bảng liệt kê 14 dòng có thể gồm nhiều mốc. Chưa đồng nhất quy mô, huyện đi kèm Trung Yên và tính chất chuyến đi tháng 10/1952 cần tra thêm."
+  ],
+  "next_step": "Lớp 11 còn 10 đơn vị nguồn: văn học trung đại TQ11.1; kinh tế HG11.3/TQ11.3; du lịch HG11.4; hướng nghiệp HG11.5/TQ11.4; bình đẳng giới HG11.6/TQ11.5; nông nghiệp xanh HG11.7/TQ11.6. Lớp 12 còn 12 đơn vị; giữ bài mẫu l12-bdkh. Chưa kiểm chứng hosting."
+}
