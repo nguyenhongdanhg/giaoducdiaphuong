@@ -2166,6 +2166,22 @@
       "enabled": true,
       "topic_id": "L11-kinhte",
       "order": 5
+    },
+    {
+      "key": "l11-phat-trien-du-lich",
+      "grade": 11,
+      "group": "L11-dulich",
+      "title": "Phát triển du lịch trên địa bàn Hà Giang",
+      "asset_path": "/hoclieu/l11-phat-trien-du-lich/",
+      "renderer": "structured",
+      "replace_title_pattern": "Phát triển du lịch trên địa bàn Hà Giang",
+      "source_units": [
+        "HG11.4"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L11-dulich",
+      "order": 6
     }
   ]
 }

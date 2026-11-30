@@ -43,6 +43,11 @@ foreach ($review['completed_lessons'] as $key) {
     check_grade11(isset($images[$lesson['hero']['path']]), 'Hero image is traced');
     check_grade11(!empty($lesson['assignment']['rubric']), 'Assignment rubric exists');
     check_grade11(digital_page_key(['source_type'=>'nguon','grade_id'=>11], ['title'=>$entry['title']]) === null, 'Keep the original book route');
+    if ($key === 'l11-phat-trien-du-lich') {
+        check_grade11(count($images) === 21 && count($blocks['di-san-phi-vat-the']['rows']) === 7, 'All tourism figures and heritage groups');
+        check_grade11(count($blocks['luot-khach-nguon']['head']) === 10 && $blocks['luot-khach-nguon']['rows'][1][8] === '0', 'Source chart labels and printed zero');
+        check_grade11(isset($blocks['khao-sat-du-khach'], $blocks['du-an-du-lich'], $blocks['gioi-han-khach']), 'Survey, project and dataset scope');
+    }
     if ($key === 'l11-kinh-te-hoi-nhap') {
         check_grade11($lesson['sources'][1]['pages'] === '34–42', 'Printed economic chapter range');
         check_grade11(count($blocks['so-sanh-khu-vuc']['rows']) === 8 && count($images) === 14, 'Source tables and crop inventory');

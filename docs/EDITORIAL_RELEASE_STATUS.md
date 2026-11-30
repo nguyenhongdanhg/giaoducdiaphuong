@@ -16,7 +16,7 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 8 | 16 | 20 | 20 | Đủ phạm vi kiểm thử |
 | 9 | 13 | 17 | 17 | Đủ phạm vi kiểm thử |
 | 10 | 9 | 15 | 15 | Đủ phạm vi kiểm thử |
-| 11 | 5 | 6 | 13 | Đang biên tập kiểm thử |
+| 11 | 6 | 7 | 13 | Đang biên tập kiểm thử |
 | 12 | 2 | 3 | 14 | Có bài mẫu và bài biên tập mới |
 
 ## Đợt lớp 4–6
@@ -238,3 +238,8 @@ Bổ sung TQ11.1 với hai hình văn bia, đọc Đại Đồng phong cảnh ph
 ### Lớp 11 – Kinh tế địa phương, hội nhập và phát triển
 
 HG11.3 và TQ11.3 hợp nhất định hướng, ngoại thương, FDI, kinh tế biên mậu và hợp tác đối ngoại. Giữ 14 hình/bảng đối chiếu và bốn câu luyện tập; đọc bảng từ scan, phân biệt trị giá, cơ cấu và hai cách ghi FDI. Lớp 11 đạt 6/13 đơn vị nguồn, 5 bài, 40 hình/bảng, 20 câu luyện tập. Lớp 12 hiện 3/14 đơn vị nguồn. Chưa xác minh triển khai hosting.
+
+
+### Lớp 11 – Phát triển du lịch
+
+HG11.4 giữ tài nguyên, bốn nhóm sản phẩm, lao động, liên kết, xu hướng, bảng khảo sát và dự án địa phương. Có 21 ảnh, biểu đồ hoặc sơ đồ và bốn câu luyện tập. Đối chiếu phạm vi các chỉ tiêu lượt khách, doanh thu và kiểm kê di sản. Lớp 11 đạt 7/13 đơn vị nguồn, 6 bài, 61 hình/bảng và 24 câu luyện tập. Lớp 12 đạt 3/14 đơn vị. Chưa xác minh hosting.

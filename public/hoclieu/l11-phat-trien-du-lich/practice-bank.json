@@ -1,0 +1,66 @@
+{
+  "questions": [
+    {
+      "id": "quiz-doc-doanh-thu",
+      "type": "single",
+      "q": "Doanh thu ở Bảng 4.1 năm 2022 là đại lượng nào?",
+      "options": [
+        "4.765 triệu đồng theo giá hiện hành",
+        "4.765 lượt khách",
+        "1.367,5 tỉ đồng cho mọi ngành"
+      ],
+      "answer": 0,
+      "source": "HG11, tr. 56–57",
+      "explain": "Đọc đúng tên chỉ tiêu, đơn vị và năm."
+    },
+    {
+      "id": "quiz-lien-ket",
+      "type": "multiple",
+      "q": "Liên kết du lịch với ngành khác có thể hỗ trợ những gì?",
+      "options": [
+        "Chất lượng sản phẩm và chuỗi cung ứng",
+        "Đào tạo, bảo tồn, quảng bá",
+        "Phát triển sản phẩm trải nghiệm",
+        "Tự đổi các chứng nhận đã ghi theo thời điểm"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG11, tr. 62–65",
+      "explain": "Liên kết nâng chất lượng dịch vụ và hỗ trợ bảo tồn."
+    },
+    {
+      "id": "quiz-doc-luot",
+      "type": "tf",
+      "q": "Đánh giá cách dùng biểu đồ và bảng.",
+      "items": [
+        "Lượt do cơ sở phục vụ và số khách duy nhất có thể khác nhau.",
+        "Có thể ghép số 446 di sản với số liệu lễ hội theo bất kỳ năm nào.",
+        "Cần ghi kì và nguồn khi so sánh."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "true"
+      ],
+      "source": "HG11, tr. 56–57, 67–68",
+      "explain": "Chỉ tiêu và mốc thời gian cần nhất quán."
+    },
+    {
+      "id": "quiz-nhan-dien",
+      "type": "single",
+      "q": "Hình 4.12 biểu diễn đại lượng gì?",
+      "options": [
+        "Lượt khách theo hai nhóm ghi trên biểu đồ",
+        "Doanh thu theo giá hiện hành",
+        "Số dự án đầu tư"
+      ],
+      "answer": 0,
+      "source": "HG11, tr. 56",
+      "explain": "Trục đứng và chú giải ghi lượt và hai nhóm khách trong nguồn.",
+      "image": "assets/hg11-56-1.svg"
+    }
+  ]
+}
