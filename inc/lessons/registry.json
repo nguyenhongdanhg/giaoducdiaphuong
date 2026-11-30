@@ -2182,6 +2182,23 @@
       "enabled": true,
       "topic_id": "L11-dulich",
       "order": 6
+    },
+    {
+      "key": "l11-xu-huong-va-yeu-cau-nghe",
+      "grade": 11,
+      "group": "L11-huongnghiep",
+      "title": "Xu hướng, yêu cầu và lựa chọn nghề nghiệp",
+      "asset_path": "/hoclieu/l11-xu-huong-va-yeu-cau-nghe/",
+      "renderer": "structured",
+      "replace_title_pattern": "Xu hướng, yêu cầu và lựa chọn nghề nghiệp",
+      "source_units": [
+        "HG11.5",
+        "TQ11.4"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L11-huongnghiep",
+      "order": 7
     }
   ]
 }

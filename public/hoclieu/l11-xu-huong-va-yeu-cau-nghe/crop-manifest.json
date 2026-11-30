@@ -1,0 +1,96 @@
+{
+  "lesson": "l11-xu-huong-va-yeu-cau-nghe",
+  "images": [
+    {
+      "path": "assets/hg11-70-1.svg",
+      "caption": "Hình 5.1. Tư liệu mở đầu về lựa chọn nghề. Nguồn: Sách GDĐP Hà Giang, tr. 70.",
+      "source": "HG11",
+      "pdf": 70,
+      "bbox": [
+        289.8,
+        429.8,
+        476.7,
+        658.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-73-1.svg",
+      "caption": "Hình 5.3. Cơ cấu kinh tế qua các giai đoạn 1991–2020. Nguồn: Hà Giang 30 năm tái lập qua những con số thống kê (2021).",
+      "source": "HG11",
+      "pdf": 73,
+      "bbox": [
+        87.9,
+        130.4,
+        482.8,
+        312.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-73-2.svg",
+      "caption": "Hình 5.4. Cơ cấu lao động theo nghề năm 2015 và 2021. Nguồn: Niên giám thống kê Hà Giang 2016–2022 theo sách.",
+      "source": "HG11",
+      "pdf": 73,
+      "bbox": [
+        108.6,
+        438.2,
+        462.1,
+        607.3
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-47-1.svg",
+      "caption": "Hình 4.1. Lao động tại nhà máy chế biến rau quả ở cụm công nghiệp Phúc Ứng trong tư liệu. Nguồn: Báo Tuyên Quang.",
+      "source": "TQ11",
+      "pdf": 47,
+      "bbox": [
+        73.0,
+        348.0,
+        495.0,
+        599.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-54-1.svg",
+      "caption": "Hình 4.2. Lao động tại Công ty Huiling Wood Products Việt Nam trong tư liệu. Nguồn: Báo Tuyên Quang.",
+      "source": "TQ11",
+      "pdf": 54,
+      "bbox": [
+        145.0,
+        62.0,
+        469.0,
+        234.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-71-1.svg",
+      "caption": "Hình 5.2. Gợi ý cân nhắc sở thích và nhu cầu xã hội. Nguồn: Tác giả theo sách.",
+      "source": "HG11",
+      "pdf": 71,
+      "bbox": [
+        230.9,
+        420.2,
+        490.9,
+        656.3
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-79-1.svg",
+      "caption": "Hình 5.5. Chuỗi giá trị lâm nghiệp và đồ gỗ nội thất. Nguồn: Sách GDĐP Hà Giang, tr. 79.",
+      "source": "HG11",
+      "pdf": 79,
+      "bbox": [
+        92.2,
+        85.9,
+        478.6,
+        478.3
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

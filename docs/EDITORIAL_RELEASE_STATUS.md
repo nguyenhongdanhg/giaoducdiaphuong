@@ -16,7 +16,7 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 8 | 16 | 20 | 20 | Đủ phạm vi kiểm thử |
 | 9 | 13 | 17 | 17 | Đủ phạm vi kiểm thử |
 | 10 | 9 | 15 | 15 | Đủ phạm vi kiểm thử |
-| 11 | 6 | 7 | 13 | Đang biên tập kiểm thử |
+| 11 | 7 | 9 | 13 | Đang biên tập kiểm thử |
 | 12 | 2 | 3 | 14 | Có bài mẫu và bài biên tập mới |
 
 ## Đợt lớp 4–6
@@ -243,3 +243,8 @@ HG11.3 và TQ11.3 hợp nhất định hướng, ngoại thương, FDI, kinh t�
 ### Lớp 11 – Phát triển du lịch
 
 HG11.4 giữ tài nguyên, bốn nhóm sản phẩm, lao động, liên kết, xu hướng, bảng khảo sát và dự án địa phương. Có 21 ảnh, biểu đồ hoặc sơ đồ và bốn câu luyện tập. Đối chiếu phạm vi các chỉ tiêu lượt khách, doanh thu và kiểm kê di sản. Lớp 11 đạt 7/13 đơn vị nguồn, 6 bài, 61 hình/bảng và 24 câu luyện tập. Lớp 12 đạt 3/14 đơn vị. Chưa xác minh hosting.
+
+
+### Lớp 11 – Xu hướng và yêu cầu nghề nghiệp
+
+HG11.5 PDF 70–81 và TQ11.4 PDF 46–60: giữ biểu đồ, hai nhóm dữ liệu nhân lực, sáu nhóm nghề, tình huống, báo cáo, phỏng vấn và hội nghị tư vấn. Bảng hỏi 60 ý đọc tại trang nguồn với quy trình tính điểm rõ ràng. Thêm 7 hình/bảng và 4 câu luyện tập. Lớp 11 đạt 9/13 đơn vị nguồn, 7 bài, 68 hình/bảng và 28 câu luyện tập. Chưa xác minh hosting.

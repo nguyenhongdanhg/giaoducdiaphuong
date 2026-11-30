@@ -62,10 +62,10 @@
     11
   ],
   "remaining_grade12": true,
-  "next_step": "Lớp 11 còn 6 đơn vị nguồn: hướng nghiệp HG11.5/TQ11.4; bình đẳng giới HG11.6/TQ11.5; nông nghiệp xanh HG11.7/TQ11.6. Lớp 12 còn 11 đơn vị nguồn. Chưa kiểm chứng hosting.",
+  "next_step": "Lớp 11 còn 4 đơn vị nguồn: HG11.6, HG11.7, TQ11.5, TQ11.6. Lớp 12 còn 11 đơn vị nguồn. Chưa kiểm chứng hosting.",
   "production_deployment_verified": false,
   "source_access": "Source books and local work are currently in /workspace/scratch/c87f1cab3502; if unavailable, recover authorized Drive sources, not raw OCR in GitHub.",
-  "base_commit": "0fd2af93135fd35bd654832db3b0a75291ea028a",
+  "base_commit": "bcace563286fcd891fca9f7c249fc9e49cd11292",
   "grade9": {
     "status": "pilot_test",
     "completed_source_units": [
@@ -148,16 +148,22 @@
       "TQ11.1",
       "HG11.3",
       "TQ11.3",
-      "HG11.4"
+      "HG11.4",
+      "HG11.5",
+      "TQ11.4"
     ],
     "expected_units": 13,
     "lessons": [
       "l11-lang-xa",
       "l11-nghi-le-truyen-thong",
-      "l11-bac-ho-voi-tuyen-quang"
+      "l11-bac-ho-voi-tuyen-quang",
+      "l11-van-hoc-trung-dai",
+      "l11-kinh-te-hoi-nhap",
+      "l11-phat-trien-du-lich",
+      "l11-xu-huong-va-yeu-cau-nghe"
     ],
-    "figures": 61,
-    "questions": 24,
+    "figures": 68,
+    "questions": 28,
     "completed_lessons": [
       "l11-lang-xa",
       "l11-nghi-le-truyen-thong",
