@@ -1,0 +1,239 @@
+{
+  "lesson": "l10-nguon-luc-phat-trien",
+  "images": [
+    {
+      "path": "assets/tq10-33-1.svg",
+      "caption": "Hình4.1. Thu hoạch chè. Ảnh: Lê Hồng Đức.",
+      "source": "TQ10",
+      "pdf": 33,
+      "bbox": [
+        59.5,
+        390.1,
+        266.5,
+        520.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-33-2.svg",
+      "caption": "Hình4.2. Thuỷ điện. Ảnh: Lê Hồng Đức.",
+      "source": "TQ10",
+      "pdf": 33,
+      "bbox": [
+        272.1,
+        390.1,
+        479.1,
+        521.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-33-3.svg",
+      "caption": "Hình4.3. Chế biến gỗ. Nguồn: Báo Tuyên Quang.",
+      "source": "TQ10",
+      "pdf": 33,
+      "bbox": [
+        59.5,
+        551.7,
+        266.5,
+        681.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-33-4.svg",
+      "caption": "Hình4.4. Du lịch cộng đồng. Nguồn: Sở GD&ĐT cung cấp theo bảng nguồn ảnh.",
+      "source": "TQ10",
+      "pdf": 33,
+      "bbox": [
+        271.1,
+        551.7,
+        480.2,
+        681.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-38-1.svg",
+      "caption": "Hình3.1. Bản đồ hành chính Hà Giang theo địa giới nguồn trước sáp nhập; giữ chú giải để đọc tư liệu, không là bản đồ hiện hành. Nguồn: Cổng thông tin điện tử Hà Giang được sách dẫn.",
+      "source": "HG10",
+      "pdf": 38,
+      "bbox": [
+        57.2,
+        43.9,
+        481.9,
+        661.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-35-1.svg",
+      "caption": "Hình4.5. Bản đồ hành chính Tuyên Quang theo địa giới trước sáp nhập, không phải ranh giới hiện hành. Nguồn: Sở GD&ĐT cung cấp.",
+      "source": "TQ10",
+      "pdf": 35,
+      "bbox": [
+        49.2,
+        84.0,
+        489.5,
+        665.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-39-1.svg",
+      "caption": "Hình3.2. Ruộng bậc thang khu vực Hoàng Su Phì; không đồng nhất cảnh quan huyện cũ với xã cùng tên. Nguồn: tác giả địa phương theo bảng nguồn hình.",
+      "source": "HG10",
+      "pdf": 39,
+      "bbox": [
+        56.7,
+        160.2,
+        481.7,
+        443.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-40-1.svg",
+      "caption": "Hình3.3. Đèo Mã Pì Lèng trong tư liệu. Ảnh: Bùi Đức Tân.",
+      "source": "HG10",
+      "pdf": 40,
+      "bbox": [
+        75.1,
+        56.7,
+        464.0,
+        315.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-36-1.svg",
+      "caption": "Hình4.6. Cọc Vài Phạ, cảnh quan Na Hang–Lâm Bình. Ảnh: Lê Hồng Đức.",
+      "source": "TQ10",
+      "pdf": 36,
+      "bbox": [
+        91.4,
+        310.7,
+        446.4,
+        556.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-37-1.svg",
+      "caption": "Hình4.7. Thu hoạch bằng máy tại xã Thái Hoà. Bảng nguồn ảnh ghi cả Sở GD&ĐT cung cấp và Báo Tuyên Quang cho hình4.7; chưa chọn một tác giả.",
+      "source": "TQ10",
+      "pdf": 37,
+      "bbox": [
+        59.5,
+        341.8,
+        266.5,
+        479.3
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-37-2.svg",
+      "caption": "Hình4.8. Chăn nuôi gia súc tại địa bàn Chiêm Hoá trong nguồn. Nguồn: Báo Tuyên Quang.",
+      "source": "TQ10",
+      "pdf": 37,
+      "bbox": [
+        272.1,
+        341.8,
+        479.1,
+        479.3
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-38-1.svg",
+      "caption": "Hình4.9. Cơ cấu sử dụng đất2003/2020, địa giới/kì nguồn, đầy đủ nhãn và chú giải. Nguồn: snntuyenquang.gov.vn được sách dẫn.",
+      "source": "TQ10",
+      "pdf": 38,
+      "bbox": [
+        55.4,
+        326.0,
+        483.1,
+        553.2
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-40-1.svg",
+      "caption": "Hình4.10. Sông Lô qua thành phố Tuyên Quang trong nguồn; bảng nguồn ảnh chưa ghi riêng hình4.10.",
+      "source": "TQ10",
+      "pdf": 40,
+      "bbox": [
+        56.7,
+        85.0,
+        481.9,
+        273.3
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-40-2.svg",
+      "caption": "Hình4.11. Giếng khai thác nước khoáng Mỹ Lâm trong tư liệu. Ảnh: Lê Hồng Đức.",
+      "source": "TQ10",
+      "pdf": 40,
+      "bbox": [
+        144.0,
+        514.6,
+        414.7,
+        695.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-41-1.svg",
+      "caption": "Hình4.12. Rừng đặc dụng Cham Chu. Ảnh: Lê Hồng Đức.",
+      "source": "TQ10",
+      "pdf": 41,
+      "bbox": [
+        81.7,
+        404.5,
+        456.9,
+        662.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-42-1.svg",
+      "caption": "Hình4.13. Bản đồ tự nhiên Tuyên Quang trong địa giới nguồn, giữ chú giải; không là bản đồ hành chính hiện hành. Nguồn: Sở GD&ĐT cung cấp.",
+      "source": "TQ10",
+      "pdf": 42,
+      "bbox": [
+        46.7,
+        92.4,
+        482.9,
+        677.2
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-44-1.svg",
+      "caption": "Hình4.14. Quy mô dân số và gia tăng tự nhiên2009–2020; nghìn người và% theo hai trục. Ảnh biểu đồ: Lê Hồng Đức theo bảng nguồn ảnh.",
+      "source": "TQ10",
+      "pdf": 44,
+      "bbox": [
+        81.5,
+        206.5,
+        457.1,
+        429.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-45-1.svg",
+      "caption": "Hình4.15. Bồi dưỡng giáo viên trong tư liệu. Nguồn: Sở GD&ĐT cung cấp.",
+      "source": "TQ10",
+      "pdf": 45,
+      "bbox": [
+        57.1,
+        85.0,
+        264.0,
+        226.6
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

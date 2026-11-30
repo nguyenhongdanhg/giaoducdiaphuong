@@ -1,0 +1,65 @@
+{
+  "questions": [
+    {
+      "id": "quiz-phan-biet-von",
+      "type": "single",
+      "q": "Khi đọc bảngFDI, cần phân biệt điều gì?",
+      "options": [
+        "Vốn đăng kí với vốn thực hiện và kì dự án",
+        "Hai cột luôn bằng nhau",
+        "Thực hiện lớn hơn đăng kí chắc chắn là sai cần tự sửa"
+      ],
+      "answer": 0,
+      "source": "TQ10, tr.46–47",
+      "explain": "Các đại lượng/kì khác nhau; không tự sửa khi chưa đủ hồ sơ."
+    },
+    {
+      "id": "quiz-nguon-luc",
+      "type": "multiple",
+      "q": "Nhóm nào được bài xem là nguồn lực?",
+      "options": [
+        "Vị trí, tự nhiên",
+        "Nhân lực, vốn",
+        "Thị trường, khoa học, chính sách",
+        "Chỉ riêng số tăng trưởng năm gần nhất"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG10, tr.36–43;TQ10, tr.34–47",
+      "explain": "Phân biệt điều kiện huy động với chỉ tiêu kết quả."
+    },
+    {
+      "id": "quiz-dat-lich-su",
+      "type": "tf",
+      "q": "Đọc dữ liệu đất và địa giới.",
+      "items": [
+        "Tỉ lệferalit85%là cùng phân loại với tỉ lệđất ở.",
+        "Bản đồ huyện cũ tự động là bản đồ xã mới.",
+        "Khác năm/phạm vi phải kiểm tra trước khi so sánh."
+      ],
+      "answer": [
+        "false",
+        "false",
+        "true"
+      ],
+      "source": "TQ10, tr.35,38,42;HG10, tr.37–41",
+      "explain": "Nhóm đất, mục đích dùng và địa giới là các chiều phân loại khác nhau."
+    },
+    {
+      "id": "quiz-doc-thu-nhap",
+      "type": "single",
+      "q": "Theo bảng3.1, thu nhập thành thị2016–2020 có diễn biến nào?",
+      "options": [
+        "3.713xuống3.654nghìn đồng/người/tháng",
+        "Tăng liên tục trong mọi mốc",
+        "Bảng đoGRDPbìnhquân năm"
+      ],
+      "answer": 0,
+      "source": "HG10, tr.43",
+      "explain": "Đọc đúng cột, đơn vị tháng và giá hiện hành; không nhầm với tổng sản phẩm bình quân."
+    }
+  ]
+}

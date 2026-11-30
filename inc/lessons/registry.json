@@ -2018,6 +2018,23 @@
       "enabled": true,
       "topic_id": "L10-canhquan",
       "order": 1
+    },
+    {
+      "key": "l10-nguon-luc-phat-trien",
+      "grade": 10,
+      "group": "L10-nguonluc",
+      "title": "Nguồn lực phát triển kinh tế–xã hội",
+      "asset_path": "/hoclieu/l10-nguon-luc-phat-trien/",
+      "renderer": "structured",
+      "replace_title_pattern": "Nguồn lực phát triển kinh tế–xã hội",
+      "source_units": [
+        "HG10.3",
+        "TQ10.4"
+      ],
+      "review_status": "pilot_test",
+      "enabled": true,
+      "topic_id": "L10-nguonluc",
+      "order": 2
     }
   ]
 }

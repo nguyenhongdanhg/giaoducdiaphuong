@@ -1,6 +1,6 @@
 # Tiến độ biên tập học liệu
 
-Cập nhật: 29/11/2026.
+Cập nhật: 30/11/2026.
 
 Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thuật, không thay thế nghiệm thu chuyên môn. Giữ nguyên sách scan/HTML gốc để đối chiếu. Nội dung tổng hợp dùng nhãn “Nội dung tổng hợp (Tham khảo)”.
 
@@ -15,7 +15,7 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 7 | 15 | 19 | 19 | Đủ phạm vi kiểm thử |
 | 8 | 16 | 20 | 20 | Đủ phạm vi kiểm thử |
 | 9 | 13 | 17 | 17 | Đủ phạm vi kiểm thử |
-| 10 | 6 | 9 | 15 | Đang biên tập kiểm thử |
+| 10 | 7 | 11 | 15 | Đang biên tập kiểm thử |
 | 11 | 0 | 0 | 13 | Chưa hoàn thành biên tập |
 | 12 | 1 bài mẫu | 2 | 14 | Giữ mẫu bố cục; chưa đủ toàn khối |
 
@@ -207,3 +207,10 @@ Phân biệt hình tượng với khoa học, bản kể với hiện trạng ph
 HG10.7 PDF76–87/TQ10.8 PDF77–84 dừng trước thuật ngữ/credits, giữ sáu hồ sơ cảnh quan và số liệu đúng kì/phạm vi, tác động, biện pháp, bảng/điều tra và toàn quy trình kế hoạch tuyên truyền.26 hình riêng có nguồn ảnh,4 câu luyện tập; không cộng dơi vào thú, không xác nhận danh sách động vật cũ là hiện trạng.
 
 Đã đọc đối chiếu hồ sơ UNESCO và Báo Điện tử Chính phủ về nhiệm vụ quy hoạch763/2025: tách mốc danh hiệu, công viên địa chất/di sản thế giới, vùng nghiên cứu/khoanh bảo vệ. Rà nguồn ảnh cuối hai sách và bổ sung tác giả cho các ảnh lớp10 trước đó; mâu thuẫn tác giả hình3.7 và năm ấn bản Thương giữ rõ để kiểm tra. Lớp10 hiện6 bài,9/15 đơn vị,65 hình,26 câu; còn ba cặp nguồn lực/hướng nghiệp/pháp luật. Chưa mở cả khối, chưa nghiệm thu chuyên môn hoặc kiểm chứng hosting.
+
+
+### Lớp 10 – Nguồn lực phát triển kinh tế–xã hội
+
+HG10.3 (PDF 36–44) và TQ10.4 (PDF 33–48) được hợp nhất theo các nhóm vị trí, tự nhiên, kinh tế–xã hội. Bài giữ ba bản đồ lịch sử đủ chú giải, bảng và chuỗi số liệu có kì và phạm vi, các hoạt động đọc bảng, sơ đồ, tranh luận và báo cáo. Có 18 hình cắt riêng và 4 câu luyện tập. Ghi rõ sai khác số kiểm kê di tích giữa các chương và các mốc FDI.
+
+Lớp 10 hiện có 7 bài, 11/15 đơn vị nguồn, 83 hình và 30 câu luyện tập. Còn hai cặp về hướng nghiệp và giáo dục pháp luật. Chưa kiểm chứng hosting.

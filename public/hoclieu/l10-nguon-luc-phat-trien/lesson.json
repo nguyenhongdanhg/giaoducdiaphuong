@@ -1,0 +1,1107 @@
+{
+  "schema": 2,
+  "key": "l10-nguon-luc-phat-trien",
+  "grade": 10,
+  "title": "Nguồn lực phát triển kinh tế–xã hội",
+  "topic_id": "L10-nguonluc",
+  "category": "",
+  "subtitle": "Từ vị trí, tự nhiên đến con người, vốn và cách huy động nguồn lực.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG10",
+      "unit": "HG10.3",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 10",
+      "pages": "36–44",
+      "pdf": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ]
+    },
+    {
+      "id": "TQ10",
+      "unit": "TQ10.4",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 10",
+      "pages": "33–48",
+      "pdf": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Trình bày nguồn lực phát triển kinh tế–xã hội, phân tích thế mạnh/hạn chế và vai trò; sử dụng bản đồ, bảng, biểu đồ; tìm thông tin, viết báo cáo đánh giá một nguồn lực hoặc tiêu chí phát triển tại địa phương.",
+          "source": "HG10, tr.36;TQ10, tr.33"
+        },
+        {
+          "id": "khoi-dong-hg",
+          "type": "question",
+          "text": "Địa phương muốn phát triển kinh tế dựa nguồn lực nào, đã khai thác và sử dụng ra sao? Nêu điều em biết và câu hỏi cần kiểm tra.",
+          "source": "HG10, tr.36"
+        },
+        {
+          "id": "anh-nganh-kinh-te",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-33-1.svg",
+              "caption": "Hình4.1. Thu hoạch chè. Ảnh: Lê Hồng Đức.",
+              "source": "TQ10",
+              "pdf": 33,
+              "bbox": [
+                59.5,
+                390.1,
+                266.5,
+                520.5
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-33-2.svg",
+              "caption": "Hình4.2. Thuỷ điện. Ảnh: Lê Hồng Đức.",
+              "source": "TQ10",
+              "pdf": 33,
+              "bbox": [
+                272.1,
+                390.1,
+                479.1,
+                521.9
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-33-3.svg",
+              "caption": "Hình4.3. Chế biến gỗ. Nguồn: Báo Tuyên Quang.",
+              "source": "TQ10",
+              "pdf": 33,
+              "bbox": [
+                59.5,
+                551.7,
+                266.5,
+                681.6
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-33-4.svg",
+              "caption": "Hình4.4. Du lịch cộng đồng. Nguồn: Sở GD&ĐT cung cấp theo bảng nguồn ảnh.",
+              "source": "TQ10",
+              "pdf": 33,
+              "bbox": [
+                271.1,
+                551.7,
+                480.2,
+                681.5
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khoi-dong-tq",
+          "type": "question",
+          "text": "Từ bốn hình và hiểu biết, kể ngành nổi bật trong nguồn Tuyên Quang, giải thích điều kiện thuận lợi tạo nền tảng cho chè, điện, gỗ và du lịch. Không coi ảnh minh hoạ là số liệu sản lượng.",
+          "source": "TQ10, tr.33–34"
+        },
+        {
+          "id": "pham-vi-thoi-gian",
+          "type": "source_note",
+          "text": "Bài đọc hai địa bàn trước sáp nhập, giữ các năm và ranh giới khi phân tích. Các tên tỉnh/huyện, mạng giao thông và dự án trong nguồn không mặc nhiên phản ánh năm2026. Bản đồ là tư liệu theo thời điểm; không cộng số hai tỉnh để tạo hiện trạng tỉnh mới, không đổi số huyện thành số xã cùng tên.",
+          "source": "HG10, tr.36–44;TQ10, tr.33–48"
+        }
+      ]
+    },
+    {
+      "id": "vi-tri",
+      "title": "2. Vị trí và liên kết",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "khai-niem",
+          "type": "p",
+          "text": "Nguồn lực gồm vị trí địa lí, tự nhiên, lịch sử/văn hoá, nhân lực, vốn, thị trường, khoa học–công nghệ và định hướng/chính sách có thể huy động. Các yếu tố tác động lẫn nhau: điều kiện tự nhiên tạo nền tảng, con người tổ chức sử dụng, vốn/công nghệ/thị trường/chính sách ảnh hưởng cách khai thác và hiệu quả. Không có một tài nguyên tự bảo đảm kết quả phát triển.",
+          "source": "HG10, tr.36,41–43;TQ10, tr.34–47"
+        },
+        {
+          "id": "vi-tri-hg",
+          "type": "table",
+          "head": [
+            "Nội dung nguồn",
+            "Thế mạnh/giới hạn cần đọc"
+          ],
+          "rows": [
+            [
+              "Địa bàn lịch sử",
+              "Miền núi biên giới phía bắc, giáp Trung Quốc, Cao Bằng, Tuyên Quang, Lào Cai, Yên Bái theo địa giới nguồn. Chủ quyền/biên giới có ý nghĩa chiến lược."
+            ],
+            [
+              "Liên kết",
+              "QL2 từ khu cửa khẩu Thanh Thuỷ tới Hà Nội; cửa khẩu được sách nêu Thanh Thuỷ, Nghĩa Thuận, Bạch Đích, Phó Bảng, Săm Pun; lợi thế giao lưu, nhưng địa hình và khoảng cách tạo chi phí. Tên/quy chế cửa khẩu chưa xác nhận hiện tại."
+            ],
+            [
+              "Số đo lãnh thổ nguồn",
+              "7.884,37km²; rộng đông–tây115km, bắc–nam137km; cực bắc gần Lũng Cú khoảng3km phía đông, nguồn ghi23°23’00 chưa đủ kí hiệu. Không dùng mô tả này để định vị ranh giới chính xác."
+            ]
+          ],
+          "source": "HG10, tr.37"
+        },
+        {
+          "id": "loi-vi-tri-hg",
+          "type": "source_note",
+          "text": "Scan tr.37 in đường biên “277 556km”, câu cách Hà Nội320km “về phía nam” và kí hiệu vĩ độ thiếu. Không tự đổi dấu thập phân hoặc hướng để tạo số chuẩn; cần hồ sơ đo đạc. Chỉ dùng bản đồ để phân tích vị trí tương đối, không dùng các chỗ lỗi làm đáp án.",
+          "source": "HG10, tr.37–38"
+        },
+        {
+          "id": "ban-do-hg",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg10-38-1.svg",
+              "caption": "Hình3.1. Bản đồ hành chính Hà Giang theo địa giới nguồn trước sáp nhập; giữ chú giải để đọc tư liệu, không là bản đồ hiện hành. Nguồn: Cổng thông tin điện tử Hà Giang được sách dẫn.",
+              "source": "HG10",
+              "pdf": 38,
+              "bbox": [
+                57.2,
+                43.9,
+                481.9,
+                661.5
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "vai-tro-vi-tri-hg",
+          "type": "question",
+          "text": "Dựa bản đồ và mục1, phân tích thế mạnh/hạn chế vị trí với kinh tế–xã hội, phân biệt giao lưu/biên giới với khó khăn tiếp cận. Ghi bản đồ địa giới cũ.",
+          "source": "HG10, tr.37–38"
+        },
+        {
+          "id": "vi-tri-tq",
+          "type": "table",
+          "head": [
+            "Mảng",
+            "Thông tin trong nguồn"
+          ],
+          "rows": [
+            [
+              "Vị trí và giao lưu",
+              "Trung du/miền núi Bắc Bộ, giáp7tỉnh, cách Hà Nội khoảng165km theo địa giới/kì sách, không phải số tiếp giáp tỉnh mới."
+            ],
+            [
+              "Mạng đường",
+              "QL2 khoảng90km trên tỉnh cũ, qua Hà Nội–Vĩnh Phúc–Phú Thọ–Tuyên Quang–Hà Giang; QL2C qua vùng công nghiệp/du lịch Vĩnh Phúc; QL279 nối vùng cao với Bắc Kạn/Cao Bằng/Hà Giang; QL37 nối Thái Nguyên/Phú Thọ/Yên Bái trong địa giới nguồn."
+            ],
+            [
+              "Dự án trong nguồn",
+              "Cao tốc Tuyên Quang–Phú Thọ hơn40km kết nối Nội Bài–Lào Cai được viết như dự án tương lai; không dùng câu đó làm trạng thái xây dựng hiện nay."
+            ],
+            [
+              "Hạn chế nguồn nêu",
+              "Nằm sâu nội địa, xa biển/cửa khẩu/trung tâm lớn; sách nói chưa có hàng không/đường sắt, đường thuỷ hạn chế. Đây là đánh giá nguồn, không áp cho toàn tỉnh mới có biên giới."
+            ]
+          ],
+          "source": "TQ10, tr.34–36"
+        },
+        {
+          "id": "ban-do-tq",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-35-1.svg",
+              "caption": "Hình4.5. Bản đồ hành chính Tuyên Quang theo địa giới trước sáp nhập, không phải ranh giới hiện hành. Nguồn: Sở GD&ĐT cung cấp.",
+              "source": "TQ10",
+              "pdf": 35,
+              "bbox": [
+                49.2,
+                84.0,
+                489.5,
+                665.8
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "vai-tro-vi-tri-tq",
+          "type": "question",
+          "text": "Xác định vị trí/phạm vi trên bản đồ nguồn và phân tích vai trò với phát triển; chú ý điều kiện thuận lợi giao thông lẫn hạn chế nội địa tại kì sách.",
+          "source": "TQ10, tr.36"
+        }
+      ]
+    },
+    {
+      "id": "tu-nhien",
+      "title": "3. Nguồn lực tự nhiên",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "tu-nhien-hg",
+          "type": "table",
+          "head": [
+            "Nguồn lực/vùng",
+            "Đặc điểm và khả năng nguồn nêu"
+          ],
+          "rows": [
+            [
+              "Núi đất phía tây",
+              "Xín Mần, Hoàng Su Phì và phần Bắc Quang/Quang Bình/Vị Xuyên cũ;900–1.000m, dốc/đèo cao, thung lũng/suối hẹp. Lúa/ngô, chè Shan, thông/trẩu, nghề rừng, ong, trâu/ngựa/dê; ruộng bậc thang và du lịch."
+            ],
+            [
+              "Núi đá phía bắc",
+              "Mèo Vạc/Đồng Văn/Yên Minh/Quản Bạ cũ,1.000–1.600m, đá vôi dốc. Cây ăn quả mận/đào/lê/hồng/táo; dược liệu thảo quả/đỗ trọng/huyền sâm/ý dĩ; ngô/rau/đậu; bò/ngựa/dê/gia cầm/ong. Cao nguyên địa chất2.345km² và sản vật gắn du lịch; mô tả “ôn đới” là cách nguồn nói tiểu vùng, không đổi phân loại khí hậu toàn tỉnh."
+            ],
+            [
+              "Đồi núi thấp",
+              "Thành phố Hà Giang và Bắc Mê/Vị Xuyên/Bắc Quang/Quang Bình cũ;150–350m, vùng động lực theo sách; lúa nước, rừng, cây có múi, chè/trẩu/dâu tằm, chăn nuôi/thuỷ sản; chế biến nông–lâm/thổ sản, công nghiệp, thương mại/dịch vụ."
+            ],
+            [
+              "Đất",
+              "Nguồn ghi791.488,92ha, nông nghiệp85,18%, phi nông nghiệp4,93%, chưa dùng9,89%; đất đỏ vàng và mùn vàng đỏ núi cao chiếm lớn. Điều kiện nhiệt/ẩm và đất tạo cây trồng đa dạng, dược liệu, chè Shan/tam thất/cam/ngô; đất chưa dùng là tiềm năng quy hoạch, không mặc nhiên đất trống được tự chuyển mục đích."
+            ],
+            [
+              "Nước",
+              "Lô, Gâm, Chảy, Nho Quế, độ dốc/thác ghềnh; cấp nước sản xuất/sinh hoạt, du lịch nhưng tiếp cận/thiên tai cần xem xét. Nhận định Nho Quế êm đềm trong nguồn không là hướng dẫn an toàn mọi thời điểm."
+            ],
+            [
+              "Rừng",
+              "Nguồn2020 ghi “4 968.5ha rừng”, trồng mới1.463ha, che phủ58%; con số diện tích đáng ngờ, giữ ở ghi chú để kiểm tra. Đa dạng sinh vật và rừng/đất rừng quan trọng cho kinh tế, môi trường."
+            ]
+          ],
+          "source": "HG10, tr.37,39–41"
+        },
+        {
+          "id": "anh-canh-quan-hg",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg10-39-1.svg",
+              "caption": "Hình3.2. Ruộng bậc thang khu vực Hoàng Su Phì; không đồng nhất cảnh quan huyện cũ với xã cùng tên. Nguồn: tác giả địa phương theo bảng nguồn hình.",
+              "source": "HG10",
+              "pdf": 39,
+              "bbox": [
+                56.7,
+                160.2,
+                481.7,
+                443.4
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg10-40-1.svg",
+              "caption": "Hình3.3. Đèo Mã Pì Lèng trong tư liệu. Ảnh: Bùi Đức Tân.",
+              "source": "HG10",
+              "pdf": 40,
+              "bbox": [
+                75.1,
+                56.7,
+                464.0,
+                315.9
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "so-dien-tich-hg",
+          "type": "source_note",
+          "text": "Hai đoạn tr.37 và40 dùng7.884,37km² và791.488,92ha, chưa khớp khi quy đổi; kì/phạm vi không nêu đầy đủ. Tr.41 scan cũng ghi “4 968.5ha rừng” bên che phủ58%. Không tự sửa thêm chữ số hoặc dùng số lỗi để tính tỉ lệ, tăng trưởng, hiện trạng.",
+          "source": "HG10, tr.37,40–41"
+        },
+        {
+          "id": "tu-nhien-thuan-loi-hg",
+          "type": "question",
+          "text": "Phân tích thuận lợi/khó khăn tự nhiên theo bảng, dùng ví dụ. Câu nguồn tr.41 dẫn mục3 nhưng nội dung hỏi tự nhiên ở mục2; dẫn đúng mảng, không bỏ nhiệm vụ.",
+          "source": "HG10, tr.41"
+        },
+        {
+          "id": "dia-hinh-tq",
+          "type": "table",
+          "head": [
+            "Vùng nguồn",
+            "Đặc điểm, cơ hội và hạn chế"
+          ],
+          "rows": [
+            [
+              "Toàn địa bàn cũ",
+              "Trên70%đồi núi, cao tây bắc và thấp đông nam."
+            ],
+            [
+              "Phía bắc",
+              "Phổ biến200–600m, nhiều đỉnh trên1.000m; dốc khoảng25°phía bắc và20–25°phía nam, thung lũng xen. Đá vôi/thiếu nước tại Na Hang/Lâm Bình cũ, có rừng nguyên sinh; rừng/cây công nghiệp/quả/gia súc, sinh thái/nghỉ dưỡng và thuỷ điện; chia cắt, đi lại khó, khó nông nghiệp lớn, nguy cơ lũ quét/xói mòn."
+            ],
+            [
+              "Trung tâm",
+              "Dưới500m, giảm bắc–nam; thung lũng Lô/Phó Đáy/suối lớn tương đối phẳng, đô thị/công nghiệp/dịch vụ/nông–lâm thuận; vùng thấp nam Yên Sơn/Sơn Dương cũ dễ ngập mùa lũ theo nguồn."
+            ],
+            [
+              "Phía nam",
+              "Đồi bát úp, đồng bằng nhỏ/lòng chảo, khoáng sản, giao thông/đất thuận; đô thị, công nghiệp, sinh thái, lương thực/cây công nghiệp, gia súc/gia cầm/thuỷ sản."
+            ]
+          ],
+          "source": "TQ10, tr.36–37"
+        },
+        {
+          "id": "anh-dia-hinh-tq",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-36-1.svg",
+              "caption": "Hình4.6. Cọc Vài Phạ, cảnh quan Na Hang–Lâm Bình. Ảnh: Lê Hồng Đức.",
+              "source": "TQ10",
+              "pdf": 36,
+              "bbox": [
+                91.4,
+                310.7,
+                446.4,
+                556.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-37-1.svg",
+              "caption": "Hình4.7. Thu hoạch bằng máy tại xã Thái Hoà. Bảng nguồn ảnh ghi cả Sở GD&ĐT cung cấp và Báo Tuyên Quang cho hình4.7; chưa chọn một tác giả.",
+              "source": "TQ10",
+              "pdf": 37,
+              "bbox": [
+                59.5,
+                341.8,
+                266.5,
+                479.3
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-37-2.svg",
+              "caption": "Hình4.8. Chăn nuôi gia súc tại địa bàn Chiêm Hoá trong nguồn. Nguồn: Báo Tuyên Quang.",
+              "source": "TQ10",
+              "pdf": 37,
+              "bbox": [
+                272.1,
+                341.8,
+                479.1,
+                479.3
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "dat-tq",
+          "type": "p",
+          "text": "Đất feralit khoảng85%, phù sa và đất khác15% theo nguồn. Núi cao700–1.800m tại Na Hang và phía bắc Lâm Bình/Hàm Yên/Chiêm Hoá cũ có đất đỏ vàng/vàng nhạt trên đá biến chất/trầm tích; núi thấp phía nam các huyện ấy, bắc Yên Sơn/Sơn Dương và một phần thành phố có đất đỏ vàng trên đá biến chất, thuận nông–lâm. Thung lũng bồi tụ/phù sa thuận lúa và hoa màu. Tỉ lệ nhóm đất khác với cơ cấu mục đích sử dụng đất ở biểu đồ.",
+          "source": "TQ10, tr.37–38"
+        },
+        {
+          "id": "co-cau-dat",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-38-1.svg",
+              "caption": "Hình4.9. Cơ cấu sử dụng đất2003/2020, địa giới/kì nguồn, đầy đủ nhãn và chú giải. Nguồn: snntuyenquang.gov.vn được sách dẫn.",
+              "source": "TQ10",
+              "pdf": 38,
+              "bbox": [
+                55.4,
+                326.0,
+                483.1,
+                553.2
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "bang-dat-tq",
+          "type": "table",
+          "head": [
+            "Mục đích theo chú giải",
+            "2003 (%)",
+            "2020 (%)"
+          ],
+          "rows": [
+            [
+              "Đất sản xuất nông nghiệp",
+              "10,7",
+              "16,8"
+            ],
+            [
+              "Đất lâm nghiệp có rừng",
+              "55,7",
+              "75,1"
+            ],
+            [
+              "Đất chuyên dùng",
+              "2,2",
+              "4,1"
+            ],
+            [
+              "Đất ở",
+              "0,9",
+              "1,1"
+            ],
+            [
+              "Đất chưa sử dụng",
+              "30,5",
+              "2,9"
+            ]
+          ],
+          "source": "TQ10, tr.38, hình4.9; nhãn đọc từ scan, địa giới/kì nguồn"
+        },
+        {
+          "id": "khi-hau-tq",
+          "type": "p",
+          "text": "Nhiệt đới ẩm gió mùa phân hoá: đông lạnh ít mưa, gió đông bắc/bắc; hạ nóng ẩm, gió đông nam/nam. Trung bình năm22–25°C, mưa1.500–1.800mm;5–10mùa mưa khoảng80%,11–4mùa khô. Tiểu vùng bắc đông5–6tháng, trung bình22,3°C/mưa1.700mm; nam đông4–5tháng,23–24°C/mưa1.800mm theo nguồn, không ghi chuỗi chuẩn khí hậu. Thuận đa dạng nông sản kể cận nhiệt/ôn đới trong mùa đông; sương muối/mưa đá/lốc/dông/lũ là khó khăn. Không thay bằng dự báo thời tiết hiện tại.",
+          "source": "TQ10, tr.38–39"
+        },
+        {
+          "id": "nuoc-tq",
+          "type": "table",
+          "head": [
+            "Mảng",
+            "Đặc điểm và vai trò nguồn"
+          ],
+          "rows": [
+            [
+              "Mạng và chế độ",
+              "Sông/suối dày, hướng Gâm bắc–nam, Lô tây bắc–đông nam; dốc, tập trung nhanh, mùa lũ khoảng80%lượng nước năm; cấp nước/thuỷ sản/điện/giao thông/du lịch, nguy cơ ngập."
+            ],
+            [
+              "Lô",
+              "145km trên địa bàn tỉnh cũ, thuỷ chế biến động; nguồn gọi đường thuỷ duy nhất nối Hà Giang với Hà Nội/vùng dưới, không khẳng định hiện trạng mạng vận tải."
+            ],
+            [
+              "Gâm",
+              "110km trên địa bàn, vận tải hạn chế theo nguồn."
+            ],
+            [
+              "Phó Đáy",
+              "84km trên địa bàn, trung du, hẹp/nông, dốc/lưu lượng không lớn, ít thuận vận tải."
+            ],
+            [
+              "Ngầm/khoáng",
+              "Nguồn nói nước ngầm khá tốt; nước khoáng Mỹ Lâm/Bình Ca phục vụ nghỉ dưỡng/phục hồi. Không coi nhận định là kiểm nghiệm nước uống hoặc tư vấn chữa bệnh."
+            ]
+          ],
+          "source": "TQ10, tr.39–40"
+        },
+        {
+          "id": "anh-nuoc",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-40-1.svg",
+              "caption": "Hình4.10. Sông Lô qua thành phố Tuyên Quang trong nguồn; bảng nguồn ảnh chưa ghi riêng hình4.10.",
+              "source": "TQ10",
+              "pdf": 40,
+              "bbox": [
+                56.7,
+                85.0,
+                481.9,
+                273.3
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-40-2.svg",
+              "caption": "Hình4.11. Giếng khai thác nước khoáng Mỹ Lâm trong tư liệu. Ảnh: Lê Hồng Đức.",
+              "source": "TQ10",
+              "pdf": 40,
+              "bbox": [
+                144.0,
+                514.6,
+                414.7,
+                695.1
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "sinh-vat-khoang-san",
+          "type": "p",
+          "text": "Rừng nhiều hệ sinh thái: nhiệt đới, thường xanh, hỗn giao, tre nứa; nguồn kể hoàng đàn, pơ mu, thông tre, lát hoa, nghiến, trai; voọc mũi hếch/đen má trắng/gấu ngựa…Giá trị nguồn gen, phòng hộ, điều tiết nước/khí hậu, chống xói mòn/sạt lở, thực phẩm/dược liệu/nguyên liệu; khai thác chưa hợp lí, rừng giàu/sinh vật suy giảm theo kì sách, không xác nhận mọi loài hiện còn. Khoáng sản sắt, mangan, chì–kẽm, thiếc, volfram, antimoan, đá vôi, sét; tiềm năng khai/chế biến, xi măng/vật liệu nhưng mỏ nhỏ phân tán, hiệu quả hạn chế. Tiềm năng không phải giấy phép khai thác.",
+          "source": "TQ10, tr.41,43"
+        },
+        {
+          "id": "anh-rung-ban-do",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-41-1.svg",
+              "caption": "Hình4.12. Rừng đặc dụng Cham Chu. Ảnh: Lê Hồng Đức.",
+              "source": "TQ10",
+              "pdf": 41,
+              "bbox": [
+                81.7,
+                404.5,
+                456.9,
+                662.4
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-42-1.svg",
+              "caption": "Hình4.13. Bản đồ tự nhiên Tuyên Quang trong địa giới nguồn, giữ chú giải; không là bản đồ hành chính hiện hành. Nguồn: Sở GD&ĐT cung cấp.",
+              "source": "TQ10",
+              "pdf": 42,
+              "bbox": [
+                46.7,
+                92.4,
+                482.9,
+                677.2
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "vai-tro-tu-nhien-tq",
+          "type": "question",
+          "text": "Dựa mục2, hình4.9 và bản đồ tự nhiên, lập bảng địa hình/đất/khí hậu/nước/sinh vật/khoáng sản – đặc điểm – ngành có lợi thế; liệt kê khó khăn. Câu nguồn dẫn mục1.2 tương ứng phần tự nhiên, giữ nhiệm vụ.",
+          "source": "TQ10, tr.43"
+        }
+      ]
+    },
+    {
+      "id": "kinh-te-xa-hoi",
+      "title": "4. Nguồn lực kinh tế–xã hội",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "dan-cu-hg",
+          "type": "table",
+          "head": [
+            "Chỉ tiêu2020",
+            "Số nguồn và cách đọc"
+          ],
+          "rows": [
+            [
+              "Dân số/lực lượng",
+              "871.401người; lực lượng15+529.363,60,74%dân số."
+            ],
+            [
+              "Ngành đang làm việc",
+              "Nông–lâm–thuỷ sản406.528,77,52%; công nghiệp/xây dựng39.637,7,56%; dịch vụ78.261,14,92%. Mẫu số tỉ trọng là524.426người đang làm việc, không phải529.363lực lượng."
+            ],
+            [
+              "Văn hoá/lao động",
+              "Mông, Tày, Dao, Nùng, La Chí…; tri thức/nghề truyền thống và bản sắc kết hợp tự nhiên góp du lịch, không gán thuộc tính nghề/đạo đức cố định cho mỗi cá nhân."
+            ]
+          ],
+          "source": "HG10, tr.41; đối chiếu quy mô đang làm việc ở tr.45–46"
+        },
+        {
+          "id": "von-hg",
+          "type": "table",
+          "head": [
+            "Kì/loại",
+            "Giá trị nguồn"
+          ],
+          "rows": [
+            [
+              "Vốn thực hiện2020, giá hiện hành",
+              "11.699,7tỉ đồng: nhà nước4.157,7; ngoài nhà nước7.501,7; liên doanh nước ngoài40,3 theo cách ghi nguồn."
+            ],
+            [
+              "Cấp mới2020",
+              "14dự án, hơn2.263tỉ đồng vốn đăng kí; không cộng vào vốn thực hiện như cùng đại lượng."
+            ],
+            [
+              "Dự án nguồn kể",
+              "Chợ Yên Minh, khách sạn Quản Bạ, Cổng trời sinh thái/nghỉ dưỡng/thương mại, hồ Quang Minh; không xác nhận tiến độ hoặc hoạt động hiện tại."
+            ]
+          ],
+          "source": "HG10, tr.42"
+        },
+        {
+          "id": "van-hoa-hg",
+          "type": "p",
+          "text": "Lịch sử/văn hoá, phong tục, ẩm thực và Chợ Phong lưu Khâu Vai là nguồn lực; sách nêu61di tích xếp hạng(31quốc gia/30tỉnh), cao nguyên địa chất. Cảnh quan đá vùng bắc, ruộng bậc thang, thác Bay/Thí, hồ Quang Minh/Noong, suối khoáng Vị Xuyên, suối Tiên, tên Gia Long/Tây Côn Lĩnh/Lô/Chảy…thuộc địa bàn/tên nguồn, không gán xã mới hoặc địa điểm ảnh khi chưa xác định. Thị trường, thương hiệu, khoa học, chính sách cùng tạo hiệu quả sử dụng.",
+          "source": "HG10, tr.42–43"
+        },
+        {
+          "id": "thu-nhap-hg",
+          "type": "table",
+          "head": [
+            "Khu vực nguồn",
+            "2010",
+            "2014",
+            "2016",
+            "2020"
+          ],
+          "rows": [
+            [
+              "Thành thị",
+              "1.173",
+              "2.719",
+              "3.713",
+              "3.654"
+            ],
+            [
+              "Nông thôn",
+              "424",
+              "876",
+              "948",
+              "1.397"
+            ]
+          ],
+          "source": "HG10, tr.43, bảng3.1; nghìn đồng/người/tháng, giá hiện hành; Niên giám2020"
+        },
+        {
+          "id": "doc-thu-nhap",
+          "type": "source_note",
+          "text": "Đoạn nguồn ghi toàn tỉnh2020 là1.835nghìn đồng/người/tháng; không lấy trung bình giản đơn hai khu vực để thay. Câu hỏi dẫn bảng3.2 nhưng chỉ có bảng3.1 ở đây. Thành thị2016–2020 giảm trong bảng, vì vậy nhận xét “tăng qua mọi mốc” không đúng chuỗi; khác thu nhập với GRDP bình quân.",
+          "source": "HG10, tr.43"
+        },
+        {
+          "id": "nguon-luc-xh-hg",
+          "type": "question",
+          "text": "Phân tích thuận lợi/hạn chế kinh tế–xã hội; nhận xét thu nhập tháng thành thị/nông thôn theo đúng bảng3.1, nêu chiều hướng chung và biến động, giữ giá hiện hành.",
+          "source": "HG10, tr.43"
+        },
+        {
+          "id": "dan-cu-tq",
+          "type": "p",
+          "text": "Nguồn xếp quy mô dân số thứ8trong vùng/52cả nước, chưa nêu năm cho thứ hạng; không dùng làm xếp hạng hiện tại. Năm2020 gia tăng tự nhiên1,03%so cả nước1,02%, mật độ135người/km²; lực lượng15+60,6%dân số. Dân số đang chuyển từ trẻ sang già, ở thời kì vàng theo đánh giá sách; lợi thế nhân lực kèm áp lực việc làm, giáo dục, y tế/phúc lợi. Không dùng đánh giá cũ để xác nhận cơ cấu mới.",
+          "source": "TQ10, tr.43–45"
+        },
+        {
+          "id": "bieu-do-dan-cu",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-44-1.svg",
+              "caption": "Hình4.14. Quy mô dân số và gia tăng tự nhiên2009–2020; nghìn người và% theo hai trục. Ảnh biểu đồ: Lê Hồng Đức theo bảng nguồn ảnh.",
+              "source": "TQ10",
+              "pdf": 44,
+              "bbox": [
+                81.5,
+                206.5,
+                457.1,
+                429.7
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "bang-doc-dan-cu",
+          "type": "table",
+          "head": [
+            "Năm",
+            "Dân số (nghìn người)",
+            "Gia tăng tự nhiên (%)"
+          ],
+          "rows": [
+            [
+              "2009",
+              "725,2",
+              "1,18"
+            ],
+            [
+              "2015",
+              "756,4",
+              "1,25"
+            ],
+            [
+              "2017",
+              "770,5",
+              "1,13"
+            ],
+            [
+              "2019",
+              "786,3",
+              "0,92"
+            ],
+            [
+              "2020",
+              "792,9",
+              "1,03"
+            ]
+          ],
+          "source": "TQ10, tr.44, hình4.14; hai trục/nhãn đọc từ scan"
+        },
+        {
+          "id": "lao-dong-tq",
+          "type": "p",
+          "text": "Dân cư phân bố không đều: đô thị/trục giao thông thuận hàng hoá/dịch vụ nhưng áp lực việc làm, an ninh; vùng thưa khó dịch vụ/quản lí/kinh tế phi nông nghiệp, không phải mặc nhiên giàu tài nguyên hơn mọi nơi. Nguồn nêu lao động qua đào tạo20,5%năm2015→21,1%năm2020; người lao động có kinh nghiệm nông–lâm/thủ công, chính sách thu hút/đào tạo. Năm2020 lao động nông thôn88,7%, chuyển ngành chậm; năng suất/thu nhập là quan hệ nguồn bàn, không quy trách nhiệm cho cư dân.",
+          "source": "TQ10, tr.44–45"
+        },
+        {
+          "id": "anh-boi-duong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-45-1.svg",
+              "caption": "Hình4.15. Bồi dưỡng giáo viên trong tư liệu. Nguồn: Sở GD&ĐT cung cấp.",
+              "source": "TQ10",
+              "pdf": 45,
+              "bbox": [
+                57.1,
+                85.0,
+                264.0,
+                226.6
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "lich-su-van-hoa-tq",
+          "type": "p",
+          "text": "Di sản vật thể/phi vật thể gắn Thủ đô Khu giải phóng/Thủ đô kháng chiến, bảo tàng cách mạng như cách gọi nguồn. Đoạn này ghi gần600di tích,3khu đặc biệt,133quốc gia,250tỉnh; khác số658/182/259 ở tr.23, không có ngày chốt để tự lựa chọn/cộng. Ví dụ Tân Trào, Đại hộiII, Na Hang–Lâm Bình; Văn bia Bảo Ninh Sùng Phúc thời Lý ở Yên Nguyên, các đền Hạ/Thượng/Mẫu/Ỷ La, Pú Bảo, Phúc Lâm, Bảo Ninh Sùng Phúc theo nguồn.",
+          "source": "TQ10, tr.45–46"
+        },
+        {
+          "id": "phi-vat-the-tq",
+          "type": "p",
+          "text": "Lễ hội Lồng tông(Tày), Nhảy lửa được nguồn gắn Pà Thẻn/Dao Đỏ/Cao Lan, Cầu mùa Tày Tân Trào, Đua thuyền Lô, rước Mẫu; Thành Tuyên được đánh giá lễ hội tỉnh lớn nhất trong năm tại kì sách. Then, Cọi, Quan làng, Páo dung, Sình ca, Soọng cô, nhạc cụ/phong tục đa dạng là nguồn lực. Không suy lịch/loại nghi lễ của từng cộng đồng chỉ từ danh sách khái quát hoặc chấm thứ hạng lễ hội hiện nay.",
+          "source": "TQ10, tr.46"
+        },
+        {
+          "id": "tai-chinh-tq",
+          "type": "table",
+          "head": [
+            "Chỉ tiêu",
+            "Số nguồn"
+          ],
+          "rows": [
+            [
+              "Thu ngân sách",
+              "2015 trên1.416tỉ→2020 trên4.346tỉ đồng."
+            ],
+            [
+              "Vốn thực hiện",
+              "2015 hơn5,8nghìn tỉ→2020 đạt10,8nghìn tỉ đồng; không cùng chỉ tiêu thu ngân sách."
+            ],
+            [
+              "Dịch vụ tài chính",
+              "Nguồn mô tả tín dụng/ngân hàng đổi mới, đa dạng và nâng chất lượng; đánh giá thuộc kì sách."
+            ]
+          ],
+          "source": "TQ10, tr.46"
+        },
+        {
+          "id": "fdi-tq",
+          "type": "table",
+          "head": [
+            "Năm",
+            "Dự án được cấp phép",
+            "Vốn đăng kí (triệuUSD)",
+            "Vốn thực hiện (triệuUSD)"
+          ],
+          "rows": [
+            [
+              "2010",
+              "2",
+              "1,98",
+              "2,4"
+            ],
+            [
+              "2013",
+              "4",
+              "106,73",
+              "48,32"
+            ],
+            [
+              "2018",
+              "1",
+              "25,0",
+              "3,2"
+            ],
+            [
+              "2019",
+              "8",
+              "130,47",
+              "45,53"
+            ]
+          ],
+          "source": "TQ10, tr.46, bảng4.1; Niên giám2020"
+        },
+        {
+          "id": "doc-fdi",
+          "type": "source_note",
+          "text": "Nguồn nhận xét ngày càng tăng nhưng các mốc chọn không tăng liên tục;2018thấp hơn2013,2019vốn thực hiện thấp hơn2013. Đăng kí và thực hiện có thể khác kì dự án, không tự sửa2010vì thực hiện lớn hơn đăng kí. Nguồn kể Trung Quốc/Hàn Quốc nhiều dự án/vốn nhất nhưng thiếu bảng theo nước/kì; không dùng như xếp hạng đầu tư hiện tại.",
+          "source": "TQ10, tr.46–47"
+        },
+        {
+          "id": "nguon-luc-khac-tq",
+          "type": "table",
+          "head": [
+            "Mảng",
+            "Vai trò và thách thức nguồn"
+          ],
+          "rows": [
+            [
+              "Thị trường",
+              "Hàng phong phú, xúc tiến thương mại/đầu tư/du lịch, hỗ trợ doanh nghiệp diễn đàn; xuất nhập khẩu đòi chất lượng cao, cơ hội nhưng phải nâng cạnh tranh/hiệu quả."
+            ],
+            [
+              "Khoa học–công nghệ",
+              "Gắn giáo dục, kinh tế tri thức; ứng dụng nông–lâm/công nghiệp/xây dựng/quản lí, bồi dưỡng cán bộ, CNTT. Dịch vụ công mức3/4 là thuật ngữ giai đoạn nguồn, không phải hướng dẫn phân loại hiện hành."
+            ],
+            [
+              "Chính sách",
+              "Bền vững, huy động nguồn lực, năng suất/chất lượng/hiệu quả/cạnh tranh, công bằng/tiến bộ, môi trường/khí hậu, kết hợp kinh tế với quốc phòng/an ninh theo định hướng sách."
+            ]
+          ],
+          "source": "TQ10, tr.47"
+        },
+        {
+          "id": "nguon-luc-xh-tq",
+          "type": "question",
+          "text": "Dựa mục3, bảng4.1 và hình4.14 phân tích thuận lợi/khó khăn kinh tế–xã hội; chỉ ra kì, mẫu số, quan hệ giữa nguồn lực và kết quả, không tự suy nhân quả từ một bảng.",
+          "source": "TQ10, tr.48"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "5. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "so-do-nguon-luc",
+          "type": "question",
+          "text": "Vẽ sơ đồ các nguồn lực, lấy ví dụ cho một nhánh và giải thích quan hệ giữa các nhánh; phân biệt nguồn lực với chỉ tiêu kết quả.",
+          "source": "HG10, tr.43"
+        },
+        {
+          "id": "tranh-luan-vai-tro",
+          "type": "question",
+          "text": "Trao đổi hai nhận định: tự nhiên quan trọng nhất vì vật chất trực tiếp cho sống/sản xuất; lao động quan trọng nhất vì tổ chức, tái tạo và phát triển nguồn lực khác. Đồng ý điểm nào, vì sao? Lập luận có bối cảnh, tránh đáp án tuyệt đối bỏ quan hệ tương tác.",
+          "source": "TQ10, tr.48"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "6. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "doan-van-hg",
+          "type": "question",
+          "text": "Chọn một trong hai: đoạn văn về đặc điểm tự nhiên/kinh tế–xã hội nơi sống mà em đánh giá là nguồn lực quan trọng; hoặc báo cáo một tiêu chí phát triển. Nêu nguồn, năm, phạm vi, thế mạnh/hạn chế và điều chưa rõ; không tự tạo số hiện trạng.",
+          "source": "HG10, tr.44"
+        },
+        {
+          "id": "tim-hieu-tq",
+          "type": "question",
+          "text": "Tìm và chia sẻ nguồn lực chính tại nơi sống. Nếu dùng tư liệu huyện/thành phố cũ, giữ nhãn lịch sử; nếu dùng xã mới, chỉ dùng số đúng phạm vi đã kiểm tra.",
+          "source": "TQ10, tr.48"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-phan-biet-von",
+      "type": "single",
+      "q": "Khi đọc bảngFDI, cần phân biệt điều gì?",
+      "options": [
+        "Vốn đăng kí với vốn thực hiện và kì dự án",
+        "Hai cột luôn bằng nhau",
+        "Thực hiện lớn hơn đăng kí chắc chắn là sai cần tự sửa"
+      ],
+      "answer": 0,
+      "source": "TQ10, tr.46–47",
+      "explain": "Các đại lượng/kì khác nhau; không tự sửa khi chưa đủ hồ sơ."
+    },
+    {
+      "id": "quiz-nguon-luc",
+      "type": "multiple",
+      "q": "Nhóm nào được bài xem là nguồn lực?",
+      "options": [
+        "Vị trí, tự nhiên",
+        "Nhân lực, vốn",
+        "Thị trường, khoa học, chính sách",
+        "Chỉ riêng số tăng trưởng năm gần nhất"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG10, tr.36–43;TQ10, tr.34–47",
+      "explain": "Phân biệt điều kiện huy động với chỉ tiêu kết quả."
+    },
+    {
+      "id": "quiz-dat-lich-su",
+      "type": "tf",
+      "q": "Đọc dữ liệu đất và địa giới.",
+      "items": [
+        "Tỉ lệferalit85%là cùng phân loại với tỉ lệđất ở.",
+        "Bản đồ huyện cũ tự động là bản đồ xã mới.",
+        "Khác năm/phạm vi phải kiểm tra trước khi so sánh."
+      ],
+      "answer": [
+        "false",
+        "false",
+        "true"
+      ],
+      "source": "TQ10, tr.35,38,42;HG10, tr.37–41",
+      "explain": "Nhóm đất, mục đích dùng và địa giới là các chiều phân loại khác nhau."
+    },
+    {
+      "id": "quiz-doc-thu-nhap",
+      "type": "single",
+      "q": "Theo bảng3.1, thu nhập thành thị2016–2020 có diễn biến nào?",
+      "options": [
+        "3.713xuống3.654nghìn đồng/người/tháng",
+        "Tăng liên tục trong mọi mốc",
+        "Bảng đoGRDPbìnhquân năm"
+      ],
+      "answer": 0,
+      "source": "HG10, tr.43",
+      "explain": "Đọc đúng cột, đơn vị tháng và giá hiện hành; không nhầm với tổng sản phẩm bình quân."
+    }
+  ],
+  "assignment": {
+    "title": "Báo cáo đánh giá một nguồn lực",
+    "prompt": "Nộp sơ đồ nguồn lực, bảng đánh giá thế mạnh/hạn chế và báo cáo đã chọn; có số liệu/nguồn/năm/phạm vi, phân biệt chỉ tiêu và mâu thuẫn cần xác minh. Giáo viên đánh giá căn cứ, lập luận và liên hệ; khôngAI tự chấm câu mở.",
+    "source": "HG10, tr. 36–44; TQ10, tr. 33–48",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq10-33-1.svg",
+    "caption": "Hình4.1. Thu hoạch chè. Ảnh: Lê Hồng Đức.",
+    "source": "TQ10",
+    "pdf": 33,
+    "bbox": [
+      59.5,
+      390.1,
+      266.5,
+      520.5
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG10.3",
+      "source_activity": "HG10, tr.36 · Địa phương muốn phát triển kinh tế dựa nguồn lực nào, đã khai thác và sử dụng ra",
+      "target": "khoi-dong-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.4",
+      "source_activity": "TQ10, tr.33–34 · Từ bốn hình và hiểu biết, kể ngành nổi bật trong nguồn Tuyên Quang, giải thích đ",
+      "target": "khoi-dong-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.3",
+      "source_activity": "HG10, tr.37–38 · Dựa bản đồ và mục1, phân tích thế mạnh/hạn chế vị trí với kinh tế–xã hội, phân b",
+      "target": "vai-tro-vi-tri-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.4",
+      "source_activity": "TQ10, tr.36 · Xác định vị trí/phạm vi trên bản đồ nguồn và phân tích vai trò với phát triển; c",
+      "target": "vai-tro-vi-tri-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.3",
+      "source_activity": "HG10, tr.41 · Phân tích thuận lợi/khó khăn tự nhiên theo bảng, dùng ví dụ. Câu nguồn tr.41 dẫn",
+      "target": "tu-nhien-thuan-loi-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.4",
+      "source_activity": "TQ10, tr.43 · Dựa mục2, hình4.9 và bản đồ tự nhiên, lập bảng địa hình/đất/khí hậu/nước/sinh vậ",
+      "target": "vai-tro-tu-nhien-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.3",
+      "source_activity": "HG10, tr.43 · Phân tích thuận lợi/hạn chế kinh tế–xã hội; nhận xét thu nhập tháng thành thị/nô",
+      "target": "nguon-luc-xh-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.4",
+      "source_activity": "TQ10, tr.48 · Dựa mục3, bảng4.1 và hình4.14 phân tích thuận lợi/khó khăn kinh tế–xã hội; chỉ r",
+      "target": "nguon-luc-xh-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.3",
+      "source_activity": "HG10, tr.43 · Vẽ sơ đồ các nguồn lực, lấy ví dụ cho một nhánh và giải thích quan hệ giữa các n",
+      "target": "so-do-nguon-luc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.4",
+      "source_activity": "TQ10, tr.48 · Trao đổi hai nhận định: tự nhiên quan trọng nhất vì vật chất trực tiếp cho sống/",
+      "target": "tranh-luan-vai-tro",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.3",
+      "source_activity": "HG10, tr.44 · Chọn một trong hai: đoạn văn về đặc điểm tự nhiên/kinh tế–xã hội nơi sống mà em ",
+      "target": "doan-van-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.4",
+      "source_activity": "TQ10, tr.48 · Tìm và chia sẻ nguồn lực chính tại nơi sống. Nếu dùng tư liệu huyện/thành phố cũ",
+      "target": "tim-hieu-tq",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Hai đơn vị cùng khối đã đọc đủ; ảnh/bản đồ tách riêng, bảng và dữ liệu biểu đồ biên tập thành text có nhãn.",
+    "ScanHG37/40/41/43 vàTQ38/44đốichiếu:giữlỗisốbiêngiới,diệntích/rừng,kìthốngkêchưakhớp,khôngtựsửa.",
+    "NguồnTQcó sốdi tích600/133/250khác658/182/259ởchương3,FDIkhôngtăngliêntụcmọimốc;ghirõkhôngchấmđiểmchưaxácminh."
+  ]
+}
