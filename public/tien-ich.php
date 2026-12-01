@@ -1,6 +1,6 @@
 <?php
 /** Trang tiện ích lớp học: vòng quay may mắn gọi tên ngẫu nhiên, đếm ngược, bấm giờ. Không ghi dữ liệu. */
-require __DIR__.'/../inc/site_ui.php';
+require __DIR__.'/inc/site_ui.php';
 header('Content-Type: text/html; charset=utf-8');
 ?>
 <!DOCTYPE html>
