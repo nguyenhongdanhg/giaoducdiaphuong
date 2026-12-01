@@ -1,1 +1,1 @@
-/*__BANNER_CONTENT__*/
+__BANNER_CONTENT__
