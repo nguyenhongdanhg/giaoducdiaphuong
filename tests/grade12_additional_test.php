@@ -5,8 +5,8 @@ $review=json_decode(file_get_contents(__DIR__.'/../docs/GRADE12_SOURCE_REVIEW.js
 $registered=[];
 foreach(digital_lessons() as $entry) if($entry['enabled'] && $entry['grade']===12) $registered=array_merge($registered,$entry['source_units']);
 $units=$review['completed_source_units'];sort($units);sort($registered);
-check_grade12($registered===$units && count($units)===count(array_unique($units)), 'Exact partial source-unit coverage');
-check_grade12(count($units)<$review['total_source_units'] && !digital_grade_release(12), 'Incomplete grade must not be released');
+check_grade12($registered===$units && count($units)===count(array_unique($units)), 'Exact source-unit coverage');
+check_grade12(count($units)===$review['total_source_units'] && digital_grade_release(12), 'Complete grade technical coverage gate');
 $sample=digital_lesson('l12-bdkh');
 check_grade12($sample && ($sample['renderer']??'')!=='structured' && $sample['asset_path']==='/hoclieu/l12-bdkh/' && $sample['source_units']===['HG12.8','TQ12.6'],'Keep original climate sample renderer, ID and scope');
 $key='l12-doi-moi-hoi-nhap';$entry=digital_lesson($key);$lesson=learning_data($key);
@@ -45,4 +45,4 @@ check_grade12(str_contains($lesson['assignment']['rubric'],'Giáo viên'),'Teach
 $payload=json_decode(learning_answer_payload(['text'=>'Báo cáo đổi mới','notes'=>['hieu-doi-moi'=>'Ý kiến thử']]),true,512,JSON_THROW_ON_ERROR);
 check_grade12($payload['text']==='Báo cáo đổi mới','Vietnamese submission payload');
 check_grade12(digital_page_key(['source_type'=>'nguon','grade_id'=>12],['title'=>$entry['title']])===null,'Original book route unchanged');
-echo 'PASS grade 12 additional lesson: '.count($units).'/'.$review['total_source_units']." source units, sample preserved, release remains closed\n";
+echo 'PASS grade 12 additional lesson: '.count($units).'/'.$review['total_source_units']." source units, sample preserved, technical coverage gate complete\n";

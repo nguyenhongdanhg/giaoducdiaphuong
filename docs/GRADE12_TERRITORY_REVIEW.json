@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-01",
+  "lesson": "l12-to-chuc-lanh-tho-kinh-te",
+  "sources": [
+    {
+      "id": "TQ12",
+      "unit": "TQ12.3",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 12",
+      "pages": "39–51",
+      "pdf": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ]
+    }
+  ],
+  "source_hashes": [
+    {
+      "id": "HG12",
+      "sha256": "b3c1e1d2b67ba7ab22653b194024ab790f1104994b6db37a87f8bcbffeac2a20"
+    },
+    {
+      "id": "TQ12",
+      "sha256": "12f8d91758dbf98dcf1e6705bb1aaaba0b5c91a0bf26613f800c9b4591871900"
+    }
+  ],
+  "figures": 6,
+  "practice": 6,
+  "activities": [
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Mục tiêu",
+      "target": "muc-tieu-lanh-tho",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Mở đầu6thẻ/2câu",
+      "target": "sap-xep-hinh-thuc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Vai trò nông nghiệp và4ví dụ",
+      "target": "vi-du-hieu-qua",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Bảng1trang trại2020",
+      "target": "trang-trai-2020",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Mô hình trồng trọt/chăn nuôi/tổng hợp",
+      "target": "trang-trai-tieu-bieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Hình3.1/3.2",
+      "target": "anh-trang-trai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Emcóbiết3F",
+      "target": "ba-f",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Chứng nhận2023/giải pháp",
+      "target": "ung-dung-va-chung-nhan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Hạn chế",
+      "target": "han-che-trang-trai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Vùng chuyên canh,câycómúi,bưởi,chè,venđô",
+      "target": "vung-san-pham",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Hình3.3",
+      "target": "rau-an-toan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Câu hỏi nông nghiệp",
+      "target": "hoi-nong-nghiep",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Vai trò công nghiệp vàvídụ",
+      "target": "vi-du-cong-nghiep",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "LongBìnhAn,Hình3.4/3.5",
+      "target": "long-binh-an-2023",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Ba dự án/khung mới2023",
+      "target": "du-an-nguon",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Bảng2KCN7dòng/điềukiện",
+      "target": "phuong-an-kcn",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Vịtríhạtầng/giớihạn",
+      "target": "gioi-han-kcn",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "CCN4vídụ,Hình3.6",
+      "target": "thuc-trang-ccn",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Bảng3CCN6dòngcũ",
+      "target": "phuong-an-ccn-hien-co",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Bảng3CCN18dòngmới",
+      "target": "phuong-an-ccn-moi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Địnhhướngxanh/diệntích",
+      "target": "dinh-huong-xanh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Câu hỏi công nghiệp",
+      "target": "hoi-cong-nghiep",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Luyện tập1phươnghướng",
+      "target": "luyen-tap-vai-tro",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Luyện tập2bảng2022đủ6dòng",
+      "target": "luyen-tap-phan-bo",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Vận dụngkếhoạch",
+      "target": "ke-hoach-trai-nghiem",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "review": [
+    "Đọc toàn TQ12.3 PDF40–52, scan41/43/45/48/50/51/52; giữ6ảnh,4bảng nguồn (bảngCCN2trang),25nhóm nội dung/hoạt động và6câu tự luyện. Không chép nguyên trang; bảng quy hoạch đủ7KCN,6CCNcũ/nghiêncứu và18CCNmới, bảng335trangtrại đủ5địabàn vàtổng.",
+    "OCR mất Th sửa theo scan: Phúc Thịnh, Đông Thọ, Thắng Quân, An Thịnh, Tân Thành, Ngọc Thúy, Thiện Kế… Tên KCN/CCN giữ tên phương án, không thay bằng tên xã. BảngCCN và bảngtrangtrại cùng số3 giữnhãn phânbiệt.",
+    "3F không tự là tiêu chuẩn quốc tế tiên tiến nhất/chứng nhận; ví dụ doanh thu/lãi thiếu kì và điều kiện phải ghi giới hạn. 6CCN gồmtrạngthái khác, bốnKCNđịnhhướng khác7dòngphươngán, không tự tính sốđã hoạt động. Diệntíchquyhoạch/dựkiến/côngsuấtthiếtkế không làkếtquả.",
+    "Đọc hồsơ325/2023 xác nhận thời kì quy hoạch, NQ1684 đối chiếu địa bàn và bản tin khởi công29/10/2026; không đồng nhất dự án2026 với vốn/đất2023, không suy cấp huyện cũthành xã mới. Không có bản đồ/ranh giới giả, không coi thamquanđã thực hiện."
+  ],
+  "scope": "Editorial branch technical pilot only; source PDFs/OCR private outside repository; no main/hosting or professional acceptance verified."
+}

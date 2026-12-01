@@ -11,7 +11,8 @@
     8,
     9,
     10,
-    11
+    11,
+    12
   ],
   "grade8": {
     "completed_source_units": [
@@ -59,11 +60,9 @@
     "figures": 151,
     "questions": 59
   },
-  "pending_grades": [
-    12
-  ],
-  "remaining_grade12": true,
-  "next_step": "Lớp 12 còn hai đơn vị: TQ12.2 truyền thống và TQ12.3 tổ chức lãnh thổ. Đọc toàn nguồn và scan, giữ l12-bdkh. Chỉ kích hoạt release cả khối sau exact coverage và kiểm thử; chỉ nhánh biên tập, chưa kiểm chứng hosting.",
+  "pending_grades": [],
+  "remaining_grade12": false,
+  "next_step": "Biên tập và kiểm thử kĩ thuật lớp8–12 hoàn tất trên nhánh biên tập. Chờ thầy/cô duyệt chuyên môn các điểm nguồn đã ghi, sau đó hợp nhất/triển khai theo quy trình được phép và kiểm chứng hosting. Không tự push main hoặc vượt từ chối triển khai trước đó.",
   "production_deployment_verified": false,
   "source_access": "Recovered source corpus from authorized Library file and authenticated raw PDFs from Drive; keep raw source outside repository.",
   "base_commit": "bcace563286fcd891fca9f7c249fc9e49cd11292",
@@ -250,7 +249,7 @@
     ]
   },
   "grade12": {
-    "status": "partial_pilot_test",
+    "status": "pilot_test",
     "completed_source_units": [
       "HG12.8",
       "TQ12.6",
@@ -263,7 +262,9 @@
       "HG12.6",
       "TQ12.4",
       "HG12.7",
-      "TQ12.5"
+      "TQ12.5",
+      "TQ12.2",
+      "TQ12.3"
     ],
     "expected_units": 14,
     "lessons": [
@@ -274,33 +275,51 @@
       "l12-cac-nganh-dich-vu",
       "l12-dinh-huong-kinh-te",
       "l12-lua-chon-nghe-nghiep",
-      "l12-bao-hiem-an-sinh"
+      "l12-bao-hiem-an-sinh",
+      "l12-truyen-thong-tot-dep",
+      "l12-to-chuc-lanh-tho-kinh-te"
     ],
-    "new_lesson_figures": 42,
-    "new_lesson_questions": 38,
+    "new_lesson_figures": 65,
+    "new_lesson_questions": 50,
     "existing_sample": "l12-bdkh",
     "validation": {
       "date": "2026-12-01",
-      "grade12_additional_test": "PASS 12/14 source units; sample renderer/ID preserved; whole-grade release closed",
+      "grade12_additional_test": "PASS14/14 exact units; original climate renderer/ID preserved; technical gate ready",
       "shared_renderer_new_lesson": "PASS clean PHP render, unique IDs, valid navigation and coverage targets, l12-bdkh composition, practice/submission separation",
       "grade11_regression": "PASS grade11_pilot_test and grade11_final_units_test after registry addition",
-      "scope": "Local data/PHP checks; no live hosting or database deployment verification",
+      "scope": "Local PHP/data/render/image checks on curated branch content; no live hosting or database deployment verification",
       "grade12_literature_test": "PASS source ranges, 47 activity targets, 18 open reading questions, 3 decoded crop payloads, author/work metadata, uncertain details not quiz keys, practice mappings/types, submission payload, source routing",
       "grade12_economy_test": "PASS services/orientation ranges, crops, 40 activity targets, source tables, historical/planning scope, valid varied answers, teacher assessment and source routing",
       "grade12_career_test": "PASS paired ranges, three tools and full tables,30source activity targets,3decoded crops,valid practice mappings,non-diagnostic self-assessment,teacher submission,source routing",
-      "grade12_welfare_test": "PASS paired ranges,13decoded crops,31activity targets,all policy branches/scenarios,uncertain figures and old rates not automatic keys,valid practice and teacher submission"
+      "grade12_welfare_test": "PASS paired ranges,13decoded crops,31activity targets,all policy branches/scenarios,uncertain figures and old rates not automatic keys,valid practice and teacher submission",
+      "grade12_final_units_test": "PASS traditions17figures/24activities and territory6figures/25activities, all source branches, crops, mappings, varied answers and teacher submissions",
+      "grade12_release_test": "PASS10lessons,14/14units,65curatedfigures,50practice apart from original climate sample; exact release set; reviewed chapter boundaries",
+      "grades8_12_regression": "PASS14PHP suites,56structured renders,579decoded curated figures,514grade8–10files matched GitHub SHA1"
     }
   },
   "workflow": "Continue from branch bien-tap-gddp-lop-10-12. Automatic review rejected the default-branch update for the grade 10 release because direct publication authorization was missing.",
   "last_resume_check": {
     "date": "2026-12-01",
     "branch": "bien-tap-gddp-lop-10-12",
-    "head_sha": "8b9da4eac2f290ad30fabafe2dc0ca5b8b694993",
-    "source_status": "HG12.7/TQ12.5 read with scans; duplicate figure numbers kept as distinct images; historical inconsistencies and outdated insurance summaries flagged.",
-    "next_units": [
-      "TQ12.2",
-      "TQ12.3"
-    ],
+    "head_sha": "0460f8d4f7123075e0a8dab41f2f38cdcedc8aaf",
+    "source_status": "All14grade12units read/edited; all local checks passed, source disagreements visible.",
+    "next_units": [],
     "policy": "Editorial branch only; no claim of hosting deployment or professional acceptance."
+  },
+  "completion_scope": {
+    "editorial_branch": "technical_pilot_complete",
+    "grade_range": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "lessons": 57,
+    "source_units": 79,
+    "professional_acceptance": false,
+    "main_merge_verified": false,
+    "hosting_verified": false,
+    "audit": "docs/GRADES8_12_FINAL_CHECK.json"
   }
 }

@@ -10370,7 +10370,7 @@
           "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "scan-reviewed-2026-12-01",
       "checks": {
         "text": false,
         "media": false,
@@ -10419,7 +10419,7 @@
           "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "scan-reviewed-2026-12-01",
       "checks": {
         "text": false,
         "media": false,
@@ -10504,7 +10504,7 @@
           "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "scan-reviewed-2026-12-01",
       "checks": {
         "text": false,
         "media": false,
@@ -10573,7 +10573,7 @@
           "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "scan-reviewed-2026-12-01",
       "checks": {
         "text": false,
         "media": false,
@@ -10616,9 +10616,17 @@
         {
           "pdf": 58,
           "side": ""
+        },
+        {
+          "pdf": 59,
+          "side": ""
+        },
+        {
+          "pdf": 60,
+          "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "scan-reviewed-2026-12-01",
       "checks": {
         "text": false,
         "media": false,
@@ -10634,14 +10642,6 @@
       "grade": 12,
       "group": "L12-huongnghiep",
       "segments": [
-        {
-          "pdf": 59,
-          "side": ""
-        },
-        {
-          "pdf": 60,
-          "side": ""
-        },
         {
           "pdf": 61,
           "side": ""
@@ -10689,17 +10689,9 @@
         {
           "pdf": 72,
           "side": ""
-        },
-        {
-          "pdf": 73,
-          "side": ""
-        },
-        {
-          "pdf": 74,
-          "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "scan-reviewed-2026-12-01",
       "checks": {
         "text": false,
         "media": false,
@@ -10715,6 +10707,14 @@
       "grade": 12,
       "group": "L12-ansinh",
       "segments": [
+        {
+          "pdf": 73,
+          "side": ""
+        },
+        {
+          "pdf": 74,
+          "side": ""
+        },
         {
           "pdf": 75,
           "side": ""
@@ -10750,13 +10750,9 @@
         {
           "pdf": 83,
           "side": ""
-        },
-        {
-          "pdf": 84,
-          "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "scan-reviewed-2026-12-01",
       "checks": {
         "text": false,
         "media": false,
@@ -10772,6 +10768,10 @@
       "grade": 12,
       "group": "L12-biendoikhihau",
       "segments": [
+        {
+          "pdf": 84,
+          "side": ""
+        },
         {
           "pdf": 85,
           "side": ""
@@ -10807,21 +10807,9 @@
         {
           "pdf": 93,
           "side": ""
-        },
-        {
-          "pdf": 94,
-          "side": ""
-        },
-        {
-          "pdf": 95,
-          "side": ""
-        },
-        {
-          "pdf": 96,
-          "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "scan-reviewed-2026-12-01",
       "checks": {
         "text": false,
         "media": false,
@@ -10914,7 +10902,7 @@
           "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "scan-reviewed-2026-12-01",
       "checks": {
         "text": false,
         "media": false,
@@ -10991,7 +10979,7 @@
           "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "scan-reviewed-2026-12-01",
       "checks": {
         "text": false,
         "media": false,
@@ -11060,7 +11048,7 @@
           "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "scan-reviewed-2026-12-01",
       "checks": {
         "text": false,
         "media": false,
@@ -11109,7 +11097,7 @@
           "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "scan-reviewed-2026-12-01",
       "checks": {
         "text": false,
         "media": false,
@@ -11162,7 +11150,7 @@
           "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "scan-reviewed-2026-12-01",
       "checks": {
         "text": false,
         "media": false,
@@ -11213,29 +11201,9 @@
         {
           "pdf": 78,
           "side": ""
-        },
-        {
-          "pdf": 79,
-          "side": ""
-        },
-        {
-          "pdf": 80,
-          "side": ""
-        },
-        {
-          "pdf": 81,
-          "side": ""
-        },
-        {
-          "pdf": 82,
-          "side": ""
-        },
-        {
-          "pdf": 83,
-          "side": ""
         }
       ],
-      "boundary_status": "catalog-provisional",
+      "boundary_status": "scan-reviewed-2026-12-01",
       "checks": {
         "text": false,
         "media": false,

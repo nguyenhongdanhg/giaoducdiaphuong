@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-01",
+  "lesson": "l12-truyen-thong-tot-dep",
+  "sources": [
+    {
+      "id": "TQ12",
+      "unit": "TQ12.2",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 12",
+      "pages": "24–38",
+      "pdf": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    }
+  ],
+  "source_hashes": [
+    {
+      "id": "HG12",
+      "sha256": "b3c1e1d2b67ba7ab22653b194024ab790f1104994b6db37a87f8bcbffeac2a20"
+    },
+    {
+      "id": "TQ12",
+      "sha256": "12f8d91758dbf98dcf1e6705bb1aaaba0b5c91a0bf26613f800c9b4591871900"
+    }
+  ],
+  "figures": 17,
+  "practice": 6,
+  "activities": [
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Mục tiêu",
+      "target": "muc-tieu-truyen-thong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Hai câu mở đầu,2ảnh2.1",
+      "target": "hai-cau-mo-dau",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Khái niệm,cơ sở và2câu hỏi,Hình2.2",
+      "target": "khai-niem-co-so",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Lịch sử yêu nước,Tư liệu1–2",
+      "target": "dong-thoi-gian",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Mốc1940–45,Hình2.3",
+      "target": "cay-da-tan-trao",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Kháng chiến,Hình2.4,Tư liệu3",
+      "target": "tu-lieu-3",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Tư liệu4",
+      "target": "tu-lieu-4",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Tư liệu5,Hình2.5",
+      "target": "tu-lieu-5",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Tư liệu6,Hình2.6a/b",
+      "target": "khu-tuong-niem",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Danh nhân,di sản và mâu thuẫn tên",
+      "target": "ten-nhan-vat-can-doi-chieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Đoàn kết,Hình2.7–2.10,Tư liệu7–8",
+      "target": "tu-lieu-7-8",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Hai câu yêu nước/đoàn kết",
+      "target": "hoi-yeu-nuoc-doan-ket",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Chăm chỉ,Hình2.11–2.13",
+      "target": "y-nghia-thi-dua",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Hiếu học,Tư liệu9",
+      "target": "ton-trong-tri-thuc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Văn Miếu1825",
+      "target": "van-mieu-lich-su",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Giáo dục thuộc địa,1951–54,sau1975",
+      "target": "giao-duc-hien-dai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Tư liệu10,Thi Sách/Tân Trào,dòng họ",
+      "target": "tu-lieu-10",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Tư liệu11,kết quả2023–24,ISEF,Hình2.14",
+      "target": "tu-lieu-11",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Hai câu chăm chỉ/hiếu học",
+      "target": "hoi-cham-chi-hieu-hoc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Vai trò bảo tồn,Hình2.15 và câu hỏi",
+      "target": "vai-tro-truyen-thong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Luyện tập bảng4truyền thống",
+      "target": "hoan-thanh-bang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Vận dụng1sưu tầm viết",
+      "target": "bai-viet-truyen-thong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Vận dụng2triển vọng/thách thức",
+      "target": "co-hoi-thach-thuc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Vận dụng3tuổi trẻ yêu nước",
+      "target": "thanh-nien-yeu-nuoc",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "review": [
+    "Đọc toàn TQ12.2 PDF25–39, scan sửa ligature Th thành Thanh La/Thi Sách/Tạ Thông/Hoàng Thế Cao, giữ17hình gồm tranh/ảnh2.1a/b và24nhóm hoạt động; không chép toàn đoạn nguồn.",
+    "Tr.31 scan ghi Lê Tạ Đông khác Tạ Thông tr.35; nguồn báo2021 xác nhận Tạ Thông1475 nhưng chức quan khác. Giữ mâu thuẫn, không tự chấm. Công thức Fe/CoFe2O4rGO trên scan tr.37 không rõ chỉ số: giữ tên dự án mô tả, chờ hồ sơ dự án.",
+    "Niên đại1825,99%/90%,13/14cơ quan,niên độ thành tích và phạm vi huyện/tỉnh giữ lịch sử. Không suy tham dự ISEF/Olympic thành đạt giải. Giếng Tanh dùng nguồn địa điểm mới, không suy toàn Kim Phú. Các lễ hội không hướng dẫn nhảy lửa hoặc biến tín ngưỡng thành kết luận khoa học.",
+    "Đơn vị độc lập TQ12.2, không ghép chéo lớp; shared structured renderer,6dạng câu tự luyện có nguồn, câu mở và rubric do giáo viên đánh giá."
+  ],
+  "scope": "Editorial branch technical pilot only; source PDFs/OCR private outside repository; no main/hosting or professional acceptance verified."
+}

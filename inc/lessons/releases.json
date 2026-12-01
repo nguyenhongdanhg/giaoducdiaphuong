@@ -190,6 +190,21 @@
         "l11-binh-dang-gioi",
         "l11-nong-nghiep-xanh"
       ]
+    },
+    "12": {
+      "status": "pilot_test",
+      "lessons": [
+        "l12-bdkh",
+        "l12-bac-ho-voi-ha-giang",
+        "l12-doi-moi-hoi-nhap",
+        "l12-van-hoc-hien-dai",
+        "l12-cac-nganh-dich-vu",
+        "l12-dinh-huong-kinh-te",
+        "l12-lua-chon-nghe-nghiep",
+        "l12-bao-hiem-an-sinh",
+        "l12-truyen-thong-tot-dep",
+        "l12-to-chuc-lanh-tho-kinh-te"
+      ]
     }
   }
 }

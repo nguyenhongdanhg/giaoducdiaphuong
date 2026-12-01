@@ -2,6 +2,8 @@
 
 Cập nhật: 01/12/2026.
 
+**Trạng thái mới nhất:** lớp 8–12 đủ phạm vi biên tập và kiểm thử kĩ thuật trên nhánh `bien-tap-gddp-lop-10-12`: 57 bài, 79/79 đơn vị nguồn. Các mục sau bảng là nhật kí theo thời điểm, không thay trạng thái mới nhất. Chưa xác minh main/hosting hoặc nghiệm thu chuyên môn.
+
 Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thuật, không thay thế nghiệm thu chuyên môn. Giữ nguyên sách scan/HTML gốc để đối chiếu. Nội dung tổng hợp dùng nhãn “Nội dung tổng hợp (Tham khảo)”.
 
 | Khối | Bài số kiểm thử | Đơn vị nội dung nguồn đã bao phủ | Tổng đơn vị nguồn | Trạng thái |
@@ -17,7 +19,7 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 9 | 13 | 17 | 17 | Đủ phạm vi kiểm thử |
 | 10 | 9 | 15 | 15 | Đủ phạm vi kiểm thử |
 | 11 | 9 | 13 | 13 | Đủ phạm vi kiểm thử |
-| 12 | 3 | 4 | 14 | Đang biên tập kiểm thử |
+| 12 | 10 | 14 | 14 | Đủ phạm vi kiểm thử |
 
 ## Đợt lớp 4–6
 
@@ -306,3 +308,18 @@ HG12.7 PDF 73–83 và TQ12.5 PDF 61–69 đã đọc cùng scan, hợp nhất t
 Đọc Luật 41/2024 và 51/2024 bản Công báo để tách nội dung mới khỏi sơ đồ BHXH và cách tóm tắt mức BHYT/hệ tuyến cũ; không chấm tự động viện phí/quyền lợi cá nhân. Giữ mâu thuẫn số hộ nghèo 8.103/42,74%, hai chuỗi việc làm, đạt/vượt 109,91%, mẫu số và người/lượt; không tự sửa số hoặc cộng trùng. Tình huống tín dụng có hai năm thoát nghèo 2020/2021. Đối chiếu địa bàn Hoàng Khai, Bình Yên, Xuân Quang, Quý Quân bằng Nghị quyết 1684; không thay huyện bằng xã.
 
 Lớp 12 hiện **8 bài, 12/14 đơn vị nguồn**, bảy bài mới có **42 ảnh và 38 câu tự luyện**, ngoài bài mẫu khí hậu giữ nguyên. Kiểm thử an sinh và hồi quy các bài lớp 12 trước đó/lớp 11 qua; render sạch PHP, ID và đích mục lục/đối chiếu hợp lệ, bố cục l12-bdkh và tách tự luyện/bài nộp. Còn TQ12.2 và TQ12.3; release cả khối đóng. Chỉ nhánh biên tập, chưa xác minh hosting hoặc nghiệm thu chuyên môn.
+
+
+## Hoàn tất phạm vi biên tập kiểm thử lớp 8–12 — 01/12/2026
+
+Hai bài cuối lớp12: `l12-truyen-thong-tot-dep` (TQ12.2, PDF25–39) giữ 17 hình, 24 nhóm hoạt động và sáu câu tự luyện; đủ bốn truyền thống, 11 tư liệu, niên biểu, bảng hệ thống, toàn bộ câu hỏi và ba vận dụng. Đã kiểm tra scan tên Thi Sách, Tạ Thông và các tên mất ligature Th; tên Lê Tạ Đông/chức quan khác, công thức vật liệu chưa rõ chỉ số đều ghi chờ xác minh, không làm đáp án. Giếng Tanh dùng nguồn địa điểm mới thuộc Mỹ Lâm; Hồng Quang, Phúc Ninh và Ỷ La có đối chiếu Nghị quyết1684.
+
+`l12-to-chuc-lanh-tho-kinh-te` (TQ12.3, PDF40–52) giữ sáu hình, 25 nhóm hoạt động, sáu câu tự luyện; đầy đủ bảng trang trại2020/2022, ví dụ sản xuất, 3F có giới hạn, các nhóm chứng nhận, vùng chuyên canh, bảy dòng phương án KCN và 24 dòng CCN. Các bảng trùng số3 có nhãn khác. Không biến mức thu/lãi thiếu kì thành cam kết, sáu CCN khác trạng thái thành sáu cụm vận hành, hay quy hoạch thành kết quả. Bản tin khởi công29/10/2026 được đặt riêng, không sửa số dự án2023.
+
+Rà lại ranh giới chương bằng PDF: HG12.5=52–60, HG12.6=61–72, HG12.7=73–83, HG12.8=84–93; TQ12.6=70–78. PDF79–80 TQ12 là thuật ngữ,81 nguồn ảnh,82–83 bìa. Cập nhật manifest và hồ sơ kiểm tra, không xóa trang sách gốc và không sửa dữ liệu/trình dựng bài mẫu khí hậu.
+
+Lớp12 hiện **10 bài,14/14 đơn vị nguồn**, chín bài có cấu trúc mới giữ **65 ảnh chọn,50 câu tự luyện** ngoài bài mẫu khí hậu. Đã mở cổng pilot_test toàn khối sau kiểm thử exact coverage, nội dung, bảng, ảnh giải mã, đáp án/payload, ID, đường đọc và tách bài nộp/rubric.
+
+Hồi quy toàn bộ lớp8–12: **57 bài,79/79 đơn vị**, **56 bài structured render sạch**, **579 ảnh chọn giải mã được**, **243 câu tự luyện của bài structured** (không tính riêng câu hỏi bài mẫu khí hậu). 14 bộ kiểm thử PHP đều qua. Các tệp curated lớp8–10 đã được phục hồi từ đúng HEAD và so SHA1 của514tệp trước khi chạy lại. Kết quả và phạm vi chi tiết ở `docs/GRADES8_12_FINAL_CHECK.json`. Không đưa PDF/chữ gốc/OCR lên GitHub; không thay người dùng, MySQL, bài nộp hay sách scan/HTML nguồn.
+
+Đây là hoàn tất **bản kiểm thử kĩ thuật trên nhánh biên tập**, chưa nghiệm thu chuyên môn; các điểm nguồn chưa thống nhất vẫn hiện rõ để giáo viên duyệt. Chưa hợp nhất main, chưa xác minh cPanel/webroot hoặc nộp bài trên hosting. Không báo đã lên web từ việc push nhánh. Bước tiếp là duyệt chuyên môn và triển khai theo quy trình được phép; không thử lại thao tác main/hosting đã bị từ chối bằng đường khác.

@@ -1,0 +1,1023 @@
+{
+  "schema": 2,
+  "key": "l12-truyen-thong-tot-dep",
+  "grade": 12,
+  "title": "Giữ gìn và phát huy truyền thống tốt đẹp",
+  "topic_id": "L12-truyenthong",
+  "category": "",
+  "subtitle": "Từ dấu tích lịch sử, sinh hoạt cộng đồng đến trách nhiệm của thế hệ trẻ.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ12",
+      "unit": "TQ12.2",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 12",
+      "pages": "24–38",
+      "pdf": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mục tiêu và cùng quan sát",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu-truyen-thong",
+          "type": "p",
+          "text": "Giải thích khái niệm, cơ sở hình thành truyền thống; trình bày quá trình phát triển cùng biểu hiện yêu nước, đoàn kết, chăm chỉ, hiếu học; nhận xét vai trò trong xây dựng, bảo vệ quê hương và lựa chọn cách giữ gìn, phát huy phù hợp.",
+          "source": "TQ12, tr. 24"
+        },
+        {
+          "id": "anh-khoi-dong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq12-26-1.svg",
+              "caption": "Hình 2.1a: tranh tái hiện Chủ tịch Hồ Chí Minh tại Quốc dân Đại hội Tân Trào, tháng 8/1945; không phải ảnh chụp sự kiện.",
+              "source": "TQ12",
+              "pdf": 26,
+              "bbox": [
+                51.728,
+                60.906,
+                272.925,
+                190.1
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq12-26-2.svg",
+              "caption": "Hình 2.1b: Chủ tịch Hồ Chí Minh thăm đình Tân Trào, tháng 3/1961.",
+              "source": "TQ12",
+              "pdf": 26,
+              "bbox": [
+                294.496,
+                60.906,
+                477.685,
+                191.405
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hai-cau-mo-dau",
+          "type": "question",
+          "text": "Chia sẻ truyền thống tốt đẹp em biết qua gia đình, địa phương hoặc ảnh nguồn. Sự thay đổi lối sống có thể tạo cơ hội, thách thức gì cho việc giữ gìn và phát huy truyền thống?",
+          "source": "TQ12, tr. 25"
+        },
+        {
+          "id": "pham-vi-truyen-thong",
+          "type": "source_note",
+          "text": "Dẫn chứng lịch sử, số liệu giáo dục và phạm vi tỉnh trong bài thuộc Tuyên Quang trước sắp xếp. Chúng góp vào tư liệu chung, không đại diện toàn bộ thành tích hoặc lịch sử tỉnh mới. Tên huyện cũ chỉ dùng để xác định phạm vi nguồn; không thay huyện bằng xã cùng tên.",
+          "source": "TQ12, tr. 24–38"
+        }
+      ]
+    },
+    {
+      "id": "khai-niem",
+      "title": "2. Truyền thống hình thành trong đời sống cộng đồng",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "gia-tri-truyen-thong",
+          "type": "p",
+          "text": "Truyền thống là những giá trị, cách ứng xử, lối sống và phong tục được cộng đồng tích lũy, gìn giữ, trao truyền qua nhiều thế hệ. Gia đình, giáo dục, lễ hội và giao tiếp xã hội cùng góp phần vào quá trình ấy. Bài tập trung bốn truyền thống: yêu nước, đoàn kết, chăm chỉ và hiếu học.",
+          "source": "TQ12, tr. 25–26"
+        },
+        {
+          "id": "tuong-dai-truyen-thong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq12-26-3.svg",
+              "caption": "Hình 2.2: Tượng đài Bác Hồ với nhân dân các dân tộc tỉnh Tuyên Quang.",
+              "source": "TQ12",
+              "pdf": 26,
+              "bbox": [
+                114.489,
+                526.824,
+                416.143,
+                689.436
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "co-so-hinh-thanh",
+          "type": "p",
+          "text": "Điều kiện tự nhiên, lịch sử dựng nước và giữ nước, lao động và giao lưu văn hóa của nhiều dân tộc tạo cơ sở chung. Kinh, Tày, Dao, Sán Chay, Mông, Nùng, Sán Dìu… cùng sống, hỗ trợ nhau và tích lũy kinh nghiệm. Giá trị tốt đẹp là kết quả vun đắp, không phải phẩm chất tự nhiên có sẵn ở mọi cá nhân.",
+          "source": "TQ12, tr. 26"
+        },
+        {
+          "id": "khai-niem-co-so",
+          "type": "question",
+          "text": "Truyền thống tốt đẹp là gì? Truyền thống yêu nước giữ vai trò thế nào? Phân tích cơ sở hình thành các truyền thống và nêu dẫn chứng cho từng cơ sở.",
+          "source": "TQ12, tr. 26"
+        }
+      ]
+    },
+    {
+      "id": "yeu-nuoc-lich-su",
+      "title": "3. Yêu nước qua các giai đoạn lịch sử",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "dong-thoi-gian",
+          "type": "table",
+          "head": [
+            "Giai đoạn",
+            "Dẫn chứng và bối cảnh"
+          ],
+          "rows": [
+            [
+              "Thế kỉ X–XIII",
+              "Vùng đất giữ vị trí bảo vệ phía bắc Thăng Long. Tư liệu 1 kể châu mục họ Hà và nhân dân Vị Long tham gia kháng Tống cùng Lý Thường Kiệt; thời Trần gắn với Trần Nhật Duật và kháng chiến chống Mông–Nguyên. Vị Long là địa danh lịch sử, không một xã hiện nay."
+            ],
+            [
+              "Thế kỉ XIV–XVIII",
+              "Đoàn kết chống ngoại xâm, bảo vệ đất nước; truyền thống tiếp tục qua những biến động của các triều đại. Không suy rằng mọi địa bàn giữ nguyên ranh giới qua các thời."
+            ],
+            [
+              "Cuối thế kỉ XIX–1930",
+              "Kháng Pháp, hưởng ứng Cần Vương dưới Nguyễn Quang Bích, Nguyễn Văn Giáp; Tư liệu 2 còn nêu hoạt động tưởng niệm Phan Châu Trinh, phản đối bản án Phan Bội Châu giai đoạn 1925–1926 và che chở người hoạt động. Khai thác thuộc địa làm biến đổi kinh tế, cơ cấu xã hội."
+            ],
+            [
+              "1930–1945",
+              "Đảng Cộng sản Việt Nam ra đời năm 1930; Chi bộ Mỏ Than thành lập ngày 20/3/1940 tại địa bàn nay là phường Minh Xuân. Khởi nghĩa Thanh La ngày 10/3/1945 tại địa bàn Minh Thanh; tách mốc này khỏi Chỉ thị ngày 12/3/1945, không đảo thứ tự nhân quả."
+            ],
+            [
+              "Tháng 5–8/1945",
+              "Hồ Chí Minh từ Pác Bó về Tân Trào tháng 5/1945, chuẩn bị cơ sở chỉ đạo cách mạng. Tư liệu ghi đến 22/5 nhiều vùng Chiêm Hóa, Na Hang, Yên Sơn, Hàm Yên, Yên Bình trước đây và vùng lân cận được giải phóng. Ngày 16/8, Quân giải phóng xuất phát từ Cây đa Tân Trào tiến về Thái Nguyên, Hà Nội."
+            ]
+          ],
+          "source": "TQ12, tr. 26–28; Tư liệu 1: Truyền thống Ban Tuyên giáo Tỉnh ủy 1948–2016, tr. 8–9; Tư liệu 2: Lịch sử Đảng bộ 1940–1975, tr. 13"
+        },
+        {
+          "id": "cay-da-tan-trao",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq12-29-1.svg",
+              "caption": "Hình 2.3: Cây đa Tân Trào gắn với sự kiện xuất quân ngày 16/8/1945.",
+              "source": "TQ12",
+              "pdf": 29,
+              "bbox": [
+                130.451,
+                334.501,
+                436.344,
+                547.945
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "vi-long-lich-su",
+          "type": "source_note",
+          "text": "Chú giải Vị Long ở tư liệu gắn với khu vực các huyện Chiêm Hóa, Na Hang, Lâm Bình trước sắp xếp. Giữ phạm vi lịch sử, không quy đổi toàn bộ sang xã Chiêm Hóa/Nà Hang/Lâm Bình hiện nay. Thanh La gắn Minh Thanh; địa danh xã Minh Thanh vẫn được giữ theo Nghị quyết 1684, khoản 35.",
+          "source": "TQ12, tr. 27–28"
+        }
+      ]
+    },
+    {
+      "id": "khang-chien",
+      "title": "4. Đoàn kết bảo vệ căn cứ, đóng góp cho kháng chiến",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "lanh-dao-khang-chien",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq12-30-1.svg",
+              "caption": "Hình 2.4: Chủ tịch Hồ Chí Minh và các đồng chí lãnh đạo Trung ương tại chân đèo De, xã Tân Trào, năm 1951; địa điểm và năm theo chú thích tư liệu.",
+              "source": "TQ12",
+              "pdf": 30,
+              "bbox": [
+                110.376,
+                66.721,
+                428.877,
+                282.935
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "thu-do-khang-chien",
+          "type": "p",
+          "text": "Trong kháng chiến chống Pháp 1945–1954, Tuyên Quang được biết đến là Thủ đô kháng chiến. Nguồn nêu 13/14 bộ, cơ quan trung ương và Chính phủ kháng chiến Lào từng đặt cơ sở tại đây. Ngày 02/4/1947, Chủ tịch Hồ Chí Minh trở lại Tuyên Quang cùng Trung ương lãnh đạo kháng chiến; phân biệt sự kiện này với chuyến về Tân Trào năm 1945.",
+          "source": "TQ12, tr. 28–29"
+        },
+        {
+          "id": "tu-lieu-3",
+          "type": "p",
+          "text": "Tư liệu 3 nhấn mạnh đóng góp của lực lượng và nhân dân trong bảo vệ căn cứ, hoạt động trên Quốc lộ 2, sông Lô, Cầu Cả, cản trở quân Pháp và bảo vệ giao thông kháng chiến. Sau ngày miền Bắc được giải phóng, người dân tiếp tục phục vụ việc sửa đường, đưa cơ quan trung ương về Hà Nội. Đọc như lịch sử đóng góp, không tái hiện cách sử dụng vật liệu nổ.",
+          "source": "TQ12, tr. 29; Địa chí Tuyên Quang 2014, tr. 448"
+        },
+        {
+          "id": "tu-lieu-4",
+          "type": "p",
+          "text": "Tư liệu 4 đặt niềm tự hào về Thủ đô Khu giải phóng, Thủ đô kháng chiến vào trách nhiệm xây dựng cuộc sống mới. Yêu nước tiếp tục ở lao động, học tập, bảo vệ giá trị văn hóa và đóng góp cho cộng đồng, không chỉ là kể chiến công.",
+          "source": "TQ12, tr. 30; tài liệu truyền thống 2015, tr. 23"
+        },
+        {
+          "id": "thanh-nien-nhap-ngu",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq12-31-1.svg",
+              "caption": "Hình 2.5: thanh niên Tuyên Quang lên đường nhập ngũ năm 1972.",
+              "source": "TQ12",
+              "pdf": 31,
+              "bbox": [
+                127.136,
+                306.47,
+                417.25,
+                492.135
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "tu-lieu-5",
+          "type": "table",
+          "head": [
+            "Dữ kiện nguồn",
+            "Phạm vi cần giữ"
+          ],
+          "rows": [
+            [
+              "Năm 1968: 5.276 người huy động",
+              "Dữ liệu đóng góp nhân lực trong kháng chiến; không phải dân số hoặc quân số hiện nay."
+            ],
+            [
+              "Năm 1972: tuyển quân vượt 4,5% kế hoạch",
+              "Mức so với kế hoạch của năm 1972, không tỉ lệ của dân số."
+            ],
+            [
+              "101/128 xã và 92/101 cơ quan hoàn thành huấn luyện dân quân",
+              "Đơn vị và hệ thống tổ chức của giai đoạn nguồn, không số xã/cơ quan hiện tại."
+            ],
+            [
+              "Lương Sơn Tuyết, Hoàng Thế Cao, Triệu Tiến Xuân",
+              "Những tấm gương anh hùng được dẫn trong tư liệu; tên đã kiểm tra scan."
+            ]
+          ],
+          "source": "TQ12, tr. 30; Địa chí Tuyên Quang, tr. 550, 552"
+        },
+        {
+          "id": "khu-tuong-niem",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq12-32-1.svg",
+              "caption": "Hình 2.6a: Khu tưởng niệm các vị tiền bối cách mạng tại Tân Trào.",
+              "source": "TQ12",
+              "pdf": 32,
+              "bbox": [
+                60.899,
+                67.617,
+                254.516,
+                186.045
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq12-32-2.svg",
+              "caption": "Hình 2.6b: tượng các vị tiền bối cách mạng trong khu tưởng niệm Tân Trào.",
+              "source": "TQ12",
+              "pdf": 32,
+              "bbox": [
+                273.153,
+                67.594,
+                484.369,
+                185.887
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "tu-lieu-6",
+          "type": "p",
+          "text": "Khu tưởng niệm các vị tiền bối cách mạng tại Tân Trào là địa chỉ tìm hiểu lịch sử, tấm gương đạo đức và trách nhiệm tiếp nối. Bia Bảo Ninh Sùng Phúc thời Lý, các danh nhân và những di tích khác gợi thêm cách yêu nước qua gìn giữ văn hóa. Tư liệu còn nhắc Vũ Văn Mật với tước Gia quốc công theo bối cảnh lịch sử.",
+          "source": "TQ12, tr. 31"
+        },
+        {
+          "id": "ten-nhan-vat-can-doi-chieu",
+          "type": "source_note",
+          "text": "Scan tr. 31 ghi “Tiến sĩ Lê Tạ Đông”, trong khi Tư liệu 9 tr. 35 ghi Tạ Thông. Hai chỗ không thống nhất; bài dùng tên Tạ Thông ở mảng hiếu học có đối chiếu riêng, không lập câu chấm tự động từ tên mâu thuẫn.",
+          "source": "TQ12, tr. 31, 35"
+        }
+      ]
+    },
+    {
+      "id": "doan-ket-van-hoa",
+      "title": "5. Đoàn kết qua sinh hoạt văn hóa",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "tinh-than-doan-ket",
+          "type": "p",
+          "text": "Đoàn kết biểu hiện ở cùng bảo vệ quê hương, chia sẻ khó khăn trong lao động và cuộc sống, tôn trọng sự khác biệt văn hóa, cùng tổ chức và gìn giữ sinh hoạt cộng đồng. Trong các giai đoạn cách mạng và xây dựng, hợp tác giữa các dân tộc giúp vượt khó, hướng tới đời sống chung tốt hơn.",
+          "source": "TQ12, tr. 31–33"
+        },
+        {
+          "id": "le-hoi-cong-dong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq12-33-1.svg",
+              "caption": "Hình 2.7: Lễ hội Thành Tuyên tại Quảng trường Nguyễn Tất Thành trong tư liệu.",
+              "source": "TQ12",
+              "pdf": 33,
+              "bbox": [
+                135.306,
+                157.746,
+                420.798,
+                327.116
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq12-33-2.svg",
+              "caption": "Hình 2.8: Lễ hội đền Hạ, đền Thượng, đền Ỷ La trong tư liệu.",
+              "source": "TQ12",
+              "pdf": 33,
+              "bbox": [
+                134.871,
+                478.412,
+                420.247,
+                647.167
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq12-34-1.svg",
+              "caption": "Hình 2.9: lễ hội đình Giếng Tanh tại Kim Phú trong nguồn, nay thuộc phường Mỹ Lâm; đối chiếu bài Báo Tuyên Quang ngày 08/8/2026.",
+              "source": "TQ12",
+              "pdf": 34,
+              "bbox": [
+                55.576,
+                338.09,
+                262.829,
+                484.396
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq12-34-2.svg",
+              "caption": "Hình 2.10: lễ hội nhảy lửa Pà Thẻn tại Hồng Quang trong nguồn, nay thuộc xã Minh Quang; mô tả văn hóa, không hướng dẫn thực hành với lửa.",
+              "source": "TQ12",
+              "pdf": 34,
+              "bbox": [
+                274.306,
+                337.772,
+                480.881,
+                484.409
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "tu-lieu-7-8",
+          "type": "table",
+          "head": [
+            "Sinh hoạt",
+            "Điều cần hiểu"
+          ],
+          "rows": [
+            [
+              "Lễ hội Thành Tuyên",
+              "Không gian cộng đồng cùng sáng tạo, giao lưu; ảnh tại Quảng trường Nguyễn Tất Thành minh họa sinh hoạt theo thời điểm nguồn."
+            ],
+            [
+              "Đền Hạ, đền Thượng, đền Ỷ La",
+              "Tư liệu 7 nói đến thờ Mẫu, rước Mẫu, lễ hội vào tháng 2 và tháng 7 âm lịch, cầu bình an và gắn kết. Đó là mô tả trong Địa chí, không thay lịch tổ chức từng năm. Ý không trục lợi là giá trị cần gìn giữ, không chứng minh mọi hoạt động luôn không có vấn đề."
+            ],
+            [
+              "Đình Giếng Tanh, Cao Lan",
+              "Tư liệu 8 gắn việc lập đình từ năm 1706 với tưởng nhớ người có công lập làng, niềm tin cộng đồng và sinh hoạt văn hóa. Phân biệt chuyện được lưu truyền với sự kiện đã có sử liệu đối chiếu."
+            ],
+            [
+              "Nhảy lửa Pà Thẻn",
+              "Sinh hoạt tín ngưỡng được tư liệu mô tả tại Hồng Quang, thể hiện bản sắc và đoàn kết. Tôn trọng chủ thể văn hóa; không coi mô tả niềm tin là kết luận khoa học về khả năng chống bỏng."
+            ]
+          ],
+          "source": "TQ12, tr. 32–33; Tư liệu 7: Địa chí, tr. 1028; Tư liệu 8: tr. 1032, 1037"
+        },
+        {
+          "id": "gieng-tanh-moi",
+          "type": "updated_evidence",
+          "title": "📍 Giếng Tanh nay thuộc phường Mỹ Lâm",
+          "text": "Bài “Lắng nghe mạch ngầm Giếng Tanh” ngày 08/8/2026 mô tả lễ hội trên địa bàn phường Mỹ Lâm và UBND phường tổ chức. Dùng căn cứ địa điểm này vì Kim Phú cũ được chia về nhiều đơn vị, không suy toàn bộ Kim Phú là Mỹ Lâm.",
+          "source_url": "https://baotuyenquang.com.vn/van-hoa/202608/lang-nghe-mach-ngam-gieng-tanh-bbe22a4/",
+          "source_name": "Báo và phát thanh, truyền hình Tuyên Quang, 08/8/2026",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "id": "dia-danh-truyen-thong",
+          "type": "updated_evidence",
+          "title": "📍 Đối chiếu địa bàn có thay đổi",
+          "text": "Nghị quyết 1684, Điều 1: khoản 3 đưa Hồng Quang vào xã Minh Quang; khoản 30 đưa Phúc Ninh vào xã Xuân Vân; khoản 106 đưa Ỷ La vào phường Minh Xuân. Tân Trào, Kim Bình, Yên Nguyên, Minh Thanh giữ tên; không cần gắn chú thích cũ khi chỉ địa điểm đúng phạm vi.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Ủy ban Thường vụ Quốc hội, Nghị quyết 1684/NQ-UBTVQH15, 2025",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "id": "hoi-yeu-nuoc-doan-ket",
+          "type": "question",
+          "text": "Trình bày quá trình hình thành, phát triển truyền thống yêu nước và đoàn kết bằng dẫn chứng có mốc thời gian. Nêu biểu hiện và cách giữ gìn hai truyền thống trong đời sống hiện nay.",
+          "source": "TQ12, tr. 34"
+        }
+      ]
+    },
+    {
+      "id": "cham-chi",
+      "title": "6. Chăm chỉ từ lao động đến đổi mới",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "lao-dong-can-cu",
+          "type": "p",
+          "text": "Chăm chỉ thể hiện ở cần cù, kiên trì, sáng tạo trong lao động và học tập. Cư dân tích lũy hiểu biết về tự nhiên, sản xuất, văn hóa qua nhiều thế hệ; trong chiến tranh vừa sản xuất vừa đóng góp cho kháng chiến, sau chiến tranh khôi phục kinh tế, xây dựng hạ tầng và đổi mới cách làm. Giá trị này đi cùng hiệu quả, trách nhiệm với sức khỏe và môi trường.",
+          "source": "TQ12, tr. 34–35"
+        },
+        {
+          "id": "thi-dua-va-doi-moi",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq12-35-1.svg",
+              "caption": "Hình 2.11: Chủ tịch Hồ Chí Minh dự Đại hội Anh hùng, Chiến sĩ thi đua và cán bộ gương mẫu toàn quốc lần thứ nhất tại Kim Bình, tháng 5/1952.",
+              "source": "TQ12",
+              "pdf": 35,
+              "bbox": [
+                281.932,
+                455.009,
+                488.345,
+                603.665
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq12-36-1.svg",
+              "caption": "Hình 2.12: tuyến đường ở Phúc Ninh trong tư liệu, nay thuộc xã Xuân Vân.",
+              "source": "TQ12",
+              "pdf": 36,
+              "bbox": [
+                54.341,
+                189.721,
+                242,
+                322.728
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq12-36-2.svg",
+              "caption": "Hình 2.13: đô thị Tuyên Quang trong tư liệu; không đồng nhất toàn bộ phạm vi thành phố cũ với một phường hiện nay.",
+              "source": "TQ12",
+              "pdf": 36,
+              "bbox": [
+                263.843,
+                192.232,
+                486.003,
+                323.094
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "y-nghia-thi-dua",
+          "type": "p",
+          "text": "Đại hội Anh hùng, Chiến sĩ thi đua và cán bộ gương mẫu toàn quốc lần thứ nhất tại Kim Bình tháng 5/1952 gợi tinh thần thi đua trong công việc. Hình tuyến đường Phúc Ninh và đô thị Tuyên Quang là dẫn chứng nguồn về xây dựng, đổi thay; ảnh không thay thống kê mức sống hoặc chứng minh riêng một nguyên nhân tạo tăng trưởng.",
+          "source": "TQ12, tr. 34–35"
+        }
+      ]
+    },
+    {
+      "id": "hieu-hoc",
+      "title": "7. Hiếu học qua các thế hệ",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "ton-trong-tri-thuc",
+          "type": "p",
+          "text": "Hiếu học gắn với coi trọng tri thức, người dạy, cơ hội học tập và sự đầu tư của gia đình, dòng họ, cộng đồng. Tư liệu 9 dẫn Tạ Thông ở Yên Hưng, huyện Sùng Yên trong địa danh lịch sử, đỗ Tiến sĩ khoa Ất Mùi năm 1475, niên hiệu Hồng Đức thứ 6. Không đồng nhất Sùng Yên hoặc huyện Hàm Yên trong lịch sử với xã Hàm Yên hiện nay.",
+          "source": "TQ12, tr. 35"
+        },
+        {
+          "id": "van-mieu-lich-su",
+          "type": "p",
+          "text": "Tư liệu 9 còn ghi năm 1825 lập Văn Miếu tại địa bàn Ỷ La trong hệ thống huyện Hàm Yên, phủ Yên Bình đương thời. Đây là thông tin về công trình và địa danh lịch sử; không tự xác định tọa độ hoặc đồng nhất với mọi công trình Văn Miếu mang tên Tuyên Quang ngày nay. Ỷ La sau sắp xếp thuộc phường Minh Xuân.",
+          "source": "TQ12, tr. 35; Địa chí, tr. 904"
+        },
+        {
+          "id": "ta-thong-doi-chieu",
+          "type": "updated_evidence",
+          "title": "📚 Đối chiếu tên Tạ Thông",
+          "text": "Báo Tuyên Quang ngày 27/3/2021 dẫn sử liệu và văn bia, ghi Tạ Thông đỗ năm 1475. Phần chức quan trong bài báo là Phó Đô Ngự sử, khác Đô Ngự sử ở Tư liệu 9. Giữ dấu khác biệt, chưa dùng chức quan hoặc tên sai khác tr. 31 để chấm tự động.",
+          "source_url": "https://baotuyenquang.com.vn/ham-yen-mien-co-tich-143377.html",
+          "source_name": "Báo Tuyên Quang, Hàm Yên – Miền cổ tích, 27/3/2021",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "id": "giao-duc-hien-dai",
+          "type": "p",
+          "text": "Nguồn mô tả giáo dục thuộc địa hạn chế cơ hội học và phục vụ khai thác. Con số mù chữ 99% tại địa bàn so với 90% cả nước thuộc bối cảnh trước Cách mạng tháng Tám; chưa rõ cách đo, không dùng để so thành tích hiện nay. Trong kháng chiến, Bộ Giáo dục đặt tại Khuôn Trú, Yên Nguyên giai đoạn 1951–1954. Sau 1975, phát triển trường lớp, xóa mù chữ và học tập các cấp tiếp nối truyền thống.",
+          "source": "TQ12, tr. 36"
+        },
+        {
+          "id": "tu-lieu-10",
+          "type": "p",
+          "text": "Tư liệu 10 kể sau Cách mạng tháng Tám 1945 trí thức thành Tuyên mở lớp trung học, ban đầu mang tên Thi Sách, sau là Tân Trào. Nguồn đánh giá đây là lớp đầu tiên của tỉnh, Khu giải phóng Việt Bắc và thuộc nhóm trường sớm của nước Việt Nam Dân chủ Cộng hòa. Đây là nhận định lịch sử của tư liệu dẫn, cần hồ sơ trường để xác nhận chi tiết; không biến thành kết luận xếp hạng hiện tại. Gia đình, dòng họ còn duy trì khuyến học, hình thành những dòng họ học tập.",
+          "source": "TQ12, tr. 36; Địa chí, tr. 909"
+        },
+        {
+          "id": "tu-lieu-11",
+          "type": "table",
+          "head": [
+            "Thành tích trong nguồn",
+            "Phạm vi"
+          ],
+          "rows": [
+            [
+              "54 giải ở 9/9 môn; tăng 34 giải so với năm trước",
+              "Kì thi học sinh giỏi quốc gia năm học 2023–2024 của tỉnh Tuyên Quang trước sắp xếp."
+            ],
+            [
+              "12 giải Nhì, 20 giải Ba, 22 giải Khuyến khích",
+              "Cơ cấu 54 giải, không thêm giải Nhất."
+            ],
+            [
+              "25/63 tỉnh thành, 5/14 tỉnh miền núi phía Bắc",
+              "Thứ hạng theo số giải, hệ thống đơn vị thời điểm nguồn."
+            ],
+            [
+              "Một thí sinh dự kì chọn đội tuyển Olympic quốc tế 2024",
+              "Tham dự tuyển chọn, không tự hiểu là đã dự/đạt giải Olympic quốc tế."
+            ],
+            [
+              "Dự án tổng hợp xanh vật liệu nanocomposite xử lí dư lượng chất diệt cỏ trong nước",
+              "Học sinh THPT Chuyên Tuyên Quang được chọn dự ISEF 2024 tại Hoa Kỳ, năm thứ hai liên tiếp có học sinh dự theo nguồn. Được chọn dự không đồng nghĩa đạt giải; công thức vật liệu trên scan chưa thể hiện chỉ số rõ, cần hồ sơ dự án nếu trích chính xác."
+            ]
+          ],
+          "source": "TQ12, tr. 36–37, Tư liệu 11"
+        },
+        {
+          "id": "ky-hieu-vat-lieu",
+          "type": "source_note",
+          "text": "Scan mô tả vật liệu bằng chuỗi Fe/CoFe2O4rGO. Giữ dấu vết ký hiệu này để đối chiếu, chưa tự đặt chỉ số dưới hoặc thêm dấu phân cách khi thiếu hồ sơ khoa học của dự án; không dùng làm đáp án công thức.",
+          "source": "TQ12, tr. 37"
+        },
+        {
+          "id": "khen-thuong-hoc-sinh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq12-38-1.svg",
+              "caption": "Hình 2.14: UBND tỉnh Tuyên Quang khen thưởng học sinh giỏi năm học 2023–2024, trước sắp xếp.",
+              "source": "TQ12",
+              "pdf": 38,
+              "bbox": [
+                255.005,
+                63.383,
+                486.17,
+                180.236
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-cham-chi-hieu-hoc",
+          "type": "question",
+          "text": "Hai truyền thống chăm chỉ và hiếu học hình thành, phát triển thế nào? Nêu biểu hiện và cách giữ gìn, phát huy; phân biệt minh chứng về nỗ lực, cơ hội học với thành tích một kì thi.",
+          "source": "TQ12, tr. 37"
+        }
+      ]
+    },
+    {
+      "id": "bao-ton",
+      "title": "8. Bảo tồn gắn với phát triển",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "vai-tro-bao-ton",
+          "type": "p",
+          "text": "Gìn giữ truyền thống giúp nhận diện bản sắc, duy trì hiểu biết văn hóa và kinh nghiệm, kết nối các thế hệ, tăng chia sẻ và gắn kết cộng đồng. Giá trị nhân văn, tôn trọng môi trường và trách nhiệm với người khác tạo cơ sở cho phát triển bền vững. Tiếp nối có chọn lọc: gìn giữ giá trị tốt đẹp, nhận diện và thay đổi tập quán gây hại, không đồng nhất mọi việc từng có trong quá khứ với điều phải giữ.",
+          "source": "TQ12, tr. 37–38"
+        },
+        {
+          "id": "then-va-trao-truyen",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq12-39-1.svg",
+              "caption": "Hình 2.15: hát Then của người Tày trong ảnh nguồn.",
+              "source": "TQ12",
+              "pdf": 39,
+              "bbox": [
+                164.4,
+                59.333,
+                386.554,
+                196.125
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "vai-tro-truyen-thong",
+          "type": "question",
+          "text": "Phân tích tầm quan trọng của bảo tồn, phát huy truyền thống tốt đẹp bằng một ví dụ về bản sắc, trao truyền và gắn kết. Học sinh có thể tham gia thế nào?",
+          "source": "TQ12, tr. 38"
+        }
+      ]
+    },
+    {
+      "id": "luyen-tap-nguon",
+      "title": "9. Tự hệ thống hóa bốn truyền thống",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "bang-bon-truyen-thong",
+          "type": "table",
+          "head": [
+            "Truyền thống",
+            "Nhiệm vụ ghi vào bảng"
+          ],
+          "rows": [
+            [
+              "Yêu nước",
+              "Nêu biểu hiện và dẫn chứng nguồn; bổ sung việc làm hiện nay."
+            ],
+            [
+              "Đoàn kết",
+              "Nêu biểu hiện trong lịch sử, sinh hoạt cộng đồng và hợp tác."
+            ],
+            [
+              "Chăm chỉ",
+              "Nêu biểu hiện kiên trì, sáng tạo và hiệu quả trong học/lao động."
+            ],
+            [
+              "Hiếu học",
+              "Nêu biểu hiện tôn trọng tri thức, hỗ trợ cơ hội và học suốt đời."
+            ]
+          ],
+          "source": "TQ12, tr. 38, luyện tập"
+        },
+        {
+          "id": "hoan-thanh-bang",
+          "type": "question",
+          "text": "Hoàn thành bảng bằng biểu hiện cụ thể, ghi trang hoặc nguồn từng ví dụ; trao đổi điều giống và khác giữa bốn truyền thống. Một hoạt động có thể biểu hiện nhiều giá trị nếu giải thích có căn cứ.",
+          "source": "TQ12, tr. 38"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "10. Viết, thảo luận và đề xuất hành động",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "bai-viet-truyen-thong",
+          "type": "question",
+          "text": "Sưu tầm tư liệu, viết một bài về truyền thống tốt đẹp tại địa phương: xác định cộng đồng, mốc thời gian, người cung cấp, nguồn ảnh và điều đã/chưa kiểm chứng; tôn trọng đồng ý của người được hỏi.",
+          "source": "TQ12, tr. 38, vận dụng 1"
+        },
+        {
+          "id": "co-hoi-thach-thuc",
+          "type": "question",
+          "text": "Thảo luận triển vọng, cơ hội và thách thức của việc bảo tồn, phát huy trong bối cảnh hiện nay. Đề xuất giải pháp gắn cơ hội với khó khăn cụ thể, tránh khẳng định mọi thay đổi lối sống đều xấu.",
+          "source": "TQ12, tr. 38, vận dụng 2"
+        },
+        {
+          "id": "thanh-nien-yeu-nuoc",
+          "type": "question",
+          "text": "Đề xuất việc làm để tuổi trẻ phát huy yêu nước hôm nay; lập kế hoạch ngắn có người tham gia, thời gian, nguồn lực, sản phẩm và cách tự đánh giá. Phân biệt kế hoạch với hoạt động đã thực hiện.",
+          "source": "TQ12, tr. 38, vận dụng 3"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "tt12-match",
+      "type": "match",
+      "q": "Ghép dẫn chứng với giá trị trọng tâm.",
+      "items": [
+        "Tham gia bảo vệ căn cứ",
+        "Cùng chia sẻ khó khăn",
+        "Kiên trì cải tiến cách làm",
+        "Khuyến học của gia đình"
+      ],
+      "choices": [
+        "Chăm chỉ",
+        "Hiếu học",
+        "Yêu nước",
+        "Đoàn kết"
+      ],
+      "answer": [
+        "2",
+        "3",
+        "0",
+        "1"
+      ],
+      "source": "TQ12, tr. 26–37",
+      "explain": "Ghép theo trọng tâm; một việc làm có thể có nhiều ý nghĩa khi giải thích."
+    },
+    {
+      "id": "tt12-anh",
+      "type": "single",
+      "q": "Tư liệu này cần được nhận diện thế nào?",
+      "image": "assets/tq12-26-1.svg",
+      "options": [
+        "Tranh tái hiện một sự kiện lịch sử",
+        "Ảnh chụp trực tiếp sự kiện tháng 8/1945",
+        "Ảnh vệ tinh hiện nay"
+      ],
+      "answer": 0,
+      "source": "TQ12, tr. 25, Hình 2.1a",
+      "explain": "Chú thích nguồn xác định là tranh, không dùng như ảnh chụp trực tiếp."
+    },
+    {
+      "id": "tt12-tf",
+      "type": "tf",
+      "q": "Cách sử dụng dẫn chứng nào đúng?",
+      "items": [
+        "54 giải là thành tích nguồn năm học 2023–2024 của tỉnh trước sắp xếp.",
+        "Một thí sinh dự tuyển chọn Olympic nghĩa là đã đạt huy chương quốc tế.",
+        "Bảo tồn gồm trao truyền có chọn lọc giá trị tốt đẹp."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "true"
+      ],
+      "source": "TQ12, tr. 36–38",
+      "explain": "Giữ kì, phạm vi và phân biệt được chọn dự với đạt giải; tiếp nối không đồng nghĩa giữ mọi tập quán."
+    },
+    {
+      "id": "tt12-multiple",
+      "type": "multiple",
+      "q": "Chọn các cách phát huy truyền thống có trách nhiệm.",
+      "options": [
+        "Ghi nguồn và thời điểm khi giới thiệu di tích",
+        "Xin đồng ý trước khi công bố lời kể, ảnh cá nhân",
+        "Tự sửa tên mâu thuẫn để có đáp án nhanh",
+        "Tôn trọng chủ thể văn hóa, tránh hoạt động nguy hiểm"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "source": "TQ12, tr. 31–38",
+      "explain": "Cần căn cứ, sự tôn trọng và an toàn; mâu thuẫn phải được đối chiếu."
+    },
+    {
+      "id": "tt12-order",
+      "type": "order",
+      "q": "Sắp xếp ba mốc theo thời gian.",
+      "items": [
+        "Thanh niên nhập ngũ 1972",
+        "Chi bộ Mỏ Than 20/3/1940",
+        "Quân giải phóng xuất phát từ Tân Trào 16/8/1945"
+      ],
+      "answer": [
+        "1",
+        "2",
+        "0"
+      ],
+      "source": "TQ12, tr. 28–30",
+      "explain": "Các mốc 1940 → 1945 → 1972 có bối cảnh khác nhau."
+    },
+    {
+      "id": "tt12-so-lieu",
+      "type": "single",
+      "q": "Tỉ lệ tuyển quân vượt 4,5% kế hoạch năm 1972 diễn đạt điều gì?",
+      "options": [
+        "So sánh kết quả với kế hoạch năm ấy",
+        "4,5% dân số tỉnh hiện nay",
+        "Số học sinh dự thi quốc gia"
+      ],
+      "answer": 0,
+      "source": "TQ12, tr. 30, Tư liệu 5",
+      "explain": "Mẫu so sánh là kế hoạch tuyển quân năm 1972, không phải dân số."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ truyền thống và kế hoạch tiếp nối",
+    "prompt": "Nộp bảng bốn truyền thống, bài viết có tư liệu và nguồn, ý kiến về cơ hội/thách thức, cùng kế hoạch việc làm của tuổi trẻ. Ghi rõ phần đã thực hiện, phần dự kiến và dữ kiện chờ xác minh; không thu thập thông tin riêng không cần thiết.",
+    "source": "TQ12, tr. 38",
+    "rubric": "Giáo viên đánh giá khái niệm, đủ bốn truyền thống và dẫn chứng theo giai đoạn; đọc đúng tranh/ảnh, thành tích và địa danh; nhận diện mâu thuẫn; bài viết có nguồn, tôn trọng chủ thể; giải pháp có điều kiện thực hiện và cách đánh giá. Tự luyện không là điểm chính thức, không AI tự chấm câu mở."
+  },
+  "hero": {
+    "path": "assets/tq12-29-1.svg",
+    "caption": "Hình 2.3: Cây đa Tân Trào gắn với sự kiện xuất quân ngày 16/8/1945.",
+    "source": "TQ12",
+    "pdf": 29,
+    "bbox": [
+      130.451,
+      334.501,
+      436.344,
+      547.945
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Mục tiêu",
+      "target": "muc-tieu-truyen-thong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Hai câu mở đầu,2ảnh2.1",
+      "target": "hai-cau-mo-dau",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Khái niệm,cơ sở và2câu hỏi,Hình2.2",
+      "target": "khai-niem-co-so",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Lịch sử yêu nước,Tư liệu1–2",
+      "target": "dong-thoi-gian",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Mốc1940–45,Hình2.3",
+      "target": "cay-da-tan-trao",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Kháng chiến,Hình2.4,Tư liệu3",
+      "target": "tu-lieu-3",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Tư liệu4",
+      "target": "tu-lieu-4",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Tư liệu5,Hình2.5",
+      "target": "tu-lieu-5",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Tư liệu6,Hình2.6a/b",
+      "target": "khu-tuong-niem",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Danh nhân,di sản và mâu thuẫn tên",
+      "target": "ten-nhan-vat-can-doi-chieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Đoàn kết,Hình2.7–2.10,Tư liệu7–8",
+      "target": "tu-lieu-7-8",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Hai câu yêu nước/đoàn kết",
+      "target": "hoi-yeu-nuoc-doan-ket",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Chăm chỉ,Hình2.11–2.13",
+      "target": "y-nghia-thi-dua",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Hiếu học,Tư liệu9",
+      "target": "ton-trong-tri-thuc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Văn Miếu1825",
+      "target": "van-mieu-lich-su",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Giáo dục thuộc địa,1951–54,sau1975",
+      "target": "giao-duc-hien-dai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Tư liệu10,Thi Sách/Tân Trào,dòng họ",
+      "target": "tu-lieu-10",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Tư liệu11,kết quả2023–24,ISEF,Hình2.14",
+      "target": "tu-lieu-11",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Hai câu chăm chỉ/hiếu học",
+      "target": "hoi-cham-chi-hieu-hoc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Vai trò bảo tồn,Hình2.15 và câu hỏi",
+      "target": "vai-tro-truyen-thong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Luyện tập bảng4truyền thống",
+      "target": "hoan-thanh-bang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Vận dụng1sưu tầm viết",
+      "target": "bai-viet-truyen-thong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Vận dụng2triển vọng/thách thức",
+      "target": "co-hoi-thach-thuc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.2",
+      "source_activity": "Vận dụng3tuổi trẻ yêu nước",
+      "target": "thanh-nien-yeu-nuoc",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Đọc toàn TQ12.2 PDF25–39, scan sửa ligature Th thành Thanh La/Thi Sách/Tạ Thông/Hoàng Thế Cao, giữ17hình gồm tranh/ảnh2.1a/b và24nhóm hoạt động; không chép toàn đoạn nguồn.",
+    "Tr.31 scan ghi Lê Tạ Đông khác Tạ Thông tr.35; nguồn báo2021 xác nhận Tạ Thông1475 nhưng chức quan khác. Giữ mâu thuẫn, không tự chấm. Công thức Fe/CoFe2O4rGO trên scan tr.37 không rõ chỉ số: giữ tên dự án mô tả, chờ hồ sơ dự án.",
+    "Niên đại1825,99%/90%,13/14cơ quan,niên độ thành tích và phạm vi huyện/tỉnh giữ lịch sử. Không suy tham dự ISEF/Olympic thành đạt giải. Giếng Tanh dùng nguồn địa điểm mới, không suy toàn Kim Phú. Các lễ hội không hướng dẫn nhảy lửa hoặc biến tín ngưỡng thành kết luận khoa học.",
+    "Đơn vị độc lập TQ12.2, không ghép chéo lớp; shared structured renderer,6dạng câu tự luyện có nguồn, câu mở và rubric do giáo viên đánh giá."
+  ]
+}

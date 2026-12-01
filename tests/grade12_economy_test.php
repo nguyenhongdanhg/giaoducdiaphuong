@@ -26,4 +26,4 @@ foreach($cases as [$key,$unit,$start,$end,$coverage]){
  }
  echo "PASS $key source, crop, activity, answer and teacher submission checks\n";
 }
-economy_check(!digital_grade_release(12),'Incomplete grade remains unreleased');
+economy_check(digital_grade_release(12),'Complete grade technical coverage gate');

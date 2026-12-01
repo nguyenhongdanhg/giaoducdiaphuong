@@ -1,6 +1,6 @@
 {
   "grade": 12,
-  "status": "partial_pilot_test",
+  "status": "pilot_test",
   "checked_at": "2026-12-01",
   "total_source_units": 14,
   "sources": [
@@ -68,7 +68,7 @@
     ],
     "TQ12.6": [
       70,
-      79
+      78
     ]
   },
   "completed_lessons": [
@@ -79,7 +79,9 @@
     "l12-cac-nganh-dich-vu",
     "l12-dinh-huong-kinh-te",
     "l12-lua-chon-nghe-nghiep",
-    "l12-bao-hiem-an-sinh"
+    "l12-bao-hiem-an-sinh",
+    "l12-truyen-thong-tot-dep",
+    "l12-to-chuc-lanh-tho-kinh-te"
   ],
   "completed_source_units": [
     "HG12.8",
@@ -93,7 +95,9 @@
     "HG12.6",
     "TQ12.4",
     "HG12.7",
-    "TQ12.5"
+    "TQ12.5",
+    "TQ12.2",
+    "TQ12.3"
   ],
   "new_lesson_review": [
     "HG12.1 PDF 5–13: đọc toàn bài, cắt bảy hình xuất hiện, giữ hoạt động nguồn và bốn câu luyện tập. Giữ tám lời căn dặn theo tư liệu, bổ sung hướng dẫn đọc bài nói ngày 26/03 và phân biệt với buổi gặp đồng bào ngày 27/03.",
@@ -106,7 +110,10 @@
     "HG12.4 PDF39–51: dịch vụ,5hình,23nhóm hoạt động,5câu tự luyện. Đọc biểu đồ4.1/4.3/4.5 trực tiếp từ scan, giữ bảng số có giới hạn, danh mục làng/chợ, các sản phẩm, hộp hợp tác, định hướng và bảng tiêu chí nghề.",
     "HG12.5 PDF52–60: định hướng kinh tế theo kì nguồn,5hình,17nhóm hoạt động,5câu tự luyện. Đối chiếu hồ sơ1339/QĐ-TTg, số GDP2024 ước của cả nước; giữ toàn bộ ví dụ, hoạt động Đoàn/trường, ba luyện tập và kế hoạch nghề.",
     "HG12.6 PDF61–72 và TQ12.4 PDF53–60: đọc trọn, đối chiếu sơ đồ/khung/bảng/phiếu; giữ bảy bước kế hoạch, ba câu hỏi hướng nghiệp, sáu bước rèn luyện, khung sáu yếu tố/18 điểm, ba đường việc và các đường học, đầy đủ hoạt động. Ba hình/sơ đồ, sáu câu tự luyện,30ánh xạ nhóm hoạt động. Sửa số hiệu/thời kì2239 theo hồ sơ Chính phủ, đối chiếu trách nhiệm cử tuyển từ trả lời Bộ GDĐT24/9/2026.",
-    "HG12.7 PDF 73–83 và TQ12.5 PDF 61–69: đọc toàn bộ cùng scan, giữ 13 ảnh/sơ đồ, 31 ánh xạ hoạt động và sáu câu tự luyện. Đủ tám mảng chính sách, bảng số có giới hạn, ba thông tin/hai tình huống/bốn ý kiến, trách nhiệm, phiếu khảo sát và hai quy trình truyền thông. Đọc Công báo Luật 41/2024 và 51/2024 để tách quy định mới khỏi sơ đồ/mức hưởng cũ."
+    "HG12.7 PDF 73–83 và TQ12.5 PDF 61–69: đọc toàn bộ cùng scan, giữ 13 ảnh/sơ đồ, 31 ánh xạ hoạt động và sáu câu tự luyện. Đủ tám mảng chính sách, bảng số có giới hạn, ba thông tin/hai tình huống/bốn ý kiến, trách nhiệm, phiếu khảo sát và hai quy trình truyền thông. Đọc Công báo Luật 41/2024 và 51/2024 để tách quy định mới khỏi sơ đồ/mức hưởng cũ.",
+    "TQ12.2 PDF25–39: đọc toàn nguồn và scan, giữ 17 hình (phân biệt tranh/ảnh), 24 ánh xạ hoạt động, 6 câu tự luyện; đủ bốn truyền thống, 11 tư liệu, niên biểu, các câu hỏi, bảng hệ thống và ba vận dụng. Đối chiếu địa danh bằng NQ1684, Giếng Tanh bằng nguồn địa điểm Báo TQ08/8/2026; tên Tạ Thông/chức quan có hộp đối chiếu và mâu thuẫn.",
+    "TQ12.3 PDF40–52: đọc toàn nguồn cùng scan tên/bảng, giữ sáu ảnh, 25 nhóm hoạt động, 6 câu tự luyện. Đủ dữ liệu trang trại2020, ví dụ, 3F có giới hạn, chứng nhận2023, vùng chuyên canh, 7dòng KCN, 24dòng CCN, bảng phân bố2022; không trộn dự kiến/hiện trạng. Cập nhật bản tin khởi công29/10/2026 riêng.",
+    "Rà boundary lớp12 theo scan: HG12.5=52–60, HG12.6=61–72, HG12.7=73–83, HG12.8=84–93; TQ12.6=70–78 (PDF79–80 là thuật ngữ,81 nguồn ảnh,82–83 bìa). Sửa manifest, giữ glossary/credits là nguồn đối chiếu ngoài đơn vị bài; không sửa dữ liệu/trình dựng bài mẫu khí hậu."
   ],
   "unresolved": [
     "Sách có mục nguồn của Hình 1.3 nhưng bài hiển thị 1.1, 1.2 và 1.4–1.8. Chưa tìm thấy hình đó trong phạm vi bài. Một câu ở mục Kỳ Đài ghi 27/01/1961, ghi rõ điểm khác khi đối chiếu.",
@@ -117,9 +124,11 @@
     "HG12.4 dòng khách sạn3sao/4sao thiếu rõ số; lao động/đào tạo thiếu mốc cuối; tăng bán lẻ68% cần báo cáo gốc; Hình4.5 credit Sở GTVT cần đối chiếu thống kê. Thanh Thủy ghi quốc gia/quốc tế khác giữa đoạn. Kiểm kê văn hóa trộn loại hình; tách và đối chiếu Then từ Cục DSVH.",
     "HG12.5 số400người, thu nhập20–30triệu/tháng,32đoàn viên và số1tiết/tuần là tư liệu thiếu kì/điều kiện, không làm thông tin tuyển dụng hoặc quy định hiện hành; xếp hạng FDI chuyển đổi năng lượng thiếu chuỗi gốc.",
     "HG12.6 chú thích2013 không tự xác nhận số lao động2020;49,6/50,4 và75% chưa rõ mẫu số, nhiều kết quả từ2016 thiếu mốc cuối. Tr.71 dẫn phụ lục75 nhưng phiếu thực ở72. Tên viết tắt trường không tự mở rộng; số liệu kế hoạchTQ2021–2025 không là kết quả. Các hỗ trợ địa phương chưa đủ số hiệu/điều kiện để khẳng định quyền lợi hiện tại.",
-    "An sinh: HG12 hai chuỗi việc làm/đào tạo cùng mục chưa rõ kì; thu BH ghi vượt109,91% cần báo cáo gốc; số hộ nghèo8.103/42,74% và chuỗi31,12% không thống nhất, không tự thêm số. Trợ cấp56.355/55.309 chưa rõ nhóm/kì; lượt/người có thể trùng. TQ12 ghi31,05% kế hoạch chưa rõ mẫu số, tình huống chịH thoát nghèo2020/2021 mâu thuẫn. MứcBHYT hệ tuyến cũ không làm quy định hiện hành hoặc đáp án viện phí."
+    "An sinh: HG12 hai chuỗi việc làm/đào tạo cùng mục chưa rõ kì; thu BH ghi vượt109,91% cần báo cáo gốc; số hộ nghèo8.103/42,74% và chuỗi31,12% không thống nhất, không tự thêm số. Trợ cấp56.355/55.309 chưa rõ nhóm/kì; lượt/người có thể trùng. TQ12 ghi31,05% kế hoạch chưa rõ mẫu số, tình huống chịH thoát nghèo2020/2021 mâu thuẫn. MứcBHYT hệ tuyến cũ không làm quy định hiện hành hoặc đáp án viện phí.",
+    "TQ12.2: tr.31 ghi Lê Tạ Đông, Tư liệu9 tr.35 ghi Tạ Thông; scan xác nhận khác biệt, nguồn BáoTQ2021 xác nhận Tạ Thông1475 nhưng chức quan Phó Đô Ngự sử khác Đô Ngự sử. Công thức vật liệu ISEF tr.37 chưa rõ chỉ số, giữ chuỗi Fe/CoFe2O4rGO và chờ hồ sơ; không dùng các điểm này làm đáp án. Số mù chữ99/90% và13/14cơ quan giữ bối cảnh nguồn, cần chuỗi báo cáo nếu so sánh.",
+    "TQ12.3: khẳng định3Ftiên tiến nhất chưa có tiêu chuẩn/chứng nhận, chỉ giữ mô hình chuỗi; số thu/lãi của ví dụ thiếu kì/điều kiện không là bảo đảm. SáuCCN có trạng thái khác, bốnKCNđịnh hướng khác7dòngphươngán; không tính thành đã vận hành. Tên EREX SKURA/SAKURA khác trong sách, ghi dấu vết. Không đổi tên khu/cụm theo tên xã, không gộp dự án2026 với dự án2023."
   ],
-  "next_step": "Lớp 12 còn hai đơn vị: TQ12.2 truyền thống và TQ12.3 tổ chức lãnh thổ. Đọc toàn nguồn và scan, giữ l12-bdkh. Chỉ kích hoạt release cả khối sau exact coverage và kiểm thử; chỉ nhánh biên tập, chưa kiểm chứng hosting.",
+  "next_step": "Biên tập và kiểm thử kĩ thuật lớp8–12 hoàn tất trên nhánh biên tập. Chờ thầy/cô duyệt chuyên môn các điểm nguồn đã ghi, sau đó hợp nhất/triển khai theo quy trình được phép và kiểm chứng hosting. Không tự push main hoặc vượt từ chối triển khai trước đó.",
   "source_access_recovery": {
     "date": "2026-12-01",
     "corpus_file_id": "file_0000000033a88211a33a2b780d2db406",
@@ -137,13 +146,16 @@
   },
   "validation": {
     "date": "2026-12-01",
-    "grade12_additional_test": "PASS 12/14 source units; sample renderer/ID preserved; whole-grade release closed",
+    "grade12_additional_test": "PASS14/14 exact units; original climate renderer/ID preserved; technical gate ready",
     "shared_renderer_new_lesson": "PASS clean PHP render, unique IDs, valid navigation and coverage targets, l12-bdkh composition, practice/submission separation",
     "grade11_regression": "PASS grade11_pilot_test and grade11_final_units_test after registry addition",
-    "scope": "Local data/PHP checks; no live hosting or database deployment verification",
+    "scope": "Local PHP/data/render/image checks on curated branch content; no live hosting or database deployment verification",
     "grade12_literature_test": "PASS source ranges, 47 activity targets, 18 open reading questions, 3 decoded crop payloads, author/work metadata, uncertain details not quiz keys, practice mappings/types, submission payload, source routing",
     "grade12_economy_test": "PASS services/orientation ranges, crops, 40 activity targets, source tables, historical/planning scope, valid varied answers, teacher assessment and source routing",
     "grade12_career_test": "PASS paired ranges, three tools and full tables,30source activity targets,3decoded crops,valid practice mappings,non-diagnostic self-assessment,teacher submission,source routing",
-    "grade12_welfare_test": "PASS paired ranges,13decoded crops,31activity targets,all policy branches/scenarios,uncertain figures and old rates not automatic keys,valid practice and teacher submission"
+    "grade12_welfare_test": "PASS paired ranges,13decoded crops,31activity targets,all policy branches/scenarios,uncertain figures and old rates not automatic keys,valid practice and teacher submission",
+    "grade12_final_units_test": "PASS traditions17figures/24activities and territory6figures/25activities, all source branches, crops, mappings, varied answers and teacher submissions",
+    "grade12_release_test": "PASS10lessons,14/14units,65curatedfigures,50practice apart from original climate sample; exact release set; reviewed chapter boundaries",
+    "grades8_12_regression": "PASS14PHP suites,56structured renders,579decoded curated figures,514grade8–10files matched GitHub SHA1"
   }
 }

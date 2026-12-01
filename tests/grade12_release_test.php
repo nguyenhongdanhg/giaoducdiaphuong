@@ -1,0 +1,18 @@
+<?php
+require __DIR__.'/../inc/learning.php';
+function release12_check(bool $ok,string $message):void{if(!$ok)throw new RuntimeException($message);}
+$review=json_decode(file_get_contents(__DIR__.'/../docs/GRADE12_SOURCE_REVIEW.json'),true,512,JSON_THROW_ON_ERROR);$manifest=json_decode(file_get_contents(__DIR__.'/../inc/editorial/manifest.json'),true,512,JSON_THROW_ON_ERROR);$inventory=array_column($manifest['units'],null,'id');
+$expected=array_merge(array_map(fn($n)=>'HG12.'.$n,range(1,8)),array_map(fn($n)=>'TQ12.'.$n,range(1,6)));sort($expected);$actual=[];$keys=[];$figures=0;$questions=0;
+foreach(digital_lessons() as $entry){if(!$entry['enabled']||$entry['grade']!==12)continue;release12_check(digital_lesson_structure_valid($entry),'Correct topic and grade');$keys[]=$entry['key'];$actual=array_merge($actual,$entry['source_units']);$lesson=learning_data($entry['key']);
+ if($entry['key']==='l12-bdkh'){release12_check(($entry['renderer']??'')!=='structured'&&$entry['asset_path']==='/hoclieu/l12-bdkh/'&&count($lesson['sections'])===7,'Original sample ID, renderer and data shape');continue;}
+ foreach($lesson['sources'] as $source){[$first,$last]=$review['source_page_ranges'][$source['unit']];release12_check($source['pdf']===range($first,$last),'Exact source chapter');}
+ $ids=array_column($lesson['sections'],'id');$blocks=[];$images=[];foreach($lesson['sections'] as $section)foreach($section['blocks'] as $block){$ids[]=$block['id'];$blocks[$block['id']]=$block;if($block['type']==='gallery')foreach($block['items'] as $image)$images[$image['path']]=$image;}
+ foreach($lesson['coverage'] as $row)release12_check(in_array($row['unit'],$entry['source_units'],true)&&isset($blocks[$row['target']]),'Source activity accounted for');foreach($images as $image)release12_check(is_file(__DIR__.'/../public/hoclieu/'.$entry['key'].'/'.$image['path']),'Traced selected image exists');
+ foreach($lesson['practice'] as $quiz){$ids[]=$quiz['id'];release12_check(learning_same_answer($quiz,$quiz['answer'])&&!learning_same_answer($quiz,null),'Strict browser answer payload');}release12_check(count($ids)===count(array_unique($ids)),'Unique data IDs');$figures+=count($images);$questions+=count($lesson['practice']);release12_check(is_string($lesson['assignment']['rubric'])&&str_contains($lesson['assignment']['rubric'],'Giáo viên'),'Teacher rubric');
+ release12_check(digital_page_key(['source_type'=>'nguon','grade_id'=>12],['title'=>$entry['title']])===null,'Source reader not replaced');
+}
+sort($actual);$recorded=$review['completed_source_units'];sort($recorded);release12_check($actual===$expected&&$recorded===$expected,'All fourteen source units exactly once');release12_check(count($keys)===10&&$figures===65&&$questions===50,'Ten lessons,65curated figures,50practice questions apart from original climate sample');
+foreach($review['source_page_ranges'] as $unit=>[$first,$last])release12_check(array_column($inventory[$unit]['segments'],'pdf')===range($first,$last),'Reviewed manifest chapter boundary '.$unit);
+release12_check(end($inventory['HG12.8']['segments'])['pdf']===93&&end($inventory['TQ12.6']['segments'])['pdf']===78,'Glossary,credits and covers excluded');
+if(($argv[1]??'')!=='--coverage-only'){$releases=json_decode(file_get_contents(__DIR__.'/../inc/lessons/releases.json'),true);$release=$releases['grades']['12'];$released=$release['lessons'];sort($released);sort($keys);release12_check($released===$keys&&digital_grade_release(12),'Release exact set and technical gate');}
+echo "PASS grade12:10lessons,14/14units,65curated figures,50questions; original climate ID/renderer preserved; boundaries exclude glossary/credits\n";
