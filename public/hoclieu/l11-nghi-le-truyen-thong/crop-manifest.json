@@ -1,0 +1,109 @@
+{
+  "lesson": "l11-nghi-le-truyen-thong",
+  "images": [
+    {
+      "path": "assets/hg11-19-1.svg",
+      "caption": "Hình 2.1. Đón dâu của người Mông ở huyện Đồng Văn tại thời điểm tư liệu. Nguồn: Sách GDĐP Hà Giang, tr. 19.",
+      "source": "HG11",
+      "pdf": 19,
+      "bbox": [
+        201.3,
+        177.2,
+        482.6,
+        369.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-19-2.svg",
+      "caption": "Hình 2.2. Nghi lễ hát xin dâu. Nguồn: Sách GDĐP Hà Giang, tr. 19.",
+      "source": "HG11",
+      "pdf": 19,
+      "bbox": [
+        208.3,
+        461.0,
+        490.9,
+        657.2
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-22-1.svg",
+      "caption": "Hình 2.3. Tục căng dây chặn đường trong lễ cưới người Tày. Ảnh: Tác giả theo chú thích sách.",
+      "source": "HG11",
+      "pdf": 22,
+      "bbox": [
+        184.6,
+        79.4,
+        476.9,
+        271.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-23-1.svg",
+      "caption": "Sơ đồ ba phần lễ cúng tổ tiên trong tư liệu về người Lô Lô. Nguồn: Sách GDĐP Hà Giang, tr. 23.",
+      "source": "HG11",
+      "pdf": 23,
+      "bbox": [
+        80.0,
+        284.0,
+        489.0,
+        646.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-24-1.svg",
+      "caption": "Hình 2.4. Ma cỏ nhảy lễ trong lễ cúng tổ tiên của người Lô Lô. Ảnh: Tác giả theo chú thích sách.",
+      "source": "HG11",
+      "pdf": 24,
+      "bbox": [
+        187.1,
+        243.8,
+        476.5,
+        445.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-25-1.svg",
+      "caption": "Hình 2.5. Đàn cúng chính trong tư liệu lễ cúng rừng của người Phù Lá. Ảnh: Tác giả theo chú thích sách.",
+      "source": "HG11",
+      "pdf": 25,
+      "bbox": [
+        202.8,
+        328.8,
+        490.9,
+        532.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-26-1.svg",
+      "caption": "Sơ đồ ba phần lễ cúng rừng trong tư liệu về người Phù Lá. Nguồn: Sách GDĐP Hà Giang, tr. 26.",
+      "source": "HG11",
+      "pdf": 26,
+      "bbox": [
+        92.0,
+        197.0,
+        460.0,
+        571.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-27-1.svg",
+      "caption": "Hình 2.6. Hát dân ca sau lễ cúng rừng, hình minh họa. Ảnh: Tác giả theo chú thích sách.",
+      "source": "HG11",
+      "pdf": 27,
+      "bbox": [
+        195.9,
+        79.4,
+        490.8,
+        295.2
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

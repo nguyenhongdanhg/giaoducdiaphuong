@@ -1,0 +1,101 @@
+{
+  "questions": [
+    {
+      "id": "hn12-match",
+      "type": "match",
+      "q": "Ghép ba câu hỏi hướng nghiệp với trọng tâm.",
+      "items": [
+        "Em là ai?",
+        "Em đi về đâu?",
+        "Em cần làm gì?"
+      ],
+      "choices": [
+        "Kế hoạch kĩ năng, học tập, hồ sơ và vượt trở ngại",
+        "Sở thích, khả năng, giá trị và thành tích",
+        "Nghề, thị trường, ngành học và mục tiêu"
+      ],
+      "answer": [
+        "1",
+        "2",
+        "0"
+      ],
+      "source": "HG12, tr. 65–66",
+      "explain": "Ba câu hỏi liên hệ hai chiều; trải nghiệm có thể giúp quay lại điều chỉnh nhận thức và mục tiêu."
+    },
+    {
+      "id": "hn12-multiple",
+      "type": "multiple",
+      "q": "Những thông tin nào cần kiểm tra khi chọn trường?",
+      "options": [
+        "Ngành và trình độ phù hợp nghề",
+        "Thông báo tuyển sinh đúng năm",
+        "Học phí, hỗ trợ và chương trình",
+        "Chỉ tên viết tắt nghe quen"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "TQ12, tr. 57–59; HG12, tr. 70–71",
+      "explain": "Tên gọi chưa đủ; phải kiểm tra chương trình, điều kiện, nguồn và thời điểm."
+    },
+    {
+      "id": "hn12-tf",
+      "type": "tf",
+      "q": "Sử dụng bảng điểm tự đánh giá thế nào?",
+      "items": [
+        "Sáu yếu tố đều chọn mức 1–3 cho mỗi nghề.",
+        "Tổng điểm là bằng chứng chắc chắn chỉ có một nghề đúng.",
+        "Thiếu trải nghiệm có thể bổ sung rồi xem lại ưu tiên."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "true"
+      ],
+      "source": "TQ12, tr. 55–56",
+      "explain": "Khung hỗ trợ tự hiểu và thảo luận, không chẩn đoán nghề duy nhất hay thay quyết định cá nhân."
+    },
+    {
+      "id": "hn12-du-lieu",
+      "type": "single",
+      "q": "Bảng chỉ tiêu lao động 2021–2025 trong bài được hiểu thế nào?",
+      "options": [
+        "Mục tiêu của địa bàn tỉnh Tuyên Quang trước sắp xếp, chưa phải kết quả",
+        "Số đã hoàn thành của tỉnh mới hiện nay",
+        "Cộng với bảng Hà Giang để ra ngay số tỉnh mới"
+      ],
+      "answer": 0,
+      "source": "TQ12, tr. 53–54",
+      "explain": "Giữ trạng thái kế hoạch và phạm vi; không cộng các kì, mẫu số hoặc địa bàn khác nhau."
+    },
+    {
+      "id": "hn12-thuc-hien",
+      "type": "single",
+      "q": "Sau trải nghiệm, lựa chọn ban đầu chưa phù hợp thì làm gì?",
+      "options": [
+        "Giữ nguyên vì đã có điểm cao",
+        "Xem bằng chứng, trao đổi và điều chỉnh mục tiêu/kế hoạch",
+        "Bỏ mọi việc học tiếp"
+      ],
+      "answer": 1,
+      "source": "HG12, tr. 64–66; TQ12, tr. 56–57",
+      "explain": "Đánh giá và phản hồi là bước của quy trình; điều chỉnh có căn cứ là bình thường."
+    },
+    {
+      "id": "hn12-anh",
+      "type": "single",
+      "q": "Ảnh Trường Đại học Tân Trào cung cấp điều gì trực tiếp?",
+      "image": "assets/tq12-59-1.svg",
+      "options": [
+        "Minh họa cơ sở được chú thích trong nguồn",
+        "Mọi ngành đang tuyển năm hiện tại",
+        "Tỉ lệ có việc làm của từng ngành"
+      ],
+      "answer": 0,
+      "source": "TQ12, tr. 58, Hình 4.1",
+      "explain": "Ảnh không thay thông báo tuyển sinh, chương trình hay báo cáo việc làm."
+    }
+  ]
+}

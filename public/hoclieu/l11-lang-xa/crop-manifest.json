@@ -1,0 +1,44 @@
+{
+  "lesson": "l11-lang-xa",
+  "images": [
+    {
+      "path": "assets/hg11-8-1.svg",
+      "caption": "Hình 1.1. Làng người Mông trên Cao nguyên đá Đồng Văn. Ảnh: Tác giả theo chú thích sách.",
+      "source": "HG11",
+      "pdf": 8,
+      "bbox": [
+        204.5,
+        79.4,
+        476.7,
+        283.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-11-1.svg",
+      "caption": "Hình 1.2. Làng người La Chí ở thôn Na Léng, xã Bản Phùng tại thời điểm nguồn. Ảnh: Chu Việt Bắc.",
+      "source": "HG11",
+      "pdf": 11,
+      "bbox": [
+        206.7,
+        384.1,
+        490.9,
+        604.3
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-15-1.svg",
+      "caption": "Áp phích mẫu về nghề dệt, may ở huyện Quản Bạ trong sách, trang 15.",
+      "source": "HG11",
+      "pdf": 15,
+      "bbox": [
+        216.9,
+        184.5,
+        491.2,
+        420.8
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

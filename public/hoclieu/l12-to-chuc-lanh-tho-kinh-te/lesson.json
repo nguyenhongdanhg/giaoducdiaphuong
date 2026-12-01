@@ -1,0 +1,1158 @@
+{
+  "schema": 2,
+  "key": "l12-to-chuc-lanh-tho-kinh-te",
+  "grade": 12,
+  "title": "Tổ chức lãnh thổ nông nghiệp và công nghiệp",
+  "topic_id": "L12-lanhthokinhte",
+  "category": "",
+  "subtitle": "Đọc mô hình sản xuất, phân bố và quy hoạch qua dữ liệu có thời điểm, phạm vi rõ ràng.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ12",
+      "unit": "TQ12.3",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 12",
+      "pages": "39–51",
+      "pdf": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mục tiêu và phân loại ban đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu-lanh-tho",
+          "type": "p",
+          "text": "Kể tên các hình thức tổ chức lãnh thổ nông nghiệp, công nghiệp; trình bày vai trò và thực trạng theo kì nguồn; dùng dữ liệu để phân tích; lập kế hoạch tham quan, trải nghiệm một mô hình tại địa phương.",
+          "source": "TQ12, tr. 39"
+        },
+        {
+          "id": "phan-loai-mo-dau",
+          "type": "table",
+          "head": [
+            "Nhóm cần xác định",
+            "Các thẻ để sắp xếp"
+          ],
+          "rows": [
+            [
+              "Nông nghiệp hoặc công nghiệp",
+              "Trang trại; khu công nghệ cao; khu công nghiệp; trung tâm công nghiệp; vùng nông nghiệp; vùng chuyên canh."
+            ]
+          ],
+          "source": "TQ12, tr. 39"
+        },
+        {
+          "id": "sap-xep-hinh-thuc",
+          "type": "question",
+          "text": "Sắp xếp sáu thẻ vào hai nhóm theo sơ đồ mở đầu; kể hình thức có tại địa phương em biết và nêu căn cứ. Trong ngữ cảnh sơ đồ, khu công nghệ cao thuộc nhóm công nghiệp; không vì vậy khẳng định mọi ứng dụng công nghệ cao đều là công nghiệp.",
+          "source": "TQ12, tr. 39"
+        },
+        {
+          "id": "pham-vi-lanh-tho",
+          "type": "source_note",
+          "text": "Số liệu 2020, 2022, 2023 và phương án 2021–2030, tầm nhìn 2050 thuộc tỉnh Tuyên Quang trước sắp xếp. Tên huyện trong bảng là đơn vị thống kê lịch sử; không đổi thành xã để giữ nguyên số liệu, không cộng hai tỉnh làm hiện trạng mới. Tên khu/cụm công nghiệp giữ theo phương án, khác tên đơn vị hành chính; diện tích dự kiến không phải diện tích đã xây dựng.",
+          "source": "TQ12, tr. 39–51"
+        }
+      ]
+    },
+    {
+      "id": "vai-tro-nong-nghiep",
+      "title": "2. Từ sản xuất nhỏ đến liên kết hàng hóa",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "y-nghia-nong-nghiep",
+          "type": "p",
+          "text": "Trang trại, vùng chuyên canh và vùng sản xuất tập trung giúp tăng quy mô, liên kết sản xuất với tiêu thụ, chuyển cơ cấu nông nghiệp và xây dựng nông thôn mới. Tổ chức tốt có thể dùng đất hiệu quả hơn, nâng giá trị sản phẩm đặc thù, tạo việc làm và thu nhập. Hiệu quả phụ thuộc kĩ thuật, thị trường, quản lí và môi trường; doanh thu khác lợi nhuận.",
+          "source": "TQ12, tr. 40"
+        },
+        {
+          "id": "vi-du-hieu-qua",
+          "type": "table",
+          "head": [
+            "Mô hình trong nguồn",
+            "Quy mô, kết quả và giới hạn"
+          ],
+          "rows": [
+            [
+              "Cam, khu vực huyện Hàm Yên trước sắp xếp",
+              "Nguồn nêu doanh thu bình quân trên 1 tỉ đồng/trang trại/năm; không phải lợi nhuận hoặc thu nhập bảo đảm của mọi hộ."
+            ],
+            [
+              "Dưa lưới, Gốc Quéo, Kháng Nhật, nay thuộc xã Tân Thanh",
+              "Phần vai trò nêu công ty thu lãi gần 1 tỉ đồng/năm sau chi phí; điều kiện/kì cụ thể cần hồ sơ cơ sở."
+            ],
+            [
+              "Chăn nuôi tại Kim Bình",
+              "Gần 500 m², bốn khu riêng; trên 6.000 gà thịt/năm, thu nhập trên 100 triệu đồng theo ví dụ nguồn."
+            ],
+            [
+              "Tổng hợp ở Phúc Thịnh, nay thuộc xã Chiêm Hóa",
+              "Hơn 7 ha, trong đó hơn 6 ha quế, gần 1 ha dó bầu, thêm ao cá, trâu, hươu sinh sản, ong và dược liệu dưới tán rừng. Lấy ngắn nuôi dài, tận dụng liên hoàn; năm 2022 và 2023 khai thác quế, trầm, nguồn nêu mỗi loại thu khoảng 1 tỉ đồng/năm. Cần kiểm tra hạng mục/kì thu, không coi là mức lãi ròng thường niên."
+            ]
+          ],
+          "source": "TQ12, tr. 40, 42; scan xác nhận Phúc Thịnh, không phải Phúc Tịnh"
+        }
+      ]
+    },
+    {
+      "id": "trang-trai",
+      "title": "3. Trang trại: quy mô, mô hình và hạn chế",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "trang-trai-2020",
+          "type": "table",
+          "head": [
+            "Chỉ tiêu",
+            "Đơn vị",
+            "Năm 2020"
+          ],
+          "rows": [
+            [
+              "Tổng số",
+              "Trang trại",
+              "378"
+            ],
+            [
+              "Trồng trọt",
+              "Trang trại",
+              "229"
+            ],
+            [
+              "Chăn nuôi",
+              "Trang trại",
+              "89"
+            ],
+            [
+              "Lâm nghiệp",
+              "Trang trại",
+              "5"
+            ],
+            [
+              "Tổng hợp",
+              "Trang trại",
+              "55"
+            ],
+            [
+              "Diện tích đất",
+              "ha",
+              "1.314,7"
+            ],
+            [
+              "Lao động",
+              "Người",
+              "3.677"
+            ],
+            [
+              "Vốn đầu tư và vốn sản xuất kinh doanh bình quân/trang trại",
+              "Triệu đồng",
+              "1.190"
+            ],
+            [
+              "Tổng doanh thu",
+              "Triệu đồng",
+              "661.595,6"
+            ]
+          ],
+          "source": "TQ12, tr. 41, Bảng 1; Báo cáo 148/BC-SNN ngày 12/5/2021, kinh tế trang trại năm 2020"
+        },
+        {
+          "id": "trang-trai-tieu-bieu",
+          "type": "table",
+          "head": [
+            "Mô hình",
+            "Dẫn chứng theo nguồn"
+          ],
+          "rows": [
+            [
+              "Cam hữu cơ, Tân Yên, nay thuộc xã Hàm Yên",
+              "Năm 2023 khu vực huyện Hàm Yên trước sắp xếp có 172 trang trại cam. Một ví dụ Tân Yên dùng phân phối trộn từ nguyên liệu hữu cơ, dự kiến 15 tấn cam, thu hơn 400 triệu, lãi khoảng 300 triệu đồng; không là dự báo mùa vụ hiện nay."
+            ],
+            [
+              "Cam ở thôn 2 Tuốc Tượng, Tân Thành, nay thuộc xã Hàm Yên",
+              "3 ha, khoảng 30 tấn, giá tại vườn hơn 30.000 đồng/kg, nguồn so cao 3–4 lần cách trồng thông thường và lãi khoảng 400 triệu đồng; chưa rõ thời điểm giá/cách so."
+            ],
+            [
+              "Thanh long ruột đỏ, thôn 1 Minh Phú, Yên Phú",
+              "7.000 trụ/7 ha, kết hợp tham quan theo ví dụ; không suy cơ sở hiện mở cửa."
+            ],
+            [
+              "Dưa lưới Gốc Quéo",
+              "Hơn 4.000 m², sáu nhà màng; có thể trồng hai vụ dưa cùng một lứa dưa chuột Nhật, ớt chuông; trồng gối để khoảng 15 ngày xuất bốn tấn theo mô tả nguồn."
+            ],
+            [
+              "Lợn tại Đông Thọ",
+              "Gần 300 lợn nái, hơn 4.000 lợn thương phẩm, chuỗi khép kín; bình quân cung cấp trên 40 tấn lợn thịt/tháng theo tư liệu."
+            ],
+            [
+              "Chăn nuôi kết hợp Tân Long",
+              "Chất hữu cơ nuôi trùn quế, phân bón cây, giun làm thức ăn gà. Đầu 2023: ba trại gà, 2.000 con/trại, hai lứa/năm, tổng 12.000 con, lãi trên 600 triệu đồng. Có 600 m² chuồng và gần 2 ha cỏ, 10 bò sinh sản, 16 trâu vỗ béo; nguồn nêu thu từ bê khoảng 120 triệu đồng/năm, thêm 800 gốc bưởi, 600 gốc cam."
+            ],
+            [
+              "Tổng hợp Phúc Thịnh",
+              "Liên kết rừng quế/dó bầu với chăn nuôi, thủy sản, ong, dược liệu; xem bảng vai trò, không tính lặp thành hai trang trại khác nhau."
+            ],
+            [
+              "Minh Hà, Minh Khương, nay thuộc xã Bạch Xa",
+              "2,2 ha, trong đó 1,7 ha bưởi, hai dãy chuồng nuôi 13.000 gà/năm theo ví dụ."
+            ]
+          ],
+          "source": "TQ12, tr. 41–42; những ví dụ thu nhập thiếu kì hoặc điều kiện không dùng làm cam kết lợi nhuận"
+        },
+        {
+          "id": "anh-trang-trai",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq12-43-1.svg",
+              "caption": "Hình 3.1: trang trại cam hữu cơ tại Yên Lâm trong nguồn, nay thuộc xã Yên Phú.",
+              "source": "TQ12",
+              "pdf": 43,
+              "bbox": [
+                62.3,
+                386,
+                270.7,
+                529.5
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq12-43-2.svg",
+              "caption": "Hình 3.2: trang trại nuôi lợn tại xã Đông Thọ trong tư liệu.",
+              "source": "TQ12",
+              "pdf": 43,
+              "bbox": [
+                282.9,
+                386,
+                490.4,
+                529.5
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "ba-f",
+          "type": "table",
+          "head": [
+            "Mắt xích 3F",
+            "Cách đọc khung Em có biết"
+          ],
+          "rows": [
+            [
+              "Feed",
+              "Thức ăn đáp ứng dinh dưỡng từng giai đoạn; chú ý giảm tác động chất thải."
+            ],
+            [
+              "Farm",
+              "Tổ chức chăn nuôi theo quy mô, quy trình tại trang trại."
+            ],
+            [
+              "Food",
+              "Quản lí nguồn gốc sản phẩm, kiểm soát chất cấm theo mô tả chuỗi."
+            ]
+          ],
+          "source": "TQ12, tr. 42–43; ví dụ trang trại Ngọc Sáng"
+        },
+        {
+          "id": "gioi-han-ba-f",
+          "type": "source_note",
+          "text": "Sách gọi 3F là “tiêu chuẩn quốc tế tiên tiến nhất”. Bài giữ mô hình chuỗi thức ăn – trang trại – thực phẩm nhưng chưa có văn bản tiêu chuẩn/chứng nhận để xác nhận nhận định xếp hạng đó; không coi tên 3F là chứng nhận độc lập về mọi sản phẩm hoặc thay VietGAP/GlobalGAP.",
+          "source": "TQ12, tr. 42–43"
+        },
+        {
+          "id": "ung-dung-va-chung-nhan",
+          "type": "p",
+          "text": "Nguồn mô tả cải tạo giống đại gia súc, công nghệ, hữu cơ, chỉ dẫn địa lí, nhãn và tem truy xuất, quảng bá, nâng chất lượng và bảo vệ môi trường. Riêng năm 2023 tại phạm vi tỉnh cũ: một trang trại GlobalGAP; hai trang trại được chứng nhận ứng dụng công nghệ cao; sáu trang trại đủ điều kiện chăn nuôi quy mô lớn; 33 cơ sở chăn nuôi và sáu cơ sở thủy sản VietGAP; 15 cơ sở an toàn dịch bệnh. Đây là những nhóm có thể trùng cơ sở, không cộng thành số trang trại duy nhất.",
+          "source": "TQ12, tr. 43"
+        },
+        {
+          "id": "han-che-trang-trai",
+          "type": "p",
+          "text": "Khó khăn được nguồn nêu gồm hạ tầng, bảo quản/chế biến; tiếp cận thị trường, xúc tiến, nhãn hiệu và tiêu chuẩn; lao động/chủ trại thiếu đào tạo nghề, quản lí; sản xuất còn nhỏ, liên kết chế biến/tiêu thụ yếu, đầu ra thiếu ổn định. Khi phân tích, nối từng khó khăn với giải pháp và nguồn lực thay vì chỉ kể thành tựu.",
+          "source": "TQ12, tr. 43"
+        }
+      ]
+    },
+    {
+      "id": "vung-san-xuat",
+      "title": "4. Vùng chuyên canh và sản xuất tập trung",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "vung-san-pham",
+          "type": "table",
+          "head": [
+            "Nhóm",
+            "Phân bố và sản phẩm trong tư liệu"
+          ],
+          "rows": [
+            [
+              "Cây có múi",
+              "Cam, chanh, bưởi tập trung tại khu vực các huyện Hàm Yên, Chiêm Hóa, Yên Sơn trước sắp xếp; không đồng nhất vùng rộng với ba xã hiện nay."
+            ],
+            [
+              "Bưởi",
+              "Năm sản phẩm OCOP 3 sao nêu trong nguồn: bưởi đường Xuân Vân; bưởi đường đặc sản Phúc Ninh; bưởi ngọt Trung Trực; bưởi da xanh Tiên Phong; bưởi ngọt Xuân Vân. Bưởi Soi Hà có chỉ dẫn địa lí theo nguồn; cần hồ sơ hiệu lực nếu dùng thông tin chứng nhận hiện tại. Tên sản phẩm giữ nguyên dù địa bàn thay đổi."
+            ],
+            [
+              "Chè",
+              "Làng Bát tại Tân Thành, nay thuộc Hàm Yên; Shan tuyết Hồng Thái; Vĩnh Tân tại Tân Trào; Kim Tuyên, Ngọc Thúy tại Mỹ Lâm. Scan ghi Mỹ Lâm kèm huyện Yên Sơn là cách ghi chưa thống nhất, không đưa thành địa chỉ hành chính mới."
+            ],
+            [
+              "Rau, quả ven đô",
+              "Phạm vi thành phố Tuyên Quang trước sắp xếp: rau an toàn 60,6 ha; cây ăn quả 367 ha; hoa/cây cảnh 31,4 ha; lúa chất lượng cao gần 400 ha. Tập trung ở Ỷ La, Tân Hà, Nông Tiến, Đội Cấn, Kim Phú, Thái Long trong nguồn. Đây là số của vùng cũ, không phân bổ lại cho phường nếu thiếu dữ liệu."
+            ]
+          ],
+          "source": "TQ12, tr. 44; scan kiểm tra tên chè Ngọc Thúy"
+        },
+        {
+          "id": "rau-an-toan",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq12-45-1.svg",
+              "caption": "Hình 3.3: vùng rau an toàn tại Hưng Thành trong nguồn, nay thuộc phường An Tường.",
+              "source": "TQ12",
+              "pdf": 45,
+              "bbox": [
+                149.4,
+                404.2,
+                400.7,
+                562.5
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-nong-nghiep",
+          "type": "question",
+          "text": "Đọc mục nông nghiệp, bảng 2020, ảnh và hiểu biết của em: trình bày vai trò, thực trạng từng hình thức; đưa ví dụ minh họa, tách kết quả, hạn chế, quy mô và thời điểm.",
+          "source": "TQ12, tr. 44"
+        },
+        {
+          "id": "dia-danh-san-xuat",
+          "type": "updated_evidence",
+          "title": "📍 Đối chiếu địa bàn của ví dụ sản xuất",
+          "text": "Nghị quyết 1684: Yên Lâm → Yên Phú (khoản 19), Minh Khương → Bạch Xa (20), Tân Yên và Tân Thành thuộc huyện Hàm Yên cũ → xã Hàm Yên (22), Phúc Thịnh → Chiêm Hóa (13), Kháng Nhật → Tân Thanh (38). Hưng Thành → An Tường (108), Đội Cấn và Thái Long → Bình Thuận (109), Phúc Ứng → Sơn Dương (36). Không đổi tên sản phẩm, dự án hoặc phạm vi số liệu huyện thành tên xã.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Ủy ban Thường vụ Quốc hội, Nghị quyết 1684/NQ-UBTVQH15, 2025",
+          "checked_at": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "vai-tro-cong-nghiep",
+      "title": "5. Khu, cụm công nghiệp và liên kết kinh tế",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "vai-tro-khu-cum",
+          "type": "p",
+          "text": "Khu, cụm công nghiệp có thể tăng giá trị sản xuất và đóng góp GRDP, chuyển cơ cấu, thu hút đầu tư/công nghệ, phát triển chế biến/chế tạo, xuất khẩu và ngân sách; tạo việc làm, nâng kĩ năng. Chúng gắn với điện, giao thông, thông tin, tài chính, nhà ở, trường, y tế, đô thị hóa và nông thôn mới. Cụm công nghiệp còn tạo mặt bằng di dời/mở rộng cơ sở, chế biến nông–lâm–thủy sản. Tiết kiệm đất, kiểm soát ô nhiễm là yêu cầu quản lí, không kết quả tự có khi thành lập.",
+          "source": "TQ12, tr. 45"
+        },
+        {
+          "id": "vi-du-cong-nghiep",
+          "type": "table",
+          "head": [
+            "Cơ sở/địa bàn nguồn",
+            "Kết quả được dẫn"
+          ],
+          "rows": [
+            [
+              "Công ty giấy, KCN Long Bình An",
+              "Việc làm ổn định, thu nhập bình quân khoảng 10 triệu đồng/tháng theo nguồn; chưa rõ kì, không thông tin tuyển dụng hiện tại."
+            ],
+            [
+              "CCN Phúc Ứng",
+              "Nguồn nêu 7.000 việc làm địa phương, đóng góp khoảng 1.800 tỉ đồng/năm vào giá trị sản xuất công nghiệp huyện cũ; không phải GRDP hoặc doanh thu của mọi doanh nghiệp."
+            ],
+            [
+              "Giày da, CCN Phúc Ứng",
+              "Cuối 2021 có 4.000 lao động, thu nhập trên sáu triệu đồng/người/tháng; chế biến nông sản xuất khẩu có hơn 300 lao động trong ví dụ khác."
+            ],
+            [
+              "Đồ gỗ, CCN Thắng Quân",
+              "Năm 2022 sản xuất hơn 38.700 m³ gỗ, doanh thu 1.200 tỉ đồng, nộp ngân sách hơn 47 tỉ đồng, hơn 2.500 việc làm với mức lương bình quân sáu triệu đồng/tháng theo nguồn."
+            ]
+          ],
+          "source": "TQ12, tr. 45; không cộng lao động toàn cụm với lao động các công ty trong cụm"
+        }
+      ]
+    },
+    {
+      "id": "khu-cong-nghiep",
+      "title": "6. Khu công nghiệp: thực trạng và phương án",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "long-binh-an",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq12-47-1.svg",
+              "caption": "Hình 3.4: khu công nghiệp Long Bình An trong tư liệu, địa bàn Đội Cấn nay thuộc phường Bình Thuận.",
+              "source": "TQ12",
+              "pdf": 47,
+              "bbox": [
+                231.8,
+                155.1,
+                485.6,
+                315.1
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq12-47-2.svg",
+              "caption": "Hình 3.5: doanh nghiệp khu công nghiệp Long Bình An giới thiệu sản phẩm với đối tác trong tư liệu.",
+              "source": "TQ12",
+              "pdf": 47,
+              "bbox": [
+                231.6,
+                498,
+                485.4,
+                670.3
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "long-binh-an-2023",
+          "type": "p",
+          "text": "Đến năm 2023 nguồn ghi một KCN đã thành lập, hoạt động: Long Bình An, tỉ lệ lấp đầy hơn 90%; thành lập 2009, tổng diện tích 170 ha, giai đoạn I 109 ha, địa bàn Đội Cấn. Vị trí hỗ trợ sản xuất, phân phối; đa ngành: chế biến nông/lâm sản, khoáng sản, vật liệu xây dựng, cơ khí và ngành khác. Ví dụ doanh nghiệp gồm MSA-YB, Bột giấy và Giấy An Hòa, Seshin VN2. Thông tin 170/109 ha giữ đúng giai đoạn, không thay diện tích hiện tại.",
+          "source": "TQ12, tr. 46"
+        },
+        {
+          "id": "du-an-nguon",
+          "type": "table",
+          "head": [
+            "Dự án",
+            "Trạng thái, quy mô theo tư liệu đến 2023"
+          ],
+          "rows": [
+            [
+              "EREX SAKURA",
+              "Nguồn tr. 46 có chỗ SKURA, khung tr. 48 ghi SAKURA; dự án đang thẩm định, viên nén sinh khối/dăm gỗ, công suất thiết kế 150.000 tấn/năm, vốn dự kiến gần 480 tỉ đồng. Chưa phải sản lượng hoặc vốn đã thực hiện."
+            ],
+            [
+              "Phú Bình",
+              "Dự án bê tông đúc sẵn trong nhóm ba dự án nguồn nêu thu hút từ 2021."
+            ],
+            [
+              "Sao Việt",
+              "Hai nhà máy sản phẩm gỗ rừng trồng xuất khẩu: ván ép và nội thất; 6,15 ha, vốn dự kiến 100 tỉ đồng theo khung nguồn. Không tự gộp với dự án mới 2026."
+            ]
+          ],
+          "source": "TQ12, tr. 46, 48; đoạn liệt kê lặp tr. 46 được gộp một lần"
+        },
+        {
+          "id": "phuong-an-kcn",
+          "type": "table",
+          "head": [
+            "Nhóm phương án",
+            "Tên KCN",
+            "Diện tích dự kiến (ha)",
+            "Địa bàn theo nguồn",
+            "Trạng thái trong bảng"
+          ],
+          "rows": [
+            [
+              "Phân bổ theo QĐ326 ngày 09/3/2022",
+              "Long Bình An",
+              "170",
+              "Thành phố Tuyên Quang cũ",
+              "Đã thành lập"
+            ],
+            [
+              "Phân bổ theo QĐ326",
+              "Nhữ Khê – Đội Cấn, bám cao tốc Tuyên Quang – Phú Thọ",
+              "75",
+              "Thành phố Tuyên Quang và huyện Yên Sơn cũ",
+              "Thành lập mới"
+            ],
+            [
+              "Phân bổ theo QĐ326",
+              "Tam Đa",
+              "75",
+              "Huyện Sơn Dương cũ",
+              "Thành lập mới"
+            ],
+            [
+              "Dự kiến khi bổ sung chỉ tiêu/quy hoạch đất",
+              "Tân Long",
+              "Chưa nêu",
+              "Thành phố Tuyên Quang cũ",
+              "Thành lập mới"
+            ],
+            [
+              "Dự kiến khi bổ sung chỉ tiêu/quy hoạch đất",
+              "Nhữ Khê",
+              "Chưa nêu",
+              "Huyện Yên Sơn cũ",
+              "Thành lập mới"
+            ],
+            [
+              "Dự kiến khi bổ sung chỉ tiêu/quy hoạch đất",
+              "Nam Sơn Dương",
+              "Chưa nêu",
+              "Huyện Sơn Dương cũ",
+              "Thành lập mới"
+            ],
+            [
+              "Dự kiến khi bổ sung chỉ tiêu/quy hoạch đất",
+              "Thái Sơn – Thành Long",
+              "Chưa nêu",
+              "Huyện Hàm Yên cũ",
+              "Thành lập mới"
+            ]
+          ],
+          "source": "TQ12, tr. 47, Bảng 2"
+        },
+        {
+          "id": "gioi-han-kcn",
+          "type": "source_note",
+          "text": "Đoạn dẫn nói định hướng thành lập bốn KCN giai đoạn 2025–2030, nhưng bảng có nhiều nhóm và điều kiện khác nhau. Không cộng các dòng thành số KCN đã hoạt động. Quy mô, ranh giới phải xác định khi quy hoạch chi tiết và lập dự án. Vị trí ưu tiên gần cao tốc/quốc lộ, đầu mối thị trường/xuất nhập khẩu, nguồn lao động và hạ tầng điện, nước, giao thông đáp ứng sản xuất.",
+          "source": "TQ12, tr. 47"
+        },
+        {
+          "id": "quy-hoach-doi-chieu",
+          "type": "updated_evidence",
+          "title": "📄 Hồ sơ quy hoạch theo thời kì",
+          "text": "Hồ sơ Chính phủ xác nhận Quyết định 325/QĐ-TTg ngày 30/3/2023 phê duyệt Quy hoạch tỉnh Tuyên Quang 2021–2030, tầm nhìn 2050. Các phương án sách trích thuộc phạm vi tỉnh trước sắp xếp; hồ sơ này không chứng minh mọi dự án đã triển khai hoặc quy hoạch cũ chưa được điều chỉnh.",
+          "source_url": "https://chinhphu.vn/?docid=207685&pageid=27160",
+          "source_name": "Cục Thông tin và Truyền thông Chính phủ; Thủ tướng Chính phủ, QĐ325/QĐ-TTg, 2023",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "id": "du-an-2026",
+          "type": "updated_evidence",
+          "title": "🏭 Dẫn chứng mới: khởi công, chưa phải vận hành",
+          "text": "Cổng Đảng bộ tỉnh ngày 29/10/2026 đưa tin khởi công nhà máy chế biến gỗ xuất khẩu của Sao Việt tại KCN Long Bình An, phường Bình Thuận: đất 4,15 ha, vốn đầu tư 180 tỉ đồng. Các công suất nêu là thiết kế, hiệu quả việc làm là kì vọng khi hoàn thành. Đây là hồ sơ dự án mới; không dùng để âm thầm sửa số 6,15 ha/100 tỉ của tư liệu 2023.",
+          "source_url": "https://tuyenquang.dcs.vn/tin/trong-tinh/khoi-cong-xay-dung-nha-may-che-bien-go-xuat-khau",
+          "source_name": "Cổng thông tin điện tử Đảng bộ tỉnh Tuyên Quang, 29/10/2026",
+          "checked_at": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "cum-cong-nghiep",
+      "title": "7. Cụm công nghiệp và phương án phát triển",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "san-xuat-giay",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq12-49-1.svg",
+              "caption": "Hình 3.6: sản xuất giày tại cụm công nghiệp Phúc Ứng trong nguồn; địa bàn Phúc Ứng nay thuộc xã Sơn Dương.",
+              "source": "TQ12",
+              "pdf": 49,
+              "bbox": [
+                256.9,
+                413.4,
+                490.7,
+                569.4
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "thuc-trang-ccn",
+          "type": "table",
+          "head": [
+            "Cụm",
+            "Tình hình, định hướng nguồn đến 2023"
+          ],
+          "rows": [
+            [
+              "Phúc Ứng",
+              "12 dự án, tổng mức đầu tư trên 1.100 tỉ đồng, lấp đầy 82,5%; chế biến/chế tạo, hỗ trợ, vật liệu, thiết bị điện/điện tử, bao bì và ngành khác."
+            ],
+            [
+              "An Thịnh",
+              "Tám dự án; riêng 2022 hai dự án đi vào sản xuất, lấp đầy trên 60%; chế biến gỗ/nông sản, cơ khí, lắp ráp, vật liệu và ngành khác."
+            ],
+            [
+              "Thắng Quân",
+              "58,1 ha; sơ/chế biến gỗ, đồ gỗ, hỗ trợ ngành gỗ; liên kết vùng nguyên liệu khu vực Yên Sơn, Chiêm Hóa, Hàm Yên cũ."
+            ],
+            [
+              "Tân Thành",
+              "Định hướng chế biến nông sản, thực phẩm, gỗ, vật liệu xây dựng và ngành khác."
+            ]
+          ],
+          "source": "TQ12, tr. 48–49"
+        },
+        {
+          "id": "sau-cum-khong-dong-nghia",
+          "type": "source_note",
+          "text": "Nguồn khái quát sáu CCN, song phân loại bốn đã thành lập, một đã thành lập dự kiến mở rộng, một nghiên cứu trên quy hoạch KCN cũ. Vì trạng thái khác nhau, không viết sáu cụm đều đang vận hành. Phương án đến 2030 là 24 cụm gồm 18 mới; không là kiểm kê hiện tại.",
+          "source": "TQ12, tr. 48–49"
+        },
+        {
+          "id": "phuong-an-ccn-hien-co",
+          "type": "table",
+          "head": [
+            "Nhóm trong Bảng 3 quy hoạch",
+            "Tên CCN",
+            "Diện tích dự kiến (ha)"
+          ],
+          "rows": [
+            [
+              "Đã thành lập",
+              "Phúc Ứng",
+              "75,0"
+            ],
+            [
+              "Đã thành lập",
+              "Tân Thành",
+              "72,2"
+            ],
+            [
+              "Đã thành lập",
+              "An Thịnh",
+              "75,0"
+            ],
+            [
+              "Đã thành lập",
+              "Khuôn Phươn",
+              "20,0"
+            ],
+            [
+              "Đã thành lập, dự kiến mở rộng",
+              "Thắng Quân",
+              "58,1"
+            ],
+            [
+              "Nghiên cứu trên quy hoạch KCN cũ",
+              "Sơn Nam",
+              "50,0"
+            ]
+          ],
+          "source": "TQ12, tr. 49, Bảng 3 quy hoạch"
+        },
+        {
+          "id": "phuong-an-ccn-moi",
+          "type": "table",
+          "head": [
+            "Số thứ tự",
+            "Tên CCN thành lập mới theo phương án",
+            "Diện tích dự kiến (ha)"
+          ],
+          "rows": [
+            [
+              "1",
+              "An Hòa – Long Bình An",
+              "75,0"
+            ],
+            [
+              "2",
+              "Thái Long – Lưỡng Vượng",
+              "50,0"
+            ],
+            [
+              "3",
+              "Nhữ Khê",
+              "40,0"
+            ],
+            [
+              "4",
+              "Yên Sơn",
+              "53,0"
+            ],
+            [
+              "5",
+              "Trung Môn",
+              "30,0"
+            ],
+            [
+              "6",
+              "Phú Thịnh",
+              "35,0"
+            ],
+            [
+              "7",
+              "Xuân Vân",
+              "50,0"
+            ],
+            [
+              "8",
+              "Ninh Lai – Thiện Kế",
+              "75,0"
+            ],
+            [
+              "9",
+              "Phúc Ứng 2",
+              "60,0"
+            ],
+            [
+              "10",
+              "Phúc Ứng 3",
+              "40,0"
+            ],
+            [
+              "11",
+              "Tam Đa",
+              "75,0"
+            ],
+            [
+              "12",
+              "Trung Hòa",
+              "25,0"
+            ],
+            [
+              "13",
+              "Xuân Quang",
+              "20,0"
+            ],
+            [
+              "14",
+              "Yên Nguyên",
+              "30,0"
+            ],
+            [
+              "15",
+              "Đức Ninh",
+              "25,0"
+            ],
+            [
+              "16",
+              "Thái Sơn",
+              "30,0"
+            ],
+            [
+              "17",
+              "Phúc Sơn 1",
+              "30,0"
+            ],
+            [
+              "18",
+              "Phúc Sơn 2",
+              "20,0"
+            ]
+          ],
+          "source": "TQ12, tr. 49–50, Bảng 3 quy hoạch"
+        },
+        {
+          "id": "dinh-huong-xanh",
+          "type": "p",
+          "text": "Định hướng của nguồn nhấn mạnh khu/cụm xanh, sinh thái, thông minh, có chọn lọc ngành, ưu tiên công nghệ cao và kiểm soát ô nhiễm; liên kết hạ tầng đô thị, dịch vụ, giao thông, công nghiệp hỗ trợ. Diện tích từng cụm chỉ xác định chính xác khi quy hoạch chi tiết. Cần phân biệt mục tiêu với kết quả môi trường đã đo.",
+          "source": "TQ12, tr. 49–50"
+        },
+        {
+          "id": "hoi-cong-nghiep",
+          "type": "question",
+          "text": "Đọc phần công nghiệp và các bảng phương án: trình bày vai trò, thực trạng khu/cụm công nghiệp của tỉnh theo nguồn; lấy ví dụ, ghi rõ dự án vận hành, thẩm định, khởi công hoặc mới trong quy hoạch.",
+          "source": "TQ12, tr. 50"
+        }
+      ]
+    },
+    {
+      "id": "luyen-tap-nguon",
+      "title": "8. Phân tích vai trò và phân bố",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "luyen-tap-vai-tro",
+          "type": "question",
+          "text": "Trong phương hướng quy hoạch, phát triển khu/cụm và thu hút chế biến/chế tạo thể hiện vai trò gì? Nêu ví dụ minh họa mối liên hệ nguyên liệu – sản xuất – việc làm – thị trường, cùng điều kiện hạ tầng và môi trường.",
+          "source": "TQ12, tr. 50, luyện tập 1"
+        },
+        {
+          "id": "phan-bo-trang-trai-2022",
+          "type": "table",
+          "head": [
+            "Đơn vị thống kê năm 2022",
+            "Tổng",
+            "Trồng trọt",
+            "Chăn nuôi",
+            "Khác"
+          ],
+          "rows": [
+            [
+              "Tổng trong bảng",
+              "335",
+              "182",
+              "111",
+              "42"
+            ],
+            [
+              "Na Hang",
+              "2",
+              "1",
+              "0",
+              "1"
+            ],
+            [
+              "Chiêm Hóa",
+              "18",
+              "3",
+              "9",
+              "6"
+            ],
+            [
+              "Hàm Yên",
+              "144",
+              "134",
+              "6",
+              "4"
+            ],
+            [
+              "Yên Sơn",
+              "81",
+              "44",
+              "12",
+              "25"
+            ],
+            [
+              "Sơn Dương",
+              "90",
+              "0",
+              "84",
+              "6"
+            ]
+          ],
+          "source": "TQ12, tr. 51; Bảng 3 về trang trại (trùng số với bảng CCN); Niên giám thống kê tỉnh Tuyên Quang 2022"
+        },
+        {
+          "id": "luyen-tap-phan-bo",
+          "type": "question",
+          "text": "Nhận xét phân bố trang trại theo tổng, cơ cấu và chênh lệch giữa năm đơn vị trong bảng 2022. Nêu nơi tập trung trồng trọt, chăn nuôi; sử dụng số và tỉ trọng phù hợp. Giá trị 0 chỉ nói loại hình được thống kê, không khẳng định địa bàn không có mọi hoạt động trồng trọt. Không lấy chênh lệch 378 năm 2020 và 335 trong bảng 2022 để kết luận xu hướng khi chưa kiểm tra phạm vi, tiêu chí.",
+          "source": "TQ12, tr. 50–51, luyện tập 2"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "9. Lập kế hoạch trải nghiệm một mô hình",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "ke-hoach-trai-nghiem",
+          "type": "question",
+          "text": "Lập kế hoạch tham quan một trang trại, vùng sản xuất, khu hoặc cụm công nghiệp tại địa phương. Xác định mục tiêu, cơ sở được phép đón đoàn, nguồn giới thiệu, địa chỉ hiện nay đã kiểm tra, nội dung quan sát, câu hỏi, phân công, thời gian, kinh phí và sản phẩm báo cáo. Có thể dùng hồ sơ công khai thay tham quan khi chưa được cơ sở chấp thuận.",
+          "source": "TQ12, tr. 51"
+        },
+        {
+          "id": "quan-sat-va-bao-cao",
+          "type": "question",
+          "text": "Trong kế hoạch, dự kiến tìm hiểu quy mô, đầu vào, kĩ thuật, liên kết thị trường, nghề nghiệp và môi trường. Tuân thủ an toàn, vệ sinh dịch tễ, không vào khu máy móc/chăn nuôi bị hạn chế; ghi hình có phép. Ghi số liệu và thời điểm thực tế, phân biệt kế hoạch với kết quả, không tạo ảnh hoặc chuyến đi giả.",
+          "source": "TQ12, tr. 51, triển khai nhiệm vụ vận dụng"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "lt12-match",
+      "type": "match",
+      "q": "Ghép hình thức với nhóm trong sơ đồ mở đầu.",
+      "items": [
+        "Trang trại",
+        "Vùng chuyên canh",
+        "Khu công nghiệp",
+        "Trung tâm công nghiệp"
+      ],
+      "choices": [
+        "Nông nghiệp",
+        "Công nghiệp"
+      ],
+      "answer": [
+        "0",
+        "0",
+        "1",
+        "1"
+      ],
+      "source": "TQ12, tr. 39",
+      "explain": "Hai hình thức đầu thuộc nông nghiệp, hai hình thức sau thuộc công nghiệp trong sơ đồ."
+    },
+    {
+      "id": "lt12-so-lieu",
+      "type": "single",
+      "q": "Trong bảng phân bố 2022, đơn vị nào có nhiều trang trại trồng trọt nhất?",
+      "options": [
+        "Hàm Yên: 134",
+        "Sơn Dương: 0",
+        "Na Hang: 1",
+        "Chiêm Hóa: 3"
+      ],
+      "answer": 0,
+      "source": "TQ12, tr. 51, bảng trang trại",
+      "explain": "So cột trồng trọt trong cùng bảng và phạm vi lịch sử; Hàm Yên có 134, không là số của xã Hàm Yên hiện nay."
+    },
+    {
+      "id": "lt12-tf",
+      "type": "tf",
+      "q": "Đánh giá cách đọc dữ liệu.",
+      "items": [
+        "Diện tích dự kiến trong quy hoạch luôn bằng diện tích đã xây dựng.",
+        "Lao động một công ty trong cụm có thể nằm trong tổng lao động cụm.",
+        "Doanh thu và lợi nhuận là hai chỉ tiêu khác nhau."
+      ],
+      "answer": [
+        "false",
+        "true",
+        "true"
+      ],
+      "source": "TQ12, tr. 40–50",
+      "explain": "Tách kế hoạch khỏi kết quả, tránh cộng trùng và nhầm chỉ tiêu."
+    },
+    {
+      "id": "lt12-multiple",
+      "type": "multiple",
+      "q": "Các điều kiện nào giúp tổ chức lãnh thổ sản xuất hiệu quả?",
+      "options": [
+        "Liên kết nguyên liệu, chế biến, thị trường",
+        "Hạ tầng và lao động phù hợp",
+        "Bỏ qua chất thải để giảm chi phí",
+        "Quản lí chất lượng và truy xuất"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "source": "TQ12, tr. 40–50",
+      "explain": "Liên kết, hạ tầng, chất lượng cần đi cùng kiểm soát tác động môi trường."
+    },
+    {
+      "id": "lt12-anh",
+      "type": "single",
+      "q": "Ảnh vùng rau an toàn minh họa điều gì trong bài?",
+      "image": "assets/tq12-45-1.svg",
+      "options": [
+        "Một vùng sản xuất tập trung theo tư liệu",
+        "Toàn bộ diện tích rau của tỉnh mới",
+        "Chứng nhận hiện tại cho mọi hộ"
+      ],
+      "answer": 0,
+      "source": "TQ12, tr. 44, Hình 3.3",
+      "explain": "Ảnh minh họa địa điểm và hoạt động của nguồn, không thay kiểm kê hay chứng nhận hiện tại."
+    },
+    {
+      "id": "lt12-trang-thai",
+      "type": "single",
+      "q": "Bản tin ngày 29/10/2026 nói dự án khởi công. Nên diễn đạt thế nào?",
+      "options": [
+        "Dự án đã đạt toàn bộ sản lượng thiết kế",
+        "Dự án khởi công, hiệu quả vận hành còn là kì vọng",
+        "Vốn dự kiến chính là doanh thu đã thu"
+      ],
+      "answer": 1,
+      "source": "Hộp dẫn chứng mới; Cổng Đảng bộ tỉnh Tuyên Quang 29/10/2026",
+      "explain": "Khởi công khác hoàn thành/vận hành; vốn và công suất không là doanh thu hoặc sản lượng đã thực hiện."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ phân tích và kế hoạch trải nghiệm sản xuất",
+    "prompt": "Nộp bảng phân loại, phân tích vai trò/phân bố kèm nguồn, kì và phạm vi; kế hoạch trải nghiệm một hình thức tổ chức lãnh thổ với câu hỏi, điều kiện, phân công, an toàn và sản phẩm dự kiến. Nếu đã thực hiện, nộp ghi chép thực và phản hồi có phép; không bắt buộc công khai dữ liệu kinh doanh hoặc cá nhân.",
+    "source": "TQ12, tr. 39, 44, 50–51",
+    "rubric": "Giáo viên đánh giá: phân biệt các hình thức; liên hệ vai trò với ví dụ đủ điều kiện; đọc đúng năm, đơn vị và quy hoạch/kết quả; giữ 24 dòng cụm và trạng thái, không cộng trùng; nhận xét số liệu có căn cứ; kế hoạch khả thi, được cho phép, an toàn và tôn trọng thông tin. Không AI tự chấm câu mở; tự luyện không là điểm chính thức."
+  },
+  "hero": {
+    "path": "assets/tq12-47-1.svg",
+    "caption": "Hình 3.4: khu công nghiệp Long Bình An trong tư liệu, địa bàn Đội Cấn nay thuộc phường Bình Thuận.",
+    "source": "TQ12",
+    "pdf": 47,
+    "bbox": [
+      231.8,
+      155.1,
+      485.6,
+      315.1
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Mục tiêu",
+      "target": "muc-tieu-lanh-tho",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Mở đầu6thẻ/2câu",
+      "target": "sap-xep-hinh-thuc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Vai trò nông nghiệp và4ví dụ",
+      "target": "vi-du-hieu-qua",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Bảng1trang trại2020",
+      "target": "trang-trai-2020",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Mô hình trồng trọt/chăn nuôi/tổng hợp",
+      "target": "trang-trai-tieu-bieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Hình3.1/3.2",
+      "target": "anh-trang-trai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Emcóbiết3F",
+      "target": "ba-f",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Chứng nhận2023/giải pháp",
+      "target": "ung-dung-va-chung-nhan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Hạn chế",
+      "target": "han-che-trang-trai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Vùng chuyên canh,câycómúi,bưởi,chè,venđô",
+      "target": "vung-san-pham",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Hình3.3",
+      "target": "rau-an-toan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Câu hỏi nông nghiệp",
+      "target": "hoi-nong-nghiep",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Vai trò công nghiệp vàvídụ",
+      "target": "vi-du-cong-nghiep",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "LongBìnhAn,Hình3.4/3.5",
+      "target": "long-binh-an-2023",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Ba dự án/khung mới2023",
+      "target": "du-an-nguon",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Bảng2KCN7dòng/điềukiện",
+      "target": "phuong-an-kcn",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Vịtríhạtầng/giớihạn",
+      "target": "gioi-han-kcn",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "CCN4vídụ,Hình3.6",
+      "target": "thuc-trang-ccn",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Bảng3CCN6dòngcũ",
+      "target": "phuong-an-ccn-hien-co",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Bảng3CCN18dòngmới",
+      "target": "phuong-an-ccn-moi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Địnhhướngxanh/diệntích",
+      "target": "dinh-huong-xanh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Câu hỏi công nghiệp",
+      "target": "hoi-cong-nghiep",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Luyện tập1phươnghướng",
+      "target": "luyen-tap-vai-tro",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Luyện tập2bảng2022đủ6dòng",
+      "target": "luyen-tap-phan-bo",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.3",
+      "source_activity": "Vận dụngkếhoạch",
+      "target": "ke-hoach-trai-nghiem",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Đọc toàn TQ12.3 PDF40–52, scan41/43/45/48/50/51/52; giữ6ảnh,4bảng nguồn (bảngCCN2trang),25nhóm nội dung/hoạt động và6câu tự luyện. Không chép nguyên trang; bảng quy hoạch đủ7KCN,6CCNcũ/nghiêncứu và18CCNmới, bảng335trangtrại đủ5địabàn vàtổng.",
+    "OCR mất Th sửa theo scan: Phúc Thịnh, Đông Thọ, Thắng Quân, An Thịnh, Tân Thành, Ngọc Thúy, Thiện Kế… Tên KCN/CCN giữ tên phương án, không thay bằng tên xã. BảngCCN và bảngtrangtrại cùng số3 giữnhãn phânbiệt.",
+    "3F không tự là tiêu chuẩn quốc tế tiên tiến nhất/chứng nhận; ví dụ doanh thu/lãi thiếu kì và điều kiện phải ghi giới hạn. 6CCN gồmtrạngthái khác, bốnKCNđịnhhướng khác7dòngphươngán, không tự tính sốđã hoạt động. Diệntíchquyhoạch/dựkiến/côngsuấtthiếtkế không làkếtquả.",
+    "Đọc hồsơ325/2023 xác nhận thời kì quy hoạch, NQ1684 đối chiếu địa bàn và bản tin khởi công29/10/2026; không đồng nhất dự án2026 với vốn/đất2023, không suy cấp huyện cũthành xã mới. Không có bản đồ/ranh giới giả, không coi thamquanđã thực hiện."
+  ]
+}

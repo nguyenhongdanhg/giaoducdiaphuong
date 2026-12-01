@@ -1,0 +1,66 @@
+{
+  "questions": [
+    {
+      "id": "quiz-phan-biet",
+      "type": "single",
+      "q": "Số 193 trong tư liệu năm 2023 chỉ điều gì?",
+      "options": [
+        "Đơn vị hành chính cấp xã ở Hà Giang theo địa giới lúc đó",
+        "Số làng nghề trong tỉnh mới",
+        "Số thôn và tổ dân phố"
+      ],
+      "answer": 0,
+      "source": "HG11, tr. 8",
+      "explain": "Số 193 gồm phường, thị trấn và xã theo thống kê năm 2023."
+    },
+    {
+      "id": "quiz-loai-hinh",
+      "type": "multiple",
+      "q": "Sách dùng những tiêu chí nào để nhận diện loại hình làng?",
+      "options": [
+        "Huyết thống, dân tộc",
+        "Địa vực cư trú",
+        "Nghề nghiệp, sở thích",
+        "Một thứ tự xếp hạng chung"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG11, tr. 11–12",
+      "explain": "Có thể phân tích một làng theo nhiều tiêu chí cùng lúc."
+    },
+    {
+      "id": "quiz-xu-ly-tu-lieu",
+      "type": "tf",
+      "q": "Đánh giá cách đọc nguồn.",
+      "items": [
+        "Mốc của hai tư liệu giải thích các quá trình khác nhau.",
+        "Số liệu năm 2023 áp dụng nguyên cho tỉnh Tuyên Quang hiện nay.",
+        "Hương ước gắn với việc tự quản của cộng đồng."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "true"
+      ],
+      "source": "HG11, tr. 8–10, 13",
+      "explain": "Giữ phạm vi và thời điểm khi giải thích số liệu, lịch sử và vai trò cộng đồng."
+    },
+    {
+      "id": "quiz-doc-anh",
+      "type": "single",
+      "q": "Dựa vào chú thích, ảnh do Chu Việt Bắc chụp ghi lại cộng đồng nào?",
+      "options": [
+        "Làng người La Chí ở thôn Na Léng",
+        "Làng người Mông trên Cao nguyên đá Đồng Văn",
+        "Một mô hình trồng cây trong nhà màng"
+      ],
+      "answer": 0,
+      "source": "HG11, tr. 11, hình 1.2",
+      "explain": "Chú thích ảnh chỉ rõ thôn Na Léng và tác giả; vị trí hành chính nay được ghi ở ô đối chiếu.",
+      "image": "assets/hg11-11-1.svg"
+    }
+  ]
+}

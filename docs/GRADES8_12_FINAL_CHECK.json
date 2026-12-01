@@ -1,0 +1,520 @@
+{
+  "date": "2026-12-01",
+  "branch": "bien-tap-gddp-lop-10-12",
+  "base_sha": "0460f8d4f7123075e0a8dab41f2f38cdcedc8aaf",
+  "status": "technical_pilot_complete",
+  "grades": {
+    "8": {
+      "lessons": 16,
+      "source_units": 20,
+      "figures_excluding_legacy_climate_sample": 151,
+      "practice_excluding_legacy_climate_sample": 59,
+      "source_activity_groups_excluding_legacy_climate_sample": 164
+    },
+    "9": {
+      "lessons": 13,
+      "source_units": 17,
+      "figures_excluding_legacy_climate_sample": 139,
+      "practice_excluding_legacy_climate_sample": 56,
+      "source_activity_groups_excluding_legacy_climate_sample": 130
+    },
+    "10": {
+      "lessons": 9,
+      "source_units": 15,
+      "figures_excluding_legacy_climate_sample": 110,
+      "practice_excluding_legacy_climate_sample": 38,
+      "source_activity_groups_excluding_legacy_climate_sample": 138
+    },
+    "11": {
+      "lessons": 9,
+      "source_units": 13,
+      "figures_excluding_legacy_climate_sample": 114,
+      "practice_excluding_legacy_climate_sample": 40,
+      "source_activity_groups_excluding_legacy_climate_sample": 175
+    },
+    "12": {
+      "lessons": 10,
+      "source_units": 14,
+      "figures_excluding_legacy_climate_sample": 65,
+      "practice_excluding_legacy_climate_sample": 50,
+      "source_activity_groups_excluding_legacy_climate_sample": 221
+    }
+  },
+  "total_lessons": 57,
+  "total_source_units": 79,
+  "decoded_curated_figures": 579,
+  "tests": [
+    {
+      "test": "grade8_pilot_test.php",
+      "exit": 0,
+      "output": "PASS grade8 technical pilot:20 units,151 crops,59 questions\n"
+    },
+    {
+      "test": "grade9_pilot_test.php",
+      "exit": 0,
+      "output": "PASS grade9 technical pilot:17 units,139 crops,56 questions\n"
+    },
+    {
+      "test": "grade10_pilot_test.php",
+      "exit": 0,
+      "output": "PASS grade 10 technical pilot: 9 lessons, 15 units, 110 crops, 38 questions\n"
+    },
+    {
+      "test": "grade11_pilot_test.php",
+      "exit": 0,
+      "output": "PASS grade 11: 13/13 source units covered\n"
+    },
+    {
+      "test": "grade11_final_units_test.php",
+      "exit": 0,
+      "output": "PASS grade 11: 13/13 source units covered\nPASS l11-binh-dang-gioi final-unit content, crop, answer and payload checks\nPASS l11-nong-nghiep-xanh final-unit content, crop, answer and payload checks\n"
+    },
+    {
+      "test": "grade12_additional_test.php",
+      "exit": 0,
+      "output": "PASS grade 12 additional lesson: 14/14 source units, sample preserved, technical coverage gate complete\n"
+    },
+    {
+      "test": "grade12_literature_test.php",
+      "exit": 0,
+      "output": "PASS grade12 literature: 2 units, 3 source crops, 18 reading questions, 47 activity mappings, varied practice and teacher submission\n"
+    },
+    {
+      "test": "grade12_economy_test.php",
+      "exit": 0,
+      "output": "PASS l12-cac-nganh-dich-vu source, crop, activity, answer and teacher submission checks\nPASS l12-dinh-huong-kinh-te source, crop, activity, answer and teacher submission checks\n"
+    },
+    {
+      "test": "grade12_career_test.php",
+      "exit": 0,
+      "output": "PASS grade12 career: source pair, complete tools/tables, 3 crops, 30 activity targets, varied practice and teacher assessment\n"
+    },
+    {
+      "test": "grade12_welfare_test.php",
+      "exit": 0,
+      "output": "PASS grade12 welfare: source pair,13crops,31activities,all scenarios,limits,practice and teacher assessment\n"
+    },
+    {
+      "test": "grade12_final_units_test.php",
+      "exit": 0,
+      "output": "PASS l12-truyen-thong-tot-dep: 17 crops, 24 activities, varied answers, teacher submission\nPASS l12-to-chuc-lanh-tho-kinh-te: 6 crops, 25 activities, varied answers, teacher submission\n"
+    },
+    {
+      "test": "grade12_release_test.php",
+      "exit": 0,
+      "output": "PASS grade12:10lessons,14/14units,65curated figures,50questions; original climate ID/renderer preserved; boundaries exclude glossary/credits\n"
+    },
+    {
+      "test": "learning_test.php",
+      "exit": 0,
+      "output": "PASS original preservation, grade routing, exact grading, input validation and lesson version\n"
+    },
+    {
+      "test": "topic_structure_test.php",
+      "exit": 0,
+      "output": "PASS common topics, distinct child groups, 133 original source groups and original reader protection\n"
+    }
+  ],
+  "structured_renders": [
+    {
+      "key": "l8-nhac-cu-truyen-thong",
+      "grade": 8,
+      "ids": 64,
+      "source_activities": 7,
+      "clean": true
+    },
+    {
+      "key": "l8-phong-tuc-tap-quan",
+      "grade": 8,
+      "ids": 66,
+      "source_activities": 7,
+      "clean": true
+    },
+    {
+      "key": "l8-hoa-van-trang-phuc",
+      "grade": 8,
+      "ids": 71,
+      "source_activities": 7,
+      "clean": true
+    },
+    {
+      "key": "l8-lich-su-the-ki-xvi-1918",
+      "grade": 8,
+      "ids": 109,
+      "source_activities": 18,
+      "clean": true
+    },
+    {
+      "key": "l8-nhan-vat-lich-su",
+      "grade": 8,
+      "ids": 83,
+      "source_activities": 11,
+      "clean": true
+    },
+    {
+      "key": "l8-ca-khuc-que-huong",
+      "grade": 8,
+      "ids": 80,
+      "source_activities": 13,
+      "clean": true
+    },
+    {
+      "key": "l8-tu-nhien-tai-nguyen",
+      "grade": 8,
+      "ids": 85,
+      "source_activities": 11,
+      "clean": true
+    },
+    {
+      "key": "l8-truyen-thong-du-lich",
+      "grade": 8,
+      "ids": 64,
+      "source_activities": 7,
+      "clean": true
+    },
+    {
+      "key": "l8-nong-lam-thuy-san",
+      "grade": 8,
+      "ids": 86,
+      "source_activities": 9,
+      "clean": true
+    },
+    {
+      "key": "l8-cong-nghiep",
+      "grade": 8,
+      "ids": 67,
+      "source_activities": 6,
+      "clean": true
+    },
+    {
+      "key": "l8-cay-lau-nam-trai-nghiem",
+      "grade": 8,
+      "ids": 88,
+      "source_activities": 12,
+      "clean": true
+    },
+    {
+      "key": "l8-lao-dong-dao-tao",
+      "grade": 8,
+      "ids": 62,
+      "source_activities": 6,
+      "clean": true
+    },
+    {
+      "key": "l8-phong-tranh-te-nan",
+      "grade": 8,
+      "ids": 74,
+      "source_activities": 10,
+      "clean": true
+    },
+    {
+      "key": "l8-truyen-thong-doan-ket",
+      "grade": 8,
+      "ids": 103,
+      "source_activities": 18,
+      "clean": true
+    },
+    {
+      "key": "l8-khi-hau-thien-tai",
+      "grade": 8,
+      "ids": 86,
+      "source_activities": 12,
+      "clean": true
+    },
+    {
+      "key": "l8-bao-ve-moi-truong",
+      "grade": 8,
+      "ids": 76,
+      "source_activities": 10,
+      "clean": true
+    },
+    {
+      "key": "l9-ngon-ngu-dan-toc",
+      "grade": 9,
+      "ids": 76,
+      "source_activities": 6,
+      "clean": true
+    },
+    {
+      "key": "l9-di-san-phi-vat-the",
+      "grade": 9,
+      "ids": 74,
+      "source_activities": 8,
+      "clean": true
+    },
+    {
+      "key": "l9-thuong-mai-giao-thong-du-lich",
+      "grade": 9,
+      "ids": 88,
+      "source_activities": 7,
+      "clean": true
+    },
+    {
+      "key": "l9-cong-nghiep-che-bien-go",
+      "grade": 9,
+      "ids": 70,
+      "source_activities": 7,
+      "clean": true
+    },
+    {
+      "key": "l9-co-so-dao-tao-huong-nghiep",
+      "grade": 9,
+      "ids": 89,
+      "source_activities": 9,
+      "clean": true
+    },
+    {
+      "key": "l9-doan-ket-doi-song-van-hoa",
+      "grade": 9,
+      "ids": 61,
+      "source_activities": 7,
+      "clean": true
+    },
+    {
+      "key": "l9-tri-an-nguoi-co-cong",
+      "grade": 9,
+      "ids": 60,
+      "source_activities": 6,
+      "clean": true
+    },
+    {
+      "key": "l9-phong-chong-mua-ban-nguoi",
+      "grade": 9,
+      "ids": 64,
+      "source_activities": 7,
+      "clean": true
+    },
+    {
+      "key": "l9-bao-ve-moi-truong",
+      "grade": 9,
+      "ids": 64,
+      "source_activities": 5,
+      "clean": true
+    },
+    {
+      "key": "l9-dan-cu-lao-dong-do-thi",
+      "grade": 9,
+      "ids": 88,
+      "source_activities": 11,
+      "clean": true
+    },
+    {
+      "key": "l9-dia-li-kinh-te",
+      "grade": 9,
+      "ids": 112,
+      "source_activities": 15,
+      "clean": true
+    },
+    {
+      "key": "l9-van-hoc-hien-dai",
+      "grade": 9,
+      "ids": 82,
+      "source_activities": 12,
+      "clean": true
+    },
+    {
+      "key": "l9-lich-su-que-huong",
+      "grade": 9,
+      "ids": 148,
+      "source_activities": 30,
+      "clean": true
+    },
+    {
+      "key": "l10-kien-truc-truyen-thong",
+      "grade": 10,
+      "ids": 70,
+      "source_activities": 7,
+      "clean": true
+    },
+    {
+      "key": "l10-tieu-chi-phat-trien-kinh-te",
+      "grade": 10,
+      "ids": 61,
+      "source_activities": 6,
+      "clean": true
+    },
+    {
+      "key": "l10-lao-dong-viec-lam",
+      "grade": 10,
+      "ids": 66,
+      "source_activities": 8,
+      "clean": true
+    },
+    {
+      "key": "l10-di-tich-danh-thang",
+      "grade": 10,
+      "ids": 132,
+      "source_activities": 22,
+      "clean": true
+    },
+    {
+      "key": "l10-van-hoc-dan-gian",
+      "grade": 10,
+      "ids": 112,
+      "source_activities": 26,
+      "clean": true
+    },
+    {
+      "key": "l10-bao-ton-canh-quan",
+      "grade": 10,
+      "ids": 91,
+      "source_activities": 14,
+      "clean": true
+    },
+    {
+      "key": "l10-nguon-luc-phat-trien",
+      "grade": 10,
+      "ids": 100,
+      "source_activities": 12,
+      "clean": true
+    },
+    {
+      "key": "l10-giao-duc-phap-luat",
+      "grade": 10,
+      "ids": 96,
+      "source_activities": 19,
+      "clean": true
+    },
+    {
+      "key": "l10-nghe-nghiep-dia-phuong",
+      "grade": 10,
+      "ids": 108,
+      "source_activities": 24,
+      "clean": true
+    },
+    {
+      "key": "l11-lang-xa",
+      "grade": 11,
+      "ids": 87,
+      "source_activities": 17,
+      "clean": true
+    },
+    {
+      "key": "l11-nghi-le-truyen-thong",
+      "grade": 11,
+      "ids": 86,
+      "source_activities": 13,
+      "clean": true
+    },
+    {
+      "key": "l11-bac-ho-voi-tuyen-quang",
+      "grade": 11,
+      "ids": 86,
+      "source_activities": 12,
+      "clean": true
+    },
+    {
+      "key": "l11-van-hoc-trung-dai",
+      "grade": 11,
+      "ids": 86,
+      "source_activities": 17,
+      "clean": true
+    },
+    {
+      "key": "l12-bac-ho-voi-ha-giang",
+      "grade": 12,
+      "ids": 82,
+      "source_activities": 12,
+      "clean": true
+    },
+    {
+      "key": "l11-kinh-te-hoi-nhap",
+      "grade": 11,
+      "ids": 105,
+      "source_activities": 19,
+      "clean": true
+    },
+    {
+      "key": "l11-phat-trien-du-lich",
+      "grade": 11,
+      "ids": 93,
+      "source_activities": 16,
+      "clean": true
+    },
+    {
+      "key": "l11-xu-huong-va-yeu-cau-nghe",
+      "grade": 11,
+      "ids": 87,
+      "source_activities": 16,
+      "clean": true
+    },
+    {
+      "key": "l11-binh-dang-gioi",
+      "grade": 11,
+      "ids": 114,
+      "source_activities": 32,
+      "clean": true
+    },
+    {
+      "key": "l11-nong-nghiep-xanh",
+      "grade": 11,
+      "ids": 101,
+      "source_activities": 33,
+      "clean": true
+    },
+    {
+      "key": "l12-doi-moi-hoi-nhap",
+      "grade": 12,
+      "ids": 76,
+      "source_activities": 12,
+      "clean": true
+    },
+    {
+      "key": "l12-van-hoc-hien-dai",
+      "grade": 12,
+      "ids": 152,
+      "source_activities": 47,
+      "clean": true
+    },
+    {
+      "key": "l12-cac-nganh-dich-vu",
+      "grade": 12,
+      "ids": 96,
+      "source_activities": 23,
+      "clean": true
+    },
+    {
+      "key": "l12-dinh-huong-kinh-te",
+      "grade": 12,
+      "ids": 78,
+      "source_activities": 17,
+      "clean": true
+    },
+    {
+      "key": "l12-lua-chon-nghe-nghiep",
+      "grade": 12,
+      "ids": 96,
+      "source_activities": 30,
+      "clean": true
+    },
+    {
+      "key": "l12-bao-hiem-an-sinh",
+      "grade": 12,
+      "ids": 103,
+      "source_activities": 31,
+      "clean": true
+    },
+    {
+      "key": "l12-truyen-thong-tot-dep",
+      "grade": 12,
+      "ids": 97,
+      "source_activities": 24,
+      "clean": true
+    },
+    {
+      "key": "l12-to-chuc-lanh-tho-kinh-te",
+      "grade": 12,
+      "ids": 86,
+      "source_activities": 25,
+      "clean": true
+    }
+  ],
+  "restored_regression_assets": "514 grade8–10 curated files SHA1 matched verified GitHub tree before tests.",
+  "sample_preservation": "Original l12-bdkh ID, renderer, seven-section data shape and source routing retained. No sample asset or content changes in this patch.",
+  "boundaries": "Reviewed manifest HG12.5 52–60,HG12.6 61–72,HG12.7 73–83,HG12.8 84–93,TQ12.6 70–78; excludes glossary/credits/covers without removing source-book pages.",
+  "limitations": [
+    "Technical pilot only; unresolved source inconsistencies remain visible and are not automatic answer keys. Professional pedagogical acceptance pending.",
+    "Original scans/HTML,accounts,MySQL and submission history untouched. No PDF/OCR/raw corpus in changes.",
+    "No verified main merge,cPanel deploy or live submission test. GitHub branch update does not establish hosting update."
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "lesson": "l12-dinh-huong-kinh-te",
+  "images": [
+    {
+      "path": "assets/hg12-55-1.svg",
+      "caption": "Hình 5.1. Cửa khẩu quốc tế Thanh Thủy trong tư liệu. Nguồn hình cuối sách: Báo Hà Giang điện tử.",
+      "source": "HG12",
+      "pdf": 55,
+      "bbox": [
+        248.7,
+        439.7,
+        490.5,
+        612.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-56-1.svg",
+      "caption": "Hình 5.2. Hội chợ việc làm tại địa bàn huyện Đồng Văn trước sắp xếp, thu hút đoàn viên, thanh niên. Nguồn hình cuối sách: Báo Hà Giang điện tử.",
+      "source": "HG12",
+      "pdf": 56,
+      "bbox": [
+        264.6,
+        456.3,
+        490.7,
+        623.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-59-1.svg",
+      "caption": "Hình 5.3. Ngoại khóa kết hợp chiếu tiểu phẩm tại trường học trên địa bàn huyện Yên Minh trước sắp xếp. Nguồn hình cuối sách: Báo Hà Giang điện tử.",
+      "source": "HG12",
+      "pdf": 59,
+      "bbox": [
+        98.8,
+        64.1,
+        452.1,
+        285.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-59-2.svg",
+      "caption": "Hình 5.4. Học sinh lớp 12 Trường THPT Xín Mần tham quan hướng nghiệp tại Trường Kinh tế và Quản trị Kinh doanh, Thái Nguyên; tên cơ sở theo chú thích nguồn. Nguồn hình cuối sách: Báo Hà Giang điện tử.",
+      "source": "HG12",
+      "pdf": 59,
+      "bbox": [
+        246.7,
+        328.4,
+        491.2,
+        502.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-60-1.svg",
+      "caption": "Hình 5.5. Hội nghị tư vấn hướng nghiệp tại Trường THPT Hoàng Su Phì theo tư liệu. Nguồn hình cuối sách: Trang TTĐT Sở Lao động – Thương binh và Xã hội tỉnh Hà Giang.",
+      "source": "HG12",
+      "pdf": 60,
+      "bbox": [
+        247.8,
+        151.1,
+        492,
+        276.2
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

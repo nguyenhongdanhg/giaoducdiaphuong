@@ -1,0 +1,622 @@
+{
+  "schema": 2,
+  "key": "l12-dinh-huong-kinh-te",
+  "grade": 12,
+  "title": "Định hướng kinh tế và cơ hội nghề nghiệp",
+  "topic_id": "L12-dinhhuongkinhte",
+  "category": "",
+  "subtitle": "Phân tích bối cảnh, mục tiêu quy hoạch theo kì và xây kế hoạch phát triển bản thân.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG12",
+      "unit": "HG12.5",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 12",
+      "pages": "52–60",
+      "pdf": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mục tiêu và câu hỏi mở",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu-kinh-te",
+          "type": "p",
+          "text": "Nêu thông tin bối cảnh thế giới, trong nước ảnh hưởng kinh tế – xã hội địa bàn Hà Giang; phân tích các định hướng đến 2030 trong tài liệu và hình thành ý tưởng nghề nghiệp, kế hoạch phát triển bản thân.",
+          "source": "HG12, tr. 52"
+        },
+        {
+          "id": "xanh-ban-sac",
+          "type": "question",
+          "text": "Em hiểu các từ xanh, bản sắc, bền vững, toàn diện trong mục tiêu phát triển như thế nào? Tìm ví dụ để phân biệt tăng trưởng, chất lượng sống, bảo tồn văn hóa và cơ hội tiếp cận.",
+          "source": "HG12, tr. 52, mở đầu"
+        },
+        {
+          "id": "pham-vi-quy-hoach",
+          "type": "source_note",
+          "text": "Bài đọc quy hoạch của tỉnh Hà Giang trước sắp xếp và bối cảnh khoảng 2020–2024. Định hướng, dự án, tổ chức và địa danh huyện được giữ theo thời kì nguồn; không đổi tên tỉnh trên toàn bộ chỉ tiêu thành quy hoạch tỉnh Tuyên Quang mới, không coi mục tiêu là kết quả đã đạt. Tình trạng pháp lí, dự án, nghề và tuyển sinh hiện nay phải đọc nguồn cập nhật tương ứng.",
+          "source": "HG12, tr. 52–60"
+        },
+        {
+          "id": "ho-so-quy-hoach",
+          "type": "updated_evidence",
+          "title": "📄 Đối chiếu văn bản gốc của mục tiêu",
+          "text": "Hồ sơ Chính phủ xác nhận Quyết định 1339/QĐ-TTg ban hành ngày 13/11/2023, phê duyệt Quy hoạch tỉnh Hà Giang thời kì 2021–2030, tầm nhìn 2050. Bài giữ đây là căn cứ của đoạn sách; không xác nhận toàn bộ nội dung tiếp tục là quy hoạch hiện hành sau sắp xếp.",
+          "source_url": "https://chinhphu.vn/?docid=208954&pageid=27160",
+          "source_name": "Thủ tướng Chính phủ; hồ sơ văn bản tại Cổng TTĐT Chính phủ",
+          "checked_at": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "boi-canh-the-gioi",
+      "title": "2. Bối cảnh thế giới: cơ hội và sức ép",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "boi-canh-quoc-te",
+          "type": "table",
+          "head": [
+            "Nhóm vấn đề theo tư liệu",
+            "Cơ chế ảnh hưởng để phân tích"
+          ],
+          "rows": [
+            [
+              "Phục hồi sau COVID-19, lạm phát và chính sách tiền tệ",
+              "Giá hàng hóa, năng lượng, lãi suất và điều chỉnh hỗ trợ tài khóa tác động chi phí sản xuất, vay vốn, tiêu dùng, đầu tư; cần giữ giai đoạn nguồn, không mô tả mọi nước cùng một chính sách."
+            ],
+            [
+              "Thương mại, đầu tư và địa chính trị",
+              "Đối tác phục hồi chậm, cầu yếu, bảo hộ, hạn chế xuất khẩu và xung đột có thể ảnh hưởng thị trường, chuỗi cung ứng, an ninh lương thực/năng lượng. Mức tác động cần bằng chứng cụ thể."
+            ],
+            [
+              "Biến đổi khí hậu",
+              "Thời tiết cực đoan, mưa lũ, hạn có thể gây thiệt hại sản xuất, giao thông, sinh kế; kết nối với yêu cầu thích ứng."
+            ],
+            [
+              "Chuyển đổi số và xanh",
+              "Kinh tế số, AI, tuần hoàn, công nghệ sạch, giảm phát thải, chuyển đổi năng lượng, tài chính xanh đặt yêu cầu năng lực và tiêu chuẩn mới, đồng thời mở thị trường."
+            ],
+            [
+              "Quy tắc thương mại, đầu tư mới",
+              "Nguồn nhắc thuế tối thiểu toàn cầu, cơ chế các-bon, cam kết khí hậu; cần văn bản và thời điểm áp dụng trước khi đưa ra hướng dẫn cho một doanh nghiệp."
+            ]
+          ],
+          "source": "HG12, tr. 52–54; nguồn sách dẫn Diễn đàn Kinh tế – Xã hội Việt Nam 2023"
+        },
+        {
+          "id": "dau-tu-nang-luong",
+          "type": "p",
+          "text": "Hộp thông tin nhấn mạnh xu hướng quan tâm đầu tư chuyển đổi năng lượng trong 2015–2023, gồm năng lượng tái tạo, hạ tầng năng lượng, công nghệ sạch và phát thải thấp. Nhận định tăng mạnh/cao nhất chưa kèm chuỗi, mẫu so sánh trong sách; giữ để đặt câu hỏi kiểm tra báo cáo, không suy là mọi dự án đều sinh lợi hoặc tất yếu được đầu tư.",
+          "source": "HG12, tr. 53, Em có biết"
+        },
+        {
+          "id": "co-hoi-thach-thuc",
+          "type": "question",
+          "text": "Chọn một thay đổi thế giới trong tư liệu; chỉ ra cơ hội, thách thức đối với một sản phẩm hoặc ngành ở địa phương. Tách điều nguồn xác nhận và suy luận của em, nêu dữ liệu cần bổ sung.",
+          "source": "HG12, tr. 56, câu hỏi bối cảnh"
+        }
+      ]
+    },
+    {
+      "id": "boi-canh-trong-nuoc",
+      "title": "3. Bối cảnh trong nước và điều kiện địa phương",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "trong-nuoc",
+          "type": "p",
+          "text": "Nguồn nhìn nhận chính sách hỗ trợ, ổn định chính trị – xã hội, các cân đối kinh tế và sự hồi phục Việt Nam như điều kiện thuận lợi. Năm 2024 được mô tả có phục hồi sản xuất công nghiệp, xuất khẩu và thu hút FDI. Cần phân biệt đánh giá tại thời điểm sách với báo cáo hiện tại, không dùng từ khẳng định chung thay các chỉ tiêu và căn cứ.",
+          "source": "HG12, tr. 54"
+        },
+        {
+          "id": "gdp-2024-doi-chieu",
+          "type": "updated_evidence",
+          "title": "📊 Đọc đúng kì và trạng thái GDP 2024",
+          "text": "Báo cáo kinh tế – xã hội quý IV và năm 2024 của cơ quan thống kê ghi GDP năm 2024 ước tăng 7,09%; quy mô theo giá hiện hành ước 11.511,9 nghìn tỉ đồng, tương đương 476,3 tỉ USD. Giữ đây là số cả nước, năm 2024, trạng thái ước của lần công bố; không là GRDP Hà Giang hay dữ liệu năm hiện tại.",
+          "source_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2025/01/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-iv-va-nam-2024/",
+          "source_name": "Tổng cục Thống kê, báo cáo quý IV và năm 2024, đăng 01/2025; lưu tại Cục Thống kê",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "id": "dieu-kien-ha-giang",
+          "type": "p",
+          "text": "Địa bàn Hà Giang có quy mô kinh tế còn nhỏ, sản phẩm đặc trưng, dư địa du lịch nhưng hạn chế kết nối và mặt bằng công nghiệp do địa hình núi. Nguồn xem đường bộ là kết nối chủ yếu; không biến mô tả hạn chế đường thủy, hàng không, đường sắt thành kết luận không có mọi hoạt động vận tải khác. Quy hoạch được đặt ra để tổ chức lại không gian, tạo động lực và lựa chọn đầu tư phù hợp.",
+          "source": "HG12, tr. 54"
+        },
+        {
+          "id": "boi-canh-tong-hop",
+          "type": "question",
+          "text": "Tóm tắt bối cảnh thế giới và trong nước tác động địa bàn Hà Giang theo thời điểm tư liệu. Dùng sơ đồ nguyên nhân – cơ chế – ngành chịu tác động; không chỉ liệt kê thuận lợi, khó khăn.",
+          "source": "HG12, tr. 56, câu hỏi 1"
+        }
+      ]
+    },
+    {
+      "id": "ba-dot-pha",
+      "title": "4. Ba hướng đột phá và sinh kế",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "dinh-huong-2030",
+          "type": "table",
+          "head": [
+            "Hướng trong đoạn nguồn",
+            "Nội dung",
+            "Vấn đề cần theo dõi"
+          ],
+          "rows": [
+            [
+              "Hạ tầng, biên giới, logistics",
+              "Kết nối giao thông đối ngoại, hạ tầng biên giới, cửa khẩu Thanh Thủy; cao tốc Tuyên Quang – Hà Giang nối Thanh Thủy và tuyến kết nối Hà Nội – Lào Cai với địa bàn Bắc Quang, nguồn nêu quy mô bốn làn",
+              "Quy hoạch, thiết kế, giai đoạn đầu tư và kết quả khác nhau; không nhận ảnh hoặc kế hoạch là hoàn thành."
+            ],
+            [
+              "Nông nghiệp – du lịch – bản sắc",
+              "Kết nối sản phẩm nông nghiệp, du lịch sinh thái, bền vững; đề cao homestay phù hợp cảnh quan thay xây khối nhà đồ sộ",
+              "Chất lượng sản phẩm, bảo tồn, môi trường và lợi ích cộng đồng; không hiểu mọi homestay tự nhiên đều bền vững."
+            ],
+            [
+              "Sinh kế và giảm nghèo",
+              "Tạo việc làm, nâng đời sống vật chất/tinh thần; đào tạo gắn việc làm tại địa phương và ngoài tỉnh, làm việc nước ngoài theo hợp đồng",
+              "Chất lượng đào tạo, điều kiện an toàn, hợp đồng và chi phí, nguyện vọng; không chỉ so lương quảng cáo."
+            ]
+          ],
+          "source": "HG12, tr. 55–56; ba hướng được sách khái quát, không tự gán là toàn bộ cấu trúc quyết định gốc"
+        },
+        {
+          "id": "cua-khau-thanh-thuy",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg12-55-1.svg",
+              "caption": "Hình 5.1. Cửa khẩu quốc tế Thanh Thủy trong tư liệu. Nguồn hình cuối sách: Báo Hà Giang điện tử.",
+              "source": "HG12",
+              "pdf": 55,
+              "bbox": [
+                248.7,
+                439.7,
+                490.5,
+                612.4
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "vi-du-xin-man",
+          "type": "p",
+          "text": "Hộp nguồn nêu hoạt động hợp tác ở phạm vi huyện Xín Mần trước sắp xếp với Trường Cao đẳng Than – Khoáng sản Việt Nam, hơn 400 người học nghề và làm tại doanh nghiệp thuộc Tập đoàn; thu nhập bình quân 20–30 triệu đồng/tháng, ví dụ thôn Táo Thượng, địa bàn Bản Ngò. Chưa rõ kì, mẫu khảo sát, thu nhập trước/sau khấu trừ và điều kiện công việc: không xem đây là cam kết lương hiện nay hoặc lời mời tuyển dụng.",
+          "source": "HG12, tr. 56"
+        },
+        {
+          "id": "ban-ngo-nay",
+          "type": "updated_evidence",
+          "title": "📍 Đối chiếu địa bàn của ví dụ sinh kế",
+          "text": "Địa bàn xã Bản Ngò trong ví dụ nay thuộc xã Pà Vầy Sủ theo khoản 101, Điều 1, Nghị quyết 1684 năm 2025. Chỉ xác định quan hệ địa bàn; không thay phạm vi thống kê cả huyện Xín Mần bằng một xã mới.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Ủy ban Thường vụ Quốc hội; Cổng TTĐT Chính phủ",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "id": "cac-dot-pha",
+          "type": "question",
+          "text": "Nêu ba hướng đột phá được đoạn sách lựa chọn từ bối cảnh Quy hoạch 2021–2030, tầm nhìn 2050. Giải thích liên hệ giữa hạ tầng, nông nghiệp – du lịch và sinh kế; đề xuất thông tin cần kiểm tra để biết mức thực hiện.",
+          "source": "HG12, tr. 56, câu hỏi 2"
+        }
+      ]
+    },
+    {
+      "id": "hoat-dong-huong-nghiep",
+      "title": "5. Kết nối nhà trường, tổ chức thanh niên và nơi làm việc",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "hoi-cho-viec-lam",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg12-56-1.svg",
+              "caption": "Hình 5.2. Hội chợ việc làm tại địa bàn huyện Đồng Văn trước sắp xếp, thu hút đoàn viên, thanh niên. Nguồn hình cuối sách: Báo Hà Giang điện tử.",
+              "source": "HG12",
+              "pdf": 56,
+              "bbox": [
+                264.6,
+                456.3,
+                490.7,
+                623.7
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "to-chuc-thanh-nien",
+          "type": "p",
+          "text": "Tư liệu mô tả tổ chức Đoàn phối hợp tư vấn, dạy nghề, giới thiệu việc làm tại xã, trường THPT và trung tâm GDNN – GDTX; chuyển giao khoa học kĩ thuật, hỗ trợ khởi nghiệp nông nghiệp công nghệ cao, sản phẩm đặc trưng và OCOP. Ví dụ Đồng Văn ghi 32 đoàn viên đi làm tại Quảng Ninh theo chương trình kí kết; đây là số trong ví dụ, chưa có kì chi tiết. Các huyện đoàn, phòng chuyên môn được nhắc là tổ chức theo thời điểm nguồn.",
+          "source": "HG12, tr. 56–57"
+        },
+        {
+          "id": "cau-hoi-doan",
+          "type": "question",
+          "text": "Kể hoạt động tăng cường định hướng nghề nghiệp cho học sinh, đoàn viên, thanh niên. Phân biệt cung cấp thông tin, trải nghiệm, đào tạo và tuyển dụng; chỉ ra ai có thể giúp xác minh thông tin.",
+          "source": "HG12, tr. 57"
+        },
+        {
+          "id": "trai-nghiem-truong",
+          "type": "p",
+          "text": "Các hoạt động gồm hướng nghiệp trong dạy học, ngoại khóa, tư vấn tuyển sinh, tham quan cơ sở vật chất tại trường trung cấp/cao đẳng/đại học, trò chuyện sinh viên, trải nghiệm giờ học và gặp giảng viên. Nguồn nhắc việc Cục Điện ảnh phối hợp phát hành Nơi chắp cánh ước mơ, Niềm vui trong lao động, Tình người thợ mỏ; chỉ giới thiệu tên, không giả có video phát được nếu chưa có tệp hoặc đường dẫn được phép.",
+          "source": "HG12, tr. 57–59"
+        },
+        {
+          "id": "trai-nghiem-nha-truong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg12-59-1.svg",
+              "caption": "Hình 5.3. Ngoại khóa kết hợp chiếu tiểu phẩm tại trường học trên địa bàn huyện Yên Minh trước sắp xếp. Nguồn hình cuối sách: Báo Hà Giang điện tử.",
+              "source": "HG12",
+              "pdf": 59,
+              "bbox": [
+                98.8,
+                64.1,
+                452.1,
+                285.8
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg12-59-2.svg",
+              "caption": "Hình 5.4. Học sinh lớp 12 Trường THPT Xín Mần tham quan hướng nghiệp tại Trường Kinh tế và Quản trị Kinh doanh, Thái Nguyên; tên cơ sở theo chú thích nguồn. Nguồn hình cuối sách: Báo Hà Giang điện tử.",
+              "source": "HG12",
+              "pdf": 59,
+              "bbox": [
+                246.7,
+                328.4,
+                491.2,
+                502.1
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "meo-vac-lung-chinh",
+          "type": "p",
+          "text": "Ví dụ ở phạm vi huyện Mèo Vạc trước sắp xếp đề cao định hướng theo năng lực, sở trường, nguyện vọng: hỗ trợ học tiếp hoặc học nghề, phối hợp gia đình và giáo viên, thông tin tuyển sinh hữu ích. Trường PTDTBT THCS Lũng Chinh được nêu lồng ghép hướng nghiệp, gợi ý cơ khí, sửa chữa ô tô – xe máy, may. Mốc “1 tiết/tuần” là mô tả nguồn, không khẳng định thời lượng chương trình hiện hành; không coi học nghề là lựa chọn do năng lực thấp hoặc hoàn cảnh dân tộc.",
+          "source": "HG12, tr. 58–59"
+        },
+        {
+          "id": "cau-hoi-trai-nghiem",
+          "type": "question",
+          "text": "Nêu một số trải nghiệm hướng nghiệp trong nhà trường. Chọn một hoạt động em có thể tham gia có người phụ trách; dự kiến điều sẽ quan sát, hỏi và cách ghi lại thay đổi nhận thức.",
+          "source": "HG12, tr. 60"
+        }
+      ]
+    },
+    {
+      "id": "luyen-tap-ke-hoach",
+      "title": "6. Luyện tập thông tin và trải nghiệm",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "hoi-nghi-tu-van",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg12-60-1.svg",
+              "caption": "Hình 5.5. Hội nghị tư vấn hướng nghiệp tại Trường THPT Hoàng Su Phì theo tư liệu. Nguồn hình cuối sách: Trang TTĐT Sở Lao động – Thương binh và Xã hội tỉnh Hà Giang.",
+              "source": "HG12",
+              "pdf": 60,
+              "bbox": [
+                247.8,
+                151.1,
+                492,
+                276.2
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "tham-gia-tu-van",
+          "type": "question",
+          "text": "1. Tham gia hoạt động hướng nghiệp của trường như tư vấn việc làm, đi làm nước ngoài theo hợp đồng, tham quan cơ sở đào tạo. Chuẩn bị câu hỏi về bằng cấp, chương trình, chi phí, điều kiện, hỗ trợ, nơi xác minh; ghi nguồn, thời điểm và điều chưa rõ.",
+          "source": "HG12, tr. 60, luyện tập 1"
+        },
+        {
+          "id": "so-do-xu-huong",
+          "type": "question",
+          "text": "2. Dựa kiến thức từ lớp 10, lập sơ đồ xu hướng nghề nghiệp trên địa bàn Hà Giang theo thời kì đã học; nối với bối cảnh và định hướng, ghi riêng thông tin hiện tại nếu có nguồn. Không suy một định hướng quy hoạch thành bảo đảm có việc làm.",
+          "source": "HG12, tr. 60, luyện tập 2"
+        },
+        {
+          "id": "yeu-cau-mot-nghe",
+          "type": "question",
+          "text": "3. Chọn một nghề, tìm yêu cầu về bằng cấp, năng lực, sức khỏe, an toàn và điều kiện làm việc; ghi cơ sở đào tạo/nhà tuyển dụng, ngày công bố. Tự đối chiếu với hỗ trợ giáo viên; không công khai dữ liệu sức khỏe nhạy cảm.",
+          "source": "HG12, tr. 60, luyện tập 3"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "7. Kế hoạch nghề nghiệp và bài nộp",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "ke-hoach-tuong-lai",
+          "type": "table",
+          "head": [
+            "Nội dung",
+            "Cách chuẩn bị"
+          ],
+          "rows": [
+            [
+              "Nghề dự kiến và lí do",
+              "Sở thích, năng lực, giá trị mong muốn; phân biệt mong muốn cá nhân với áp lực người khác."
+            ],
+            [
+              "Đường học và nguồn",
+              "Chương trình, điều kiện, chi phí, hỗ trợ và thời gian từ nguồn còn phù hợp; có phương án thay thế."
+            ],
+            [
+              "Mục tiêu và hành động",
+              "Kiến thức, kĩ năng cần học; mốc, người hỗ trợ, sản phẩm chứng minh tiến bộ."
+            ],
+            [
+              "Rủi ro, an toàn và điều chỉnh",
+              "Thông tin tuyển dụng chưa rõ, thay đổi hoàn cảnh, yêu cầu an toàn; lịch kiểm tra và điều chỉnh kế hoạch."
+            ]
+          ],
+          "source": "HG12, tr. 60, vận dụng; bảng hướng dẫn lập kế hoạch"
+        },
+        {
+          "id": "ke-hoach-nghe-ca-nhan",
+          "type": "question",
+          "text": "Tìm thông tin, chọn nghề dự kiến và thử lập kế hoạch thực hiện. Nêu căn cứ, nguồn, điều kiện và ít nhất một phương án điều chỉnh; lựa chọn có thể thay đổi khi em hiểu rõ hơn.",
+          "source": "HG12, tr. 60"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "dh12-match",
+      "type": "match",
+      "q": "Ghép hướng phát triển với ví dụ tương ứng.",
+      "items": [
+        "Kết nối hạ tầng",
+        "Nông nghiệp gắn du lịch",
+        "Sinh kế và việc làm"
+      ],
+      "choices": [
+        "Đào tạo gắn vị trí công việc",
+        "Đường và dịch vụ logistics",
+        "Trải nghiệm nông sản, văn hóa với cộng đồng"
+      ],
+      "answer": [
+        "1",
+        "2",
+        "0"
+      ],
+      "source": "HG12, tr. 55–56",
+      "explain": "Ba hướng liên hệ nhau; ghép theo trọng tâm ví dụ."
+    },
+    {
+      "id": "dh12-multiple",
+      "type": "multiple",
+      "q": "Chuẩn bị kế hoạch nghề nghiệp cần những thông tin nào?",
+      "options": [
+        "Chương trình, chi phí và nguồn công bố",
+        "Năng lực, sở thích và điều kiện bản thân",
+        "Chỉ mức lương cao nhất trên mạng",
+        "Yêu cầu an toàn và phương án điều chỉnh"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "source": "HG12, tr. 60",
+      "explain": "Cần nhiều căn cứ và kế hoạch phát triển, không quyết định chỉ từ một con số lương."
+    },
+    {
+      "id": "dh12-tf",
+      "type": "tf",
+      "q": "Phân biệt mục tiêu và kết quả: đúng hay sai?",
+      "items": [
+        "Mục tiêu quy hoạch tự chứng minh đã đạt được.",
+        "Ảnh hội chợ cho biết có một hoạt động tư vấn trong tư liệu.",
+        "Thu nhập 20–30 triệu trong một ví dụ là bảo đảm lương cho mọi học sinh hiện nay."
+      ],
+      "answer": [
+        "false",
+        "true",
+        "false"
+      ],
+      "source": "HG12, tr. 52–60",
+      "explain": "Mục tiêu, dẫn chứng theo thời điểm và thông tin tuyển dụng hiện tại là các loại thông tin khác nhau."
+    },
+    {
+      "id": "dh12-image",
+      "type": "single",
+      "q": "Ảnh Hình 5.4 minh họa hình thức nào?",
+      "image": "assets/hg12-59-2.svg",
+      "options": [
+        "Tham quan cơ sở đào tạo để tìm hiểu nghề",
+        "Kết quả tuyển dụng tất cả học sinh",
+        "Bản đồ khu công nghiệp"
+      ],
+      "answer": 0,
+      "source": "HG12, tr. 59, Hình 5.4",
+      "explain": "Chú thích nguồn ghi học sinh lớp 12 tham quan hướng nghiệp; ảnh không xác nhận kết quả việc làm."
+    },
+    {
+      "id": "dh12-gdp",
+      "type": "single",
+      "q": "GDP 2024 trong hộp đối chiếu có phạm vi nào?",
+      "options": [
+        "Cả nước, năm 2024, trạng thái ước của lần công bố",
+        "Chỉ Hà Giang năm hiện tại",
+        "Tổng hai tỉnh trước sắp xếp cộng lại"
+      ],
+      "answer": 0,
+      "source": "HG12, tr. 54; báo cáo thống kê quý IV và năm 2024",
+      "explain": "Giữ chỉ tiêu, địa bàn, năm và trạng thái; GDP cả nước không thay GRDP tỉnh."
+    }
+  ],
+  "assignment": {
+    "title": "Bối cảnh phát triển và kế hoạch nghề dự kiến",
+    "prompt": "Nộp sơ đồ bối cảnh – định hướng – cơ hội nghề, ghi chép một hoạt động hướng nghiệp thật và kế hoạch nghề dự kiến có yêu cầu, đường học, nguồn, thời gian, hỗ trợ và phương án điều chỉnh. Phân biệt dữ liệu lịch sử, mục tiêu và thông tin còn cần xác minh.",
+    "source": "HG12, tr. 56–60",
+    "rubric": "Giáo viên đánh giá: đúng bối cảnh và phạm vi quy hoạch; phân tích liên hệ có dẫn chứng; tìm nguồn tin nghề phù hợp thời điểm; nhận ra an toàn, chi phí và giới hạn mức thu nhập; tự đánh giá trung thực, tôn trọng nguyện vọng; kế hoạch khả thi, trình bày rõ. Không AI tự chấm câu mở, không quyết định nghề thay học sinh."
+  },
+  "hero": {
+    "path": "assets/hg12-55-1.svg",
+    "caption": "Hình 5.1. Cửa khẩu quốc tế Thanh Thủy trong tư liệu. Nguồn hình cuối sách: Báo Hà Giang điện tử.",
+    "source": "HG12",
+    "pdf": 55,
+    "bbox": [
+      248.7,
+      439.7,
+      490.5,
+      612.4
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG12.5",
+      "source_activity": "Mục tiêu và mở đầu bốn khái niệm",
+      "target": "xanh-ban-sac",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Bối cảnh thế giới",
+      "target": "boi-canh-quoc-te",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Em có biết đầu tư chuyển đổi năng lượng",
+      "target": "dau-tu-nang-luong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Bối cảnh trong nước và số GDP2024",
+      "target": "gdp-2024-doi-chieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Điều kiện Hà Giang",
+      "target": "dieu-kien-ha-giang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Ba đột phá và Hình5.1",
+      "target": "dinh-huong-2030",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Em có biết Xín Mần và Táo Thượng",
+      "target": "vi-du-xin-man",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Hai câu hỏi bối cảnh/định hướng",
+      "target": "cac-dot-pha",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Huyện đoàn, ví dụ Đồng Văn và Hình5.2",
+      "target": "to-chuc-thanh-nien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Câu hỏi hoạt động Đoàn",
+      "target": "cau-hoi-doan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Trải nghiệm nhà trường, ba tiểu phẩm, Hình5.3–5.4",
+      "target": "trai-nghiem-truong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Em có biết Mèo Vạc và THCS Lũng Chinh",
+      "target": "meo-vac-lung-chinh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Câu hỏi trải nghiệm",
+      "target": "cau-hoi-trai-nghiem",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Luyện tập1 và Hình5.5",
+      "target": "tham-gia-tu-van",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Luyện tập2 sơ đồ",
+      "target": "so-do-xu-huong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Luyện tập3 yêu cầu nghề",
+      "target": "yeu-cau-mot-nghe",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.5",
+      "source_activity": "Vận dụng kế hoạch",
+      "target": "ke-hoach-nghe-ca-nhan",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Đọc toàn bộ HG12 PDF52–60, đối chiếu scan55,56,59,60 và credit96; giữ5ảnh, 17nhóm hoạt động,3luyện tập và kế hoạch. Không đưa PDF/OCR lên GitHub.",
+    "1339/QĐ-TTg đối chiếu hồ sơ ban hành13/11/2023; đây là quy hoạch tỉnh trước sắp xếp, không công bố như quy hoạch hiện hành toàn tỉnh mới. GDP2024 đối chiếu báo cáo thống kê gốc, giữ ước, giá hiện hành và phạm vi cả nước.",
+    "Bản Ngò nay thuộc Pà Vầy Sủ theo khoản101 NQ1684. Tên huyện, tổ chức, trường và ngành trong ví dụ giữ theo nguồn; không đổi cả huyện thành xã.",
+    "Số400,thu nhập20–30triệu và32đoàn viên thiếu kì/mẫu, không làm cam kết tuyển dụng. Mô tả1tiết/tuần và nhận xét dễ tìm việc không là quy định chương trình hoặc bảo đảm việc làm hiện tại.",
+    "Giữ tên ba tiểu phẩm như tư liệu; không tạo tệp video/audio giả. Nhận định FDI năng lượng2015–2023 thiếu bảng gốc, không làm đáp án xếp hạng."
+  ]
+}

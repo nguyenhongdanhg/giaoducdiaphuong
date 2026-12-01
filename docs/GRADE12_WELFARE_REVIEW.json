@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-01",
+  "lesson": "l12-bao-hiem-an-sinh",
+  "sources": [
+    {
+      "id": "HG12",
+      "unit": "HG12.7",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 12",
+      "pages": "73–83",
+      "pdf": [
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83
+      ]
+    },
+    {
+      "id": "TQ12",
+      "unit": "TQ12.5",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 12",
+      "pages": "60–68",
+      "pdf": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ]
+    }
+  ],
+  "source_hashes": [
+    {
+      "id": "HG12",
+      "sha256": "b3c1e1d2b67ba7ab22653b194024ab790f1104994b6db37a87f8bcbffeac2a20"
+    },
+    {
+      "id": "TQ12",
+      "sha256": "12f8d91758dbf98dcf1e6705bb1aaaba0b5c91a0bf26613f800c9b4591871900"
+    }
+  ],
+  "activities": [
+    {
+      "unit": "HG12.7",
+      "source_activity": "Mục tiêu,4 ảnh mở đầu",
+      "target": "khoi-dong-an-sinh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.7",
+      "source_activity": "Khái niệm và câu hỏi",
+      "target": "neu-khai-niem",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.7",
+      "source_activity": "Sơ đồ4 trụ cột và câu hỏi",
+      "target": "khai-quat-he-thong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.7",
+      "source_activity": "Lao động, việc làm và GDNN",
+      "target": "viec-lam-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.7",
+      "source_activity": "Bảo hiểm2024",
+      "target": "bao-hiem-hg2024",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.7",
+      "source_activity": "Giảm nghèo7 dự án, nghị quyết, hạ tầng/tín dụng",
+      "target": "ha-tang-tin-dung-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.7",
+      "source_activity": "Chuỗi hộ nghèo/thu nhập, mâu thuẫn",
+      "target": "giam-ngheo-hg-doi-chieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.7",
+      "source_activity": "Hình7.2 sinh kế",
+      "target": "sinh-ke-vay-von",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.7",
+      "source_activity": "Trợ giúp, người có công và Hình7.3/7.4",
+      "target": "tro-giup-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.7",
+      "source_activity": "Trẻ em và Hình7.5",
+      "target": "tre-em-ho-tro",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.7",
+      "source_activity": "Bình đẳng, cai nghiện, PCMBN",
+      "target": "binh-dang-pcmbn",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.7",
+      "source_activity": "Ba câu hỏi chính sách/ý nghĩa",
+      "target": "ba-cau-chinh-sach",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.7",
+      "source_activity": "Trách nhiệm và câu hỏi",
+      "target": "trach-nhiem-ban-than",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.7",
+      "source_activity": "Luyện tập phiếu3 câu",
+      "target": "thuc-hanh-phieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.7",
+      "source_activity": "Vận dụng1 báo cáo",
+      "target": "bao-cao-dia-phuong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.7",
+      "source_activity": "Vận dụng2 ý tưởng tuyên truyền",
+      "target": "thuc-hien-y-tuong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.5",
+      "source_activity": "Mục tiêu, địa bàn và2 câu mở",
+      "target": "khoi-dong-an-sinh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.5",
+      "source_activity": "Người có công, Hình5.1",
+      "target": "tq-nguoi-co-cong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.5",
+      "source_activity": "Việc làm2023",
+      "target": "viec-lam-tq2023",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.5",
+      "source_activity": "Giảm nghèo2023, Hình5.2",
+      "target": "giam-ngheo-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.5",
+      "source_activity": "Tuyên truyền, Hình5.3/5.4, tham giaBH",
+      "target": "bao-hiem-tq2023",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.5",
+      "source_activity": "Câu hỏi kể chính sách/loạiBH",
+      "target": "ke-chinh-sach-bao-hiem",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.5",
+      "source_activity": "Ba thông tin riêng và câu hỏi",
+      "target": "y-nghia-ba-thong-tin",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.5",
+      "source_activity": "Khái quát ý nghĩa, mứcBHYT cũ",
+      "target": "muc-huong-nguon-cu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.5",
+      "source_activity": "Trách nhiệm các bên và câu hỏi",
+      "target": "trach-nhiem-ban-than",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.5",
+      "source_activity": "Luyện tập tình huống1",
+      "target": "tinh-huong-anh-a",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.5",
+      "source_activity": "Luyện tập tình huống2",
+      "target": "tinh-huong-gia-dinh-h",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.5",
+      "source_activity": "Luyện tập4 ý kiến",
+      "target": "bon-y-kien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.5",
+      "source_activity": "Luyện tập3 trách nhiệm",
+      "target": "trach-nhiem-ban-than",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.5",
+      "source_activity": "Vận dụng1 kế hoạch3 bước",
+      "target": "ke-hoach-ba-buoc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.5",
+      "source_activity": "Vận dụng2 poster3 bước",
+      "target": "poster-ba-buoc",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "review": [
+    "Đọc HG12 PDF 73–83 và TQ12 PDF 61–69 cùng scan hình, sơ đồ, bảng số, tình huống; giữ 13 ảnh/sơ đồ và 31 nhóm hoạt động. Không tính glossary/credits HG12 PDF 94–96 thành chương.",
+    "Ảnh mở đầu 7.1–7.4 và sơ đồ 7.1, các ảnh 7.2–7.4 phía sau là các đối tượng khác có số trùng. ID và đường ảnh phân biệt, không loại nhầm vì trùng số hình.",
+    "Dữ liệu lịch sử có bảng giới hạn: hai chuỗi việc làm, mẫu số bảo hiểm, đạt/vượt kế hoạch, số hộ nghèo 8.103 và 42,74% chưa khớp, chuỗi khác chuẩn. Không tự sửa chữ số hoặc tổng hợp thành số tỉnh mới.",
+    "TQ12 giảm 18,9% xuống 14,03% là chênh 4,87 điểm phần trăm; cụm 31,05% kế hoạch cần báo cáo gốc. Tình huống chị H có hai năm thoát nghèo 2020/2021, giữ chờ xác minh.",
+    "Đọc Luật 41/2024 và 51/2024 bản Công báo; không dùng sơ đồ BHXH, mức hưởng/hệ tuyến BHYT cũ như quy định hiện hành. Hai tình huống mở không chấm tự động quyền lợi cá nhân.",
+    "Địa danh đối chiếu Nghị quyết 1684: Hoàng Khai nay thuộc An Tường, Bình Yên thuộc Minh Thanh, Xuân Quang thuộc Chiêm Hóa, Quý Quân thuộc Lực Hành. Thuận Hòa và Thanh Thủy giữ tên phù hợp; không đổi cả huyện thành xã."
+  ],
+  "figures": 13,
+  "practice": 6,
+  "scope": "Editorial branch technical pilot. Full source PDF/OCR remains private outside repo. No main/cPanel deployment or professional acceptance verified."
+}

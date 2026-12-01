@@ -1,0 +1,174 @@
+{
+  "lesson": "l12-bao-hiem-an-sinh",
+  "images": [
+    {
+      "path": "assets/hg12-73-1.svg",
+      "caption": "Mở đầu, Hình 7.1: quan sát hoạt động tuyên truyền bảo hiểm trong ảnh.",
+      "source": "HG12",
+      "pdf": 73,
+      "bbox": [
+        68.1,
+        416.1,
+        233.7,
+        528.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-73-2.svg",
+      "caption": "Mở đầu, Hình 7.2: hội chợ việc làm trong ảnh nguồn.",
+      "source": "HG12",
+      "pdf": 73,
+      "bbox": [
+        307.1,
+        416.1,
+        472.7,
+        527.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-73-3.svg",
+      "caption": "Mở đầu, Hình 7.3: hoạt động chăm sóc sức khỏe trong ảnh nguồn.",
+      "source": "HG12",
+      "pdf": 73,
+      "bbox": [
+        68.1,
+        556.1,
+        233.7,
+        671
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-73-4.svg",
+      "caption": "Mở đầu, Hình 7.4: hoạt động tri ân trong ảnh nguồn.",
+      "source": "HG12",
+      "pdf": 73,
+      "bbox": [
+        308.1,
+        556.1,
+        473.7,
+        671
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-74-1.svg",
+      "caption": "Sơ đồ cũng mang số 7.1 ở mục kiến thức: bốn trụ cột trong tài liệu, không phải toàn bộ cấu trúc pháp luật hiện hành.",
+      "source": "HG12",
+      "pdf": 74,
+      "bbox": [
+        241.3,
+        318.4,
+        498.8,
+        666.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-78-1.svg",
+      "caption": "Hình 7.2 trong mục kiến thức: hỗ trợ nuôi bò sinh sản ở Thuận Hòa từ ba Chương trình mục tiêu quốc gia theo tư liệu.",
+      "source": "HG12",
+      "pdf": 78,
+      "bbox": [
+        114.4,
+        67.7,
+        432.5,
+        279.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-78-2.svg",
+      "caption": "Hình 7.3: trao học bổng trẻ em khó khăn tại lễ phát động Tháng hành động vì trẻ em 2023 trên địa bàn huyện Xín Mần trước sắp xếp.",
+      "source": "HG12",
+      "pdf": 78,
+      "bbox": [
+        99.2,
+        456.4,
+        452.6,
+        655
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-80-1.svg",
+      "caption": "Hình 7.4: dâng hương tại Đài hương 468, Thanh Thủy; tên địa điểm theo nguồn.",
+      "source": "HG12",
+      "pdf": 80,
+      "bbox": [
+        98.7,
+        64.8,
+        452.1,
+        300.3
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-81-1.svg",
+      "caption": "Hình 7.5: vẽ tranh tuyên truyền bảo vệ bản thân trước bạo lực tinh thần tại Ngày hội phát triển năng lực trẻ em.",
+      "source": "HG12",
+      "pdf": 81,
+      "bbox": [
+        138.1,
+        140.3,
+        420.9,
+        328.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-62-1.svg",
+      "caption": "Hình 5.1: thăm, hỗ trợ vật liệu làm nhà cho gia đình mẹ liệt sĩ tại địa bàn Hoàng Khai trong tư liệu, nay thuộc phường An Tường.",
+      "source": "TQ12",
+      "pdf": 62,
+      "bbox": [
+        139.7,
+        403.3,
+        411.6,
+        571.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-63-1.svg",
+      "caption": "Hình 5.2: tổ tiết kiệm và vay vốn Hội Phụ nữ tại địa bàn Bình Yên, nay thuộc xã Minh Thanh, hướng dẫn hộ vay vốn.",
+      "source": "TQ12",
+      "pdf": 63,
+      "bbox": [
+        139.6,
+        352.1,
+        413.1,
+        506.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-64-1.svg",
+      "caption": "Hình 5.3: ra quân truyền thông chính sách BHXH trong tư liệu.",
+      "source": "TQ12",
+      "pdf": 64,
+      "bbox": [
+        57.5,
+        298.1,
+        260,
+        425.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-64-2.svg",
+      "caption": "Hình 5.4: tư vấn bảo hiểm cho học sinh, sinh viên trong tư liệu.",
+      "source": "TQ12",
+      "pdf": 64,
+      "bbox": [
+        278.5,
+        298.6,
+        480.7,
+        426
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

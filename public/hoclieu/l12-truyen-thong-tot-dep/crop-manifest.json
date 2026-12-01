@@ -1,0 +1,228 @@
+{
+  "schema": 1,
+  "lesson": "l12-truyen-thong-tot-dep",
+  "images": [
+    {
+      "path": "assets/tq12-26-1.svg",
+      "caption": "Hình 2.1a: tranh tái hiện Chủ tịch Hồ Chí Minh tại Quốc dân Đại hội Tân Trào, tháng 8/1945; không phải ảnh chụp sự kiện.",
+      "source": "TQ12",
+      "pdf": 26,
+      "bbox": [
+        51.728,
+        60.906,
+        272.925,
+        190.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-26-2.svg",
+      "caption": "Hình 2.1b: Chủ tịch Hồ Chí Minh thăm đình Tân Trào, tháng 3/1961.",
+      "source": "TQ12",
+      "pdf": 26,
+      "bbox": [
+        294.496,
+        60.906,
+        477.685,
+        191.405
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-26-3.svg",
+      "caption": "Hình 2.2: Tượng đài Bác Hồ với nhân dân các dân tộc tỉnh Tuyên Quang.",
+      "source": "TQ12",
+      "pdf": 26,
+      "bbox": [
+        114.489,
+        526.824,
+        416.143,
+        689.436
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-29-1.svg",
+      "caption": "Hình 2.3: Cây đa Tân Trào gắn với sự kiện xuất quân ngày 16/8/1945.",
+      "source": "TQ12",
+      "pdf": 29,
+      "bbox": [
+        130.451,
+        334.501,
+        436.344,
+        547.945
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-30-1.svg",
+      "caption": "Hình 2.4: Chủ tịch Hồ Chí Minh và các đồng chí lãnh đạo Trung ương tại chân đèo De, xã Tân Trào, năm 1951; địa điểm và năm theo chú thích tư liệu.",
+      "source": "TQ12",
+      "pdf": 30,
+      "bbox": [
+        110.376,
+        66.721,
+        428.877,
+        282.935
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-31-1.svg",
+      "caption": "Hình 2.5: thanh niên Tuyên Quang lên đường nhập ngũ năm 1972.",
+      "source": "TQ12",
+      "pdf": 31,
+      "bbox": [
+        127.136,
+        306.47,
+        417.25,
+        492.135
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-32-1.svg",
+      "caption": "Hình 2.6a: Khu tưởng niệm các vị tiền bối cách mạng tại Tân Trào.",
+      "source": "TQ12",
+      "pdf": 32,
+      "bbox": [
+        60.899,
+        67.617,
+        254.516,
+        186.045
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-32-2.svg",
+      "caption": "Hình 2.6b: tượng các vị tiền bối cách mạng trong khu tưởng niệm Tân Trào.",
+      "source": "TQ12",
+      "pdf": 32,
+      "bbox": [
+        273.153,
+        67.594,
+        484.369,
+        185.887
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-33-1.svg",
+      "caption": "Hình 2.7: Lễ hội Thành Tuyên tại Quảng trường Nguyễn Tất Thành trong tư liệu.",
+      "source": "TQ12",
+      "pdf": 33,
+      "bbox": [
+        135.306,
+        157.746,
+        420.798,
+        327.116
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-33-2.svg",
+      "caption": "Hình 2.8: Lễ hội đền Hạ, đền Thượng, đền Ỷ La trong tư liệu.",
+      "source": "TQ12",
+      "pdf": 33,
+      "bbox": [
+        134.871,
+        478.412,
+        420.247,
+        647.167
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-34-1.svg",
+      "caption": "Hình 2.9: lễ hội đình Giếng Tanh tại Kim Phú trong nguồn, nay thuộc phường Mỹ Lâm; đối chiếu bài Báo Tuyên Quang ngày 08/8/2026.",
+      "source": "TQ12",
+      "pdf": 34,
+      "bbox": [
+        55.576,
+        338.09,
+        262.829,
+        484.396
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-34-2.svg",
+      "caption": "Hình 2.10: lễ hội nhảy lửa Pà Thẻn tại Hồng Quang trong nguồn, nay thuộc xã Minh Quang; mô tả văn hóa, không hướng dẫn thực hành với lửa.",
+      "source": "TQ12",
+      "pdf": 34,
+      "bbox": [
+        274.306,
+        337.772,
+        480.881,
+        484.409
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-35-1.svg",
+      "caption": "Hình 2.11: Chủ tịch Hồ Chí Minh dự Đại hội Anh hùng, Chiến sĩ thi đua và cán bộ gương mẫu toàn quốc lần thứ nhất tại Kim Bình, tháng 5/1952.",
+      "source": "TQ12",
+      "pdf": 35,
+      "bbox": [
+        281.932,
+        455.009,
+        488.345,
+        603.665
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-36-1.svg",
+      "caption": "Hình 2.12: tuyến đường ở Phúc Ninh trong tư liệu, nay thuộc xã Xuân Vân.",
+      "source": "TQ12",
+      "pdf": 36,
+      "bbox": [
+        54.341,
+        189.721,
+        242,
+        322.728
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-36-2.svg",
+      "caption": "Hình 2.13: đô thị Tuyên Quang trong tư liệu; không đồng nhất toàn bộ phạm vi thành phố cũ với một phường hiện nay.",
+      "source": "TQ12",
+      "pdf": 36,
+      "bbox": [
+        263.843,
+        192.232,
+        486.003,
+        323.094
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-38-1.svg",
+      "caption": "Hình 2.14: UBND tỉnh Tuyên Quang khen thưởng học sinh giỏi năm học 2023–2024, trước sắp xếp.",
+      "source": "TQ12",
+      "pdf": 38,
+      "bbox": [
+        255.005,
+        63.383,
+        486.17,
+        180.236
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-39-1.svg",
+      "caption": "Hình 2.15: hát Then của người Tày trong ảnh nguồn.",
+      "source": "TQ12",
+      "pdf": 39,
+      "bbox": [
+        164.4,
+        59.333,
+        386.554,
+        196.125
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ],
+  "source_pdfs_private": true
+}

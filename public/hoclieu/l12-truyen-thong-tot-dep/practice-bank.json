@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "lesson": "l12-truyen-thong-tot-dep",
+  "questions": [
+    {
+      "id": "tt12-match",
+      "type": "match",
+      "q": "Ghép dẫn chứng với giá trị trọng tâm.",
+      "items": [
+        "Tham gia bảo vệ căn cứ",
+        "Cùng chia sẻ khó khăn",
+        "Kiên trì cải tiến cách làm",
+        "Khuyến học của gia đình"
+      ],
+      "choices": [
+        "Chăm chỉ",
+        "Hiếu học",
+        "Yêu nước",
+        "Đoàn kết"
+      ],
+      "answer": [
+        "2",
+        "3",
+        "0",
+        "1"
+      ],
+      "source": "TQ12, tr. 26–37",
+      "explain": "Ghép theo trọng tâm; một việc làm có thể có nhiều ý nghĩa khi giải thích."
+    },
+    {
+      "id": "tt12-anh",
+      "type": "single",
+      "q": "Tư liệu này cần được nhận diện thế nào?",
+      "image": "assets/tq12-26-1.svg",
+      "options": [
+        "Tranh tái hiện một sự kiện lịch sử",
+        "Ảnh chụp trực tiếp sự kiện tháng 8/1945",
+        "Ảnh vệ tinh hiện nay"
+      ],
+      "answer": 0,
+      "source": "TQ12, tr. 25, Hình 2.1a",
+      "explain": "Chú thích nguồn xác định là tranh, không dùng như ảnh chụp trực tiếp."
+    },
+    {
+      "id": "tt12-tf",
+      "type": "tf",
+      "q": "Cách sử dụng dẫn chứng nào đúng?",
+      "items": [
+        "54 giải là thành tích nguồn năm học 2023–2024 của tỉnh trước sắp xếp.",
+        "Một thí sinh dự tuyển chọn Olympic nghĩa là đã đạt huy chương quốc tế.",
+        "Bảo tồn gồm trao truyền có chọn lọc giá trị tốt đẹp."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "true"
+      ],
+      "source": "TQ12, tr. 36–38",
+      "explain": "Giữ kì, phạm vi và phân biệt được chọn dự với đạt giải; tiếp nối không đồng nghĩa giữ mọi tập quán."
+    },
+    {
+      "id": "tt12-multiple",
+      "type": "multiple",
+      "q": "Chọn các cách phát huy truyền thống có trách nhiệm.",
+      "options": [
+        "Ghi nguồn và thời điểm khi giới thiệu di tích",
+        "Xin đồng ý trước khi công bố lời kể, ảnh cá nhân",
+        "Tự sửa tên mâu thuẫn để có đáp án nhanh",
+        "Tôn trọng chủ thể văn hóa, tránh hoạt động nguy hiểm"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "source": "TQ12, tr. 31–38",
+      "explain": "Cần căn cứ, sự tôn trọng và an toàn; mâu thuẫn phải được đối chiếu."
+    },
+    {
+      "id": "tt12-order",
+      "type": "order",
+      "q": "Sắp xếp ba mốc theo thời gian.",
+      "items": [
+        "Thanh niên nhập ngũ 1972",
+        "Chi bộ Mỏ Than 20/3/1940",
+        "Quân giải phóng xuất phát từ Tân Trào 16/8/1945"
+      ],
+      "answer": [
+        "1",
+        "2",
+        "0"
+      ],
+      "source": "TQ12, tr. 28–30",
+      "explain": "Các mốc 1940 → 1945 → 1972 có bối cảnh khác nhau."
+    },
+    {
+      "id": "tt12-so-lieu",
+      "type": "single",
+      "q": "Tỉ lệ tuyển quân vượt 4,5% kế hoạch năm 1972 diễn đạt điều gì?",
+      "options": [
+        "So sánh kết quả với kế hoạch năm ấy",
+        "4,5% dân số tỉnh hiện nay",
+        "Số học sinh dự thi quốc gia"
+      ],
+      "answer": 0,
+      "source": "TQ12, tr. 30, Tư liệu 5",
+      "explain": "Mẫu so sánh là kế hoạch tuyển quân năm 1972, không phải dân số."
+    }
+  ]
+}

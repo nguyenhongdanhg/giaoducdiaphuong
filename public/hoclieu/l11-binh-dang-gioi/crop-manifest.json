@@ -1,0 +1,239 @@
+{
+  "lesson": "l11-binh-dang-gioi",
+  "images": [
+    {
+      "path": "assets/hg11-84-1.svg",
+      "caption": "Hình 6.1. Đại diện ngành du lịch Hà Giang nhận giải thưởng World Travel Awards, theo thời điểm tư liệu.",
+      "source": "HG11",
+      "pdf": 84,
+      "bbox": [
+        68,
+        366.2,
+        274,
+        500.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-84-2.svg",
+      "caption": "Hình 6.2. Cấy lúa. Nguồn: Tác giả theo sách.",
+      "source": "HG11",
+      "pdf": 84,
+      "bbox": [
+        282.6,
+        368.2,
+        473.6,
+        498.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-87-1.svg",
+      "caption": "Sơ đồ 1. Cần thay đổi để đạt bình đẳng giới; cách diễn đạt của tài liệu nguồn.",
+      "source": "HG11",
+      "pdf": 87,
+      "bbox": [
+        82.3,
+        86.9,
+        488,
+        414.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-88-1.svg",
+      "caption": "Hình 6.3. Gặp mặt cán bộ nữ lãnh đạo, quản lí tháng 3/2023. Chức danh nhân vật giữ theo thời điểm ảnh. Nguồn: Duy Tuấn.",
+      "source": "HG11",
+      "pdf": 88,
+      "bbox": [
+        191.8,
+        79.4,
+        476.8,
+        287.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-89-1.svg",
+      "caption": "Biểu đồ 1. Tỉ lệ nữ đại biểu Quốc hội tỉnh Hà Giang khóa X–XV, phạm vi tỉnh trước sắp xếp. Nguồn: Báo cáo kết quả bầu cử được sách dẫn.",
+      "source": "HG11",
+      "pdf": 89,
+      "bbox": [
+        79.4,
+        97.9,
+        490.9,
+        303.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-89-2.svg",
+      "caption": "Hình 6.4. Phụ nữ thôn Há Chế chăm sóc đàn bò; xã Tả Lủng thuộc huyện Mèo Vạc trong tư liệu, nay thuộc xã Mèo Vạc. Nguồn: Hà Linh.",
+      "source": "HG11",
+      "pdf": 89,
+      "bbox": [
+        202.7,
+        466.3,
+        490.9,
+        663.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-92-1.svg",
+      "caption": "Hình 6.5. Vinh danh nhà giáo tiêu biểu giai đoạn 2016–2020. Nguồn: Nguyễn Chiến.",
+      "source": "HG11",
+      "pdf": 92,
+      "bbox": [
+        249.9,
+        223.9,
+        476.8,
+        496.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-96-1.svg",
+      "caption": "Hình 6.6. Minh họa vai trò, năng lực của nam và nữ trong phát triển kinh tế.",
+      "source": "HG11",
+      "pdf": 96,
+      "bbox": [
+        207.6,
+        79.4,
+        476.7,
+        282.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-96-2.svg",
+      "caption": "Hình 6.7. Minh họa bình đẳng giới và hạnh phúc gia đình.",
+      "source": "HG11",
+      "pdf": 96,
+      "bbox": [
+        118.9,
+        414.4,
+        422.5,
+        671.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-97-1.svg",
+      "caption": "Hình 6.8. Nỗ lực để đạt bình đẳng giới.",
+      "source": "HG11",
+      "pdf": 97,
+      "bbox": [
+        227,
+        306.2,
+        490.7,
+        503
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-98-1.svg",
+      "caption": "Hình 6.9. Bình đẳng giới là gì vậy cha mẹ?",
+      "source": "HG11",
+      "pdf": 98,
+      "bbox": [
+        202.5,
+        103.5,
+        476.7,
+        305.3
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-61-1.svg",
+      "caption": "Hình 5.1. Tranh cổ động về gia đình và bình đẳng giới.",
+      "source": "TQ11",
+      "pdf": 61,
+      "bbox": [
+        96,
+        398,
+        483,
+        605
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-62-1.svg",
+      "caption": "Biểu đồ 5.1. Cán bộ nữ được quy hoạch Ban Chấp hành Đảng bộ, nhiệm kì 2010–2025. Nguồn: Báo cáo 266/BC-SLĐTBXH, 13/6/2022 được sách dẫn.",
+      "source": "TQ11",
+      "pdf": 62,
+      "bbox": [
+        95,
+        445,
+        517,
+        622
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-63-1.svg",
+      "caption": "Biểu đồ 5.2. Cán bộ nữ tham gia Ban Chấp hành Đảng bộ, nhiệm kì 2010–2025; phạm vi tỉnh Tuyên Quang trước sắp xếp.",
+      "source": "TQ11",
+      "pdf": 63,
+      "bbox": [
+        77,
+        53,
+        500,
+        256
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-63-2.svg",
+      "caption": "Hình 5.2. Tập huấn nâng cao năng lực cho phụ nữ năm 2023 tại xã Lương Thiện trong tư liệu, nay thuộc xã Minh Thanh.",
+      "source": "TQ11",
+      "pdf": 63,
+      "bbox": [
+        293,
+        505,
+        504,
+        638
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-64-1.svg",
+      "caption": "Hình 5.3. Truyền thông về bình đẳng giới và phòng, chống bạo lực gia đình tại Công ty TNHH MSA YB năm 2022.",
+      "source": "TQ11",
+      "pdf": 64,
+      "bbox": [
+        269,
+        220,
+        515,
+        379
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-65-1.svg",
+      "caption": "Hình 5.4. Cán bộ Trạm Y tế xã Thành Long trong tư liệu tuyên truyền về dân số, kế hoạch hóa gia đình; địa bàn nay thuộc xã Thái Sơn.",
+      "source": "TQ11",
+      "pdf": 65,
+      "bbox": [
+        317,
+        355,
+        490,
+        482
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-66-1.svg",
+      "caption": "Hình 5.5. Hội nghị truyền thông về bình đẳng giới tại Trường THPT Yên Hoa.",
+      "source": "TQ11",
+      "pdf": 66,
+      "bbox": [
+        235,
+        131,
+        514,
+        311
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

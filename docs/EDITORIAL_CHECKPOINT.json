@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "completed_pilot_grades": [
     1,
     2,
@@ -9,7 +9,10 @@
     6,
     7,
     8,
-    9
+    9,
+    10,
+    11,
+    12
   ],
   "grade8": {
     "completed_source_units": [
@@ -57,15 +60,12 @@
     "figures": 151,
     "questions": 59
   },
-  "pending_grades": [
-    10,
-    11
-  ],
-  "remaining_grade12": true,
-  "next_step": "Lớp 10 còn HG10.5/TQ10.6 về hướng nghiệp (PDF 50–66/53–66) và HG10.6/TQ10.7 về giáo dục pháp luật (PDF 67–75/67–76). Lớp 11 và phần còn lại lớp 12 chưa hoàn tất. Chưa kiểm chứng hosting.",
+  "pending_grades": [],
+  "remaining_grade12": false,
+  "next_step": "Biên tập và kiểm thử kĩ thuật lớp8–12 hoàn tất trên nhánh biên tập. Chờ thầy/cô duyệt chuyên môn các điểm nguồn đã ghi, sau đó hợp nhất/triển khai theo quy trình được phép và kiểm chứng hosting. Không tự push main hoặc vượt từ chối triển khai trước đó.",
   "production_deployment_verified": false,
-  "source_access": "Source books and local work are currently in /workspace/scratch/c87f1cab3502; if unavailable, recover authorized Drive sources, not raw OCR in GitHub.",
-  "base_commit": "c12f96caaf982b24f81ba75f0056a996474a3704",
+  "source_access": "Recovered source corpus from authorized Library file and authenticated raw PDFs from Drive; keep raw source outside repository.",
+  "base_commit": "bcace563286fcd891fca9f7c249fc9e49cd11292",
   "grade9": {
     "status": "pilot_test",
     "completed_source_units": [
@@ -106,7 +106,7 @@
     "questions": 56
   },
   "grade10": {
-    "status": "partial_pilot_test",
+    "status": "pilot_test",
     "completed_source_units": [
       "TQ10.1",
       "TQ10.5",
@@ -118,7 +118,11 @@
       "HG10.7",
       "TQ10.8",
       "HG10.3",
-      "TQ10.4"
+      "TQ10.4",
+      "HG10.5",
+      "TQ10.6",
+      "HG10.6",
+      "TQ10.7"
     ],
     "lessons": [
       "l10-kien-truc-truyen-thong",
@@ -127,9 +131,195 @@
       "l10-di-tich-danh-thang",
       "l10-van-hoc-dan-gian",
       "l10-bao-ton-canh-quan",
-      "l10-nguon-luc-phat-trien"
+      "l10-nguon-luc-phat-trien",
+      "l10-nghe-nghiep-dia-phuong",
+      "l10-giao-duc-phap-luat"
     ],
-    "figures": 83,
-    "questions": 30
+    "figures": 110,
+    "questions": 38,
+    "expected_units": 15
+  },
+  "grade11": {
+    "status": "pilot_test",
+    "completed_source_units": [
+      "HG11.1",
+      "HG11.2",
+      "TQ11.2",
+      "TQ11.1",
+      "HG11.3",
+      "TQ11.3",
+      "HG11.4",
+      "HG11.5",
+      "TQ11.4",
+      "HG11.6",
+      "TQ11.5",
+      "HG11.7",
+      "TQ11.6"
+    ],
+    "expected_units": 13,
+    "lessons": [
+      "l11-lang-xa",
+      "l11-nghi-le-truyen-thong",
+      "l11-bac-ho-voi-tuyen-quang",
+      "l11-van-hoc-trung-dai",
+      "l11-kinh-te-hoi-nhap",
+      "l11-phat-trien-du-lich",
+      "l11-xu-huong-va-yeu-cau-nghe",
+      "l11-binh-dang-gioi",
+      "l11-nong-nghiep-xanh"
+    ],
+    "figures": 114,
+    "questions": 40,
+    "completed_lessons": [
+      "l11-lang-xa",
+      "l11-nghi-le-truyen-thong",
+      "l11-bac-ho-voi-tuyen-quang",
+      "l11-van-hoc-trung-dai",
+      "l11-kinh-te-hoi-nhap",
+      "l11-phat-trien-du-lich",
+      "l11-xu-huong-va-yeu-cau-nghe",
+      "l11-binh-dang-gioi",
+      "l11-nong-nghiep-xanh"
+    ],
+    "validation": {
+      "date": "2026-12-01",
+      "php": "8.4.28",
+      "grade11_pilot_test": "PASS 13/13 source units",
+      "grade11_final_units_test": "PASS content, inventory, decoded crop payload, source pair, tables, practice answer bounds/types, submission payload",
+      "shared_renderer": "PASS all 9 grade11 lessons: clean PHP output, unique IDs, valid anchors and coverage destinations, l12-bdkh layout marker, practice before application",
+      "scope": "Local PHP render and data checks only; no live hosting or database deployment verification"
+    }
+  },
+  "grade12_source_page_ranges": {
+    "HG12.1": [
+      5,
+      13
+    ],
+    "HG12.2": [
+      14,
+      21
+    ],
+    "HG12.3": [
+      22,
+      38
+    ],
+    "HG12.4": [
+      39,
+      51
+    ],
+    "HG12.5": [
+      52,
+      60
+    ],
+    "HG12.6": [
+      61,
+      72
+    ],
+    "HG12.7": [
+      73,
+      83
+    ],
+    "HG12.8": [
+      84,
+      93
+    ],
+    "TQ12.1": [
+      6,
+      24
+    ],
+    "TQ12.2": [
+      25,
+      39
+    ],
+    "TQ12.3": [
+      40,
+      52
+    ],
+    "TQ12.4": [
+      53,
+      60
+    ],
+    "TQ12.5": [
+      61,
+      69
+    ],
+    "TQ12.6": [
+      70,
+      79
+    ]
+  },
+  "grade12": {
+    "status": "pilot_test",
+    "completed_source_units": [
+      "HG12.8",
+      "TQ12.6",
+      "HG12.1",
+      "HG12.2",
+      "HG12.3",
+      "TQ12.1",
+      "HG12.4",
+      "HG12.5",
+      "HG12.6",
+      "TQ12.4",
+      "HG12.7",
+      "TQ12.5",
+      "TQ12.2",
+      "TQ12.3"
+    ],
+    "expected_units": 14,
+    "lessons": [
+      "l12-bdkh",
+      "l12-bac-ho-voi-ha-giang",
+      "l12-doi-moi-hoi-nhap",
+      "l12-van-hoc-hien-dai",
+      "l12-cac-nganh-dich-vu",
+      "l12-dinh-huong-kinh-te",
+      "l12-lua-chon-nghe-nghiep",
+      "l12-bao-hiem-an-sinh",
+      "l12-truyen-thong-tot-dep",
+      "l12-to-chuc-lanh-tho-kinh-te"
+    ],
+    "new_lesson_figures": 65,
+    "new_lesson_questions": 50,
+    "existing_sample": "l12-bdkh",
+    "validation": {
+      "date": "2026-12-01",
+      "grade12_additional_test": "PASS14/14 exact units; original climate renderer/ID preserved; technical gate ready",
+      "shared_renderer_new_lesson": "PASS clean PHP render, unique IDs, valid navigation and coverage targets, l12-bdkh composition, practice/submission separation",
+      "grade11_regression": "PASS grade11_pilot_test and grade11_final_units_test after registry addition",
+      "scope": "Local PHP/data/render/image checks on curated branch content; no live hosting or database deployment verification",
+      "grade12_literature_test": "PASS source ranges, 47 activity targets, 18 open reading questions, 3 decoded crop payloads, author/work metadata, uncertain details not quiz keys, practice mappings/types, submission payload, source routing",
+      "grade12_economy_test": "PASS services/orientation ranges, crops, 40 activity targets, source tables, historical/planning scope, valid varied answers, teacher assessment and source routing",
+      "grade12_career_test": "PASS paired ranges, three tools and full tables,30source activity targets,3decoded crops,valid practice mappings,non-diagnostic self-assessment,teacher submission,source routing",
+      "grade12_welfare_test": "PASS paired ranges,13decoded crops,31activity targets,all policy branches/scenarios,uncertain figures and old rates not automatic keys,valid practice and teacher submission",
+      "grade12_final_units_test": "PASS traditions17figures/24activities and territory6figures/25activities, all source branches, crops, mappings, varied answers and teacher submissions",
+      "grade12_release_test": "PASS10lessons,14/14units,65curatedfigures,50practice apart from original climate sample; exact release set; reviewed chapter boundaries",
+      "grades8_12_regression": "PASS14PHP suites,56structured renders,579decoded curated figures,514grade8–10files matched GitHub SHA1"
+    }
+  },
+  "workflow": "Continue from branch bien-tap-gddp-lop-10-12. Automatic review rejected the default-branch update for the grade 10 release because direct publication authorization was missing.",
+  "last_resume_check": {
+    "date": "2026-12-01",
+    "branch": "bien-tap-gddp-lop-10-12",
+    "head_sha": "0460f8d4f7123075e0a8dab41f2f38cdcedc8aaf",
+    "source_status": "All14grade12units read/edited; all local checks passed, source disagreements visible.",
+    "next_units": [],
+    "policy": "Editorial branch only; no claim of hosting deployment or professional acceptance."
+  },
+  "completion_scope": {
+    "editorial_branch": "technical_pilot_complete",
+    "grade_range": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "lessons": 57,
+    "source_units": 79,
+    "professional_acceptance": false,
+    "main_merge_verified": false,
+    "hosting_verified": false,
+    "audit": "docs/GRADES8_12_FINAL_CHECK.json"
   }
 }

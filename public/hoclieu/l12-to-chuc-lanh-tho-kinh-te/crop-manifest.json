@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "lesson": "l12-to-chuc-lanh-tho-kinh-te",
+  "images": [
+    {
+      "path": "assets/tq12-43-1.svg",
+      "caption": "Hình 3.1: trang trại cam hữu cơ tại Yên Lâm trong nguồn, nay thuộc xã Yên Phú.",
+      "source": "TQ12",
+      "pdf": 43,
+      "bbox": [
+        62.3,
+        386,
+        270.7,
+        529.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-43-2.svg",
+      "caption": "Hình 3.2: trang trại nuôi lợn tại xã Đông Thọ trong tư liệu.",
+      "source": "TQ12",
+      "pdf": 43,
+      "bbox": [
+        282.9,
+        386,
+        490.4,
+        529.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-45-1.svg",
+      "caption": "Hình 3.3: vùng rau an toàn tại Hưng Thành trong nguồn, nay thuộc phường An Tường.",
+      "source": "TQ12",
+      "pdf": 45,
+      "bbox": [
+        149.4,
+        404.2,
+        400.7,
+        562.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-47-1.svg",
+      "caption": "Hình 3.4: khu công nghiệp Long Bình An trong tư liệu, địa bàn Đội Cấn nay thuộc phường Bình Thuận.",
+      "source": "TQ12",
+      "pdf": 47,
+      "bbox": [
+        231.8,
+        155.1,
+        485.6,
+        315.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-47-2.svg",
+      "caption": "Hình 3.5: doanh nghiệp khu công nghiệp Long Bình An giới thiệu sản phẩm với đối tác trong tư liệu.",
+      "source": "TQ12",
+      "pdf": 47,
+      "bbox": [
+        231.6,
+        498,
+        485.4,
+        670.3
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq12-49-1.svg",
+      "caption": "Hình 3.6: sản xuất giày tại cụm công nghiệp Phúc Ứng trong nguồn; địa bàn Phúc Ứng nay thuộc xã Sơn Dương.",
+      "source": "TQ12",
+      "pdf": 49,
+      "bbox": [
+        256.9,
+        413.4,
+        490.7,
+        569.4
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ],
+  "source_pdfs_private": true
+}

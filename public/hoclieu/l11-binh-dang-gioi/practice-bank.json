@@ -1,0 +1,101 @@
+{
+  "questions": [
+    {
+      "id": "gioi-match",
+      "type": "match",
+      "q": "Ghép khái niệm với biểu hiện phù hợp.",
+      "items": [
+        "Định kiến giới",
+        "Khoảng cách giới",
+        "Vai trò xã hội"
+      ],
+      "choices": [
+        "Chênh lệch cơ hội tiếp cận nguồn lực",
+        "Gán năng lực thấp hơn chỉ vì là nữ",
+        "Phân công công việc chịu tác động của bối cảnh"
+      ],
+      "answer": [
+        "1",
+        "0",
+        "2"
+      ],
+      "source": "HG11, tr. 84–86",
+      "explain": "Định kiến là đánh giá thiên lệch; khoảng cách liên quan điều kiện tiếp cận; vai trò xã hội có thể thay đổi."
+    },
+    {
+      "id": "quy-hoach-single",
+      "type": "single",
+      "q": "Hai biểu đồ 5.1 và 5.2 của TQ11 đo điều gì?",
+      "options": [
+        "Cùng một chỉ tiêu qua sáu kì liên tiếp",
+        "Hai chỉ tiêu khác nhau: quy hoạch và tham gia",
+        "Kết quả của tỉnh mới năm 2026"
+      ],
+      "answer": 1,
+      "source": "TQ11, tr. 59–60",
+      "explain": "Quy hoạch và tham gia có đối tượng khác; không nối hoặc cộng hai chuỗi."
+    },
+    {
+      "id": "viec-nha-tf",
+      "type": "tf",
+      "q": "Đánh giá các nhận định về chia sẻ công việc.",
+      "items": [
+        "Nam, nữ cùng có trách nhiệm với gia đình.",
+        "Mặc định việc chăm con chỉ của nữ là bình đẳng.",
+        "Nên bàn bạc phân công theo điều kiện của thành viên."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "true"
+      ],
+      "source": "HG11, tr. 94–95; TQ11, tr. 66",
+      "explain": "Cùng chịu trách nhiệm, bàn bạc và chia sẻ; không áp đặt theo giới."
+    },
+    {
+      "id": "hanh-dong-multiple",
+      "type": "multiple",
+      "q": "Chọn các cách hỗ trợ bình đẳng trong phạm vi nội dung bài.",
+      "options": [
+        "Tạo cơ hội học tập theo năng lực và nguyện vọng",
+        "Chỉ tuyển nam vì nghĩ nữ luôn vướng gia đình",
+        "Chia sẻ việc nhà",
+        "Tôn trọng quyền tham gia văn hóa của mỗi người"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "source": "HG11, tr. 90–95; TQ11, tr. 65–66",
+      "explain": "Cơ hội và trách nhiệm cùng được bảo đảm; quyết định dựa trên định kiến cần được nhận diện."
+    },
+    {
+      "id": "anh-tro-luc-image",
+      "type": "single",
+      "q": "Tranh Hình 6.8 gợi ra vấn đề gì?",
+      "image": "assets/hg11-97-1.svg",
+      "options": [
+        "Gánh nặng và cơ hội không cân bằng cần thay đổi",
+        "Bằng chứng mọi gia đình đều phân biệt đối xử",
+        "Số liệu thống kê mới về toàn tỉnh"
+      ],
+      "answer": 0,
+      "source": "HG11, tr. 97–98",
+      "explain": "Đây là tranh minh họa để thảo luận, không phải dữ liệu thống kê mọi gia đình."
+    },
+    {
+      "id": "pham-vi-single",
+      "type": "single",
+      "q": "Mức 40% lao động nữ làm công hưởng lương trong HG11 được trình bày thế nào?",
+      "options": [
+        "Kết quả hiện tại của tỉnh Tuyên Quang mới",
+        "Mục tiêu năm 2025 thuộc phạm vi Hà Giang trong nguồn",
+        "Tổng cộng kết quả của hai tỉnh"
+      ],
+      "answer": 1,
+      "source": "HG11, tr. 90",
+      "explain": "Giữ nguyên kì và phạm vi chỉ tiêu; không biến mục tiêu thành kết quả."
+    }
+  ]
+}

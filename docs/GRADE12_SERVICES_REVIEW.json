@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-01",
+  "lesson": "l12-cac-nganh-dich-vu",
+  "source_unit": "HG12.4",
+  "source_ranges": [
+    {
+      "id": "HG12",
+      "unit": "HG12.4",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 12",
+      "pages": "39–51",
+      "pdf": [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ]
+    }
+  ],
+  "source_hash": "b3c1e1d2b67ba7ab22653b194024ab790f1104994b6db37a87f8bcbffeac2a20",
+  "review": [
+    "Đọc HG12 PDF 39–51 cùng scan 40,43–47,50 và nguồn ảnh PDF96. Giữ 5 hình có nhãn, crop riêng với toàn bộ chú giải, số và đơn vị; không tải trang nguyên gốc hoặc OCR.",
+    "Hình4.3 có nhãn 0,7 (2020),0,71 (2022); không tự đổi thành0,07/0,071. Đoạn chữ2022ghi71nghìn;2024ghi3,28/2,86 khác biểu đồ3,29/2,89. Bảng giữ dấu vết và giới hạn, không làm đáp án tính toán.",
+    "Dòng lưu trú 3 sao/4 sao thiếu phân tách; số nhân lực thiếu mốc cuối; tăng bán lẻ68% và cơ cấu XNK cần báo cáo gốc. Nguồn ảnh Hình4.5 ghi Sở GTVT, không đổi thành nguồn thống kê mới.",
+    "Danh mục phi vật thể trong đoạn nguồn trộn di tích/địa chất; tách loại hình, đối chiếu tên Then đầy đủ từ Cục Di sản văn hóa. Số kiểm kê giữ tại31/12/2024, không coi là số tỉnh mới.",
+    "Tuyến đường, sân bay, buýt, đề án là định hướng nguồn; ảnh thi công không biến thành hoàn thành. Địa bàn huyện không thay bằng xã. Đông Hà nay thuộc Lùng Tám theo khoản61 NQ1684."
+  ],
+  "activities": [
+    {
+      "unit": "HG12.4",
+      "source_activity": "Mục tiêu và mở đầu",
+      "target": "hieu-biet-dich-vu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "Vai trò và hai câu hỏi cơ cấu",
+      "target": "nhan-xet-co-cau",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "Hình 4.1 đầy đủ chú giải",
+      "target": "bang-co-cau",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "Mạng lưới đường và ba câu hỏi",
+      "target": "cau-hoi-duong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "Hoạt động vận chuyển",
+      "target": "van-chuyen-2022",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "Định hướng, Hình 4.2 và câu hỏi",
+      "target": "cau-hoi-dinh-huong-giao-thong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "Tài nguyên du lịch",
+      "target": "tai-nguyen-du-lich",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "Hình 4.3, đoạn chữ và câu hỏi",
+      "target": "nhan-xet-du-lich",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "Lưu trú và nhân lực",
+      "target": "co-so-nhan-luc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "Sản phẩm và câu hỏi liên hệ",
+      "target": "san-pham-dia-phuong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "Hai danh mục làng trong chú thích",
+      "target": "lang-du-lich-nguon",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "Kiểm kê văn hóa, Then và đề án sinh thái",
+      "target": "kiem-ke-van-hoa",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "Hình 4.4",
+      "target": "du-luon",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "Hộp em có biết hợp tác cửa khẩu",
+      "target": "hop-tac-bien-gioi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "Ẩm thực và câu hỏi cảm nhận",
+      "target": "cam-nhan-mon-an",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "Định hướng thương hiệu, sản phẩm, liên kết",
+      "target": "huong-du-lich",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "Nội thương",
+      "target": "noi-thuong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "Ngoại thương, Hình 4.5",
+      "target": "kim-ngach-nguon",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "Câu hỏi thương mại lặp hai lần",
+      "target": "diem-noi-bat-thuong-mai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "Năm hướng giải pháp thương mại",
+      "target": "dinh-huong-thuong-mai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "Luyện tập 1",
+      "target": "dan-chung-dich-vu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "Luyện tập 2",
+      "target": "kho-khan-thuong-mai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.4",
+      "source_activity": "Vận dụng tiêu chí nghề",
+      "target": "tu-doi-chieu-nghe",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "figures": 5,
+  "practice": 5,
+  "source_images_visual_review": true,
+  "publication_scope": "Curated lesson, selected figure crops, audits and tests only; editorial branch, no main/cPanel verification."
+}

@@ -1,0 +1,839 @@
+{
+  "schema": 2,
+  "key": "l10-giao-duc-phap-luat",
+  "grade": 10,
+  "title": "Phổ biến, giáo dục pháp luật ở địa phương",
+  "topic_id": "L10-phapluat",
+  "category": "",
+  "subtitle": "Tìm hiểu cách pháp luật được phổ biến trong cộng đồng và nhà trường.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG10",
+      "unit": "HG10.6",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 10",
+      "pages": "67–75",
+      "pdf": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75
+      ]
+    },
+    {
+      "id": "TQ10",
+      "unit": "TQ10.7",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 10",
+      "pages": "67–76",
+      "pdf": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Trình bày nội dung và hình thức phổ biến, giáo dục pháp luật. Phân tích tình huống, nhận xét hành vi dựa trên căn cứ, tự giác chấp hành quy định và biết cách tham gia tuyên truyền phù hợp.",
+          "source": "HG10, tr. 67; TQ10, tr. 67"
+        },
+        {
+          "id": "khoi-dong-hg",
+          "type": "question",
+          "text": "Chia sẻ một buổi tuyên truyền em biết: thời gian, địa điểm, nội dung chính. Chỉ rõ em đã tham gia hay tìm hiểu qua tư liệu.",
+          "source": "HG10, tr. 67"
+        },
+        {
+          "id": "khoi-dong-tq",
+          "type": "question",
+          "text": "Kể lại một buổi em từng tham gia, nếu có. Trình bày nơi tổ chức, thời gian, điều em hiểu thêm và điều cần tra cứu.",
+          "source": "TQ10, tr. 67"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "du-lieu-hg",
+          "type": "table",
+          "head": [
+            "Phạm vi và kì",
+            "Dữ liệu sách dẫn"
+          ],
+          "rows": [
+            [
+              "Thanh tra năm 2021",
+              "78 cuộc thanh tra hành chính và 178 cuộc thanh tra, kiểm tra chuyên ngành. Sách dẫn Sở Tư pháp và nhận xét phần lớn tổ chức, cá nhân được khảo sát có ý thức chấp hành."
+            ],
+            [
+              "Khu vực biên giới 2016–2021",
+              "34/34 xã, thị trấn biên giới có câu lạc bộ tư vấn, các đồn có tủ/ngăn sách, 3.227 buổi phối hợp tuyên truyền. Sách dẫn Báo Hà Giang: giảm 11,7% số vụ và 29,8% số đối tượng so với giai đoạn 2013–2016."
+            ],
+            [
+              "Tuyên truyền trực tiếp năm 2021",
+              "1.431 buổi, 100.438 lượt nghe, 13.895 tờ rơi và tờ gấp. Hai thống kê có phạm vi và kì khác nhau, có thể chồng lấn."
+            ]
+          ],
+          "source": "HG10, tr. 68–70"
+        },
+        {
+          "id": "thuc-tien-hg",
+          "type": "p",
+          "text": "Cơ quan, đơn vị theo dõi việc chấp hành và tổ chức kiểm tra, kể cả vị trí giải quyết công vụ trực tiếp. Tư liệu ghi nhận chuyển biến tích cực đồng thời nêu những vấn đề còn xảy ra, như vi phạm giao thông, trồng cây thuốc phiện và khai thác trái phép tài nguyên. Hội đồng phối hợp, cán bộ tư pháp cơ sở và đồn biên phòng tham gia tổ chức. Hạn chế trong tư liệu gồm nội dung có nơi chưa sát nhu cầu và ứng dụng công nghệ còn hạn chế.",
+          "source": "HG10, tr. 68–70"
+        },
+        {
+          "id": "tu-lieu-thuc-hien",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg10-68-1.svg",
+              "caption": "Hình 6.1. Tư liệu thu giữ cây thuốc phiện trồng trái phép. Nguồn: Báo Hà Giang.",
+              "source": "HG10",
+              "pdf": 68,
+              "bbox": [
+                56.7,
+                469.2,
+                256.5,
+                617.3
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg10-68-2.svg",
+              "caption": "Hình 6.2. Tư liệu thu giữ gỗ khai thác trái phép. Nguồn: Báo Hà Giang.",
+              "source": "HG10",
+              "pdf": 68,
+              "bbox": [
+                282.3,
+                469.5,
+                482.6,
+                617.1
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg10-69-1.svg",
+              "caption": "Hình 6.3. Tư liệu giáo dục về vi phạm giao thông ở tuổi thanh thiếu niên. Nguồn: Đài PT–TH Hà Giang.",
+              "source": "HG10",
+              "pdf": 69,
+              "bbox": [
+                56.9,
+                55.4,
+                256.7,
+                192.7
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg10-69-2.svg",
+              "caption": "Hình 6.4. Tư liệu về khởi tố vụ khai thác khoáng sản trái phép. Nguồn: Đài PT–TH Hà Giang.",
+              "source": "HG10",
+              "pdf": 69,
+              "bbox": [
+                282.5,
+                55.7,
+                482.8,
+                192.2
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "nhan-xet-thuc-hien",
+          "type": "question",
+          "text": "Đọc thông tin và ảnh, phân biệt hoạt động kiểm tra với tình huống vi phạm. Có thể rút ra nhận xét nào về phạm vi được mô tả?",
+          "source": "HG10, tr. 68–69"
+        },
+        {
+          "id": "nhan-xet-tuyen-truyen",
+          "type": "question",
+          "text": "Chỉ ra điểm nổi bật của hoạt động tuyên truyền ở địa bàn nguồn. Giải thích vì sao dữ liệu giảm số vụ và số đối tượng cần được đọc theo đúng kì so sánh.",
+          "source": "HG10, tr. 69–70"
+        },
+        {
+          "id": "gioi-han-du-lieu",
+          "type": "source_note",
+          "text": "Các nhận định chuyển biến trong sách thuộc bối cảnh biên soạn. Ảnh minh họa và số tổng hợp không đủ để khẳng định mức giảm hiện nay hoặc tác động riêng của từng biện pháp.",
+          "source": "HG10, tr. 67–70; TQ10, tr. 67–68"
+        },
+        {
+          "id": "nhom-noi-dung",
+          "type": "table",
+          "head": [
+            "Nội dung",
+            "Dẫn chứng trong hai sách"
+          ],
+          "rows": [
+            [
+              "Đời sống và quyền công dân",
+              "Quyền con người, quyền và nghĩa vụ công dân, khiếu nại, tố cáo, thừa kế, bình đẳng giới. Các chủ đề dân sự, hình sự, đất đai, hộ tịch, bảo hiểm y tế, giáo dục, hôn nhân và gia đình."
+            ],
+            [
+              "Cộng đồng, tài nguyên và biên giới",
+              "An toàn giao thông, phòng chống ma túy và bạo lực gia đình, bảo vệ môi trường, rừng, khoáng sản, biên giới và chủ quyền."
+            ],
+            [
+              "Công vụ và lao động",
+              "Đạo đức công vụ, kỷ luật, tiết kiệm, phòng chống tham nhũng, thủ tục hành chính, chính sách lao động và văn bản theo lĩnh vực công tác."
+            ],
+            [
+              "Học sinh, sinh viên",
+              "Giao thông, an ninh mạng, phòng chống bạo lực và xâm hại. Trong nhà trường còn có phòng chống cháy nổ, ma túy, mại dâm, mua bán người và bảo vệ môi trường."
+            ],
+            [
+              "Tra cứu văn bản",
+              "Hiến pháp, luật và các văn bản theo thẩm quyền. Nghị định, thông tư, nghị quyết hay kế hoạch được đọc theo loại văn bản và nội dung, với phạm vi và thời điểm cụ thể."
+            ]
+          ],
+          "source": "HG10, tr. 70–72; TQ10, tr. 67–72"
+        },
+        {
+          "id": "ke-hoach-hoi-thoai",
+          "type": "p",
+          "text": "Kế hoạch 67/KH-HĐPH ngày 03/03/2021 của Hội đồng phối hợp tỉnh Hà Giang hướng tới kỳ bầu cử Quốc hội khóa XV và HĐND nhiệm kỳ 2021–2026. Nội dung gồm Hiến pháp 2013, Luật Tổ chức Quốc hội, Luật Tổ chức chính quyền địa phương, Luật Bầu cử và Thông tư 01/2021/TT-BNV theo bối cảnh lúc đó. Trong hội thoại, Thu rủ bà Chá đi nghe cán bộ nói về bảo hiểm y tế, xử lý vi phạm hành chính và nghị quyết của tỉnh.",
+          "source": "HG10, tr. 70–71"
+        },
+        {
+          "id": "doc-ke-hoach-hg",
+          "type": "question",
+          "text": "Kể tên nhóm văn bản trong kế hoạch bầu cử và trong hội thoại. Nêu một ví dụ tuyên truyền ở nơi em sống hoặc học tập.",
+          "source": "HG10, tr. 71"
+        },
+        {
+          "id": "linh-phu-2022",
+          "type": "p",
+          "text": "Ngày 25/08/2022, xã Linh Phú tổ chức tuyên truyền tại thôn Mã Lương về đất đai, lâm nghiệp, môi trường, hôn nhân và gia đình. Tư liệu còn nêu thông tin về dịch vụ công trực tuyến.",
+          "source": "TQ10, tr. 68–69"
+        },
+        {
+          "id": "doc-tinh-huong-tq",
+          "type": "question",
+          "text": "Từ buổi tuyên truyền ở Mã Lương, kể tên các lĩnh vực được giới thiệu. Tìm một ví dụ khác ở địa phương em.",
+          "source": "TQ10, tr. 69"
+        },
+        {
+          "id": "doi-chieu-xa",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Địa bàn xã Linh Phú trong hoạt động năm 2022 nay thuộc xã Tri Phú. Tri Phú, Thượng Lâm, Nghĩa Thuận và Bản Máy tiếp tục là tên xã sau sắp xếp với phạm vi mở rộng. Tên cơ quan, huyện, địa điểm trong ảnh và số liệu giữ theo thời điểm ghi nhận.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, Điều 1, các khoản 1, 16, 63 và 98",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "id": "doi-chieu-luat-2012",
+          "type": "updated_evidence",
+          "title": "📚 Văn bản dùng để tra cứu",
+          "text": "Luật số 14/2012/QH13 quy định quyền được thông tin về pháp luật, trách nhiệm học tập, tìm hiểu và các hình thức phổ biến, giáo dục pháp luật. Ngày 9/11 là Ngày Pháp luật Việt Nam theo Điều 8 của luật.",
+          "source_url": "https://vanban.chinhphu.vn/?docid=163007&pageid=27160",
+          "source_name": "Cổng TTĐT Chính phủ, Luật 14/2012/QH13",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "id": "doi-chieu-luat-2026",
+          "type": "updated_evidence",
+          "title": "📅 Văn bản đã công bố và ngày hiệu lực",
+          "text": "Luật Phổ biến, giáo dục pháp luật số 12/2026/QH16 ban hành ngày 23/08/2026, có hiệu lực từ 01/03/2027. Khi thiết kế tài liệu, ghi rõ thời điểm áp dụng và kiểm tra văn bản tại ngày tổ chức hoạt động.",
+          "source_url": "https://congbao.chinhphu.vn/van-ban/luat-so-12-2026-qh16-470447.htm",
+          "source_name": "Công báo Chính phủ, Luật 12/2026/QH16",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "hinh-thuc-pho-bien",
+      "title": "3. Các hình thức phổ biến",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "hinh-thuc",
+          "type": "table",
+          "head": [
+            "Kênh",
+            "Việc làm và tình huống"
+          ],
+          "rows": [
+            [
+              "Trực tiếp",
+              "Đến nhà dân, tư vấn và hướng dẫn, phát tài liệu, trao đổi ở chợ phiên, lễ hội, họp thôn và sinh hoạt cộng đồng. Tư liệu Hà Giang cho thấy đồn biên phòng phối hợp cấp ủy, chính quyền xã, tuyên truyền viên và người có uy tín."
+            ],
+            [
+              "Truyền thông",
+              "Loa truyền thanh, xe loa, báo, đài, Internet, bảng tin và niêm yết. Dùng băng rôn, tranh, tờ gấp, áp phích, video hoặc chiếu phim lưu động. Công văn 181/HĐPH-PBGDPL ngày 20/08/2020 ở Hà Giang là ví dụ phối hợp báo, đài để phổ biến luật, nghị quyết."
+            ],
+            [
+              "Hội thi, sinh hoạt và trải nghiệm",
+              "Thi trực tiếp hoặc trực tuyến, tiểu phẩm, tọa đàm, viết bài, trò chơi, trải nghiệm hoặc phiên tòa giả định. Có thể phối hợp với Ngày Pháp luật Việt Nam và các phong trào cộng đồng."
+            ],
+            [
+              "Hoạt động của cơ quan có thẩm quyền",
+              "Tiếp công dân, giải quyết khiếu nại và tố cáo, xét xử, xử lý vi phạm hành chính, trợ giúp pháp lý, hòa giải ở cơ sở. Người học phân biệt mô phỏng với hoạt động có thẩm quyền."
+            ],
+            [
+              "Trường học",
+              "Lồng ghép môn học, chào cờ, sinh hoạt lớp, chuyên đề phối hợp Tư pháp và Công an, phát thanh, thi hỏi đáp và viết báo tường. Cam kết trong trường là một hình thức được nêu trong tư liệu."
+            ]
+          ],
+          "source": "HG10, tr. 72–74; TQ10, tr. 69–73"
+        },
+        {
+          "id": "hinh-thuc-hg",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg10-73-1.svg",
+              "caption": "Hình 6.5. Cán bộ xã và Đồn Biên phòng Nghĩa Thuận tuyên truyền pháp luật. Nguồn: Báo Hà Giang.",
+              "source": "HG10",
+              "pdf": 73,
+              "bbox": [
+                56.7,
+                55.6,
+                256.5,
+                177.7
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg10-73-2.svg",
+              "caption": "Hình 6.6. Phiên tòa giả định do học sinh Trường THPT Lê Hồng Phong thực hiện. Nguồn: Sở Tư pháp Hà Giang.",
+              "source": "HG10",
+              "pdf": 73,
+              "bbox": [
+                282.3,
+                55.7,
+                482.6,
+                176.2
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg10-73-3.svg",
+              "caption": "Hình 6.7. Tuyên truyền Luật Thú y tại huyện Xín Mần trong tư liệu. Nguồn: Cổng TTĐT tỉnh Hà Giang.",
+              "source": "HG10",
+              "pdf": 73,
+              "bbox": [
+                55.9,
+                251.1,
+                255.7,
+                373.2
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg10-73-4.svg",
+              "caption": "Hình 6.8. Phòng Tư pháp huyện Hoàng Su Phì và Đồn Biên phòng Bản Máy phát tờ rơi trong tư liệu. Nguồn: Báo Hà Giang.",
+              "source": "HG10",
+              "pdf": 73,
+              "bbox": [
+                281.5,
+                251.2,
+                481.8,
+                373.5
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hinh-thuc-tq",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-69-1.svg",
+              "caption": "Hình 7.1. Hội Luật gia tuyên truyền lưu động tại Thượng Lâm. Nguồn: Trang PBGDPL tỉnh Tuyên Quang.",
+              "source": "TQ10",
+              "pdf": 69,
+              "bbox": [
+                58.5,
+                510.8,
+                267.5,
+                654.7
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-69-2.svg",
+              "caption": "Hình 7.2. Cán bộ xã Tri Phú hướng dẫn tra cứu pháp luật trên báo chí. Ảnh: Hải Hương, Báo Tuyên Quang.",
+              "source": "TQ10",
+              "pdf": 69,
+              "bbox": [
+                272.1,
+                507.6,
+                479.1,
+                652.2
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-70-1.svg",
+              "caption": "Hình 7.3. Tuyên truyền phòng, chống ma túy tại huyện Na Hang trong tư liệu. Nguồn: Tuổi Trẻ.",
+              "source": "TQ10",
+              "pdf": 70,
+              "bbox": [
+                59.5,
+                164.0,
+                267.7,
+                297.2
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-70-2.svg",
+              "caption": "Hình 7.4. Công an huyện Lâm Bình tổ chức phổ biến pháp luật tại cộng đồng trong tư liệu. Nguồn: Cổng TTĐT tỉnh Tuyên Quang.",
+              "source": "TQ10",
+              "pdf": 70,
+              "bbox": [
+                272.1,
+                165.2,
+                479.1,
+                296.6
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-70-3.svg",
+              "caption": "Hình 7.5. Hội thi tiểu phẩm hưởng ứng Ngày Pháp luật Việt Nam tại thành phố Tuyên Quang trong tư liệu. Nguồn: Sở Nội vụ Tuyên Quang.",
+              "source": "TQ10",
+              "pdf": 70,
+              "bbox": [
+                165.8,
+                440.0,
+                372.8,
+                569.8
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "chon-hinh-thuc-hg",
+          "type": "question",
+          "text": "Kể tên hình thức thể hiện ở tư liệu Hà Giang, thêm ví dụ em biết. Chọn một hình thức cho nơi khó tiếp cận Internet và giải thích theo đối tượng, ngôn ngữ và điều kiện thực tế.",
+          "source": "HG10, tr. 73"
+        },
+        {
+          "id": "chon-hinh-thuc-tq",
+          "type": "question",
+          "text": "Kể tên và bổ sung một hình thức ở địa bàn Tuyên Quang trong nguồn. Chọn hình thức cho một nhóm cụ thể và giải thích vì sao có khả năng tiếp cận phù hợp.",
+          "source": "TQ10, tr. 71"
+        },
+        {
+          "id": "theo-cap-hoc",
+          "type": "p",
+          "text": "Mầm non và tiểu học chú trọng thói quen, ứng xử, kỷ luật, đoàn kết và tự giác. THCS và THPT tìm hiểu quyền, nghĩa vụ, rèn thói quen chấp hành. Giáo dục nghề nghiệp và đại học tìm hiểu Nhà nước, pháp luật và quy định liên quan ngành nghề.",
+          "source": "TQ10, tr. 71–73"
+        },
+        {
+          "id": "ngoai-khoa",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-72-1.svg",
+              "caption": "Hình 7.6. Ngoại khóa an toàn giao thông năm học 2021–2022 của Trường THPT Nguyễn Văn Huyên. Nguồn: Cổng TTĐT tỉnh Tuyên Quang.",
+              "source": "TQ10",
+              "pdf": 72,
+              "bbox": [
+                130.4,
+                490.7,
+                408.2,
+                652.3
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq10-73-1.svg",
+              "caption": "Hình 7.7. Hỏi – đáp pháp luật tại Trường THPT Hà Lang. Nguồn: Báo Tuyên Quang.",
+              "source": "TQ10",
+              "pdf": 73,
+              "bbox": [
+                128.4,
+                160.6,
+                410.2,
+                317.8
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "tai-nha-truong",
+          "type": "question",
+          "text": "Nêu hoạt động trong tư liệu nhà trường và hoạt động em đã thấy tại trường mình. Giải thích một cách có thể giúp học sinh biết tra cứu hoặc tự bảo vệ.",
+          "source": "TQ10, tr. 73"
+        }
+      ]
+    },
+    {
+      "id": "y-nghia-trach-nhiem",
+      "title": "4. Ý nghĩa và trách nhiệm",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "y-nghia",
+          "type": "p",
+          "text": "Phổ biến pháp luật giúp người dân hiểu quyền và nghĩa vụ, sử dụng pháp luật để bảo vệ quyền lợi hợp pháp, góp phần phòng ngừa vi phạm, giữ trật tự, xây dựng đời sống văn hóa, tạo điều kiện phát triển và bảo vệ an ninh biên giới.",
+          "source": "TQ10, tr. 74"
+        },
+        {
+          "id": "tinh-huong-hoa-giai",
+          "type": "p",
+          "text": "Trong câu chuyện nguồn, sau khi người chồng sa vào đánh số đề và uống rượu, gia đình xảy ra cãi vã và xô xát. Tổ hòa giải nghe các bên trình bày, giải thích và hỗ trợ tháo gỡ. Khi phân tích, nhận diện nguy cơ an toàn và quyền được bảo vệ của người bị bạo lực.",
+          "source": "TQ10, tr. 74"
+        },
+        {
+          "id": "giai-thich-y-nghia",
+          "type": "question",
+          "text": "Từ tình huống, giải thích vai trò của hiểu biết pháp luật và hỗ trợ tại cộng đồng. Khi có nguy cơ gây hại, nêu cách tìm trợ giúp an toàn và thông tin chính thức.",
+          "source": "TQ10, tr. 74"
+        },
+        {
+          "id": "trach-nhiem",
+          "type": "table",
+          "head": [
+            "Chủ thể",
+            "Trách nhiệm và việc làm"
+          ],
+          "rows": [
+            [
+              "Công dân",
+              "Chủ động tìm hiểu, chấp hành, chia sẻ thông tin có nguồn và tham gia hoạt động phù hợp."
+            ],
+            [
+              "Tổ chức, doanh nghiệp",
+              "Tổ chức hoạt động chuyên môn, cung cấp thông tin và hỗ trợ người lao động tìm hiểu quy định liên quan."
+            ],
+            [
+              "Cơ quan báo chí, truyền thông",
+              "Thông tin về thực tiễn thi hành, giới thiệu việc làm tích cực, phản ánh vi phạm có căn cứ."
+            ],
+            [
+              "Học sinh",
+              "Chấp hành quy định của trường và cộng đồng, biết tra cứu, đặt câu hỏi, tham gia tuyên truyền phù hợp và tìm người hỗ trợ khi cần."
+            ]
+          ],
+          "source": "TQ10, tr. 75"
+        },
+        {
+          "id": "lien-he-trach-nhiem",
+          "type": "question",
+          "text": "Tra cứu căn cứ về trách nhiệm của tổ chức, cá nhân. Nêu một việc em sẽ làm, cách xác định thông tin đúng và người có thể hỗ trợ kiểm tra.",
+          "source": "TQ10, tr. 75"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "5. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "phan-loai-hanh-vi",
+          "type": "question",
+          "text": "Phân tích bốn tình huống ở Hà Giang: phát hiện và tiêu hủy hơn 3.000 cây thuốc phiện, truyền thông COVID-19 bằng xe lưu động tại 246 thôn bản, phát hiện hành vi tàng trữ trái phép chất ma túy, phối hợp tuyên truyền giao thông học đường. Phân biệt hoạt động phòng ngừa, tuyên truyền với xử lý của cơ quan chức năng.",
+          "source": "HG10, tr. 74"
+        },
+        {
+          "id": "thao-luan-hg",
+          "type": "question",
+          "text": "Trao đổi về anh N ở đồn biên phòng chia sẻ pháp luật khi giúp bà con, học sinh H ở huyện Đồng Văn tham gia tuyên truyền hằng tháng và phản ứng khác nhau của M và B trong ngoại khóa an toàn giao thông. Đưa ra cách giúp bạn tham gia.",
+          "source": "HG10, tr. 75"
+        },
+        {
+          "id": "thao-luan-tq",
+          "type": "question",
+          "text": "So sánh cách tham gia của H ở huyện Chiêm Hóa, anh M khi giúp bà con làm rẫy và K, T trong ngoại khóa ở trường. Đề xuất một cách phù hợp để chia sẻ thông tin cho từng nhóm.",
+          "source": "TQ10, tr. 75–76"
+        },
+        {
+          "id": "doi-chieu-giao-thong",
+          "type": "updated_evidence",
+          "title": "🚦 Căn cứ thực hành tình huống giao thông",
+          "text": "Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15 có hiệu lực từ 01/01/2025. Khi đóng vai, dùng văn bản đang có hiệu lực tại thời điểm giả định và kiểm tra các dữ kiện về tuổi, phương tiện và hành vi.",
+          "source_url": "https://vanban.chinhphu.vn/?docid=211194&pageid=27160",
+          "source_name": "Cổng TTĐT Chính phủ, Luật 36/2024/QH15",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "id": "dong-vai-hg",
+          "type": "question",
+          "text": "Đóng vai một tình huống giao thông có người chưa thành niên. Xác định dữ kiện còn thiếu và cách ứng xử an toàn, đúng vai.",
+          "source": "HG10, tr. 75"
+        },
+        {
+          "id": "dong-vai-tq",
+          "type": "question",
+          "text": "Nhóm tự xây dựng và đóng vai tình huống giao thông. Trình bày căn cứ đã tra cứu và các bước trao đổi với người lớn hoặc cơ quan có thẩm quyền.",
+          "source": "TQ10, tr. 76"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "6. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "khau-hieu-hg",
+          "type": "question",
+          "text": "Thiết kế khẩu hiệu tuyên truyền cho người dân địa phương, nêu nhóm công chúng và hành động cụ thể.",
+          "source": "HG10, tr. 75"
+        },
+        {
+          "id": "ke-hoach-hg",
+          "type": "question",
+          "text": "Xây dựng kế hoạch tuyên truyền cho học sinh THCS, có mục đích, thời gian, đối tượng, nội dung, sản phẩm và cách đánh giá.",
+          "source": "HG10, tr. 75"
+        },
+        {
+          "id": "ap-phich-tq",
+          "type": "question",
+          "text": "Chuẩn bị tranh, ảnh hoặc bài viết có nguồn. Cùng nhóm thiết kế áp phích hoặc tranh cổ động, trình bày trên giấy hoặc PowerPoint rồi trưng bày và giới thiệu sản phẩm.",
+          "source": "TQ10, tr. 76"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-so-lieu",
+      "type": "single",
+      "q": "100.438 là đại lượng gì trong tư liệu Hà Giang năm 2021?",
+      "options": [
+        "Lượt nghe tuyên truyền trực tiếp",
+        "Số xã biên giới",
+        "Số cuộc thanh tra"
+      ],
+      "answer": 0,
+      "source": "HG10, tr. 70",
+      "explain": "Đơn vị là lượt người nghe, một người có thể xuất hiện ở nhiều lượt."
+    },
+    {
+      "id": "quiz-hinh-thuc",
+      "type": "multiple",
+      "q": "Hoạt động nào là hình thức phổ biến pháp luật được sách nêu?",
+      "options": [
+        "Tư vấn trực tiếp",
+        "Tuyên truyền qua loa hoặc báo chí",
+        "Thi tìm hiểu pháp luật",
+        "Tự áp mức xử phạt chưa tra cứu"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG10, tr. 72–74; TQ10, tr. 69–73",
+      "explain": "Hai nguồn có hình thức trực tiếp, truyền thông và hoạt động trải nghiệm."
+    },
+    {
+      "id": "quiz-doc-can-cu",
+      "type": "tf",
+      "q": "Đánh giá cách dùng tư liệu.",
+      "items": [
+        "Các số liệu năm 2021 tự động mô tả thực trạng hiện nay.",
+        "Tuổi, hành vi và thời điểm là dữ kiện cần kiểm tra khi đóng vai giao thông.",
+        "Có thể ghi rõ ảnh, phạm vi cũ và tên nơi hiện nay đã đối chiếu."
+      ],
+      "answer": [
+        "false",
+        "true",
+        "true"
+      ],
+      "source": "HG10, tr. 68–70, 75; TQ10, tr. 76",
+      "explain": "Giữ đúng bối cảnh và dùng căn cứ tương ứng với tình huống."
+    },
+    {
+      "id": "quiz-trung-bay",
+      "type": "order",
+      "q": "Sắp xếp các bước thực hiện áp phích trong sách.",
+      "items": [
+        "Chuẩn bị tư liệu có nguồn",
+        "Thảo luận nhóm và trình bày sản phẩm",
+        "Trưng bày và giới thiệu"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2"
+      ],
+      "source": "TQ10, tr. 76",
+      "explain": "Hoạt động đi từ chuẩn bị đến thiết kế rồi giới thiệu sản phẩm."
+    }
+  ],
+  "assignment": {
+    "title": "Kế hoạch và sản phẩm tuyên truyền pháp luật",
+    "prompt": "Nộp kế hoạch cho một nhóm học sinh THCS kèm khẩu hiệu hoặc áp phích, có mục tiêu, đối tượng, thời gian, cách tổ chức, nguồn pháp luật và cách đánh giá.",
+    "source": "HG10, tr. 67–75; TQ10, tr. 67–76",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq10-70-3.svg",
+    "caption": "Hình 7.5. Hội thi tiểu phẩm hưởng ứng Ngày Pháp luật Việt Nam tại thành phố Tuyên Quang trong tư liệu. Nguồn: Sở Nội vụ Tuyên Quang.",
+    "source": "TQ10",
+    "pdf": 70,
+    "bbox": [
+      165.8,
+      440.0,
+      372.8,
+      569.8
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG10.6",
+      "source_activity": "HG10, tr. 67 · Chia sẻ một buổi tuyên truyền em biết: thời gian, địa điểm, nội dung chính. Chỉ ",
+      "target": "khoi-dong-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.7",
+      "source_activity": "TQ10, tr. 67 · Kể lại một buổi em từng tham gia, nếu có. Trình bày nơi tổ chức, thời gian, điều",
+      "target": "khoi-dong-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.6",
+      "source_activity": "HG10, tr. 68–69 · Đọc thông tin và ảnh, phân biệt hoạt động kiểm tra với tình huống vi phạm. Có th",
+      "target": "nhan-xet-thuc-hien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.6",
+      "source_activity": "HG10, tr. 69–70 · Chỉ ra điểm nổi bật của hoạt động tuyên truyền ở địa bàn nguồn. Giải thích vì sa",
+      "target": "nhan-xet-tuyen-truyen",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.6",
+      "source_activity": "HG10, tr. 71 · Kể tên nhóm văn bản trong kế hoạch bầu cử và trong hội thoại. Nêu một ví dụ tuyê",
+      "target": "doc-ke-hoach-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.7",
+      "source_activity": "TQ10, tr. 69 · Từ buổi tuyên truyền ở Mã Lương, kể tên các lĩnh vực được giới thiệu. Tìm một ví",
+      "target": "doc-tinh-huong-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.6",
+      "source_activity": "HG10, tr. 73 · Kể tên hình thức thể hiện ở tư liệu Hà Giang, thêm ví dụ em biết. Chọn một hình ",
+      "target": "chon-hinh-thuc-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.7",
+      "source_activity": "TQ10, tr. 71 · Kể tên và bổ sung một hình thức ở địa bàn Tuyên Quang trong nguồn. Chọn hình thứ",
+      "target": "chon-hinh-thuc-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.7",
+      "source_activity": "TQ10, tr. 73 · Nêu hoạt động trong tư liệu nhà trường và hoạt động em đã thấy tại trường mình. ",
+      "target": "tai-nha-truong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.7",
+      "source_activity": "TQ10, tr. 74 · Từ tình huống, giải thích vai trò của hiểu biết pháp luật và hỗ trợ tại cộng đồn",
+      "target": "giai-thich-y-nghia",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.7",
+      "source_activity": "TQ10, tr. 75 · Tra cứu căn cứ về trách nhiệm của tổ chức, cá nhân. Nêu một việc em sẽ làm, cách",
+      "target": "lien-he-trach-nhiem",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.6",
+      "source_activity": "HG10, tr. 74 · Phân tích bốn tình huống ở Hà Giang: phát hiện và tiêu hủy hơn 3.000 cây thuốc p",
+      "target": "phan-loai-hanh-vi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.6",
+      "source_activity": "HG10, tr. 75 · Trao đổi về anh N ở đồn biên phòng chia sẻ pháp luật khi giúp bà con, học sinh H",
+      "target": "thao-luan-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.7",
+      "source_activity": "TQ10, tr. 75–76 · So sánh cách tham gia của H ở huyện Chiêm Hóa, anh M khi giúp bà con làm rẫy và ",
+      "target": "thao-luan-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.6",
+      "source_activity": "HG10, tr. 75 · Đóng vai một tình huống giao thông có người chưa thành niên. Xác định dữ kiện cò",
+      "target": "dong-vai-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.7",
+      "source_activity": "TQ10, tr. 76 · Nhóm tự xây dựng và đóng vai tình huống giao thông. Trình bày căn cứ đã tra cứu ",
+      "target": "dong-vai-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.6",
+      "source_activity": "HG10, tr. 75 · Thiết kế khẩu hiệu tuyên truyền cho người dân địa phương, nêu nhóm công chúng và",
+      "target": "khau-hieu-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.6",
+      "source_activity": "HG10, tr. 75 · Xây dựng kế hoạch tuyên truyền cho học sinh THCS, có mục đích, thời gian, đối tư",
+      "target": "ke-hoach-hg",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.7",
+      "source_activity": "TQ10, tr. 76 · Chuẩn bị tranh, ảnh hoặc bài viết có nguồn. Cùng nhóm thiết kế áp phích hoặc tra",
+      "target": "ap-phich-tq",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Số liệu, tên văn bản và cơ quan trong tư liệu giữ thời điểm gốc. Văn bản đối chiếu có ngày hiệu lực và ghi nguồn riêng.",
+    "Bỏ thông tin cá nhân không cần thiết khỏi tình huống. Các câu nhận xét hoặc đóng vai do giáo viên đánh giá."
+  ]
+}

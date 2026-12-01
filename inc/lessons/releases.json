@@ -162,6 +162,49 @@
         "l9-van-hoc-hien-dai",
         "l9-lich-su-que-huong"
       ]
+    },
+    "10": {
+      "status": "pilot_test",
+      "lessons": [
+        "l10-di-tich-danh-thang",
+        "l10-van-hoc-dan-gian",
+        "l10-nguon-luc-phat-trien",
+        "l10-lao-dong-viec-lam",
+        "l10-nghe-nghiep-dia-phuong",
+        "l10-giao-duc-phap-luat",
+        "l10-bao-ton-canh-quan",
+        "l10-kien-truc-truyen-thong",
+        "l10-tieu-chi-phat-trien-kinh-te"
+      ]
+    },
+    "11": {
+      "status": "pilot_test",
+      "lessons": [
+        "l11-lang-xa",
+        "l11-nghi-le-truyen-thong",
+        "l11-bac-ho-voi-tuyen-quang",
+        "l11-van-hoc-trung-dai",
+        "l11-kinh-te-hoi-nhap",
+        "l11-phat-trien-du-lich",
+        "l11-xu-huong-va-yeu-cau-nghe",
+        "l11-binh-dang-gioi",
+        "l11-nong-nghiep-xanh"
+      ]
+    },
+    "12": {
+      "status": "pilot_test",
+      "lessons": [
+        "l12-bdkh",
+        "l12-bac-ho-voi-ha-giang",
+        "l12-doi-moi-hoi-nhap",
+        "l12-van-hoc-hien-dai",
+        "l12-cac-nganh-dich-vu",
+        "l12-dinh-huong-kinh-te",
+        "l12-lua-chon-nghe-nghiep",
+        "l12-bao-hiem-an-sinh",
+        "l12-truyen-thong-tot-dep",
+        "l12-to-chuc-lanh-tho-kinh-te"
+      ]
     }
   }
 }

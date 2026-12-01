@@ -1,0 +1,842 @@
+{
+  "schema": 2,
+  "key": "l11-bac-ho-voi-tuyen-quang",
+  "grade": 11,
+  "title": "Bác Hồ với Tuyên Quang trong Cách mạng tháng Tám và kháng chiến",
+  "topic_id": "L11-bacHo",
+  "category": "",
+  "subtitle": "Hai thời kì căn cứ cách mạng qua địa danh, sự kiện và tư liệu.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "TQ11",
+      "unit": "TQ11.2",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 11",
+      "pages": "17–33",
+      "pdf": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận biết địa danh, sự kiện gắn với Chủ tịch Hồ Chí Minh ở Tuyên Quang trong Cách mạng tháng Tám 1945 và kháng chiến chống thực dân Pháp. Giải thích vị trí, vai trò của địa phương và đề xuất việc bảo tồn di tích.",
+          "source": "TQ11, tr. 17"
+        },
+        {
+          "id": "anh-mo-dau",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq11-20-1.svg",
+              "caption": "Hình 2.1. Chủ tịch Hồ Chí Minh chụp ảnh cùng một gia đình người Dao ở huyện Yên Sơn năm 1952 theo tư liệu. Nguồn: Cổng TTĐT Đảng bộ tỉnh Tuyên Quang.",
+              "source": "TQ11",
+              "pdf": 20,
+              "bbox": [
+                223.0,
+                481.0,
+                507.0,
+                626.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "ke-chuyen",
+          "type": "question",
+          "text": "Chia sẻ một sự kiện hoặc câu chuyện về Bác Hồ với Tuyên Quang, ghi thời gian và nguồn.",
+          "source": "TQ11, tr. 18"
+        },
+        {
+          "id": "hai-thoi-ki",
+          "type": "question",
+          "text": "Nêu giả thuyết vì sao Tuyên Quang được chọn làm căn cứ trong hai thời kì; so sánh lại sau khi đọc bài.",
+          "source": "TQ11, tr. 18"
+        }
+      ]
+    },
+    {
+      "id": "kien-thuc",
+      "title": "2. Khám phá kiến thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "vi-tri",
+          "type": "p",
+          "text": "Trong địa giới được sách mô tả, Tuyên Quang nằm ở vùng Việt Bắc; sách ghi các hướng giáp Cao Bằng, Bắc Kạn, Thái Nguyên, Yên Bái, Vĩnh Phúc, Phú Thọ và Hà Giang theo đơn vị lúc đó. Tư liệu 1 giải thích lợi thế: địa hình núi và sông, đất sản xuất, kết nối cơ quan lãnh đạo, gần dân và thuận bảo đảm bí mật.",
+          "source": "TQ11, tr. 18. Kỉ yếu Tuyên Quang tầm nhìn chiến lược của Chủ tịch Hồ Chí Minh (2020), tr. 39."
+        },
+        {
+          "id": "truyen-thong",
+          "type": "p",
+          "text": "Tư liệu nhắc các dấu mốc chống Tống (1075), chống Nguyên – Mông lần thứ hai (1285), phong trào Cần Vương (1885–1896) và khởi nghĩa Yên Thế. Sách ghi việc xây dựng tổ chức Đảng tại địa phương năm 1937, phát triển Việt Minh sau tháng 5/1941 ở chân núi Hồng, Na Mao, Khuôn Trạn, Kim Long, Thanh La và các địa bàn khác. Trung đội Cứu quốc quân III ra đời ngày 25/02/1944 ở Khuổi Kịch; phân khu Nguyễn Huệ và phong trào quần chúng tiếp tục phát triển trước 1945.",
+          "source": "TQ11, tr. 18–19"
+        },
+        {
+          "id": "vi-tri-truyen-thong",
+          "type": "question",
+          "text": "Dựa mục I và tư liệu 1, nêu nét nổi bật về vị trí chiến lược và truyền thống cách mạng, mỗi nhận xét có dẫn chứng.",
+          "source": "TQ11, tr. 19"
+        },
+        {
+          "id": "moc-1945",
+          "type": "table",
+          "head": [
+            "Mốc",
+            "Sự kiện"
+          ],
+          "rows": [
+            [
+              "10/03/1945",
+              "Khởi nghĩa Thanh La thắng lợi."
+            ],
+            [
+              "13 và 16/03/1945",
+              "Giải phóng huyện lị Sơn Dương sau trận Đăng Châu; tại đình Thanh La công bố châu Tự Do và Ủy ban lâm thời."
+            ],
+            [
+              "04 và 21/05/1945",
+              "Sơ đồ ghi hành trình từ Pác Bó đến địa bàn Tân Trào."
+            ],
+            [
+              "04/06/1945",
+              "Thành lập Khu giải phóng Việt Bắc; chọn Tân Trào làm thủ đô."
+            ],
+            [
+              "Cuối tháng 7/1945",
+              "Tư liệu 2 ghi cuộc trao đổi tại lán về thời cơ giành độc lập."
+            ],
+            [
+              "13/08/1945",
+              "Thành lập Ủy ban Khởi nghĩa toàn quốc và ban bố Quân lệnh số 1 vào đêm 13/08."
+            ],
+            [
+              "14–15/08/1945",
+              "Mốc Hội nghị toàn quốc của Đảng theo đoạn văn sách. Hồ sơ di tích ghi phạm vi 13–15/08."
+            ],
+            [
+              "16–17/08/1945",
+              "Quốc dân Đại hội tại đình Tân Trào; tán thành chủ trương Tổng khởi nghĩa và Mười chính sách của Việt Minh, lập Ủy ban Giải phóng dân tộc Việt Nam."
+            ],
+            [
+              "17–18/08/1945",
+              "Tư liệu 4 nêu lời tuyên thệ và lời kêu gọi toàn dân đứng lên giành độc lập."
+            ],
+            [
+              "21–22/08/1945",
+              "Khởi nghĩa thắng lợi ở thị xã Tuyên Quang, thành lập Ủy ban Cách mạng lâm thời tỉnh. Ngày 22/08 Chủ tịch Hồ Chí Minh rời Tân Trào."
+            ],
+            [
+              "02/09/1945",
+              "Đọc Tuyên ngôn Độc lập tại Quảng trường Ba Đình, khai sinh nước Việt Nam Dân chủ Cộng hòa."
+            ]
+          ],
+          "source": "TQ11, tr. 19–24, hình 2.3 và tư liệu 2–4"
+        },
+        {
+          "id": "tan-trao-1945",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq11-23-1.svg",
+              "caption": "Hình 2.2. Đình Hồng Thái tại Tân Trào. Ảnh: Lê Hồng Đức.",
+              "source": "TQ11",
+              "pdf": 23,
+              "bbox": [
+                144.0,
+                213.0,
+                438.0,
+                378.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-23-2.svg",
+              "caption": "Hình 2.3. Sơ đồ hoạt động năm 1945, theo sách Tuyên Quang, tr. 20.",
+              "source": "TQ11",
+              "pdf": 23,
+              "bbox": [
+                78.0,
+                422.0,
+                514.0,
+                543.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-24-1.svg",
+              "caption": "Hình 2.4. Lán Nà Nưa, còn gọi Nà Lừa trong hồ sơ Bảo tàng Hồ Chí Minh. Ảnh: Huy Hoàng, Báo Tuyên Quang.",
+              "source": "TQ11",
+              "pdf": 24,
+              "bbox": [
+                156.0,
+                444.0,
+                428.0,
+                593.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-25-1.svg",
+              "caption": "Hình 2.5. Đình Tân Trào, nơi diễn ra Quốc dân Đại hội. Ảnh: Huy Hoàng, Báo Tuyên Quang.",
+              "source": "TQ11",
+              "pdf": 25,
+              "bbox": [
+                121.0,
+                465.0,
+                467.0,
+                653.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khu-giai-phong",
+          "type": "p",
+          "text": "Sách mô tả khu giải phóng gồm địa bàn Cao Bằng, Bắc Kạn, Lạng Sơn, Hà Giang, Tuyên Quang, Thái Nguyên và một số vùng lân cận. Ủy ban Chỉ huy lâm thời do Hồ Chí Minh đứng đầu. Các hoạt động gồm bầu Hội đồng nhân dân, bình dân học vụ, bãi thuế bất hợp lý và thực hiện đời sống mới.",
+          "source": "TQ11, tr. 20–21"
+        },
+        {
+          "id": "chon-tan-trao",
+          "type": "question",
+          "text": "Giải thích việc chọn Tân Trào và kể các quyền, hoạt động người dân ở Khu giải phóng được hưởng theo sách.",
+          "source": "TQ11, tr. 21"
+        },
+        {
+          "id": "truc-thoi-gian",
+          "type": "question",
+          "text": "Dựa tư liệu 2, 3, 4 và nội dung mục II, vẽ trục thời gian chuẩn bị Tổng khởi nghĩa. Giải thích mối liên hệ giữa quyết định phát lệnh, hội nghị và đại hội.",
+          "source": "TQ11, tr. 21–23"
+        },
+        {
+          "id": "dong-gop-1945",
+          "type": "p",
+          "text": "Địa phương xây dựng chính quyền cách mạng; hỗ trợ gạo, rau củ, tre, vầu, lá cọ; bảo vệ cán bộ, cơ quan và đại biểu, hỗ trợ chuyển tin và góp phần vào thắng lợi. Tư liệu 5 ghi lời căn dặn cán bộ ở lại giúp đồng bào tổ chức đời sống sau khi Người rời Tân Trào.",
+          "source": "TQ11, tr. 23–24. Kỉ yếu năm 2020, tr. 127."
+        },
+        {
+          "id": "vai-tro-1945",
+          "type": "question",
+          "text": "Phân tích đóng góp của người dân Tuyên Quang. Từ tư liệu 5, nhận xét tình cảm của Chủ tịch Hồ Chí Minh với đồng bào địa phương.",
+          "source": "TQ11, tr. 24"
+        },
+        {
+          "id": "ten-lan-hoi-nghi",
+          "type": "updated_evidence",
+          "title": "📚 Tên di tích và mốc Hội nghị",
+          "text": "Hồ sơ Bảo tàng Hồ Chí Minh dùng tên lán Nà Lừa và ghi Hội nghị toàn quốc của Đảng từ 13 đến 15/08/1945. Sách dùng tên Nà Nưa và đoạn văn ghi 14–15/08. Giữ cách gọi trong chú thích ảnh, dẫn riêng nguồn đối chiếu.",
+          "source_url": "https://baotanghochiminh.vn/khu-di-tich-quoc-gia-dac-biet-tan-trao-tuyen-quang.htm",
+          "source_name": "Bảo tàng Hồ Chí Minh, hồ sơ Khu di tích Tân Trào",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "thoi-ki-khang-chien",
+      "title": "3. Thủ đô Kháng chiến",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "thu-do-khang-chien",
+          "type": "p",
+          "text": "Sau khi Toàn quốc kháng chiến bùng nổ ngày 19/12/1946, căn cứ được củng cố. Các địa bàn Sơn Dương, Yên Sơn, Chiêm Hóa trong tư liệu là nơi nhiều cơ quan Trung ương ở, làm việc; Chủ tịch Hồ Chí Minh trở lại Làng Sảo từ 02/04/1947.",
+          "source": "TQ11, tr. 25–27"
+        },
+        {
+          "id": "dia-danh-khang-chien",
+          "type": "table",
+          "head": [
+            "Thời gian",
+            "Địa điểm theo bảng sách"
+          ],
+          "rows": [
+            [
+              "02/04–19/05/1947",
+              "Làng Sảo, xã Hợp Thành, huyện Sơn Dương"
+            ],
+            [
+              "27/11–04/12/1947",
+              "Thôn Khuôn Đào, xã Trung Yên. Bảng in ghi huyện Yên Sơn; cần kiểm tra cách ghi địa bàn của nguồn."
+            ],
+            [
+              "04–28/12/1947",
+              "Khuổi Tấu, thôn Tấu Lìn, xã Hùng Lợi, huyện Yên Sơn"
+            ],
+            [
+              "12/09–16/12/1948",
+              "Thôn Lũng Tẩu, xã Tân Trào, huyện Sơn Dương"
+            ],
+            [
+              "19/12/1948–10/01/1949",
+              "Thôn Lũng Trò, xã Trung Trực, huyện Yên Sơn"
+            ],
+            [
+              "06/04–16/05/1949; 01/06/1949–01/1950; 04–09/1950",
+              "Khấu Lấu – Vực Hồ, xã Tân Trào, huyện Sơn Dương"
+            ],
+            [
+              "16/05–01/06/1949",
+              "Bản Chương, xã Hùng Lợi, huyện Yên Sơn"
+            ],
+            [
+              "12/1950",
+              "Đá Bàn, xã Mỹ Bằng, huyện Yên Sơn"
+            ],
+            [
+              "Từ 01/1951 đến 07/02/1951",
+              "Thôn Khuôn Mạ, xã Kiên Đài, huyện Chiêm Hóa"
+            ],
+            [
+              "02–03/1951; 05/1952",
+              "Thôn Phú An, xã Kim Bình, huyện Chiêm Hóa"
+            ],
+            [
+              "02/1951",
+              "Nà Mạ, thôn Pác Hóp, xã Linh Phú, huyện Chiêm Hóa"
+            ],
+            [
+              "04/1951",
+              "Hang đá Yên Thượng, xã Trung Yên, huyện Sơn Dương"
+            ],
+            [
+              "05–12/1951; 01–04/1952; 06–cuối 1952",
+              "Hang Bòng, thôn Bòng, xã Tân Trào, huyện Sơn Dương"
+            ],
+            [
+              "01–08/1954",
+              "Thôn Khuôn Điển, xã Kim Quan, huyện Yên Sơn"
+            ]
+          ],
+          "source": "TQ11, tr. 25–26, toàn bộ 14 dòng Bảng 1"
+        },
+        {
+          "id": "pham-vi-bang",
+          "type": "source_note",
+          "text": "Đoạn diễn giải nói đến 16 địa điểm, Bảng 1 có 14 dòng và một số dòng có nhiều mốc. Hai cách đếm không được coi là đồng nhất; chưa suy ra các địa điểm ngoài bảng. Trung Yên xuất hiện cạnh hai tên huyện trong hai dòng; giữ cách ghi nguồn và tra cứu thêm khi lập danh mục di tích.",
+          "source": "TQ11, tr. 25–26"
+        },
+        {
+          "id": "doi-chieu-dia-danh",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Xã Hợp Thành trong hồ sơ Làng Sảo nay thuộc xã Sơn Dương; Trung Yên và Kim Quan nay thuộc xã Tân Trào; Trung Trực nay thuộc xã Xuân Vân; Mỹ Bằng nay thuộc phường Mỹ Lâm; Linh Phú nay thuộc xã Tri Phú. Kiên Đài, Hùng Lợi, Kim Bình và Tân Trào giữ tên xã sau sắp xếp với phạm vi mới.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, Điều 1, các khoản 15, 16, 17, 26, 30, 34, 36, 105",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "id": "doc-bang-khang-chien",
+          "type": "question",
+          "text": "Dựa Bảng 1, giải thích quá trình hình thành Thủ đô Kháng chiến, kể các địa danh và phân biệt tên trong sự kiện với tên đối chiếu hiện nay.",
+          "source": "TQ11, tr. 26"
+        },
+        {
+          "id": "lang-sao",
+          "type": "p",
+          "text": "Làng Sảo là nơi ở và làm việc đầu tiên khi Chủ tịch Hồ Chí Minh trở lại Tuyên Quang thời kháng chiến. Sơ đồ ghi Hội nghị Trung ương 03–06/04, các phiên họp Hội đồng Chính phủ ngày 19/04, 30/04 và 15/05, cùng các sắc lệnh 41, 42, 45 và 47 liên quan hành chính, ngân sách, tòa án binh và tổ chức cơ quan.",
+          "source": "TQ11, tr. 27, hình 2.7"
+        },
+        {
+          "id": "lang-sao-tu-lieu",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq11-30-1.svg",
+              "caption": "Hình 2.6. Nhà bia di tích Làng Sảo. Ảnh: Thanh Phúc, Báo Tuyên Quang.",
+              "source": "TQ11",
+              "pdf": 30,
+              "bbox": [
+                292.5,
+                125.0,
+                510.2,
+                331.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-30-2.svg",
+              "caption": "Hình 2.7. Sơ đồ hoạt động tại Làng Sảo, theo sách Tuyên Quang, tr. 27.",
+              "source": "TQ11",
+              "pdf": 30,
+              "bbox": [
+                85.0,
+                388.0,
+                514.0,
+                590.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "phu-an",
+          "type": "p",
+          "text": "Phú An, Vinh Quang trong tư liệu, gắn với Đại hội II của Đảng, Đại hội thống nhất Việt Minh – Liên Việt từ 03 đến 07/03/1951 và hoạt động liên minh nhân dân Việt – Miên – Lào ngày 11/03/1951. Hồ Chí Minh là Chủ tịch danh dự Mặt trận Liên Việt; Tôn Đức Thắng làm Chủ tịch Mặt trận. Tư liệu 6 và 7 nhấn mạnh đoàn kết trong nước và giữa ba nước.",
+          "source": "TQ11, tr. 27–29, tư liệu 6–7"
+        },
+        {
+          "id": "phu-an-tu-lieu",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq11-31-1.svg",
+              "caption": "Hình 2.8. Chủ tịch Hồ Chí Minh và Tổng Bí thư Trường Chinh trao đổi về văn kiện Đại hội II. Nguồn: Địa chí Tuyên Quang (2014).",
+              "source": "TQ11",
+              "pdf": 31,
+              "bbox": [
+                173.0,
+                172.0,
+                417.0,
+                342.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-31-2.svg",
+              "caption": "Hình 2.9. Chủ tịch Hồ Chí Minh và các đại biểu tại Đại hội thống nhất Việt Minh – Liên Việt. Nguồn: Địa chí Tuyên Quang (2014).",
+              "source": "TQ11",
+              "pdf": 31,
+              "bbox": [
+                75.0,
+                462.0,
+                272.0,
+                646.0
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-32-1.svg",
+              "caption": "Hình 2.10. Chủ tịch Hồ Chí Minh và đại biểu dự Đại hội chiến sĩ thi đua và cán bộ gương mẫu toàn quốc, tháng 5/1952. Nguồn: Địa chí Tuyên Quang (2014).",
+              "source": "TQ11",
+              "pdf": 32,
+              "bbox": [
+                92.0,
+                427.0,
+                320.0,
+                617.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doi-chieu-dai-hoi-ii",
+          "type": "updated_evidence",
+          "title": "📚 Kiểm tra mốc Đại hội II",
+          "text": "Báo Tuyên Quang xác nhận Đại hội II diễn ra ngày 11–19/02/1951 tại Vinh Quang, nay thuộc xã Kim Bình. Phần diễn giải sách trang 28 in tháng 12, còn chú thích hình 2.8 ghi tháng 02/1951.",
+          "source_url": "https://baotuyenquang.com.vn/dang-trong-cuoc-song-hom-nay/202602/dai-hoi-dang-lan-thu-ii-tai-tuyen-quang-tam-voc-va-y-nghia-lich-su-40f449b/",
+          "source_name": "Báo Tuyên Quang, bài về Đại hội II của Đảng",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "id": "doi-chieu-thi-dua",
+          "type": "updated_evidence",
+          "title": "📚 Kiểm tra mốc Đại hội thi đua",
+          "text": "Bảo tàng Hồ Chí Minh ghi Đại hội chiến sĩ thi đua và cán bộ gương mẫu toàn quốc ngày 01–06/05/1952. Trong sách trang 29, đoạn văn ghi 1951, còn ảnh, trích bài nói và Bảng 1 đều hướng tới năm 1952. Sách nêu bảy gương tiêu biểu Cù Chính Lan, La Văn Cầu, Nguyễn Quốc Trị, Nguyễn Thị Chiên, Ngô Gia Khảm, Trần Đại Nghĩa và Hoàng Hanh. Cách gọi danh hiệu chung trong đoạn văn cần đối chiếu với sắc lệnh.",
+          "source_url": "https://baotanghochiminh.vn/tu-tuong-ho-chi-minh-ve-thi-dua-yeu-nuoc-nhung-gia-tri-to-lon-doi-voi-phong-trao-thi-dua-yeu-nuoc-hien-nay.htm",
+          "source_name": "Bảo tàng Hồ Chí Minh, bài về phong trào thi đua yêu nước",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "id": "hang-bong",
+          "type": "p",
+          "text": "Cụm Hang Bòng ở Tân Trào gắn với các quyết sách kinh tế, tài chính, quốc phòng, ngoại giao. Theo mô tả sách, di tích cách trung tâm xã Tân Trào theo địa giới lúc đó khoảng 2 km.",
+          "source": "TQ11, tr. 30"
+        },
+        {
+          "id": "hang-bong-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq11-33-1.svg",
+              "caption": "Hình 2.11. Tư liệu về lán Hang Bòng. Nguồn: Báo Nhân Dân.",
+              "source": "TQ11",
+              "pdf": 33,
+              "bbox": [
+                243.0,
+                83.2,
+                500.4,
+                245.0
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hang-bong-hoat-dong",
+          "type": "table",
+          "head": [
+            "Thời gian",
+            "Hoạt động theo Bảng 2"
+          ],
+          "rows": [
+            [
+              "06/05/1951",
+              "Sắc lệnh 165/SL về Ngân hàng Quốc gia Việt Nam."
+            ],
+            [
+              "Cuối 05/1951",
+              "Dự Hội nghị cán bộ quân sự."
+            ],
+            [
+              "21/11/1951",
+              "Chuẩn y chủ trương mở chiến dịch Hòa Bình."
+            ],
+            [
+              "26/12/1951",
+              "Bảng ghi chuyến thăm Nam Ninh, Trung Quốc."
+            ],
+            [
+              "08/03/1952",
+              "Dự họp Bộ Chính trị và trao nhiệm vụ đại sứ tại Liên Xô cho Nguyễn Lương Bằng."
+            ],
+            [
+              "22/04/1952",
+              "Khai mạc Hội nghị lần thứ III, khóa II, Ban Chấp hành Trung ương Đảng."
+            ],
+            [
+              "10/08/1952",
+              "Sắc lệnh 107/SL về danh hiệu thi đua ái quốc cho bảy chiến sĩ thi đua."
+            ],
+            [
+              "10/10/1952",
+              "Sắc lệnh 122/SL thành lập Nhà in quốc gia."
+            ],
+            [
+              "10/1952",
+              "Bảng ghi việc đi dự Đại hội XIX Đảng Cộng sản Liên Xô; cần đối chiếu biên niên để xác định tính chất tham dự."
+            ]
+          ],
+          "source": "TQ11, tr. 30, toàn bộ 9 dòng Bảng 2"
+        },
+        {
+          "id": "khuon-dien",
+          "type": "p",
+          "text": "Thôn Khuôn Điển trong rừng Nà Lơi thuộc địa bàn Kim Quan theo tư liệu. Từ tháng 01 đến 08/1954, Chủ tịch Hồ Chí Minh chủ trì các phiên họp về chính trị, quân sự, kinh tế, ngoại giao trong giai đoạn Đông Xuân 1953–1954 và Hội nghị Giơ-ne-vơ.",
+          "source": "TQ11, tr. 31–32"
+        },
+        {
+          "id": "khuon-dien-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq11-34-1.svg",
+              "caption": "Hình 2.12. Di tích hầm an toàn của Trung ương Đảng. Ảnh: Lê Hồng Đức.",
+              "source": "TQ11",
+              "pdf": 34,
+              "bbox": [
+                81.5,
+                252.0,
+                283.4,
+                391.4
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-34-2.svg",
+              "caption": "Hình 2.13. Di tích hầm an toàn của Chính phủ. Ảnh: Lê Hồng Đức.",
+              "source": "TQ11",
+              "pdf": 34,
+              "bbox": [
+                306.5,
+                252.0,
+                506.6,
+                391.4
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "khuon-dien-hoat-dong",
+          "type": "table",
+          "head": [
+            "Thời gian",
+            "Hoạt động theo Bảng 3"
+          ],
+          "rows": [
+            [
+              "01/01/1954",
+              "Bộ Chính trị phân công lãnh đạo chiến dịch Tây Bắc."
+            ],
+            [
+              "14/03/1954",
+              "Gửi thư động viên cán bộ, chiến sĩ ở Điện Biên Phủ."
+            ],
+            [
+              "08/05/1954",
+              "Gửi thư khen bộ đội, dân công, thanh niên xung phong và đồng bào Tây Bắc sau chiến thắng."
+            ],
+            [
+              "05/1954",
+              "Bàn về chủ trương đàm phán tại Hội nghị Giơ-ne-vơ."
+            ],
+            [
+              "07/1954",
+              "Chủ trì phiên họp Hội đồng Chính phủ về sản xuất, quân sự, ngoại giao và cải cách ruộng đất."
+            ],
+            [
+              "15/07/1954",
+              "Báo cáo tại Hội nghị Trung ương lần thứ 6 mở rộng về tình hình và nhiệm vụ mới."
+            ],
+            [
+              "10/08/1954",
+              "Viết bài Quê đâu cho bằng quê ta, đề cập việc vận động, ép buộc di cư vào Nam."
+            ]
+          ],
+          "source": "TQ11, tr. 31–32, toàn bộ 7 dòng Bảng 3"
+        },
+        {
+          "id": "gioi-thieu-diem-lich-su",
+          "type": "question",
+          "text": "Từ các hồ sơ và hình, xác định những địa danh ghi dấu hoạt động của Bác Hồ. Chọn một địa điểm, giới thiệu vai trò và căn cứ.",
+          "source": "TQ11, tr. 32"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "4. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "bang-vi-tri-truyen-thong",
+          "type": "question",
+          "text": "Lập bảng hai dòng: vị trí chiến lược và truyền thống cách mạng. Mỗi dòng có nét chính và một dẫn chứng.",
+          "source": "TQ11, tr. 32"
+        },
+        {
+          "id": "bang-dia-danh",
+          "type": "question",
+          "text": "Lập bảng số thứ tự, địa danh và hoạt động của Chủ tịch Hồ Chí Minh trong hai thời kì. Thêm cột thời gian hoặc nguồn để tránh lẫn sự kiện.",
+          "source": "TQ11, tr. 33"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "5. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "ho-so-di-tich",
+          "type": "question",
+          "text": "Chọn và sưu tầm tư liệu để giới thiệu một di tích gắn với hoạt động của Bác Hồ, ghi nguồn ảnh và phạm vi địa danh.",
+          "source": "TQ11, tr. 33"
+        },
+        {
+          "id": "bao-ton-di-tich",
+          "type": "question",
+          "text": "Đề xuất việc bảo tồn hoặc giới thiệu giá trị di tích ở địa phương. Giải thích tác dụng và điều kiện thực hiện.",
+          "source": "TQ11, tr. 33"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-moc-thang-tam",
+      "type": "order",
+      "q": "Sắp xếp các sự kiện theo thời gian.",
+      "items": [
+        "Ban bố Quân lệnh số 1",
+        "Quốc dân Đại hội",
+        "Khởi nghĩa thắng lợi ở thị xã Tuyên Quang",
+        "Tuyên ngôn Độc lập"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "source": "TQ11, tr. 21–24",
+      "explain": "Các mốc tương ứng 13/08, 16–17/08, 21/08 và 02/09/1945."
+    },
+    {
+      "id": "quiz-dong-gop",
+      "type": "multiple",
+      "q": "Tư liệu nêu những đóng góp nào của địa phương năm 1945?",
+      "options": [
+        "Xây dựng chính quyền cách mạng",
+        "Hỗ trợ lương thực và vật liệu",
+        "Bảo vệ cán bộ và hỗ trợ chuyển tin",
+        "Tổ chức Đại hội II trong năm 1945"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "TQ11, tr. 23–24",
+      "explain": "Đại hội II thuộc thời kì kháng chiến, năm 1951."
+    },
+    {
+      "id": "quiz-doc-bang",
+      "type": "tf",
+      "q": "Chọn đúng hoặc sai khi đọc hồ sơ địa danh.",
+      "items": [
+        "Bảng 1 có 14 dòng.",
+        "Mọi tên huyện trong bảng đều là địa chỉ hiện hành.",
+        "Một địa điểm có thể gắn nhiều mốc trong bảng."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "true"
+      ],
+      "source": "TQ11, tr. 25–26",
+      "explain": "Một số dòng có nhiều mốc; địa chỉ trong bảng phản ánh thời điểm tư liệu."
+    },
+    {
+      "id": "quiz-dinh-tan-trao",
+      "type": "single",
+      "q": "Hình 2.5 được chú thích là địa điểm gắn với sự kiện nào?",
+      "options": [
+        "Quốc dân Đại hội",
+        "Đại hội II tại Kim Bình",
+        "Hội nghị Giơ-ne-vơ"
+      ],
+      "answer": 0,
+      "source": "TQ11, tr. 22",
+      "explain": "Đình Tân Trào gắn với Quốc dân Đại hội ngày 16–17/08/1945.",
+      "image": "assets/tq11-25-1.svg"
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ giới thiệu một di tích lịch sử",
+    "prompt": "Nộp trục thời gian hoặc bảng, hồ sơ một di tích có nguồn và một đề xuất bảo tồn. Giải thích sự kiện, cách đối chiếu và địa danh hiện nay khi có căn cứ.",
+    "source": "TQ11, tr. 17–33",
+    "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
+  },
+  "hero": {
+    "path": "assets/tq11-25-1.svg",
+    "caption": "Hình 2.5. Đình Tân Trào, nơi diễn ra Quốc dân Đại hội. Ảnh: Huy Hoàng, Báo Tuyên Quang.",
+    "source": "TQ11",
+    "pdf": 25,
+    "bbox": [
+      121.0,
+      465.0,
+      467.0,
+      653.0
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "TQ11.2",
+      "source_activity": "TQ11, tr. 18 · Chia sẻ một sự kiện hoặc câu chuyện về Bác Hồ với Tuyên Quang, ghi thời gian và ",
+      "target": "ke-chuyen",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.2",
+      "source_activity": "TQ11, tr. 18 · Nêu giả thuyết vì sao Tuyên Quang được chọn làm căn cứ trong hai thời kì; so sán",
+      "target": "hai-thoi-ki",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.2",
+      "source_activity": "TQ11, tr. 19 · Dựa mục I và tư liệu 1, nêu nét nổi bật về vị trí chiến lược và truyền thống các",
+      "target": "vi-tri-truyen-thong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.2",
+      "source_activity": "TQ11, tr. 21 · Giải thích việc chọn Tân Trào và kể các quyền, hoạt động người dân ở Khu giải ph",
+      "target": "chon-tan-trao",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.2",
+      "source_activity": "TQ11, tr. 21–23 · Dựa tư liệu 2, 3, 4 và nội dung mục II, vẽ trục thời gian chuẩn bị Tổng khởi ngh",
+      "target": "truc-thoi-gian",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.2",
+      "source_activity": "TQ11, tr. 24 · Phân tích đóng góp của người dân Tuyên Quang. Từ tư liệu 5, nhận xét tình cảm củ",
+      "target": "vai-tro-1945",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.2",
+      "source_activity": "TQ11, tr. 26 · Dựa Bảng 1, giải thích quá trình hình thành Thủ đô Kháng chiến, kể các địa danh ",
+      "target": "doc-bang-khang-chien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.2",
+      "source_activity": "TQ11, tr. 32 · Từ các hồ sơ và hình, xác định những địa danh ghi dấu hoạt động của Bác Hồ. Chọn",
+      "target": "gioi-thieu-diem-lich-su",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.2",
+      "source_activity": "TQ11, tr. 32 · Lập bảng hai dòng: vị trí chiến lược và truyền thống cách mạng. Mỗi dòng có nét ",
+      "target": "bang-vi-tri-truyen-thong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.2",
+      "source_activity": "TQ11, tr. 33 · Lập bảng số thứ tự, địa danh và hoạt động của Chủ tịch Hồ Chí Minh trong hai thờ",
+      "target": "bang-dia-danh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.2",
+      "source_activity": "TQ11, tr. 33 · Chọn và sưu tầm tư liệu để giới thiệu một di tích gắn với hoạt động của Bác Hồ, ",
+      "target": "ho-so-di-tich",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.2",
+      "source_activity": "TQ11, tr. 33 · Đề xuất việc bảo tồn hoặc giới thiệu giá trị di tích ở địa phương. Giải thích tá",
+      "target": "bao-ton-di-tich",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
+    "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
+    "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá.",
+    "Giữ 14 dòng địa danh, 9 hoạt động tại Hang Bòng, 7 hoạt động tại Khuôn Điển, hai sơ đồ và toàn bộ nhóm nhiệm vụ.",
+    "Tách các mốc đọc từ bản in, mốc được nguồn chính thức đối chiếu và điểm còn cần xác minh."
+  ]
+}

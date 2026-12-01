@@ -1,0 +1,75 @@
+{
+  "questions": [
+    {
+      "id": "quiz-cong-suat",
+      "type": "single",
+      "q": "20.000 tấn/năm tại ví dụ nhà máy viên gỗ nén biểu thị điều gì?",
+      "options": [
+        "Công suất được nêu trong nguồn",
+        "Sản lượng thực tế của cả tỉnh",
+        "Tổng diện tích khai thác"
+      ],
+      "answer": 0,
+      "source": "HG10, tr. 52",
+      "explain": "Công suất, sản lượng và diện tích là ba đại lượng khác nhau."
+    },
+    {
+      "id": "quiz-an-toan",
+      "type": "tf",
+      "q": "Xét các cách ứng xử về an toàn.",
+      "items": [
+        "Có thể báo người phụ trách khi nhận thấy nguy cơ.",
+        "Quan sát ảnh đủ thay thế đánh giá an toàn tại nơi làm việc.",
+        "Cơ sở và người lao động đều có vai trò trong phòng ngừa."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "true"
+      ],
+      "source": "HG10, tr. 56–59; TQ10, tr. 57–59",
+      "explain": "Quy trình, giám sát và báo nguy cơ giúp phòng ngừa."
+    },
+    {
+      "id": "quiz-doi-chieu",
+      "type": "multiple",
+      "q": "Khi tìm một chương trình phù hợp cần kiểm tra gì từ thông báo tuyển sinh?",
+      "options": [
+        "Năm tuyển sinh",
+        "Tên ngành và trình độ",
+        "Phương thức và điều kiện đầu vào",
+        "Chỉ số người thích một nghề"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG10, tr. 62–63; TQ10, tr. 63–64",
+      "explain": "Đối chiếu đúng cơ sở, năm, ngành, hệ và điều kiện."
+    },
+    {
+      "id": "quiz-sau-buoc",
+      "type": "order",
+      "q": "Xếp các việc theo quá trình chuẩn bị nghề.",
+      "items": [
+        "Xác định sở thích và điểm mạnh",
+        "Dự định nghề",
+        "Tìm ngành và cơ sở",
+        "Kiểm tra môn và yêu cầu",
+        "Đối chiếu kết quả hiện tại",
+        "Lập kế hoạch và theo dõi"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "source": "HG10, tr. 60–62; TQ10, tr. 61–63",
+      "explain": "Kế hoạch gắn với sở thích, năng lực và yêu cầu đào tạo đã tra cứu."
+    }
+  ]
+}

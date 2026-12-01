@@ -13,6 +13,6 @@ foreach($keys as $key){
 }
 $expected=array_merge(array_map(fn($i)=>'HG7.'.$i,range(1,10)),array_map(fn($i)=>'TQ7.'.$i,range(1,9)));$actual=[];
 foreach($keys as $k)$actual=array_merge($actual,digital_lesson($k)['source_units']);sort($expected);sort($actual);g7check($expected===$actual,'All19 source units exactly once');
-g7check(digital_grade_release(7)&&!digital_grade_release(10),'Release completeness');
+g7check(digital_grade_release(7),'Release completeness');
 $m=json_decode(file_get_contents(__DIR__.'/../inc/editorial/manifest.json'),true);$u=array_column($m['units'],null,'id');g7check(end($u['HG7.10']['segments'])['pdf']===74&&end($u['TQ7.9']['segments'])['pdf']===75,'Body excludes appendices');
 echo "PASS grade7 pilot: 15 lessons, $photos figures, $questions questions; 19 source units; technical pilot only\n";

@@ -1,0 +1,161 @@
+{
+  "lesson": "l10-nghe-nghiep-dia-phuong",
+  "images": [
+    {
+      "path": "assets/hg10-52-1.svg",
+      "caption": "Hình 5.1. Chè Shan tuyết cổ thụ ở thôn Nà Thác, xã Phương Độ theo tư liệu. Nguồn: Cổng thông tin thành phố Hà Giang.",
+      "source": "HG10",
+      "pdf": 52,
+      "bbox": [
+        128.1,
+        201.0,
+        411.6,
+        380.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-53-1.svg",
+      "caption": "Hình 5.2. Sản xuất ván dán tại nhà máy chế biến gỗ công nghiệp Vị Xuyên. Nguồn: Báo Hà Giang.",
+      "source": "HG10",
+      "pdf": 53,
+      "bbox": [
+        127.6,
+        55.1,
+        411.0,
+        223.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-53-2.svg",
+      "caption": "Hình 5.3. Trồng cam theo VietGAP tại thị trấn Vĩnh Tuy trong tư liệu. Nguồn: Báo Hà Giang.",
+      "source": "HG10",
+      "pdf": 53,
+      "bbox": [
+        128.1,
+        476.9,
+        411.6,
+        646.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-54-1.svg",
+      "caption": "Hình 6.1. Hợp tác xã sản xuất, kinh doanh cá đặc sản Thái Hòa. Nguồn: Cổng TTĐT huyện Hàm Yên.",
+      "source": "TQ10",
+      "pdf": 54,
+      "bbox": [
+        45.6,
+        469.4,
+        260.5,
+        620.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-54-2.svg",
+      "caption": "Hình 6.2. Hợp tác xã Dược liệu Thuận Hằng. Nguồn: Báo Tuyên Quang.",
+      "source": "TQ10",
+      "pdf": 54,
+      "bbox": [
+        275.6,
+        469.4,
+        490.3,
+        621.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-55-1.svg",
+      "caption": "Hình 6.3. Thu hoạch chè Shan tuyết tại địa bàn Sơn Phú trong tư liệu. Nguồn: Báo Tuyên Quang.",
+      "source": "TQ10",
+      "pdf": 55,
+      "bbox": [
+        166.3,
+        85.0,
+        372.3,
+        337.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-54-1.svg",
+      "caption": "Hình 5.4. Trưng bày, bán các sản phẩm đặc trưng. Nguồn: Đài PT–TH Hà Giang.",
+      "source": "HG10",
+      "pdf": 54,
+      "bbox": [
+        83.5,
+        363.8,
+        457.3,
+        545.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-55-1.svg",
+      "caption": "Hình 5.5. Làng H’Mông Pả Vi trong tư liệu. Nguồn: Bộ Văn hóa, Thể thao và Du lịch.",
+      "source": "HG10",
+      "pdf": 55,
+      "bbox": [
+        76.5,
+        271.4,
+        459.9,
+        487.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-57-1.svg",
+      "caption": "Hình 5.6. Trang bị bảo hộ trong môi trường bụi, tiếng ồn. Nguồn: Đài PT–TH Hà Giang.",
+      "source": "HG10",
+      "pdf": 57,
+      "bbox": [
+        72.6,
+        289.5,
+        463.5,
+        445.3
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg10-58-1.svg",
+      "caption": "Hình 5.7. Tư liệu nhận diện nguy cơ khi làm việc trên cao. Nguồn: Báo Hà Giang.",
+      "source": "HG10",
+      "pdf": 58,
+      "bbox": [
+        128.1,
+        191.6,
+        411.6,
+        399.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-57-1.svg",
+      "caption": "Hình 6.4. Công nhân tại Công ty TNHH Gang thép Tuyên Quang trong tư liệu. Nguồn: Cổng TTĐT thành phố Tuyên Quang.",
+      "source": "TQ10",
+      "pdf": 57,
+      "bbox": [
+        72.3,
+        370.3,
+        466.3,
+        631.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq10-58-1.svg",
+      "caption": "Hình 6.5. Người lao động tại Công ty Cổ phần Woodsland Tuyên Quang trong tư liệu. Nguồn: Cổng TTĐT tỉnh Tuyên Quang.",
+      "source": "TQ10",
+      "pdf": 58,
+      "bbox": [
+        73.1,
+        316.9,
+        465.1,
+        566.0
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

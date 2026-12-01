@@ -1,0 +1,1333 @@
+{
+  "schema": 2,
+  "key": "l11-nong-nghiep-xanh",
+  "grade": 11,
+  "title": "Phát triển nông nghiệp xanh",
+  "topic_id": "L11-nongnghiepxanh",
+  "category": "",
+  "subtitle": "Đối chiếu các mô hình, sử dụng tài nguyên hiệu quả và xây dựng dự án phù hợp với địa phương.",
+  "review_status": "pilot_test",
+  "sources": [
+    {
+      "id": "HG11",
+      "unit": "HG11.7",
+      "title": "Sách GDĐP Hà Giang cũ – Lớp 11",
+      "pages": "103–120",
+      "pdf": [
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ]
+    },
+    {
+      "id": "TQ11",
+      "unit": "TQ11.6",
+      "title": "Sách GDĐP Tuyên Quang cũ – Lớp 11",
+      "pages": "67–77",
+      "pdf": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mục tiêu và vấn đề mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu-xanh",
+          "type": "p",
+          "text": "Giải thích khái niệm, mục tiêu và phương thức phát triển nông nghiệp xanh; phân tích tiềm năng, mô hình và cách thực hiện tại địa phương; rèn kĩ năng khảo sát, hợp tác và đề xuất dự án có tính khả thi, gắn chất lượng nông sản với bảo vệ môi trường.",
+          "source": "HG11, tr. 103; TQ11, tr. 67"
+        },
+        {
+          "id": "anh-mo-dau-xanh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-103-1.svg",
+              "caption": "Hình 7.1. Trồng dâu tây trên giá thể trong nhà lưới tại thôn Sảng Pả B, khu vực huyện Mèo Vạc (theo địa danh cũ trước sáp nhập). Nguồn: Tác giả.",
+              "source": "HG11",
+              "pdf": 103,
+              "bbox": [
+                253.9,
+                489,
+                490.7,
+                653.7
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-70-1.svg",
+              "caption": "Hình 6.1. Chè Shan tuyết tại khu vực Na Hang theo tư liệu; tên sản phẩm giữ theo nguồn.",
+              "source": "TQ11",
+              "pdf": 70,
+              "bbox": [
+                166,
+                482,
+                473,
+                670
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoa-tuan",
+          "type": "question",
+          "text": "Hoa và Tuấn cùng muốn làm kĩ sư nông nghiệp ở quê. Hoa muốn dùng phân bón, chất kích thích để thu nhanh, năng suất và lợi nhuận cao; Tuấn muốn hạn chế phân hóa học, thuốc trừ sâu, không dùng chất kích thích tăng trưởng để bảo đảm an toàn và môi trường mà vẫn có hiệu quả kinh tế. Nêu điểm chung, khác và lí giải lựa chọn em ủng hộ. Chia sẻ một sản phẩm nông nghiệp địa phương mà em biết.",
+          "source": "HG11, tr. 103–104; TQ11, tr. 67"
+        },
+        {
+          "id": "pham-vi-nong-nghiep",
+          "type": "source_note",
+          "text": "Dẫn chứng, chứng nhận, mô hình và số liệu giữ theo thời điểm hai sách. Các tên huyện chỉ phạm vi lịch sử trong nguồn; không thay một vùng huyện bằng xã cùng tên, không coi mọi mô hình còn hoạt động hoặc còn chứng nhận hiện nay.",
+          "source": "HG11, tr. 103–120; TQ11, tr. 67–77"
+        }
+      ]
+    },
+    {
+      "id": "khai-niem-xanh",
+      "title": "2. Khái niệm, mục tiêu và phương thức",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "khai-niem-tong-hop",
+          "type": "p",
+          "text": "Các cách tiếp cận trong hai sách cùng nhấn mạnh sản xuất đáp ứng nhu cầu lương thực, thực phẩm và an toàn; tiết kiệm vật tư, sử dụng hiệu quả đất, nước, tài nguyên; giảm tác động môi trường; xử lí, tái sử dụng chất thải hữu cơ, phụ phẩm; hướng tới tăng trưởng bền vững. Nông nghiệp xanh bao gồm nhiều cách thực hiện, có thể kết hợp canh tác hữu cơ, công nghệ cao và tuần hoàn.",
+          "source": "HG11, tr. 104–105; TQ11, tr. 68; các định nghĩa và tài liệu được sách dẫn"
+        },
+        {
+          "id": "phan-biet-thuat-ngu",
+          "type": "source_note",
+          "text": "Sách đặt cột “nông nghiệp cơ giới hóa và sử dụng hóa chất” để so sánh. Cơ giới hóa tự nó không đối lập với nông nghiệp xanh: phần mô hình thông minh cũng dùng máy móc, tự động hóa. Không đồng nhất mọi sản phẩm hữu cơ, VietGAP, công nghệ cao, “sạch” hoặc “xanh”; tư liệu mô tả quy trình, còn chứng nhận và độ an toàn của sản phẩm cụ thể cần hồ sơ kiểm chứng.",
+          "source": "HG11, tr. 105, 109–117; TQ11, tr. 68–73"
+        },
+        {
+          "id": "tu-khoa-xanh",
+          "type": "question",
+          "text": "Đọc các cách định nghĩa trong nguồn, chọn từ khóa về đầu vào, tài nguyên, chất thải, an toàn và hiệu quả; tự diễn đạt khái niệm bằng một đoạn ngắn. Chỉ rõ điểm chung và điểm riêng giữa các định nghĩa.",
+          "source": "HG11, tr. 104–105"
+        },
+        {
+          "id": "muc-tieu-phuong-thuc",
+          "type": "table",
+          "head": [
+            "Mục tiêu",
+            "Cách thực hiện được nguồn gợi ý"
+          ],
+          "rows": [
+            [
+              "Tăng sức cạnh tranh nông sản, cải thiện sinh kế",
+              "Nâng chất lượng, tổ chức chuỗi và quản lí quy trình"
+            ],
+            [
+              "Giảm lãng phí, phát triển công nghệ xử lí phụ phẩm",
+              "Thu gom, xử lí và tái sử dụng phù hợp"
+            ],
+            [
+              "Bảo vệ tài nguyên và hệ sinh thái",
+              "Tiết kiệm nước, sử dụng vật tư hợp lí, giảm hóa chất"
+            ],
+            [
+              "Ổn định sản xuất và đời sống",
+              "Canh tác thông minh, công nghệ số, quy trình được theo dõi"
+            ]
+          ],
+          "source": "HG11, tr. 105–106; TQ11, tr. 68"
+        },
+        {
+          "id": "so-do-mo-hinh-xanh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-106-1.svg",
+              "caption": "Hình 7.2. Sơ đồ mô hình phát triển nông nghiệp xanh.",
+              "source": "HG11",
+              "pdf": 106,
+              "bbox": [
+                95,
+                79.9,
+                448.9,
+                328.7
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "phan-tich-so-do-xanh",
+          "type": "question",
+          "text": "Trình bày mục tiêu và phương thức; giải thích mức phù hợp với nơi em sống. Đọc Hình 7.2: chính sách, thể chế; đầu vào gồm tài nguyên, giống, phân bón, thuốc bảo vệ thực vật, hóa chất; kiểm soát sản xuất và đầu ra; ứng dụng khoa học công nghệ; chất thải tác động đất, nước, không khí. Em chọn khâu nào cần ưu tiên và vì sao? Đây là câu hỏi lập luận, không có một khâu duy nhất để tự chấm.",
+          "source": "HG11, tr. 106"
+        }
+      ]
+    },
+    {
+      "id": "tiem-nang",
+      "title": "3. Tiềm năng và điều kiện triển khai",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "quy-hoach-nguon",
+          "type": "p",
+          "text": "Quy hoạch Hà Giang thời kì 2021–2030, tầm nhìn 2050 được sách dẫn đặt hướng xanh, bản sắc, bền vững, toàn diện, khai thác lợi thế vùng và chuỗi giá trị. Giữ phạm vi quy hoạch tỉnh tại thời điểm ban hành; không coi đây là quy hoạch thống nhất của tỉnh sau sắp xếp.",
+          "source": "HG11, tr. 106–109"
+        },
+        {
+          "id": "ruong-bac-thang",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-107-1.svg",
+              "caption": "Hình 7.3. Ruộng bậc thang Nậm Ty, nay thuộc xã Nậm Dịch. Nguồn: Sở Văn hóa, Thể thao và Du lịch tỉnh Hà Giang theo thời điểm nguồn.",
+              "source": "HG11",
+              "pdf": 107,
+              "bbox": [
+                87.4,
+                95,
+                472.7,
+                353.7
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "bon-nhom-tiem-nang",
+          "type": "table",
+          "head": [
+            "Nhóm điều kiện",
+            "Dẫn chứng và việc cần cân nhắc"
+          ],
+          "rows": [
+            [
+              "Đất đai",
+              "Nguồn điều tra năm 2022 nêu 8 nhóm đất; đất xám 585.418 ha, 74,28% diện tích tự nhiên của Hà Giang theo nguồn; thích hợp một số cây ăn quả, công nghiệp, dược liệu. Địa hình và thổ nhưỡng đa dạng hỗ trợ nhiều cơ cấu cây trồng."
+            ],
+            [
+              "Khí hậu",
+              "Nhiệt đới gió mùa có phân hóa theo độ cao, vùng mang đặc điểm á nhiệt đới và mùa đông lạnh; tạo sản phẩm đặc thù. Nhận định về vùng ít ô nhiễm trong sách là tiềm năng cần kiểm tra đất, nước cụ thể, không tự xác nhận sản phẩm an toàn."
+            ],
+            [
+              "Đa dạng sinh học",
+              "Sách liệt kê Tây Côn Lĩnh, Phong Quang, Bắc Mê, Du Già, Khau Ca, Bát Đại Sơn. Đây là danh mục và cách phân loại trong nguồn, không phải kiểm kê pháp lí hiện hành."
+            ],
+            [
+              "Nhân lực và hợp tác",
+              "Kinh nghiệm, tri thức bản địa; nhu cầu nâng kĩ năng; cơ sở đào tạo theo thời điểm sách; hợp tác Nhà nước – nhà khoa học – doanh nghiệp – nhà nông, chia sẻ kinh nghiệm và tâm huyết của người trẻ."
+            ]
+          ],
+          "source": "HG11, tr. 107–109; Báo cáo điều tra môi trường đất 2022 được sách dẫn"
+        },
+        {
+          "id": "tho-nhuong-sinh-vat",
+          "type": "p",
+          "text": "Bốn khu vực thổ nhưỡng trong nguồn gồm vòm nâng sông Chảy, Quản Bạ – Bắc Mê, Đồng Văn – Mèo Vạc, tây bắc Vĩnh Tuy; đó là phạm vi địa lí, không phải tên đơn vị hành chính mới. Các ví dụ sinh vật cần bảo vệ gồm voọc mũi hếch, voọc đen má trắng, gấu, sơn dương, khỉ mặt đỏ, báo hoa mai, báo gấm, gà lôi, trăn, rắn, kì đà, chim; nghiến, đinh, trai lí, bách vàng, thông đỏ, thông pà cò, đỉnh tùng, pơ mu, hoàng đàn rủ. Phát triển kinh tế và biến đổi khí hậu gây sức ép, đòi hỏi gắn sản xuất với bảo tồn.",
+          "source": "HG11, tr. 107–108"
+        },
+        {
+          "id": "danh-gia-tiem-nang",
+          "type": "question",
+          "text": "Từ quy hoạch nguồn và Hình 7.2, xác định cơ hội phát triển; phân tích bốn nhóm tiềm năng, rồi chỉ ra điều kiện có ở nơi em sống. Nhận định chi phí lao động thấp trong sách cần xem cùng thu nhập, kĩ năng và điều kiện lao động, không mặc định đó luôn là lợi thế.",
+          "source": "HG11, tr. 109, câu 1–3"
+        }
+      ]
+    },
+    {
+      "id": "mo-hinh-san-xuat",
+      "title": "4. Các mô hình và dẫn chứng địa phương",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "bon-nhom-mo-hinh",
+          "type": "table",
+          "head": [
+            "Nhóm mô hình",
+            "Điểm nhận diện"
+          ],
+          "rows": [
+            [
+              "Ứng dụng công nghệ cao, thông minh",
+              "Cơ giới hóa, tự động hóa, cảm biến, số hóa, giống và quy trình; đo hiệu quả đầu vào, đầu ra, chất lượng, môi trường."
+            ],
+            [
+              "Theo hướng hữu cơ, an toàn sinh học, thực hành tốt",
+              "Quản lí đất, nước, vật tư; ngăn tác nhân gây hại; ghi chép và truy xuất. Các loại tiêu chuẩn, chứng nhận khác nhau cần phân biệt."
+            ],
+            [
+              "Nông nghiệp gắn du lịch",
+              "Tham quan, trải nghiệm sản xuất, thu hoạch, chế biến; kết nối nông sản với văn hóa và du lịch cộng đồng."
+            ],
+            [
+              "Tuần hoàn, nông lâm kết hợp, cá – lúa",
+              "Xử lí phụ phẩm thành đầu vào; phối hợp trồng trọt, chăn nuôi, thủy sản, giảm lãng phí, gắn điều kiện sinh thái."
+            ]
+          ],
+          "source": "HG11, tr. 109–116; TQ11, tr. 68–72"
+        },
+        {
+          "id": "cam-vietgap",
+          "type": "p",
+          "text": "Tư liệu Hà Giang mô tả cam sành ở các vùng Vị Xuyên, Bắc Quang, Quang Bình theo địa bàn huyện trước sắp xếp. Mô hình VietGAP nêu vật tư có nguồn gốc, dùng đúng hướng dẫn, ghi nhật kí, không sử dụng thuốc diệt cỏ trong quy trình được mô tả, tem truy xuất và chỉ dẫn địa lí. Tư liệu Tuyên Quang mô tả cam, bưởi, chè theo hướng hữu cơ, rau an toàn và kiểm soát từ sản xuất tới kinh doanh. Nhãn gọi chung không thay giấy chứng nhận còn hiệu lực của từng cơ sở.",
+          "source": "HG11, tr. 109–110; TQ11, tr. 69–70"
+        },
+        {
+          "id": "anh-cam-huu-co",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-110-1.svg",
+              "caption": "Hình 7.4. Cam sành VietGAP tại xã Vĩnh Hảo trong tư liệu, nay thuộc xã Vĩnh Tuy. Nguồn: Tác giả.",
+              "source": "HG11",
+              "pdf": 110,
+              "bbox": [
+                206.2,
+                79.4,
+                476.7,
+                251.8
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-73-1.svg",
+              "caption": "Hình 6.6. Cam sành theo hướng hữu cơ tại khu vực Hàm Yên theo tư liệu.",
+              "source": "TQ11",
+              "pdf": 73,
+              "bbox": [
+                80,
+                309,
+                283,
+                451
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "thuy-canh",
+          "type": "p",
+          "text": "Mô hình rau thủy canh trong nhà có che ở khu vực Đồng Văn trong nguồn nhằm thích ứng quỹ đất và thời tiết. Cây được đỡ bằng rọ, giá thể, nhận dinh dưỡng hòa trong nước; có bể chứa, máng, dụng cụ đo nồng độ, pH, sục khí, bơm. Hiệu quả an toàn, tiết kiệm và năng suất phụ thuộc thiết kế, vận hành, kiểm soát; không tự khẳng định mọi sản phẩm thủy canh đều đạt chuẩn.",
+          "source": "HG11, tr. 110–111"
+        },
+        {
+          "id": "anh-thuy-canh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-111-1.svg",
+              "caption": "Hình 7.5. Rau thủy canh nhà lưới tại khu vực huyện Đồng Văn (theo địa danh cũ trước sáp nhập). Nguồn: My Ly.",
+              "source": "HG11",
+              "pdf": 111,
+              "bbox": [
+                229.6,
+                79.4,
+                490.9,
+                265.6
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-72-1.svg",
+              "caption": "Hình 6.2. Trồng rau ứng dụng công nghệ cao tại khu vực Sơn Dương theo tư liệu.",
+              "source": "TQ11",
+              "pdf": 72,
+              "bbox": [
+                93,
+                269,
+                294,
+                397
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-72-2.svg",
+              "caption": "Hình 6.3. Trồng dưa lưới tại khu vực Chiêm Hóa theo tư liệu.",
+              "source": "TQ11",
+              "pdf": 72,
+              "bbox": [
+                314,
+                267,
+                514,
+                395
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-72-3.svg",
+              "caption": "Hình 6.4. Trồng chè có tưới tự động tại khu vực Hàm Yên theo tư liệu.",
+              "source": "TQ11",
+              "pdf": 72,
+              "bbox": [
+                94,
+                453,
+                295,
+                573
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-72-4.svg",
+              "caption": "Hình 6.5. Trang trại bò sữa ứng dụng công nghệ cao tại khu vực Yên Sơn theo tư liệu.",
+              "source": "TQ11",
+              "pdf": 72,
+              "bbox": [
+                316,
+                442,
+                516,
+                572
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "cong-nghe-cao-tq",
+          "type": "p",
+          "text": "Tư liệu Tuyên Quang nêu rau công nghệ cao ở Trường Sinh; dưa nhà màng khu vực Chiêm Hóa; bưởi Phúc Ninh, hồng Xuân Vân, chè Trung Long, chè Shan tuyết; lựa chọn giống lạc L14 ở các vùng Chiêm Hóa, Lâm Bình; thay giống, thâm canh chè; bò sữa tại Mỹ Bằng, nhân giống trâu ngố, cá Anh Vũ bằng kĩ thuật được nguồn mô tả. Năm 2023, sách ghi 4 sản phẩm có chỉ dẫn địa lí: Cam sành Hàm Yên, Bưởi Soi Hà Yên Sơn, Chè Shan tuyết Na Hang, Rượu ngô men lá Na Hang. Tên sản phẩm giữ theo hồ sơ nguồn, không dùng số 4 làm tổng hiện tại.",
+          "source": "TQ11, tr. 68–69"
+        },
+        {
+          "id": "lua-huu-co",
+          "type": "p",
+          "text": "Dẫn chứng vụ mùa 2022 nêu liên kết lúa chất lượng cao theo hướng hữu cơ, gắn chuyển đổi số: vùng đất, quy trình và vật tư được kiểm soát, nhật kí điện tử lưu ngày gieo, cấy, bón phân, làm cỏ, sục bùn, thăm đồng, theo dõi cây bằng ảnh và video. Chữ “hữu cơ” trong tên mô hình không tự chứng minh cơ sở còn chứng nhận hiện nay.",
+          "source": "HG11, tr. 111–112"
+        },
+        {
+          "id": "anh-lua-cu-cai",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-111-2.svg",
+              "caption": "Hình 7.6. Lúa hữu cơ Bế Triều, địa bàn xã Quang Minh trong tư liệu, nay thuộc xã Bắc Quang. Nguồn: Thanh Loan.",
+              "source": "HG11",
+              "pdf": 111,
+              "bbox": [
+                205.3,
+                391.2,
+                490.9,
+                569.7
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-112-1.svg",
+              "caption": "Hình 7.7. Củ cải hữu cơ tại khu vực Xín Mần theo tư liệu. Nguồn: Tác giả.",
+              "source": "HG11",
+              "pdf": 112,
+              "bbox": [
+                200.7,
+                284.5,
+                476.6,
+                462.8
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "du-lieu-lua-2022",
+          "type": "table",
+          "head": [
+            "Chỉ tiêu theo nguồn",
+            "Giá trị"
+          ],
+          "rows": [
+            [
+              "Quy mô",
+              "16,22 ha; 136 hộ"
+            ],
+            [
+              "Địa bàn Quang Minh",
+              "5,5 ha"
+            ],
+            [
+              "Địa bàn Đồng Yên",
+              "8,12 ha"
+            ],
+            [
+              "Địa bàn Vĩnh Phúc",
+              "2,6 ha"
+            ],
+            [
+              "Năng suất trung bình",
+              "75,5 tạ/ha"
+            ],
+            [
+              "Công ty An Đạt Thành đã thu mua",
+              "6.697 kg; Quang Minh 2.260 kg, Vĩnh Phúc 4.437 kg"
+            ],
+            [
+              "Giá thu mua",
+              "10.000 đồng/kg"
+            ],
+            [
+              "Lợi nhuận sau chi phí theo sách",
+              "57 triệu đồng/ha"
+            ]
+          ],
+          "source": "HG11, tr. 112; Báo cáo tổng kết sản xuất nông nghiệp 2022, tháng 12/2022 được sách dẫn. Khối lượng doanh nghiệp thu mua không phải tổng sản lượng của 16,22 ha."
+        },
+        {
+          "id": "du-lieu-cu-cai",
+          "type": "table",
+          "head": [
+            "Chỉ tiêu",
+            "Dẫn chứng theo kì nguồn"
+          ],
+          "rows": [
+            [
+              "Củ cải tại xã Xín Mần, vụ đông 2022",
+              "14 ha; 5 ha liên kết Công ty Việt Nam Misaki, 3 ha liên kết HTX sản xuất nông nghiệp Xín Mần"
+            ],
+            [
+              "Sản lượng, thu mua theo đoạn nguồn",
+              "Trên 600 tấn; sách ghi thu mua 100% với giá 2.000 đồng/kg"
+            ],
+            [
+              "Lô hàng chính ngạch đầu tiên sách nêu",
+              "18 tấn củ cải muối sang Nhật Bản, lễ xuất khẩu ngày 13/1/2023 tại cơ sở chế biến xã Nàn Ma trong tư liệu"
+            ]
+          ],
+          "source": "HG11, tr. 112–113; chưa xác minh báo cáo gốc cho phạm vi “trên 600 tấn”, không suy ra năng suất hoặc tổng doanh thu."
+        },
+        {
+          "id": "huu-co-an-toan-sinh-hoc",
+          "type": "p",
+          "text": "Sách Tuyên Quang mô tả trồng cam, bưởi, chè theo hướng hữu cơ, rau an toàn và truy xuất; vùng chăn nuôi lợn an toàn sinh học, cá lồng sông hồ. Mô hình lợn đen ở địa bàn Thái Bình trong nguồn nêu ba tiêu chí về thức ăn, không dùng kháng sinh/chất tạo nạc và không gây ô nhiễm. Đây là mô tả mô hình, không phải hướng dẫn bỏ điều trị thú y hoặc bảo đảm tuyệt đối không ô nhiễm.",
+          "source": "TQ11, tr. 69–70"
+        },
+        {
+          "id": "anh-chan-nuoi",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq11-73-2.svg",
+              "caption": "Hình 6.7. Lợn đen bản địa theo hướng hữu cơ tại khu vực Yên Sơn theo tư liệu.",
+              "source": "TQ11",
+              "pdf": 73,
+              "bbox": [
+                305,
+                310,
+                508,
+                450
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "nong-nghiep-du-lich",
+          "type": "p",
+          "text": "Trải nghiệm sản xuất và thu hoạch giúp kết nối đầu ra, quảng bá, tạo việc làm. Nguồn Hà Giang nêu thôn Nặm Đăng, xã Quản Bạ; nguồn Tuyên Quang nêu OCOP, cá lòng hồ kết hợp văn hóa, bắt cá và làm bún khô tại Đà Vị trong tư liệu, ruộng bậc thang, chè, dâu tây Hồng Thái; vườn cam, thanh long tại khu vực Hàm Yên; hái, chế biến chè Vĩnh Tân ở Tân Trào và chè ở Mỹ Bằng. Hiệu quả cần xem cùng bảo vệ cảnh quan, an toàn và khả năng phục vụ.",
+          "source": "HG11, tr. 113; TQ11, tr. 70–71"
+        },
+        {
+          "id": "anh-nong-nghiep-du-lich",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-113-1.svg",
+              "caption": "Hình 7.8. Trải nghiệm thu hoạch nông sản tại thôn Nặm Đăng, xã Quản Bạ. Nguồn: Tác giả.",
+              "source": "HG11",
+              "pdf": 113,
+              "bbox": [
+                215.5,
+                178.4,
+                490.9,
+                398.6
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-74-1.svg",
+              "caption": "Hình 6.8. Trải nghiệm hái chè tại địa bàn xã Mỹ Bằng trong tư liệu, nay thuộc phường Mỹ Lâm.",
+              "source": "TQ11",
+              "pdf": 74,
+              "bbox": [
+                82,
+                261,
+                288,
+                402
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-74-2.svg",
+              "caption": "Hình 6.9. Trải nghiệm vườn cam hơn 30 năm tuổi tại xã Phù Lưu, tuổi vườn theo thời điểm nguồn.",
+              "source": "TQ11",
+              "pdf": 74,
+              "bbox": [
+                301,
+                260,
+                507,
+                402
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "nong-nghiep-tuan-hoan",
+          "type": "p",
+          "text": "Chất thải, phụ phẩm sau thu gom, xử lí phù hợp có thể làm đầu vào cho chu trình khác. Nguồn Hà Giang nêu lúa – nấm – phân hữu cơ tại địa bàn Phương Độ, Phương Thiện; cỏ – bò, bò – trùn quế – cỏ – ngô – cây ăn quả – gia súc, gia cầm ở vùng cao nguyên đá; lúa – cá ở miền tây. Tuyên Quang có liên kết nuôi giun quế, nông lâm kết hợp với cây bản địa tầng cao, keo tầng giữa, cây ăn quả tầng dưới; cá – lúa; trồng keo cùng chăn nuôi trong mô hình được mô tả. Không tự mở rộng hoạt động chăn nuôi vào vùng rừng được bảo vệ.",
+          "source": "HG11, tr. 115–116; TQ11, tr. 71–72"
+        },
+        {
+          "id": "anh-tuan-hoan",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-116-1.svg",
+              "caption": "Hình 7.11. Hai sơ đồ minh họa nông nghiệp tuần hoàn. Nguồn: Tác giả.",
+              "source": "HG11",
+              "pdf": 116,
+              "bbox": [
+                65.2,
+                255.2,
+                478.1,
+                439.3
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-75-1.svg",
+              "caption": "Hình 6.10. Nông lâm kết hợp, chăn nuôi dưới tán rừng và thủy sản vùng lòng hồ Na Hang – Lâm Bình theo nguồn.",
+              "source": "TQ11",
+              "pdf": 75,
+              "bbox": [
+                83,
+                181,
+                293,
+                324
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-75-2.svg",
+              "caption": "Hình 6.11. Nuôi giun quế tại hợp tác xã ở khu vực Yên Sơn theo tư liệu.",
+              "source": "TQ11",
+              "pdf": 75,
+              "bbox": [
+                302,
+                182,
+                513,
+                325
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "so-sanh-mo-hinh",
+          "type": "question",
+          "text": "Từ các hình và đoạn đọc, mô tả mô hình, phân tích lợi ích, đặc điểm chung và chia sẻ một mô hình có căn cứ tại địa phương. Hoàn thành bảng so sánh theo sáu tiêu chí: cải tạo đất; giống; chăm sóc, bảo vệ; môi trường; lợi ích kinh tế; lợi ích khác. Lập luận dựa trên quy trình, không gán mọi hoạt động truyền thống là gây ô nhiễm.",
+          "source": "HG11, tr. 116–117; TQ11, tr. 72, câu 1–2"
+        }
+      ]
+    },
+    {
+      "id": "cach-thuc-xanh",
+      "title": "5. Kĩ thuật, quản lí và bảo vệ môi trường",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "cong-nghe-thong-minh",
+          "type": "table",
+          "head": [
+            "Công nghệ/giải pháp trong nguồn",
+            "Chức năng cần tìm hiểu"
+          ],
+          "rows": [
+            [
+              "Cảm biến, IoT và GIS",
+              "Theo dõi môi trường, hỗ trợ tưới, quản lí, dự báo sâu bệnh và truy xuất; dữ liệu cần được kiểm tra."
+            ],
+            [
+              "Robot, thiết bị không người lái và vệ tinh",
+              "Hỗ trợ lao động, khảo sát, thu thập dữ liệu, quản lí trang trại."
+            ],
+            [
+              "Đèn LED; nhà kính, nhà lưới; thủy canh, khí canh; trồng cây – nuôi cá tích hợp",
+              "Chủ động môi trường và quy trình khi phù hợp điều kiện, vốn và vận hành."
+            ],
+            [
+              "Biện pháp sinh học; hỗ trợ thụ phấn; luân chuyển mùa vụ, phụ phẩm",
+              "Giảm áp lực dịch hại, sử dụng nguồn lực và duy trì đất."
+            ],
+            [
+              "Hệ thống kiến thức trực tuyến và liên kết chuyên gia",
+              "Kết nối người sản xuất với thông tin và tư vấn có nguồn."
+            ],
+            [
+              "Di truyền, chọn và lai giống",
+              "Lựa chọn giống phù hợp điều kiện canh tác, khí hậu, chất lượng và sản lượng."
+            ]
+          ],
+          "source": "HG11, tr. 114–115; TQ11, tr. 72–73"
+        },
+        {
+          "id": "anh-cong-nghe",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-114-1.svg",
+              "caption": "Hình 7.9. Trồng dưa nhà lưới tại khu vực huyện Vị Xuyên (theo địa danh cũ trước sáp nhập). Nguồn: Biện Luận.",
+              "source": "HG11",
+              "pdf": 114,
+              "bbox": [
+                225.4,
+                79.4,
+                476.8,
+                265.6
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-114-2.svg",
+              "caption": "Hình 7.10. Ứng dụng công nghệ thông minh trong trồng rau tại khu vực Quản Bạ theo tư liệu. Nguồn: Tác giả.",
+              "source": "HG11",
+              "pdf": 114,
+              "bbox": [
+                182.2,
+                394,
+                476.7,
+                583.3
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-76-1.svg",
+              "caption": "Hình 6.12. Rau thủy canh tại khu vực Sơn Dương theo tư liệu.",
+              "source": "TQ11",
+              "pdf": 76,
+              "bbox": [
+                95,
+                192,
+                300,
+                307
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-76-2.svg",
+              "caption": "Hình 6.13. Tưới nhỏ giọt tại khu vực Chiêm Hóa theo tư liệu.",
+              "source": "TQ11",
+              "pdf": 76,
+              "bbox": [
+                313,
+                190,
+                519,
+                307
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "tuoi-va-tu-dong",
+          "type": "p",
+          "text": "Tư liệu Tuyên Quang mô tả tưới nhỏ giọt điều khiển bằng điện thoại, đưa nước và dinh dưỡng theo hệ thống, giảm lãng phí nếu thiết kế, vận hành đúng; trang trại bò sữa tự động hóa chế biến thức ăn, theo dõi sức khỏe, làm mát, xử lí chất thải, vắt và bảo quản sữa. Chú ý phân biệt tên công nghệ, điều kiện và hiệu quả thực tế.",
+          "source": "TQ11, tr. 72–73"
+        },
+        {
+          "id": "vat-tu-an-toan",
+          "type": "p",
+          "text": "Nguồn nêu nguyên liệu hữu cơ được ngâm, ủ; chế phẩm sinh học; hạn chế phân vô cơ, thuốc bảo vệ thực vật; quy trình VietGAP; đệm lót sinh học, thức ăn sinh học, phòng dịch bằng vaccine và xử lí nước thủy sản. Tên thương mại Libio trong ảnh là dẫn chứng sách, không xác nhận sản phẩm hay hướng dẫn liều dùng. Thực hành cần quy trình được người có chuyên môn kiểm tra, không tự pha, phun thuốc hoặc xử lí chất thải nguy hại.",
+          "source": "TQ11, tr. 73–74"
+        },
+        {
+          "id": "anh-vat-tu",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq11-77-1.svg",
+              "caption": "Hình 6.14. Sử dụng chế phẩm hữu cơ vi sinh tại vườn cam khu vực Hàm Yên theo nguồn.",
+              "source": "TQ11",
+              "pdf": 77,
+              "bbox": [
+                79,
+                62,
+                283,
+                194
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-77-2.svg",
+              "caption": "Hình 6.15. Sử dụng cám sinh học Libio trong mô hình tại khu vực Yên Sơn; tên thương mại theo tư liệu, không phải khuyến nghị mua sản phẩm.",
+              "source": "TQ11",
+              "pdf": 77,
+              "bbox": [
+                298,
+                62,
+                503,
+                194
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "xu-li-tuan-hoan",
+          "type": "p",
+          "text": "Giun quế, phân hữu cơ và hầm biogas là các hướng tận dụng phụ phẩm sau xử lí. Trang trại phối hợp cây, vật nuôi, rừng theo điều kiện cho phép; cây cung cấp thức ăn, vật liệu và nhận dinh dưỡng sau xử lí. Trong cá – lúa, cá có thể sử dụng sinh vật sẵn có, hỗ trợ sục bùn, hạn chế một số sinh vật hại và cung cấp dinh dưỡng. Hình 7.11 trình bày hai chu trình, gồm phụ phẩm – thức ăn sinh học – đệm lót – phân vi sinh/giun quế/ấu trùng – tích hợp chăn nuôi – phân bón lại cây. Lợi ích phụ thuộc kiểm soát chất thải và quy trình.",
+          "source": "HG11, tr. 115–116; TQ11, tr. 74"
+        },
+        {
+          "id": "anh-ca-lua-biogas",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq11-77-3.svg",
+              "caption": "Hình 6.16. Mô hình cá – lúa tại khu vực Sơn Dương theo tư liệu.",
+              "source": "TQ11",
+              "pdf": 77,
+              "bbox": [
+                80,
+                504,
+                292,
+                641
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-77-4.svg",
+              "caption": "Hình 6.17. Hầm biogas xử lí chất thải chăn nuôi tại khu vực Yên Sơn theo tư liệu.",
+              "source": "TQ11",
+              "pdf": 77,
+              "bbox": [
+                310,
+                504,
+                495,
+                641
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "de-xuat-cach-thuc",
+          "type": "question",
+          "text": "Kể tên cách sản xuất trong hình 6.12–6.17; phân tích tác động môi trường. Lập bảng hai cột Đề xuất ý tưởng – Cách thực hiện. Nêu định hướng công nghệ thông minh gắn môi trường, vai trò tuần hoàn với kinh tế và một giải pháp phù hợp nơi em sống; giải thích lựa chọn.",
+          "source": "HG11, tr. 117; TQ11, tr. 75"
+        },
+        {
+          "id": "doi-chieu-dia-danh-xanh",
+          "type": "updated_evidence",
+          "title": "📍 Địa danh đã đối chiếu",
+          "text": "Theo Nghị quyết 1684 năm 2025: Nậm Ty → Nậm Dịch; Vĩnh Hảo → Vĩnh Tuy; Quang Minh → Bắc Quang; Vĩnh Phúc → Đồng Yên; Phương Độ, Phương Thiện → phường Hà Giang 1; Nàn Ma → Pà Vầy Sủ; Mỹ Bằng → phường Mỹ Lâm; Phúc Ninh → Xuân Vân; Đà Vị → Hồng Thái. Phạm vi địa bàn cũ nằm trong đơn vị mới, không có nghĩa phạm vi số liệu được mở rộng.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Ủy ban Thường vụ Quốc hội, Nghị quyết 1684/NQ-UBTVQH15, Điều 1, khoản 8, 30, 82, 84, 85, 94, 101, 105, 110; Cổng TTĐT Chính phủ",
+          "checked_at": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh-du-an",
+      "title": "6. Khảo sát, thực hành và báo cáo dự án",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "khao-sat-mo-hinh",
+          "type": "question",
+          "text": "Khảo sát tiềm năng nông nghiệp xanh tại địa phương; đánh giá lợi ích và khó khăn, thách thức; chọn một mô hình phù hợp để lên ý tưởng và báo cáo trước lớp. Ghi rõ quan sát, phỏng vấn hay tài liệu nào làm căn cứ, không biến dự kiến thành kết quả.",
+          "source": "HG11, tr. 117, luyện tập 1–4"
+        },
+        {
+          "id": "chuan-bi-du-an",
+          "type": "p",
+          "text": "Chọn điều tra sử dụng phân bón hoặc thực hành trồng cây với kĩ thuật bón phân phù hợp. Chuẩn bị công cụ ghi hình, máy tính, phương tiện báo cáo và tư liệu đã có; xác định đối tượng, mục đích, phiếu thu thập dữ liệu, ưu điểm, hạn chế, giá trị thực tiễn và đề xuất. Việc ghi hình, phỏng vấn cần sự đồng ý của người tham gia.",
+          "source": "TQ11, tr. 75–76"
+        },
+        {
+          "id": "sau-buoc-ke-hoach",
+          "type": "table",
+          "head": [
+            "Bước",
+            "Nhiệm vụ"
+          ],
+          "rows": [
+            [
+              "1. Chọn chủ đề, tên",
+              "Nêu giống cây, kĩ thuật bón phân và nơi thực hiện hoặc phạm vi điều tra."
+            ],
+            [
+              "2. Xác định mục tiêu",
+              "Mục tiêu quan sát được, phù hợp chủ đề và điều kiện học tập."
+            ],
+            [
+              "3. Xác định nhiệm vụ, phân công",
+              "Tìm thông tin có nguồn; quan sát công đoạn; thực hiện bước đơn giản; tổng hợp, thiết kế, phân công báo cáo."
+            ],
+            [
+              "4. Xác định cách thực hiện",
+              "Phỏng vấn, thực địa, đọc tài liệu; phiếu hỏi, máy ảnh/điện thoại; sổ, ảnh, ghi âm hoặc phim để lưu chứng cứ."
+            ],
+            [
+              "5. Chọn thời gian",
+              "Dự án HG11 dự kiến 4 tuần ngoài giờ chính khóa; điều chỉnh dưới hướng dẫn giáo viên, ghi rõ lịch thực tế."
+            ],
+            [
+              "6. Dự kiến sản phẩm",
+              "Nhật kí, bảng dữ liệu, bài thuyết trình, tập san, mô hình, mẫu vật, ảnh/video tự làm phù hợp."
+            ]
+          ],
+          "source": "HG11, tr. 118–119; TQ11, tr. 75–76"
+        },
+        {
+          "id": "mau-ke-hoach-tq",
+          "type": "table",
+          "head": [
+            "Thời gian",
+            "Nội dung thực hiện",
+            "Người thực hiện"
+          ],
+          "rows": [
+            [
+              "Nhóm điền lịch",
+              "Nhóm điền việc và sản phẩm cần có",
+              "Nhóm điền thành viên phụ trách"
+            ]
+          ],
+          "source": "TQ11, tr. 76. Ghi tên nhóm, tên dự án phía trên; bảng được phục hồi từ scan vì OCR thiếu cột."
+        },
+        {
+          "id": "bao-cao-danh-gia",
+          "type": "p",
+          "text": "Trình bày kế hoạch, nhận góp ý và chỉnh sửa trước khi làm; thực hiện đúng phân công, ghi thay đổi và dữ liệu. Tổng hợp kết quả, thảo luận, viết và trình bày báo cáo; xem xét điều đã học, vai trò phân bón, giới hạn dự án. Sản phẩm có thể trình bày qua thuyết trình, đóng vai, phim khoa học hoặc trò chơi đã chuẩn bị. Học sinh và giáo viên thống nhất tiêu chí, tự đánh giá, đánh giá đồng đẳng và bình chọn trong lớp.",
+          "source": "HG11, tr. 119; TQ11, tr. 76"
+        },
+        {
+          "id": "nen-khong-nen",
+          "type": "question",
+          "text": "Lập bảng việc nên làm – không nên làm trong sản xuất xanh; chọn một biện pháp gắn bảo vệ môi trường và trình bày đủ Biện pháp – Cách thực hiện – Người cùng thực hiện. Giải thích căn cứ và điều kiện áp dụng.",
+          "source": "TQ11, tr. 76–77"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "7. Vận dụng và khởi nghiệp xanh",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "thu-nghiem-gia-dinh",
+          "type": "question",
+          "text": "Lựa chọn, thử nghiệm trồng rau theo mô hình tuần hoàn tại gia đình nếu có điều kiện và người lớn hướng dẫn; ghi nhật kí, vật liệu, quy trình, kết quả và điều cần sửa. Chỉ dùng vật liệu đã xử lí an toàn; không tự dùng phân tươi cho rau ăn sống.",
+          "source": "HG11, tr. 119, vận dụng 2"
+        },
+        {
+          "id": "mau-khoi-nghiep",
+          "type": "table",
+          "head": [
+            "Phần",
+            "Nội dung cần thể hiện"
+          ],
+          "rows": [
+            [
+              "I. Giới thiệu",
+              "Loại sản phẩm; lí do chọn; mục tiêu, nhiệm vụ; tiềm năng, điều kiện thành công."
+            ],
+            [
+              "II. Phân tích thị trường",
+              "Khảo sát nhu cầu; thị trường tiềm năng và mục tiêu; nguồn cung, đối thủ, lợi thế; rủi ro và biện pháp khắc phục."
+            ],
+            [
+              "III. Mô tả dự án",
+              "Mẫu sản phẩm/dịch vụ, kiểu dáng, màu, khối lượng, kích cỡ, lợi ích khách hàng; nguồn nguyên liệu hữu cơ an toàn; quy trình; giá thành, giá bán dự kiến; địa điểm."
+            ]
+          ],
+          "source": "HG11, tr. 119–120, mẫu dự án “Khởi nghiệp xanh”"
+        },
+        {
+          "id": "du-an-khoi-nghiep",
+          "type": "question",
+          "text": "Thiết kế dự án phù hợp: củ cải với nguồn phân hữu cơ đã xử lí; giun quế kết hợp trồng rau mầm; hành thủy canh không dùng chất kích thích, hoặc ý tưởng khác có căn cứ. Hoàn thành ba phần mẫu; phân biệt dự toán, thử nghiệm và kinh doanh thực tế. Đánh giá tính khả thi thay vì tự khẳng định lợi nhuận.",
+          "source": "HG11, tr. 119–120, vận dụng 3"
+        },
+        {
+          "id": "lua-chon-van-dung-tq",
+          "type": "question",
+          "text": "Chọn một: lập kế hoạch và thực hiện hoạt động trách nhiệm của học sinh với sản xuất xanh, môi trường; hoặc thiết kế áp phích, video, bài viết giới thiệu sản xuất và sản phẩm xanh. Chỉ sử dụng ảnh, video có thật và quyền sử dụng phù hợp; ghi nguồn, không tự tạo chứng nhận.",
+          "source": "TQ11, tr. 77, vận dụng 1–2"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "xanh-multiple",
+      "type": "multiple",
+      "q": "Những đặc điểm nào phù hợp định hướng nông nghiệp xanh trong bài?",
+      "options": [
+        "Sử dụng hợp lí, tiết kiệm đầu vào",
+        "Xử lí và tái sử dụng phụ phẩm phù hợp",
+        "Cứ dùng nhiều hóa chất là năng suất bền vững",
+        "Bảo vệ tài nguyên, hệ sinh thái"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "source": "HG11, tr. 104–106; TQ11, tr. 68",
+      "explain": "Định hướng xanh gắn hiệu quả, an toàn và môi trường; tăng đầu vào tùy tiện không bảo đảm bền vững."
+    },
+    {
+      "id": "xanh-match",
+      "type": "match",
+      "q": "Ghép ví dụ với chức năng.",
+      "items": [
+        "Cảm biến, IoT",
+        "Nhật kí điện tử",
+        "Phụ phẩm được xử lí thành phân"
+      ],
+      "choices": [
+        "Theo dõi quy trình và truy xuất",
+        "Tận dụng đầu vào trong chu trình tiếp theo",
+        "Theo dõi, hỗ trợ điều khiển môi trường"
+      ],
+      "answer": [
+        "2",
+        "0",
+        "1"
+      ],
+      "source": "HG11, tr. 112, 114–116; TQ11, tr. 72–74",
+      "explain": "Dữ liệu, theo dõi và tuần hoàn có vai trò khác nhau, có thể phối hợp."
+    },
+    {
+      "id": "xanh-tf",
+      "type": "tf",
+      "q": "Đúng hay sai khi đọc tư liệu?",
+      "items": [
+        "Khối lượng doanh nghiệp thu mua luôn bằng tổng sản lượng toàn mô hình.",
+        "Một công nghệ chỉ có hiệu quả khi được thiết kế, vận hành phù hợp.",
+        "Mọi sản phẩm gọi là “xanh” đều tự động có chứng nhận hữu cơ."
+      ],
+      "answer": [
+        "false",
+        "true",
+        "false"
+      ],
+      "source": "HG11, tr. 110–116; TQ11, tr. 68–74",
+      "explain": "Giữ phạm vi chỉ tiêu; cần quy trình và hồ sơ chứng nhận cụ thể."
+    },
+    {
+      "id": "xanh-image",
+      "type": "single",
+      "q": "Hình 7.11 minh họa hướng xử lí nào?",
+      "image": "assets/hg11-116-1.svg",
+      "options": [
+        "Xả toàn bộ chất thải trực tiếp ra môi trường",
+        "Xử lí, tận dụng phụ phẩm thành đầu vào của chu trình khác",
+        "Chỉ tăng diện tích canh tác"
+      ],
+      "answer": 1,
+      "source": "HG11, tr. 116",
+      "explain": "Sơ đồ có nhiều chu trình tận dụng nguồn lực; cần xử lí phù hợp trước khi tái sử dụng."
+    },
+    {
+      "id": "xanh-order",
+      "type": "order",
+      "q": "Sắp xếp các giai đoạn lớn của dự án.",
+      "items": [
+        "Thực hiện và ghi dữ liệu",
+        "Xác định chủ đề, mục tiêu, lập kế hoạch",
+        "Báo cáo, góp ý và đánh giá kết quả"
+      ],
+      "answer": [
+        "1",
+        "0",
+        "2"
+      ],
+      "source": "HG11, tr. 118–119; TQ11, tr. 75–76",
+      "explain": "Kế hoạch và phân công có trước triển khai; kết quả có chứng cứ để báo cáo và đánh giá."
+    },
+    {
+      "id": "xanh-du-lieu",
+      "type": "single",
+      "q": "Dữ liệu 16,22 ha và 136 hộ trong đoạn lúa phản ánh gì?",
+      "options": [
+        "Mô hình liên kết theo tư liệu vụ mùa 2022",
+        "Toàn bộ diện tích lúa tỉnh mới hiện nay",
+        "Diện tích của xã Bắc Quang hiện nay"
+      ],
+      "answer": 0,
+      "source": "HG11, tr. 111–112",
+      "explain": "Dữ liệu thuộc mô hình, thời gian và địa bàn nguồn; đổi địa danh không mở rộng mẫu số."
+    }
+  ],
+  "hero": {
+    "path": "assets/hg11-107-1.svg",
+    "caption": "Hình 7.3. Ruộng bậc thang Nậm Ty, nay thuộc xã Nậm Dịch. Nguồn: Sở Văn hóa, Thể thao và Du lịch tỉnh Hà Giang theo thời điểm nguồn.",
+    "source": "HG11",
+    "pdf": 107,
+    "bbox": [
+      87.4,
+      95,
+      472.7,
+      353.7
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "assignment": {
+    "title": "Hồ sơ dự án nông nghiệp xanh",
+    "prompt": "Nộp kế hoạch và báo cáo điều tra, thực hành trồng cây/bón phân hoặc đề án khởi nghiệp; kèm nhật kí, bảng dữ liệu, ảnh thực tế nếu có. Giữ tên và kì nguồn, phân biệt quan sát, số liệu tài liệu, dự toán và kết quả thực hiện; nêu rủi ro, điều kiện, giới hạn, cách điều chỉnh.",
+    "source": "HG11, tr. 117–120; TQ11, tr. 75–77",
+    "rubric": "Giáo viên đánh giá: đúng khái niệm và căn cứ mô hình; đủ kế hoạch, phân công, tiến trình, minh chứng; dữ liệu rõ đơn vị, kì và phạm vi; giải pháp khả thi, an toàn và có lợi môi trường; trình bày, hợp tác, tự đánh giá và điều chỉnh. Không AI tự chấm báo cáo mở, không đánh giá bằng lợi nhuận tự dự đoán."
+  },
+  "coverage": [
+    {
+      "unit": "HG11.7",
+      "source_activity": "Mục tiêu, Hoa–Tuấn, Hình 7.1 và hai câu hỏi",
+      "target": "hoa-tuan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.6",
+      "source_activity": "Mục tiêu, câu hỏi sản phẩm, Hình 6.1",
+      "target": "hoa-tuan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.7",
+      "source_activity": "Bốn cách định nghĩa và câu hỏi từ khóa",
+      "target": "tu-khoa-xanh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.6",
+      "source_activity": "Khái niệm và mục tiêu",
+      "target": "khai-niem-tong-hop",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.7",
+      "source_activity": "Mục tiêu, phương thức, Hình 7.2 và hai câu hỏi",
+      "target": "phan-tich-so-do-xanh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.7",
+      "source_activity": "Quy hoạch, bốn nhóm tiềm năng, Hình 7.3, ba câu hỏi",
+      "target": "danh-gia-tiem-nang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.7",
+      "source_activity": "Cam VietGAP, Hình 7.4",
+      "target": "cam-vietgap",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.7",
+      "source_activity": "Thủy canh, dụng cụ, Hình 7.5",
+      "target": "thuy-canh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.7",
+      "source_activity": "Lúa theo hướng hữu cơ, nhật kí, Hình 7.6, bảng dữ liệu",
+      "target": "du-lieu-lua-2022",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.7",
+      "source_activity": "Củ cải, liên kết, xuất khẩu, Hình 7.7",
+      "target": "du-lieu-cu-cai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.7",
+      "source_activity": "Du lịch nông nghiệp, Hình 7.8",
+      "target": "nong-nghiep-du-lich",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.7",
+      "source_activity": "Nông nghiệp thông minh, chín nhóm giải pháp, Hình 7.9–7.10",
+      "target": "cong-nghe-thong-minh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.7",
+      "source_activity": "Tuần hoàn, ví dụ, hai sơ đồ Hình 7.11",
+      "target": "xu-li-tuan-hoan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.6",
+      "source_activity": "Công nghệ cao, giống, sản phẩm, Hình 6.2–6.5",
+      "target": "cong-nghe-cao-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.6",
+      "source_activity": "Hữu cơ, an toàn sinh học, Hình 6.6–6.7",
+      "target": "huu-co-an-toan-sinh-hoc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.6",
+      "source_activity": "Du lịch, OCOP, trải nghiệm, Hình 6.8–6.9",
+      "target": "nong-nghiep-du-lich",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.6",
+      "source_activity": "Tuần hoàn, nông lâm, giun quế, Hình 6.10–6.11",
+      "target": "nong-nghiep-tuan-hoan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.6",
+      "source_activity": "Hai câu hỏi nhận diện mô hình",
+      "target": "so-sanh-mo-hinh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.6",
+      "source_activity": "Cách công nghệ cao, IoT, GIS, Hình 6.12–6.13",
+      "target": "tuoi-va-tu-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.6",
+      "source_activity": "Cách hữu cơ, sinh học, Hình 6.14–6.15",
+      "target": "vat-tu-an-toan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.6",
+      "source_activity": "Tuần hoàn, cá–lúa, biogas, Hình 6.16–6.17",
+      "target": "xu-li-tuan-hoan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.6",
+      "source_activity": "Ba câu hỏi, bảng đề xuất cách thực hiện",
+      "target": "de-xuat-cach-thuc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.7",
+      "source_activity": "Câu hỏi khái niệm, đặc điểm, so sánh sáu tiêu chí",
+      "target": "so-sanh-mo-hinh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.7",
+      "source_activity": "Câu hỏi định hướng, vai trò tuần hoàn, giải pháp",
+      "target": "de-xuat-cach-thuc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.7",
+      "source_activity": "Bốn nhiệm vụ luyện tập khảo sát, lợi ích, khó khăn, ý tưởng",
+      "target": "khao-sat-mo-hinh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.7",
+      "source_activity": "Dự án bón phân, sáu bước, 4 tuần, báo cáo",
+      "target": "sau-buoc-ke-hoach",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.6",
+      "source_activity": "Chuẩn bị, chọn dự án, phiếu thu thập, kế hoạch",
+      "target": "chuan-bi-du-an",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.6",
+      "source_activity": "Bảng thời gian, nội dung, người thực hiện",
+      "target": "mau-ke-hoach-tq",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.6",
+      "source_activity": "Thực hiện, sản phẩm và đánh giá dự án",
+      "target": "bao-cao-danh-gia",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.6",
+      "source_activity": "Hai bài luyện tập: nên/không nên, biện pháp/cách/người",
+      "target": "nen-khong-nen",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.7",
+      "source_activity": "Thử nghiệm tuần hoàn gia đình",
+      "target": "thu-nghiem-gia-dinh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.7",
+      "source_activity": "Khởi nghiệp xanh, ba phần và tiêu chí",
+      "target": "du-an-khoi-nghiep",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.6",
+      "source_activity": "Hai lựa chọn vận dụng",
+      "target": "lua-chon-van-dung-tq",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "editorial_notes": [
+    "Đọc toàn bộ HG11 PDF 103–120, TQ11 PDF 70–80 và scan; 28 hình, sơ đồ được crop riêng; phục hồi bảng dự án TQ11 PDF 79 từ hình.",
+    "HG11 PDF 121 bắt đầu tài liệu tham khảo, không đưa vào nội dung bài hoặc tính thêm đơn vị nguồn.",
+    "Số đất, danh mục khu bảo tồn, chứng nhận, mô hình giữ thời điểm và phạm vi nguồn. Không xác nhận hiện trạng chứng nhận từ ảnh hoặc nhãn “xanh”.",
+    "Củ cải trên 600 tấn cần báo cáo gốc để xác minh phạm vi; không tự tính năng suất, doanh thu. Khối lượng thu mua lúa không phải tổng sản lượng mô hình.",
+    "Không tuyệt đối hóa sản phẩm hữu cơ, thủy canh, công nghệ cao; không dùng nhãn thương mại làm khuyến nghị mua. Đánh giá môi trường phải có dữ liệu.",
+    "TQ11 ghi nhân giống trâu ngố, cá Anh Vũ bằng thụ tinh nhân tạo; giữ là mô tả nguồn, không mở thành hướng dẫn kĩ thuật thực hành cho học sinh."
+  ]
+}

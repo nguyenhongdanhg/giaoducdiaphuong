@@ -1,0 +1,104 @@
+{
+  "questions": [
+    {
+      "id": "as12-match",
+      "type": "match",
+      "q": "Ghép hoạt động với trụ cột trọng tâm.",
+      "items": [
+        "Đào tạo nghề, tìm việc",
+        "Hỗ trợ khẩn cấp sau thiên tai",
+        "Nước sạch, giáo dục",
+        "BHYT"
+      ],
+      "choices": [
+        "Dịch vụ cơ bản:tiếp cận chăm sóc sức khỏe theo quyền lợi",
+        "Việc làm, thu nhập, giảm nghèo",
+        "Trợ giúp xã hội",
+        "Dịch vụ xã hội cơ bản"
+      ],
+      "answer": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "source": "HG12, tr. 74; TQ12, tr. 61–65",
+      "explain": "Ghép theo chức năng chính; các nhóm có thể cùng hỗ trợ một gia đình."
+    },
+    {
+      "id": "as12-tf",
+      "type": "tf",
+      "q": "Đọc số liệu an sinh đúng hay sai?",
+      "items": [
+        "Lượt khám luôn bằng số bệnh nhân duy nhất.",
+        "Có thể cộng người tham gia BHXH và BHYT mà không loại trùng.",
+        "Dữ liệu cần kì, phạm vi và định nghĩa chỉ tiêu."
+      ],
+      "answer": [
+        "false",
+        "false",
+        "true"
+      ],
+      "source": "HG12, tr. 75–79; TQ12, tr. 62–63",
+      "explain": "Một người có thể nhiều lượt khám hoặc nhiều loại bảo hiểm; không cộng cơ học."
+    },
+    {
+      "id": "as12-multiple",
+      "type": "multiple",
+      "q": "Những việc nào phù hợp khi truyền thông chính sách?",
+      "options": [
+        "Kiểm tra quy định và ngày áp dụng",
+        "Giữ kín số thẻ, hồ sơ bệnh của bạn",
+        "Dùng bảng tuyến cũ cho mọi ca hiện nay",
+        "Ghi nguồn và đầu mối chính thức"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "source": "HG12, tr. 82–83; TQ12, tr. 65–68; hộp đối chiếu luật",
+      "explain": "Truyền thông cần đúng, đủ điều kiện và tôn trọng riêng tư; nội dung pháp luật đã thay đổi phải đối chiếu."
+    },
+    {
+      "id": "as12-bao-hiem",
+      "type": "single",
+      "q": "BHXH chỉ dành người làm cơ quan nhà nước: nhận xét nào đúng?",
+      "options": [
+        "Đúng cho mọi trường hợp",
+        "Sai vì luật quy định nhiều nhóm đối tượng và hình thức tham gia",
+        "Đúng nếu không có bệnh"
+      ],
+      "answer": 1,
+      "source": "TQ12, tr. 67; Luật 41/2024, Điều 2",
+      "explain": "Nhiều nhóm người lao động, người tham gia tự nguyện có quy định tương ứng; không thu hẹp vào cơ quan nhà nước."
+    },
+    {
+      "id": "as12-anh",
+      "type": "single",
+      "q": "Ảnh học bổng2023 minh họa nội dung nào?",
+      "image": "assets/hg12-78-2.svg",
+      "options": [
+        "Hỗ trợ trẻ em có hoàn cảnh khó khăn trong tư liệu",
+        "Mức học bổng bắt buộc cho mọi trẻ hiện nay",
+        "Thống kê toàn bộ trẻ được hỗ trợ"
+      ],
+      "answer": 0,
+      "source": "HG12, tr. 78, Hình7.3",
+      "explain": "Ảnh minh họa một hoạt động theo thời điểm, không thay chính sách mức hưởng hoặc kiểm kê toàn tỉnh."
+    },
+    {
+      "id": "as12-so-lieu",
+      "type": "single",
+      "q": "Số hộ nghèo trong cùng trang chưa thống nhất, nên làm gì?",
+      "options": [
+        "Tự thêm một chữ số cho hợp lí",
+        "Giữ dấu vết, đánh dấu chờ xác minh và tìm báo cáo gốc",
+        "Chọn số có tỉ lệ cao nhất để chấm"
+      ],
+      "answer": 1,
+      "source": "HG12, tr. 77; bảng đối chiếu",
+      "explain": "Không suy đoán để sửa dữ liệu; kiểm tra chuẩn nghèo, kì, mẫu số, nhóm hộ và báo cáo gốc."
+    }
+  ]
+}

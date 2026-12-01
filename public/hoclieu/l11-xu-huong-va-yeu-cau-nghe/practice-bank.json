@@ -1,0 +1,71 @@
+{
+  "questions": [
+    {
+      "id": "quiz-doc-muc-tieu",
+      "type": "single",
+      "q": "Các số 225,8 và 253 nghìn trong bảng Tuyên Quang là loại thông tin gì?",
+      "options": [
+        "Mục tiêu đào tạo, bồi dưỡng theo giai đoạn nguồn",
+        "Số vị trí đang tuyển hôm nay",
+        "Thu nhập của một nghề"
+      ],
+      "answer": 0,
+      "source": "TQ11, tr. 45",
+      "explain": "Chỉ tiêu đề án có phạm vi và mốc mục tiêu."
+    },
+    {
+      "id": "quiz-chuan-bi",
+      "type": "multiple",
+      "q": "Các căn cứ nào có ích khi chọn và trải nghiệm nghề?",
+      "options": [
+        "Một thông báo tuyển dụng có thời điểm",
+        "Minh chứng sở thích, năng lực",
+        "Điều kiện và chi phí học",
+        "Lời đồn về mức thu nhập"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG11, tr. 71–77; TQ11, tr. 44–48",
+      "explain": "Kết hợp yêu cầu nghề với năng lực và điều kiện."
+    },
+    {
+      "id": "quiz-doc-co-cau",
+      "type": "tf",
+      "q": "Đánh giá các nhận định.",
+      "items": [
+        "Biểu đồ cơ cấu nghề năm 2021 không tự cho số tuyển dụng.",
+        "Có thể dùng bảng hỏi để cố định nghề cho một bạn.",
+        "Một chuỗi giá trị có nhiều nhóm công việc liên kết."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "true"
+      ],
+      "source": "HG11, tr. 73, 79; TQ11, tr. 54–57",
+      "explain": "Đọc phạm vi dữ liệu và xem điểm trắc nghiệm là gợi ý."
+    },
+    {
+      "id": "quiz-khao-sat",
+      "type": "order",
+      "q": "Sắp xếp các bước chuẩn bị khảo sát nghề.",
+      "items": [
+        "Chọn nghề và câu hỏi",
+        "Tìm nguồn, chuẩn bị quan sát hoặc phỏng vấn",
+        "Đối chiếu kết quả với năng lực",
+        "Lập kế hoạch rèn luyện"
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "source": "HG11, tr. 79–81; TQ11, tr. 47–53",
+      "explain": "Quy trình nối quan sát thực tế với phản hồi và kế hoạch."
+    }
+  ]
+}

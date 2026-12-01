@@ -1,0 +1,278 @@
+{
+  "lesson": "l11-phat-trien-du-lich",
+  "images": [
+    {
+      "path": "assets/hg11-49-1.svg",
+      "caption": "Hình 4.1. Hóa thạch bọ ba thùy tìm thấy ở sườn núi Rồng, Lũng Cú. Nguồn: Ban quản lý Công viên địa chất Cao nguyên đá Đồng Văn.",
+      "source": "HG11",
+      "pdf": 49,
+      "bbox": [
+        262.9,
+        183.5,
+        490.9,
+        354.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-49-2.svg",
+      "caption": "Hình 4.2. Cảnh quan nhìn từ dốc Thẩm Mã. Ảnh: Tác giả theo sách.",
+      "source": "HG11",
+      "pdf": 49,
+      "bbox": [
+        260.8,
+        485.7,
+        490.9,
+        643.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-50-1.svg",
+      "caption": "Hình 4.3. Ruộng bậc thang vùng Hoàng Su Phì. Nguồn: Sở Văn hóa, Thể thao và Du lịch.",
+      "source": "HG11",
+      "pdf": 50,
+      "bbox": [
+        63.7,
+        118.2,
+        474.8,
+        378.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-51-1.svg",
+      "caption": "Hình 4.4. Băng tuyết trong tư liệu Cao nguyên đá Đồng Văn. Ảnh: Minh Đức.",
+      "source": "HG11",
+      "pdf": 51,
+      "bbox": [
+        200.0,
+        79.4,
+        490.9,
+        303.8
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-51-2.svg",
+      "caption": "Hình 4.5. Sông Gâm khu vực Bắc Mê trong tư liệu. Ảnh: Tác giả theo sách.",
+      "source": "HG11",
+      "pdf": 51,
+      "bbox": [
+        198.6,
+        360.0,
+        491.0,
+        555.5
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-52-1.svg",
+      "caption": "Hình 4.6. Voọc mũi hếch tại Khau Ca. Ảnh: Trương Xuân Cảnh.",
+      "source": "HG11",
+      "pdf": 52,
+      "bbox": [
+        218.3,
+        79.4,
+        476.8,
+        241.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-52-2.svg",
+      "caption": "Hình 4.7. Bãi đá cổ Nấm Dẩn. Nguồn: Cổng TTĐT tỉnh Hà Giang.",
+      "source": "HG11",
+      "pdf": 52,
+      "bbox": [
+        197.8,
+        444.6,
+        475.9,
+        650.6
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-53-1.svg",
+      "caption": "Hình 4.8. Cầu mưa trong tư liệu về người Lô Lô. Ảnh: Tác giả theo sách.",
+      "source": "HG11",
+      "pdf": 53,
+      "bbox": [
+        204.1,
+        79.4,
+        492.4,
+        294.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-53-2.svg",
+      "caption": "Hình 4.9. Dệt lanh. Ảnh: Tác giả theo sách.",
+      "source": "HG11",
+      "pdf": 53,
+      "bbox": [
+        259.4,
+        378.1,
+        490.8,
+        560.2
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-54-1.svg",
+      "caption": "Hình 4.10. Homestay ở thôn Pả Vi Hạ trong tư liệu. Ảnh: Minh Chuyên.",
+      "source": "HG11",
+      "pdf": 54,
+      "bbox": [
+        190.2,
+        79.4,
+        476.6,
+        248.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-54-2.svg",
+      "caption": "Hình 4.11. Chè Shan tuyết cổ thụ khu vực Hoàng Su Phì. Ảnh: Chu Việt Bắc.",
+      "source": "HG11",
+      "pdf": 54,
+      "bbox": [
+        190.0,
+        377.6,
+        477.4,
+        591.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-56-1.svg",
+      "caption": "Hình 4.12. Biểu đồ lượt khách theo nhãn trong sách; xem giới hạn khi so sánh với bảng khác. Nguồn: Tác giả theo sách.",
+      "source": "HG11",
+      "pdf": 56,
+      "bbox": [
+        66.6,
+        296.2,
+        477.5,
+        530.9
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-58-1.svg",
+      "caption": "Hình 4.13. Homestay tại Nặm Đăm. Ảnh: Tác giả theo sách.",
+      "source": "HG11",
+      "pdf": 58,
+      "bbox": [
+        240.5,
+        79.4,
+        475.1,
+        247.1
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-58-2.svg",
+      "caption": "Hình 4.14. Rước lễ vật trong tư liệu Chợ Phong lưu Khau Vai. Ảnh: Tác giả theo sách.",
+      "source": "HG11",
+      "pdf": 58,
+      "bbox": [
+        225.8,
+        388.2,
+        476.7,
+        570.2
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-59-1.svg",
+      "caption": "Hình 4.15. Bình minh trên sông Nho Quế. Ảnh: Minh Chuyên.",
+      "source": "HG11",
+      "pdf": 59,
+      "bbox": [
+        210.6,
+        313.2,
+        490.9,
+        521.0
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-61-1.svg",
+      "caption": "Hình 4.16. Truyền dạy múa trống, múa nón của người Giáy tại Tát Ngà theo tư liệu. Ảnh: Tác giả theo sách.",
+      "source": "HG11",
+      "pdf": 61,
+      "bbox": [
+        198.3,
+        79.4,
+        490.9,
+        253.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-62-1.svg",
+      "caption": "Hình 4.17. Sơ đồ chuỗi cung ứng trong du lịch. Nguồn: Sách GDĐP Hà Giang, tr. 62.",
+      "source": "HG11",
+      "pdf": 62,
+      "bbox": [
+        168.9,
+        259.4,
+        476.7,
+        387.4
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-62-2.svg",
+      "caption": "Hình 4.18. Mật ong bạc hà trong chuỗi cung ứng. Ảnh: Tác giả theo sách.",
+      "source": "HG11",
+      "pdf": 62,
+      "bbox": [
+        249.9,
+        484.1,
+        474.9,
+        634.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-63-1.svg",
+      "caption": "Hình 4.19. Thêu, may tại thôn Sảng Pả A, Mèo Vạc trong tư liệu. Ảnh: Tác giả theo sách.",
+      "source": "HG11",
+      "pdf": 63,
+      "bbox": [
+        207.5,
+        79.4,
+        490.9,
+        279.7
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-63-2.svg",
+      "caption": "Hình 4.20. Giao lưu Hát Then, đàn tính ở chợ Phương Thiện tháng 10/2022. Ảnh: Tác giả theo sách.",
+      "source": "HG11",
+      "pdf": 63,
+      "bbox": [
+        164.5,
+        467.8,
+        411.5,
+        658.2
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-64-1.svg",
+      "caption": "Hình 4.21. Hội đàm về du lịch với tỉnh Vân Nam ngày 27/03/2023. Ảnh: Văn Long.",
+      "source": "HG11",
+      "pdf": 64,
+      "bbox": [
+        65.2,
+        286.3,
+        476.7,
+        520.4
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

@@ -1,6 +1,8 @@
 # Tiến độ biên tập học liệu
 
-Cập nhật: 30/11/2026.
+Cập nhật: 01/12/2026.
+
+**Trạng thái mới nhất:** lớp 8–12 đủ phạm vi biên tập và kiểm thử kĩ thuật trên nhánh `bien-tap-gddp-lop-10-12`: 57 bài, 79/79 đơn vị nguồn. Các mục sau bảng là nhật kí theo thời điểm, không thay trạng thái mới nhất. Chưa xác minh main/hosting hoặc nghiệm thu chuyên môn.
 
 Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thuật, không thay thế nghiệm thu chuyên môn. Giữ nguyên sách scan/HTML gốc để đối chiếu. Nội dung tổng hợp dùng nhãn “Nội dung tổng hợp (Tham khảo)”.
 
@@ -15,9 +17,9 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 7 | 15 | 19 | 19 | Đủ phạm vi kiểm thử |
 | 8 | 16 | 20 | 20 | Đủ phạm vi kiểm thử |
 | 9 | 13 | 17 | 17 | Đủ phạm vi kiểm thử |
-| 10 | 7 | 11 | 15 | Đang biên tập kiểm thử |
-| 11 | 0 | 0 | 13 | Chưa hoàn thành biên tập |
-| 12 | 1 bài mẫu | 2 | 14 | Giữ mẫu bố cục; chưa đủ toàn khối |
+| 10 | 9 | 15 | 15 | Đủ phạm vi kiểm thử |
+| 11 | 9 | 13 | 13 | Đủ phạm vi kiểm thử |
+| 12 | 10 | 14 | 14 | Đủ phạm vi kiểm thử |
 
 ## Đợt lớp 4–6
 
@@ -214,3 +216,110 @@ HG10.7 PDF76–87/TQ10.8 PDF77–84 dừng trước thuật ngữ/credits, giữ
 HG10.3 (PDF 36–44) và TQ10.4 (PDF 33–48) được hợp nhất theo các nhóm vị trí, tự nhiên, kinh tế–xã hội. Bài giữ ba bản đồ lịch sử đủ chú giải, bảng và chuỗi số liệu có kì và phạm vi, các hoạt động đọc bảng, sơ đồ, tranh luận và báo cáo. Có 18 hình cắt riêng và 4 câu luyện tập. Ghi rõ sai khác số kiểm kê di tích giữa các chương và các mốc FDI.
 
 Lớp 10 hiện có 7 bài, 11/15 đơn vị nguồn, 83 hình và 30 câu luyện tập. Còn hai cặp về hướng nghiệp và giáo dục pháp luật. Chưa kiểm chứng hosting.
+
+
+### Lớp 10 – Hướng nghiệp và giáo dục pháp luật
+
+HG10.5/TQ10.6 giữ ví dụ sản xuất, kinh doanh và dịch vụ, an toàn lao động, danh mục ngành và hai kế hoạch mẫu, các bước thực hành và vận dụng riêng. Đọc lại bản scan HG10 trang 52 và 64 để tách dấu chú thích và chữ lẫn trong lớp văn bản. HG10.6/TQ10.7 giữ số liệu theo kì, các hình thức tuyên truyền, tình huống, trách nhiệm và hồ sơ dự án. Dẫn Công báo để phân biệt văn bản đã ban hành với ngày có hiệu lực.
+
+Lớp 10 có 9 bài, đủ 15/15 đơn vị nguồn, 110 hình và 38 câu luyện tập. Mở ở mức kiểm thử kỹ thuật. Lớp 11 và phần còn lại lớp 12 chưa hoàn tất. Chưa nghiệm thu chuyên môn hoặc kiểm chứng triển khai hosting.
+
+
+### Lớp 11 – Làng, xã, nghi lễ và Bác Hồ với Tuyên Quang
+
+HG11.1, HG11.2 và TQ11.2 có 24 hình/sơ đồ, 12 câu luyện tập, hoạt động và bài nộp. Giữ phạm vi lịch sử, tách địa giới mới và mốc văn bản mới. Đối chiếu bản scan và hồ sơ chính thức ở các điểm khác biệt.
+
+Lớp 11 có 3/13 đơn vị nguồn. Các bài kiểm thử chưa thay sách hợp nhất toàn lớp. Lớp 12 giữ bài mẫu và đã kiểm kê ranh giới trang của các chủ đề cần biên tập. Chưa kiểm chứng hosting.
+
+
+### Lớp 11 và 12 – Văn học trung đại và chuyến thăm Hà Giang năm 1961
+
+Bổ sung TQ11.1 với hai hình văn bia, đọc Đại Đồng phong cảnh phú và sản phẩm KWL; lớp 11 đạt 4/13 đơn vị nguồn. Bổ sung HG12.1 với bảy hình, bốn câu luyện tập, bảng thời gian và lời căn dặn, đối chiếu ngày tổ chức tại Kỳ Đài. Lớp 12 đạt 3/14 đơn vị tính cả bài mẫu khí hậu. Các bài mới dùng cấu trúc chung ở mức kiểm thử kỹ thuật. Chưa xác minh triển khai hosting.
+
+
+### Lớp 11 – Kinh tế địa phương, hội nhập và phát triển
+
+HG11.3 và TQ11.3 hợp nhất định hướng, ngoại thương, FDI, kinh tế biên mậu và hợp tác đối ngoại. Giữ 14 hình/bảng đối chiếu và bốn câu luyện tập; đọc bảng từ scan, phân biệt trị giá, cơ cấu và hai cách ghi FDI. Lớp 11 đạt 6/13 đơn vị nguồn, 5 bài, 40 hình/bảng, 20 câu luyện tập. Lớp 12 hiện 3/14 đơn vị nguồn. Chưa xác minh triển khai hosting.
+
+
+### Lớp 11 – Phát triển du lịch
+
+HG11.4 giữ tài nguyên, bốn nhóm sản phẩm, lao động, liên kết, xu hướng, bảng khảo sát và dự án địa phương. Có 21 ảnh, biểu đồ hoặc sơ đồ và bốn câu luyện tập. Đối chiếu phạm vi các chỉ tiêu lượt khách, doanh thu và kiểm kê di sản. Lớp 11 đạt 7/13 đơn vị nguồn, 6 bài, 61 hình/bảng và 24 câu luyện tập. Lớp 12 đạt 3/14 đơn vị. Chưa xác minh hosting.
+
+
+### Lớp 11 – Xu hướng và yêu cầu nghề nghiệp
+
+HG11.5 PDF 70–81 và TQ11.4 PDF 46–60: giữ biểu đồ, hai nhóm dữ liệu nhân lực, sáu nhóm nghề, tình huống, báo cáo, phỏng vấn và hội nghị tư vấn. Bảng hỏi 60 ý đọc tại trang nguồn với quy trình tính điểm rõ ràng. Thêm 7 hình/bảng và 4 câu luyện tập. Lớp 11 đạt 9/13 đơn vị nguồn, 7 bài, 68 hình/bảng và 28 câu luyện tập. Chưa xác minh hosting.
+
+
+
+### Lớp 11 – Hoàn tất phạm vi kiểm thử ngày 01/12/2026
+
+Khôi phục kho chữ đối chiếu từ tệp Library người dùng chỉ định và tải bản PDF nguyên gốc qua Drive đã được phép. SHA256 của HG11 và TQ11 trùng hồ sơ nguồn. Hai cặp còn lại HG11.6/TQ11.5 và HG11.7/TQ11.6 được đọc toàn bộ, đối chiếu scan; biên tập thành hai bài có 46 hình/sơ đồ/biểu đồ cắt riêng và 12 câu tự luyện, giữ 65 ánh xạ nhóm hoạt động nguồn.
+
+- Bình đẳng giới: giữ các khái niệm, lĩnh vực, tình huống riêng, bảng lịch sử và mục tiêu, tranh biện, khảo sát, truyền thông. Phục hồi hai chuỗi số liệu quy hoạch/tham gia ở TQ11; cột đầu biểu đồ Quốc hội HG11 đọc trực tiếp là 20%. Địa danh ảnh đối chiếu Nghị quyết 1684; văn bản hợp nhất luật 45/VBHN-VPQH năm 2026 có hộp tham chiếu riêng. Các câu phần trăm thiếu kì/mẫu số không dùng làm đáp án.
+- Nông nghiệp xanh: giữ tiềm năng, bốn nhóm mô hình, dẫn chứng lúa/củ cải, công nghệ, hai sơ đồ tuần hoàn, sáu tiêu chí so sánh, sáu bước dự án, bảng kế hoạch TQ11 và mẫu khởi nghiệp ba phần. Dừng HG11 ở PDF 120; PDF 121 bắt đầu tài liệu tham khảo. Không nhận chứng nhận cũ là còn hiệu lực; số trên 600 tấn củ cải còn cần báo cáo gốc, không suy năng suất hoặc doanh thu.
+
+Lớp 11: **9 bài, 13/13 đơn vị nguồn, 114 hình/sơ đồ/biểu đồ, 40 câu tự luyện**. `grade11_pilot_test.php` và `grade11_final_units_test.php` đều qua; render lại cả chín bài bằng shared renderer không có cảnh báo/lỗi PHP, đích nguồn và mục lục tồn tại, ID duy nhất, bố cục theo mẫu l12-bdkh, luyện tập đứng trước bài nộp. Kiểm tra ảnh giải mã được, manifest và ngân hàng câu hỏi đồng nhất, đáp án hợp lệ, payload giữ tiếng Việt và sách nguồn không đổi đường vào.
+
+Kích hoạt release lớp 11 chỉ trên nhánh biên tập `bien-tap-gddp-lop-10-12` ở mức technical pilot. Không đồng nghĩa nghiệm thu chuyên môn, hợp nhất main hoặc triển khai cPanel. Chưa xác minh hosting. Lớp 12 còn 11 đơn vị nguồn; tiếp tục từ checkpoint, giữ nguyên l12-bdkh và lịch sử bài nộp.
+
+
+### Lớp 12 – Đổi mới và hội nhập
+
+HG12.2 PDF 14–21 đã được đọc toàn bộ cùng bản scan, đối chiếu bảng nguồn ảnh PDF 96. Bài mới `l12-doi-moi-hoi-nhap` giữ sáu ảnh riêng, 12 ánh xạ nhóm hoạt động nguồn, báo cáo nhóm và hai lựa chọn vận dụng; có năm câu tự luyện thuộc bốn dạng, phản hồi có nguồn và bài nộp do giáo viên đánh giá. Nêu rõ địa bàn Hà Giang trong tỉnh Hà Tuyên ở giai đoạn đầu Đổi mới, Ngam La nay thuộc Mậu Duệ, trạng thái ước của số khách năm 2020 và khác biệt 14,6%/15% giữa bản tin và sách. Các chỉ tiêu chưa đủ kì, mẫu số hoặc phương pháp được giữ ở bảng đối chiếu, không biến thành số hiện trạng hay đáp án chấm tự động.
+
+Lớp 12 hiện có **3 bài, 4/14 đơn vị nguồn** (tính cả bài mẫu khí hậu giữ nguyên), hai bài biên tập mới có 13 ảnh và chín câu tự luyện. `grade12_additional_test.php` qua: độ phủ từng đơn vị, ảnh, đáp án, payload, đường vào sách gốc và bảo toàn ID/trình dựng bài mẫu. Render bài mới qua shared renderer sạch PHP, không trùng ID, các đích mục lục và đối chiếu tồn tại. Hồi quy hai bài cuối lớp 11 vẫn qua. Release cả khối 12 tiếp tục đóng vì còn thiếu **10 đơn vị nguồn**.
+
+Nguồn HG12 và TQ12 đã tải nguyên gốc qua Drive được phép, SHA256 trùng kho chữ phục hồi. Tệp PDF/chữ nguồn không đưa lên GitHub. Bước tiếp: HG12.3/TQ12.1 về văn học, sau đó dịch vụ, định hướng kinh tế, hướng nghiệp, an sinh, truyền thống và tổ chức lãnh thổ. Chỉ lưu trên nhánh biên tập; chưa kiểm chứng hosting hoặc nghiệm thu chuyên môn.
+
+
+### Lớp 12 – Văn học hiện đại hai miền quê hương
+
+HG12.3 PDF 22–38 và TQ12.1 PDF 6–24 được đọc cùng scan; sửa các tên mất ligature Th theo bản in. Bài `l12-van-hoc-hien-dai` hợp nhất tiến trình và phương pháp nghiên cứu, giữ danh mục riêng theo nguồn, ba văn bản đọc chính và bài đọc thêm Dáng núi biên thuỳ qua hướng dẫn đọc gắn sách gốc đối chiếu. Không tải toàn văn truyện/thơ hoặc OCR lên GitHub. Giữ 18 câu đọc hiểu mở, các câu khái quát từng thể loại, ô chữ, KWL đầu/cuối, sơ đồ, nhật kí, báo cáo và quy trình dự án ba bước; có 47 ánh xạ hoạt động, 3 ảnh cắt riêng và 7 câu tự luyện thuộc bốn dạng. Hình truyện được ghi là minh họa, chân dung và ô chữ có vị trí nguồn.
+
+Giữ rõ mốc lập hội khác lịch sử văn học, vai trò người kể/người ghi hồi kí, không đếm đôi tác giả chung, không quy nhân vật hư cấu cho cả cộng đồng. Công Đa đối chiếu nay thuộc Trung Sơn (Nghị quyết 1684, khoản 27). Hai điểm chưa thống nhất được gắn chờ xác minh: năm Bếp lửa nhà sàn (2009/2005), phần Đường lên cánh chuyển giữa mía/đổi nghèo và hi sinh vì độc lập. Không dùng các điểm này làm đáp án chấm tự động.
+
+Lớp 12 hiện có **4 bài, 6/14 đơn vị nguồn**; ba bài biên tập mới có **16 ảnh, 16 câu tự luyện**, ngoài bài mẫu khí hậu giữ nguyên. Kiểm thử riêng văn học và hồi quy đổi mới/lớp 11 qua; render sạch PHP, ID và đích đối chiếu/mục lục hợp lệ, giữ bố cục l12-bdkh, luyện tập tách bài nộp. Release toàn khối tiếp tục đóng. Còn tám đơn vị nguồn; chỉ lưu nhánh biên tập, chưa xác minh hosting hoặc nghiệm thu chuyên môn.
+
+
+### Lớp 12 – Dịch vụ và định hướng kinh tế
+
+HG12.4 PDF39–51 và HG12.5 PDF52–60 được biên tập thành hai bài độc lập trong hai chủ đề tương ứng; giữ10hình riêng,40ánh xạ nhóm hoạt động và10câu tự luyện. Bài dịch vụ có cơ cấu kinh tế đầy đủ phần thuế, mạng lưới đường, vận chuyển, tài nguyên/nhân lực/sản phẩm du lịch, danh sách làng/chợ, ẩm thực, thương mại, định hướng và vận dụng tiêu chí nghề. Bài định hướng giữ bối cảnh thế giới/trong nước, ba hướng đột phá theo đoạn nguồn, các ví dụ sinh kế, Đoàn/nhà trường, tiểu phẩm (chỉ tên, không giả video), tham quan, ba luyện tập và kế hoạch nghề.
+
+Các lỗi biểu đồ khách du lịch được đọc trực tiếp từ scan, không tự sửa:0,7/0,71triệu, tổng thành phần không khớp,2024biểu đồ3,29/2,89 so với đoạn chữ3,28/2,86. Hai bảng giữ nguyên nhãn để đối chiếu; không làm chuỗi tính toán chấm tự động. Giữ rõ các chỗ thiếu kì/mẫu số, khách sạn3/4sao, mức tăng bán lẻ68%, nguồn hình4.5, cấp cửa khẩu. Đối chiếu tên Then đầy đủ từ Cục DSVH; Đông Hà nay thuộc Lùng Tám, Bản Ngò nay thuộc Pà Vầy Sủ theo NQ1684. GDP2024 giữ sốước cả nước; Quyết định1339/2023 chỉ là căn cứ quy hoạch theo thời kì trong sách. Thu nhập20–30triệu không làm cam kết tuyển dụng hiện tại.
+
+Lớp12 đạt **6bài,8/14đơn vị nguồn**, năm bài biên tập mới có **26ảnh,26câu tự luyện** ngoài bài mẫu giữ nguyên. Kiểm thử mới và hồi quy văn học/đổi mới/lớp11 qua; render hai bài bằng shared renderer sạch PHP, ID/đích nguồn/mục lục hợp lệ, đúng bố cục l12-bdkh và tách luyện tập/bài nộp. Release toàn khối vẫn đóng; còn6đơn vị. Chỉ nhánh biên tập, chưa kiểm chứng hosting hoặc nghiệm thu chuyên môn.
+
+
+### Lớp 12 – Lựa chọn và chuẩn bị nghề nghiệp
+
+HG12.6 PDF 61–72 và TQ12.4 PDF 53–60 hợp nhất thành bài có ba hình/sơ đồ, sáu câu tự luyện và 30 ánh xạ nhóm hoạt động. Giữ đủ bảy bước lập kế hoạch, quy trình ba câu hỏi có phản hồi hai chiều, sáu bước rèn luyện; khung sáu yếu tố/18 điểm, bảng chỉ tiêu bảy địa bàn, kế hoạch rèn luyện hướng dẫn du lịch, bảng trường viết tắt và phiếu bảy dòng. Trò chơi đoán 10 trường, các câu hỏi, luyện tập, trình bày, trao đổi, tham quan và hai lựa chọn vận dụng được giữ. Điểm tự đánh giá chỉ hỗ trợ thảo luận; không chấm nghề phù hợp tự động.
+
+Đối chiếu hồ sơ Chính phủ để sửa Quyết định 2239/QĐ-TTg ngày 30/12/2021, giai đoạn 2021–2030 (sách ghi sai số hiệu/giai đoạn). Cử tuyển có hộp đối chiếu trả lời Bộ GDĐT ngày 24/9/2026, phân biệt xét tuyển/bố trí việc làm với tự động có việc. Giữ rõ mục tiêu kế hoạch 2021–2025, số liệu thiếu kì/mẫu số và lỗi dẫn phụ lục 75/phiếu thực trang 72. Không giữ các khẳng định lương cao, dễ việc hoặc du học sáng suốt như bảo đảm cho mọi người. Tên viết tắt trường không tự mở rộng.
+
+Lớp 12 hiện có **7 bài, 10/14 đơn vị nguồn**; sáu bài biên tập mới có **29 ảnh, 32 câu tự luyện** ngoài bài mẫu khí hậu giữ nguyên. Kiểm thử riêng hướng nghiệp, hồi quy ba đợt trước và lớp 11 qua; render sạch PHP, ID và đích nguồn/mục lục hợp lệ, theo bố cục l12-bdkh, luyện tập đứng trước vận dụng/bài nộp. Còn bốn đơn vị nguồn; release cả khối đóng, chỉ nhánh biên tập, chưa xác minh hosting hoặc nghiệm thu chuyên môn.
+
+
+### Lớp 12 – Bảo hiểm và an sinh xã hội
+
+HG12.7 PDF 73–83 và TQ12.5 PDF 61–69 đã đọc cùng scan, hợp nhất thành bài giữ 13 ảnh/sơ đồ riêng (kể cả ảnh/sơ đồ trùng số), 31 ánh xạ nhóm hoạt động và sáu câu tự luyện. Giữ bốn trụ cột, tám mảng chính sách, dữ liệu việc làm/đào tạo/bảo hiểm/giảm nghèo/trợ giúp theo kì, ba thông tin, hai tình huống, bốn ý kiến, trách nhiệm, phiếu thăm dò ba câu, báo cáo, kế hoạch hành động và quy trình poster. Khảo sát tự nguyện, tổng hợp ẩn danh, không buộc công khai hồ sơ bệnh hoặc số thẻ.
+
+Đọc Luật 41/2024 và 51/2024 bản Công báo để tách nội dung mới khỏi sơ đồ BHXH và cách tóm tắt mức BHYT/hệ tuyến cũ; không chấm tự động viện phí/quyền lợi cá nhân. Giữ mâu thuẫn số hộ nghèo 8.103/42,74%, hai chuỗi việc làm, đạt/vượt 109,91%, mẫu số và người/lượt; không tự sửa số hoặc cộng trùng. Tình huống tín dụng có hai năm thoát nghèo 2020/2021. Đối chiếu địa bàn Hoàng Khai, Bình Yên, Xuân Quang, Quý Quân bằng Nghị quyết 1684; không thay huyện bằng xã.
+
+Lớp 12 hiện **8 bài, 12/14 đơn vị nguồn**, bảy bài mới có **42 ảnh và 38 câu tự luyện**, ngoài bài mẫu khí hậu giữ nguyên. Kiểm thử an sinh và hồi quy các bài lớp 12 trước đó/lớp 11 qua; render sạch PHP, ID và đích mục lục/đối chiếu hợp lệ, bố cục l12-bdkh và tách tự luyện/bài nộp. Còn TQ12.2 và TQ12.3; release cả khối đóng. Chỉ nhánh biên tập, chưa xác minh hosting hoặc nghiệm thu chuyên môn.
+
+
+## Hoàn tất phạm vi biên tập kiểm thử lớp 8–12 — 01/12/2026
+
+Hai bài cuối lớp12: `l12-truyen-thong-tot-dep` (TQ12.2, PDF25–39) giữ 17 hình, 24 nhóm hoạt động và sáu câu tự luyện; đủ bốn truyền thống, 11 tư liệu, niên biểu, bảng hệ thống, toàn bộ câu hỏi và ba vận dụng. Đã kiểm tra scan tên Thi Sách, Tạ Thông và các tên mất ligature Th; tên Lê Tạ Đông/chức quan khác, công thức vật liệu chưa rõ chỉ số đều ghi chờ xác minh, không làm đáp án. Giếng Tanh dùng nguồn địa điểm mới thuộc Mỹ Lâm; Hồng Quang, Phúc Ninh và Ỷ La có đối chiếu Nghị quyết1684.
+
+`l12-to-chuc-lanh-tho-kinh-te` (TQ12.3, PDF40–52) giữ sáu hình, 25 nhóm hoạt động, sáu câu tự luyện; đầy đủ bảng trang trại2020/2022, ví dụ sản xuất, 3F có giới hạn, các nhóm chứng nhận, vùng chuyên canh, bảy dòng phương án KCN và 24 dòng CCN. Các bảng trùng số3 có nhãn khác. Không biến mức thu/lãi thiếu kì thành cam kết, sáu CCN khác trạng thái thành sáu cụm vận hành, hay quy hoạch thành kết quả. Bản tin khởi công29/10/2026 được đặt riêng, không sửa số dự án2023.
+
+Rà lại ranh giới chương bằng PDF: HG12.5=52–60, HG12.6=61–72, HG12.7=73–83, HG12.8=84–93; TQ12.6=70–78. PDF79–80 TQ12 là thuật ngữ,81 nguồn ảnh,82–83 bìa. Cập nhật manifest và hồ sơ kiểm tra, không xóa trang sách gốc và không sửa dữ liệu/trình dựng bài mẫu khí hậu.
+
+Lớp12 hiện **10 bài,14/14 đơn vị nguồn**, chín bài có cấu trúc mới giữ **65 ảnh chọn,50 câu tự luyện** ngoài bài mẫu khí hậu. Đã mở cổng pilot_test toàn khối sau kiểm thử exact coverage, nội dung, bảng, ảnh giải mã, đáp án/payload, ID, đường đọc và tách bài nộp/rubric.
+
+Hồi quy toàn bộ lớp8–12: **57 bài,79/79 đơn vị**, **56 bài structured render sạch**, **579 ảnh chọn giải mã được**, **243 câu tự luyện của bài structured** (không tính riêng câu hỏi bài mẫu khí hậu). 14 bộ kiểm thử PHP đều qua. Các tệp curated lớp8–10 đã được phục hồi từ đúng HEAD và so SHA1 của514tệp trước khi chạy lại. Kết quả và phạm vi chi tiết ở `docs/GRADES8_12_FINAL_CHECK.json`. Không đưa PDF/chữ gốc/OCR lên GitHub; không thay người dùng, MySQL, bài nộp hay sách scan/HTML nguồn.
+
+Đây là hoàn tất **bản kiểm thử kĩ thuật trên nhánh biên tập**, chưa nghiệm thu chuyên môn; các điểm nguồn chưa thống nhất vẫn hiện rõ để giáo viên duyệt. Chưa hợp nhất main, chưa xác minh cPanel/webroot hoặc nộp bài trên hosting. Không báo đã lên web từ việc push nhánh. Bước tiếp là duyệt chuyên môn và triển khai theo quy trình được phép; không thử lại thao tác main/hosting đã bị từ chối bằng đường khác.

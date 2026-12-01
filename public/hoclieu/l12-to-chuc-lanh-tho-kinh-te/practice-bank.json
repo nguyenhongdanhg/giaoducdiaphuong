@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "lesson": "l12-to-chuc-lanh-tho-kinh-te",
+  "questions": [
+    {
+      "id": "lt12-match",
+      "type": "match",
+      "q": "Ghép hình thức với nhóm trong sơ đồ mở đầu.",
+      "items": [
+        "Trang trại",
+        "Vùng chuyên canh",
+        "Khu công nghiệp",
+        "Trung tâm công nghiệp"
+      ],
+      "choices": [
+        "Nông nghiệp",
+        "Công nghiệp"
+      ],
+      "answer": [
+        "0",
+        "0",
+        "1",
+        "1"
+      ],
+      "source": "TQ12, tr. 39",
+      "explain": "Hai hình thức đầu thuộc nông nghiệp, hai hình thức sau thuộc công nghiệp trong sơ đồ."
+    },
+    {
+      "id": "lt12-so-lieu",
+      "type": "single",
+      "q": "Trong bảng phân bố 2022, đơn vị nào có nhiều trang trại trồng trọt nhất?",
+      "options": [
+        "Hàm Yên: 134",
+        "Sơn Dương: 0",
+        "Na Hang: 1",
+        "Chiêm Hóa: 3"
+      ],
+      "answer": 0,
+      "source": "TQ12, tr. 51, bảng trang trại",
+      "explain": "So cột trồng trọt trong cùng bảng và phạm vi lịch sử; Hàm Yên có 134, không là số của xã Hàm Yên hiện nay."
+    },
+    {
+      "id": "lt12-tf",
+      "type": "tf",
+      "q": "Đánh giá cách đọc dữ liệu.",
+      "items": [
+        "Diện tích dự kiến trong quy hoạch luôn bằng diện tích đã xây dựng.",
+        "Lao động một công ty trong cụm có thể nằm trong tổng lao động cụm.",
+        "Doanh thu và lợi nhuận là hai chỉ tiêu khác nhau."
+      ],
+      "answer": [
+        "false",
+        "true",
+        "true"
+      ],
+      "source": "TQ12, tr. 40–50",
+      "explain": "Tách kế hoạch khỏi kết quả, tránh cộng trùng và nhầm chỉ tiêu."
+    },
+    {
+      "id": "lt12-multiple",
+      "type": "multiple",
+      "q": "Các điều kiện nào giúp tổ chức lãnh thổ sản xuất hiệu quả?",
+      "options": [
+        "Liên kết nguyên liệu, chế biến, thị trường",
+        "Hạ tầng và lao động phù hợp",
+        "Bỏ qua chất thải để giảm chi phí",
+        "Quản lí chất lượng và truy xuất"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "source": "TQ12, tr. 40–50",
+      "explain": "Liên kết, hạ tầng, chất lượng cần đi cùng kiểm soát tác động môi trường."
+    },
+    {
+      "id": "lt12-anh",
+      "type": "single",
+      "q": "Ảnh vùng rau an toàn minh họa điều gì trong bài?",
+      "image": "assets/tq12-45-1.svg",
+      "options": [
+        "Một vùng sản xuất tập trung theo tư liệu",
+        "Toàn bộ diện tích rau của tỉnh mới",
+        "Chứng nhận hiện tại cho mọi hộ"
+      ],
+      "answer": 0,
+      "source": "TQ12, tr. 44, Hình 3.3",
+      "explain": "Ảnh minh họa địa điểm và hoạt động của nguồn, không thay kiểm kê hay chứng nhận hiện tại."
+    },
+    {
+      "id": "lt12-trang-thai",
+      "type": "single",
+      "q": "Bản tin ngày 29/10/2026 nói dự án khởi công. Nên diễn đạt thế nào?",
+      "options": [
+        "Dự án đã đạt toàn bộ sản lượng thiết kế",
+        "Dự án khởi công, hiệu quả vận hành còn là kì vọng",
+        "Vốn dự kiến chính là doanh thu đã thu"
+      ],
+      "answer": 1,
+      "source": "Hộp dẫn chứng mới; Cổng Đảng bộ tỉnh Tuyên Quang 29/10/2026",
+      "explain": "Khởi công khác hoàn thành/vận hành; vốn và công suất không là doanh thu hoặc sản lượng đã thực hiện."
+    }
+  ]
+}
