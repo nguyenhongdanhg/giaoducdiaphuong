@@ -162,6 +162,35 @@
         "l9-van-hoc-hien-dai",
         "l9-lich-su-que-huong"
       ]
+    },
+    "11": {
+      "status": "pilot_test",
+      "lessons": [
+        "l11-lang-xa",
+        "l11-van-hoc-trung-dai",
+        "l11-nghi-le-truyen-thong",
+        "l11-bac-ho-tuyen-quang",
+        "l11-phat-trien-du-lich",
+        "l11-hoi-nhap-kinh-te",
+        "l11-lua-chon-nghe",
+        "l11-binh-dang-gioi",
+        "l11-nong-nghiep-xanh"
+      ]
+    },
+    "12": {
+      "status": "pilot_test",
+      "lessons": [
+        "l12-bdkh",
+        "l12-bac-ho-ha-giang",
+        "l12-doi-moi-hoi-nhap",
+        "l12-chuan-bi-nghe-nghiep",
+        "l12-dinh-huong-kinh-te",
+        "l12-cac-nganh-dich-vu",
+        "l12-to-chuc-lanh-tho",
+        "l12-truyen-thong-que-huong",
+        "l12-bao-hiem-an-sinh",
+        "l12-van-hoc-hien-dai"
+      ]
     }
   }
 }

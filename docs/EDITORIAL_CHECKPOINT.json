@@ -9,7 +9,9 @@
     6,
     7,
     8,
-    9
+    9,
+    11,
+    12
   ],
   "grade8": {
     "completed_source_units": [
@@ -58,11 +60,10 @@
     "questions": 59
   },
   "pending_grades": [
-    10,
-    11
+    10
   ],
   "remaining_grade12": false,
-  "next_step": "Lớp 11 và 12 đã có bản biên tập cho toàn bộ đơn vị nguồn. Chờ duyệt chuyên môn và xác minh quy trình trên hosting. Phần lớp 10 còn lại giữ theo checkpoint trước.",
+  "next_step": "Triển khai cấu hình phát hành thử lớp 11–12 lên cPanel và kiểm tra đường mở bài và bài nộp bằng tài khoản có quyền. Phần lớp 10 còn lại giữ theo checkpoint trước.",
   "production_deployment_verified": false,
   "source_access": "Đã tìm được bốn sách nguồn lớp 11–12 trên Google Drive. Tệp nguồn và OCR lưu trong thư mục riêng của phiên biên tập. Các đường đối chiếu trong bài dùng ảnh trang đã có trong kho.",
   "base_commit": "c12f96caaf982b24f81ba75f0056a996474a3704",
@@ -183,7 +184,7 @@
     ],
     "figures": 179,
     "questions": 64,
-    "status": "editorial_review",
+    "status": "pilot_test",
     "source_note": "Đã phục hồi bốn sách từ Drive để đối chiếu trong thư mục làm việc riêng. Đã xác định bản TQ12 83 trang khớp ảnh đối chiếu GitHub. Bản TQ12 81 trang phân trang khác.",
     "started_from": "b5eebaad567b20f36489d36b469269289d0fe1dc",
     "inventory": {
@@ -220,6 +221,7 @@
       "php_mariadb_fixture": true,
       "production_accounts": false
     },
-    "next_step": "Giáo viên duyệt nội dung, đáp án và phạm vi dùng hình. Xác minh quy trình nộp, nhận xét và mở lại bằng tài khoản có quyền trên môi trường triển khai trước khi kích hoạt."
+    "next_step": "Triển khai qua cPanel, xác minh danh mục và đường mở từ sách hợp nhất, kiểm tra quy trình bài nộp bằng tài khoản trên hosting.",
+    "teacher_approval_confirmed_at": "2026-12-01"
   }
 }

@@ -2047,8 +2047,8 @@
       "source_units": [
         "HG11.1"
       ],
-      "review_status": "editorial_review",
-      "enabled": false,
+      "review_status": "pilot_test",
+      "enabled": true,
       "topic_id": "L11-langxa",
       "order": 1
     },
@@ -2063,8 +2063,8 @@
       "source_units": [
         "HG12.1"
       ],
-      "review_status": "editorial_review",
-      "enabled": false,
+      "review_status": "pilot_test",
+      "enabled": true,
       "topic_id": "L12-bacHo",
       "order": 1
     },
@@ -2079,8 +2079,8 @@
       "source_units": [
         "HG12.2"
       ],
-      "review_status": "editorial_review",
-      "enabled": false,
+      "review_status": "pilot_test",
+      "enabled": true,
       "topic_id": "L12-doimoi",
       "order": 1
     },
@@ -2095,8 +2095,8 @@
       "source_units": [
         "TQ11.1"
       ],
-      "review_status": "editorial_review",
-      "enabled": false,
+      "review_status": "pilot_test",
+      "enabled": true,
       "topic_id": "L11-vanhoc",
       "order": 1
     },
@@ -2112,8 +2112,8 @@
         "HG12.6",
         "TQ12.4"
       ],
-      "review_status": "editorial_review",
-      "enabled": false,
+      "review_status": "pilot_test",
+      "enabled": true,
       "topic_id": "L12-huongnghiep",
       "order": 1
     },
@@ -2128,8 +2128,8 @@
       "source_units": [
         "HG11.2"
       ],
-      "review_status": "editorial_review",
-      "enabled": false,
+      "review_status": "pilot_test",
+      "enabled": true,
       "topic_id": "L11-nghile",
       "order": 1
     },
@@ -2144,8 +2144,8 @@
       "source_units": [
         "HG12.5"
       ],
-      "review_status": "editorial_review",
-      "enabled": false,
+      "review_status": "pilot_test",
+      "enabled": true,
       "topic_id": "L12-dinhhuongkinhte",
       "order": 1
     },
@@ -2160,8 +2160,8 @@
       "source_units": [
         "TQ11.2"
       ],
-      "review_status": "editorial_review",
-      "enabled": false,
+      "review_status": "pilot_test",
+      "enabled": true,
       "topic_id": "L11-bacHo",
       "order": 1
     },
@@ -2176,8 +2176,8 @@
       "source_units": [
         "HG12.4"
       ],
-      "review_status": "editorial_review",
-      "enabled": false,
+      "review_status": "pilot_test",
+      "enabled": true,
       "topic_id": "L12-dichvu",
       "order": 1
     },
@@ -2192,8 +2192,8 @@
       "source_units": [
         "TQ12.3"
       ],
-      "review_status": "editorial_review",
-      "enabled": false,
+      "review_status": "pilot_test",
+      "enabled": true,
       "topic_id": "L12-lanhthokinhte",
       "order": 1
     },
@@ -2208,8 +2208,8 @@
       "source_units": [
         "TQ12.2"
       ],
-      "review_status": "editorial_review",
-      "enabled": false,
+      "review_status": "pilot_test",
+      "enabled": true,
       "topic_id": "L12-truyenthong",
       "order": 1
     },
@@ -2225,8 +2225,8 @@
         "HG12.7",
         "TQ12.5"
       ],
-      "review_status": "editorial_review",
-      "enabled": false,
+      "review_status": "pilot_test",
+      "enabled": true,
       "topic_id": "L12-ansinh",
       "order": 1
     },
@@ -2242,8 +2242,8 @@
         "HG12.3",
         "TQ12.1"
       ],
-      "review_status": "editorial_review",
-      "enabled": false,
+      "review_status": "pilot_test",
+      "enabled": true,
       "topic_id": "L12-vanhoc",
       "order": 1
     },
@@ -2258,8 +2258,8 @@
       "source_units": [
         "HG11.4"
       ],
-      "review_status": "editorial_review",
-      "enabled": false,
+      "review_status": "pilot_test",
+      "enabled": true,
       "topic_id": "L11-dulich",
       "order": 1
     },
@@ -2275,8 +2275,8 @@
         "HG11.3",
         "TQ11.3"
       ],
-      "review_status": "editorial_review",
-      "enabled": false,
+      "review_status": "pilot_test",
+      "enabled": true,
       "topic_id": "L11-kinhte",
       "order": 1
     },
@@ -2292,8 +2292,8 @@
         "HG11.5",
         "TQ11.4"
       ],
-      "review_status": "editorial_review",
-      "enabled": false,
+      "review_status": "pilot_test",
+      "enabled": true,
       "topic_id": "L11-huongnghiep",
       "order": 1
     },
@@ -2309,8 +2309,8 @@
         "HG11.6",
         "TQ11.5"
       ],
-      "review_status": "editorial_review",
-      "enabled": false,
+      "review_status": "pilot_test",
+      "enabled": true,
       "topic_id": "L11-binhdanggioi",
       "order": 1
     },
@@ -2326,8 +2326,8 @@
         "HG11.7",
         "TQ11.6"
       ],
-      "review_status": "editorial_review",
-      "enabled": false,
+      "review_status": "pilot_test",
+      "enabled": true,
       "topic_id": "L11-nongnghiepxanh",
       "order": 1
     }

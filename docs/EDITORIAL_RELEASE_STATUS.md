@@ -16,8 +16,8 @@ Các trạng thái dưới đây phản ánh độ phủ và kiểm tra kĩ thu�
 | 8 | 16 | 20 | 20 | Đủ phạm vi kiểm thử |
 | 9 | 13 | 17 | 17 | Đủ phạm vi kiểm thử |
 | 10 | 7 | 11 | 15 | Đang biên tập kiểm thử |
-| 11 | 3 bản chờ duyệt | 3 | 13 | Còn 10 đơn vị chưa biên tập |
-| 12 | 1 bài mẫu và 3 bản chờ duyệt | 6 | 14 | Còn 8 đơn vị chưa biên tập |
+| 11 | 9 | 13 | 13 | Đã duyệt và cấu hình phát hành thử |
+| 12 | 10, gồm 1 bài mẫu | 14 | 14 | Đã duyệt và cấu hình phát hành thử |
 
 ## Đợt lớp 4–6
 
@@ -215,7 +215,7 @@ HG10.3 (PDF 36–44) và TQ10.4 (PDF 33–48) được hợp nhất theo các nh
 
 Lớp 10 hiện có 7 bài, 11/15 đơn vị nguồn, 83 hình và 30 câu luyện tập. Còn hai cặp về hướng nghiệp và giáo dục pháp luật. Chưa kiểm chứng hosting.
 
-## Lớp 11–12, bản biên tập chờ duyệt ngày 01/12/2026
+## Lớp 11–12, phát hành thử ngày 01/12/2026
 
 Lớp 11 có 9 bài biên tập từ 13/13 đơn vị nguồn. Lớp 12 có 9 bài biên tập và bài mẫu Biến đổi khí hậu, bao phủ 14/14 đơn vị nguồn. Tổng cộng có 179 hình, bảng hoặc sơ đồ cắt riêng và 64 câu tự luyện trong 18 bài mới. Các bài có mục tiêu, hoạt động nguồn, đáp án giải thích, bài nộp có tiêu chí và hồ sơ truy vết đến từng trang. Những chỗ mâu thuẫn, thiếu dữ liệu hoặc cần xác minh được ghi trong từng bài. Toàn văn và OCR lưu trong thư mục làm việc riêng.
 
@@ -241,8 +241,8 @@ Lớp 11 có 9 bài biên tập từ 13/13 đơn vị nguồn. Lớp 12 có 9 b�
 | 12 | TQ12.2 (PDF 25–39) | [Giữ gìn truyền thống tốt đẹp của quê hương](../public/hoclieu/l12-truyen-thong-que-huong/) |
 | 12 | TQ12.3 (PDF 40–52) | [Tổ chức lãnh thổ nông nghiệp và công nghiệp](../public/hoclieu/l12-to-chuc-lanh-tho/) |
 
-### Kiểm thử và điều kiện kích hoạt
+### Kiểm thử và triển khai
 
 Các bài mới đã qua trình dựng PHP trong Chromium ở chiều rộng 390 và 1.440 px. Đã kiểm tra hiển thị, mục lục, liên kết đối chiếu, ảnh, cỡ chữ, tự luyện, ghi chú và bài nộp. Kiểm thử tích hợp PHP/MariaDB cục bộ bằng tài khoản giả lập xác nhận chấm tự luyện, giới hạn lớp và bài, hạn nộp, chặn ghi đè, lưu nháp, nộp, nhận xét của giáo viên được phân công, mở lại, nộp lại và nhật ký.
 
-Các mục mới được lưu ở trạng thái `editorial_review` và chưa kích hoạt. Giáo viên cần duyệt nội dung, đáp án và phạm vi sử dụng hình. Cần tài khoản học sinh và giáo viên được phân công trên môi trường triển khai để kiểm tra quy trình nộp và nhận xét với hệ thống thực tế. Giao diện React/Supabase trên nhánh gốc chưa có luồng tương ứng với trình dựng PHP. Bài mẫu lớp 12 giữ ID `l12-bdkh` và trạng thái phát hành thử hiện có.
+18 bài mới được xác nhận đã qua giáo viên duyệt ngày 01/12/2026. Registry đã bật các bài và cấu hình hai khối ở mức `pilot_test`. Lớp 12 giữ bài mẫu `l12-bdkh`. Sau khi triển khai PHP qua cPanel, kiểm tra danh mục, đường mở từ sách hợp nhất và quy trình nộp, nhận xét bằng tài khoản học tập có quyền trên hosting.

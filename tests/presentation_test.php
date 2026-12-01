@@ -68,4 +68,5 @@ foreach($editorialUnits as $grade=>$units){
  sort($units);
  sort($expectedUnits[$grade]);
  presentation_check($units===$expectedUnits[$grade],'Every source unit appears exactly once for grade '.$grade);
+ presentation_check(digital_grade_release($grade),'Complete grade opens its digital lessons: '.$grade);
 }
