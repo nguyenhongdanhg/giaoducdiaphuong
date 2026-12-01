@@ -1,0 +1,65 @@
+{
+  "questions": [
+    {
+      "id": "quiz-xanh",
+      "type": "single",
+      "q": "Cách nào giúp đánh giá một mô hình nông nghiệp xanh?",
+      "options": [
+        "Xem đồng thời hiệu quả sản xuất và tác động môi trường",
+        "Chỉ dùng giá bán",
+        "Chỉ dựa vào tên mô hình"
+      ],
+      "answer": 0,
+      "source": "HG11, PDF 104–106",
+      "explain": "Mục tiêu bao gồm sinh kế, lợi ích sản xuất và bảo vệ tài nguyên."
+    },
+    {
+      "id": "quiz-tuan-hoan",
+      "type": "tf",
+      "q": "Nhận diện cách làm tuần hoàn.",
+      "items": [
+        "Dùng phụ phẩm phù hợp sau xử lí có thể tạo đầu vào.",
+        "Mô hình cá – lúa kết hợp hai hoạt động trong cùng hệ thống ruộng.",
+        "Mọi chất thải đều có thể bón trực tiếp."
+      ],
+      "answer": [
+        "true",
+        "true",
+        "false"
+      ],
+      "source": "HG11, PDF 115–116 và TQ11, PDF 77",
+      "explain": "Tuần hoàn cần bước kiểm soát chất lượng và an toàn."
+    },
+    {
+      "id": "quiz-tuoi",
+      "type": "single",
+      "q": "Công cụ nào được dùng để điều chỉnh việc cấp nước trong ví dụ của sách?",
+      "options": [
+        "Tưới nhỏ giọt",
+        "Nhãn trên bao bì",
+        "Sổ doanh thu"
+      ],
+      "answer": 0,
+      "source": "TQ11, PDF 75–76",
+      "explain": "Tưới nhỏ giọt đưa nước đến vùng rễ có kiểm soát."
+    },
+    {
+      "id": "quiz-ke-hoach",
+      "type": "multiple",
+      "q": "Một dự án khảo sát cây trồng cần ghi gì?",
+      "options": [
+        "Đối tượng và câu hỏi",
+        "Nguồn hoặc phương pháp quan sát",
+        "Kết quả và giới hạn mẫu",
+        "Tên người dân không liên quan"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "TQ11, PDF 78–79",
+      "explain": "Hồ sơ phải cho người đọc kiểm tra cách quan sát và phạm vi kết luận."
+    }
+  ]
+}

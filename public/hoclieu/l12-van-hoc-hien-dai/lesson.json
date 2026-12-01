@@ -1,0 +1,597 @@
+{
+  "schema": 2,
+  "key": "l12-van-hoc-hien-dai",
+  "grade": 12,
+  "title": "Văn học hiện đại Hà Giang và Tuyên Quang",
+  "topic_id": "L12-vanhoc",
+  "category": "",
+  "subtitle": "Đọc tác phẩm trong bối cảnh sáng tác và viết báo cáo có dẫn chứng.",
+  "review_status": "editorial_review",
+  "sources": [
+    {
+      "id": "HG12",
+      "unit": "HG12.3",
+      "title": "Tài liệu GDĐP Hà Giang cũ – Lớp 12",
+      "pages": "22–38",
+      "pdf": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ]
+    },
+    {
+      "id": "TQ12",
+      "unit": "TQ12.1",
+      "title": "Tài liệu GDĐP Tuyên Quang cũ – Lớp 12",
+      "pages": "5–23",
+      "pdf": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu-bai",
+          "type": "p",
+          "text": "Sau bài học, em có thể trình bày các chặng và thể loại chính, phân tích thủ pháp và nội dung trong tác phẩm, lập nhật kí đọc và viết báo cáo nghiên cứu.",
+          "source": "HG12, PDF 22 và TQ12, PDF 6"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Mở ô chữ ở sách Hà Giang và tìm các tác giả. Với sách Tuyên Quang, ghi điều đã biết và điều muốn tìm hiểu về tác giả, thể loại và đề tài. Sau bài học, bổ sung điều đã học.",
+          "source": "HG12, PDF 22 và TQ12, PDF 6"
+        }
+      ]
+    },
+    {
+      "id": "khoi-quat",
+      "title": "1. Các chặng phát triển",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "ha-giang",
+          "type": "p",
+          "text": "Sách Hà Giang lấy năm 1992, mốc thành lập Hội Văn học Nghệ thuật tỉnh, để trình bày một chặng phát triển. Kí và truyện ngắn khai thác phong cảnh, phong tục, sự đổi thay, người đi gieo chữ, số phận và tiếng nói của phụ nữ. Đọc Nơi cửa trời của Cao Xuân Thái, Miền khát của Đặng Quang Vượng, Tiếng đàn môi sau bờ rào đá của Đỗ Bích Thuý hoặc Bông dẻ đẫm sương của Chu Thị Minh Huệ như những cách thể hiện riêng.",
+          "source": "HG12, PDF 23–24"
+        },
+        {
+          "id": "ha-giang-the-loai",
+          "type": "p",
+          "text": "Tiểu thuyết Nguyễn Quang phản ánh những đổi thay ở vùng núi qua nhân vật và đời sống. Truyện thiếu nhi có Tiếng sáo hẹn của Nguyễn Khắc Đãi và Chuyện của Én con của Bàn Thị Ba. Thơ có đề tài thiên nhiên, tình người, nghị lực, quê hương, Bác Hồ và kí ức. Có sáng tác song ngữ, như Người Mông nhớ Bác của Hùng Đình Quý và Ca cứu nước của Triệu Đức Thanh. Các tuyển tập văn xuôi và thơ theo từng thời kì cho thấy thành tựu xuất bản được sách ghi nhận.",
+          "source": "HG12, PDF 25–26"
+        },
+        {
+          "id": "tuyen-quang-truoc",
+          "type": "p",
+          "text": "Nửa đầu thế kỉ XX, sách Tuyên Quang đặt sáng tác trong bối cảnh thuộc địa và phong trào yêu nước. Văn xuôi chữ Quốc ngữ mở rộng với tiểu thuyết lịch sử, truyện tâm lí xã hội, truyện đường rừng, kí và phê bình. Lan Khai có Lầm than, Chiếc ngai vàng và Rừng khuya. Sách cũng giới thiệu Lô Giang Khách và Tanh Xuyên cùng các tác phẩm ghi lại đời sống và phong tục. Khi tra cứu nhan đề lịch sử, giữ cách gọi của ấn bản và chú thích ngữ cảnh.",
+          "source": "TQ12, PDF 7–9"
+        },
+        {
+          "id": "tuyen-quang-sau",
+          "type": "p",
+          "text": "Sau năm 1945, đề tài Việt Bắc, Tân Trào, chiến đấu và khát vọng hoà bình giữ vị trí lớn. Thơ có Người Tân Trào của Nông Quốc Chấn và Về Tuyên của Xuân Diệu. Trong thời Đổi mới, tiếng nói cá nhân, đời thường và kết nối với truyền thống cùng phát triển. Đọc đối chiếu thơ Chiều Tuyên Quang của Trần Hoài Quang, các ví dụ thơ thiếu nhi và các đề tài thơ trong sách.",
+          "source": "TQ12, PDF 9–11"
+        },
+        {
+          "id": "tuyen-quang-the-loai",
+          "type": "p",
+          "text": "Các bảng kí dùng địa điểm, nhân vật, kết hợp miêu tả với tự sự và hình ảnh biểu tượng. Đọc các dòng về Đưa Bác về thăm Tân Trào, Một lòng theo Bác và các bài về vùng núi, cuộc sống mới. Truyện ngắn khai thác chiến tranh, thiếu nhi và đời thường. Tiểu thuyết có Tân Trào rạng ngày độc lập của Phù Ninh. Kịch bản có Giọt nước mắt mặt trời của Đinh Công Diệp và Phù Ninh. Phê bình và khảo cứu mở rộng với Hương sắc miền rừng của Mai Liễu, các khảo cứu Hán – Nôm và Văn quan làng Tuyên Quang của Tống Đại Hồng.",
+          "source": "TQ12, PDF 11–20"
+        },
+        {
+          "id": "bang-the-loai",
+          "type": "question",
+          "text": "Lập bảng thể loại, đề tài và tác giả hoặc tác phẩm từ hai sách. Với kí, đối chiếu từng hàng ở sách Tuyên Quang rồi ghi riêng một hồ sơ tác giả, tác phẩm, nội dung, cách thể hiện và số trang. Trao đổi thêm về đề tài kịch trước và sau Đổi mới, và nêu ví dụ nghiên cứu, sưu tầm hoặc dịch thuật.",
+          "source": "HG12, PDF 26 và TQ12, PDF 7–20"
+        }
+      ]
+    },
+    {
+      "id": "doc-truyen",
+      "title": "2. Sau những mùa trăng",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "truyen",
+          "type": "p",
+          "text": "Xem nguyên tác tại HG12, PDF 27–35. Lìn kể chuyện trở về Vần Chải, gặp mẹ, chị dâu và em Mí. Những hồi tưởng về người cha và anh Lân đã khuất đi cùng chuyện của chị dâu. Khèn lá, mùa trăng, nếp giã cốm và cảnh chia tay bên suối nối quá khứ với lần trở về. Viên sỏi chị dâu trao giữ dấu vết lời nhắn về đường về bản.",
+          "source": "HG12, PDF 27–35"
+        },
+        {
+          "id": "truyen-ngoi-ke",
+          "type": "question",
+          "text": "Xác định ngôi kể và điểm nhìn. Tìm một chi tiết về dáng vẻ, lời thoại hoặc hành động của chị dâu, rồi phân tích điều chi tiết ấy cho biết và điều người kể chỉ có thể suy đoán.",
+          "source": "HG12, PDF 35"
+        },
+        {
+          "id": "truyen-thong-diep",
+          "type": "question",
+          "text": "Chọn chi tiết về cảnh vật, từ ngữ hoặc sinh hoạt để giải thích nét riêng của không gian truyện. Nêu thông điệp có dẫn chứng. Viết đoạn trình bày quan điểm về một tập quán có thể hạn chế quyền tự quyết của phụ nữ. Dùng một tình huống văn học hoặc tình huống giả định và phân biệt với nhận định về cả một cộng đồng.",
+          "source": "HG12, PDF 35–36"
+        }
+      ]
+    },
+    {
+      "id": "doc-tho-ha-giang",
+      "title": "3. Những ngôi nhà trên đá",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "minh-hoa-da",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg12-36-stone.jpg",
+              "caption": "Minh hoạ của sách cho bài thơ Những ngôi nhà trên đá, HG12, PDF 36.",
+              "source": "HG12",
+              "pdf": 36,
+              "bbox": [
+                316,
+                207,
+                543,
+                669
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "tho-da",
+          "type": "p",
+          "text": "Đọc bài thơ của Đặng Quang Vượng tại HG12, PDF 36–37. Mạch hình ảnh đi từ tường, cổng và bờ rào đá đến trẻ đi học, người làm nương và những dấu hiệu đổi thay như đường, điện và trường lớp. Chú ý sự lặp lại từ đá và các động từ diễn tả việc học, lao động và gìn giữ sinh hoạt văn hoá.",
+          "source": "HG12, PDF 36–37"
+        },
+        {
+          "id": "tho-da-phan-tich",
+          "type": "question",
+          "text": "Nhan đề gợi liên tưởng gì? Phân tích phép điệp ở khổ đầu, trẻ em và người lao động ở các khổ giữa, và sự đổi thay ở hai khổ cuối. Viết một đoạn về con người trên cao nguyên đá hoặc vai trò của nghị lực, sử dụng dẫn chứng.",
+          "source": "HG12, PDF 37"
+        }
+      ]
+    },
+    {
+      "id": "doc-tho-tuyen-quang",
+      "title": "4. Bồng bềnh phố huyện",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "mai-lieu",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq12-21-portrait.jpg",
+              "caption": "Chân dung nhà thơ Mai Liễu trong sách GDĐP Tuyên Quang lớp 12, PDF 21.",
+              "source": "TQ12",
+              "pdf": 21,
+              "bbox": [
+                374,
+                254,
+                495,
+                393
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "tac-gia",
+          "type": "p",
+          "text": "Mai Liễu (1949–2020), tên thật Ma Văn Liễu, là nhà thơ dân tộc Tày. Sách ghi quê ông tại xã Công Đa, huyện Yên Sơn, tỉnh Tuyên Quang theo địa danh của nguồn. Các tập Suối làng, Giấc mơ của núi, Đầu nguồn mây trắng và Núi vẫn còn mưa mở một hướng tìm hiểu về quê hương và tình người miền núi.",
+          "source": "TQ12, PDF 21–22"
+        },
+        {
+          "id": "tho-pho",
+          "type": "p",
+          "text": "Đọc bài thơ lục bát trong Đầu nguồn mây trắng (Nhà xuất bản Hội Nhà văn, 2004) tại TQ12, PDF 20–21. Theo dõi Pác Tạ, sông Gâm, hoa lau, tiếng guốc ngựa và chim đánh lửa. Câu hỏi về mùa xuân trở lại, bằng từ ngữ gợi chuyển động và lời hẹn, nối quan sát cảnh vật với tình cảm của người nói. Đọc chú giải sách để hiểu các tên gọi theo văn cảnh.",
+          "source": "TQ12, PDF 20–21"
+        },
+        {
+          "id": "dia-danh",
+          "type": "updated_evidence",
+          "title": "Địa danh trong sách và tác phẩm",
+          "text": "Giữ Nà Hang, Pác Tạ, sông Gâm, Công Đa và Vần Chải theo ngữ cảnh văn học. Địa bàn xã Công Đa ghi trong tiểu sử nay thuộc xã Trung Sơn (mục 27). Thị trấn Na Hang trước đây nằm trong xã Nà Hang sau sắp xếp (mục 9). Tên huyện cũ trong bài thơ giữ theo tác phẩm.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Ủy ban Thường vụ Quốc hội · Nghị quyết 1684/NQ-UBTVQH15",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "id": "doc-tho-pho",
+          "type": "question",
+          "text": "Lập infographic về Mai Liễu. Xác định xuất xứ, thể thơ, phương thức biểu đạt, bố cục và mạch cảm xúc. Phân tích hình ảnh thiên nhiên và con người trong mùa xuân, nhận xét nội dung và nghệ thuật, rồi so sánh mạch cảm xúc với một tác phẩm Tuyên Quang khác về vùng quê.",
+          "source": "TQ12, PDF 22–23"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "5. Nghiên cứu và nhật kí đọc",
+      "icon": "pencil",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "tong-ket",
+          "type": "question",
+          "text": "Vẽ sơ đồ kiến thức theo giai đoạn, thể loại và tác giả. Vẽ thêm sơ đồ Bồng bềnh phố huyện theo xuất xứ, thể thơ, cách biểu đạt, nội dung và nghệ thuật. Dùng một tác phẩm để trình bày tác động của biến cố lịch sử đến đề tài hoặc nhân vật.",
+          "source": "TQ12, PDF 23"
+        },
+        {
+          "id": "nhat-ki",
+          "type": "question",
+          "text": "Ghi nhan đề, tác giả, thể loại, nội dung, nghệ thuật, chi tiết đáng chú ý và trang đọc. Đọc thêm Dáng núi biên thuỳ của Cao Xuân Thái ở sách Hà Giang, tìm hình ảnh thiên nhiên, đường biên và kí ức lịch sử.",
+          "source": "HG12, PDF 38 và TQ12, PDF 23"
+        },
+        {
+          "id": "bao-cao",
+          "type": "question",
+          "text": "Chọn một vấn đề như hình tượng phụ nữ, quê hương trong thơ, nhân vật thời Đổi mới hoặc kí Tân Trào. Thu thập và xếp nguồn, lập đề cương, viết mở đầu, phân tích, kết luận và tài liệu tham khảo. Chia sẻ bằng bài viết, slide hoặc clip có bản lời. Bổ sung mục điều đã học ở hoạt động mở đầu.",
+          "source": "HG12, PDF 37 và TQ12, PDF 24"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-ki",
+      "type": "single",
+      "q": "Tác phẩm nào là ví dụ về kí trong bài?",
+      "options": [
+        "Nơi cửa trời của Cao Xuân Thái",
+        "Những ngôi nhà trên đá của Đặng Quang Vượng",
+        "Bồng bềnh phố huyện của Mai Liễu"
+      ],
+      "answer": 0,
+      "source": "HG12, PDF 23",
+      "explain": "Nơi cửa trời được sách giới thiệu trong phần kí. Hai tác phẩm còn lại là thơ."
+    },
+    {
+      "id": "quiz-diem-nhin",
+      "type": "single",
+      "q": "Ai là người kể trong đoạn Sau những mùa trăng?",
+      "options": [
+        "Lìn, xưng tôi",
+        "Chị dâu, kể trực tiếp cuộc đời mình",
+        "Người kể toàn tri đứng ngoài truyện"
+      ],
+      "answer": 0,
+      "source": "HG12, PDF 27–35",
+      "explain": "Lìn kể điều mình trải qua, nhớ lại và quan sát."
+    },
+    {
+      "id": "quiz-tho",
+      "type": "tf",
+      "q": "Kiểm tra cách đọc hai bài thơ.",
+      "items": [
+        "Những ngôi nhà trên đá có phép điệp ở khổ đầu.",
+        "Bồng bềnh phố huyện nhắc tên sông Gâm.",
+        "Một hình ảnh thơ đủ để suy ra số liệu hiện trạng của địa phương."
+      ],
+      "answer": [
+        "true",
+        "true",
+        "false"
+      ],
+      "source": "HG12, PDF 36 và TQ12, PDF 20",
+      "explain": "Hai nhận định đầu có thể tìm trong nguyên tác. Kết luận về hiện trạng cần thêm nguồn kiểm chứng."
+    },
+    {
+      "id": "quiz-van-ban",
+      "type": "multiple",
+      "q": "Những thông tin nào cần có để kiểm tra một dẫn chứng văn học?",
+      "options": [
+        "Tên tác phẩm",
+        "Tác giả và thông tin ấn bản",
+        "Trang hoặc đoạn đọc",
+        "Số lượt thích"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "TQ12, PDF 24",
+      "explain": "Dẫn chứng có thể đối chiếu khi xác định được tác phẩm, ấn bản và vị trí trong văn bản."
+    }
+  ],
+  "assignment": {
+    "title": "Báo cáo về một vấn đề văn học hiện đại",
+    "prompt": "Chọn một vấn đề trong mục nghiên cứu. Lập câu hỏi, phân tích ít nhất hai chi tiết và ghi đúng vị trí văn bản. Có thể đối chiếu hai tác phẩm cùng đề tài. Nộp 450–650 chữ hoặc kịch bản trình bày tương đương, kèm tài liệu tham khảo.",
+    "source": "HG12, PDF 37–38 và TQ12, PDF 23–24",
+    "rubric": [
+      "2 điểm: Nêu vấn đề và phạm vi rõ.",
+      "4 điểm: Phân tích dẫn chứng và thủ pháp sát văn bản.",
+      "2 điểm: Ghi đúng nguồn, vị trí và phân biệt nhận xét với dữ kiện.",
+      "2 điểm: Tổ chức và diễn đạt rõ."
+    ]
+  },
+  "hero": {
+    "path": "assets/hg12-36-stone.jpg",
+    "caption": "Minh hoạ của sách cho bài thơ Những ngôi nhà trên đá, HG12, PDF 36.",
+    "source": "HG12",
+    "pdf": 36,
+    "bbox": [
+      316,
+      207,
+      543,
+      669
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG12.3",
+      "source_activity": "HG12, PDF 22 · Ô chữ và mục tiêu",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "HG12, PDF 23 · Văn xuôi, mốc hội và kí",
+      "target": "ha-giang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "HG12, PDF 24 · Đề tài truyện ngắn",
+      "target": "ha-giang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "HG12, PDF 25 · Tiểu thuyết, truyện thiếu nhi, thơ và tuyển tập",
+      "target": "ha-giang-the-loai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "HG12, PDF 26 · Thơ, song ngữ, tuyển tập và bảng",
+      "target": "bang-the-loai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "HG12, PDF 27 · Mở đầu truyện và lần trở về",
+      "target": "truyen",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "HG12, PDF 28 · Diễn biến và sinh hoạt gia đình",
+      "target": "truyen",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "HG12, PDF 29 · Hồi tưởng và lời thoại",
+      "target": "truyen",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "HG12, PDF 30 · Kí ức gia đình và nhân vật",
+      "target": "truyen",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "HG12, PDF 31 · Điểm nhìn và quan hệ nhân vật",
+      "target": "truyen-ngoi-ke",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "HG12, PDF 32 · Phong cảnh và dấu hiệu nội tâm",
+      "target": "truyen",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "HG12, PDF 33 · Đối thoại và diễn biến",
+      "target": "truyen",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "HG12, PDF 34 · Diễn biến gần lúc chia tay",
+      "target": "truyen",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "HG12, PDF 35 · Kết truyện và bốn câu hỏi",
+      "target": "truyen-ngoi-ke",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "HG12, PDF 36 · Câu hỏi truyện và bài thơ",
+      "target": "tho-da",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "HG12, PDF 37 · Đọc hiểu thơ và báo cáo",
+      "target": "tho-da-phan-tich",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG12.3",
+      "source_activity": "HG12, PDF 38 · Nhật kí và thơ đọc thêm",
+      "target": "nhat-ki",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "TQ12, PDF 6 · Mục tiêu và KWL",
+      "target": "khoi-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "TQ12, PDF 7 · Tiền bán thế kỉ XX",
+      "target": "tuyen-quang-truoc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "TQ12, PDF 8 · Lan Khai và thể loại",
+      "target": "tuyen-quang-truoc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "TQ12, PDF 9 · Chuyển chặng 1945 và thơ",
+      "target": "tuyen-quang-sau",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "TQ12, PDF 10 · Thơ Tân Trào và thơ Đổi mới",
+      "target": "tuyen-quang-sau",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "TQ12, PDF 11 · Thơ thiếu nhi và kí",
+      "target": "tuyen-quang-the-loai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "TQ12, PDF 12 · Bảng tác giả và tác phẩm kí",
+      "target": "bang-the-loai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "TQ12, PDF 13 · Tiếp bảng tác giả và tác phẩm kí",
+      "target": "bang-the-loai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "TQ12, PDF 14 · Kí trong thời Đổi mới",
+      "target": "bang-the-loai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "TQ12, PDF 15 · Cuối bảng kí và truyện ngắn",
+      "target": "tuyen-quang-the-loai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "TQ12, PDF 16 · Đề tài truyện ngắn và thiếu nhi",
+      "target": "tuyen-quang-the-loai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "TQ12, PDF 17 · Tiểu thuyết và đề tài cách mạng",
+      "target": "tuyen-quang-the-loai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "TQ12, PDF 18 · Tiểu thuyết tâm lí xã hội và kịch",
+      "target": "tuyen-quang-the-loai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "TQ12, PDF 19 · Kịch, phê bình, khảo cứu và dịch",
+      "target": "tuyen-quang-the-loai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "TQ12, PDF 20 · Sưu tầm, đoạn đầu thơ và chú thích",
+      "target": "tho-pho",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "TQ12, PDF 21 · Đoạn cuối, xuất xứ và chân dung tác giả",
+      "target": "tac-gia",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "TQ12, PDF 22 · Phong cách, giải thưởng và đọc hiểu",
+      "target": "doc-tho-pho",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "TQ12, PDF 23 · Câu hỏi, sơ đồ và sổ tay",
+      "target": "tong-ket",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ12.1",
+      "source_activity": "TQ12, PDF 24 · Báo cáo nghiên cứu và trình bày",
+      "target": "bao-cao",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "additional_sources": [
+    {
+      "title": "Nghị quyết 1684/NQ-UBTVQH15",
+      "agency": "Ủy ban Thường vụ Quốc hội",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+      "checked_at": "2026-12-01",
+      "scope": "Đối chiếu đơn vị hành chính và giữ nguyên địa danh trong tác phẩm."
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập chờ duyệt chuyên môn và đáp án.",
+    "Nguyên tác và ô chữ đọc ở sách đối chiếu. Hình cắt bỏ phần chữ của tác phẩm.",
+    "TQ12 PDF 21–22 ghi hai năm xuất bản khác nhau cho Bếp lửa nhà sàn (2009 và 2005). Chờ đối chiếu thư mục trước khi dùng năm làm đáp án.",
+    "Các nhận định số tập và giải thưởng mô tả thời điểm sách, tránh dùng làm đáp án tự động."
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "items": [
+    {
+      "path": "assets/hg11-103-1.jpg",
+      "caption": "Hình 7.1. Trồng dâu tây trên giá thể trong nhà. Nguồn ghi tác giả. HG11, PDF 103.",
+      "source": "HG11",
+      "pdf": 103,
+      "bbox": [
+        254,
+        489,
+        491,
+        654
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-106-2.jpg",
+      "caption": "Hình 7.2. Sơ đồ mô hình phát triển nông nghiệp xanh. HG11, PDF 106.",
+      "source": "HG11",
+      "pdf": 106,
+      "bbox": [
+        93,
+        78,
+        451,
+        332
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-107-3.jpg",
+      "caption": "Hình 7.3. Ruộng bậc thang Nậm Ty. Nguồn Sở Văn hoá, Thể thao và Du lịch tỉnh Hà Giang. HG11, PDF 107.",
+      "source": "HG11",
+      "pdf": 107,
+      "bbox": [
+        87,
+        95,
+        473,
+        354
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-110-4.jpg",
+      "caption": "Hình 7.4. Cam sành VietGAP, Vĩnh Hảo. Nguồn ghi tác giả. HG11, PDF 110.",
+      "source": "HG11",
+      "pdf": 110,
+      "bbox": [
+        206,
+        79,
+        477,
+        252
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-111-5.jpg",
+      "caption": "Hình 7.5. Rau thủy canh nhà lưới tại Đồng Văn. Ảnh My Ly. HG11, PDF 111.",
+      "source": "HG11",
+      "pdf": 111,
+      "bbox": [
+        230,
+        79,
+        491,
+        266
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-111-6.jpg",
+      "caption": "Hình 7.6. Lúa hữu cơ Bế Triều, Quang Minh. Ảnh Thanh Loan. HG11, PDF 111.",
+      "source": "HG11",
+      "pdf": 111,
+      "bbox": [
+        205,
+        391,
+        491,
+        570
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-112-7.jpg",
+      "caption": "Hình 7.7. Củ cải hữu cơ tại Xín Mần. Nguồn ghi tác giả. HG11, PDF 112.",
+      "source": "HG11",
+      "pdf": 112,
+      "bbox": [
+        201,
+        285,
+        477,
+        463
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-113-8.jpg",
+      "caption": "Hình 7.8. Trải nghiệm thu hoạch tại thôn Nặm Đăng, Quản Bạ. Nguồn ghi tác giả. HG11, PDF 113.",
+      "source": "HG11",
+      "pdf": 113,
+      "bbox": [
+        215,
+        178,
+        491,
+        399
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-114-9.jpg",
+      "caption": "Hình 7.9. Dưa trong nhà lưới tại Vị Xuyên. Ảnh Biện Luận. HG11, PDF 114.",
+      "source": "HG11",
+      "pdf": 114,
+      "bbox": [
+        225,
+        79,
+        477,
+        266
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-114-10.jpg",
+      "caption": "Hình 7.10. Ứng dụng công nghệ thông minh trồng rau tại Quản Bạ. Nguồn ghi tác giả. HG11, PDF 114.",
+      "source": "HG11",
+      "pdf": 114,
+      "bbox": [
+        182,
+        394,
+        477,
+        583
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-116-11.jpg",
+      "caption": "Hình 7.11. Sơ đồ nông nghiệp tuần hoàn. Nguồn ghi tác giả. HG11, PDF 116.",
+      "source": "HG11",
+      "pdf": 116,
+      "bbox": [
+        62,
+        252,
+        482,
+        442
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-70-1.jpg",
+      "caption": "Hình 6.1. Chè Shan tuyết tại Na Hang, theo cách ghi chú thích nguồn. TQ11, PDF 70. Nguồn ảnh ghi ở cuối sách: Báo Pháp luật Việt Nam.",
+      "source": "TQ11",
+      "pdf": 70,
+      "bbox": [
+        164,
+        480,
+        477,
+        663
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-72-2.jpg",
+      "caption": "Hình 6.2. Rau công nghệ cao ở Sơn Dương. TQ11, PDF 72. Nguồn ảnh ghi ở cuối sách: Huy Hoàng, Báo Tuyên Quang.",
+      "source": "TQ11",
+      "pdf": 72,
+      "bbox": [
+        89,
+        267,
+        293,
+        399
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-72-3.jpg",
+      "caption": "Hình 6.3. Dưa lưới ở Chiêm Hoá. TQ11, PDF 72. Nguồn ảnh ghi ở cuối sách: Nguyễn Thị Long, Trung tâm Khuyến nông Tuyên Quang.",
+      "source": "TQ11",
+      "pdf": 72,
+      "bbox": [
+        313,
+        267,
+        518,
+        399
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-72-4.jpg",
+      "caption": "Hình 6.4. Chè ứng dụng tưới tự động ở Hàm Yên. TQ11, PDF 72. Nguồn ảnh ghi ở cuối sách: Huy Hoàng, Báo Tuyên Quang.",
+      "source": "TQ11",
+      "pdf": 72,
+      "bbox": [
+        93,
+        442,
+        295,
+        574
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-72-5.jpg",
+      "caption": "Hình 6.5. Trang trại bò sữa công nghệ cao ở Yên Sơn. TQ11, PDF 72. Nguồn ảnh ghi ở cuối sách: Thúy Nga, Báo Tuyên Quang.",
+      "source": "TQ11",
+      "pdf": 72,
+      "bbox": [
+        313,
+        442,
+        519,
+        574
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-73-6.jpg",
+      "caption": "Hình 6.6. Cam sành theo hướng hữu cơ ở Hàm Yên. TQ11, PDF 73. Nguồn ảnh ghi ở cuối sách: Dương Châu, Báo điện tử Tuyên Quang.",
+      "source": "TQ11",
+      "pdf": 73,
+      "bbox": [
+        78,
+        304,
+        292,
+        448
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-73-7.jpg",
+      "caption": "Hình 6.7. Chăn nuôi lợn đen bản địa theo hướng hữu cơ ở Yên Sơn. TQ11, PDF 73. Nguồn ảnh ghi ở cuối sách: Nguyễn Mạnh Tường, Trung tâm Khuyến nông Tuyên Quang.",
+      "source": "TQ11",
+      "pdf": 73,
+      "bbox": [
+        304,
+        304,
+        518,
+        448
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-74-8.jpg",
+      "caption": "Hình 6.8. Trải nghiệm hái chè ở Mỹ Bằng. TQ11, PDF 74. Nguồn ảnh ghi ở cuối sách: Quốc Việt, Báo điện tử Tuyên Quang.",
+      "source": "TQ11",
+      "pdf": 74,
+      "bbox": [
+        90,
+        269,
+        296,
+        413
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-74-9.jpg",
+      "caption": "Hình 6.9. Trải nghiệm vườn cam ở Phù Lưu. TQ11, PDF 74. Nguồn ảnh ghi ở cuối sách: Hải Hương, Báo điện tử Tuyên Quang.",
+      "source": "TQ11",
+      "pdf": 74,
+      "bbox": [
+        308,
+        269,
+        518,
+        413
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-75-10.jpg",
+      "caption": "Hình 6.10. Nông lâm kết hợp và nuôi thuỷ sản vùng lòng hồ. TQ11, PDF 75. Nguồn ảnh ghi ở cuối sách: Chí Cường và Xuân Cường, Cổng thông tin điện tử huyện Lâm Bình.",
+      "source": "TQ11",
+      "pdf": 75,
+      "bbox": [
+        86,
+        171,
+        292,
+        316
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-75-11.jpg",
+      "caption": "Hình 6.11. Nuôi giun quế ở hợp tác xã nông nghiệp. TQ11, PDF 75. Nguồn ảnh ghi ở cuối sách: Trần Liên, Báo điện tử Tuyên Quang.",
+      "source": "TQ11",
+      "pdf": 75,
+      "bbox": [
+        308,
+        171,
+        514,
+        316
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-76-12.jpg",
+      "caption": "Hình 6.12. Trồng rau thuỷ canh ở Sơn Dương. TQ11, PDF 76. Nguồn ảnh ghi ở cuối sách: Trần Thị Thường, Trung tâm Khuyến nông Tuyên Quang.",
+      "source": "TQ11",
+      "pdf": 76,
+      "bbox": [
+        88,
+        190,
+        301,
+        308
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-76-13.jpg",
+      "caption": "Hình 6.13. Tưới nhỏ giọt ở Chiêm Hoá. TQ11, PDF 76. Nguồn ảnh ghi ở cuối sách: yenson.gov.vn.",
+      "source": "TQ11",
+      "pdf": 76,
+      "bbox": [
+        314,
+        189,
+        521,
+        311
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-77-14.jpg",
+      "caption": "Hình 6.14. Chế phẩm hữu cơ vi sinh phòng trừ sâu bệnh hại cam. TQ11, PDF 77. Nguồn ảnh ghi ở cuối sách: Báo Tuyên Quang.",
+      "source": "TQ11",
+      "pdf": 77,
+      "bbox": [
+        79,
+        62,
+        286,
+        193
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-77-15.jpg",
+      "caption": "Hình 6.15. Cám sinh học trong chăn nuôi lợn. TQ11, PDF 77. Nguồn ảnh ghi ở cuối sách: Báo Tuyên Quang.",
+      "source": "TQ11",
+      "pdf": 77,
+      "bbox": [
+        298,
+        62,
+        511,
+        193
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-77-16.jpg",
+      "caption": "Hình 6.16. Mô hình cá – lúa ở Sơn Dương. TQ11, PDF 77. Nguồn ảnh ghi ở cuối sách: Cổng thông tin điện tử tỉnh Tuyên Quang.",
+      "source": "TQ11",
+      "pdf": 77,
+      "bbox": [
+        79,
+        507,
+        294,
+        639
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-77-17.jpg",
+      "caption": "Hình 6.17. Hầm biogas xử lí chất thải chăn nuôi ở Yên Sơn. TQ11, PDF 77. Nguồn ảnh ghi ở cuối sách: Sở Nông nghiệp và Phát triển nông thôn Tuyên Quang.",
+      "source": "TQ11",
+      "pdf": 77,
+      "bbox": [
+        306,
+        506,
+        517,
+        639
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

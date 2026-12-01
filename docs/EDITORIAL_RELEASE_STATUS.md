@@ -217,14 +217,32 @@ Lớp 10 hiện có 7 bài, 11/15 đơn vị nguồn, 83 hình và 30 câu luy�
 
 ## Lớp 11–12, bản biên tập chờ duyệt ngày 01/12/2026
 
-- Lớp 11 gồm Làng, xã trong lịch sử và văn hoá (HG11.1), Nghi lễ truyền thống trong đời sống cộng đồng (HG11.2) và Văn học trung đại Tuyên Quang (TQ11.1).
-- Lớp 12 gồm Bác Hồ với Hà Giang (HG12.1), Hà Giang trong công cuộc Đổi mới và hội nhập (HG12.2) và Chuẩn bị nghề nghiệp sau khi tốt nghiệp THPT (HG12.6 và TQ12.4). Bài mẫu biến đổi khí hậu bao phủ HG12.8 và TQ12.6.
-- Sáu bản mới có 29 hình cắt riêng và 21 câu tự luyện. Hồ sơ mỗi bài có ma trận tới từng trang PDF, tiêu chí bài nộp và ghi chú những dữ kiện cần giáo viên xác minh. Các tệp nguồn và bản OCR dùng trong thư mục biên tập riêng.
-- Kiểm thử sáu bản bằng trình dựng PHP trong Chromium ở chiều rộng 390 và 1.440 px. Đã kiểm tra đường dẫn đối chiếu, mục lục, ảnh, cỡ chữ, phản hồi và đặt lại tự luyện. Các trạng thái khách, lưu nháp, xung đột phiên bản và nộp bài được kiểm thử trên giao diện với phản hồi API mô phỏng. Chưa xác nhận quy trình nộp bài với tài khoản thật trên hệ thống triển khai.
-- Các mục mới trong registry ở trạng thái `editorial_review` và tắt kích hoạt. Cần giáo viên duyệt nội dung, đáp án và phạm vi sử dụng hình trước khi mở cho học sinh. Giao diện React/Supabase trên nhánh gốc chưa có đường vào trình dựng này hoặc quy trình nộp bài tương ứng.
+Lớp 11 có 9 bài biên tập từ 13/13 đơn vị nguồn. Lớp 12 có 9 bài biên tập và bài mẫu Biến đổi khí hậu, bao phủ 14/14 đơn vị nguồn. Tổng cộng có 179 hình, bảng hoặc sơ đồ cắt riêng và 64 câu tự luyện trong 18 bài mới. Các bài có mục tiêu, hoạt động nguồn, đáp án giải thích, bài nộp có tiêu chí và hồ sơ truy vết đến từng trang. Những chỗ mâu thuẫn, thiếu dữ liệu hoặc cần xác minh được ghi trong từng bài. Toàn văn và OCR lưu trong thư mục làm việc riêng.
 
-### Cập nhật phạm vi bản chờ duyệt
+| Khối | Đơn vị và trang đối chiếu | Bài hợp nhất |
+| --- | --- | --- |
+| 11 | HG11.1 (PDF 7–16) | [Làng, xã trong lịch sử và văn hoá](../public/hoclieu/l11-lang-xa/) |
+| 11 | HG11.2 (PDF 17–30) | [Nghi lễ truyền thống trong đời sống cộng đồng](../public/hoclieu/l11-nghi-le-truyen-thong/) |
+| 11 | HG11.3 (PDF 32–47) / TQ11.3 (PDF 37–45) | [Phát triển kinh tế và hội nhập](../public/hoclieu/l11-hoi-nhap-kinh-te/) |
+| 11 | HG11.4 (PDF 48–69) | [Phát triển du lịch tại Hà Giang](../public/hoclieu/l11-phat-trien-du-lich/) |
+| 11 | HG11.5 (PDF 70–81) / TQ11.4 (PDF 46–60) | [Lựa chọn nghề và tìm hiểu yêu cầu tuyển dụng](../public/hoclieu/l11-lua-chon-nghe/) |
+| 11 | HG11.6 (PDF 83–102) / TQ11.5 (PDF 61–69) | [Bình đẳng giới trong đời sống địa phương](../public/hoclieu/l11-binh-dang-gioi/) |
+| 11 | HG11.7 (PDF 103–120) / TQ11.6 (PDF 70–80) | [Phát triển nông nghiệp xanh](../public/hoclieu/l11-nong-nghiep-xanh/) |
+| 11 | TQ11.1 (PDF 8–19) | [Văn học trung đại Tuyên Quang](../public/hoclieu/l11-van-hoc-trung-dai/) |
+| 11 | TQ11.2 (PDF 20–36) | [Bác Hồ với Tuyên Quang trong Cách mạng tháng Tám và kháng chiến](../public/hoclieu/l11-bac-ho-tuyen-quang/) |
+| 12 | HG12.1 (PDF 5–13) | [Bác Hồ với Hà Giang](../public/hoclieu/l12-bac-ho-ha-giang/) |
+| 12 | HG12.2 (PDF 14–21) | [Hà Giang trong công cuộc Đổi mới và hội nhập](../public/hoclieu/l12-doi-moi-hoi-nhap/) |
+| 12 | HG12.3 (PDF 22–38) / TQ12.1 (PDF 6–24) | [Văn học hiện đại Hà Giang và Tuyên Quang](../public/hoclieu/l12-van-hoc-hien-dai/) |
+| 12 | HG12.4 (PDF 39–51) | [Giao thông vận tải, du lịch và thương mại](../public/hoclieu/l12-cac-nganh-dich-vu/) |
+| 12 | HG12.5 (PDF 52–60) | [Định hướng phát triển kinh tế Hà Giang đến năm 2030](../public/hoclieu/l12-dinh-huong-kinh-te/) |
+| 12 | HG12.6 (PDF 61–72) / TQ12.4 (PDF 53–60) | [Chuẩn bị nghề nghiệp sau khi tốt nghiệp THPT](../public/hoclieu/l12-chuan-bi-nghe-nghiep/) |
+| 12 | HG12.7 (PDF 73–83) / TQ12.5 (PDF 61–69) | [Bảo hiểm và chính sách an sinh xã hội](../public/hoclieu/l12-bao-hiem-an-sinh/) |
+| 12 | HG12.8 (PDF 84–93) / TQ12.6 (PDF 70–78) | [Ứng phó với biến đổi khí hậu](../public/hoclieu/l12-bdkh/) · bài mẫu |
+| 12 | TQ12.2 (PDF 25–39) | [Giữ gìn truyền thống tốt đẹp của quê hương](../public/hoclieu/l12-truyen-thong-que-huong/) |
+| 12 | TQ12.3 (PDF 40–52) | [Tổ chức lãnh thổ nông nghiệp và công nghiệp](../public/hoclieu/l12-to-chuc-lanh-tho/) |
 
-Đã bổ sung Bác Hồ với Tuyên Quang, Định hướng phát triển kinh tế, Các ngành dịch vụ, Tổ chức lãnh thổ nông nghiệp và công nghiệp, Giữ gìn truyền thống tốt đẹp của quê hương và Bảo hiểm và chính sách an sinh xã hội. Tổng cộng có 12 bản mới bao phủ 14 đơn vị nguồn, 88 hình và 39 câu tự luyện. Tính cả bài mẫu Biến đổi khí hậu, phạm vi đạt 4/13 đơn vị lớp 11 và 12/14 đơn vị lớp 12.
+### Kiểm thử và điều kiện kích hoạt
 
-Cả 12 bản đã qua kiểm thử Chromium ở 390 và 1.440 px và kiểm thử tích hợp PHP/MariaDB trên máy cục bộ với tài khoản giả lập. Kiểm thử xác nhận chấm tự luyện, phân quyền lớp/khối, lưu nháp và nộp, xử lý hạn nộp và xung đột phiên bản, nhận xét của giáo viên được phân công, mở lại và nộp lại, cùng nhật ký thay đổi. Hosting máy chủ chưa được kiểm thử với tài khoản có quyền.
+Các bài mới đã qua trình dựng PHP trong Chromium ở chiều rộng 390 và 1.440 px. Đã kiểm tra hiển thị, mục lục, liên kết đối chiếu, ảnh, cỡ chữ, tự luyện, ghi chú và bài nộp. Kiểm thử tích hợp PHP/MariaDB cục bộ bằng tài khoản giả lập xác nhận chấm tự luyện, giới hạn lớp và bài, hạn nộp, chặn ghi đè, lưu nháp, nộp, nhận xét của giáo viên được phân công, mở lại, nộp lại và nhật ký.
+
+Các mục mới được lưu ở trạng thái `editorial_review` và chưa kích hoạt. Giáo viên cần duyệt nội dung, đáp án và phạm vi sử dụng hình. Cần tài khoản học sinh và giáo viên được phân công trên môi trường triển khai để kiểm tra quy trình nộp và nhận xét với hệ thống thực tế. Giao diện React/Supabase trên nhánh gốc chưa có luồng tương ứng với trình dựng PHP. Bài mẫu lớp 12 giữ ID `l12-bdkh` và trạng thái phát hành thử hiện có.

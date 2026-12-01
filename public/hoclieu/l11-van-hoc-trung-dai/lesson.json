@@ -37,6 +37,12 @@
       "color": "orange",
       "blocks": [
         {
+          "id": "muc-tieu-bai",
+          "type": "p",
+          "text": "Sau bài học, em có thể nhận diện đề tài, thể loại và tác giả tiêu biểu, đọc hiểu một văn bản có chú giải và trình bày kết quả sưu tầm hoặc phân tích có dẫn chứng.",
+          "source": "TQ11, PDF 8"
+        },
+        {
           "id": "muc-tieu",
           "type": "p",
           "text": "Khái quát nội dung, thể loại và tác giả của văn học trung đại Tuyên Quang. Đọc và phân tích một văn bản, rồi giới thiệu, khảo sát hoặc sưu tầm di sản văn học địa phương.",

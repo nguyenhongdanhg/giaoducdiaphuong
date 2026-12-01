@@ -1,0 +1,767 @@
+{
+  "schema": 2,
+  "key": "l11-hoi-nhap-kinh-te",
+  "grade": 11,
+  "title": "Phát triển kinh tế và hội nhập",
+  "topic_id": "L11-kinhte",
+  "category": "",
+  "subtitle": "Phân tích thương mại, đầu tư, hợp tác và những điều kiện để phát triển kinh tế đối ngoại.",
+  "review_status": "editorial_review",
+  "sources": [
+    {
+      "id": "HG11",
+      "unit": "HG11.3",
+      "title": "Tài liệu GDĐP Hà Giang cũ – Lớp 11",
+      "pages": "32–47",
+      "pdf": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ]
+    },
+    {
+      "id": "TQ11",
+      "unit": "TQ11.3",
+      "title": "Tài liệu GDĐP Tuyên Quang cũ – Lớp 11",
+      "pages": "34–42",
+      "pdf": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu-bai",
+          "type": "p",
+          "text": "Sau bài học, em có thể phân tích bối cảnh và định hướng hội nhập, đọc bảng thương mại và đầu tư, nhận diện thành tựu và thách thức kinh tế đối ngoại, viết báo cáo có căn cứ.",
+          "source": "HG11, PDF 32 và TQ11, PDF 37"
+        },
+        {
+          "id": "hoi-nhap",
+          "type": "question",
+          "text": "Hội nhập kinh tế diễn ra ở những cấp nào? Chọn một sản phẩm địa phương và nêu điều kiện để đưa tới thị trường khác. Sau bài học, giải thích vì sao phải tăng nội lực và vẽ sơ đồ các điều kiện.",
+          "source": "HG11, PDF 32–35"
+        }
+      ]
+    },
+    {
+      "id": "dinh-huong",
+      "title": "1. Bối cảnh và định hướng",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "ha-giang",
+          "type": "p",
+          "text": "Vị trí biên giới tạo cơ hội giao thương ở Hà Giang, đồng thời đặt yêu cầu về hạ tầng và quốc phòng, an ninh. Quy mô sản xuất và thị trường, điều kiện giao thông, chất lượng lao động và năng lực doanh nghiệp ảnh hưởng đến khả năng hội nhập. Các nhóm ngành ưu tiên được trình bày gồm nông, lâm nghiệp và thuỷ sản, du lịch, biên mậu, công nghiệp và xây dựng, dịch vụ, giáo dục và đào tạo. Giao thông, hạ tầng số, du lịch sinh thái, chuỗi sản phẩm và sinh kế có vai trò trong định hướng được sách mô tả.",
+          "source": "HG11, PDF 33–35"
+        },
+        {
+          "id": "tuyen-quang",
+          "type": "p",
+          "text": "Mục tiêu đến 2030 và tầm nhìn 2050 trong tài liệu của địa bàn Tuyên Quang trước sắp xếp đặt trọng tâm vào tăng trưởng xanh và đổi mới sáng tạo. Công nghiệp ưu tiên chế biến, chế tạo và các khu, cụm sản xuất. Du lịch gắn di sản và liên kết vùng. Nông nghiệp hàng hoá hướng tới an toàn, hữu cơ, đặc sản, lâm nghiệp gỗ lớn và chế biến, nuôi cá ở hồ hoặc sông phù hợp đi cùng công nghệ và bảo vệ môi trường.",
+          "source": "TQ11, PDF 38–39"
+        },
+        {
+          "id": "quy-hoach",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-33-hg1.jpg",
+              "caption": "Hình 3.1. Hội nghị thẩm định Quy hoạch tỉnh Hà Giang. Ảnh Duy Tuấn. HG11, PDF 33.",
+              "source": "HG11",
+              "pdf": 33,
+              "bbox": [
+                216,
+                468,
+                489,
+                657
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "dia-ban",
+          "type": "updated_evidence",
+          "title": "Đối chiếu phạm vi địa danh",
+          "text": "Giữ Hà Giang và Tuyên Quang theo địa bàn mà số liệu gốc mô tả. Địa bàn xã Thanh Thủy trước đây nằm trong xã Thanh Thủy sau sắp xếp (mục 72). Địa bàn xã Xín Mần trước đây nằm trong xã Xín Mần sau sắp xếp (mục 100). Các tên xã trên không thay cho tên huyện cũ hay phạm vi thống kê của tỉnh cũ.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Ủy ban Thường vụ Quốc hội · Nghị quyết 1684/NQ-UBTVQH15",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "id": "suc-canh-tranh",
+          "type": "question",
+          "text": "Nêu thuận lợi, trở ngại, việc cần chuẩn bị và vai trò của nội lực. Đối chiếu định hướng ba nhóm ngành của Tuyên Quang với kế hoạch phát triển ở Hà Giang.",
+          "source": "HG11, PDF 32–35 và TQ11, PDF 38–39"
+        }
+      ]
+    },
+    {
+      "id": "ngoai-thuong",
+      "title": "2. Xuất khẩu và nhập khẩu",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "kim-ngach",
+          "type": "table",
+          "head": [
+            "Năm",
+            "2001",
+            "2005",
+            "2010",
+            "2015",
+            "2020",
+            "2021"
+          ],
+          "rows": [
+            [
+              "Xuất khẩu (nghìn USD)",
+              "2.740",
+              "3.321",
+              "10.494",
+              "92.500",
+              "175.600",
+              "184.900"
+            ],
+            [
+              "Nhập khẩu (nghìn USD)",
+              "1.377",
+              "5.498",
+              "11.172",
+              "77.190",
+              "60.400",
+              "223.000"
+            ]
+          ],
+          "source": "HG11, PDF 36"
+        },
+        {
+          "id": "san-pham",
+          "type": "p",
+          "text": "Ở Hà Giang, sản phẩm xuất khẩu có khoáng sản, chè, tinh bột, ván bóc và củ cải muối; nhập khẩu có máy móc, linh kiện và hàng tiêu dùng. Ở Tuyên Quang, nhóm xuất khẩu có giấy, bột giấy, dệt may, chè, tinh bột và sản phẩm gỗ; nhập khẩu có linh kiện điện tử, máy móc và nguyên phụ liệu da giày, dệt may. Sản phẩm chế biến, tiêu chuẩn hàng hoá, mở rộng thị trường và các hiệp định thương mại được dùng để giải thích cơ hội. Hoạt động của doanh nghiệp trong tỉnh và hàng thông qua cửa khẩu có thể được thống kê theo phạm vi khác nhau.",
+          "source": "HG11, PDF 36–38 và TQ11, PDF 40–42"
+        },
+        {
+          "id": "bieu-do-ngoai-thuong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-36-hg2.jpg",
+              "caption": "Hình 3.2. Củ cải muối Xín Mần đóng gói xuất khẩu sang Nhật Bản. Ảnh An Giang. HG11, PDF 36.",
+              "source": "HG11",
+              "pdf": 36,
+              "bbox": [
+                208,
+                413,
+                476,
+                605
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-37-hg3.jpg",
+              "caption": "Hình 3.3. Cơ cấu hàng xuất, nhập khẩu Hà Giang năm 2020. Biên vẽ từ Niên giám thống kê Hà Giang. HG11, PDF 37.",
+              "source": "HG11",
+              "pdf": 37,
+              "bbox": [
+                80,
+                234,
+                490,
+                400
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-38-hg4.jpg",
+              "caption": "Hình 3.4. Cơ cấu hàng xuất, nhập khẩu Hà Giang giai đoạn 2001–2021. HG11, PDF 38.",
+              "source": "HG11",
+              "pdf": 38,
+              "bbox": [
+                84,
+                78,
+                459,
+                298
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-40-tq1.jpg",
+              "caption": "Hình 3.1. Trị giá xuất, nhập khẩu Tuyên Quang 2015–2022. Thống kê Sở Công Thương Tuyên Quang. TQ11, PDF 40.",
+              "source": "TQ11",
+              "pdf": 40,
+              "bbox": [
+                84,
+                340,
+                518,
+                548
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-41-tq2.jpg",
+              "caption": "Hình 3.2. Sản xuất giấy và bột giấy tại Công ti cổ phần giấy An Hoà. Ảnh Vũ Quang, TTXVN. TQ11, PDF 41.",
+              "source": "TQ11",
+              "pdf": 41,
+              "bbox": [
+                71,
+                152,
+                281,
+                293
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-41-tq3.jpg",
+              "caption": "Hình 3.3. Vùng chè nguyên liệu tại Mỹ Bằng. Ảnh Vũ Quang, TTXVN. TQ11, PDF 41.",
+              "source": "TQ11",
+              "pdf": 41,
+              "bbox": [
+                292,
+                184,
+                503,
+                294
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-thuong-mai",
+          "type": "question",
+          "text": "Đọc tên trục, đơn vị, năm và thị trường. Nêu mặt hàng hai chiều và nhận xét thay đổi kim ngạch, cơ cấu theo từng địa bàn. Giải thích vì sao nhập khẩu Hà Giang năm 2020 thấp hơn 2015 làm cho nhận định tăng liên tục cần được xem lại. Tính chỉ số phát triển riêng từng dòng với năm 2001 = 100 và vẽ biểu đồ.",
+          "source": "HG11, PDF 36–38, 46 và TQ11, PDF 40–42"
+        }
+      ]
+    },
+    {
+      "id": "hop-tac",
+      "title": "3. Đầu tư, xúc tiến và hợp tác",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "bien-gioi",
+          "type": "p",
+          "text": "Sách Hà Giang mô tả hội đàm, hợp tác với địa phương Trung Quốc, kết nối các tỉnh biên giới phía Bắc, xúc tiến đầu tư và chợ phiên. Hàng nông sản, nông cụ và hàng sinh hoạt được trao đổi. Thanh Thuỷ, Xín Mần và các điểm chợ biên giới được dùng để nhận diện hạ tầng, sinh kế và giao lưu văn hoá trong phạm vi của nguồn.",
+          "source": "HG11, PDF 38–41"
+        },
+        {
+          "id": "anh-doi-thoai",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-39-hg5.jpg",
+              "caption": "Hình 3.5. Gặp gỡ đầu xuân và hội nghị hợp tác. Ảnh Thu Phương. HG11, PDF 39.",
+              "source": "HG11",
+              "pdf": 39,
+              "bbox": [
+                214,
+                79,
+                491,
+                273
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-39-hg6.jpg",
+              "caption": "Hình 3.6. Khôi phục thông quan Xín Mần – Đô Long. Ảnh Cao Cường. HG11, PDF 39.",
+              "source": "HG11",
+              "pdf": 39,
+              "bbox": [
+                217,
+                344,
+                491,
+                489
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-40-hg8.jpg",
+              "caption": "Hình 3.8. Cắt băng tại sự kiện hợp tác biên giới. Ảnh Khánh Toàn. HG11, PDF 40.",
+              "source": "HG11",
+              "pdf": 40,
+              "bbox": [
+                69,
+                125,
+                471,
+                400
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-44-hg9.jpg",
+              "caption": "Hình 3.9. Khởi công cao tốc Tuyên Quang – Hà Giang giai đoạn 1, tháng 5/2023. Nguồn ghi tác giả. HG11, PDF 44.",
+              "source": "HG11",
+              "pdf": 44,
+              "bbox": [
+                65,
+                79,
+                477,
+                294
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "luoc-do",
+          "type": "question",
+          "text": "Vẽ lược đồ theo nguồn lịch sử, đánh dấu cửa khẩu, chợ biên giới hoặc tuyến kết nối được nêu. Nhận xét một thành tựu, một khó khăn, và vai trò của đối thoại, thông quan hoặc phối hợp địa phương.",
+          "source": "HG11, PDF 39–41"
+        },
+        {
+          "id": "fdi-con-hieu-luc",
+          "type": "table",
+          "head": [
+            "Năm",
+            "Dự án còn hiệu lực",
+            "Vốn đăng kí (triệu USD)"
+          ],
+          "rows": [
+            [
+              "2019",
+              "15",
+              "202,6"
+            ],
+            [
+              "2020",
+              "17",
+              "338,5"
+            ],
+            [
+              "2021",
+              "18",
+              "315,0"
+            ]
+          ],
+          "source": "TQ11, PDF 42"
+        },
+        {
+          "id": "fdi-va-du-lich",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq11-42-tq4.jpg",
+              "caption": "Hình 3.4. Cơ cấu vốn FDI được cấp phép theo ngành kinh tế năm 2020 và 2021. TQ11, PDF 42.",
+              "source": "TQ11",
+              "pdf": 42,
+              "bbox": [
+                84,
+                486,
+                514,
+                666
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-44-tq7.jpg",
+              "caption": "Hình 3.7. Lễ hội Khinh khí cầu lần II năm 2023 tại Quảng trường Nguyễn Tất Thành. Ảnh Quốc Việt, Báo Tuyên Quang. TQ11, PDF 44.",
+              "source": "TQ11",
+              "pdf": 44,
+              "bbox": [
+                244,
+                194,
+                512,
+                339
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "fdi",
+          "type": "p",
+          "text": "Sách Tuyên Quang ưu tiên dự án tiết kiệm tài nguyên, công nghệ hiện đại, có khả năng liên kết doanh nghiệp và tạo việc làm. Chế biến, chế tạo chiếm tỉ trọng lớn trên hai biểu đồ tại thời điểm được nêu. Ngoại giao kinh tế, thoả thuận hợp tác, du lịch quốc tế và việc làm theo hợp đồng ở nước ngoài cũng được giới thiệu, với số liệu thuộc những kì báo cáo riêng.",
+          "source": "TQ11, PDF 42–44"
+        },
+        {
+          "id": "hoi-fdi",
+          "type": "question",
+          "text": "Dựa vào bảng và biểu đồ, trình bày thu hút đầu tư, nhận xét vai trò của chế biến, chế tạo và giải thích vì sao cần ghi rõ vốn đăng kí. Nêu một dẫn chứng của ngoại giao hoặc hợp tác ngoài thương mại.",
+          "source": "TQ11, PDF 42–45"
+        }
+      ]
+    },
+    {
+      "id": "dinh-huong-cua-khau",
+      "title": "4. Kinh tế biên mậu và bảo đảm an ninh",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "an-ninh",
+          "type": "p",
+          "text": "Hoạt động biên giới cần phối hợp quản lý biên giới, phòng chống buôn lậu và gian lận thương mại, cùng với bảo vệ thông tin và chủ động ứng phó lừa đảo trên mạng. Đầu tư liên kết hạ tầng, kho bãi, vận chuyển và chợ cửa khẩu hỗ trợ lưu thông. Xúc tiến thị trường, truy xuất nguồn gốc, chất lượng, kết nối thương nhân và đầu tư vào sản xuất, chế biến giúp phát triển chuỗi giá trị.",
+          "source": "HG11, PDF 41–45"
+        },
+        {
+          "id": "cua-khau",
+          "type": "question",
+          "text": "Giải thích vai trò hợp tác và logistics. Nhận xét ưu tiên cải thiện hạ tầng. Nêu cách phòng ngừa gian lận hoặc lừa đảo từ góc độ người sản xuất và tiêu dùng. Chọn một bên trong chuỗi biên mậu và nêu việc cần chuẩn bị.",
+          "source": "HG11, PDF 42–45"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "5. Đọc dữ liệu và báo cáo",
+      "icon": "pencil",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "so-sanh-bien-gioi",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-46-ss.jpg",
+              "caption": "Bảng 2. Thông số của Hà Giang và các tỉnh biên giới phía Bắc. Nguồn trên sách vneconomy.vn. HG11, PDF 46.",
+              "source": "HG11",
+              "pdf": 46,
+              "bbox": [
+                78,
+                350,
+                470,
+                571
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-bang-so-sanh",
+          "type": "question",
+          "text": "Đọc đơn vị từng dòng ở Bảng 2 và so sánh địa bàn Hà Giang với toàn quốc, Cao Bằng hoặc một tỉnh biên giới. Ghi rõ tên chỉ tiêu, mẫu số và phạm vi trước khi rút ra nhận xét.",
+          "source": "HG11, PDF 46"
+        },
+        {
+          "id": "fdi-thuc-hien",
+          "type": "table",
+          "head": [
+            "Năm",
+            "Vốn đăng kí (triệu USD)",
+            "Vốn thực hiện (triệu USD)"
+          ],
+          "rows": [
+            [
+              "2013",
+              "106,73",
+              "48,32"
+            ],
+            [
+              "2018",
+              "25",
+              "3,2"
+            ],
+            [
+              "2019",
+              "130,47",
+              "45,53"
+            ],
+            [
+              "2020",
+              "11,97",
+              "5,6"
+            ]
+          ],
+          "source": "TQ11, PDF 45"
+        },
+        {
+          "id": "doc-von",
+          "type": "question",
+          "text": "Nhận xét vốn thực hiện ở bốn mốc. Giải thích vì sao bảng này và bảng dự án còn hiệu lực không dùng để trừ trực tiếp hoặc suy ra vốn bỏ trống. Lấy một ví dụ chứng minh sự chủ động phát triển hoạt động đối ngoại.",
+          "source": "TQ11, PDF 45"
+        },
+        {
+          "id": "swot",
+          "type": "question",
+          "text": "Chọn một thế mạnh hoặc hoạt động đối ngoại. Ghi tiềm năng, hiện trạng và giải pháp. Lập ma trận SWOT và phân biệt điều kiện nội tại với tác động bên ngoài.",
+          "source": "HG11, PDF 46–47 và TQ11, PDF 45"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-kim-ngach",
+      "type": "single",
+      "q": "Theo bảng 1, kim ngạch nhập khẩu Hà Giang ở mốc nào cao nhất?",
+      "options": [
+        "2015",
+        "2020",
+        "2021"
+      ],
+      "answer": 2,
+      "source": "HG11, PDF 36",
+      "explain": "Năm 2021 ghi 223.000 nghìn USD."
+    },
+    {
+      "id": "quiz-pham-vi",
+      "type": "tf",
+      "q": "Đánh giá cách đọc hai bảng vốn.",
+      "items": [
+        "Bảng PDF 42 lũy kế các dự án còn hiệu lực.",
+        "Bảng PDF 45 tách vốn đăng kí và vốn thực hiện.",
+        "Hai bảng có thể trừ trực tiếp để tính vốn chưa thực hiện."
+      ],
+      "answer": [
+        "true",
+        "true",
+        "false"
+      ],
+      "source": "TQ11, PDF 42, 45",
+      "explain": "Hai bảng mô tả phạm vi khác nhau, cần giữ đúng tiêu đề và kì."
+    },
+    {
+      "id": "quiz-logistics",
+      "type": "single",
+      "q": "Hoạt động nào hỗ trợ vận chuyển, bảo quản hàng và giao thương?",
+      "options": [
+        "Đầu tư kho bãi và kết nối vận tải",
+        "Đổi đơn vị tính trong bảng",
+        "Bỏ qua nguồn gốc hàng"
+      ],
+      "answer": 0,
+      "source": "HG11, PDF 42–44",
+      "explain": "Kho bãi và vận tải là bộ phận của hạ tầng, dịch vụ logistics."
+    },
+    {
+      "id": "quiz-swot",
+      "type": "single",
+      "q": "Trong SWOT, yếu tố nào thường thuộc cơ hội bên ngoài?",
+      "options": [
+        "Mở thêm thị trường qua hiệp định",
+        "Tình trạng thiếu kho của doanh nghiệp",
+        "Kĩ năng nhân viên có sẵn"
+      ],
+      "answer": 0,
+      "source": "HG11, PDF 47 và TQ11, PDF 41",
+      "explain": "Hiệp định có thể mở điều kiện thị trường. Kho và kĩ năng là điều kiện nội tại trong ví dụ."
+    }
+  ],
+  "assignment": {
+    "title": "Báo cáo kinh tế đối ngoại",
+    "prompt": "Viết 400–600 chữ về một hoạt động. Ghi địa bàn, kì, chỉ tiêu, tiềm năng, thực trạng và giải pháp. Nêu một giới hạn của số liệu và trình bày ít nhất một bảng, biểu đồ hoặc ma trận SWOT.",
+    "source": "HG11, PDF 46–47 và TQ11, PDF 45",
+    "rubric": [
+      "2 điểm: Đúng phạm vi, kì và đơn vị.",
+      "3 điểm: Phân tích chứng cứ.",
+      "3 điểm: Giải pháp dựa vào hiện trạng.",
+      "2 điểm: Có nguồn và bố cục rõ."
+    ]
+  },
+  "hero": {
+    "path": "assets/hg11-36-hg2.jpg",
+    "caption": "Hình 3.2. Củ cải muối Xín Mần đóng gói xuất khẩu sang Nhật Bản. Ảnh An Giang. HG11, PDF 36.",
+    "source": "HG11",
+    "pdf": 36,
+    "bbox": [
+      208,
+      413,
+      476,
+      605
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG11.3",
+      "source_activity": "HG11, PDF 32 · Mục tiêu và mở đầu",
+      "target": "hoi-nhap",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.3",
+      "source_activity": "HG11, PDF 33 · Bối cảnh, vị trí và hội nghị quy hoạch",
+      "target": "ha-giang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.3",
+      "source_activity": "HG11, PDF 34 · Đột phá, ngành ưu tiên và hạ tầng",
+      "target": "ha-giang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.3",
+      "source_activity": "HG11, PDF 35 · Nội lực, câu hỏi và sơ đồ",
+      "target": "suc-canh-tranh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.3",
+      "source_activity": "HG11, PDF 36 · Bảng xuất nhập khẩu và củ cải",
+      "target": "kim-ngach",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.3",
+      "source_activity": "HG11, PDF 37 · Thị trường và cơ cấu",
+      "target": "bieu-do-ngoai-thuong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.3",
+      "source_activity": "HG11, PDF 38 · Biểu đồ, câu hỏi và xúc tiến",
+      "target": "doc-thuong-mai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.3",
+      "source_activity": "HG11, PDF 39 · Hội nghị, thông quan và chợ",
+      "target": "anh-doi-thoai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.3",
+      "source_activity": "HG11, PDF 40 · Giao lưu chợ phiên và ảnh cắt băng",
+      "target": "bien-gioi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.3",
+      "source_activity": "HG11, PDF 41 · Câu hỏi xúc tiến, lược đồ và an ninh",
+      "target": "luoc-do",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.3",
+      "source_activity": "HG11, PDF 42 · Phối hợp, phòng ngừa và hạ tầng",
+      "target": "an-ninh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.3",
+      "source_activity": "HG11, PDF 43 · Hạ tầng và khu cửa khẩu",
+      "target": "cua-khau",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.3",
+      "source_activity": "HG11, PDF 44 · Logistics, cao tốc và xúc tiến",
+      "target": "cua-khau",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.3",
+      "source_activity": "HG11, PDF 45 · Xúc tiến, đầu tư và câu hỏi",
+      "target": "cua-khau",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.3",
+      "source_activity": "HG11, PDF 46 · Tính chỉ số, so sánh và viết báo cáo",
+      "target": "doc-bang-so-sanh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.3",
+      "source_activity": "HG11, PDF 47 · Bốn nhóm SWOT",
+      "target": "swot",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.3",
+      "source_activity": "TQ11, PDF 37 · Mục tiêu và mở đầu",
+      "target": "hoi-nhap",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.3",
+      "source_activity": "TQ11, PDF 38 · Mục tiêu 2030, 2050 và công nghiệp",
+      "target": "tuyen-quang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.3",
+      "source_activity": "TQ11, PDF 39 · Du lịch, nông nghiệp và hợp tác",
+      "target": "tuyen-quang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.3",
+      "source_activity": "TQ11, PDF 40 · Biểu đồ ngoại thương và mặt hàng",
+      "target": "bieu-do-ngoai-thuong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.3",
+      "source_activity": "TQ11, PDF 41 · Sản phẩm và thị trường",
+      "target": "san-pham",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.3",
+      "source_activity": "TQ11, PDF 42 · Câu hỏi ngoại thương, bảng dự án và cơ cấu vốn",
+      "target": "fdi-con-hieu-luc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.3",
+      "source_activity": "TQ11, PDF 43 · FDI, hạ tầng và ngoại giao",
+      "target": "hoi-fdi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.3",
+      "source_activity": "TQ11, PDF 44 · Thoả thuận, lễ hội và việc làm ngoài nước",
+      "target": "fdi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.3",
+      "source_activity": "TQ11, PDF 45 · Bảng vốn thực hiện và báo cáo",
+      "target": "doc-von",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "additional_sources": [
+    {
+      "title": "Nghị quyết 1684/NQ-UBTVQH15",
+      "agency": "Ủy ban Thường vụ Quốc hội",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+      "checked_at": "2026-12-01",
+      "scope": "Đối chiếu việc sắp xếp các đơn vị hành chính cấp xã của tỉnh Tuyên Quang năm 2025."
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập chờ duyệt chuyên môn và đáp án.",
+    "Giữ số hình như in trong hai sách, HG11 nhảy từ 3.6 tới 3.8 và TQ11 từ 3.4 tới 3.7.",
+    "Không dùng chi tiết ở ô số liệu mờ hoặc chi tiết có phạm vi không rõ để chấm tự động.",
+    "Giữ số liệu và định hướng theo địa bàn trước sắp xếp."
+  ]
+}

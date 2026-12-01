@@ -2229,6 +2229,107 @@
       "enabled": false,
       "topic_id": "L12-ansinh",
       "order": 1
+    },
+    {
+      "key": "l12-van-hoc-hien-dai",
+      "grade": 12,
+      "group": "L12-vanhoc",
+      "title": "Văn học hiện đại Hà Giang và Tuyên Quang",
+      "asset_path": "/hoclieu/l12-van-hoc-hien-dai/",
+      "renderer": "structured",
+      "replace_title_pattern": "Văn học hiện đại Hà Giang và Tuyên Quang",
+      "source_units": [
+        "HG12.3",
+        "TQ12.1"
+      ],
+      "review_status": "editorial_review",
+      "enabled": false,
+      "topic_id": "L12-vanhoc",
+      "order": 1
+    },
+    {
+      "key": "l11-phat-trien-du-lich",
+      "grade": 11,
+      "group": "L11-dulich",
+      "title": "Phát triển du lịch tại Hà Giang",
+      "asset_path": "/hoclieu/l11-phat-trien-du-lich/",
+      "renderer": "structured",
+      "replace_title_pattern": "Phát triển du lịch tại Hà Giang",
+      "source_units": [
+        "HG11.4"
+      ],
+      "review_status": "editorial_review",
+      "enabled": false,
+      "topic_id": "L11-dulich",
+      "order": 1
+    },
+    {
+      "key": "l11-hoi-nhap-kinh-te",
+      "grade": 11,
+      "group": "L11-kinhte",
+      "title": "Phát triển kinh tế và hội nhập",
+      "asset_path": "/hoclieu/l11-hoi-nhap-kinh-te/",
+      "renderer": "structured",
+      "replace_title_pattern": "Phát triển kinh tế và hội nhập",
+      "source_units": [
+        "HG11.3",
+        "TQ11.3"
+      ],
+      "review_status": "editorial_review",
+      "enabled": false,
+      "topic_id": "L11-kinhte",
+      "order": 1
+    },
+    {
+      "key": "l11-lua-chon-nghe",
+      "grade": 11,
+      "group": "L11-huongnghiep",
+      "title": "Lựa chọn nghề và tìm hiểu yêu cầu tuyển dụng",
+      "asset_path": "/hoclieu/l11-lua-chon-nghe/",
+      "renderer": "structured",
+      "replace_title_pattern": "Lựa chọn nghề và tìm hiểu yêu cầu tuyển dụng",
+      "source_units": [
+        "HG11.5",
+        "TQ11.4"
+      ],
+      "review_status": "editorial_review",
+      "enabled": false,
+      "topic_id": "L11-huongnghiep",
+      "order": 1
+    },
+    {
+      "key": "l11-binh-dang-gioi",
+      "grade": 11,
+      "group": "L11-binhdanggioi",
+      "title": "Bình đẳng giới trong đời sống địa phương",
+      "asset_path": "/hoclieu/l11-binh-dang-gioi/",
+      "renderer": "structured",
+      "replace_title_pattern": "Bình đẳng giới trong đời sống địa phương",
+      "source_units": [
+        "HG11.6",
+        "TQ11.5"
+      ],
+      "review_status": "editorial_review",
+      "enabled": false,
+      "topic_id": "L11-binhdanggioi",
+      "order": 1
+    },
+    {
+      "key": "l11-nong-nghiep-xanh",
+      "grade": 11,
+      "group": "L11-nongnghiepxanh",
+      "title": "Phát triển nông nghiệp xanh",
+      "asset_path": "/hoclieu/l11-nong-nghiep-xanh/",
+      "renderer": "structured",
+      "replace_title_pattern": "Phát triển nông nghiệp xanh",
+      "source_units": [
+        "HG11.7",
+        "TQ11.6"
+      ],
+      "review_status": "editorial_review",
+      "enabled": false,
+      "topic_id": "L11-nongnghiepxanh",
+      "order": 1
     }
   ]
 }

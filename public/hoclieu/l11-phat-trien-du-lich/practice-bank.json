@@ -1,0 +1,80 @@
+{
+  "questions": [
+    {
+      "id": "quiz-tai-nguyen",
+      "type": "single",
+      "q": "Đâu là ví dụ về tài nguyên du lịch tự nhiên trong bài?",
+      "options": [
+        "Hoá thạch bọ ba thuỳ",
+        "Nghề dệt lanh",
+        "Lễ hội cầu mưa"
+      ],
+      "answer": 0,
+      "source": "HG11, PDF 49–53",
+      "explain": "Hoá thạch là tư liệu địa chất. Nghề và lễ hội thuộc tài nguyên nhân văn."
+    },
+    {
+      "id": "quiz-anh-canh-quan",
+      "type": "image",
+      "q": "Cảnh quan trong ảnh cho thấy dấu vết khai thác sườn dốc của con người theo cách nào?",
+      "image": "assets/hg11-50-3.jpg",
+      "alt": "Các dải đất trồng hẹp, uốn lượn và xếp thành nhiều tầng theo sườn dốc.",
+      "options": [
+        "Tạo các bậc canh tác nối tiếp",
+        "Đắp đê bao ở đồng bằng ven biển",
+        "Đào hầm khai khoáng xuyên núi"
+      ],
+      "answer": 0,
+      "explain": "Các bậc canh tác uốn theo sườn dốc tạo thành ruộng bậc thang, một cảnh quan sản xuất ở Hoàng Su Phì.",
+      "source": "HG11, PDF 50, Hình 4.3"
+    },
+    {
+      "id": "quiz-doanh-thu",
+      "type": "single",
+      "q": "Trong các năm có số liệu ở bảng 4.1, doanh thu năm nào cao nhất?",
+      "options": [
+        "2018",
+        "2019",
+        "2022"
+      ],
+      "answer": 1,
+      "source": "HG11, PDF 57",
+      "explain": "Năm 2019 ghi 49.854 triệu đồng, cao hơn các năm còn lại trong bảng."
+    },
+    {
+      "id": "quiz-chi-tieu",
+      "type": "tf",
+      "q": "Đọc đúng phạm vi số liệu.",
+      "items": [
+        "Bảng 4.2 theo đơn vị lượt.",
+        "Một người có thể dùng cả lưu trú và lữ hành.",
+        "Tổng hai dòng luôn là số người khác nhau."
+      ],
+      "answer": [
+        "true",
+        "true",
+        "false"
+      ],
+      "source": "HG11, PDF 67",
+      "explain": "Một du khách có thể được cả hai loại cơ sở phục vụ."
+    },
+    {
+      "id": "quiz-du-an",
+      "type": "multiple",
+      "q": "Dự án du lịch cần những căn cứ nào?",
+      "options": [
+        "Điều kiện thực hiện và kinh phí",
+        "Biện pháp bảo tồn",
+        "Phân công và thời gian",
+        "Dữ liệu cá nhân của khách"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG11, PDF 68–69",
+      "explain": "Tính khả thi và bền vững cần nguồn lực và trách nhiệm rõ. Phiếu học tập có thể thu ẩn danh."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "questions": [
+    {
+      "id": "quiz-co-cau",
+      "type": "single",
+      "q": "Đâu là chỉ tiêu để đọc từ Hình 5.4?",
+      "options": [
+        "Tỉ trọng lao động theo ngành",
+        "Tổng thu nhập từng người",
+        "Học phí theo ngành"
+      ],
+      "answer": 0,
+      "source": "HG11, PDF 73",
+      "explain": "Hình 5.4 trình bày cơ cấu lao động theo ngành qua hai năm."
+    },
+    {
+      "id": "quiz-tin",
+      "type": "multiple",
+      "q": "Thông tin nào giúp kiểm tra tin tuyển dụng?",
+      "options": [
+        "Tên đơn vị và ngày đăng",
+        "Mô tả vị trí",
+        "Yêu cầu và điều kiện lao động",
+        "Số lượt chia sẻ"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "TQ11, PDF 48–49, 55",
+      "explain": "Đối chiếu trách nhiệm, yêu cầu và thời điểm từ đơn vị tuyển dụng."
+    },
+    {
+      "id": "quiz-phu-hop",
+      "type": "tf",
+      "q": "Đánh giá cách chọn nghề.",
+      "items": [
+        "Có thể dùng trải nghiệm để kiểm tra mức phù hợp.",
+        "Phiếu sở thích tự nó quyết định nghề phù hợp.",
+        "Cần xem cả yêu cầu công việc và năng lực bản thân."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "true"
+      ],
+      "source": "TQ11, PDF 49–51, 57–60",
+      "explain": "Kết quả phiếu cần đọc cùng minh chứng về công việc và trải nghiệm thực tế."
+    },
+    {
+      "id": "quiz-chuoi",
+      "type": "single",
+      "q": "Hoạt động nào thuộc khâu chế biến trong chuỗi gỗ?",
+      "options": [
+        "Sản xuất đồ gỗ nội thất",
+        "Chọn giống cây rừng",
+        "Trồng và chăm sóc rừng"
+      ],
+      "answer": 0,
+      "source": "HG11, PDF 79",
+      "explain": "Sản xuất đồ nội thất tạo sản phẩm chế biến từ nguyên liệu gỗ."
+    }
+  ]
+}

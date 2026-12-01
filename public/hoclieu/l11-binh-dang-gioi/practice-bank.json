@@ -1,0 +1,65 @@
+{
+  "questions": [
+    {
+      "id": "quiz-quan-he",
+      "type": "single",
+      "q": "Ví dụ nào cho thấy vai trò giới có thể thay đổi theo hoàn cảnh?",
+      "options": [
+        "Các thành viên chia lại việc chăm sóc theo thời gian rảnh",
+        "Một người ghi tên vào phiếu",
+        "Một cơ quan chuyển địa điểm"
+      ],
+      "answer": 0,
+      "source": "HG11, PDF 84–86",
+      "explain": "Phân công chăm sóc là quan hệ xã hội có thể bàn bạc và thay đổi."
+    },
+    {
+      "id": "quiz-bieu-do",
+      "type": "tf",
+      "q": "Đọc biểu đồ theo phạm vi.",
+      "items": [
+        "Quy hoạch cán bộ và tham gia thực tế là hai chỉ tiêu.",
+        "Khoá đại biểu Quốc hội và nhiệm kì đảng bộ dùng chung mẫu số.",
+        "Cần nêu cấp và thời điểm khi so sánh."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "true"
+      ],
+      "source": "HG11, PDF 89 và TQ11, PDF 62–63",
+      "explain": "Mỗi biểu đồ có đối tượng, cấp và thời điểm riêng."
+    },
+    {
+      "id": "quiz-cong-bang",
+      "type": "single",
+      "q": "Cách xử lý nào phù hợp khi hai ứng viên đều đạt điều kiện?",
+      "options": [
+        "Đánh giá theo tiêu chuẩn và hồ sơ",
+        "Loại ngay ứng viên nữ theo giả định về việc nhà",
+        "Chọn chỉ dựa vào giới"
+      ],
+      "answer": 0,
+      "source": "TQ11, PDF 68",
+      "explain": "Tiêu chuẩn và bằng chứng về năng lực là căn cứ xem xét."
+    },
+    {
+      "id": "quiz-hanh-dong",
+      "type": "multiple",
+      "q": "Việc nào giúp thực hành bình đẳng trong lớp?",
+      "options": [
+        "Phân công theo năng lực và thỏa thuận",
+        "Tạo cơ hội phát biểu cho mọi thành viên",
+        "Dùng biệt danh để ép người khác",
+        "Đổi vai trò và nghe phản hồi"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "source": "TQ11, PDF 67–69",
+      "explain": "Cơ hội tham gia, thỏa thuận và phản hồi giúp lớp nhận diện rào cản."
+    }
+  ]
+}

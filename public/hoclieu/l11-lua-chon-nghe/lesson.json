@@ -1,0 +1,610 @@
+{
+  "schema": 2,
+  "key": "l11-lua-chon-nghe",
+  "grade": 11,
+  "title": "Lựa chọn nghề và tìm hiểu yêu cầu tuyển dụng",
+  "topic_id": "L11-huongnghiep",
+  "category": "",
+  "subtitle": "Đối chiếu sở thích, năng lực, nhu cầu lao động và điều kiện đào tạo.",
+  "review_status": "editorial_review",
+  "sources": [
+    {
+      "id": "HG11",
+      "unit": "HG11.5",
+      "title": "Tài liệu GDĐP Hà Giang cũ – Lớp 11",
+      "pages": "70–81",
+      "pdf": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81
+      ]
+    },
+    {
+      "id": "TQ11",
+      "unit": "TQ11.4",
+      "title": "Tài liệu GDĐP Tuyên Quang cũ – Lớp 11",
+      "pages": "43–57",
+      "pdf": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu-bai",
+          "type": "p",
+          "text": "Sau bài học, em có thể phân tích xu hướng việc làm và yêu cầu tuyển dụng, tự đánh giá sự phù hợp của bản thân và lập kế hoạch trải nghiệm, rèn luyện.",
+          "source": "HG11, PDF 70 và TQ11, PDF 46"
+        },
+        {
+          "id": "anh-mo-dau",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-70-1.jpg",
+              "caption": "Hình 5.1. Chọn nghề gì cho tương lai? HG11, PDF 70.",
+              "source": "HG11",
+              "pdf": 70,
+              "bbox": [
+                290,
+                430,
+                477,
+                658
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-71-2.jpg",
+              "caption": "Hình 5.2. Chọn nghề theo sở thích hay nhu cầu xã hội? HG11, PDF 71.",
+              "source": "HG11",
+              "pdf": 71,
+              "bbox": [
+                231,
+                420,
+                491,
+                656
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "ky-vong",
+          "type": "question",
+          "text": "Liệt kê ba nghề em đang cân nhắc. Xếp tiêu chí chọn nghề theo mức độ quan trọng và giải thích vì sao. Đọc tình huống mở đầu hai sách để nhận diện điều em đã biết và thông tin còn thiếu.",
+          "source": "HG11, PDF 70–72 và TQ11, PDF 46"
+        }
+      ]
+    },
+    {
+      "id": "yeu-cau",
+      "title": "1. Yêu cầu của nghề và nhà tuyển dụng",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "yeu-cau-chung",
+          "type": "p",
+          "text": "Đọc tin tuyển dụng theo vị trí công việc. Tách trình độ, kỹ năng chuyên môn, kỹ năng giao tiếp và phối hợp, kinh nghiệm, thái độ, tuân thủ an toàn và yêu cầu thật sự cần cho công việc. So sánh thông tin ở trung tâm dịch vụ việc làm, trang đơn vị, thông báo tuyển dụng và trao đổi với người trong nghề. Ghi ngày đăng, trách nhiệm và chứng cứ cho từng yêu cầu.",
+          "source": "TQ11, PDF 46–49"
+        },
+        {
+          "id": "anh-yen-cau",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq11-47-1.jpg",
+              "caption": "Hình 4.1. Lao động tại nhà máy chế biến rau củ quả. Nguồn Báo Tuyên Quang. TQ11, PDF 47.",
+              "source": "TQ11",
+              "pdf": 47,
+              "bbox": [
+                78,
+                386,
+                495,
+                600
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/tq11-48-nguon.jpg",
+              "caption": "Sơ đồ nguồn tìm hiểu nhu cầu nhân lực và yêu cầu tuyển dụng. TQ11, PDF 48.",
+              "source": "TQ11",
+              "pdf": 48,
+              "bbox": [
+                66,
+                499,
+                510,
+                627
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-tin",
+          "type": "question",
+          "text": "Tìm và đối chiếu hai tin cho cùng nhóm nghề. Dùng ví dụ kế toán để phân biệt trình độ, năng lực sử dụng nghiệp vụ và phẩm chất. Đánh dấu thông tin cần hỏi lại. Một điều kiện xuất hiện trên tin chưa đủ để kết luận đó là tiêu chuẩn chung hoặc hợp lệ.",
+          "source": "TQ11, PDF 49, 55"
+        }
+      ]
+    },
+    {
+      "id": "thi-truong",
+      "title": "2. Nhu cầu lao động và địa bàn",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "bieu-do",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-73-3.jpg",
+              "caption": "Hình 5.3. Cơ cấu kinh tế Hà Giang giai đoạn 1991–2020. HG11, PDF 73.",
+              "source": "HG11",
+              "pdf": 73,
+              "bbox": [
+                87,
+                128,
+                485,
+                316
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-73-4.jpg",
+              "caption": "Hình 5.4. Cơ cấu lao động theo ngành năm 2015 và 2021, Hà Giang. HG11, PDF 73.",
+              "source": "HG11",
+              "pdf": 73,
+              "bbox": [
+                106,
+                435,
+                465,
+                611
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "xu-huong",
+          "type": "p",
+          "text": "Cơ cấu kinh tế là cơ cấu giá trị tạo ra, còn cơ cấu lao động phân bố người làm việc theo ngành. Ở địa bàn Hà Giang cũ, sách đề cập giáo dục, y tế, du lịch, làng nghề, nông nghiệp, chăn nuôi, công nghiệp và thương mại. Ở địa bàn Tuyên Quang cũ, sách phân tích cơ hội việc làm ở công nghệ thông tin, giáo dục, du lịch, khoa học công nghệ, y tế, cùng khó khăn về kỹ năng, trình độ và điều kiện tiếp cận việc làm.",
+          "source": "HG11, PDF 72–77, 80 và TQ11, PDF 51–54"
+        },
+        {
+          "id": "anh-co-so",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq11-54-2.jpg",
+              "caption": "Hình 4.2. Lao động tại Công ty TNHH Huiling Wood Products Việt Nam. Nguồn Báo Tuyên Quang. TQ11, PDF 54.",
+              "source": "TQ11",
+              "pdf": 54,
+              "bbox": [
+                153,
+                57,
+                440,
+                232
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-79-5.jpg",
+              "caption": "Hình 5.5. Chuỗi giá trị lâm nghiệp, khai thác và đồ gỗ nội thất. HG11, PDF 79.",
+              "source": "HG11",
+              "pdf": 79,
+              "bbox": [
+                91,
+                84,
+                482,
+                482
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doc-co-cau",
+          "type": "question",
+          "text": "Đọc tên biểu đồ, đơn vị và mẫu số. Nhận xét cơ cấu theo thời gian, giải thích ý nghĩa số hoá và tự động hoá đối với một nghề. Theo sơ đồ lâm nghiệp, chọn các nghề ở đầu vào, sản xuất, chế biến, vận chuyển và tiêu thụ. Nêu một lợi thế và một trở ngại ở địa bàn được mô tả.",
+          "source": "HG11, PDF 73–79"
+        },
+        {
+          "id": "ho-so-nganh",
+          "type": "question",
+          "text": "Chọn một ngành trong sách Tuyên Quang, nêu cơ hội và trở ngại, rồi kiểm tra với một tin có ngày. Nhận diện phẩm chất và năng lực trong hai ví dụ kế toán và du lịch.",
+          "source": "HG11, PDF 77, 80 và TQ11, PDF 51–55"
+        },
+        {
+          "id": "dia-ban",
+          "type": "updated_evidence",
+          "title": "Phạm vi thị trường lao động",
+          "text": "Biểu đồ và ví dụ giữ địa bàn, mốc và tên cơ sở trong sách. Khi chọn nơi trải nghiệm, đối chiếu địa chỉ hiện hành của cơ sở và ngày của thông báo tuyển dụng.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Ủy ban Thường vụ Quốc hội · Nghị quyết 1684/NQ-UBTVQH15",
+          "checked_at": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "ban-than",
+      "title": "3. Đánh giá sự phù hợp",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "nhom-so-thich",
+          "type": "table",
+          "head": [
+            "Nhóm sở thích",
+            "Dạng hoạt động để tự quan sát"
+          ],
+          "rows": [
+            [
+              "Kĩ thuật",
+              "Thao tác công cụ, trồng trọt, vận hành hoặc sửa chữa"
+            ],
+            [
+              "Nghiên cứu",
+              "Quan sát, phân tích, giải quyết vấn đề"
+            ],
+            [
+              "Nghệ thuật",
+              "Tưởng tượng, thiết kế và biểu đạt"
+            ],
+            [
+              "Xã hội",
+              "Hướng dẫn, giáo dục và hỗ trợ"
+            ],
+            [
+              "Quản lí",
+              "Tổ chức, thuyết phục và điều phối"
+            ],
+            [
+              "Nghiệp vụ",
+              "Xử lí dữ liệu, ghi chép, làm việc theo quy trình"
+            ]
+          ],
+          "source": "TQ11, PDF 49–50, 57–60"
+        },
+        {
+          "id": "tu-danh-gia",
+          "type": "p",
+          "text": "Đối chiếu sở thích, năng lực, phẩm chất, sức khoẻ theo yêu cầu thực của công việc, điều kiện học và khả năng tiếp cận việc làm. Hứng thú và năng lực có thể phát triển trong quá trình trải nghiệm. Phiếu Holland sáu nhóm là công cụ tự khám phá. Mở bảng PDF 57–60 để tự làm, cộng theo từng nhóm, rồi đối chiếu với trải nghiệm và trao đổi. Điểm trắc nghiệm chỉ dùng cho tự suy ngẫm.",
+          "source": "TQ11, PDF 49–51, 57–60"
+        },
+        {
+          "id": "tham-van",
+          "type": "question",
+          "text": "Pó thích chăn nuôi thú y nhưng gia đình chưa ủng hộ. Hùng định học kinh tế theo bạn bè. Hằng chưa xác định năng lực. Tư vấn riêng cho từng bạn, nêu điều cần tìm hiểu và minh chứng cần thu, sau đó chia sẻ lợi ích của lựa chọn phù hợp với bản thân và gia đình.",
+          "source": "HG11, PDF 77–81"
+        },
+        {
+          "id": "ho-so-ca-nhan",
+          "type": "question",
+          "text": "Lập bảng phẩm chất và năng lực của bản thân, yêu cầu của nghề, chứng cứ phù hợp, phần cần rèn và phương pháp rèn. Trao đổi với người thân, dự báo thuận lợi, khó khăn và cách kiểm tra tiến bộ.",
+          "source": "HG11, PDF 79–80 và TQ11, PDF 50–51, 56"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Trải nghiệm và tư vấn",
+      "icon": "pencil",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "trai-nghiem",
+          "type": "question",
+          "text": "Chọn nơi có thể tham quan an toàn với nhà trường. Chuẩn bị mục đích, nội dung, lịch, người phụ trách và câu hỏi. Tìm hiểu hoạt động sản xuất, nghề tham gia, yêu cầu, khó khăn và thuận lợi. Khi phỏng vấn người tuyển dụng, hỏi về kỹ năng, kinh nghiệm, nội quy và an toàn. Xin phép trước khi ghi hình và tóm tắt kết quả.",
+          "source": "HG11, PDF 81 và TQ11, PDF 50–51, 55–56"
+        },
+        {
+          "id": "hoi-nghi",
+          "type": "question",
+          "text": "Phân nhóm và lập ban điều hành hội nghị tư vấn. Mỗi nhóm chọn một nghề, chuẩn bị dữ liệu, tình huống và minh chứng, trình bày lựa chọn của mình và ghi một bước tìm hiểu tiếp.",
+          "source": "HG11, PDF 81"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-co-cau",
+      "type": "single",
+      "q": "Đâu là chỉ tiêu để đọc từ Hình 5.4?",
+      "options": [
+        "Tỉ trọng lao động theo ngành",
+        "Tổng thu nhập từng người",
+        "Học phí theo ngành"
+      ],
+      "answer": 0,
+      "source": "HG11, PDF 73",
+      "explain": "Hình 5.4 trình bày cơ cấu lao động theo ngành qua hai năm."
+    },
+    {
+      "id": "quiz-tin",
+      "type": "multiple",
+      "q": "Thông tin nào giúp kiểm tra tin tuyển dụng?",
+      "options": [
+        "Tên đơn vị và ngày đăng",
+        "Mô tả vị trí",
+        "Yêu cầu và điều kiện lao động",
+        "Số lượt chia sẻ"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "TQ11, PDF 48–49, 55",
+      "explain": "Đối chiếu trách nhiệm, yêu cầu và thời điểm từ đơn vị tuyển dụng."
+    },
+    {
+      "id": "quiz-phu-hop",
+      "type": "tf",
+      "q": "Đánh giá cách chọn nghề.",
+      "items": [
+        "Có thể dùng trải nghiệm để kiểm tra mức phù hợp.",
+        "Phiếu sở thích tự nó quyết định nghề phù hợp.",
+        "Cần xem cả yêu cầu công việc và năng lực bản thân."
+      ],
+      "answer": [
+        "true",
+        "false",
+        "true"
+      ],
+      "source": "TQ11, PDF 49–51, 57–60",
+      "explain": "Kết quả phiếu cần đọc cùng minh chứng về công việc và trải nghiệm thực tế."
+    },
+    {
+      "id": "quiz-chuoi",
+      "type": "single",
+      "q": "Hoạt động nào thuộc khâu chế biến trong chuỗi gỗ?",
+      "options": [
+        "Sản xuất đồ gỗ nội thất",
+        "Chọn giống cây rừng",
+        "Trồng và chăm sóc rừng"
+      ],
+      "answer": 0,
+      "source": "HG11, PDF 79",
+      "explain": "Sản xuất đồ nội thất tạo sản phẩm chế biến từ nguyên liệu gỗ."
+    }
+  ],
+  "assignment": {
+    "title": "Hồ sơ và kế hoạch tìm hiểu nghề",
+    "prompt": "Nộp bảng so sánh hai nghề, nguồn tin tuyển dụng có ngày, tự đánh giá với hai minh chứng, và kế hoạch rèn với mốc kiểm tra. Có thể kèm tóm tắt phỏng vấn đã ẩn tên.",
+    "source": "HG11, PDF 79–81 và TQ11, PDF 55–60",
+    "rubric": [
+      "2 điểm: Thông tin vị trí có nguồn và ngày.",
+      "3 điểm: Tự đánh giá có minh chứng.",
+      "3 điểm: Trải nghiệm hoặc kế hoạch rèn thực hiện được.",
+      "2 điểm: Bố cục rõ và tự phản hồi."
+    ]
+  },
+  "hero": {
+    "path": "assets/hg11-70-1.jpg",
+    "caption": "Hình 5.1. Chọn nghề gì cho tương lai? HG11, PDF 70.",
+    "source": "HG11",
+    "pdf": 70,
+    "bbox": [
+      290,
+      430,
+      477,
+      658
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG11.5",
+      "source_activity": "HG11, PDF 70 · Mục tiêu, tình huống và ảnh mở đầu",
+      "target": "ky-vong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.5",
+      "source_activity": "HG11, PDF 71 · Tiêu chí, câu hỏi và ảnh",
+      "target": "ky-vong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.5",
+      "source_activity": "HG11, PDF 72 · Các tiêu chí và xu hướng Hà Giang",
+      "target": "xu-huong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.5",
+      "source_activity": "HG11, PDF 73 · Hai biểu đồ kinh tế và lao động",
+      "target": "bieu-do",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.5",
+      "source_activity": "HG11, PDF 74 · Câu hỏi biểu đồ và số hoá",
+      "target": "doc-co-cau",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.5",
+      "source_activity": "HG11, PDF 75 · Chọn ngành và cơ sở học",
+      "target": "ho-so-ca-nhan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.5",
+      "source_activity": "HG11, PDF 76 · Định hướng và đột phá địa phương",
+      "target": "xu-huong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.5",
+      "source_activity": "HG11, PDF 77 · Bảng yêu cầu, câu hỏi và lợi ích",
+      "target": "ho-so-nganh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.5",
+      "source_activity": "HG11, PDF 78 · Hai tình huống và đọc sơ đồ",
+      "target": "tham-van",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.5",
+      "source_activity": "HG11, PDF 79 · Chuỗi lâm nghiệp và tự đánh giá",
+      "target": "doc-co-cau",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.5",
+      "source_activity": "HG11, PDF 80 · Ma trận phù hợp và kế hoạch rèn",
+      "target": "ho-so-ca-nhan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.5",
+      "source_activity": "HG11, PDF 81 · Khảo sát, trải nghiệm và hội nghị",
+      "target": "hoi-nghi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.4",
+      "source_activity": "TQ11, PDF 46 · Mục tiêu, mở đầu và chọn nghề",
+      "target": "ky-vong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.4",
+      "source_activity": "TQ11, PDF 47 · Yêu cầu và ảnh nhà máy",
+      "target": "yeu-cau-chung",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.4",
+      "source_activity": "TQ11, PDF 48 · Nguồn tin, sơ đồ và kiểm tra",
+      "target": "anh-yen-cau",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.4",
+      "source_activity": "TQ11, PDF 49 · Câu hỏi tuyển dụng và nhóm sở thích",
+      "target": "nhom-so-thich",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.4",
+      "source_activity": "TQ11, PDF 50 · Ba nhóm tiếp theo và kế hoạch",
+      "target": "tu-danh-gia",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.4",
+      "source_activity": "TQ11, PDF 51 · Phiếu trải nghiệm và công nghệ thông tin",
+      "target": "xu-huong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.4",
+      "source_activity": "TQ11, PDF 52 · Giáo dục, du lịch và khoa học",
+      "target": "xu-huong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.4",
+      "source_activity": "TQ11, PDF 53 · Y tế và trở ngại",
+      "target": "ho-so-nganh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.4",
+      "source_activity": "TQ11, PDF 54 · Ảnh doanh nghiệp và yêu cầu",
+      "target": "anh-co-so",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.4",
+      "source_activity": "TQ11, PDF 55 · Tin thực tế, kế toán và phỏng vấn thân nhân",
+      "target": "doc-tin",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.4",
+      "source_activity": "TQ11, PDF 56 · Phỏng vấn và trao đổi gia đình",
+      "target": "trai-nghiem",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.4",
+      "source_activity": "TQ11, PDF 57 · Phiếu Holland và cách làm",
+      "target": "tu-danh-gia",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.4",
+      "source_activity": "TQ11, PDF 58 · Phiếu sở thích phần tiếp",
+      "target": "tu-danh-gia",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.4",
+      "source_activity": "TQ11, PDF 59 · Phiếu sở thích phần tiếp",
+      "target": "tu-danh-gia",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ11.4",
+      "source_activity": "TQ11, PDF 60 · Cách đọc điểm và xử lí điểm bằng",
+      "target": "tu-danh-gia",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "additional_sources": [
+    {
+      "title": "Nghị quyết 1684/NQ-UBTVQH15",
+      "agency": "Ủy ban Thường vụ Quốc hội",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+      "checked_at": "2026-12-01",
+      "scope": "Đối chiếu việc sắp xếp các đơn vị hành chính cấp xã của tỉnh Tuyên Quang năm 2025."
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập chờ duyệt chuyên môn và đáp án.",
+    "Thông tin tuyển sinh, hỗ trợ tài chính và nhu cầu nhân lực có niên độ trong sách. Tra cứu thông báo chính thức của năm ứng tuyển.",
+    "Phiếu tự đánh giá giữ riêng, bài nộp không yêu cầu điểm từng câu hay thông tin riêng của người được phỏng vấn."
+  ]
+}

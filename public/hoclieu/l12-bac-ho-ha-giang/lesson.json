@@ -34,6 +34,12 @@
       "color": "orange",
       "blocks": [
         {
+          "id": "muc-tieu-bai",
+          "type": "p",
+          "text": "Sau bài học, em có thể trình bày các mốc và hoạt động của Chủ tịch Hồ Chí Minh với Hà Giang, phân tích tư liệu và đề xuất cách tìm hiểu hoặc phát huy giá trị lịch sử.",
+          "source": "HG12, PDF 5"
+        },
+        {
           "id": "muc-tieu",
           "type": "p",
           "text": "Trình bày bối cảnh, hoạt động và ý nghĩa chuyến thăm tháng 3/1961. Phân tích những lời căn dặn dành cho cán bộ và đồng bào. Liên hệ với rèn luyện và hoạt động xây dựng, bảo vệ quê hương.",

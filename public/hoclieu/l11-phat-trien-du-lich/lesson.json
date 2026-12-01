@@ -1,0 +1,887 @@
+{
+  "schema": 2,
+  "key": "l11-phat-trien-du-lich",
+  "grade": 11,
+  "title": "Phát triển du lịch tại Hà Giang",
+  "topic_id": "L11-dulich",
+  "category": "",
+  "subtitle": "Khảo sát tài nguyên, đọc số liệu và thiết kế một dự án du lịch địa phương.",
+  "review_status": "editorial_review",
+  "sources": [
+    {
+      "id": "HG11",
+      "unit": "HG11.4",
+      "title": "Tài liệu GDĐP Hà Giang cũ – Lớp 11",
+      "pages": "48–69",
+      "pdf": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "Mở đầu",
+      "icon": "spark",
+      "color": "orange",
+      "blocks": [
+        {
+          "id": "muc-tieu-bai",
+          "type": "p",
+          "text": "Sau bài học, em có thể phân loại tài nguyên, phân tích sản phẩm, lao động và xu hướng du lịch bằng dẫn chứng, thực hiện khảo sát hoặc đề xuất dự án du lịch địa phương.",
+          "source": "HG11, PDF 48"
+        },
+        {
+          "id": "muc-dau",
+          "type": "question",
+          "text": "Giải thích du lịch là gì, vì sao địa phương ưu tiên ngành này và cá nhân có thể tham gia bằng việc gì. Sau bài học, dùng số liệu và ví dụ để bổ sung câu trả lời.",
+          "source": "HG11, PDF 48"
+        }
+      ]
+    },
+    {
+      "id": "tai-nguyen",
+      "title": "1. Tài nguyên du lịch",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "tu-nhien",
+          "type": "p",
+          "text": "Địa hình karst, hoá thạch, hang động, dốc và hẻm vực làm nổi bật cao nguyên đá Đồng Văn. Ruộng bậc thang Hoàng Su Phì cho thấy tác động của lao động lên cảnh quan. Khí hậu thay đổi theo độ cao và mùa, sông Gâm và các hồ, thác, hệ sinh thái rừng đem lại những trải nghiệm khác nhau. Các địa bàn Tây Côn Lĩnh, Bát Đại Sơn, Du Già, Phong Quang và Khau Ca cần được xem xét cả về bảo tồn và giới hạn đón khách.",
+          "source": "HG11, PDF 49–52"
+        },
+        {
+          "id": "anh-tu-nhien",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-49-1.jpg",
+              "caption": "Hình 4.1. Hoá thạch bọ ba thuỳ tuổi Cambri. HG11, PDF 49. Nguồn ảnh trên sách: Ban Quản lí Công viên địa chất toàn cầu.",
+              "source": "HG11",
+              "pdf": 49,
+              "bbox": [
+                263,
+                183,
+                491,
+                355
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-49-2.jpg",
+              "caption": "Hình 4.2. Cảnh nhìn từ dốc Thẩm Mã. HG11, PDF 49. Nguồn ảnh trên sách: tác giả.",
+              "source": "HG11",
+              "pdf": 49,
+              "bbox": [
+                261,
+                486,
+                491,
+                643
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-50-3.jpg",
+              "caption": "Hình 4.3. Ruộng bậc thang ở Hoàng Su Phì. HG11, PDF 50. Nguồn ảnh trên sách: Sở Văn hoá, Thể thao và Du lịch.",
+              "source": "HG11",
+              "pdf": 50,
+              "bbox": [
+                64,
+                118,
+                475,
+                378
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-51-4.jpg",
+              "caption": "Hình 4.4. Băng tuyết ở Hà Giang. HG11, PDF 51. Nguồn ảnh trên sách: Minh Đức.",
+              "source": "HG11",
+              "pdf": 51,
+              "bbox": [
+                200,
+                79,
+                491,
+                304
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-51-5.jpg",
+              "caption": "Hình 4.5. Sông Gâm tại địa bàn Bắc Mê. HG11, PDF 51. Nguồn ảnh trên sách: tác giả.",
+              "source": "HG11",
+              "pdf": 51,
+              "bbox": [
+                199,
+                360,
+                491,
+                555
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-52-6.jpg",
+              "caption": "Hình 4.6. Voọc mũi hếch ở rừng đặc dụng Khau Ca. HG11, PDF 52. Nguồn ảnh trên sách: Trương Xuân Cảnh.",
+              "source": "HG11",
+              "pdf": 52,
+              "bbox": [
+                218,
+                79,
+                477,
+                242
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "ban-do-tu-nhien",
+          "type": "question",
+          "text": "Xác định một số điểm tự nhiên trên lược đồ và giới thiệu một điểm bằng mô tả, hình, thời điểm tìm hiểu và điều cần bảo vệ.",
+          "source": "HG11, PDF 52"
+        },
+        {
+          "id": "nhan-van",
+          "type": "p",
+          "text": "Tài nguyên nhân văn gồm khảo cổ (bãi đá cổ Nấm Dẩn, hang Nà Chảo), lịch sử (cột cờ Lũng Cú, Căng Bắc Mê), kiến trúc, lễ hội, làng văn hoá, nghề dệt và sản phẩm chè. Hát Then, hát cọi, hát sli, múa khèn, ném còn và trang phục gắn với cộng đồng cụ thể. Khi giới thiệu, ghi chủ thể thực hành và bối cảnh, xin phép nếu ghi hình hoạt động riêng tư.",
+          "source": "HG11, PDF 52–55"
+        },
+        {
+          "id": "anh-nhan-van",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-52-7.jpg",
+              "caption": "Hình 4.7. Bãi đá cổ Nấm Dẩn. HG11, PDF 52. Nguồn ảnh trên sách: hagiang.gov.vn.",
+              "source": "HG11",
+              "pdf": 52,
+              "bbox": [
+                198,
+                445,
+                476,
+                651
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-53-8.jpg",
+              "caption": "Hình 4.8. Lễ hội cầu mưa của người Lô Lô. HG11, PDF 53. Nguồn ảnh trên sách: tác giả.",
+              "source": "HG11",
+              "pdf": 53,
+              "bbox": [
+                204,
+                79,
+                492,
+                294
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-53-9.jpg",
+              "caption": "Hình 4.9. Thiếu nữ dệt lanh. HG11, PDF 53. Nguồn ảnh trên sách: tác giả.",
+              "source": "HG11",
+              "pdf": 53,
+              "bbox": [
+                259,
+                378,
+                491,
+                560
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-54-10.jpg",
+              "caption": "Hình 4.10. Mô hình homestay tại làng văn hoá du lịch cộng đồng. HG11, PDF 54. Nguồn ảnh trên sách: Minh Chuyên.",
+              "source": "HG11",
+              "pdf": 54,
+              "bbox": [
+                190,
+                79,
+                477,
+                248
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-54-11.jpg",
+              "caption": "Hình 4.11. Cây chè Shan tuyết cổ thụ ở Hoàng Su Phì. HG11, PDF 54. Nguồn ảnh trên sách: Chu Việt Bắc.",
+              "source": "HG11",
+              "pdf": 54,
+              "bbox": [
+                190,
+                378,
+                477,
+                591
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "dia-danh",
+          "type": "updated_evidence",
+          "title": "Địa danh trên nguồn du lịch",
+          "text": "Khu vực xã Nấm Dẩn trong sách nay thuộc xã Nấm Dẩn sau sắp xếp (mục 102). Khu vực xã Pả Vi trước đây nay thuộc xã Mèo Vạc (mục 51). Giữ tên thôn Pả Vi Hạ trong chú thích và kiểm tra địa chỉ của điểm đến khi lập lịch trình.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Ủy ban Thường vụ Quốc hội · Nghị quyết 1684/NQ-UBTVQH15",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "id": "tour-va-le-hoi",
+          "type": "question",
+          "text": "Đánh dấu di tích, làng văn hoá và làng nghề. Lập bảng tên lễ hội, dân tộc, thời điểm, hoạt động, ý nghĩa, nguồn. Giới thiệu một lễ hội và thiết kế tour trải nghiệm tại địa phương.",
+          "source": "HG11, PDF 55"
+        }
+      ]
+    },
+    {
+      "id": "thuc-trang",
+      "title": "2. Khách, doanh thu và sản phẩm",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "du-lieu",
+          "type": "p",
+          "text": "Biểu đồ giữ số lượt khách nội địa và quốc tế theo các năm được chọn. Đọc riêng bảng doanh thu giá hiện hành. Các chỉ tiêu lượt khách, doanh thu du lịch, doanh thu lưu trú và ăn uống có phạm vi khác nhau.",
+          "source": "HG11, PDF 55–57"
+        },
+        {
+          "id": "luot-khach",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-56-12.jpg",
+              "caption": "Hình 4.12. Số lượt khách đến Hà Giang giai đoạn 2010–2022. Giữ đủ nhãn và chú giải. HG11, PDF 56. Nguồn ảnh trên sách: tác giả.",
+              "source": "HG11",
+              "pdf": 56,
+              "bbox": [
+                66,
+                293,
+                480,
+                533
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "doanh-thu",
+          "type": "table",
+          "head": [
+            "Năm",
+            "2015",
+            "2018",
+            "2019",
+            "2020",
+            "2021",
+            "2022"
+          ],
+          "rows": [
+            [
+              "Doanh thu du lịch (triệu đồng)",
+              "5.456",
+              "44.281",
+              "49.854",
+              "23.679",
+              "1.131",
+              "4.765"
+            ]
+          ],
+          "source": "HG11, PDF 57"
+        },
+        {
+          "id": "phan-tich-luot",
+          "type": "question",
+          "text": "Lập bảng từ biểu đồ, so sánh các năm có dữ liệu và phân tích thuận lợi, hạn chế trong thu hút khách. Nhận xét doanh thu 2021 và 2022 theo hai mốc. Muốn so với cả nước hoặc cộng theo giai đoạn, xác định chỉ tiêu và tìm thêm những năm bị khuyết.",
+          "source": "HG11, PDF 56–57"
+        },
+        {
+          "id": "san-pham",
+          "type": "p",
+          "text": "Sản phẩm du lịch kết hợp dịch vụ với tài nguyên để đáp ứng nhu cầu khách. Sách mô tả du lịch cộng đồng ở Nặm Đăm, du lịch văn hoá gắn lễ hội và di tích, sinh thái và địa chất ở cao nguyên đá, du lịch thương mại và biên giới. Vải lanh, đồ chạm bạc, cam sành, chè, mật ong và sản vật có thể tham gia chuỗi cung ứng địa phương.",
+          "source": "HG11, PDF 57–60"
+        },
+        {
+          "id": "anh-san-pham",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-58-13.jpg",
+              "caption": "Hình 4.13. Homestay ở làng văn hoá du lịch Nặm Đăm. HG11, PDF 58. Nguồn ảnh trên sách: tác giả.",
+              "source": "HG11",
+              "pdf": 58,
+              "bbox": [
+                240,
+                79,
+                475,
+                247
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-58-14.jpg",
+              "caption": "Hình 4.14. Rước lễ vật tại miếu Ông và miếu Bà. HG11, PDF 58. Nguồn ảnh trên sách: tác giả.",
+              "source": "HG11",
+              "pdf": 58,
+              "bbox": [
+                226,
+                388,
+                477,
+                570
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-59-15.jpg",
+              "caption": "Hình 4.15. Bình minh trên sông Nho Quế. HG11, PDF 59. Nguồn ảnh trên sách: Minh Chuyên.",
+              "source": "HG11",
+              "pdf": 59,
+              "bbox": [
+                211,
+                313,
+                491,
+                521
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "so-sanh",
+          "type": "question",
+          "text": "Phân biệt tài nguyên với sản phẩm du lịch. So sánh lợi thế và trở ngại của hai loại sản phẩm. Nêu một sản phẩm ở địa bàn em, điều kiện tiếp cận và việc cần làm để hạn chế tác động.",
+          "source": "HG11, PDF 60"
+        }
+      ]
+    },
+    {
+      "id": "chuoi-du-lich",
+      "title": "3. Lao động và liên kết",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "lao-dong",
+          "type": "p",
+          "text": "Người trực tiếp tiếp xúc với khách bảo đảm chất lượng phục vụ. Lao động gián tiếp tạo và vận chuyển hàng hoá, duy trì hạ tầng và dịch vụ hỗ trợ. Sách nêu nhu cầu đào tạo nghiệp vụ, ngoại ngữ, kỹ năng số, truyền dạy văn hoá và nâng chất lượng lao động tại chỗ.",
+          "source": "HG11, PDF 60–62"
+        },
+        {
+          "id": "anh-lao-dong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-61-16.jpg",
+              "caption": "Hình 4.16. Truyền dạy múa trống và múa nón. HG11, PDF 61. Nguồn ảnh trên sách: tác giả.",
+              "source": "HG11",
+              "pdf": 61,
+              "bbox": [
+                198,
+                79,
+                491,
+                253
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "viec-lam",
+          "type": "question",
+          "text": "Phân loại lực lượng lao động theo vai trò. Giải thích vì sao người trực tiếp phục vụ có ảnh hưởng lớn tới trải nghiệm và nêu giải pháp trước một thách thức cụ thể.",
+          "source": "HG11, PDF 62"
+        },
+        {
+          "id": "lien-ket",
+          "type": "p",
+          "text": "Nông nghiệp cung ứng đặc sản, cơ sở lưu trú kết nối người làm dịch vụ và nghệ nhân, tuyến địa phương liên kết vùng và ngành văn hoá, giáo dục. Hợp tác với Vân Nam được sách dùng làm ví dụ của xúc tiến, giao lưu và tìm hiểu thị trường.",
+          "source": "HG11, PDF 62–65"
+        },
+        {
+          "id": "anh-lien-ket",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg11-62-17.jpg",
+              "caption": "Hình 4.17. Sơ đồ chuỗi cung ứng du lịch. HG11, PDF 62.",
+              "source": "HG11",
+              "pdf": 62,
+              "bbox": [
+                166,
+                255,
+                480,
+                391
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-62-18.jpg",
+              "caption": "Hình 4.18. Sản phẩm mật ong bạc hà. HG11, PDF 62. Nguồn ảnh trên sách: tác giả.",
+              "source": "HG11",
+              "pdf": 62,
+              "bbox": [
+                250,
+                484,
+                475,
+                635
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-63-19.jpg",
+              "caption": "Hình 4.19. Người Lô Lô ở thôn Sảng Pả A. HG11, PDF 63. Nguồn ảnh trên sách: tác giả.",
+              "source": "HG11",
+              "pdf": 63,
+              "bbox": [
+                207,
+                79,
+                491,
+                280
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-63-20.jpg",
+              "caption": "Hình 4.20. Giao lưu hát Then, đàn tính tại chợ Phương Thiện. HG11, PDF 63. Nguồn ảnh trên sách: tác giả.",
+              "source": "HG11",
+              "pdf": 63,
+              "bbox": [
+                164,
+                468,
+                412,
+                658
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg11-64-21.jpg",
+              "caption": "Hình 4.21. Đoàn đại biểu cơ quan văn hoá, du lịch Vân Nam và Hà Giang. HG11, PDF 64. Nguồn ảnh trên sách: Văn Long.",
+              "source": "HG11",
+              "pdf": 64,
+              "bbox": [
+                65,
+                286,
+                477,
+                520
+              ],
+              "method": "reviewed_figure_crop"
+            }
+          ]
+        },
+        {
+          "id": "hoi-lien-ket",
+          "type": "question",
+          "text": "Dựa vào sơ đồ, chọn một mắt xích để phân tích giá trị liên kết ngành. Nhận xét ý nghĩa của hợp tác quốc tế và nêu một điều kiện để người dân địa phương hưởng lợi.",
+          "source": "HG11, PDF 65"
+        }
+      ]
+    },
+    {
+      "id": "xu-huong",
+      "title": "4. Xu hướng và thực hành số liệu",
+      "icon": "book",
+      "color": "teal",
+      "blocks": [
+        {
+          "id": "xu-the",
+          "type": "p",
+          "text": "Số hoá giúp tra cứu điểm đến, đặt dịch vụ, giới thiệu tour và kết nối thị trường. Du lịch nội địa có thể đáp ứng chuyến đi ngắn và nhu cầu gia đình. Du lịch bền vững gắn sinh kế với bảo tồn môi trường, còn du lịch cộng đồng gắn trải nghiệm với quyền tham gia và lợi ích của người dân.",
+          "source": "HG11, PDF 65–67"
+        },
+        {
+          "id": "so-do",
+          "type": "question",
+          "text": "Vẽ sơ đồ tài nguyên. Phân tích tác động của công nghệ và nhu cầu thị trường, vai trò khách nội địa, bảo tồn tài nguyên, và điều kiện phát triển du lịch cộng đồng.",
+          "source": "HG11, PDF 67"
+        },
+        {
+          "id": "khach-noi-dia",
+          "type": "table",
+          "head": [
+            "Đơn vị: lượt",
+            "2010",
+            "2015",
+            "2018",
+            "2019",
+            "2020",
+            "2021",
+            "2022"
+          ],
+          "rows": [
+            [
+              "Cơ sở lưu trú phục vụ",
+              "263.849",
+              "525.949",
+              "850.702",
+              "849.404",
+              "674.580",
+              "531.257",
+              "933.144"
+            ],
+            [
+              "Cơ sở lữ hành phục vụ",
+              "15.441",
+              "43.713",
+              "51.289",
+              "54.531",
+              "26.333",
+              "7.416",
+              "5.280"
+            ]
+          ],
+          "source": "HG11, PDF 67"
+        },
+        {
+          "id": "doc-khach",
+          "type": "question",
+          "text": "Vẽ và nhận xét hai chuỗi lượt phục vụ. Nếu tính cơ cấu theo bảng, ghi rõ mẫu số là tổng hai chuỗi lượt phục vụ và khả năng trùng một người giữa các dịch vụ.",
+          "source": "HG11, PDF 67"
+        },
+        {
+          "id": "di-san",
+          "type": "table",
+          "head": [
+            "Loại hình",
+            "Số kiểm kê trong sách"
+          ],
+          "rows": [
+            [
+              "Tiếng nói và chữ viết",
+              "17"
+            ],
+            [
+              "Ngữ văn dân gian",
+              "47"
+            ],
+            [
+              "Trình diễn dân gian",
+              "12"
+            ],
+            [
+              "Tập quán xã hội và tín ngưỡng",
+              "259"
+            ],
+            [
+              "Lễ hội truyền thống",
+              "13"
+            ],
+            [
+              "Nghề thủ công truyền thống",
+              "41"
+            ],
+            [
+              "Tri thức dân gian",
+              "57"
+            ]
+          ],
+          "source": "HG11, PDF 67–68"
+        },
+        {
+          "id": "ho-so-di-san",
+          "type": "question",
+          "text": "Thêm một ví dụ có nguồn vào mỗi nhóm di sản. Giới thiệu một lễ hội, nghề thủ công hoặc tín ngưỡng địa phương, nêu cách trình bày tôn trọng cộng đồng.",
+          "source": "HG11, PDF 68"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "5. Khảo sát và dự án",
+      "icon": "pencil",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "khao-sat",
+          "type": "question",
+          "text": "Thiết kế phiếu ẩn danh về phong tục, văn hoá, sinh vật, khí hậu và phong cảnh. Dùng năm mức từ rất hấp dẫn đến rất không hấp dẫn. Vẽ biểu đồ và báo cáo cỡ mẫu, điểm mạnh và hạn chế.",
+          "source": "HG11, PDF 68"
+        },
+        {
+          "id": "du-an",
+          "type": "question",
+          "text": "Làm việc theo 3–4 nhóm. Chọn ẩm thực, kiến trúc, nông nghiệp trải nghiệm, thiết kế tour hoặc ngoại ngữ. Ghi lí do, mục tiêu, địa điểm, tiến độ, kinh phí, phân công, rủi ro và thiết kế nếu phù hợp. Trình bày trên giấy A0 hoặc bản số tương đương. Kiểm tra tính khả thi, tiết kiệm và bền vững.",
+          "source": "HG11, PDF 68–69"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-tai-nguyen",
+      "type": "single",
+      "q": "Đâu là ví dụ về tài nguyên du lịch tự nhiên trong bài?",
+      "options": [
+        "Hoá thạch bọ ba thuỳ",
+        "Nghề dệt lanh",
+        "Lễ hội cầu mưa"
+      ],
+      "answer": 0,
+      "source": "HG11, PDF 49–53",
+      "explain": "Hoá thạch là tư liệu địa chất. Nghề và lễ hội thuộc tài nguyên nhân văn."
+    },
+    {
+      "id": "quiz-anh-canh-quan",
+      "type": "image",
+      "q": "Cảnh quan trong ảnh cho thấy dấu vết khai thác sườn dốc của con người theo cách nào?",
+      "image": "assets/hg11-50-3.jpg",
+      "alt": "Các dải đất trồng hẹp, uốn lượn và xếp thành nhiều tầng theo sườn dốc.",
+      "options": [
+        "Tạo các bậc canh tác nối tiếp",
+        "Đắp đê bao ở đồng bằng ven biển",
+        "Đào hầm khai khoáng xuyên núi"
+      ],
+      "answer": 0,
+      "explain": "Các bậc canh tác uốn theo sườn dốc tạo thành ruộng bậc thang, một cảnh quan sản xuất ở Hoàng Su Phì.",
+      "source": "HG11, PDF 50, Hình 4.3"
+    },
+    {
+      "id": "quiz-doanh-thu",
+      "type": "single",
+      "q": "Trong các năm có số liệu ở bảng 4.1, doanh thu năm nào cao nhất?",
+      "options": [
+        "2018",
+        "2019",
+        "2022"
+      ],
+      "answer": 1,
+      "source": "HG11, PDF 57",
+      "explain": "Năm 2019 ghi 49.854 triệu đồng, cao hơn các năm còn lại trong bảng."
+    },
+    {
+      "id": "quiz-chi-tieu",
+      "type": "tf",
+      "q": "Đọc đúng phạm vi số liệu.",
+      "items": [
+        "Bảng 4.2 theo đơn vị lượt.",
+        "Một người có thể dùng cả lưu trú và lữ hành.",
+        "Tổng hai dòng luôn là số người khác nhau."
+      ],
+      "answer": [
+        "true",
+        "true",
+        "false"
+      ],
+      "source": "HG11, PDF 67",
+      "explain": "Một du khách có thể được cả hai loại cơ sở phục vụ."
+    },
+    {
+      "id": "quiz-du-an",
+      "type": "multiple",
+      "q": "Dự án du lịch cần những căn cứ nào?",
+      "options": [
+        "Điều kiện thực hiện và kinh phí",
+        "Biện pháp bảo tồn",
+        "Phân công và thời gian",
+        "Dữ liệu cá nhân của khách"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "HG11, PDF 68–69",
+      "explain": "Tính khả thi và bền vững cần nguồn lực và trách nhiệm rõ. Phiếu học tập có thể thu ẩn danh."
+    }
+  ],
+  "assignment": {
+    "title": "Đề xuất dự án du lịch cộng đồng",
+    "prompt": "Nộp bản đề xuất 400–600 chữ hoặc dàn trình bày A0. Có dữ liệu khảo sát hoặc ghi nguồn minh chứng, mục tiêu, đối tượng, kinh phí, phân công và biện pháp bảo vệ cảnh quan hoặc di sản.",
+    "source": "HG11, PDF 68–69",
+    "rubric": [
+      "2 điểm: Căn cứ địa phương.",
+      "3 điểm: Hoạt động và dự toán khả thi.",
+      "3 điểm: Lợi ích cộng đồng và phương án bảo tồn.",
+      "2 điểm: Nguồn, trình bày và tiến độ."
+    ]
+  },
+  "hero": {
+    "path": "assets/hg11-49-2.jpg",
+    "caption": "Hình 4.2. Cảnh nhìn từ dốc Thẩm Mã. HG11, PDF 49. Nguồn ảnh trên sách: tác giả.",
+    "source": "HG11",
+    "pdf": 49,
+    "bbox": [
+      261,
+      486,
+      491,
+      643
+    ],
+    "method": "reviewed_figure_crop"
+  },
+  "coverage": [
+    {
+      "unit": "HG11.4",
+      "source_activity": "HG11, PDF 48 · Mục tiêu, mở đầu và trách nhiệm",
+      "target": "muc-dau",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.4",
+      "source_activity": "HG11, PDF 49 · Địa hình, hoá thạch và dốc",
+      "target": "tu-nhien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.4",
+      "source_activity": "HG11, PDF 50 · Ruộng bậc thang và khí hậu",
+      "target": "tu-nhien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.4",
+      "source_activity": "HG11, PDF 51 · Thời tiết và sông",
+      "target": "anh-tu-nhien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.4",
+      "source_activity": "HG11, PDF 52 · Rừng, bài tập lược đồ và di tích",
+      "target": "nhan-van",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.4",
+      "source_activity": "HG11, PDF 53 · Lễ hội và dệt lanh",
+      "target": "anh-nhan-van",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.4",
+      "source_activity": "HG11, PDF 54 · Làng du lịch, chè và ẩm thực",
+      "target": "anh-nhan-van",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.4",
+      "source_activity": "HG11, PDF 55 · Văn nghệ dân gian, tour và thực trạng",
+      "target": "tour-va-le-hoi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.4",
+      "source_activity": "HG11, PDF 56 · Biểu đồ và khách",
+      "target": "luot-khach",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.4",
+      "source_activity": "HG11, PDF 57 · Doanh thu và bài phân tích",
+      "target": "doanh-thu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.4",
+      "source_activity": "HG11, PDF 58 · Cộng đồng, văn hoá và lễ hội",
+      "target": "anh-san-pham",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.4",
+      "source_activity": "HG11, PDF 59 · Văn hoá, sinh thái và địa chất",
+      "target": "san-pham",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.4",
+      "source_activity": "HG11, PDF 60 · Thương mại, câu hỏi sản phẩm và lao động",
+      "target": "so-sanh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.4",
+      "source_activity": "HG11, PDF 61 · Lao động và đào tạo",
+      "target": "lao-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.4",
+      "source_activity": "HG11, PDF 62 · Liên kết, sơ đồ và sản vật",
+      "target": "anh-lien-ket",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.4",
+      "source_activity": "HG11, PDF 63 · Văn hoá và giao lưu",
+      "target": "anh-lien-ket",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.4",
+      "source_activity": "HG11, PDF 64 · Liên vùng và quốc tế",
+      "target": "lien-ket",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.4",
+      "source_activity": "HG11, PDF 65 · Số hoá và thị trường nội địa",
+      "target": "xu-the",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.4",
+      "source_activity": "HG11, PDF 66 · Bền vững và cộng đồng",
+      "target": "xu-the",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.4",
+      "source_activity": "HG11, PDF 67 · Câu hỏi xu hướng, bảng lượt và kiểm kê",
+      "target": "khach-noi-dia",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.4",
+      "source_activity": "HG11, PDF 68 · Bảng di sản và khảo sát",
+      "target": "khao-sat",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG11.4",
+      "source_activity": "HG11, PDF 69 · Phân nhóm, dự toán và trình bày",
+      "target": "du-an",
+      "treatment": "adapted_with_source_scope"
+    }
+  ],
+  "additional_sources": [
+    {
+      "title": "Nghị quyết 1684/NQ-UBTVQH15",
+      "agency": "Ủy ban Thường vụ Quốc hội",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+      "checked_at": "2026-12-01",
+      "scope": "Đối chiếu việc sắp xếp các đơn vị hành chính cấp xã của tỉnh Tuyên Quang năm 2025."
+    }
+  ],
+  "editorial_notes": [
+    "Bản biên tập chờ duyệt chuyên môn và đáp án.",
+    "Bảng 4.1 chỉ có một số năm. Hoạt động so sánh hai giai đoạn cần bổ sung năm và thống nhất chỉ tiêu.",
+    "Tách lượt phục vụ của bảng 4.2 với lượt khách toàn tỉnh. Mốc số liệu của sách giữ nguyên phạm vi Hà Giang cũ."
+  ]
+}

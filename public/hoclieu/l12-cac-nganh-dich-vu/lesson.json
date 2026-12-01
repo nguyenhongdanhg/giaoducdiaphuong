@@ -38,6 +38,12 @@
       "color": "orange",
       "blocks": [
         {
+          "id": "muc-tieu-bai",
+          "type": "p",
+          "text": "Sau bài học, em có thể trình bày vai trò và phân bố giao thông, du lịch, thương mại, phân tích số liệu và đề xuất một hướng phát triển có căn cứ.",
+          "source": "HG12, PDF 39"
+        },
+        {
           "id": "muc-tieu",
           "type": "p",
           "text": "Phân tích vai trò, tình hình phát triển và định hướng của các ngành dịch vụ qua tư liệu Hà Giang. Liên hệ dịch vụ với kinh tế, xã hội và lựa chọn nghề nghiệp tại địa phương.",
@@ -453,7 +459,7 @@
       "color": "violet",
       "blocks": [
         {
-          "id": "luyen-tap",
+          "id": "doc-so-lieu",
           "type": "question",
           "text": "Dùng hai dẫn chứng có mốc thời gian để phân tích chuyển biến giao thông và du lịch. Giải thích một khó khăn thương mại và phân biệt bằng chứng đã có với kết luận cần thêm căn cứ.",
           "source": "HG12, tr. 51"

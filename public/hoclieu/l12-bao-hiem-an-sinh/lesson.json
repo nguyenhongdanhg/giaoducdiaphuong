@@ -53,6 +53,12 @@
       "color": "orange",
       "blocks": [
         {
+          "id": "muc-tieu-bai",
+          "type": "p",
+          "text": "Sau bài học, em có thể phân biệt các loại bảo hiểm và nhóm chính sách an sinh, đọc ví dụ, dữ liệu theo phạm vi, phân tích tình huống và trình bày phương án tìm hiểu hoặc hỗ trợ.",
+          "source": "HG12, PDF 73 và TQ12, PDF 61"
+        },
+        {
           "id": "muc-tieu",
           "type": "p",
           "text": "Nhận diện hệ thống an sinh, giải thích vai trò của bảo hiểm và các chính sách, đọc dữ liệu đúng địa bàn và thời điểm, đề xuất việc làm phù hợp của công dân.",

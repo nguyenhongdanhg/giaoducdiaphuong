@@ -1,0 +1,65 @@
+{
+  "questions": [
+    {
+      "id": "quiz-ki",
+      "type": "single",
+      "q": "Tác phẩm nào là ví dụ về kí trong bài?",
+      "options": [
+        "Nơi cửa trời của Cao Xuân Thái",
+        "Những ngôi nhà trên đá của Đặng Quang Vượng",
+        "Bồng bềnh phố huyện của Mai Liễu"
+      ],
+      "answer": 0,
+      "source": "HG12, PDF 23",
+      "explain": "Nơi cửa trời được sách giới thiệu trong phần kí. Hai tác phẩm còn lại là thơ."
+    },
+    {
+      "id": "quiz-diem-nhin",
+      "type": "single",
+      "q": "Ai là người kể trong đoạn Sau những mùa trăng?",
+      "options": [
+        "Lìn, xưng tôi",
+        "Chị dâu, kể trực tiếp cuộc đời mình",
+        "Người kể toàn tri đứng ngoài truyện"
+      ],
+      "answer": 0,
+      "source": "HG12, PDF 27–35",
+      "explain": "Lìn kể điều mình trải qua, nhớ lại và quan sát."
+    },
+    {
+      "id": "quiz-tho",
+      "type": "tf",
+      "q": "Kiểm tra cách đọc hai bài thơ.",
+      "items": [
+        "Những ngôi nhà trên đá có phép điệp ở khổ đầu.",
+        "Bồng bềnh phố huyện nhắc tên sông Gâm.",
+        "Một hình ảnh thơ đủ để suy ra số liệu hiện trạng của địa phương."
+      ],
+      "answer": [
+        "true",
+        "true",
+        "false"
+      ],
+      "source": "HG12, PDF 36 và TQ12, PDF 20",
+      "explain": "Hai nhận định đầu có thể tìm trong nguyên tác. Kết luận về hiện trạng cần thêm nguồn kiểm chứng."
+    },
+    {
+      "id": "quiz-van-ban",
+      "type": "multiple",
+      "q": "Những thông tin nào cần có để kiểm tra một dẫn chứng văn học?",
+      "options": [
+        "Tên tác phẩm",
+        "Tác giả và thông tin ấn bản",
+        "Trang hoặc đoạn đọc",
+        "Số lượt thích"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "source": "TQ12, PDF 24",
+      "explain": "Dẫn chứng có thể đối chiếu khi xác định được tác phẩm, ấn bản và vị trí trong văn bản."
+    }
+  ]
+}

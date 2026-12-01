@@ -1,0 +1,60 @@
+{
+  "questions": [
+    {
+      "id": "quiz-kim-ngach",
+      "type": "single",
+      "q": "Theo bảng 1, kim ngạch nhập khẩu Hà Giang ở mốc nào cao nhất?",
+      "options": [
+        "2015",
+        "2020",
+        "2021"
+      ],
+      "answer": 2,
+      "source": "HG11, PDF 36",
+      "explain": "Năm 2021 ghi 223.000 nghìn USD."
+    },
+    {
+      "id": "quiz-pham-vi",
+      "type": "tf",
+      "q": "Đánh giá cách đọc hai bảng vốn.",
+      "items": [
+        "Bảng PDF 42 lũy kế các dự án còn hiệu lực.",
+        "Bảng PDF 45 tách vốn đăng kí và vốn thực hiện.",
+        "Hai bảng có thể trừ trực tiếp để tính vốn chưa thực hiện."
+      ],
+      "answer": [
+        "true",
+        "true",
+        "false"
+      ],
+      "source": "TQ11, PDF 42, 45",
+      "explain": "Hai bảng mô tả phạm vi khác nhau, cần giữ đúng tiêu đề và kì."
+    },
+    {
+      "id": "quiz-logistics",
+      "type": "single",
+      "q": "Hoạt động nào hỗ trợ vận chuyển, bảo quản hàng và giao thương?",
+      "options": [
+        "Đầu tư kho bãi và kết nối vận tải",
+        "Đổi đơn vị tính trong bảng",
+        "Bỏ qua nguồn gốc hàng"
+      ],
+      "answer": 0,
+      "source": "HG11, PDF 42–44",
+      "explain": "Kho bãi và vận tải là bộ phận của hạ tầng, dịch vụ logistics."
+    },
+    {
+      "id": "quiz-swot",
+      "type": "single",
+      "q": "Trong SWOT, yếu tố nào thường thuộc cơ hội bên ngoài?",
+      "options": [
+        "Mở thêm thị trường qua hiệp định",
+        "Tình trạng thiếu kho của doanh nghiệp",
+        "Kĩ năng nhân viên có sẵn"
+      ],
+      "answer": 0,
+      "source": "HG11, PDF 47 và TQ11, PDF 41",
+      "explain": "Hiệp định có thể mở điều kiện thị trường. Kho và kĩ năng là điều kiện nội tại trong ví dụ."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "items": [
+    {
+      "path": "assets/hg11-70-1.jpg",
+      "caption": "Hình 5.1. Chọn nghề gì cho tương lai? HG11, PDF 70.",
+      "source": "HG11",
+      "pdf": 70,
+      "bbox": [
+        290,
+        430,
+        477,
+        658
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-71-2.jpg",
+      "caption": "Hình 5.2. Chọn nghề theo sở thích hay nhu cầu xã hội? HG11, PDF 71.",
+      "source": "HG11",
+      "pdf": 71,
+      "bbox": [
+        231,
+        420,
+        491,
+        656
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-73-3.jpg",
+      "caption": "Hình 5.3. Cơ cấu kinh tế Hà Giang giai đoạn 1991–2020. HG11, PDF 73.",
+      "source": "HG11",
+      "pdf": 73,
+      "bbox": [
+        87,
+        128,
+        485,
+        316
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-73-4.jpg",
+      "caption": "Hình 5.4. Cơ cấu lao động theo ngành năm 2015 và 2021, Hà Giang. HG11, PDF 73.",
+      "source": "HG11",
+      "pdf": 73,
+      "bbox": [
+        106,
+        435,
+        465,
+        611
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg11-79-5.jpg",
+      "caption": "Hình 5.5. Chuỗi giá trị lâm nghiệp, khai thác và đồ gỗ nội thất. HG11, PDF 79.",
+      "source": "HG11",
+      "pdf": 79,
+      "bbox": [
+        91,
+        84,
+        482,
+        482
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-47-1.jpg",
+      "caption": "Hình 4.1. Lao động tại nhà máy chế biến rau củ quả. Nguồn Báo Tuyên Quang. TQ11, PDF 47.",
+      "source": "TQ11",
+      "pdf": 47,
+      "bbox": [
+        78,
+        386,
+        495,
+        600
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-54-2.jpg",
+      "caption": "Hình 4.2. Lao động tại Công ty TNHH Huiling Wood Products Việt Nam. Nguồn Báo Tuyên Quang. TQ11, PDF 54.",
+      "source": "TQ11",
+      "pdf": 54,
+      "bbox": [
+        153,
+        57,
+        440,
+        232
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/tq11-48-nguon.jpg",
+      "caption": "Sơ đồ nguồn tìm hiểu nhu cầu nhân lực và yêu cầu tuyển dụng. TQ11, PDF 48.",
+      "source": "TQ11",
+      "pdf": 48,
+      "bbox": [
+        66,
+        499,
+        510,
+        627
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}

@@ -53,6 +53,12 @@
       "color": "orange",
       "blocks": [
         {
+          "id": "muc-tieu-bai",
+          "type": "p",
+          "text": "Sau bài học, em có thể so sánh các con đường học và làm sau THPT, đánh giá năng lực và điều kiện, lập kế hoạch chuẩn bị và giải thích phương án dự phòng.",
+          "source": "HG12, PDF 61 và TQ12, PDF 53"
+        },
+        {
           "id": "muc-tieu",
           "type": "p",
           "text": "Tìm và đọc thông tin thị trường lao động. Đối chiếu đặc điểm bản thân với yêu cầu nghề, so sánh lựa chọn đào tạo hoặc việc làm sau THPT, lập và điều chỉnh kế hoạch rèn luyện.",

@@ -1,0 +1,30 @@
+{
+  "items": [
+    {
+      "path": "assets/tq12-21-portrait.jpg",
+      "caption": "Chân dung nhà thơ Mai Liễu trong sách GDĐP Tuyên Quang lớp 12, PDF 21.",
+      "source": "TQ12",
+      "pdf": 21,
+      "bbox": [
+        374,
+        254,
+        495,
+        393
+      ],
+      "method": "reviewed_figure_crop"
+    },
+    {
+      "path": "assets/hg12-36-stone.jpg",
+      "caption": "Minh hoạ của sách cho bài thơ Những ngôi nhà trên đá, HG12, PDF 36.",
+      "source": "HG12",
+      "pdf": 36,
+      "bbox": [
+        316,
+        207,
+        543,
+        669
+      ],
+      "method": "reviewed_figure_crop"
+    }
+  ]
+}
