@@ -1,5 +1,7 @@
 <?php
 /** Shared public identity and compilation display metadata. No database writes. */
+const GDDP_PUBLIC_COMPILATION_FILTER = "source_type='hop_nhat' AND status IN ('da_duyet','da_xuat_ban')";
+
 function gddp_compilation_title(int $grade): string {return 'Nội dung tổng hợp (Tham khảo) giáo dục địa phương lớp '.$grade;}
 function gddp_compilation_cover(int $grade): string {return '/assets/img/compilation-covers/lop-'.max(1,min(12,$grade)).'.svg?v=20261128-2';}
 function gddp_present_book(array $book): array {if(($book['source_type']??'')==='hop_nhat'&&(int)($book['grade_id']??0)>=1&&(int)$book['grade_id']<=12){$book['title']=gddp_compilation_title((int)$book['grade_id']);$book['cover_image']=gddp_compilation_cover((int)$book['grade_id']);}return $book;}
