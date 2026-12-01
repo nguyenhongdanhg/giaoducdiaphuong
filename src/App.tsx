@@ -8,6 +8,7 @@ import Library from './pages/Library'
 import BookReader from './pages/BookReader'
 import PlacesMap from './pages/PlacesMap'
 import Practice from './pages/Practice'
+import Utilities from './pages/Utilities'
 import AdminLogin from './pages/admin/AdminLogin'
 import AdminLayout from './pages/admin/AdminLayout'
 import AdminDashboard from './pages/admin/AdminDashboard'
@@ -68,6 +69,7 @@ export default function App() {
                   <Route path="/doc/:bookId" element={<BookReader />} />
                   <Route path="/ban-do" element={<PlacesMap />} />
                   <Route path="/hoc-tap" element={<Practice />} />
+                  <Route path="/tien-ich" element={<Utilities />} />
                 </Routes>
               </main>
               <Footer />
