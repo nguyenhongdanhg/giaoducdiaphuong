@@ -96,6 +96,7 @@ textarea:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(142,181
 .laps td{padding:6px 4px;border-bottom:1px solid rgba(255,255,255,.1)}
 .laps td:first-child{color:rgba(255,255,255,.6)}
 .laps td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 </style>
 </head>
 <body>
@@ -111,7 +112,7 @@ textarea:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(142,181
     <button class="tab-btn" id="tab-timer" role="tab" aria-selected="false" aria-controls="panel-timer" onclick="switchTab('timer')">⏱️ Đồng hồ</button>
   </div>
 
-  <!-- VÒNG QUAY -->
+  <!-- ============ VÒNG QUAY ============ -->
   <section class="panel active" id="panel-wheel" role="tabpanel" aria-labelledby="tab-wheel">
     <div class="grid">
       <div class="card wheel-box">
@@ -138,9 +139,10 @@ textarea:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(142,181
     </div>
   </section>
 
-  <!-- ĐỒNG HỒ -->
+  <!-- ============ ĐỒNG HỒ ============ -->
   <section class="panel" id="panel-timer" role="tabpanel" aria-labelledby="tab-timer">
     <div class="clock-grid">
+      <!-- Đếm ngược -->
       <div class="card">
         <div class="tool-title">⏳ Đếm ngược</div>
         <div class="dial">
@@ -153,24 +155,25 @@ textarea:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(142,181
           <div class="time" id="cdDisplay">05:00</div>
         </div>
         <div class="presets" id="cdPresets">
-          <button class="preset" data-m="1" type="button">1p</button>
-          <button class="preset" data-m="3" type="button">3p</button>
-          <button class="preset active" data-m="5" type="button">5p</button>
-          <button class="preset" data-m="10" type="button">10p</button>
-          <button class="preset" data-m="15" type="button">15p</button>
+          <button class="preset" data-m="1">1p</button>
+          <button class="preset" data-m="3">3p</button>
+          <button class="preset active" data-m="5">5p</button>
+          <button class="preset" data-m="10">10p</button>
+          <button class="preset" data-m="15">15p</button>
         </div>
         <div class="controls">
-          <button class="btn btn-dark btn-sm" id="cdToggle" type="button" onclick="cdToggle()">▶ Bắt đầu</button>
-          <button class="btn btn-ghost btn-sm" type="button" onclick="cdReset()">↺ Đặt lại</button>
+          <button class="btn btn-dark btn-sm" id="cdToggle" onclick="cdToggle()">▶ Bắt đầu</button>
+          <button class="btn btn-ghost btn-sm" onclick="cdReset()">↺ Đặt lại</button>
         </div>
       </div>
+      <!-- Bấm giờ -->
       <div class="card">
         <div class="tool-title">⏱️ Bấm giờ</div>
         <div class="sw-display" id="swDisplay">00:00.00</div>
         <div class="controls">
-          <button class="btn btn-dark btn-sm" id="swToggle" type="button" onclick="swToggle()">▶ Bắt đầu</button>
-          <button class="btn btn-ghost btn-sm" id="swLapBtn" type="button" onclick="swLap()" disabled>Lap</button>
-          <button class="btn btn-ghost btn-sm" type="button" onclick="swReset()">↺ Đặt lại</button>
+          <button class="btn btn-dark btn-sm" id="swToggle" onclick="swToggle()">▶ Bắt đầu</button>
+          <button class="btn btn-ghost btn-sm" id="swLapBtn" onclick="swLap()" disabled>Lap</button>
+          <button class="btn btn-ghost btn-sm" onclick="swReset()">↺ Đặt lại</button>
         </div>
         <div class="laps" id="lapsBox" hidden>
           <table><tbody id="lapsBody"></tbody></table>
@@ -199,10 +202,12 @@ var WHEEL_COLORS=['#1535e1','#fe4a16','#1a2c8f','#ffa070','#3266ff','#c62309','#
 var entries=[],spinning=false,rotation=0;
 
 function loadNames(){
-  var raw='';
-  try{raw=localStorage.getItem('gddp_wheel_names')||'';}catch(e){raw='';}
-  document.getElementById('bulkNames').value=raw;
-  parseNames(raw);
+  try{
+    var raw=localStorage.getItem('gddp_wheel_names')||'';
+    document.getElementById('bulkNames').value=raw;
+    parseNames(raw);
+  }catch(e){parseNames('');}
+  drawWheel(0);
 }
 function parseNames(raw){
   entries=raw.split(/[\n,;]+/).map(function(s){return s.trim()}).filter(Boolean);
@@ -236,7 +241,7 @@ function renderChips(){
   entries.forEach(function(name,i){
     var chip=document.createElement('span');
     chip.className='chip';
-    chip.appendChild(document.createTextNode(name));
+    chip.textContent=name+' ';
     var x=document.createElement('button');
     x.type='button';x.textContent='✕';x.setAttribute('aria-label','Xoá '+name);
     x.onclick=function(){removeName(i)};
@@ -344,9 +349,7 @@ function cdReset(){
 }
 function cdBeep(){
   try{
-    var Ctx=window.AudioContext||window.webkitAudioContext;
-    if(!Ctx)return;
-    var ctx=new Ctx();
+    var ctx=new (window.AudioContext||window.webkitAudioContext)();
     var osc=ctx.createOscillator(),gain=ctx.createGain();
     osc.connect(gain);gain.connect(ctx.destination);
     osc.frequency.value=880;
@@ -355,16 +358,13 @@ function cdBeep(){
     osc.start();osc.stop(ctx.currentTime+1);
   }catch(e){}
 }
-(function(){
-  var presets=document.getElementById('cdPresets');
-  if(presets)presets.addEventListener('click',function(e){
-    var btn=e.target.closest('.preset');if(!btn||cdRunning)return;
-    document.querySelectorAll('.preset').forEach(function(b){b.classList.remove('active')});
-    btn.classList.add('active');
-    cdMinutes=parseInt(btn.getAttribute('data-m'),10);
-    cdLeft=cdMinutes*60;cdPaint();
-  });
-})();
+document.getElementById('cdPresets').addEventListener('click',function(e){
+  var btn=e.target.closest('.preset');if(!btn||cdRunning)return;
+  document.querySelectorAll('.preset').forEach(function(b){b.classList.remove('active')});
+  btn.classList.add('active');
+  cdMinutes=parseInt(btn.getAttribute('data-m'),10);
+  cdLeft=cdMinutes*60;cdPaint();
+});
 
 /* ===== Bấm giờ ===== */
 var swRunning=false,swElapsed=0,swStart=0,swTimer=null,swLaps=[];
@@ -375,33 +375,39 @@ function fmtSw(ms){
 function swPaint(){
   document.getElementById('swDisplay').textContent=fmtSw(swElapsed);
   document.getElementById('swToggle').textContent=swRunning?'❚❚ Dừng':(swElapsed>0?'▶ Tiếp tục':'▶ Bắt đầu');
-  document.getElementById('swLapBtn').disabled=!swRunning;
 }
-function swToggle(){
-  if(swRunning){
-    swRunning=false;
-    if(swTimer){clearInterval(swTimer);swTimer=null;}
-  }else{
-    swRunning=true;swStart=performance.now()-swElapsed;
-    swTimer=setInterval(function(){swElapsed=performance.now()-swStart;swPaint();},50);
-  }
+function swTick(){
+  swElapsed=performance.now()-swStart;
   swPaint();
 }
+function swStart(){
+  if(swRunning)return;
+  swRunning=true;
+  swStart=performance.now()-swElapsed;
+  swTimer=setInterval(swTick,50);
+  document.getElementById('swLapBtn').disabled=false;
+  swPaint();
+}
+function swStop(){
+  swRunning=false;
+  if(swTimer){clearInterval(swTimer);swTimer=null;}
+  swPaint();
+}
+function swToggle(){swRunning?swStop():swStart();}
 function swLap(){
-  if(!swRunning)return;
+  if(!swRunning&&!swElapsed)return;
   swLaps.unshift(swElapsed);
   var box=document.getElementById('lapsBox');
   box.hidden=false;
-  document.getElementById('lapsBody').innerHTML=swLaps.map(function(l,i){
-    return '<tr><td>Lượt '+(swLaps.length-i)+'</td><td>'+fmtSw(l)+'</td></tr>';
+  document.getElementById('lapsBody').innerHTML=swLaps.map(function(t,i){
+    return '<tr><td>Lap '+(swLaps.length-i)+'</td><td>'+fmtSw(t)+'</td></tr>';
   }).join('');
 }
 function swReset(){
-  swRunning=false;
-  if(swTimer){clearInterval(swTimer);swTimer=null;}
-  swElapsed=0;swLaps=[];
-  document.getElementById('lapsBox').hidden=true;
+  swStop();swElapsed=0;swLaps=[];
   document.getElementById('lapsBody').innerHTML='';
+  document.getElementById('lapsBox').hidden=true;
+  document.getElementById('swLapBtn').disabled=true;
   swPaint();
 }
 
@@ -409,7 +415,6 @@ function swReset(){
 loadNames();
 renderChips();
 cdPaint();
-swPaint();
 </script>
 </body>
 </html>
