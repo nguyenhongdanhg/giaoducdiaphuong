@@ -1,5 +1,5 @@
 import { Link, useLocation } from 'react-router-dom'
-import { BookOpen, Map as MapIcon, HelpCircle, Library as LibraryIcon, LogIn, LogOut, Settings } from 'lucide-react'
+import { BookOpen, Map as MapIcon, HelpCircle, Library as LibraryIcon, LogIn, LogOut, Settings, Wrench } from 'lucide-react'
 import { useAuth } from '../lib/auth'
 import { useState } from 'react'
 
@@ -13,6 +13,7 @@ export default function Header() {
     { to: '/thu-vien', label: 'Thư viện', icon: LibraryIcon },
     { to: '/ban-do', label: 'Bản đồ', icon: MapIcon },
     { to: '/hoc-tap', label: 'Học tập', icon: HelpCircle },
+    { to: '/tien-ich', label: 'Tiện ích', icon: Wrench },
   ]
 
   const isActive = (path: string) => {
