@@ -1,5 +1,5 @@
 <?php
-/** Trang tiện ích lớp học: vòng quay may mắn gọi tên ngẫu nhiên, đếm ngược, bấm giờ. Không ghi dữ liệu. */
+/** Trang tiện ích lớp học: vòng quay, rút thăm, chia nhóm, đồng hồ, bấm giờ, trí nhớ + nhạc nền tổng hợp (không bản quyền). Không ghi dữ liệu. */
 require __DIR__.'/inc/site_ui.php';
 header('Content-Type: text/html; charset=utf-8');
 ?>
@@ -9,15 +9,15 @@ header('Content-Type: text/html; charset=utf-8');
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tiện ích lớp học — Học liệu số giáo dục địa phương</title>
-<meta name="description" content="Vòng quay may mắn gọi tên học sinh ngẫu nhiên, đồng hồ đếm ngược và bấm giờ cho giáo viên.">
+<meta name="description" content="Vòng quay may mắn, rút thăm, chia nhóm, đồng hồ đếm ngược, bấm giờ và trò chơi trí nhớ cho giáo viên.">
 <style>
-:root{--brand:#1535e1;--brand-dark:#1a2c8f;--brand-light:#8eb5ff;--accent:#fe4a16;--accent-light:#ffa070;--ink:#fff}
+:root{--brand:#1535e1;--brand-dark:#1a2c8f;--brand-light:#8eb5ff;--accent:#fe4a16;--accent-light:#ffa070;--ink:#fff;--gold:#fbbf24;--green:#4ade80}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;
   min-height:100vh;color:var(--ink);
   background:linear-gradient(135deg,#1a2c8f 0%,#1535e1 45%,#7e1b11 100%);background-attachment:fixed}
 .wrap{max-width:1200px;margin:0 auto;padding:32px 16px 64px}
-.hero{text-align:center;margin-bottom:28px}
+.hero{text-align:center;margin-bottom:24px}
 .hero h1{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;
   background:linear-gradient(135deg,#fff 0%,#bcd3ff 50%,#ffc7a8 100%);background-size:200% auto;
   -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
@@ -25,10 +25,10 @@ body{font-family:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,sans
 @keyframes shimmerText{0%{background-position:0% 50%}100%{background-position:200% 50%}}
 .hero p{color:rgba(255,255,255,.7);margin-top:10px;font-size:1.05rem}
 .tabs{display:flex;justify-content:center;gap:10px;margin-bottom:28px;flex-wrap:wrap}
-.tab-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 22px;border-radius:14px;cursor:pointer;
-  font:500 1rem 'Be Vietnam Pro',sans-serif;border:1px solid rgba(255,255,255,.3);color:#fff;
+.tab-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border-radius:14px;cursor:pointer;
+  font:500 .98rem 'Be Vietnam Pro',sans-serif;border:1px solid rgba(255,255,255,.3);color:#fff;
   background:rgba(255,255,255,.12);backdrop-filter:blur(8px);transition:.2s}
-.tab-btn:hover{background:rgba(255,255,255,.22)}
+.tab-btn:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
 .tab-btn.active{background:#fff;color:var(--brand);box-shadow:0 10px 25px rgba(0,0,0,.25)}
 .panel{display:none;animation:fadeUp .45s cubic-bezier(.16,1,.3,1)}
 .panel.active{display:block}
@@ -48,6 +48,10 @@ canvas{max-width:100%;height:auto;border-radius:50%;box-shadow:0 20px 50px rgba(
 .btn-dark:disabled{opacity:.4;cursor:not-allowed;transform:none}
 .btn-ghost{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.3)}
 .btn-ghost:hover{background:rgba(255,255,255,.25)}
+.btn-gold{background:linear-gradient(135deg,#f59e0b,#fbbf24);color:#3b1d00;box-shadow:0 8px 20px rgba(251,191,36,.35)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(251,191,36,.5)}
+.btn-green{background:linear-gradient(135deg,#16a34a,#4ade80);color:#03210f;box-shadow:0 8px 20px rgba(74,222,128,.35)}
+.btn-green:hover{transform:translateY(-2px)}
 .btn-sm{padding:7px 14px;border-radius:10px;font-size:.9rem}
 .winner{margin-top:18px;text-align:center;animation:fadeUp .5s cubic-bezier(.16,1,.3,1)}
 .winner .label{color:rgba(255,255,255,.6);font-size:.95rem}
@@ -55,6 +59,8 @@ canvas{max-width:100%;height:auto;border-radius:50%;box-shadow:0 20px 50px rgba(
   background:linear-gradient(135deg,#fff,#bcd3ff,#ffc7a8);background-size:200% auto;
   -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
   animation:shimmerText 4s linear infinite}
+.history{margin-top:14px;display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.history span{padding:4px 12px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);font-size:.85rem}
 .hint{margin-top:16px;font-size:.8rem;color:rgba(255,255,255,.45);text-align:center}
 .name-input{display:flex;gap:10px;margin-bottom:14px}
 .name-input input{flex:1;padding:11px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.25);
@@ -80,7 +86,7 @@ textarea:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(142,181
 .dial .time{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
   font-size:2.3rem;font-weight:800;font-variant-numeric:tabular-nums}
 .dial .time.low{color:var(--accent-light);animation:pulse 1s infinite}
-.dial .time.done{color:#4ade80}
+.dial .time.done{color:var(--green)}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.55}}
 .presets{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:22px}
 .preset{padding:7px 14px;border-radius:10px;border:0;cursor:pointer;background:rgba(255,255,255,.1);
@@ -96,6 +102,65 @@ textarea:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(142,181
 .laps td{padding:6px 4px;border-bottom:1px solid rgba(255,255,255,.1)}
 .laps td:first-child{color:rgba(255,255,255,.6)}
 .laps td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+/* ===== Rút thăm ===== */
+.lot-box{position:relative;width:240px;height:280px;margin:0 auto;display:flex;align-items:flex-end;justify-content:center}
+.lot{width:150px;height:210px;background:linear-gradient(160deg,#fff 0%,#f1f5f9 55%,#dbe4f3 100%);border-radius:16px;
+  box-shadow:0 18px 40px rgba(0,0,0,.4);display:flex;flex-direction:column;align-items:center;justify-content:center;
+  color:#1e293b;transform-style:preserve-3d;position:relative;overflow:hidden}
+.lot::before{content:'';position:absolute;inset:8px;border:2px dashed rgba(21,53,225,.25);border-radius:10px}
+.lot .glyph{font-size:3.4rem;line-height:1;filter:drop-shadow(0 3px 4px rgba(0,0,0,.15))}
+.lot .who{margin-top:10px;font:700 1.15rem 'Be Vietnam Pro',sans-serif;text-align:center;padding:0 12px;word-break:break-word}
+.lot.shake{animation:shake .45s cubic-bezier(.36,.07,.19,.97) infinite}
+@keyframes shake{0%,100%{transform:rotate(0)}20%{transform:rotate(-6deg) translateY(-6px)}40%{transform:rotate(5deg) translateY(-12px)}60%{transform:rotate(-4deg) translateY(-7px)}80%{transform:rotate(4deg) translateY(-3px)}}
+.lot.pop{animation:pop .5s cubic-bezier(.16,1,.3,1)}
+@keyframes pop{0%{transform:scale(.6)}70%{transform:scale(1.08)}100%{transform:scale(1)}}
+.lot-ribbon{position:absolute;top:16px;left:50%;transform:translateX(-50%);width:56px;height:14px;border-radius:4px;
+  background:linear-gradient(135deg,#fe4a16,#ffa070)}
+/* ===== Chia nhóm ===== */
+.team-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:16px;animation:fadeUp .4s}
+.team-card h4{display:flex;align-items:center;gap:8px;font-size:1rem;margin-bottom:10px}
+.team-card .dot{width:12px;height:12px;border-radius:50%}
+.team-card ul{list-style:none}
+.team-card li{padding:5px 8px;border-bottom:1px dashed rgba(255,255,255,.15);font-size:.95rem}
+.team-card li:last-child{border-bottom:0}
+.team-size{display:flex;align-items:center;gap:10px;margin:14px 0}
+.team-size input{width:90px;padding:9px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.25);
+  background:rgba(255,255,255,.95);color:#1e293b;font:600 1rem 'Be Vietnam Pro',sans-serif;outline:0;text-align:center}
+.seg{display:inline-flex;border:1px solid rgba(255,255,255,.3);border-radius:12px;overflow:hidden}
+.seg button{padding:8px 16px;border:0;cursor:pointer;background:rgba(255,255,255,.1);color:#fff;
+  font:500 .9rem 'Be Vietnam Pro',sans-serif;transition:.15s}
+.seg button.active{background:#fff;color:var(--brand)}
+/* ===== Trí nhớ ===== */
+.mem-stats{display:flex;justify-content:space-between;align-items:center;max-width:560px;margin:0 auto 18px;font-weight:600}
+.mem-board{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:560px;margin:0 auto}
+.mem-card{aspect-ratio:1;border-radius:14px;cursor:pointer;position:relative;transform-style:preserve-3d;transition:transform .45s cubic-bezier(.16,1,.3,1)}
+.mem-card.flip{transform:rotateY(180deg)}
+.mem-face{position:absolute;inset:0;border-radius:14px;display:flex;align-items:center;justify-content:center;backface-visibility:hidden;
+  font-size:clamp(1.6rem,4.5vw,2.4rem)}
+.mem-back{background:linear-gradient(135deg,var(--brand),var(--brand-dark));border:2px solid rgba(255,255,255,.35);
+  box-shadow:0 8px 18px rgba(0,0,0,.3);color:#fff}
+.mem-front{background:rgba(255,255,255,.95);transform:rotateY(180deg);box-shadow:0 8px 18px rgba(0,0,0,.25)}
+.mem-card.matched .mem-front{background:linear-gradient(135deg,#dcfce7,#bbf7d0);border:2px solid var(--green)}
+.mem-card.matched{cursor:default;animation:pop .4s}
+/* ===== Nhạc nền ===== */
+.music-bar{position:fixed;right:16px;bottom:16px;z-index:60;display:flex;align-items:center;gap:10px;
+  padding:10px 16px;border-radius:999px;background:rgba(15,23,42,.75);backdrop-filter:blur(10px);
+  border:1px solid rgba(255,255,255,.2);box-shadow:0 12px 30px rgba(0,0,0,.35)}
+.music-bar .note-icon{font-size:1.2rem;animation:musicFloat 2s ease-in-out infinite}
+.music-bar.playing .note-icon{animation:none}
+@keyframes musicFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.music-bar button{display:flex;align-items:center;gap:8px;border:0;cursor:pointer;background:0;color:#fff;
+  font:500 .9rem 'Be Vietnam Pro',sans-serif;padding:0}
+.eq{display:inline-flex;align-items:flex-end;gap:2px;height:14px}
+.eq i{width:3px;background:var(--gold);border-radius:1px;animation:eqBounce .9s ease-in-out infinite}
+.eq i:nth-child(2){animation-delay:.15s}.eq i:nth-child(3){animation-delay:.3s}.eq i:nth-child(4){animation-delay:.45s}
+.music-bar:not(.playing) .eq i{animation:none;height:3px;opacity:.4}
+@keyframes eqBounce{0%,100%{height:4px}50%{height:14px}}
+/* ===== Confetti ===== */
+.confetti-layer{position:fixed;inset:0;pointer-events:none;z-index:70;overflow:hidden}
+.confetti{position:absolute;top:-14px;width:9px;height:14px;border-radius:2px;opacity:.95;animation:confettiFall linear forwards}
+@keyframes confettiFall{to{transform:translateY(105vh) rotate(720deg)}}
+@media(prefers-reduced-motion:reduce){.confetti{display:none}.lot.shake{animation:none}}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 </style>
 </head>
@@ -104,12 +169,15 @@ textarea:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(142,181
 <div class="wrap">
   <div class="hero">
     <h1>Tiện ích lớp học</h1>
-    <p>Vòng quay may mắn gọi tên học sinh ngẫu nhiên, đồng hồ đếm ngược và bấm giờ hỗ trợ dạy học.</p>
+    <p>Vòng quay may mắn, rút thăm, chia nhóm, đồng hồ đếm ngược, bấm giờ và trò chơi trí nhớ — kèm nhạc nền nhẹ nhàng không bản quyền.</p>
   </div>
 
   <div class="tabs" role="tablist">
-    <button class="tab-btn active" id="tab-wheel" role="tab" aria-selected="true" aria-controls="panel-wheel" onclick="switchTab('wheel')">🎡 Vòng quay may mắn</button>
+    <button class="tab-btn active" id="tab-wheel" role="tab" aria-selected="true" aria-controls="panel-wheel" onclick="switchTab('wheel')">🎡 Vòng quay</button>
+    <button class="tab-btn" id="tab-lot" role="tab" aria-selected="false" aria-controls="panel-lot" onclick="switchTab('lot')">🎴 Rút thăm</button>
+    <button class="tab-btn" id="tab-team" role="tab" aria-selected="false" aria-controls="panel-team" onclick="switchTab('team')">👥 Chia nhóm</button>
     <button class="tab-btn" id="tab-timer" role="tab" aria-selected="false" aria-controls="panel-timer" onclick="switchTab('timer')">⏱️ Đồng hồ</button>
+    <button class="tab-btn" id="tab-memory" role="tab" aria-selected="false" aria-controls="panel-memory" onclick="switchTab('memory')">🧠 Trí nhớ</button>
   </div>
 
   <!-- ============ VÒNG QUAY ============ -->
@@ -123,6 +191,7 @@ textarea:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(142,181
           <div class="label">Người được chọn là:</div>
           <div class="name" id="winnerName"></div>
         </div>
+        <div class="history" id="wheelHistory"></div>
         <div class="hint">Mẹo: bấm F11 để chiếu toàn màn hình trước khi quay cho học sinh dễ xem.</div>
       </div>
       <div class="card">
@@ -137,6 +206,77 @@ textarea:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(142,181
         <div class="count-note" id="countNote"></div>
       </div>
     </div>
+  </section>
+
+  <!-- ============ RÚT THĂM ============ -->
+  <section class="panel" id="panel-lot" role="tabpanel" aria-labelledby="tab-lot">
+    <div class="grid">
+      <div class="card" style="display:flex;flex-direction:column;align-items:center">
+        <div class="lot-box">
+          <div class="lot" id="lotCard">
+            <div class="lot-ribbon" aria-hidden="true"></div>
+            <div class="glyph" id="lotGlyph">🎴</div>
+            <div class="who" id="lotWho">Sẵn sàng rút thăm</div>
+          </div>
+        </div>
+        <div class="controls">
+          <button class="btn btn-gold" id="lotBtn" onclick="drawLot()">🎴 Rút thăm</button>
+          <button class="btn btn-ghost btn-sm" onclick="lotReset()">↺ Đặt lại</button>
+        </div>
+        <div class="winner" id="lotResultBox" hidden>
+          <div class="label">Thẻ may mắn thuộc về:</div>
+          <div class="name" id="lotResultName"></div>
+        </div>
+        <div class="history" id="lotHistory"></div>
+        <div class="hint">Mỗi lần rút, thẻ được xáo trộn ngẫu nhiên. Danh sách người rút dùng chung với vòng quay.</div>
+      </div>
+      <div class="card">
+        <div class="name-input">
+          <input id="lotNameInput" placeholder="Nhập tên học sinh…" maxlength="60"
+                 onkeydown="if(event.key==='Enter'){addLotName()}">
+          <button class="btn btn-dark btn-sm" onclick="addLotName()">＋ Thêm</button>
+        </div>
+        <div class="chips" id="lotChips"></div>
+        <label class="field-label" for="lotBulk">Danh sách nhanh (mỗi tên một dòng)</label>
+        <textarea id="lotBulk" rows="6" placeholder="Nguyễn Văn A&#10;Trần Thị B" oninput="onLotBulkChange()"></textarea>
+        <div class="count-note" id="lotCountNote"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CHIA NHÓM ============ -->
+  <section class="panel" id="panel-team" role="tabpanel" aria-labelledby="tab-team">
+    <div class="grid">
+      <div class="card">
+        <div class="tool-title">👥 Chia nhóm ngẫu nhiên</div>
+        <div class="seg" role="group" aria-label="Kiểu chia nhóm">
+          <button id="modeGroup" class="active" onclick="setTeamMode('group')">Số nhóm</button>
+          <button id="modeSize" onclick="setTeamMode('size')">Số người/nhóm</button>
+        </div>
+        <div class="team-size">
+          <label class="sr-only" for="teamCount">Giá trị</label>
+          <input id="teamCount" type="number" min="2" max="20" value="4">
+          <span id="teamCountLabel">số nhóm</span>
+        </div>
+        <div class="controls" style="justify-content:flex-start">
+          <button class="btn btn-green" onclick="makeTeams()">⚡ Chia nhóm</button>
+          <button class="btn btn-ghost btn-sm" onclick="teamReset()">↺ Đặt lại</button>
+        </div>
+        <div class="count-note" id="teamNote" style="margin-top:12px"></div>
+      </div>
+      <div class="card">
+        <div class="name-input">
+          <input id="teamNameInput" placeholder="Nhập tên học sinh…" maxlength="60"
+                 onkeydown="if(event.key==='Enter'){addTeamName()}">
+          <button class="btn btn-dark btn-sm" onclick="addTeamName()">＋ Thêm</button>
+        </div>
+        <div class="chips" id="teamChips"></div>
+        <label class="field-label" for="teamBulk">Danh sách nhanh (mỗi tên một dòng)</label>
+        <textarea id="teamBulk" rows="6" placeholder="Nguyễn Văn A&#10;Trần Thị B" oninput="onTeamBulkChange()"></textarea>
+        <div class="count-note" id="teamCountNote"></div>
+      </div>
+    </div>
+    <div id="teamsBox" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:24px"></div>
   </section>
 
   <!-- ============ ĐỒNG HỒ ============ -->
@@ -181,11 +321,105 @@ textarea:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(142,181
       </div>
     </div>
   </section>
+
+  <!-- ============ TRÍ NHỚ ============ -->
+  <section class="panel" id="panel-memory" role="tabpanel" aria-labelledby="tab-memory">
+    <div class="card" style="max-width:640px;margin:0 auto">
+      <div class="tool-title">🧠 Trò chơi lật thẻ trí nhớ</div>
+      <div class="mem-stats">
+        <span id="memMoves">Lượt lật: 0</span>
+        <span id="memPairs">Cặp: 0/8</span>
+        <button class="btn btn-green btn-sm" onclick="memInit()">↺ Chơi lại</button>
+      </div>
+      <div class="mem-board" id="memBoard"></div>
+      <div class="hint">Lật 2 thẻ cùng loại để ghép cặp. Cố gắng hết ít lượt nhất!</div>
+    </div>
+  </section>
+</div>
+
+<!-- Lớp hiệu ứng giấy sắc màu -->
+<div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+
+<!-- Nhạc nền -->
+<div class="music-bar" id="musicBar">
+  <span class="note-icon" aria-hidden="true">🎵</span>
+  <button id="musicBtn" onclick="toggleMusic()" aria-pressed="false" aria-label="Bật hoặc tắt nhạc nền">
+    Nhạc nền
+    <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  </button>
 </div>
 
 <script>
 'use strict';
-/* ===== Tabs ===== */
+/* ================= Âm thanh chung (Web Audio, tổng hợp — không dùng file nhạc) ================= */
+var audioCtx=null,musicOn=false,musicTimer=null,musicStep=0;
+function getAudio(){
+  if(!audioCtx){
+    try{audioCtx=new (window.AudioContext||window.webkitAudioContext)();}catch(e){return null;}
+  }
+  if(audioCtx.state==='suspended')audioCtx.resume();
+  return audioCtx;
+}
+function tone(freq,dur,vol,type,when){
+  var ctx=getAudio();if(!ctx)return;
+  var t=ctx.currentTime+(when||0);
+  var osc=ctx.createOscillator(),gain=ctx.createGain();
+  osc.type=type||'sine';osc.frequency.value=freq;
+  gain.gain.setValueAtTime(vol||.2,t);
+  gain.gain.exponentialRampToValueAtTime(.001,t+dur);
+  osc.connect(gain);gain.connect(ctx.destination);
+  osc.start(t);osc.stop(t+dur);
+}
+/* Vòng hợp âm nhẹ nhàng lặp vô hạn — tự tổng hợp, không bản quyền */
+var MUSIC_CHORDS=[
+  [261.63,329.63,392.00],[220.00,261.63,329.63],[174.61,220.00,261.63],[196.00,246.94,293.66]
+];
+function musicBar(){
+  var bar=document.getElementById('musicBar');
+  bar.classList.toggle('playing',musicOn);
+  document.getElementById('musicBtn').setAttribute('aria-pressed',musicOn?'true':'false');
+}
+function toggleMusic(){
+  musicOn=!musicOn;
+  if(musicOn){
+    playChord();
+    musicTimer=setInterval(playChord,3200);
+  }else if(musicTimer){clearInterval(musicTimer);musicTimer=null;}
+  musicBar();
+}
+function playChord(){
+  var chord=MUSIC_CHORDS[musicStep%MUSIC_CHORDS.length];musicStep++;
+  chord.forEach(function(f,i){tone(f,3.0,.05,'sine',i*.04);});
+  var melody=[523.25,587.33,659.25,783.99];
+  var note=melody[Math.floor(Math.random()*melody.length)];
+  tone(note,1.2,.045,'triangle',.6+Math.random()*.8);
+}
+/* Hiệu ứng âm ngắn */
+function sfxTick(){tone(880,.05,.06,'square');}
+function sfxWin(){[523.25,659.25,783.99,1046.50].forEach(function(f,i){tone(f,.35,.18,'triangle',i*.12);});}
+function sfxFlip(){tone(440,.08,.08,'sine');}
+function sfxMatch(){[659.25,880].forEach(function(f,i){tone(f,.2,.14,'triangle',i*.1);});}
+function sfxBeep(){tone(880,1,.3,'sine');}
+
+/* ================= Confetti ================= */
+var CONFETTI_COLORS=['#1535e1','#fe4a16','#fbbf24','#4ade80','#8eb5ff','#fff'];
+function confetti(){
+  var layer=document.getElementById('confettiLayer');
+  for(var i=0;i<60;i++){
+    var c=document.createElement('i');
+    c.className='confetti';
+    c.style.left=Math.random()*100+'%';
+    c.style.background=CONFETTI_COLORS[i%CONFETTI_COLORS.length];
+    c.style.animationDuration=(2+Math.random()*1.6)+'s';
+    c.style.animationDelay=(Math.random()*.5)+'s';
+    c.style.width=(6+Math.random()*7)+'px';
+    c.style.height=(9+Math.random()*9)+'px';
+    layer.appendChild(c);
+    setTimeout(function(el){return function(){el.remove();};}(c),4200);
+  }
+}
+
+/* ================= Tabs ================= */
 function switchTab(t){
   document.querySelectorAll('.tab-btn').forEach(function(b){
     var on=b.id==='tab-'+t;
@@ -197,28 +431,40 @@ function switchTab(t){
   });
 }
 
-/* ===== Vòng quay may mắn ===== */
+/* ================= Trợ dùng chung ================= */
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function parseList(raw){return raw.split(/[\n,;]+/).map(function(s){return s.trim()}).filter(Boolean);}
+function chipBox(box,list,onChange){
+  box.innerHTML='';
+  list.forEach(function(name,i){
+    var chip=document.createElement('span');
+    chip.className='chip';
+    chip.textContent=name+' ';
+    var x=document.createElement('button');
+    x.type='button';x.textContent='✕';x.setAttribute('aria-label','Xoá '+name);
+    x.onclick=function(){var l=list.slice();l.splice(i,1);onChange(l);};
+    chip.appendChild(x);
+    box.appendChild(chip);
+  });
+}
+
+/* ================= Vòng quay may mắn ================= */
 var WHEEL_COLORS=['#1535e1','#fe4a16','#1a2c8f','#ffa070','#3266ff','#c62309','#8eb5ff','#7e1b11'];
 var entries=[],spinning=false,rotation=0;
-
 function loadNames(){
-  try{
-    var raw=localStorage.getItem('gddp_wheel_names')||'';
-    document.getElementById('bulkNames').value=raw;
-    parseNames(raw);
-  }catch(e){parseNames('');}
+  var raw='';
+  try{raw=localStorage.getItem('gddp_wheel_names')||'';}catch(e){}
+  document.getElementById('bulkNames').value=raw;
+  entries=parseList(raw);
+  document.getElementById('lotBulk').value=raw;lotList=entries.slice();
   drawWheel(0);
-}
-function parseNames(raw){
-  entries=raw.split(/[\n,;]+/).map(function(s){return s.trim()}).filter(Boolean);
 }
 function onBulkChange(){
   var raw=document.getElementById('bulkNames').value;
-  parseNames(raw);
+  entries=parseList(raw);
   try{localStorage.setItem('gddp_wheel_names',raw)}catch(e){}
-  drawWheel(0);
-  renderChips();
-  setWinner(null);
+  document.getElementById('lotBulk').value=raw;lotList=entries.slice();
+  drawWheel(0);renderChips();setWinner(null);
 }
 function addName(){
   var inp=document.getElementById('nameInput');
@@ -229,24 +475,9 @@ function addName(){
   inp.value='';
   onBulkChange();
 }
-function removeName(i){
-  var list=entries.slice();
-  list.splice(i,1);
-  document.getElementById('bulkNames').value=list.join('\n');
-  onBulkChange();
-}
 function renderChips(){
-  var box=document.getElementById('chips');
-  box.innerHTML='';
-  entries.forEach(function(name,i){
-    var chip=document.createElement('span');
-    chip.className='chip';
-    chip.textContent=name+' ';
-    var x=document.createElement('button');
-    x.type='button';x.textContent='✕';x.setAttribute('aria-label','Xoá '+name);
-    x.onclick=function(){removeName(i)};
-    chip.appendChild(x);
-    box.appendChild(chip);
+  chipBox(document.getElementById('chips'),entries,function(l){
+    document.getElementById('bulkNames').value=l.join('\n');onBulkChange();
   });
   document.getElementById('countNote').textContent=
     entries.length?entries.length+' tên trong vòng quay. Danh sách được lưu tự động trên máy bạn.':'Chưa có tên nào. Nhập từng tên hoặc dán danh sách vào ô bên dưới.';
@@ -292,6 +523,12 @@ function setWinner(name){
   document.getElementById('winnerName').textContent=name;
   box.hidden=false;
 }
+function pushHistory(id,name){
+  var h=document.getElementById(id);
+  var s=document.createElement('span');
+  s.textContent=name;
+  h.insertBefore(s,h.firstChild);
+}
 function spin(){
   if(spinning||!entries.length)return;
   spinning=true;setWinner(null);renderChips();
@@ -299,20 +536,156 @@ function spin(){
   var winIdx=Math.floor(Math.random()*entries.length);
   var arc=360/entries.length;
   var target=360*6+(360-(winIdx*arc+arc/2));
-  var startRot=rotation%360,duration=4500,t0=performance.now();
+  var startRot=rotation%360,duration=4500,t0=performance.now(),lastTick=0;
   function frame(now){
     var p=Math.min((now-t0)/duration,1);
     var eased=1-Math.pow(1-p,5);
-    rotation=startRot+(target-startRot)*eased;
+    var deg=startRot+(target-startRot)*eased;
+    if(Math.floor(deg/30)!==lastTick&&p<.9){lastTick=Math.floor(deg/30);sfxTick();}
+    rotation=deg;
     drawWheel(rotation*Math.PI/180);
     if(p<1){requestAnimationFrame(frame);}
     else{spinning=false;setWinner(entries[winIdx]);
-      document.getElementById('spinBtn').disabled=entries.length===0;}
+      document.getElementById('spinBtn').disabled=entries.length===0;
+      pushHistory('wheelHistory','🎡 '+entries[winIdx]);
+      sfxWin();confetti();}
   }
   requestAnimationFrame(frame);
 }
 
-/* ===== Đếm ngược ===== */
+/* ================= Rút thăm ================= */
+var lotList=[],lotDrawing=false;
+var LOT_GLYPHS=['🎴','🎁','⭐','🍀','🎈','🌟'];
+function onLotBulkChange(){
+  var raw=document.getElementById('lotBulk').value;
+  lotList=parseList(raw);
+  try{localStorage.setItem('gddp_wheel_names',raw)}catch(e){}
+  document.getElementById('bulkNames').value=raw;entries=lotList.slice();
+  drawWheel(0);renderLotChips();lotSetResult(null);
+}
+function addLotName(){
+  var inp=document.getElementById('lotNameInput');
+  var v=inp.value.trim();
+  if(!v)return;
+  var ta=document.getElementById('lotBulk');
+  ta.value=ta.value?(ta.value.replace(/\s+$/,'')+'\n'+v):v;
+  inp.value='';
+  onLotBulkChange();
+}
+function renderLotChips(){
+  chipBox(document.getElementById('lotChips'),lotList,function(l){
+    document.getElementById('lotBulk').value=l.join('\n');onLotBulkChange();
+  });
+  document.getElementById('lotCountNote').textContent=
+    lotList.length?lotList.length+' người trong danh sách rút thăm.':'Chưa có tên nào. Hãy nhập hoặc dán danh sách.';
+  document.getElementById('lotBtn').disabled=lotDrawing||lotList.length===0;
+}
+function lotSetResult(name){
+  var box=document.getElementById('lotResultBox');
+  if(!name){box.hidden=true;return;}
+  document.getElementById('lotResultName').textContent=name;
+  box.hidden=false;
+}
+function lotReset(){
+  var card=document.getElementById('lotCard');
+  card.classList.remove('shake','pop');
+  document.getElementById('lotGlyph').textContent='🎴';
+  document.getElementById('lotWho').textContent='Sẵn sàng rút thăm';
+  lotSetResult(null);
+}
+function drawLot(){
+  if(lotDrawing||!lotList.length)return;
+  lotDrawing=true;lotSetResult(null);renderLotChips();
+  var card=document.getElementById('lotCard');
+  card.classList.add('shake');
+  var ticks=0;
+  var tickTimer=setInterval(function(){sfxTick();if(++ticks>10)clearInterval(tickTimer);},350);
+  setTimeout(function(){
+    clearInterval(tickTimer);
+    card.classList.remove('shake');
+    card.classList.add('pop');
+    var winIdx=Math.floor(Math.random()*lotList.length);
+    var name=lotList[winIdx];
+    document.getElementById('lotGlyph').textContent=LOT_GLYPHS[winIdx%LOT_GLYPHS.length];
+    document.getElementById('lotWho').textContent=name;
+    pushHistory('lotHistory','🎴 '+name);
+    lotSetResult(name);
+    sfxWin();confetti();
+    setTimeout(function(){card.classList.remove('pop');},600);
+    lotDrawing=false;
+    document.getElementById('lotBtn').disabled=lotList.length===0;
+  },2200);
+}
+
+/* ================= Chia nhóm ================= */
+var teamList=[],teamMode='group';
+function onTeamBulkChange(){
+  teamList=parseList(document.getElementById('teamBulk').value);
+  renderTeamChips();
+}
+function addTeamName(){
+  var inp=document.getElementById('teamNameInput');
+  var v=inp.value.trim();
+  if(!v)return;
+  var ta=document.getElementById('teamBulk');
+  ta.value=ta.value?(ta.value.replace(/\s+$/,'')+'\n'+v):v;
+  inp.value='';
+  onTeamBulkChange();
+}
+function renderTeamChips(){
+  chipBox(document.getElementById('teamChips'),teamList,function(l){
+    document.getElementById('teamBulk').value=l.join('\n');onTeamBulkChange();
+  });
+  document.getElementById('teamCountNote').textContent=
+    teamList.length?teamList.length+' người trong danh sách.':'Chưa có tên nào. Hãy nhập hoặc dán danh sách.';
+}
+function setTeamMode(m){
+  teamMode=m;
+  document.getElementById('modeGroup').classList.toggle('active',m==='group');
+  document.getElementById('modeSize').classList.toggle('active',m==='size');
+  document.getElementById('teamCountLabel').textContent=(m==='group')?'số nhóm':'người mỗi nhóm';
+}
+var TEAM_DOT=['#fbbf24','#4ade80','#8eb5ff','#ffa070','#f472b6','#34d399'];
+var TEAM_ICON=['🟡','🟢','🔵','🟠','🌸','📗'];
+function makeTeams(){
+  var note=document.getElementById('teamNote');
+  if(teamList.length<2){note.textContent='Cần ít nhất 2 tên để chia nhóm.';return;}
+  var n=parseInt(document.getElementById('teamCount').value,10);
+  if(!n||n<2||n>20){note.textContent='Giá trị phải từ 2 đến 20.';return;}
+  var shuffled=teamList.slice();
+  for(var i=shuffled.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=shuffled[i];shuffled[i]=shuffled[j];shuffled[j]=t;}
+  var groups=[];
+  if(teamMode==='group'){
+    for(var g=0;g<n;g++)groups.push([]);
+    shuffled.forEach(function(name,idx){groups[idx%n].push(name);});
+  }else{
+    for(var s=0;s<shuffled.length;s+=n)groups.push(shuffled.slice(s,s+n));
+  }
+  groups=groups.filter(function(g){return g.length;});
+  var box=document.getElementById('teamsBox');
+  box.innerHTML='';
+  groups.forEach(function(members,gi){
+    var card=document.createElement('div');
+    card.className='team-card';
+    var h=document.createElement('h4');
+    var dot=document.createElement('span');dot.className='dot';dot.style.background=TEAM_DOT[gi%TEAM_DOT.length];
+    h.appendChild(dot);h.appendChild(document.createTextNode(' '+TEAM_ICON[gi%TEAM_ICON.length]+' Nhóm '+(gi+1)));
+    var ul=document.createElement('ul');
+    members.forEach(function(name){
+      var li=document.createElement('li');li.textContent=name;ul.appendChild(li);
+    });
+    card.appendChild(h);card.appendChild(ul);
+    box.appendChild(card);
+  });
+  note.textContent='Đã chia '+teamList.length+' người thành '+groups.length+' nhóm.';
+  sfxWin();confetti();
+}
+function teamReset(){
+  document.getElementById('teamsBox').innerHTML='';
+  document.getElementById('teamNote').textContent='';
+}
+
+/* ================= Đếm ngược ================= */
 var cdMinutes=5,cdLeft=300,cdRunning=false,cdTimer=null;
 function pad(n){return String(n).padStart(2,'0')}
 function fmtClock(s){return pad(Math.floor(s/60))+':'+pad(s%60)}
@@ -331,7 +704,8 @@ function cdPaint(){
 }
 function cdTick(){
   cdLeft--;
-  if(cdLeft<=0){cdLeft=0;cdStop();cdBeep();}
+  if(cdLeft<=30&&cdLeft>0)sfxTick();
+  if(cdLeft<=0){cdLeft=0;cdStop();sfxBeep();confetti();}
   cdPaint();
 }
 function cdStart(){
@@ -347,17 +721,6 @@ function cdToggle(){cdRunning?cdStop():cdStart();}
 function cdReset(){
   cdStop();cdLeft=cdMinutes*60;cdPaint();
 }
-function cdBeep(){
-  try{
-    var ctx=new (window.AudioContext||window.webkitAudioContext)();
-    var osc=ctx.createOscillator(),gain=ctx.createGain();
-    osc.connect(gain);gain.connect(ctx.destination);
-    osc.frequency.value=880;
-    gain.gain.setValueAtTime(.3,ctx.currentTime);
-    gain.gain.exponentialRampToValueAtTime(.01,ctx.currentTime+1);
-    osc.start();osc.stop(ctx.currentTime+1);
-  }catch(e){}
-}
 document.getElementById('cdPresets').addEventListener('click',function(e){
   var btn=e.target.closest('.preset');if(!btn||cdRunning)return;
   document.querySelectorAll('.preset').forEach(function(b){b.classList.remove('active')});
@@ -366,7 +729,7 @@ document.getElementById('cdPresets').addEventListener('click',function(e){
   cdLeft=cdMinutes*60;cdPaint();
 });
 
-/* ===== Bấm giờ ===== */
+/* ================= Bấm giờ ================= */
 var swRunning=false,swElapsed=0,swStart=0,swTimer=null,swLaps=[];
 function fmtSw(ms){
   var t=Math.floor(ms/1000);
@@ -411,10 +774,58 @@ function swReset(){
   swPaint();
 }
 
-/* ===== Khởi tạo ===== */
+/* ================= Trí nhớ ================= */
+var MEM_ICONS=['🌟','🎈','🍀','⭐','🎵','🎨','⚽','🌻'];
+var memDeck=[],memFirst=null,memLock=false,memMoves=0,memFound=0;
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function memInit(){
+  memDeck=shuffle(MEM_ICONS.concat(MEM_ICONS).map(function(icon,i){return{id:i,icon:icon}}));
+  memFirst=null;memLock=false;memMoves=0;memFound=0;
+  document.getElementById('memMoves').textContent='Lượt lật: 0';
+  document.getElementById('memPairs').textContent='Cặp: 0/8';
+  var board=document.getElementById('memBoard');
+  board.innerHTML='';
+  memDeck.forEach(function(card){
+    var el=document.createElement('div');
+    el.className='mem-card';
+    el.setAttribute('role','button');
+    el.setAttribute('tabindex','0');
+    el.setAttribute('aria-label','Thẻ lật úp');
+    el.dataset.icon=card.icon;
+    el.innerHTML='<div class="mem-face mem-back">❓</div><div class="mem-face mem-front">'+esc(card.icon)+'</div>';
+    el.onclick=function(){memFlip(el);};
+    el.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();memFlip(el);}};
+    board.appendChild(el);
+  });
+}
+function memFlip(el){
+  if(memLock||el.classList.contains('flip')||el.classList.contains('matched'))return;
+  el.classList.add('flip');sfxFlip();
+  if(!memFirst){memFirst=el;return;}
+  memMoves++;
+  document.getElementById('memMoves').textContent='Lượt lật: '+memMoves;
+  var a=memFirst,b=el;memFirst=null;
+  if(a.dataset.icon===b.dataset.icon){
+    a.classList.add('matched');b.classList.add('matched');
+    memFound++;
+    document.getElementById('memPairs').textContent='Cặp: '+memFound+'/8';
+    sfxMatch();
+    if(memFound===8){sfxWin();confetti();}
+  }else{
+    memLock=true;
+    setTimeout(function(){
+      a.classList.remove('flip');b.classList.remove('flip');memLock=false;
+    },800);
+  }
+}
+
+/* ================= Khởi tạo ================= */
 loadNames();
 renderChips();
+renderLotChips();
+renderTeamChips();
 cdPaint();
+memInit();
 </script>
 </body>
 </html>
