@@ -434,6 +434,8 @@ function confetti(){
 
 /* ================= Tabs ================= */
 function switchTab(t){
+  if(['wheel','lot','team','timer','call','memory'].indexOf(t)<0)return;
+  if(window.location.hash!=='#'+t)history.replaceState(null,'','#'+t);
   document.querySelectorAll('.tab-btn').forEach(function(b){
     var on=b.id==='tab-'+t;
     b.classList.toggle('active',on);
@@ -833,6 +835,8 @@ function memFlip(el){
 }
 
 /* ================= Khởi tạo ================= */
+if(location.hash==='#call')switchTab('call');
+window.addEventListener('hashchange',function(){if(location.hash==='#call')switchTab('call');});
 loadNames();
 renderChips();
 renderLotChips();
