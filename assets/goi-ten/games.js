@@ -415,7 +415,7 @@ function applyMode(){$('modeNum').checked=mode==='num';$('modeName').checked=mod
 function setNum(v){if(busy()){applyMode();return}numCount=clamp(v,2,50);save('numCount',numCount);applyMode();setup()}
 
 function setRosterLocked(locked){document.querySelectorAll('#participants input,#participants textarea,#participants button,#participants select').forEach(el=>el.disabled=locked);$('noRepeat').disabled=locked;$('mix').disabled=locked;$('twist').disabled=locked;$('durRange').disabled=locked;$('testSound').disabled=locked;}
-const rosters=JSON.parse($('rosterData').textContent),classSelect=$('classSelect');
+const rosters=window.GDDP_CALL_ROSTERS||JSON.parse($('rosterData').textContent),classSelect=$('classSelect');
 // Local roster editor updates this object before each class change, independently of CDS.
 function useClass(){if(busy())return;const key=classSelect.value;storageClass=key||'manual';called=load('called',[]);listEl.value=key?(rosters[key]||[]).map(s=>s.name).join('\n'):load('names','');save('names',listEl.value);setup();}
 classSelect.addEventListener('change',useClass);
