@@ -18,9 +18,10 @@ assert.ok(main.includes('<main class="toolkit-app">'),'utilities layout must be 
 assert.ok(!/\.btn\{display:inline-flex/.test(main),'global button rule breaks header login');
 assert.ok(egg.includes('/assets/js/gddp-calling-roster.js'),'roster bridge missing');
 assert.ok(egg.includes('/assets/goi-ten/games.js'),'animated CDS game engine missing');
-assert.ok(dog.includes('/assets/js/gddp-muc-game.js'),'Muc scene missing');
+assert.ok(dog.includes('/assets/cds-muc.js'),'original CDS Muc scene missing');
+assert.ok(dog.includes('/assets/js/gddp-muc-roster.js'),'Muc local roster missing');
 assert.ok(!/CDSCallingAudio\?\.start\(/.test(egg),'unexpected server audio integration');
-for(const p of ['assets/goi-ten/games.js','assets/goi-ten/games.css','assets/goi-ten/assets.js','assets/js/gddp-calling-roster.js','assets/js/gddp-muc-game.js'])
+for(const p of ['assets/goi-ten/games.js','assets/goi-ten/games.css','assets/goi-ten/assets.js','assets/js/gddp-calling-roster.js','assets/cds-muc.js','assets/cds-muc-scene.js','assets/cds-muc-motion.js','assets/cds-muc-engine.js','assets/js/gddp-muc-roster.js'])
  assert.ok(fs.statSync(p).size>20,'asset missing: '+p);
 const rosterScript=read('assets/js/gddp-calling-roster.js');
 const fields={rosterData:{textContent:''},classSelect:{value:'',querySelector(){return {textContent:''}}},list:{addEventListener(){}}};
