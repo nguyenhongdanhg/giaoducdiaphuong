@@ -7,7 +7,7 @@ $U = ['name' => $_SESSION['name'], 'role' => $_SESSION['role']];
 function admin_header(string $title, string $active) {
     $U = $GLOBALS['U'];
     $groups = [
- 'Tổng quan'=>['dashboard'=>['◫','Tổng quan','dashboard.php'],'sync'=>['⇄','Đồng bộ website','site-sync.php']],
+ 'Tổng quan'=>['dashboard'=>['◫','Tổng quan','dashboard.php'],'survey'=>['▤','Khảo sát – Góp ý','khao-sat.php'],'sync'=>['⇄','Đồng bộ website','site-sync.php']],
  'Quản lý nội dung'=>['public_lessons'=>['▤','Học liệu số đang công khai','public-lessons.php'],'books'=>['▤','Học liệu hợp nhất','books.php?type=hop_nhat'],'source_books'=>['▤','Sách HTML nguồn','books.php?type=nguon'],'pages'=>['✎','Soạn bài & trang sách','pages.php'],'text_review'=>['✓','Rà soát nội dung','text-review.php'],'editorial_corpus'=>['▤','Kho chữ nguồn 1–12','editorial-corpus.php'],'reconciliation'=>['⇄','Đối chiếu & hợp nhất','reconciliation.php']],
  'Khám phá và bản đồ'=>['discovery'=>['✎','Bài viết Khám phá','discovery.php'],'places'=>['⌖','Địa danh trong bài đọc','places.php'],'map_data'=>['⌖','Dữ liệu bản đồ & liên kết','site-sync.php?view=map']],
  'Đa phương tiện'=>['media'=>['▦','Kho tệp media','media.php'],'gallery'=>['▦','Bộ sưu tập từ bài học','site-sync.php?view=media']],
@@ -17,14 +17,14 @@ function admin_header(string $title, string $active) {
  'Cài đặt hệ thống'=>['settings'=>['⚙','Cài đặt & công cụ','settings.php'],'users'=>['♙','Tài khoản & quyền','users.php'],'audit'=>['↺','Lịch sử thao tác','audit.php']],
  ];
     echo '<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>'.e($title).' — Quản trị</title><link rel="stylesheet" href="/assets/css/style.css"><link rel="stylesheet" href="/assets/css/admin.css?v=3"></head>
+<title>'.e($title).' — Quản trị</title><link rel="stylesheet" href="/assets/css/style.css"><link rel="stylesheet" href="/assets/css/admin.css?v=4"></head>
 <body class="admin-body"><div class="admin-layout">
 <aside class="sidebar" id="adminSidebar">
   <div class="brand"><span class="mark">📖</span><span class="txt">Quản trị GDĐP</span></div><div class="admin-nav-search"><input id="adminNavSearch" type="search" placeholder="Tìm chức năng…" aria-label="Tìm chức năng"></div>';
     foreach ($groups as $label=>$items) {
         $links='';
         foreach ($items as $key=>[$icon,$name,$href]) {
-            if (in_array($key,['learning','settings','brand','users','audit','discovery','ai_assistant','sync','map_data','gallery','banner'],true) && $U['role']!=='admin') continue;
+            if (in_array($key,['survey','learning','settings','brand','users','audit','discovery','ai_assistant','sync','map_data','gallery','banner'],true) && $U['role']!=='admin') continue;
             if ($key==='ai' && $U['role']==='kiem_duyet') continue;
             $class=$key===$active?'item active':'item';
             $links .= '<a class="'.e($class).'" href="/admin/'.e($href).'"'.($key===$active?' aria-current="page"':'').'><span aria-hidden="true">'.$icon.'</span><span class="txt">'.e($name).'</span></a>';
