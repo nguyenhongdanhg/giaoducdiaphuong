@@ -3,7 +3,9 @@ require_once is_file(__DIR__.'/inc/site_ui.php')?__DIR__.'/inc/site_ui.php':dirn
 
 require_once is_file(__DIR__.'/config/config.php')?__DIR__.'/config/config.php':dirname(__DIR__).'/config/config.php';
 require_once is_file(__DIR__.'/inc/digital_lessons.php')?__DIR__.'/inc/digital_lessons.php':dirname(__DIR__).'/inc/digital_lessons.php';
-$data=json_decode(file_get_contents(__DIR__.'/data/map-places.json'),true);$links=[];
+require_once (is_file(__DIR__.'/inc/public_map_places.php') ? __DIR__ : dirname(__DIR__)).'/inc/public_map_places.php';
+header('Cache-Control: no-store');
+$data=gddp_map_places();$links=[];
 foreach($data['places']??[] as $place){$lessons=[];foreach($place['lessons']??[] as $key){$l=digital_lesson($key);if($l)$lessons[]=['key'=>$key,'title'=>$l['title'],'grade'=>(int)$l['grade']];}if($lessons)$links[]=['name'=>$place['name'],'lessons'=>$lessons];}
 ?><!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bản đồ số · Học liệu số giáo dục địa phương</title><link rel="stylesheet" href="/assets/css/map-hub.css?v=20261129-4"><link rel="stylesheet" href="/assets/css/site-ui.css?v=20261128-1"></head><body>
 <?php gddp_header(); ?>

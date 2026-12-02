@@ -27,7 +27,8 @@ $navigation['submissionPanel']=$presentation['submissionPanel'];
 if($mediaLinks)$navigation['media']=['label'=>'Hình ảnh và học liệu','icon'=>'book','color'=>'teal'];
 $navigation['nguon']=$presentation['nguon'];
 $firstSection=$orderedSections[0]['id']??'luyen-tap';
-$mapData=json_decode(file_get_contents((is_file(dirname(__DIR__).'/data/map-places.json')?dirname(__DIR__):dirname(__DIR__).'/public').'/data/map-places.json'),true);
+require_once __DIR__.'/public_map_places.php';
+$mapData=gddp_map_places();
 $hasMap=(bool)array_filter($mapData['places']??[],fn($p)=>in_array($key,$p['lessons']??[],true));
 if($hasMap){$sourceStage=$navigation['nguon'];unset($navigation['nguon']);$navigation['bando']=['label'=>'Kết nối địa phương','icon'=>'leaf','color'=>'teal'];$navigation['nguon']=$sourceStage;}
 
