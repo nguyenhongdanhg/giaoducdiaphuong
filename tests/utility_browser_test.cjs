@@ -1,0 +1,53 @@
+/* Real Chromium smoke for game selection, runtime errors and layout. */
+const {chromium}=require('playwright');
+const assert=require('node:assert/strict');
+(async()=>{
+ const browser=await chromium.launch({headless:true});
+ const errors=[];
+ const page=await browser.newPage({viewport:{width:1440,height:900}});
+ page.on('pageerror',e=>errors.push(e.message));
+ const base='http://127.0.0.1:18871';
+ await page.goto(base+'/tien-ich.php',{waitUntil:'domcontentloaded'});
+ await page.locator('.gddp-unified').waitFor();
+ const header=await page.locator('.gddp-unified').boundingBox();
+ const hero=await page.locator('.toolkit-app .hero').boundingBox();
+ assert.ok(header&&header.height<125,'shared banner must be compact, got '+header?.height);
+ assert.ok(hero&&hero.y>=header.y+header.height-2,'utilities must not hide behind sticky header');
+ assert.equal(await page.locator('.calling-card').count(),3);
+ await page.locator('#bulkNames').fill('An\nBình\nChi');
+ await page.locator('#tab-timer').click();
+ assert.equal(await page.locator('#panel-timer').evaluate(el=>getComputedStyle(el).display!=='none'),true);
+ await page.locator('#tab-wheel').click();
+ assert.match(await page.evaluate(()=>localStorage.getItem('gddp_wheel_names')||''),/Bình/);
+ for(const name of ['egg','ufo']){
+   await page.goto(base+'/tien-ich-goi-ten.php?game='+name,{waitUntil:'domcontentloaded'});
+   await page.locator('#game').waitFor();
+   assert.equal(await page.locator('#classSelect').inputValue(),'my');
+   assert.match(await page.locator('#count').innerText(),/3/);
+   await page.locator('#sound').uncheck();
+   const go=page.locator('#go');
+   assert.equal(await go.isEnabled(),true,'game '+name+' must start from local roster');
+   await go.click();
+   await page.waitForTimeout(400);
+   assert.equal(await go.isDisabled(),true,'game '+name+' must lock while playing');
+   await page.goto(base+'/tien-ich.php',{waitUntil:'domcontentloaded'});
+ }
+ await page.goto(base+'/tien-ich-muc.php',{waitUntil:'domcontentloaded'});
+ assert.match(await page.locator('#mucCount').innerText(),/3 học sinh/);
+ await page.locator('#mucSound').uncheck();
+ assert.equal(await page.locator('#mucStart').isEnabled(),true);
+ await page.locator('#mucStart').click();
+ assert.equal(await page.locator('#mucNames').isDisabled(),true);
+ await page.locator('#mucPause').click();
+ assert.match(await page.locator('#mucStatus').innerText(),/tạm dừng/i);
+ await page.locator('#mucStop').click();
+ assert.equal(await page.locator('#mucNames').isEnabled(),true);
+ assert.equal(await page.locator('#mucHistory li').count(),1);
+ await page.setViewportSize({width:390,height:844});
+ await page.goto(base+'/tien-ich.php',{waitUntil:'domcontentloaded'});
+ const size=await page.evaluate(()=>({scroll:document.documentElement.scrollWidth,inner:window.innerWidth}));
+ assert.ok(size.scroll<=size.inner+2,'mobile horizontal overflow '+JSON.stringify(size));
+ assert.equal(errors.length,0,'browser errors: '+errors.join(' | '));
+ await browser.close();
+ console.log('PASS: Chromium desktop/mobile header, game links, three calling scenes, shared roster, no browser exceptions');
+})().catch(e=>{console.error(e);process.exitCode=1});
