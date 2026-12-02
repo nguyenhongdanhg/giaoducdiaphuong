@@ -4,14 +4,14 @@ $game=(($_GET['game']??'egg')==='ufo')?'ufo':'egg';
 $title=$game==='ufo'?'UFO – Gọi tên học sinh':'Trộm trứng – Gọi tên học sinh';
 header('Content-Type: text/html; charset=utf-8');
 ?>
-<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title><?=htmlspecialchars($title,ENT_QUOTES,'UTF-8')?> · Giáo dục địa phương</title><link rel="stylesheet" href="/assets/goi-ten/games.css?v=4"><style>.picker{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.game-choice{padding:10px 16px;border-radius:13px;background:#e8f4ff;color:#173b64;text-decoration:none;font-weight:700;border:1px solid #cce3fa}.game-choice:hover,.game-choice:focus-visible{background:#ffefc7}.game-choice[href*=""]{text-decoration:none}</style></head><body data-game="<?=htmlspecialchars($game,ENT_QUOTES,'UTF-8')?>" data-user="gddp-public">
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title><?=htmlspecialchars($title,ENT_QUOTES,'UTF-8')?> · Giáo dục địa phương</title><link rel="stylesheet" href="/assets/goi-ten/games.css?v=4"><style>.picker{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.game-choice{padding:10px 16px;border-radius:13px;background:#e8f4ff;color:#173b64;text-decoration:none;font-weight:700;border:1px solid #cce3fa}.game-choice:hover,.game-choice:focus-visible{background:#ffefc7}.game-choice[aria-current]{background:#0d7977;color:#fff;border-color:#0d7977}</style></head><body data-game="<?=htmlspecialchars($game,ENT_QUOTES,'UTF-8')?>" data-user="gddp-public">
 <div class="wrap">
   <header>
     <a class="back" href="/tien-ich.php#goi-ten">← Quay lại tiện ích</a><h1><?=htmlspecialchars($title,ENT_QUOTES,'UTF-8')?></h1>
-    <p class="sub">Chọn lớp, kiểm tra danh sách học sinh và bắt đầu gọi tên.</p>
+    <p class="sub">Nhập tên học sinh từ tiện ích lớp học hoặc chọn chế độ số thứ tự để bắt đầu.</p>
   </header>
 
-  <div class="picker" id="picker" role="group" aria-label="Chọn trò chơi"><a href="?game=egg" class="game-choice">🥚 Trộm trứng</a><a href="?game=ufo" class="game-choice">🛸 UFO</a><a href="/tien-ich-muc.php" class="game-choice">🐕 Mực ơi đừng dậy!</a></div>
+  <div class="picker" id="picker" role="group" aria-label="Chọn trò chơi"><a href="?game=egg" class="game-choice" <?= $game==='egg' ? 'aria-current="page"' : '' ?>>🥚 Trộm trứng</a><a href="?game=ufo" class="game-choice" <?= $game==='ufo' ? 'aria-current="page"' : '' ?>>🛸 UFO</a><a href="/tien-ich-muc.php" class="game-choice">🐕 Mực ơi đừng dậy!</a></div>
 
   <main class="game-layout"><section class="card game-arena">
     <div class="stagewrap" id="stagewrap">
@@ -57,8 +57,8 @@ header('Content-Type: text/html; charset=utf-8');
       <button type="button" class="small" id="testSound">🔊 Thử âm thanh</button>
       <button type="button" class="small" id="fs" hidden>Toàn màn hình</button>
     </div>
-    <div class="opts"><label>Nhạc nền <input id="musicVolume" type="range" min="0" max="100" step="1" value="20" aria-label="Âm lượng nhạc nền"></label><label>Hiệu ứng <input id="effectsVolume" type="range" min="0" max="100" step="1" value="55" aria-label="Âm lượng hiệu ứng"></label></div>
-    <details class="audio-credits"><summary>Nguồn âm thanh</summary><p>Tiếng gà và giọng người: Breviceps, tonsil5 (Freesound), Joseph SARDIN (BigSoundBank), CC0 1.0. Nhạc Trộm trứng: Sneaky Snitch và Monkeys Spinning Monkeys — Kevin MacLeod (incompetech.com), <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Đã cắt 30 giây, chuẩn hóa mức âm và thêm fade. <a href="https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100772" target="_blank" rel="noopener">Nguồn Sneaky Snitch</a> · <a href="https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400011" target="_blank" rel="noopener">Nguồn Monkeys Spinning Monkeys</a>. Nhạc không gian và tiếng tia hút UFO: âm thanh tổng hợp được tạo cho CDS. Lời cảm thán tiếng Việt được tổng hợp bằng Piper / VAIS-1000; <a href="https://huggingface.co/rhasspy/piper-voices/tree/main/vi/vi_VN/vais1000/medium" target="_blank" rel="noopener">nguồn mô hình và dữ liệu CC BY 4.0</a>.</p></details>
+    
+    <p class="hint">Hiệu ứng hoạt hình và âm thanh tạo trên trình duyệt, không tải học liệu học sinh lên máy chủ.</p>
     <div class="timeset">
       <div class="trow">
         <span class="tl">Thời gian chọn <output id="durOut">20 giây</output></span>
