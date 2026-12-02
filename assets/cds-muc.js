@@ -1,5 +1,5 @@
 (function(){'use strict';
-const $=id=>document.getElementById(id),E=window.CDSMucEngine,S=window.CDSMucScene,M=window.CDSMucMotion,rosters=JSON.parse($('rosterData').textContent),canvas=$('scene'),ctx=canvas.getContext('2d'),reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=id=>document.getElementById(id),E=window.CDSMucEngine,S=window.CDSMucScene,M=window.CDSMucMotion,rosters=window.GDDP_CALL_ROSTERS||JSON.parse($('rosterData').textContent),canvas=$('scene'),ctx=canvas.getContext('2d'),reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 let game=new E.Game([]),assetsReady=false,active=false,paused=false,elapsed=0,lastFrame=0,lastDraw=0,total=32000,phase='intro',lastWinner=null,visualCandidates=[],soundOn=true,lastPhase='',scenePlan=M.plan([],null),visualSeed=0,theater=false,storageWarned=false,nameChips=new Map(),lastNameWall=0;
 const sound=new window.CDSMucAudio({url:new URL('muc/dog-bark.mp3',document.currentScript.src).href,onWarning:text=>{$('audioStatus').textContent=text;},onVoiceStatus:text=>{$('voiceStatus').textContent=text;}});
 let ratio=1;
