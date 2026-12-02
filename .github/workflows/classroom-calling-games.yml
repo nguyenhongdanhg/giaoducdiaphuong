@@ -1,0 +1,30 @@
+name: Classroom calling games verification
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'public/tien-ich.php'
+      - 'public/tro-choi-goi-ten.php'
+      - 'assets/goi-ten/**'
+      - 'assets/muc/**'
+      - 'assets/cds-muc*'
+      - 'assets/js/classroom-roster.js'
+      - 'assets/css/tien-ich-refresh.css'
+      - 'tests/classroom_utilities_test.cjs'
+      - '.github/workflows/classroom-calling-games.yml'
+permissions:
+  contents: read
+jobs:
+  static-and-syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: PHP syntax
+        run: |
+          php -l public/tien-ich.php
+          php -l public/tro-choi-goi-ten.php
+      - name: JavaScript syntax
+        run: |
+          for f in assets/js/classroom-roster.js assets/goi-ten/assets.js assets/goi-ten/audio.js assets/goi-ten/games.js assets/cds-muc.js assets/cds-muc-engine.js assets/cds-muc-motion.js assets/cds-muc-scene.js assets/cds-muc-voice.js assets/cds-muc-audio.js; do node --check "$f"; done
+      - name: Game resources and regression checks
+        run: node tests/classroom_utilities_test.cjs
