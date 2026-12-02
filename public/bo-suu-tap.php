@@ -45,27 +45,8 @@ try {
 $topicFilter=(string)($_GET['chu-de']??'');$topicGroups=[];
 if($kind==='image'){
  require_once is_file(__DIR__.'/inc/digital_lessons.php')?__DIR__.'/inc/digital_lessons.php':dirname(__DIR__).'/inc/digital_lessons.php';
- $seen=[];
- foreach(digital_topics() as $topic){
-  if($grade&&(int)$topic['grade']!==$grade)continue;
-  foreach(digital_topic_lessons($topic['id']) as $entry){
-   if(($entry['renderer']??'')!=='structured')continue;
-   $base=__DIR__.'/hoclieu/'.$entry['key'];$file=$base.'/lesson.json';
-   if(!is_file($file))continue;
-   $lesson=json_decode(file_get_contents($file),true);if(!is_array($lesson))continue;
-   $images=[$lesson['hero']??[]];
-   foreach($lesson['sections']??[] as $section)foreach($section['blocks']??[] as $block)if(($block['type']??'')==='gallery')foreach($block['items']??[] as $im)$images[]=$im;
-   foreach($images as $im){
-    $p=(string)($im['path']??'');$box=$im['bbox']??[];
-    if(!preg_match('~^assets/[a-zA-Z0-9_.-]+\\.(jpg|jpeg|png|webp)$~iD',$p)||count($box)!==4||!is_file($base.'/'.$p)||empty($im['source'])||empty($im['pdf']))continue;
-    $url=$entry['asset_path'].$p;$finger=$topic['id'].'|'.$im['source'].'|'.$im['pdf'].'|'.json_encode($box);
-    if(isset($seen[$finger]))continue;$seen[$finger]=true;
-    $topicGroups[$topic['id']]=['title'=>$topic['title'],'grade'=>$topic['grade']];
-    if($topicFilter!==''&&$topicFilter!==$topic['id'])continue;
-    $items[]=['url'=>$url,'caption'=>$im['caption']??'','source'=>$im['source'],'pdf'=>$im['pdf'],'topic'=>$topic['id'],'page'=>['grade_id'=>$entry['grade'],'topic_title'=>$entry['title'],'lesson_key'=>$entry['key']]];
-   }
-  }
- }
+ require_once is_file(__DIR__.'/inc/public_images.php')?__DIR__.'/inc/public_images.php':dirname(__DIR__).'/inc/public_images.php';
+ [$items,$topicGroups]=gddp_public_images(__DIR__,$grade,$topicFilter);
 }
 
 $grades = db()->query("SELECT id, name FROM grades ORDER BY id")->fetchAll();
