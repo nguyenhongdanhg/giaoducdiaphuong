@@ -1,6 +1,6 @@
 <?php
 /** Trang tiện ích lớp học: vòng quay, rút thăm, chia nhóm, đồng hồ, bấm giờ, trí nhớ + nhạc nền tổng hợp (không bản quyền). Không ghi dữ liệu. */
-require __DIR__.'/inc/site_ui.php';
+require_once is_file(__DIR__.'/inc/site_ui.php') ? __DIR__.'/inc/site_ui.php' : dirname(__DIR__).'/inc/site_ui.php';
 header('Content-Type: text/html; charset=utf-8');
 ?>
 <!DOCTYPE html>
@@ -165,7 +165,7 @@ textarea:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(142,181
 </style>
 <link rel="stylesheet" href="/assets/css/tien-ich-refresh.css?v=20261202-1">
 </head>
-<body>
+<body class="gddp-utilities">
 <?php gddp_header('tien-ich'); ?>
 <div class="wrap">
   <div class="hero">
