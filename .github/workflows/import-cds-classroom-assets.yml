@@ -1,0 +1,32 @@
+name: One-time CDS game artwork import (feature branch only)
+on:
+  push:
+    branches: [feature/compact-utilities-calling-games]
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/compact-utilities-calling-games
+      - name: Import locally hosted game artwork and audio from the owner's CDS repository
+        shell: bash
+        run: |
+          set -euo pipefail
+          if test -f assets/goi-ten/bg_egg.webp && test -f assets/muc/sprites.webp; then
+            echo "Artwork already present; nothing to import."
+            exit 0
+          fi
+          git clone --depth=1 https://github.com/nguyenhongdanxm/cds.git "$RUNNER_TEMP/cds-game-source"
+          mkdir -p assets/goi-ten assets/muc
+          cp -a "$RUNNER_TEMP/cds-game-source/assets/goi-ten/." assets/goi-ten/
+          cp -a "$RUNNER_TEMP/cds-game-source/assets/muc/." assets/muc/
+          cp "$RUNNER_TEMP/cds-game-source"/assets/cds-muc-*.js assets/
+          cp "$RUNNER_TEMP/cds-game-source/assets/cds-muc.css" assets/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/goi-ten assets/muc assets/cds-muc-*.js assets/cds-muc.css
+          git commit -m "assets(utilities): import original locally hosted CDS calling-game artwork and audio"
+          git push origin HEAD:refs/heads/feature/compact-utilities-calling-games
