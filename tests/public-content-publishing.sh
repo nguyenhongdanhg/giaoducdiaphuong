@@ -39,7 +39,10 @@ post() {
 curl -fsS -b PHPSESSID=gddp-test-admin "$admin" | grep -F "$marker" > "$work/draft"
 curl -fsS "$public" >"$work/before"
 grep -Fq 'id="publicLessonData"' "$work/before"
-! grep -Fq "$marker" "$work/before"
+if grep -Fq "$marker" "$work/before"; then
+  echo "Draft was visible on the public page" >&2
+  exit 1
+fi
 [[ $(post editor fixture-token 1 publish) == 403 ]]
 [[ $(post admin fixture-token 1 publish) == 303 ]]
 curl -fsS "$public" >"$work/after"
