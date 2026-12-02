@@ -2,6 +2,15 @@
 require __DIR__.'/../inc/digital_lessons.php';
 if(($argv[1]??'')==='--render'){
  function e(string $value): string {return htmlspecialchars($value,ENT_QUOTES,'UTF-8');}
+ function db(): object {
+  return new class {
+   public function prepare(string $sql): self {return $this;}
+   public function query(string $sql): self {return $this;}
+   public function execute(array $params): void {}
+   public function fetch(): bool {return false;}
+   public function fetchAll(int $mode): array {return [];}
+  };
+ }
  $key=$argv[2];$entry=digital_lesson($key);
  if($entry===null){
   foreach(digital_lessons() as $draft){
@@ -27,7 +36,7 @@ foreach(digital_lessons() as $entry){
  if(($entry['renderer']??'')!=='structured'||(!$entry['enabled']&&!$draft))continue;
  if($draft)presentation_check(!$entry['enabled']&&digital_lesson($entry['key'])===null,'Editorial draft remains gated');
  presentation_check(digital_lesson_structure_valid($entry),'Lesson belongs to its source grade and topic');
- $html=shell_exec(escapeshellarg(PHP_BINARY).' -n '.escapeshellarg(__FILE__).' --render '.escapeshellarg($entry['key']));
+ $html=shell_exec(escapeshellarg(getenv('PHP_BIN') ?: PHP_BINARY).' '.escapeshellarg(__FILE__).' --render '.escapeshellarg($entry['key']));
  presentation_check(is_string($html)&&!str_contains($html,'Warning:')&&!str_contains($html,'Fatal error:'),'Clean render '.$entry['key']);
  presentation_check((bool)preg_match('/class="sl-eyebrow">LỚP [0-9]+ · \S/u',$html),'Nonempty subject heading');
  $data=json_decode(file_get_contents(__DIR__.'/../public/hoclieu/'.$entry['key'].'/lesson.json'),true);

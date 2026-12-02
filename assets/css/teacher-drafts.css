@@ -1,0 +1,13 @@
+body{margin:0;background:#edf6f3;color:#15383b;font:16px/1.55 system-ui,sans-serif}
+.td-main{width:min(54rem,calc(100% - 2rem));margin:1.5rem auto 4rem}
+.td-header{padding:1rem 0}.td-header h1{margin:.35rem 0;font-size:clamp(1.65rem,4vw,2.3rem)}
+.td-card{background:white;border:1px solid #d5e8e3;border-radius:16px;padding:clamp(.9rem,3vw,1.5rem);margin:1rem 0;min-inline-size:0}
+.td-form,.td-form label,.td-form fieldset{display:grid;gap:.55rem;min-width:0}
+.td-form{gap:1rem}.td-form fieldset{border:1px solid #cee0db;border-radius:12px;padding:.9rem;margin:0;gap:.8rem}
+.td-form fieldset legend,.td-form label{font-weight:650}.td-form input,.td-form select,.td-form textarea{box-sizing:border-box;width:100%;min-width:0;border:1px solid #a5c3bb;border-radius:8px;padding:.55rem;font:inherit;color:inherit;background:#fff}
+.td-form textarea{resize:vertical}.td-form label.td-check{display:flex;align-items:center;gap:.5rem}.td-check input{width:auto}
+.td-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem}.td-actions a,.td-card a{color:#075a50}
+.td-button,.td-form button{justify-self:start;background:#0a695e;color:white!important;border:0;border-radius:10px;padding:.65rem 1rem;font:inherit;font-weight:650;text-decoration:none;cursor:pointer}
+.td-columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1rem}
+.td-error,.td-status{padding:.7rem 1rem;border-radius:8px;background:#ffeadb}.td-status{background:#d7eee2}
+.td-card h2,.td-card p{margin:.2rem 0}.td-card details{padding:.5rem 0}.td-excerpt{white-space:pre-wrap;overflow-wrap:anywhere}.td-hint{font-size:.875rem;color:#425f5b}
