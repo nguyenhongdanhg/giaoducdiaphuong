@@ -7,65 +7,14 @@ $kind=(string)($_GET['loai']??'image');if(!in_array($kind,['image','video','audi
 $grade = isset($_GET['lop']) ? (int)$_GET['lop'] : 0;
 $bookId = isset($_GET['book']) ? (int)$_GET['book'] : 0;
 
-// Gom toàn bộ ảnh nằm trong nội dung các bài (khối image + gallery) và ảnh tải lên ở thư viện media
-$sql = "SELECT p.id, p.book_id, p.page_no, p.title AS topic_title, p.content, b.title AS book_title, b.source_type, b.grade_id, g.name AS grade_name
-        FROM pages p
-        JOIN books b ON b.id = p.book_id
-        LEFT JOIN grades g ON g.id = b.grade_id
-        WHERE b.status IN ('da_duyet','da_xuat_ban') AND COALESCE(p.needs_review,0)=0";
-$params = [];
-if ($grade) { $sql .= " AND b.grade_id = ?"; $params[] = $grade; }
-if ($bookId) { $sql .= " AND p.book_id = ?"; $params[] = $bookId; }
-$sql .= " ORDER BY b.grade_id, b.title, p.page_no";
-$rows=[];if($kind!=='image'){ $st = db()->prepare($sql); $st->execute($params); $rows = $st->fetchAll(); }
-
-$items = [];
-foreach ($rows as $r) {
-    if(($r['source_type']??'')==='hop_nhat')$r['book_title']=gddp_compilation_title((int)$r['grade_id']);
-    $blocks = json_decode((string)$r['content'], true);
-    if (!is_array($blocks)) continue;
-    foreach ($blocks as $b) {
-        $type = $b['type'] ?? '';
-        if ($type === $kind && trim((string)($b['url'] ?? '')) !== '') {
-            $items[] = ['url' => $b['url'], 'caption' => $b['caption'] ?? '', 'page' => $r];
-        } elseif ($type === 'gallery' || $type === 'media_row') {
-            foreach ((array)($b['items'] ?? []) as $it) {
-                if (($it['type']??'image')!==$kind || trim((string)($it['url'] ?? '')) === '') continue;
-                $items[] = ['url' => $it['url'], 'caption' => $it['caption'] ?? ($b['caption'] ?? ''), 'page' => $r];
-            }
-        }
-    }
-}
-
-$uploaded = [];
-try {
-    // Images are exclusively taken from structured merged lessons.
-} catch (PDOException $ex) {}
-
-$topicFilter=(string)($_GET['chu-de']??'');$topicGroups=[];
-if($kind==='image'){
- require_once is_file(__DIR__.'/inc/digital_lessons.php')?__DIR__.'/inc/digital_lessons.php':dirname(__DIR__).'/inc/digital_lessons.php';
- $seen=[];
- foreach(digital_topics() as $topic){
-  if($grade&&(int)$topic['grade']!==$grade)continue;
-  foreach(digital_topic_lessons($topic['id']) as $entry){
-   if(($entry['renderer']??'')!=='structured')continue;
-   $base=__DIR__.'/hoclieu/'.$entry['key'];$file=$base.'/lesson.json';
-   if(!is_file($file))continue;
-   $lesson=json_decode(file_get_contents($file),true);if(!is_array($lesson))continue;
-   $images=[$lesson['hero']??[]];
-   foreach($lesson['sections']??[] as $section)foreach($section['blocks']??[] as $block)if(($block['type']??'')==='gallery')foreach($block['items']??[] as $im)$images[]=$im;
-   foreach($images as $im){
-    $p=(string)($im['path']??'');$box=$im['bbox']??[];
-    if(!preg_match('~^assets/[a-zA-Z0-9_.-]+\\.(jpg|jpeg|png|webp)$~iD',$p)||count($box)!==4||!is_file($base.'/'.$p)||empty($im['source'])||empty($im['pdf']))continue;
-    $url=$entry['asset_path'].$p;$finger=$topic['id'].'|'.$im['source'].'|'.$im['pdf'].'|'.json_encode($box);
-    if(isset($seen[$finger]))continue;$seen[$finger]=true;
-    $topicGroups[$topic['id']]=['title'=>$topic['title'],'grade'=>$topic['grade']];
-    if($topicFilter!==''&&$topicFilter!==$topic['id'])continue;
-    $items[]=['url'=>$url,'caption'=>$im['caption']??'','source'=>$im['source'],'pdf'=>$im['pdf'],'topic'=>$topic['id'],'page'=>['grade_id'=>$entry['grade'],'topic_title'=>$entry['title'],'lesson_key'=>$entry['key']]];
-   }
-  }
- }
+require_once (is_file(__DIR__.'/inc/public_media.php') ? __DIR__ : dirname(__DIR__)).'/inc/public_media.php';
+$topicFilter = (string)($_GET['chu-de'] ?? '');
+$topicGroups = [];
+if ($kind === 'image') {
+    require_once (is_file(__DIR__.'/inc/public_images.php') ? __DIR__ : dirname(__DIR__)).'/inc/public_images.php';
+    [$items, $topicGroups] = gddp_public_images(__DIR__, $grade, $topicFilter);
+} else {
+    $items = gddp_public_media($kind, $grade, $bookId);
 }
 
 $grades = db()->query("SELECT id, name FROM grades ORDER BY id")->fetchAll();
@@ -111,15 +60,15 @@ $grades = db()->query("SELECT id, name FROM grades ORDER BY id")->fetchAll();
     <p style="margin:10px 0 0;color:var(--muted);font-size:.9rem">Đang lọc theo một sách — <a href="?loai=<?= e($kind) ?>&amp;lop=<?= $grade ?>" style="color:var(--blue)">bỏ lọc sách</a></p>
   <?php endif; ?>
 
-  <?php if (!$items && !$uploaded): ?>
+  <?php if (!$items): ?>
     <div class="gal-empty">Chưa có tư liệu nào trong phạm vi này.</div>
   <?php endif; ?>
 
   <div class="gal-grid">
-    <?php  $lastTopic=null;foreach ($items as $it): $pg = $it['page']; if(!preg_match('~^(https?://|/(?!/))~i',(string)$it['url']))continue; ?>
+    <?php  $lastTopic=null;foreach ($items as $it): $pg = $it['page']; ?>
       <?php if($kind==='image'&&$lastTopic!==$it['topic']):$lastTopic=$it['topic'];$t=$topicGroups[$lastTopic];?><h2 class="gal-topic">Lớp <?= (int)$t['grade'] ?> · <?= e($t['title']) ?></h2><?php endif;?>
       <figure class="gal-card">
-        <?php if($kind==='audio'):?><audio controls preload="none" src="<?= e($it['url']) ?>"></audio><?php elseif($kind==='video'):?><?php if(preg_match('~\\.(mp4|webm)(?:[?#]|$)~i',$it['url'])):?><video controls preload="none" style="width:100%" src="<?= e($it['url']) ?>"></video><?php elseif(preg_match('~^https?://~i',$it['url'])):?><a href="<?= e($it['url']) ?>" target="_blank" rel="noopener noreferrer">Xem video nguồn</a><?php endif;?><?php else:?><img class="media-zoom" src="<?= e($it['url']) ?>" alt="<?= e($it['caption']) ?>" loading="lazy"
+        <?php if($kind==='audio'):?><audio controls preload="none" src="<?= e($it['url']) ?>"></audio><?php elseif($kind==='video'):?><?php if(preg_match('~\.(mp4|webm)(?:[?#]|$)~i',$it['url'])):?><video controls preload="none" style="width:100%" src="<?= e($it['url']) ?>"></video><?php elseif(preg_match('~^https?://~i',$it['url'])):?><a href="<?= e($it['url']) ?>" target="_blank" rel="noopener noreferrer">Xem video nguồn</a><?php endif;?><?php else:?><img class="media-zoom" src="<?= e($it['url']) ?>" alt="<?= e($it['caption']) ?>" loading="lazy"
              data-caption="<?= e($it['caption']) ?>" data-full="<?= e($it['url']) ?>"><?php endif;?>
         <figcaption class="gal-meta">
           <b><?= e($it['caption'] !== '' ? $it['caption'] : 'Hình minh hoạ') ?></b>

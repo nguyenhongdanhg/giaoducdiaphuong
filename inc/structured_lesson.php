@@ -2,11 +2,14 @@
 require_once __DIR__.'/site_ui.php';
 require_once __DIR__.'/reconciliation.php';
 
-/** Shared, source-linked digital lesson renderer. Called after registry validation. */
-$file=dirname(__DIR__).'/hoclieu/'.$key.'/lesson.json';
-if(!is_file($file))$file=dirname(__DIR__).'/public/hoclieu/'.$key.'/lesson.json';
-$lesson=is_file($file)?json_decode(file_get_contents($file),true):null;
-if(!$lesson){http_response_code(503);exit('Bài học chưa sẵn sàng.');}
+require_once __DIR__.'/public_lesson_edits.php';
+
+$source = gddp_lesson_source($key);
+if (!$source) {
+    http_response_code(503);
+    exit('Bài học chưa sẵn sàng.');
+}
+$lesson = gddp_lesson_public_data($key, $source);
 $presentationConfig=json_decode(file_get_contents(__DIR__.'/lessons/presentation.json'),true);
 $profileName=(int)$lesson['grade']<=2?'early_primary':((int)$lesson['grade']<=5?'primary':'secondary');
 $profile=$presentationConfig['profiles'][$profileName];$presentation=$presentationConfig['stages'];
@@ -24,7 +27,8 @@ $navigation['submissionPanel']=$presentation['submissionPanel'];
 if($mediaLinks)$navigation['media']=['label'=>'Hình ảnh và học liệu','icon'=>'book','color'=>'teal'];
 $navigation['nguon']=$presentation['nguon'];
 $firstSection=$orderedSections[0]['id']??'luyen-tap';
-$mapData=json_decode(file_get_contents((is_file(dirname(__DIR__).'/data/map-places.json')?dirname(__DIR__):dirname(__DIR__).'/public').'/data/map-places.json'),true);
+require_once __DIR__.'/public_map_places.php';
+$mapData=gddp_map_places();
 $hasMap=(bool)array_filter($mapData['places']??[],fn($p)=>in_array($key,$p['lessons']??[],true));
 if($hasMap){$sourceStage=$navigation['nguon'];unset($navigation['nguon']);$navigation['bando']=['label'=>'Kết nối địa phương','icon'=>'leaf','color'=>'teal'];$navigation['nguon']=$sourceStage;}
 
