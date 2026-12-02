@@ -1,626 +1,1619 @@
 {
-  "updated": "2025-10-01",
-  "source": "Báo Tuyên Quang / ONECMS",
+  "updated": "2026-12-02",
   "rows": [
     {
       "name": "Phường An Tường",
       "secretary": "Nguyễn Đình Trung",
-      "chair": "Đỗ Đình Đạt"
+      "secretarySource": {
+        "url": "https://antuong.tuyenquang.gov.vn/vi/tin-bai/dang-uy-phuong-an-tuong-so-ket-cong-tac-6-thang-dau-nam-2026?id=241945&type=NEWS",
+        "date": "2026-07-10"
+      },
+      "chair": "Đỗ Đình Đạt",
+      "chairSource": {
+        "url": "https://antuong.tuyenquang.gov.vn/vi/tin-bai/ubnd-phuong-an-tuong-hop-phien-thuong-ky-thang-9-nam-2026?id=259627&type=NEWS",
+        "date": "2026-09-23"
+      }
     },
     {
       "name": "Xã Bạch Đích",
       "secretary": "Hoàng Anh Tuấn",
-      "chair": "Vi Trung Viết"
+      "secretarySource": {
+        "url": "https://bachdich.tuyenquang.gov.vn/vi?id=home",
+        "date": "2026-09-07"
+      },
+      "chair": "Vi Trung Viết",
+      "chairSource": {
+        "url": "https://bachdich.tuyenquang.gov.vn/vi/tin-bai/bach-dich-to-chuc-hop-lanh-dao-ubnd-xa-thang-8-nam-2026?id=255739&type=NEWS",
+        "date": "2026-09-07"
+      }
     },
     {
       "name": "Xã Bạch Ngọc",
       "secretary": "Thiều Văn Bốn",
-      "chair": "Phạm Tiến Duật"
+      "secretarySource": {
+        "url": "https://bachngoc.tuyenquang.gov.vn/vi/tin-bai/xa-bach-ngoc-cong-bo-cac-quyet-dinh-sap-xep-to-chuc-lai-cac-co-so-giao-duc-tren-dia-ban?id=251882&type=NEWS",
+        "date": "2026-08-19"
+      },
+      "chair": "Phạm Tiến Duật",
+      "chairSource": {
+        "url": "https://bachngoc.tuyenquang.gov.vn/vi/tin-bai/xa-bach-ngoc-trien-khai-cong-tac-tuyen-chon-va-goi-cong-dan-nhap-ngu-nam-2027?id=259233&type=NEWS",
+        "date": "2026-09-22"
+      }
     },
     {
       "name": "Xã Bạch Xa",
       "secretary": "Tống Xuân Quang",
-      "chair": "Đoàn Cải Lương"
+      "secretarySource": {
+        "url": "https://bachxa.tuyenquang.gov.vn/vi/tin-bai/xa-bach-xa-to-chuc-hoi-nghi-cong-bo-cac-nghi-quyet-quyet-dinh-ve-sap-xep-to-chuc-lai-thon-va-chi-bo-co-so?id=239496&type=NEWS",
+        "date": "2026-06-29"
+      },
+      "chair": "Đoàn Cải Lương",
+      "chairSource": {
+        "url": "https://bachxa.tuyenquang.gov.vn/vi/tin-bai/xa-bach-xa-to-chuc-hoi-nghi-cong-bo-cac-nghi-quyet-quyet-dinh-ve-sap-xep-to-chuc-lai-thon-va-chi-bo-co-so?id=239496&type=NEWS",
+        "date": "2026-06-29"
+      }
     },
     {
       "name": "Xã Bản Máy",
       "secretary": "Lù Văn Chung",
-      "chair": "Nguyễn Quang Duẩn"
+      "secretarySource": {
+        "url": "https://banmay.tuyenquang.gov.vn/vi/tin-bai/hoi-nghi-lan-thu-muoi-ba-ban-chap-hanh-dang-bo-xa-ban-may-khoa-i-nhiem-ky-2025-2030-mo-rong?id=259932&type=NEWS",
+        "date": "2026-09-25"
+      },
+      "chair": "Vương Văn Thắng",
+      "chairSource": {
+        "url": "https://banmay.tuyenquang.gov.vn/vi/tin-bai/hoi-nghi-lan-thu-muoi-ba-ban-chap-hanh-dang-bo-xa-ban-may-khoa-i-nhiem-ky-2025-2030-mo-rong?id=259932&type=NEWS",
+        "date": "2026-09-25"
+      }
     },
     {
       "name": "Xã Bắc Mê",
       "secretary": "Phạm Thị Hồng Yên",
-      "chair": "Lý Hải Vĩnh"
+      "secretarySource": {
+        "url": "https://btgdv.tuyenquang.gov.vn/tin/van-phong-thong-tin-tong-hop/dang-uy-xa-bac-me-nang-cao-hieu-qua-doi-thoai-thang-nghe-dan-noi-cung-co-niem",
+        "date": "2026-10-11"
+      },
+      "chair": "Lý Hải Vĩnh",
+      "chairSource": {
+        "url": "https://btgdv.tuyenquang.gov.vn/tin/van-phong-thong-tin-tong-hop/dang-uy-xa-bac-me-nang-cao-hieu-qua-doi-thoai-thang-nghe-dan-noi-cung-co-niem",
+        "date": "2026-10-11"
+      }
     },
     {
       "name": "Xã Bắc Quang",
       "secretary": "Phan Ngọc Hiệp",
-      "chair": "Hà Mạnh Thắng"
+      "secretarySource": {
+        "url": "https://bacquang.tuyenquang.gov.vn/vi/tin-bai/hoi-nghi-tiep-xuc-cu-tri-chuyen-de-ve-thuc-trang-o-nhiem-moi-truong-va-tinh-hinh-xu-ly-chat-thai-tren-dia-ban-xa?id=259551&type=NEWS",
+        "date": "2026-09-23"
+      },
+      "chair": "Trần Minh Hữu",
+      "chairSource": {
+        "url": "https://bacquang.tuyenquang.gov.vn/vi/tin-bai/hoi-nghi-tiep-xuc-cu-tri-chuyen-de-ve-thuc-trang-o-nhiem-moi-truong-va-tinh-hinh-xu-ly-chat-thai-tren-dia-ban-xa?id=259551&type=NEWS",
+        "date": "2026-09-23"
+      }
     },
     {
       "name": "Xã Bằng Hành",
       "secretary": "Lý Hồng Quang",
-      "chair": "Nguyễn Bá Tuấn"
+      "secretarySource": {
+        "url": "https://banghanh.tuyenquang.gov.vn/vi/tin-bai/xa-bang-hanh-tham-du-hoi-nghi-tong-ket-nam-hoc-2025-2026-trien-khai-nhiem-vu-nam-hoc-2026-2027?id=253508&type=NEWS",
+        "date": "2026-08-25"
+      },
+      "chair": "Nguyễn Bá Tuấn",
+      "chairSource": {
+        "url": "https://banghanh.tuyenquang.gov.vn/vi/tin-bai/bang-hanh-to-chuc-tap-huan-ra-soat-ho-ngheo-ho-can-ngheo-nam-2026?id=259523&type=NEWS",
+        "date": "2026-09-23"
+      }
     },
     {
       "name": "Xã Bằng Lang",
-      "secretary": "Tăng Trung In",
-      "chair": "Nguyễn Thị Túc"
+      "secretary": "Nguyễn Anh Đức",
+      "secretarySource": {
+        "url": "https://dongyen.tuyenquang.gov.vn/vi/tin-bai/doan-cong-tac-xa-bang-lang-tham-quan-hoc-tap-cac-mo-hinh-phat-trien-kinh-te-tai-xa-dong-yen?id=223792&type=NEWS",
+        "date": "2026-04-16"
+      },
+      "chair": "Nguyễn Thị Túc",
+      "chairSource": {
+        "url": "https://dongyen.tuyenquang.gov.vn/vi/tin-bai/doan-cong-tac-xa-bang-lang-tham-quan-hoc-tap-cac-mo-hinh-phat-trien-kinh-te-tai-xa-dong-yen?id=223792&type=NEWS",
+        "date": "2026-04-16"
+      }
     },
     {
       "name": "Xã Bình An",
       "secretary": "Trịnh Văn Năm",
-      "chair": "Ma Văn Lâm"
+      "secretarySource": {
+        "url": "https://binhan.tuyenquang.gov.vn/vi/tin-bai/xa-binh-an-cong-bo-cac-quyet-dinh-sap-xep-to-chuc-dang-va-cong-tac-can-bo-tai-cac-co-so-giao-duc?id=253960&type=NEWS",
+        "date": "2026-08-27"
+      },
+      "chair": "Ma Văn Lâm",
+      "chairSource": {
+        "url": "https://binhan.tuyenquang.gov.vn/vi/tin-bai/xa-binh-an-cong-bo-cac-quyet-dinh-sap-xep-to-chuc-dang-va-cong-tac-can-bo-tai-cac-co-so-giao-duc?id=253960&type=NEWS",
+        "date": "2026-08-27"
+      }
     },
     {
       "name": "Xã Bình Ca",
       "secretary": "Dương Văn Hòa",
-      "chair": "Lưu Thị Lan Hương"
+      "secretarySource": {
+        "url": "https://binhca.tuyenquang.gov.vn/vi/tin-bai/dang-uy-xa-binh-ca-to-chuc-cac-hoi-nghi-nghien-cuu-hoc-tap-quan-triet-cac-van-ban-cua-dang?id=259689&type=NEWS",
+        "date": "2026-09-24"
+      },
+      "chair": "Lưu Thị Lan Hương",
+      "chairSource": {
+        "url": "https://binhca.tuyenquang.gov.vn/vi/tin-bai/le-trao-tang-truy-tang-huy-hieu-dang-dot-195-va-dot-029-nam-2026?id=253989&type=NEWS",
+        "date": "2026-08-27"
+      }
     },
     {
       "name": "Phường Bình Thuận",
       "secretary": "Phạm Thị Kiều Trang",
-      "chair": "Nguyễn Hồng Quân"
+      "secretarySource": {
+        "url": "https://binhthuan.tuyenquang.gov.vn/vi/tin-bai/lung-linh-dem-hoi-den-trung-thu-phuong-binh-thuan?id=257285&type=NEWS",
+        "date": "2026-09-13"
+      },
+      "chair": "Nguyễn Hồng Quân",
+      "chairSource": {
+        "url": "https://binhthuan.tuyenquang.gov.vn/vi/tin-bai/lung-linh-dem-hoi-den-trung-thu-phuong-binh-thuan?id=257285&type=NEWS",
+        "date": "2026-09-13"
+      }
     },
     {
       "name": "Xã Bình Xa",
       "secretary": "Ma Văn Giáo",
-      "chair": "Trần Danh Tuyên"
+      "secretarySource": {
+        "url": "https://binhxa.tuyenquang.gov.vn/vi/tin-bai/xa-binh-xa-1-nam-thuc-hien-sap-xep-to-chuc-bo-may-van-hanh-mo-hinh-chinh-quyen-dia-phuong-2-cap?id=240057&type=NEWS",
+        "date": "2026-07-02"
+      },
+      "chair": "Trần Danh Tuyên",
+      "chairSource": {
+        "url": "https://binhxa.tuyenquang.gov.vn/vi/tin-bai/xa-binh-xa-1-nam-thuc-hien-sap-xep-to-chuc-bo-may-van-hanh-mo-hinh-chinh-quyen-dia-phuong-2-cap?id=240057&type=NEWS",
+        "date": "2026-07-02"
+      }
     },
     {
       "name": "Xã Cán Tỷ",
       "secretary": "Phạm Ngọc Pha",
-      "chair": "Vi Ngọc Tình"
+      "secretarySource": {
+        "url": "https://canty.tuyenquang.gov.vn/vi/tin-bai/dang-uy-xa-can-ty-to-chuc-hoi-nghi-trien-khai-cac-van-ban-ve-sap-xep-thon-va-che-do-chinh-sach-doi-voi-nguoi-hoat-dong-khong-chuyen-trach-o-cap-xa-thon?id=232793&type=NEWS",
+        "date": "2026-06-01"
+      },
+      "chair": "Vi Ngọc Tình",
+      "chairSource": {
+        "url": "https://btgdv.tuyenquang.gov.vn/tin/van-phong-thong-tin-tong-hop/can-ty-ban-giao-nhiem-vu-tham-muu-cong-tac-dan-van",
+        "date": "2026-08-27"
+      }
     },
     {
       "name": "Xã Cao Bồ",
       "secretary": "Nguyễn Văn Châu",
-      "chair": "Nguyễn Văn Dương"
+      "secretarySource": {
+        "url": "https://caobo.tuyenquang.gov.vn/vi/tin-bai/cao-bo-trien-khai-ho-tro-von-sinh-ke-cho-05-nhom-tuong-tro-von-thuoc-du-an-c4g?id=258763&type=NEWS",
+        "date": "2026-09-20"
+      },
+      "chair": "Nguyễn Văn Dương",
+      "chairSource": {
+        "url": "https://caobo.tuyenquang.gov.vn/vi/tin-bai/cao-bo-trien-khai-ho-tro-von-sinh-ke-cho-05-nhom-tuong-tro-von-thuoc-du-an-c4g?id=258763&type=NEWS",
+        "date": "2026-09-20"
+      }
     },
     {
       "name": "Xã Chiêm Hóa",
-      "secretary": "Lý Đỗ Thành Quang",
-      "chair": "Lý Đỗ Thành Quang"
+      "secretary": "Vũ Quang Thắng",
+      "secretarySource": {
+        "url": "https://chiemhoa.gov.vn/tin-tuc-su-kien/dai-bieu-quoc-hoi-va-hoi-dong-nhan-dan-cac-cap/hdnd-xa-chiem-hoa-to-chuc-ky-hop-chuyen-de-lan-thu-hai-khoa-ii-nhiem-ky-2026-2031%21-14186.html",
+        "date": "2026-09-14"
+      },
+      "chair": "Lý Đỗ Thành Quang",
+      "chairSource": {
+        "url": "https://chiemhoa.gov.vn/chinh-tri/ubnd-xa-chiem-hoa-hop-thuong-ky-thang-11-trien-khai-nhiem-vu-trong-tam-thang-12-va-nam-2027%21-14458.html",
+        "date": "2026-11-26"
+      }
     },
     {
       "name": "Xã Côn Lôn",
       "secretary": "Nguyễn Trọng Đoan",
-      "chair": "Hoàng Văn Hiếu"
+      "secretarySource": {
+        "url": "https://conlon.tuyenquang.gov.vn/vi/tin-bai/hoi-nghi-thuong-ky-ubnd-xa-con-lon-thang-5-nam-2026-trien-khai-nhieu-nhiem-vu-trong-tam-phat-trien-kinh-te?id=233892&type=NEWS",
+        "date": "2026-06-05"
+      },
+      "chair": "Hoàng Văn Hiếu",
+      "chairSource": {
+        "url": "https://conlon.tuyenquang.gov.vn/vi/tin-bai/hoi-nghi-thuong-ky-ubnd-xa-con-lon-thang-5-nam-2026-trien-khai-nhieu-nhiem-vu-trong-tam-phat-trien-kinh-te?id=233892&type=NEWS",
+        "date": "2026-06-05"
+      }
     },
     {
       "name": "Xã Du Già",
       "secretary": "Sính Phái Chơ",
-      "chair": "Nguyễn Đình Phúc"
+      "secretarySource": {
+        "url": "https://dugia.tuyenquang.gov.vn/vi/tin-bai/xa-du-gia-to-chuc-hoi-nghi-tong-ket-thi-hanh-phap-luat-ve-quoc-phong-dan-quan-tu-ve-va-giao-duc-quoc-phong-an-ninh?id=245257&type=NEWS",
+        "date": "2026-07-23"
+      },
+      "chair": "Nguyễn Đình Phúc",
+      "chairSource": {
+        "url": "https://dugia.tuyenquang.gov.vn/vi/tin-bai/chi-doan-bhxh-tinh-tang-15-bo-may-tinh-cho-truong-ptdtbt-thcs-du-gia?id=259176&type=NEWS",
+        "date": "2026-09-22"
+      }
     },
     {
       "name": "Xã Đồng Tâm",
       "secretary": "Thèn Văn Quân",
-      "chair": "Lục Hải Xuyến"
+      "secretarySource": {
+        "url": "https://dongtam.tuyenquang.gov.vn/vi/tin-bai/xa-dong-tam-khoi-cong-cong-trinh-nang-cap-tuyen-duong-tu-cong-cho-den-truong-mam-non-dong-tam?id=258602&type=NEWS",
+        "date": "2026-09-18"
+      },
+      "chair": "Lục Hải Xuyến",
+      "chairSource": {
+        "url": "https://dongtam.tuyenquang.gov.vn/vi/tin-bai/uy-ban-nhan-dan-xa-dong-tam-to-chuc-hoi-nghi-thanh-vien-ubnd-xa-mo-rong?id=258932&type=NEWS",
+        "date": "2026-09-21"
+      }
     },
     {
       "name": "Xã Đông Thọ",
       "secretary": "Phạm Hữu Tân",
-      "chair": "Nguyễn Thanh Tùng"
+      "secretarySource": {
+        "url": "https://dongtho.tuyenquang.gov.vn/vi/tin-bai/xa-dong-tho-to-chuc-le-tong-ket-nam-hoc-2025-2026-trien-khai-nhiem-vu-nam-hoc-2026-2027?id=254458&type=NEWS",
+        "date": "2026-08-28"
+      },
+      "chair": "Nguyễn Thanh Tùng",
+      "chairSource": {
+        "url": "https://dongtho.tuyenquang.gov.vn/vi/tin-bai/xa-dong-tho-to-chuc-le-tong-ket-nam-hoc-2025-2026-trien-khai-nhiem-vu-nam-hoc-2026-2027?id=254458&type=NEWS",
+        "date": "2026-08-28"
+      }
     },
     {
       "name": "Xã Đồng Văn",
       "secretary": "Nguyễn Tiến Dũng",
-      "chair": "Phạm Đức Nam"
+      "secretarySource": {
+        "url": "https://dongvan.tuyenquang.gov.vn/vi/tin-bai/hoi-nghi-ban-giai-phap-nang-cao-chat-luong-giao-duc-nam-hoc-2026-2027?id=256978&type=NEWS",
+        "date": "2026-09-10"
+      },
+      "chair": "Phạm Đức Nam",
+      "chairSource": {
+        "url": "https://dongvan.tuyenquang.gov.vn/vi/tin-bai/xa-dong-van-to-chuc-phien-hop-ubnd-xa-thang-82026?id=253410&type=NEWS",
+        "date": "2026-08-25"
+      }
     },
     {
       "name": "Xã Đồng Yên",
       "secretary": "Phạm Hồng Thanh",
-      "chair": "Nguyễn Thành Chung"
+      "secretarySource": {
+        "url": "https://dongyen.tuyenquang.gov.vn/vi/tin-bai/xa-dong-yen-danh-gia-ket-qua-thuc-hien-nhiem-vu-9-thang-va-trien-khai-nhiem-vu-3-tang-cuoi-nam-2026?id=259556&type=NEWS",
+        "date": "2026-09-23"
+      },
+      "chair": "Nguyễn Thành Chung",
+      "chairSource": {
+        "url": "https://dongyen.tuyenquang.gov.vn/vi/tin-bai/xa-dong-yen-danh-gia-ket-qua-thuc-hien-nhiem-vu-9-thang-va-trien-khai-nhiem-vu-3-tang-cuoi-nam-2026?id=259556&type=NEWS",
+        "date": "2026-09-23"
+      }
     },
     {
       "name": "Xã Đường Hồng",
       "secretary": "Trần Mạnh Tuyên",
-      "chair": "Đỗ Việt Dũng"
+      "secretarySource": {
+        "url": "https://dongyen.tuyenquang.gov.vn/vi/tin-bai/doan-dai-bieu-xa-dong-yen-tham-quan-hoc-tap-mo-hinh-phat-trien-kinh-te-tai-xa-duong-hong?id=221731&type=NEWS",
+        "date": "2026-04-08"
+      },
+      "chair": "Đỗ Việt Dũng",
+      "chairSource": {
+        "url": "https://congan.tuyenquang.gov.vn/vi/tin-bai/tu-hao-khi-nhung-hy-sinh-tham-lang-duoc-hoa-thanh-sao-vang-tren-vai-ao?id=234718&type=NEWS",
+        "date": "2026-06-09"
+      }
     },
     {
       "name": "Xã Đường Thượng",
       "secretary": "Nguyễn Đình Duẩn",
-      "chair": "Lê Hoàng Giang"
+      "secretarySource": {
+        "url": "https://duongthuong.tuyenquang.gov.vn/vi/tin-bai/dang-uy-xa-duong-thuong-to-chuc-hoi-nghi-ban-chap-hanh-dang-bo-xa-lan-thu-muoi-mot-mo-rong-khoa-i-nhiem-ky-2025-2030?id=257779&type=NEWS",
+        "date": "2026-09-15"
+      },
+      "chair": "Lê Hoàng Giang",
+      "chairSource": {
+        "url": "https://duongthuong.tuyenquang.gov.vn/vi/tin-bai/ubnd-xa-duong-thuong-to-chuc-cong-bo-quyet-dinh-ve-cong-tac-can-bo?id=232785&type=NEWS",
+        "date": "2026-06-01"
+      }
     },
     {
       "name": "Xã Giáp Trung",
-      "secretary": "Bồn Văn Quốc",
-      "chair": "Vũ Văn Hường"
+      "secretary": "Mai Ngọc Quỳnh",
+      "secretarySource": {
+        "url": "https://giaptrung.tuyenquang.gov.vn/vi/tin-bai/hoi-nghi-cong-bo-cac-quyet-dinh-ve-to-chuc-bo-may-can-bo-sau-sap-xep-cac-don-vi-truong-hoc-tren-dia-ban-xa-giap-trung?id=251936&type=NEWS",
+        "date": "2026-08-19"
+      },
+      "chair": "Trần Đức Nghĩa",
+      "chairSource": {
+        "url": "https://giaptrung.tuyenquang.gov.vn/vi/tin-bai/hoi-nghi-cong-bo-cac-quyet-dinh-ve-to-chuc-bo-may-can-bo-sau-sap-xep-cac-don-vi-truong-hoc-tren-dia-ban-xa-giap-trung?id=251936&type=NEWS",
+        "date": "2026-08-19"
+      }
     },
     {
       "name": "Phường Hà Giang 1",
       "secretary": "Nguyễn Danh Hùng",
-      "chair": "Trần Song Hà"
+      "secretarySource": {
+        "url": "https://hagiang1.tuyenquang.gov.vn/vi/tin-tuc-164?id=13496",
+        "date": "2026-09-15"
+      },
+      "chair": "Trần Song Hà",
+      "chairSource": {
+        "url": "https://hagiang1.tuyenquang.gov.vn/vi/tin-tuc-164?id=13496",
+        "date": "2026-09-15"
+      }
     },
     {
       "name": "Phường Hà Giang 2",
       "secretary": "Vàng Seo Cón",
-      "chair": "Hà Minh Mẫn"
+      "secretarySource": {
+        "url": "https://hagiang2.tuyenquang.gov.vn/vi/tin-bai/ban-thuong-vu-dang-uy-phuong-ha-giang-2-hop-thuong-ky-thang-8?id=256884&type=NEWS",
+        "date": "2026-09-10"
+      },
+      "chair": "Hà Minh Mẫn",
+      "chairSource": {
+        "url": "https://hagiang2.tuyenquang.gov.vn/vi/tin-bai/ban-thuong-vu-dang-uy-phuong-ha-giang-2-hop-thuong-ky-thang-8?id=256884&type=NEWS",
+        "date": "2026-09-10"
+      }
     },
     {
       "name": "Xã Hàm Yên",
       "secretary": "Mai Hồng Hà",
-      "chair": "Đỗ Văn Hòa"
+      "secretarySource": {
+        "url": "https://hamyen.tuyenquang.gov.vn/vi/tin-bai/lanh-dao-xa-ham-yen-dang-huong-tri-an-cac-anh-hung-liet-si?id=245434&type=NEWS",
+        "date": "2026-07-24"
+      },
+      "chair": "Đỗ Văn Hòa",
+      "chairSource": {
+        "url": "https://hamyen.tuyenquang.gov.vn/vi/tin-bai/lanh-dao-xa-ham-yen-dang-huong-tri-an-cac-anh-hung-liet-si?id=245434&type=NEWS",
+        "date": "2026-07-24"
+      }
     },
     {
       "name": "Xã Hòa An",
       "secretary": "Trần Văn Tuyên",
-      "chair": "Đỗ Văn Hiếu"
+      "secretarySource": {
+        "url": "https://hoaan.tuyenquang.gov.vn/vi/tin-bai/hoa-an-cong-bo-cac-quyet-dinh-ve-cong-tac-can-bo?id=239267&type=NEWS",
+        "date": "2026-06-29"
+      },
+      "chair": "Đỗ Văn Hiếu",
+      "chairSource": {
+        "url": "https://hoaan.tuyenquang.gov.vn/vi/tin-bai/hoa-an-cong-bo-cac-quyet-dinh-ve-cong-tac-can-bo?id=239267&type=NEWS",
+        "date": "2026-06-29"
+      }
     },
     {
       "name": "Xã Hoàng Su Phì",
       "secretary": "Vàng Đình Chiến",
-      "chair": "Vương Văn Thắng"
+      "secretarySource": {
+        "url": "https://hoangsuphi.tuyenquang.gov.vn/vi/tin-bai/hdnd-xa-hoang-su-phi-to-chuc-ky-hop-thu-tu-ky-hop-chuyen-de-khoa-ii-nhiem-ky-2026-2031?id=259881&type=NEWS",
+        "date": "2026-09-25"
+      },
+      "chair": "Nguyễn Quang Duẩn",
+      "chairSource": {
+        "url": "https://hoangsuphi.tuyenquang.gov.vn/vi/tin-bai/hdnd-xa-hoang-su-phi-to-chuc-ky-hop-thu-tu-ky-hop-chuyen-de-khoa-ii-nhiem-ky-2026-2031?id=259881&type=NEWS",
+        "date": "2026-09-25"
+      }
     },
     {
       "name": "Xã Hồ Thầu",
       "secretary": "Lý Chòi Nhàn",
-      "chair": "Hoàng Xuân Hòa"
+      "secretarySource": {
+        "url": "https://hothau.tuyenquang.gov.vn/vi/tin-tuc-su-kien-89?id=14902",
+        "date": "2026-07-07"
+      },
+      "chair": "Hoàng Xuân Hòa",
+      "chairSource": {
+        "url": "https://hothau.tuyenquang.gov.vn/vi/tin-bai/ho-thau-ra-soat-danh-gia-chat-luong-doi-ngu-can-bo-lanh-dao-quan-ly-cap-xa?id=252520&type=NEWS",
+        "date": "2026-08-21"
+      }
     },
     {
       "name": "Xã Hồng Sơn",
       "secretary": "Hoàng Hải Trường",
-      "chair": "Hoàng Anh Tuân"
+      "secretarySource": {
+        "url": "https://hongson.tuyenquang.gov.vn/vi/tin-bai/dang-bo-xa-hong-son-trao-tang-huy-hieu-dang-dot-29-cho-67-dang-vien?id=254026&type=NEWS",
+        "date": "2026-08-27"
+      },
+      "chair": "Hoàng Anh Tuân",
+      "chairSource": {
+        "url": "https://hongson.tuyenquang.gov.vn/vi/tin-bai/dang-bo-xa-hong-son-trao-tang-huy-hieu-dang-dot-29-cho-67-dang-vien?id=254026&type=NEWS",
+        "date": "2026-08-27"
+      }
     },
     {
       "name": "Xã Hồng Thái",
       "secretary": "Ma Quý Đôn",
-      "chair": "Lê Văn Tú"
+      "secretarySource": {
+        "url": "https://hongthai.tuyenquang.gov.vn/vi/tin-bai/hoi-nghi-tap-huan-ky-nang-soan-thao-van-ban-va-ung-dung-tri-tue-nhan-tao-ai-ho-tro-cong-tac-tham-muu?id=259300&type=NEWS",
+        "date": "2026-09-23"
+      },
+      "chair": "Lê Văn Tú",
+      "chairSource": {
+        "url": "https://hongthai.tuyenquang.gov.vn/vi/tin-bai/hoi-nghi-tap-huan-ky-nang-soan-thao-van-ban-va-ung-dung-tri-tue-nhan-tao-ai-ho-tro-cong-tac-tham-muu?id=259300&type=NEWS",
+        "date": "2026-09-23"
+      }
     },
     {
       "name": "Xã Hùng An",
       "secretary": "Nguyễn Thùy Linh",
-      "chair": "Nguyễn Xuân Hải"
+      "secretarySource": {
+        "url": "https://hungan.tuyenquang.gov.vn/vi/tin-bai/hoi-nghi-cong-bo-cac-quyet-dinh-ve-sap-xep-to-chuc-dang-va-cac-co-so-giao-duc-cong-lap-tren-dia-ban-xa-hung-an?id=250727&type=NEWS",
+        "date": "2026-08-14"
+      },
+      "chair": "Nguyễn Xuân Hải",
+      "chairSource": {
+        "url": "https://hungan.tuyenquang.gov.vn/vi/tin-bai/ubnd-xa-hop-thanh-vien-thang-9?id=258968&type=NEWS",
+        "date": "2026-09-21"
+      }
     },
     {
       "name": "Xã Hùng Đức",
       "secretary": "Chẩu Thanh Bình",
-      "chair": "Ma Văn Liên"
+      "secretarySource": {
+        "url": "https://hungduc.tuyenquang.gov.vn/vi/tin-bai/doan-kiem-tra-giam-sat-so-284-lam-viec-tai-xa-hung-duc-quyet-tam-thuc-hien-thang-loi-cac-muc-tieu-phat-trien?id=220110&type=NEWS",
+        "date": "2026-03-31"
+      },
+      "chair": "Ma Văn Liên",
+      "chairSource": {
+        "url": "https://hungduc.tuyenquang.gov.vn/vi/tin-bai/doan-kiem-tra-giam-sat-so-284-lam-viec-tai-xa-hung-duc-quyet-tam-thuc-hien-thang-loi-cac-muc-tieu-phat-trien?id=220110&type=NEWS",
+        "date": "2026-03-31"
+      }
     },
     {
       "name": "Xã Hùng Lợi",
       "secretary": "Trần Giang Tuyên",
-      "chair": "Nguyễn Đình Tứ"
+      "secretarySource": {
+        "url": "https://hungloi.tuyenquang.gov.vn/vi/tin-bai/hung-loi-khai-mac-lien-hoan-ca-mua-nhac-cac-dan-toc-nam-2026?id=253359&type=NEWS",
+        "date": "2026-08-25"
+      },
+      "chair": "Nguyễn Đình Tứ",
+      "chairSource": {
+        "url": "https://hungloi.tuyenquang.gov.vn/vi/tin-bai/doan-cong-tac-bo-dan-toc-va-ton-giao-lam-viec-tai-xa-hung-loi?id=259719&type=NEWS",
+        "date": "2026-09-24"
+      }
     },
     {
       "name": "Xã Khâu Vai",
       "secretary": "Ngô Mạnh Cường",
-      "chair": "Hoàng Ngọc Thành"
+      "secretarySource": {
+        "url": "https://khauvai.tuyenquang.gov.vn/vi/tin-bai/trao-kinh-phi-ho-tro-bua-an-sang-cho-hoc-sinh-diem-truong-tru-lung-tren-b?id=255327&type=NEWS",
+        "date": "2026-09-04"
+      },
+      "chair": "Hoàng Ngọc Thành",
+      "chairSource": {
+        "url": "https://khauvai.tuyenquang.gov.vn/vi/tin-bai/am-ap-dem-trung-thu-tai-truong-ptdtbt-tieu-hoc-va-thcs-lung-pu?id=259142&type=NEWS",
+        "date": "2026-09-22"
+      }
     },
     {
       "name": "Xã Khuôn Lùng",
       "secretary": "Nguyễn Cao Cường",
-      "chair": "Lò Văn Sơn"
+      "secretarySource": {
+        "url": "https://khuonlung.tuyenquang.gov.vn/vi/tin-bai/dang-uy-xa-khuon-lung-to-chuc-le-trao-tang-huy-hieu-35-nam-tuoi-dang-dot-29?id=254632&type=NEWS",
+        "date": "2026-08-28"
+      },
+      "chair": "Lò Văn Sơn",
+      "chairSource": {
+        "url": "https://khuonlung.tuyenquang.gov.vn/vi/tin-bai/dong-chi-chu-tich-ubnd-xa-kiem-tra-tien-do-thi-cong-cac-tuyen-duong-lien-thon-tren-dia-ban-xa?id=258977&type=NEWS",
+        "date": "2026-09-21"
+      }
     },
     {
       "name": "Xã Kiên Đài",
       "secretary": "Lâm Thị Hồng Ngân",
-      "chair": "Bùi Mạnh Hùng"
+      "secretarySource": {
+        "url": "https://kiendai.tuyenquang.gov.vn/vi/tin-bai/ubnd-xa-kien-dai-to-chuc-hoi-nghi-ban-giao-chuc-trach-nhiem-vu-chinh-tri-vien-ban-chi-huy-quan-su-xa?id=261520&type=NEWS",
+        "date": "2026-10-02"
+      },
+      "chair": "Bùi Mạnh Hùng",
+      "chairSource": {
+        "url": "https://kiendai.tuyenquang.gov.vn/vi/tin-bai/doan-giam-sat-cua-ban-dan-toc-hdnd-tinh-lam-viec-voi-xa-kien-dai-ve-phat-trien-kinh-te-xa-hoi-va-thuc-hien-cac-chuong-trinh-muc-tieu-quoc-gia?id=259156&type=NEWS",
+        "date": "2026-09-22"
+      }
     },
     {
       "name": "Xã Kiến Thiết",
       "secretary": "Phùng Quang Bình",
-      "chair": "Lê Hồng Việt"
+      "secretarySource": {
+        "url": "https://baotuyenquang.com.vn/thoi-su-chinh-tri/tin-tuc/202606/thong-bao-ket-qua-ky-hop-thu-9-uy-ban-kiem-tra-tinh-uy-tuyen-quang-8653faf/",
+        "date": "2026-06-23"
+      },
+      "chair": null,
+      "chairSource": {
+        "url": "https://btc.tuyenquang.dcs.vn/tin/can-bo/cong-bo-cac-quyet-dinh-ve-cong-tac-can-bo-tai-xa-kien-thiet",
+        "date": "2026-03-31",
+        "note": "Ông Phạm Quang Ngọc được giới thiệu để HĐND xã bầu. Nguồn công bố kỳ họp chưa nêu đích danh kết quả."
+      }
     },
     {
       "name": "Xã Kim Bình",
       "secretary": "Lê Thiện Quang",
-      "chair": "Lê Thiện Quang"
+      "secretarySource": {
+        "url": "https://kimbinh.tuyenquang.gov.vn/vi/tin-bai/doan-giam-sat-cua-ban-dan-toc-hdnd-tinh-lam-viec-voi-xa-kim-binh-ve-phat-trien-kinh-te-xa-hoi-va-thuc-hien-cac-chuong-trinh-muc-tieu-quoc-gia?id=259436&type=NEWS",
+        "date": "2026-09-23"
+      },
+      "chair": "Lê Anh Tuấn",
+      "chairSource": {
+        "url": "https://kimbinh.tuyenquang.gov.vn/vi/tin-bai/doan-giam-sat-cua-ban-dan-toc-hdnd-tinh-lam-viec-voi-xa-kim-binh-ve-phat-trien-kinh-te-xa-hoi-va-thuc-hien-cac-chuong-trinh-muc-tieu-quoc-gia?id=259436&type=NEWS",
+        "date": "2026-09-23"
+      }
     },
     {
       "name": "Xã Lao Chải",
       "secretary": "Lý Tiến Công",
-      "chair": "Nông Khánh Toàn"
+      "secretarySource": {
+        "url": "https://laochai.tuyenquang.gov.vn/vi/tin-bai/lanh-dao-xa-lao-chai-tham-tang-qua-nguoi-cao-tuoi-nhan-dip-ngay-quoc-te-nguoi-cao-tuoi-0110?id=259498&type=NEWS",
+        "date": "2026-09-23"
+      },
+      "chair": "Nông Khánh Toàn",
+      "chairSource": {
+        "url": "https://laochai.tuyenquang.gov.vn/vi/tin-bai/lanh-dao-xa-lao-chai-tham-tang-qua-nguoi-cao-tuoi-nhan-dip-ngay-quoc-te-nguoi-cao-tuoi-0110?id=259498&type=NEWS",
+        "date": "2026-09-23"
+      }
     },
     {
       "name": "Xã Lâm Bình",
-      "secretary": "Âu Thế Thái",
-      "chair": "Trương Văn Quang"
+      "secretary": "Tô Viết Hiệp",
+      "secretarySource": {
+        "url": "https://lambinh.tuyenquang.gov.vn/vi/tin-bai/lam-binh-lung-linh-dem-hoi-trang-ram-nam-2026?id=259816&type=NEWS",
+        "date": "2026-09-24"
+      },
+      "chair": "Trương Văn Quang",
+      "chairSource": {
+        "url": "https://lambinh.tuyenquang.gov.vn/vi/tin-bai/lam-binh-lung-linh-dem-hoi-trang-ram-nam-2026?id=259816&type=NEWS",
+        "date": "2026-09-24"
+      }
     },
     {
       "name": "Xã Liên Hiệp",
       "secretary": "Nguyễn Đàm Thuyên",
-      "chair": "Trần Minh Hữu"
+      "secretarySource": {
+        "url": "https://lienhiep.tuyenquang.gov.vn/vi/tin-bai/lanh-dao-xa-lien-hiep-tham-tang-hoa-chuc-mung-cong-an-xa-nhan-ngay-truyen-thong-cong-an-nhan-dan?id=251871&type=NEWS",
+        "date": "2026-08-19"
+      },
+      "chair": "Hà Mạnh Thắng",
+      "chairSource": {
+        "url": "https://lienhiep.tuyenquang.gov.vn/vi/tin-bai/lanh-dao-xa-lien-hiep-tham-tang-hoa-chuc-mung-cong-an-xa-nhan-ngay-truyen-thong-cong-an-nhan-dan?id=251871&type=NEWS",
+        "date": "2026-08-19"
+      }
     },
     {
       "name": "Xã Linh Hồ",
       "secretary": "Hoàng Thanh Tịnh",
-      "chair": "Trần Mạnh Thắng"
+      "secretarySource": {
+        "url": "https://linhho.tuyenquang.gov.vn/vi/tin-bai/hdnd-xa-linh-ho-to-chuc-ky-hop-thu-ba-ky-hop-chuyen-de-khoa-xxiv-nhiem-ky-2026-2031?id=238234&type=NEWS",
+        "date": "2026-06-24"
+      },
+      "chair": "Trần Mạnh Thắng",
+      "chairSource": {
+        "url": "https://linhho.tuyenquang.gov.vn/vi/tin-bai/dong-chi-tran-manh-thang-chu-tich-ubnd-xa-khao-sat-tiem-nang-du-lich-cong-dong-va-tham-cac-mo-hinh-phat-trien-kinh-te?id=259714&type=NEWS",
+        "date": "2026-09-24"
+      }
     },
     {
       "name": "Xã Lũng Cú",
       "secretary": "Dương Ngọc Đức",
-      "chair": "Trần Đức Chung"
+      "secretarySource": {
+        "url": "https://lungcu.tuyenquang.gov.vn/vi/tin-bai/xa-lung-cu-hop-tap-quan-triet-cac-chu-truong-moi-thong-nhat-nhan-thuc-va-hanh-dong?id=259870&type=NEWS",
+        "date": "2026-09-25"
+      },
+      "chair": "Trần Đức Chung",
+      "chairSource": {
+        "url": "https://lungcu.tuyenquang.gov.vn/vi/tin-bai/doan-kiem-tra-giam-sat-cua-tinh-uy-lam-viec-tai-dang-uy-xa-lung-cu?id=253353&type=NEWS",
+        "date": "2026-08-25"
+      }
     },
     {
       "name": "Xã Lũng Phìn",
       "secretary": "Nguyễn Trung Kiên",
-      "chair": "Nguyễn Văn Chinh"
+      "secretarySource": {
+        "url": "https://lungphin.tuyenquang.gov.vn/vi/tin-bai/to-cong-tac-so-1941-cua-ubnd-tinh-lam-viec-va-khao-sat-thuc-te-ve-phuong-an-sap-xep-don-vi-hanh-chinh-cap-xa-tren-dia-ban-tinh-tuyen-quang?id=258918&type=NEWS",
+        "date": "2026-09-21"
+      },
+      "chair": "Nguyễn Văn Chinh",
+      "chairSource": {
+        "url": "https://lungphin.tuyenquang.gov.vn/vi/tin-bai/hoi-nghi-giao-ban-giua-chu-tich-ubnd-xa-voi-cac-truong-thon-tren-dia-ban-xa-lung-phin?id=248904&type=NEWS",
+        "date": "2026-08-07"
+      }
     },
     {
       "name": "Xã Lùng Tám",
       "secretary": "Hà Văn Chung",
-      "chair": "Nguyễn Chiến Thuật"
+      "secretarySource": {
+        "url": "https://lungtam.tuyenquang.gov.vn/vi/thong-tin-chi-dao-dieu-hanh-19?id=13902",
+        "date": "2026-09-18"
+      },
+      "chair": "Nguyễn Chiến Thuật",
+      "chairSource": {
+        "url": "https://lungtam.tuyenquang.gov.vn/vi/tin-bai/doan-khao-sat-so-van-hoa-the-thao-va-du-lich-tinh-lam-viec-tai-xa-lung-tam?id=259698&type=NEWS",
+        "date": "2026-09-23"
+      }
     },
     {
       "name": "Xã Lực Hành",
       "secretary": "Lê Quang Toàn",
-      "chair": "Chẩu Bình Yên"
+      "secretarySource": {
+        "url": "https://luchanh.tuyenquang.gov.vn/vi/tin-bai/dong-chi-pho-truong-doan-dai-bieu-quoc-hoi-chuyen-trach-tinh-ly-thi-lan-nam-bat-tien-do-thuc-hien-sap-nhap-thon-tai-xa-luc-hanh?id=234838&type=NEWS",
+        "date": "2026-06-10"
+      },
+      "chair": "Chẩu Bình Yên",
+      "chairSource": {
+        "url": "https://luchanh.tuyenquang.gov.vn/vi/tin-bai/dong-chi-pho-truong-doan-dai-bieu-quoc-hoi-chuyen-trach-tinh-ly-thi-lan-nam-bat-tien-do-thuc-hien-sap-nhap-thon-tai-xa-luc-hanh?id=234838&type=NEWS",
+        "date": "2026-06-10"
+      }
     },
     {
       "name": "Xã Mậu Duệ",
       "secretary": "Nguyễn Song Toàn",
-      "chair": "Nguyễn Thị Hoài"
+      "secretarySource": {
+        "url": "https://maudue.tuyenquang.gov.vn/vi/tin-bai/xa-mau-due-cong-bo-cac-quyet-dinh-ve-sap-xep-to-chuc-truong-hoc-va-quyet-dinh-ve-can-bo?id=253602&type=NEWS",
+        "date": "2026-08-26"
+      },
+      "chair": "Nguyễn Thị Hoài",
+      "chairSource": {
+        "url": "https://maudue.tuyenquang.gov.vn/vi/tin-bai/xa-mau-due-cong-bo-cac-quyet-dinh-ve-sap-xep-to-chuc-truong-hoc-va-quyet-dinh-ve-can-bo?id=253602&type=NEWS",
+        "date": "2026-08-26"
+      }
     },
     {
       "name": "Xã Mèo Vạc",
       "secretary": "Phạm Văn Tú",
-      "chair": "Hoàng Văn Hùng"
+      "secretarySource": {
+        "url": "https://meovac.tuyenquang.gov.vn/vi/tin-bai/bi-thu-dang-uy-chu-tich-hdnd-xa-meo-vac-kiem-tra-cong-tac-chuan-bi-nam-hoc-moi?id=255300&type=NEWS",
+        "date": "2026-09-04"
+      },
+      "chair": "Hoàng Văn Hùng",
+      "chairSource": {
+        "url": "https://meovac.tuyenquang.gov.vn/vi/tin-bai/meo-vac-cong-bo-cac-quyet-dinh-thanh-lap-truong-hoc-va-sap-xep-to-chuc-dang-trong-cac-co-so-giao-duc?id=251837&type=NEWS",
+        "date": "2026-08-19"
+      }
     },
     {
       "name": "Xã Minh Ngọc",
       "secretary": "Nguyễn Thị Bình",
-      "chair": "Trương Trung Sơn"
+      "secretarySource": {
+        "url": "https://btgdv.tuyenquang.gov.vn/tin/van-phong-thong-tin-tong-hop/dang-uy-xa-minh-ngoc-ban-giai-phap-nang-cao-chat-luong-giao-duc-va-phat-trien",
+        "date": "2026-10-29"
+      },
+      "chair": "Trương Trung Sơn",
+      "chairSource": {
+        "url": "https://btgdv.tuyenquang.gov.vn/tin/van-phong-thong-tin-tong-hop/dang-uy-xa-minh-ngoc-ban-giai-phap-nang-cao-chat-luong-giao-duc-va-phat-trien",
+        "date": "2026-10-29"
+      }
     },
     {
       "name": "Xã Minh Quang",
       "secretary": "Ma Văn Khắp",
-      "chair": "Chẩu Thị Khuyên"
+      "secretarySource": {
+        "url": "https://minhquang.tuyenquang.gov.vn/vi/tin-bai/hdnd-xa-minh-quang-to-chuc-ky-hop-chuyen-de-lan-thu-nam-khoa-xxi-nhiem-ky-2026-2031?id=258640&type=NEWS",
+        "date": "2026-09-18"
+      },
+      "chair": "Chẩu Thị Khuyên",
+      "chairSource": {
+        "url": "https://minhquang.tuyenquang.gov.vn/vi/tin-bai/hdnd-xa-minh-quang-to-chuc-ky-hop-chuyen-de-lan-thu-nam-khoa-xxi-nhiem-ky-2026-2031?id=258640&type=NEWS",
+        "date": "2026-09-18"
+      }
     },
     {
       "name": "Xã Minh Sơn",
       "secretary": "Đặng Lê Dung",
-      "chair": "Vũ Đức Khanh"
+      "secretarySource": {
+        "url": "https://minhson.tuyenquang.gov.vn/vi/tin-bai/dang-uy-xa-minh-son-pho-bien-quan-triet-va-trien-khai-cac-van-ban-cua-dang?id=249161&type=NEWS",
+        "date": "2026-08-09"
+      },
+      "chair": "Vũ Đức Khanh",
+      "chairSource": {
+        "url": "https://minhson.tuyenquang.gov.vn/vi/tin-bai/dang-uy-xa-minh-son-pho-bien-quan-triet-va-trien-khai-cac-van-ban-cua-dang?id=249161&type=NEWS",
+        "date": "2026-08-09"
+      }
     },
     {
       "name": "Xã Minh Tân",
       "secretary": "Lý Nam Thủy",
-      "chair": "Vi Quang Ngọc"
+      "secretarySource": {
+        "url": "https://minhtan.tuyenquang.gov.vn/vi/tin-bai/kiem-tra-giam-sat-tien-do-xay-dung-truong-ptnt-tieu-hoc-va-thcs-minh-tan?id=251131&type=NEWS",
+        "date": "2026-08-17"
+      },
+      "chair": "Vi Quang Ngọc",
+      "chairSource": {
+        "url": "https://soxaydung.tuyenquang.gov.vn/vi/tin-bai/so-xay-dung-tinh-tuyen-quang-trao-ao-am-va-qua-tang-cho-hoc-sinh?id=259664&type=NEWS",
+        "date": "2026-09-24"
+      }
     },
     {
       "name": "Xã Minh Thanh",
       "secretary": "Hứa Thị Hà",
-      "chair": "Bùi Xuân Mừng"
+      "secretarySource": {
+        "url": "https://minhthanh.tuyenquang.gov.vn/vi/tin-bai/dang-uy-xa-minh-thanh-to-chuc-nghien-cuu-hoc-tap-quan-triet-cac-van-ban-cua-dang?id=258987&type=NEWS",
+        "date": "2026-09-21"
+      },
+      "chair": "Bùi Xuân Mừng",
+      "chairSource": {
+        "url": "https://minhthanh.tuyenquang.gov.vn/vi/tin-bai/dang-uy-xa-minh-thanh-to-chuc-nghien-cuu-hoc-tap-quan-triet-cac-van-ban-cua-dang?id=258987&type=NEWS",
+        "date": "2026-09-21"
+      }
     },
     {
       "name": "Phường Minh Xuân",
-      "secretary": "Đỗ Hùng Đức",
-      "chair": "Phạm Quốc Chương"
+      "secretary": "Nguyễn Việt Lâm",
+      "secretarySource": {
+        "url": "https://minhxuan.tuyenquang.gov.vn/vi/tin-bai/hdnd-phuong-minh-xuan-to-chuc-ky-hop-chuyen-de-lan-thu-3?id=257582&type=NEWS",
+        "date": "2026-09-14"
+      },
+      "chair": "Phạm Quốc Chương",
+      "chairSource": {
+        "url": "https://minhxuan.tuyenquang.gov.vn/vi/tin-bai/phuong-minh-xuan-tap-trung-thuc-hien-nhiem-vu-nhung-thang-cuoi-nam?id=257935&type=NEWS",
+        "date": "2026-09-16"
+      }
     },
     {
       "name": "Phường Mỹ Lâm",
       "secretary": "Nguyễn Đại Thành",
-      "chair": "Vũ Tiến Hiệp"
+      "secretarySource": {
+        "url": "https://mylam.tuyenquang.gov.vn/vi/chinh-tri-47?id=1124",
+        "date": "2026-09-03"
+      },
+      "chair": "Vũ Tiến Hiệp",
+      "chairSource": {
+        "url": "https://mylam.tuyenquang.gov.vn/vi/tin-bai/phuong-my-lam-to-chuc-hoi-nghi-tong-ket-nam-hoc-2025-2026-va-cong-bo-cac-quyet-dinh-ve-sap-xep-sap-nhap-truong-hoc-cong-tac-to-chuc-can-bo-nganh-giao-duc-tren-dia-ban-phuong?id=252259&type=NEWS",
+        "date": "2026-08-20"
+      }
     },
     {
       "name": "Xã Nà Hang",
-      "secretary": "Bùi Thị Xuyên",
-      "chair": "Bùi Thị Xuyên"
+      "secretary": "Phạm Mạnh Duyệt",
+      "secretarySource": {
+        "url": "https://nahang.tuyenquang.gov.vn/vi/tin-bai/xa-na-hang-lam-viec-voi-doan-cong-tac-cong-ty-co-phan-cong-nghe-dinh-duong-viet-nhat?id=259298&type=NEWS",
+        "date": "2026-09-23"
+      },
+      "chair": "Bùi Thị Xuyên",
+      "chairSource": {
+        "url": "https://nahang.tuyenquang.gov.vn/vi/tin-bai/xa-na-hang-lam-viec-voi-doan-cong-tac-cong-ty-co-phan-cong-nghe-dinh-duong-viet-nhat?id=259298&type=NEWS",
+        "date": "2026-09-23"
+      }
     },
     {
       "name": "Xã Nấm Dẩn",
       "secretary": "Nguyễn Ngọc Khuyên",
-      "chair": "Nguyễn Quang Hưng"
+      "secretarySource": {
+        "url": "https://namdan.tuyenquang.gov.vn/vi/tin-bai/xa-nam-dan-tham-gia-festival-nong-san-ocop-lang-nghe-gan-ket-du-lich-tuyen-quang-nam-2026?id=259082&type=NEWS",
+        "date": "2026-09-20"
+      },
+      "chair": "Nguyễn Quang Hưng",
+      "chairSource": {
+        "url": "https://namdan.tuyenquang.gov.vn/vi/tin-bai/xa-nam-dan-du-hoi-nghi-truc-tuyen-ve-tien-do-thuc-hien-cac-chuong-trinh-muc-tieu-quoc-gia?id=259860&type=NEWS",
+        "date": "2026-09-25"
+      }
     },
     {
       "name": "Xã Nậm Dịch",
       "secretary": "Hoàng Đức Tân",
-      "chair": "Trần Trung Sơn"
+      "secretarySource": {
+        "url": "https://namdich.tuyenquang.gov.vn/vi/tin-bai/dang-bo-xa-nam-dich-to-chuc-hoi-nghi-ban-chap-hanh-dang-bo-xa-lan-thu-x-nhiem-ky-2025-2030?id=259818&type=NEWS",
+        "date": "2026-09-24"
+      },
+      "chair": "Trần Trung Sơn",
+      "chairSource": {
+        "url": "https://namdich.tuyenquang.gov.vn/vi/tin-bai/dang-bo-xa-nam-dich-to-chuc-hoi-nghi-ban-chap-hanh-dang-bo-xa-lan-thu-x-nhiem-ky-2025-2030?id=259818&type=NEWS",
+        "date": "2026-09-24"
+      }
     },
     {
       "name": "Xã Nghĩa Thuận",
       "secretary": "Thẩm Hữu Thanh",
-      "chair": "Đặng Thị Hưởng"
+      "secretarySource": {
+        "url": "https://nghiathuan.tuyenquang.gov.vn/vi/tin-bai/nghia-thuan-cong-bo-cac-quyet-dinh-ve-sap-xep-to-chuc-truong-hoc-thanh-lap-dang-bo-va-bo-nhiem-can-bo-quan-ly-truong-mam-non-thanh-van?id=250685&type=NEWS",
+        "date": "2026-08-14"
+      },
+      "chair": "Đặng Thị Hưởng",
+      "chairSource": {
+        "url": "https://nghiathuan.tuyenquang.gov.vn/vi/tin-bai/phien-hop-thuong-ky-thang-9-nam-2026?id=259541&type=NEWS",
+        "date": "2026-09-18"
+      }
     },
     {
       "name": "Xã Ngọc Đường",
       "secretary": "Bùi Huy Hoàng",
-      "chair": "Nguyễn Mạnh Thắng"
+      "secretarySource": {
+        "url": "https://congan.tuyenquang.gov.vn/vi/tin-bai/doan-cong-tac-cua-lanh-dao-cong-an-tinh-khao-sat-dia-diem-quy-hoach-xay-dung-tru-so-lam-viec-cua-cong-an-xa-ngoc-duong?id=259392&type=NEWS",
+        "date": "2026-09-23"
+      },
+      "chair": "Nguyễn Mạnh Thắng",
+      "chairSource": {
+        "url": "https://congan.tuyenquang.gov.vn/vi/tin-bai/doan-cong-tac-cua-lanh-dao-cong-an-tinh-khao-sat-dia-diem-quy-hoach-xay-dung-tru-so-lam-viec-cua-cong-an-xa-ngoc-duong?id=259392&type=NEWS",
+        "date": "2026-09-23"
+      }
     },
     {
       "name": "Xã Ngọc Long",
       "secretary": "Nguyễn Quốc Trung",
-      "chair": "Nguyễn Văn Đỉnh"
+      "secretarySource": {
+        "url": "https://ngoclong.tuyenquang.gov.vn/vi/tin-bai/hdnd-xa-ngoc-long-to-chuc-ky-hop-thu-ba-khoa-xxi-nhiem-ky-2026-2031?id=246999&type=NEWS",
+        "date": "2026-07-30"
+      },
+      "chair": "Nguyễn Văn Đỉnh",
+      "chairSource": {
+        "url": "https://ngoclong.tuyenquang.gov.vn/vi/tin-bai/hdnd-xa-ngoc-long-to-chuc-ky-hop-thu-ba-khoa-xxi-nhiem-ky-2026-2031?id=246999&type=NEWS",
+        "date": "2026-07-30"
+      }
     },
     {
       "name": "Xã Nhữ Khê",
       "secretary": "Nguyễn Hữu Phương",
-      "chair": "Đỗ Chí Thanh"
+      "secretarySource": {
+        "url": "https://nhukhe.tuyenquang.gov.vn/vi/tin-bai/xa-nhu-khe-cong-bo-cac-quyet-dinh-ve-cong-tac-to-chuc-can-bo?id=250570&type=NEWS",
+        "date": "2026-08-13"
+      },
+      "chair": "Đỗ Chí Thanh",
+      "chairSource": {
+        "url": "https://nhukhe.tuyenquang.gov.vn/vi/tin-bai/ra-soat-du-kien-quy-hoach-tru-so-va-thao-truong-huan-luyen-ban-chi-huy-quan-su-xa-nhu-khe?id=259081&type=NEWS",
+        "date": "2026-09-22"
+      }
     },
     {
       "name": "Xã Niêm Sơn",
       "secretary": "Phạm Văn Hợp",
-      "chair": "Lương Vũ Khoa"
+      "secretarySource": {
+        "url": "https://niemson.tuyenquang.gov.vn/vi/tin-bai/ubnd-xa-niem-son-to-chuc-hoi-nghi-ban-bien-phap-quyet-toan-cac-du-an-hoan-thanh-da-ban-giao-dua-vao-su-dung-nhung-chua-quyet-toan-tren-dia-ban?id=241685&type=NEWS",
+        "date": "2026-07-10"
+      },
+      "chair": "Lương Vũ Khoa",
+      "chairSource": {
+        "url": "https://niemson.tuyenquang.gov.vn/vi/tin-bai/chu-tich-ubnd-xa-niem-son-kiem-tra-cac-don-vi-truong-hoc-tai-phan-hieu-niem-tong-va-cong-trinh-ke-chong-sat-lo?id=259158&type=NEWS",
+        "date": "2026-09-22"
+      }
     },
     {
       "name": "Phường Nông Tiến",
       "secretary": "Nguyễn Thanh Hà",
-      "chair": "Phạm Ngọc Hải"
+      "secretarySource": {
+        "url": "https://nongtien.tuyenquang.gov.vn/vi/tin-bai/ubnd-phuong-nong-tien-tong-ket-nam-hoc-2025-2026-trien-khai-nhiem-vu-nam-hoc-2026-2027?id=254488&type=NEWS",
+        "date": "2026-08-28"
+      },
+      "chair": "Phạm Ngọc Hải",
+      "chairSource": {
+        "url": "https://nongtien.tuyenquang.gov.vn/vi/tin-bai/ubnd-phuong-nong-tien-tong-ket-nam-hoc-2025-2026-trien-khai-nhiem-vu-nam-hoc-2026-2027?id=254488&type=NEWS",
+        "date": "2026-08-28"
+      }
     },
     {
       "name": "Xã Pà Vầy Sủ",
       "secretary": "Đỗ Thị Hương",
-      "chair": "Dương Việt Hùng"
+      "secretarySource": {
+        "url": "https://pavaysu.tuyenquang.gov.vn/vi/tin-bai/hoi-nghi-cong-bo-cac-quyet-dinh-ve-cong-tac-to-chuc-bo-may-va-can-bo-doi-voi-cac-don-vi-truong-hoc?id=252611&type=NEWS",
+        "date": "2026-08-21"
+      },
+      "chair": "Dương Việt Hùng",
+      "chairSource": {
+        "url": "https://pavaysu.tuyenquang.gov.vn/vi/tin-bai/hoi-nghi-cong-bo-cac-quyet-dinh-ve-cong-tac-to-chuc-bo-may-va-can-bo-doi-voi-cac-don-vi-truong-hoc?id=252611&type=NEWS",
+        "date": "2026-08-21"
+      }
     },
     {
       "name": "Xã Phố Bảng",
       "secretary": "Giàng Xuân Thắng",
-      "chair": "Nguyễn Thanh Tuân"
+      "secretarySource": {
+        "url": "https://phobang.tuyenquang.gov.vn/vi/tin-tuc-su-kien-51?id=13574&type=NEWS",
+        "date": "2026-09-14"
+      },
+      "chair": "Nguyễn Thanh Tuân",
+      "chairSource": {
+        "url": "https://phobang.tuyenquang.gov.vn/vi/tin-bai/xa-pho-bang-to-chuc-hoi-nghi-cong-bo-nghi-quyet-quyet-dinh-ve-sap-xep-thon-tren-dia-ban?id=239961&type=NEWS",
+        "date": "2026-07-01"
+      }
     },
     {
       "name": "Xã Phú Linh",
       "secretary": "Lưu Đức Hùng",
-      "chair": "Lê Xuân Hướng"
+      "secretarySource": {
+        "url": "https://phulinh.tuyenquang.gov.vn/vi/tin-bai/xa-phu-linh-to-chuc-tham-du-hoi-nghi-truc-tuyen-nghien-cuu-hoc-tap-quan-triet-va-trien-khai-thuc-hien-mot-so-nghi-quyet-chi-thi-cua-bo-chinh-tri?id=255024&type=NEWS",
+        "date": "2026-09-03"
+      },
+      "chair": "Lê Xuân Hướng",
+      "chairSource": {
+        "url": "https://phulinh.tuyenquang.gov.vn/vi/tin-bai/ubnd-xa-phu-linh-cong-bo-quyet-dinh-cua-uy-ban-nhan-dan-ve-cong-tac-can-bo?id=237607&type=NEWS",
+        "date": "2026-06-22"
+      }
     },
     {
       "name": "Xã Phú Lương",
       "secretary": "Phạm Thị Thu Hà",
-      "chair": "Dương Anh Chung"
+      "secretarySource": {
+        "url": "https://phuluong.tuyenquang.gov.vn/vi/tin-bai/lanh-dao-xa-phu-luong-tham-tang-qua-tre-em-khuyet-tat-co-hoan-canh-dac-biet-kho-khan-nhan-dip-tet-trung-thu?id=259871&type=NEWS",
+        "date": "2026-09-25"
+      },
+      "chair": "Dương Anh Chung",
+      "chairSource": {
+        "url": "https://phuluong.tuyenquang.gov.vn/vi/tin-bai/lanh-dao-xa-phu-luong-tham-tang-qua-tre-em-khuyet-tat-co-hoan-canh-dac-biet-kho-khan-nhan-dip-tet-trung-thu?id=259871&type=NEWS",
+        "date": "2026-09-25"
+      }
     },
     {
       "name": "Xã Phù Lưu",
       "secretary": "Hoàng Thị Xuyến",
-      "chair": "Nông Quang Sự"
+      "secretarySource": {
+        "url": "https://phuluu.tuyenquang.gov.vn/vi/tin-bai/hoi-nghi-truc-tuyen-toan-quoc-nghien-cuu-hoc-tap-quan-triet-va-trien-khai-thuc-hien-mot-so-nghi-quyet-chi-thi-cua-bo-chinh-tri?id=255044&type=NEWS",
+        "date": "2026-09-03"
+      },
+      "chair": "Nông Quang Sự",
+      "chairSource": {
+        "url": "https://phuluu.tuyenquang.gov.vn/vi/tin-bai/phu-luu-to-chuc-ngay-hoi-toan-dan-bao-ve-an-ninh-to-quoc-nam-2026?id=251696&type=NEWS",
+        "date": "2026-08-18"
+      }
     },
     {
       "name": "Xã Pờ Ly Ngài",
       "secretary": "Lù Thị Chỉnh",
-      "chair": "Phan Thanh Tùng"
+      "secretarySource": {
+        "url": "https://polyngai.tuyenquang.gov.vn/vi/tin-bai/po-ly-ngai-hop-thanh-vien-ubnd-xa-thang-8?id=255310&type=NEWS",
+        "date": "2026-09-04"
+      },
+      "chair": "Phan Thanh Tùng",
+      "chairSource": {
+        "url": "https://polyngai.tuyenquang.gov.vn/vi/tin-bai/xa-po-ly-ngai-to-chuc-hoi-nghi-tong-ket-nam-hoc-2025-2026-trien-khai-nhiem-vu-trong-tam-nam-hoc-2026-2027?id=253716&type=NEWS",
+        "date": "2026-08-26"
+      }
     },
     {
       "name": "Xã Quản Bạ",
       "secretary": "Nguyễn Hải Dương",
-      "chair": "Đỗ Quang Dũng"
+      "secretarySource": {
+        "url": "https://quanba.tuyenquang.gov.vn/vi/tin-bai/thuong-truc-dang-uy-xa-quan-ba-to-chuc-hoi-nghi-doi-thoai-voi-can-bo-cong-chuc-vien-chuc-doan-vien-hoi-vien-va-nhan-dan-tren-dia-ban-xa-nam-2026?id=258611&type=NEWS",
+        "date": "2026-09-18"
+      },
+      "chair": "Đỗ Xuân Phúc",
+      "chairSource": {
+        "url": "https://quanba.tuyenquang.gov.vn/vi/tin-bai/dang-uy-xa-quan-ba-long-trong-to-chuc-le-trao-tang-truy-tang-huy-hieu-dang-dot-029-cho-cac-dang-vien-thuoc-dang-bo-xa?id=255340&type=NEWS",
+        "date": "2026-09-04"
+      }
     },
     {
       "name": "Xã Quang Bình",
       "secretary": "Đào Quang Diệu",
-      "chair": "Bùi Xuân Hải"
+      "secretarySource": {
+        "url": "https://quangbinh.tuyenquang.gov.vn/vi/tin-bai/quang-binh-tuyen-quang-ban-thuong-vu-dang-uy-xa-tap-trung-chi-dao-hoan-thanh-cac-nhiem-vu-nam-2026?id=254123&type=NEWS",
+        "date": "2026-08-27"
+      },
+      "chair": "Bùi Xuân Hải",
+      "chairSource": {
+        "url": "https://quangbinh.tuyenquang.gov.vn/vi/tin-bai/quang-binh-tuyen-quang-ubnd-xa-quang-binh-to-chuc-phien-hop-ubnd-xa-9-thang-nam-2026?id=259148&type=NEWS",
+        "date": "2026-09-22"
+      }
     },
     {
       "name": "Xã Quảng Nguyên",
       "secretary": "Thèn Văn Tính",
-      "chair": "Hoàng Văn Dũng"
+      "secretarySource": {
+        "url": "https://quangnguyen.tuyenquang.gov.vn/vi/tin-bai/kiem-tra-cong-tac-giao-duc-sau-sap-xep-tai-cac-co-so-giao-duc-tren-dia-ban-xa?id=256483&type=NEWS",
+        "date": "2026-09-09"
+      },
+      "chair": "Hoàng Văn Dũng",
+      "chairSource": {
+        "url": "https://quangnguyen.tuyenquang.gov.vn/vi/tin-bai/kiem-tra-cong-tac-chuan-bi-nam-hoc-moi?id=253389&type=NEWS",
+        "date": "2026-08-25"
+      }
     },
     {
       "name": "Xã Sà Phìn",
       "secretary": "Đỗ Quốc Hương",
-      "chair": "Nguyễn Văn Thơ"
+      "secretarySource": {
+        "url": "https://saphin.tuyenquang.gov.vn/vi/tin-bai/xa-sa-phin-to-chuc-hoi-nghi-cong-bo-cac-quyet-dinh-thanh-lap-don-vi-truong-hoc-va-sap-xep-to-chuc-dang?id=251970&type=NEWS",
+        "date": "2026-08-18"
+      },
+      "chair": "Nguyễn Văn Thơ",
+      "chairSource": {
+        "url": "https://saphin.tuyenquang.gov.vn/vi/tin-bai/xa-sa-phin-to-chuc-hoi-nghi-cong-bo-cac-quyet-dinh-thanh-lap-don-vi-truong-hoc-va-sap-xep-to-chuc-dang?id=251970&type=NEWS",
+        "date": "2026-08-18"
+      }
     },
     {
       "name": "Xã Sơn Dương",
       "secretary": "Nguyễn Thị Thanh Huyền",
-      "chair": "Phùng Việt Hưng"
+      "secretarySource": {
+        "url": "https://sonduong.tuyenquang.gov.vn/vi/tin-bai/thuong-truc-dang-uy-xa-son-duong-kiem-tra-cong-tac-quy-hoach-tren-dia-ban?id=251959&type=NEWS",
+        "date": "2026-08-19"
+      },
+      "chair": "Phùng Việt Hưng",
+      "chairSource": {
+        "url": "https://sonduong.tuyenquang.gov.vn/vi/tin-bai/thuong-truc-dang-uy-xa-son-duong-kiem-tra-cong-tac-quy-hoach-tren-dia-ban?id=251959&type=NEWS",
+        "date": "2026-08-19"
+      }
     },
     {
       "name": "Xã Sơn Thủy",
       "secretary": "Đỗ Quang Minh",
-      "chair": "Trần Văn Bút"
+      "secretarySource": {
+        "url": "https://sonthuy.tuyenquang.gov.vn/vi/tin-bai/dang-uy-xa-son-thuy-to-chuc-hoi-nghi-ban-chap-hanh-dang-bo-xa-lan-thu-viii-nhiem-ky-2025-2030-mo-rong?id=259715&type=NEWS",
+        "date": "2026-09-24"
+      },
+      "chair": "Trần Văn Bút",
+      "chairSource": {
+        "url": "https://sonthuy.tuyenquang.gov.vn/vi/tin-bai/dang-uy-xa-son-thuy-to-chuc-hoi-nghi-ban-chap-hanh-dang-bo-xa-lan-thu-viii-nhiem-ky-2025-2030-mo-rong?id=259715&type=NEWS",
+        "date": "2026-09-24"
+      }
     },
     {
       "name": "Xã Sơn Vĩ",
       "secretary": "Nguyễn Huy Sắc",
-      "chair": "Sùng Mí Nô"
+      "secretarySource": {
+        "url": "https://sonvi.tuyenquang.gov.vn/vi/tin-bai/ban-giao-chuc-nang-nhiem-vu-ve-cong-tac-dan-van-tu-ban-xay-dung-dang-sang-uy-ban-mttq-viet-nam-xa?id=253717&type=NEWS",
+        "date": "2026-08-26"
+      },
+      "chair": "Sùng Mí Nô",
+      "chairSource": {
+        "url": "https://sonvi.tuyenquang.gov.vn/vi/tin-bai/ban-giao-chuc-nang-nhiem-vu-ve-cong-tac-dan-van-tu-ban-xay-dung-dang-sang-uy-ban-mttq-viet-nam-xa?id=253717&type=NEWS",
+        "date": "2026-08-26"
+      }
     },
     {
       "name": "Xã Sủng Máng",
       "secretary": "Vương Thị Thủy",
-      "chair": "Bùi Văn Thư"
+      "secretarySource": {
+        "url": "https://lungphin.tuyenquang.gov.vn/vi/tin-bai/to-cong-tac-so-1941-cua-ubnd-tinh-lam-viec-va-khao-sat-thuc-te-ve-phuong-an-sap-xep-don-vi-hanh-chinh-cap-xa-tren-dia-ban-tinh-tuyen-quang?id=258918&type=NEWS",
+        "date": "2026-09-21"
+      },
+      "chair": "Bùi Văn Thư",
+      "chairSource": {
+        "url": "https://sungmang.tuyenquang.gov.vn/vi/tin-bai/ubnd-xa-to-chuc-phien-hop-thang-9?id=257916&type=NEWS",
+        "date": "2026-09-16"
+      }
     },
     {
       "name": "Xã Tát Ngà",
       "secretary": "Hồng Mí Sinh",
-      "chair": "Nguyễn Văn Lưu"
+      "secretarySource": {
+        "url": "https://tatnga.tuyenquang.gov.vn/vi/chinh-tri-172?id=16469",
+        "date": "2026-08-24"
+      },
+      "chair": "Nguyễn Văn Lưu",
+      "chairSource": {
+        "url": "https://tatnga.tuyenquang.gov.vn/vi/tin-bai/tat-nga-trien-khai-cong-tac-tuyen-chon-va-goi-cong-dan-nhap-ngu-nam-2027?id=259504&type=NEWS",
+        "date": "2026-09-23"
+      }
     },
     {
       "name": "Xã Tân An",
-      "secretary": "Nguyễn Văn Đông",
-      "chair": "Nguyễn Văn Đông"
+      "secretary": "La Hồng Hải",
+      "secretarySource": {
+        "url": "https://tanan.tuyenquang.gov.vn/vi/tin-bai/xa-tan-an-to-chuc-hoi-nghi-doi-thoai-giua-nguoi-dung-dau-cap-uy-chinh-quyen-xa-voi-doan-vien-hoi-vien-va-nhan-dan-nam-2026?id=259597&type=NEWS",
+        "date": "2026-09-24"
+      },
+      "chair": "Trương Quốc Khánh",
+      "chairSource": {
+        "url": "https://tanan.tuyenquang.gov.vn/vi/tin-bai/xa-tan-an-to-chuc-hoi-nghi-doi-thoai-giua-nguoi-dung-dau-cap-uy-chinh-quyen-xa-voi-doan-vien-hoi-vien-va-nhan-dan-nam-2026?id=259597&type=NEWS",
+        "date": "2026-09-24"
+      }
     },
     {
       "name": "Xã Tân Long",
       "secretary": "Nguyễn Mạnh Tiến",
-      "chair": "Trần Đức Luân"
+      "secretarySource": {
+        "url": "https://tanlong.tuyenquang.gov.vn/vi/tin-bai/hoi-nghi-phien-giai-trinh-cua-thuong-truc-hdnd-xa-tan-long?id=259410&type=NEWS",
+        "date": "2026-09-23"
+      },
+      "chair": "Trần Đức Luân",
+      "chairSource": {
+        "url": "https://tanlong.tuyenquang.gov.vn/vi/tin-bai/hoi-nghi-phien-giai-trinh-cua-thuong-truc-hdnd-xa-tan-long?id=259410&type=NEWS",
+        "date": "2026-09-23"
+      }
     },
     {
       "name": "Xã Tân Mỹ",
-      "secretary": "Hoàng Mạnh Hùng",
-      "chair": "Hoàng Mạnh Hùng"
+      "secretary": "Hoàng Trần Trung",
+      "secretarySource": {
+        "url": "https://tanmy.tuyenquang.gov.vn/vi/tin-bai/dang-bo-xa-tan-my-trong-the-to-chuc-le-trao-tang-huy-hieu-dang-dot-0292026?id=259109&type=NEWS",
+        "date": "2026-08-28"
+      },
+      "chair": "Hoàng Mạnh Hùng",
+      "chairSource": {
+        "url": "https://tanmy.tuyenquang.gov.vn/vi/tin-bai/dang-bo-xa-tan-my-trong-the-to-chuc-le-trao-tang-huy-hieu-dang-dot-0292026?id=259109&type=NEWS",
+        "date": "2026-08-28"
+      }
     },
     {
       "name": "Xã Tân Quang",
       "secretary": "Nguyễn Trung Nguyên",
-      "chair": "Đỗ Hà Văn"
+      "secretarySource": {
+        "url": "https://tanquang.tuyenquang.gov.vn/vi/tin-tuc-8/thong-tin-tuyen-truyen-87?id=15628",
+        "date": "2026-07-17"
+      },
+      "chair": "Đỗ Hà Văn",
+      "chairSource": {
+        "url": "https://tanquang.tuyenquang.gov.vn/vi/tin-tuc-8/thong-tin-tuyen-truyen-87?id=15628",
+        "date": "2026-07-17"
+      }
     },
     {
       "name": "Xã Tân Thanh",
       "secretary": "Đỗ Xuân Phúc",
-      "chair": "Vũ Văn Thụ"
+      "secretarySource": {
+        "url": "https://tanthanh.tuyenquang.gov.vn/vi/tin-bai/tan-thanh-to-chuc-hoi-nghi-cong-bo-quyet-dinh-thanh-lap-dang-bo-cac-truong-hoc-sau-sap-xep-sap-nhap-va-cac-quyet-dinh-ve-cong-tac-can-bo?id=254361&type=NEWS",
+        "date": "2026-08-28"
+      },
+      "chair": "Vũ Văn Thụ",
+      "chairSource": {
+        "url": "https://tanthanh.tuyenquang.gov.vn/vi/tin-bai/to-kiem-tra-so-tai-chinh-lam-viec-voi-ubnd-xa-tan-thanh?id=258403&type=NEWS",
+        "date": "2026-09-22"
+      }
     },
     {
       "name": "Xã Tân Tiến",
       "secretary": "Phùng Thế Tài",
-      "chair": "Nguyễn Đình Vụ"
+      "secretarySource": {
+        "url": "https://tantien.tuyenquang.gov.vn/vi/tin-bai/xa-tan-tien-tong-ket-nam-hoc-2025-2026-trien-khai-nhiem-vu-nam-hoc-2026-2027?id=253974&type=NEWS",
+        "date": "2026-08-27"
+      },
+      "chair": "Nguyễn Đình Vụ",
+      "chairSource": {
+        "url": "https://tantien.tuyenquang.gov.vn/vi/tin-bai/xa-tan-tien-tong-ket-nam-hoc-2025-2026-trien-khai-nhiem-vu-nam-hoc-2026-2027?id=253974&type=NEWS",
+        "date": "2026-08-27"
+      }
     },
     {
       "name": "Xã Tân Trào",
       "secretary": "Giang Tuấn Anh",
-      "chair": "Dương Minh Tuấn"
+      "secretarySource": {
+        "url": "https://tantrao.tuyenquang.gov.vn/vi?id=home",
+        "date": "2026-09-05"
+      },
+      "chair": "Dương Minh Tuấn",
+      "chairSource": {
+        "url": "https://tantrao.tuyenquang.gov.vn/vi/tin-bai/dong-chi-chu-tich-ubnd-xa-duong-minh-tuan-tham-tang-qua-tre-em-nhan-dip-tet-trung-thu-nam-2026?id=259765&type=NEWS",
+        "date": "2026-09-23"
+      }
     },
     {
       "name": "Xã Tân Trịnh",
-      "secretary": "Nguyễn Anh Đức",
-      "chair": "Mai Thị Niệm"
+      "secretary": "Tăng Trung In",
+      "secretarySource": {
+        "url": "https://tantrinh.tuyenquang.gov.vn/vi/tin-bai/xa-tan-trinh-lam-viec-voi-doan-cong-tac-so-van-hoa-the-thao-va-du-lich?id=259378&type=NEWS",
+        "date": "2026-09-23"
+      },
+      "chair": "Mai Thị Niệm",
+      "chairSource": {
+        "url": "https://tantrinh.tuyenquang.gov.vn/vi/tin-bai/xa-tan-trinh-lam-viec-voi-doan-cong-tac-so-van-hoa-the-thao-va-du-lich?id=259378&type=NEWS",
+        "date": "2026-09-23"
+      }
     },
     {
       "name": "Xã Thái Bình",
       "secretary": "Nguyễn Ngọc Toàn",
-      "chair": "Lê Anh Sơn"
+      "secretarySource": {
+        "url": "https://thaibinh.tuyenquang.gov.vn/vi/tin-bai/xa-thai-binh-ban-giao-chuc-nang-nhiem-vu-tham-muu-ve-cong-tac-dan-van?id=253806&type=NEWS",
+        "date": "2026-09-08"
+      },
+      "chair": "Lê Anh Sơn",
+      "chairSource": {
+        "url": "https://thaibinh.tuyenquang.gov.vn/vi/tin-bai/xa-thai-binh-ban-giao-chuc-nang-nhiem-vu-tham-muu-ve-cong-tac-dan-van?id=253806&type=NEWS",
+        "date": "2026-09-08"
+      }
     },
     {
       "name": "Xã Thái Hòa",
       "secretary": "Ma Phúc Dự",
-      "chair": "Trần Vũ Hưng"
+      "secretarySource": {
+        "url": "https://thaihoa.tuyenquang.gov.vn/vi/tin-bai/hoi-nghi-doi-thoai-giua-nguoi-dung-dau-cap-uy-chinh-quyen-voi-nhan-dan-tren-dia-ban-xa-thai-hoa-nam-2026?id=258056&type=NEWS",
+        "date": "2026-09-16"
+      },
+      "chair": "Trần Vũ Hưng",
+      "chairSource": {
+        "url": "https://thaihoa.tuyenquang.gov.vn/vi/tin-bai/hoi-nghi-doi-thoai-giua-nguoi-dung-dau-cap-uy-chinh-quyen-voi-nhan-dan-tren-dia-ban-xa-thai-hoa-nam-2026?id=258056&type=NEWS",
+        "date": "2026-09-16"
+      }
     },
     {
       "name": "Xã Thái Sơn",
       "secretary": "Nhữ Thị Tuyết Thanh",
-      "chair": "Nguyễn Việt Phương"
+      "secretarySource": {
+        "url": "https://thaison.tuyenquang.gov.vn/vi/tin-bai/dang-uy-xa-thai-son-so-ket-cong-tac-lanh-dao-thuc-hien-nhiem-vu-6-thang-dau-nam-trien-khai-nhiem-vu-6-thang-cuoi-nam-2026?id=239695&type=NEWS",
+        "date": "2026-07-01"
+      },
+      "chair": "Nguyễn Việt Phương",
+      "chairSource": {
+        "url": "https://thaison.tuyenquang.gov.vn/vi/tin-bai/dang-uy-xa-thai-son-so-ket-cong-tac-lanh-dao-thuc-hien-nhiem-vu-6-thang-dau-nam-trien-khai-nhiem-vu-6-thang-cuoi-nam-2026?id=239695&type=NEWS",
+        "date": "2026-07-01"
+      }
     },
     {
       "name": "Xã Thàng Tín",
       "secretary": "Hoàng Tiến Dũng",
-      "chair": "Nguyễn Việt Tuân"
+      "secretarySource": {
+        "url": "https://thangtin.tuyenquang.gov.vn/vi/tin-bai/hoi-nghi-ban-thuong-vu-dang-uy-xa-thang-tin-thang-8-nam-2026?id=253829&type=NEWS",
+        "date": "2026-08-26"
+      },
+      "chair": "Nguyễn Việt Tuân",
+      "chairSource": {
+        "url": "https://thangtin.tuyenquang.gov.vn/vi/tin-bai/uy-ban-nhan-dan-xa-thang-tin-to-chuc-hoi-nghi-danh-gia-xep-loai-chat-luong-thang-thang-8-nam-2026-doi-voi-nguoi-dung-dau-cac-co-quan-don-vi-va-cac-phong-chuyen-mon-thuoc-ubnd-xa?id=254357&type=NEWS",
+        "date": "2026-08-28"
+      }
     },
     {
       "name": "Xã Thanh Thủy",
       "secretary": "Phùng Viết Vinh",
-      "chair": "Lê Mạnh Dũng"
+      "secretarySource": {
+        "url": "https://thanhthuy.tuyenquang.gov.vn/vi/tin-bai/hoi-nghi-tong-ket-cong-tac-so-hoa-ho-so-dang-vien?id=252386&type=NEWS",
+        "date": "2026-08-21"
+      },
+      "chair": "Lê Mạnh Dũng",
+      "chairSource": {
+        "url": "https://thanhthuy.tuyenquang.gov.vn/vi/tin-tuc-235?id=16538&type=NEWS",
+        "date": "2026-08-20"
+      }
     },
     {
       "name": "Xã Thắng Mố",
       "secretary": "Nguyễn Xuân Triệu",
-      "chair": "Đào Thế Vinh"
+      "secretarySource": {
+        "url": "https://thangmo.tuyenquang.gov.vn/vi/tin-bai/dong-chi-mai-duc-thong-uy-vien-ban-chap-hanh-dang-bo-tinh-giam-doc-bao-va-phat-thanh-truyen-hinh-tinh-tham-va-lam-viec-tai-xa-thang-mo?id=259979&type=NEWS",
+        "date": "2026-09-25"
+      },
+      "chair": "Cự Minh Long",
+      "chairSource": {
+        "url": "https://thangmo.tuyenquang.gov.vn/vi/tin-bai/dong-chi-mai-duc-thong-uy-vien-ban-chap-hanh-dang-bo-tinh-giam-doc-bao-va-phat-thanh-truyen-hinh-tinh-tham-va-lam-viec-tai-xa-thang-mo?id=259979&type=NEWS",
+        "date": "2026-09-25"
+      }
     },
     {
       "name": "Xã Thông Nguyên",
       "secretary": "Trần Quang Bằng",
-      "chair": "Vũ Thế Phương"
+      "secretarySource": {
+        "url": "https://thongnguyen.tuyenquang.gov.vn/vi/tin-bai/dang-uy-xa-thong-nguyen-to-chuc-hoi-nghi-quan-triet-hoc-tap-va-cu-the-hoa-cac-nghi-quyet-chi-thi?id=257159&type=NEWS",
+        "date": "2026-09-11"
+      },
+      "chair": "Vũ Thế Phương",
+      "chairSource": {
+        "url": "https://thongnguyen.tuyenquang.gov.vn/vi/tin-bai/dang-uy-xa-thong-nguyen-to-chuc-hoi-nghi-quan-triet-hoc-tap-va-cu-the-hoa-cac-nghi-quyet-chi-thi?id=257159&type=NEWS",
+        "date": "2026-09-11"
+      }
     },
     {
       "name": "Xã Thuận Hòa",
       "secretary": "Đặng Thị Phượng",
-      "chair": "Triệu Quốc Đạt"
+      "secretarySource": {
+        "url": "https://thuanhoa.tuyenquang.gov.vn/vi/tin-bai/lanh-dao-xa-khen-thuong-dot-xuat-tap-the-ca-nhan-co-thanh-tich-trong-kham-pha-vu-trom-cap-xe-may?id=258939&type=NEWS",
+        "date": "2026-09-17"
+      },
+      "chair": "Triệu Quốc Đạt",
+      "chairSource": {
+        "url": "https://thuanhoa.tuyenquang.gov.vn/vi/tin-bai/lanh-dao-xa-khen-thuong-dot-xuat-tap-the-ca-nhan-co-thanh-tich-trong-kham-pha-vu-trom-cap-xe-may?id=258939&type=NEWS",
+        "date": "2026-09-17"
+      }
     },
     {
       "name": "Xã Thượng Lâm",
       "secretary": "Nguyễn Văn Hòa",
-      "chair": "Ma Công Khâm"
+      "secretarySource": {
+        "url": "https://thuonglam.tuyenquang.gov.vn/vi/tin-bai/thuong-lam-to-chuc-hoi-nghi-cong-bo-nghi-quyet-quyet-dinh-sap-xep-to-chuc-lai-thon-chi-bo-thon-va-nhan-su-cac-thon-sau-sap-xep-tren-dia-ban-xa?id=239228&type=NEWS",
+        "date": "2026-06-29"
+      },
+      "chair": "Ma Công Khâm",
+      "chairSource": {
+        "url": "https://thuonglam.tuyenquang.gov.vn/vi/tin-bai/thuong-lam-to-chuc-hoi-nghi-cong-bo-nghi-quyet-quyet-dinh-sap-xep-to-chuc-lai-thon-chi-bo-thon-va-nhan-su-cac-thon-sau-sap-xep-tren-dia-ban-xa?id=239228&type=NEWS",
+        "date": "2026-06-29"
+      }
     },
     {
       "name": "Xã Thượng Nông",
       "secretary": "Ma Thế Hải",
-      "chair": "Nguyễn Anh Dũng"
+      "secretarySource": {
+        "url": "https://thuongnong.tuyenquang.gov.vn/vi/tin-bai/thuong-nong-tham-du-hoi-nghi-hoc-tap-quan-triet-trien-khai-thuc-hien-cac-van-ban-cua-ban-chap-hanh-dang-bo-tinh-ban-thuong-vu-tinh-uy?id=259906&type=NEWS",
+        "date": "2026-09-25"
+      },
+      "chair": "Nguyễn Anh Dũng",
+      "chairSource": {
+        "url": "https://thuongnong.tuyenquang.gov.vn/vi/tin-bai/thuong-nong-tham-du-hoi-nghi-hoc-tap-quan-triet-trien-khai-thuc-hien-cac-van-ban-cua-ban-chap-hanh-dang-bo-tinh-ban-thuong-vu-tinh-uy?id=259906&type=NEWS",
+        "date": "2026-09-25"
+      }
     },
     {
       "name": "Xã Thượng Sơn",
       "secretary": "Mai Thị Hạnh",
-      "chair": "Nguyễn Văn Vinh"
+      "secretarySource": {
+        "url": "https://mttq.tuyenquang.gov.vn/tin/130424/mttq-va-cac-to-chuc-chinh-tri-xa-hoi-xa-thuong-son-phat-dong-ra-quan-san-xuat-vu-dong-nam-2026-130424",
+        "date": "2026-10-07"
+      },
+      "chair": "Nguyễn Văn Vinh",
+      "chairSource": {
+        "url": "https://mttq.tuyenquang.gov.vn/tin/130424/mttq-va-cac-to-chuc-chinh-tri-xa-hoi-xa-thuong-son-phat-dong-ra-quan-san-xuat-vu-dong-nam-2026-130424",
+        "date": "2026-10-07"
+      }
     },
     {
       "name": "Xã Tiên Nguyên",
       "secretary": "Nguyễn Văn Hưng",
-      "chair": "Hoàng Văn Phương"
+      "secretarySource": {
+        "url": "https://tiennguyen.tuyenquang.gov.vn/vi/tin-bai/tien-nguyen-tong-ket-nam-hoc-2025-2026-trien-khai-nhiem-vu-nam-hoc-2026-2027?id=257194&type=NEWS",
+        "date": "2026-09-11"
+      },
+      "chair": "Hoàng Văn Phương",
+      "chairSource": {
+        "url": "https://tiennguyen.tuyenquang.gov.vn/vi/tin-bai/tien-nguyen-trien-khai-nhiem-vu-cong-tac-tuyen-quan-nam-2027?id=259455&type=NEWS",
+        "date": "2026-09-21"
+      }
     },
     {
       "name": "Xã Tiên Yên",
       "secretary": "Hoàng Trọng Khoắn",
-      "chair": "Lê Thị Hồng Thắng"
+      "secretarySource": {
+        "url": "https://tienyen.tuyenquang.gov.vn/vi/tin-bai/xa-tien-yen-huong-ung-chuong-trinh-di-bo-cung-viet-nam-tien-buoc-nam-2026?id=254683&type=NEWS",
+        "date": "2026-08-30"
+      },
+      "chair": "Nguyễn Văn Dũng",
+      "chairSource": {
+        "url": "https://tienyen.tuyenquang.gov.vn/vi/tin-bai/doi-thoai-giua-chu-tich-ubnd-xa-voi-cong-dan?id=254390&type=NEWS",
+        "date": "2026-08-28"
+      }
     },
     {
       "name": "Xã Tri Phú",
       "secretary": "Lê Ngọc Tân",
-      "chair": "Nguyễn Minh Phú"
+      "secretarySource": {
+        "url": "https://kiemlam.tuyenquang.gov.vn/vi/news/don-vi-truc-thuoc/hoi-nghi-tang-cuong-cong-tac-quan-ly-bao-ve-rung-va-phat-trien-rung-tai-xa-tri-phu-541.html",
+        "date": "2026-05-06"
+      },
+      "chair": "Nguyễn Minh Phú",
+      "chairSource": {
+        "url": "https://kiemlam.tuyenquang.gov.vn/vi/news/don-vi-truc-thuoc/hoi-nghi-tang-cuong-cong-tac-quan-ly-bao-ve-rung-va-phat-trien-rung-tai-xa-tri-phu-541.html",
+        "date": "2026-05-06"
+      }
     },
     {
       "name": "Xã Trung Hà",
       "secretary": "Hoàng Việt Hùng",
-      "chair": "Nguyễn Mạnh Cường"
+      "secretarySource": {
+        "url": "https://trungha.tuyenquang.gov.vn/vi/tin-bai/lanh-dao-xa-trung-ha-kiem-tra-vung-quy-hoach-trong-lua-nang-suat-chat-luong-cao-giai-doan-2026-2030?id=252643&type=NEWS",
+        "date": "2026-08-21"
+      },
+      "chair": "Nguyễn Mạnh Cường",
+      "chairSource": {
+        "url": "https://trungha.tuyenquang.gov.vn/vi/tin-bai/ubnd-xa-trung-ha-to-chuc-gap-mat-nhan-ky-niem-81-nam-ngay-truyen-thong-cac-co-quan-hanh-chinh-nha-nuoc?id=254922&type=NEWS",
+        "date": "2026-09-03"
+      }
     },
     {
       "name": "Xã Trung Sơn",
       "secretary": "Nguyễn Anh Tuấn",
-      "chair": "Nguyễn Mạnh Hà"
+      "secretarySource": {
+        "url": "https://duccqd.tuyenquang.vn/tin/cong-tac-xay-dung-va-phat-trien-dang/then-chot-cua-chinh-quyen-gan-dan-bai-cuoi-tang-suc-manh-cho-cap-xa",
+        "date": "2026-02-27"
+      },
+      "chair": "Nguyễn Mạnh Hà",
+      "chairSource": {
+        "url": "https://congan.tuyenquang.gov.vn/vi/tin-bai/cong-an-xa-trung-son-to-chuc-hoi-nghi-tong-ket-nam-2025-trien-khai-cong-tac-2026?id=183605&type=NEWS",
+        "date": "2025-12-30",
+        "note": "Đang đối chiếu nguồn mới hơn cho chức danh này."
+      }
     },
     {
       "name": "Xã Trung Thịnh",
       "secretary": "Vương Đình Thuấn",
-      "chair": "Đào Xuân Hòa"
+      "secretarySource": {
+        "url": "https://trungthinh.tuyenquang.gov.vn/vi/tin-bai/xa-trung-thinh-khai-mac-huan-luyen-dan-quan-nam-2026?id=235005&type=NEWS",
+        "date": "2026-06-10"
+      },
+      "chair": "Đào Xuân Hòa",
+      "chairSource": {
+        "url": "https://trungthinh.tuyenquang.gov.vn/vi/tin-tuc-su-kien-96?id=15166&type=NEWS",
+        "date": "2026-07-14"
+      }
     },
     {
       "name": "Xã Trường Sinh",
-      "secretary": "Dương Thị Phương Nhung",
-      "chair": "Dương Thị Phương Nhung"
+      "secretary": "Nguyễn Trung Kiên",
+      "secretarySource": {
+        "url": "https://truongsinh.tuyenquang.gov.vn/vi/tin-bai/hoi-nghi-thuong-ky-uy-ban-nhan-dan-xa-truong-sinh-thang-9-nam-2026?id=255847&type=NEWS",
+        "date": "2026-09-07"
+      },
+      "chair": "Trần Trọng Phi Trường",
+      "chairSource": {
+        "url": "https://truongsinh.tuyenquang.gov.vn/vi/tin-bai/dang-uy-xa-truong-sinh-to-chuc-le-trao-tang-huy-hieu-dang-dot-0292026?id=254261&type=NEWS",
+        "date": "2026-08-28"
+      }
     },
     {
       "name": "Xã Tùng Bá",
       "secretary": "Triệu Sơn An",
-      "chair": "Hoàng Trung Tá"
+      "secretarySource": {
+        "url": "https://tungba.tuyenquang.gov.vn/vi/tin-bai/xa-tung-ba-hoi-nghi-ban-chi-dao-thuc-hien-cac-chuong-trinh-muc-tieu-quoc-gia-giai-doan-2026-2030?id=257603&type=NEWS",
+        "date": "2026-09-15"
+      },
+      "chair": "Hoàng Trung Tá",
+      "chairSource": {
+        "url": "https://tungba.tuyenquang.gov.vn/vi/tin-bai/xa-tung-ba-to-chuc-le-dang-huong-dang-hoa-tuong-niem-cac-anh-hung-liet-si-nhan-ky-niem-79-nam-ngay-thuong-binh-liet-si-2771947-2772026?id=246188&type=NEWS",
+        "date": "2026-07-27"
+      }
     },
     {
       "name": "Xã Tùng Vài",
       "secretary": "Hạng Dương Thành",
-      "chair": "Nguyễn Văn Lý"
+      "secretarySource": {
+        "url": "https://tungvai.tuyenquang.gov.vn/vi/tin-bai/hoi-nghi-ban-giao-chuc-nang-nhiem-vu-tham-muu-cong-tac-dan-van-ve-uy-ban-mttq-viet-nam-xa-tung-vai?id=253464&type=NEWS",
+        "date": "2026-08-25"
+      },
+      "chair": "Nguyễn Văn Lý",
+      "chairSource": {
+        "url": "https://tungvai.tuyenquang.gov.vn/vi/tin-bai/chu-tich-ubnd-xa-nguyen-van-ly-tham-tang-qua-tre-em-co-hoan-canh-dac-biet-tai-thon-ban-thang?id=259240&type=NEWS",
+        "date": "2026-09-22"
+      }
     },
     {
       "name": "Xã Vị Xuyên",
       "secretary": "Đinh Thế Mạnh",
-      "chair": "Nguyễn Tiến Hùng"
+      "secretarySource": {
+        "url": "https://vixuyen.tuyenquang.gov.vn/vi/tin-bai/tong-ket-danh-gia-ket-qua-hoat-dong-nam-hoc-2025-2026-va-trien-khai-nhiem-vu-nam-2026-2027?id=250983&type=NEWS",
+        "date": "2026-08-16"
+      },
+      "chair": "Lê Kiên",
+      "chairSource": {
+        "url": "https://vixuyen.tuyenquang.gov.vn/vi/tin-bai/hop-ban-chi-huy-phong-thu-dan-su-xa-vi-xuyen?id=259451&type=NEWS",
+        "date": "2026-09-23"
+      }
     },
     {
       "name": "Xã Việt Lâm",
       "secretary": "Hoàng Thị Thanh Huyền",
-      "chair": "Lê Kiên"
+      "secretarySource": {
+        "url": "https://vietlam.tuyenquang.gov.vn/vi/tin-bai/xa-viet-lam-to-chuc-hoi-nghi-so-ket-01-nam-van-hanh-mo-hinh-tong-the-cua-he-thong-chinh-tri-mo-hinh-chinh-quyen-dia-phuong-02-cap-va-gap-mat-tri-an-can-bo-thon-sau-sap-xep?id=240514&type=NEWS",
+        "date": "2026-07-03"
+      },
+      "chair": "Vi Khánh Hòa",
+      "chairSource": {
+        "url": "https://vietlam.tuyenquang.gov.vn/vi/tin-bai/phien-hop-thuong-ky-thang-9-trien-khai-nhiem-vu-trong-tam-thang-10-nam-2026?id=259633&type=NEWS",
+        "date": "2026-09-24"
+      }
     },
     {
       "name": "Xã Vĩnh Tuy",
       "secretary": "Ngô Văn Hiếu",
-      "chair": "Nguyễn Văn Cường"
+      "secretarySource": {
+        "url": "https://vinhtuy.tuyenquang.gov.vn/vi/tin-bai/vinh-tuy-so-ket-hoat-dong-cac-ban-chi-dao-9-thang-dau-nam-2026?id=259401&type=NEWS",
+        "date": "2026-09-22"
+      },
+      "chair": "Nguyễn Văn Cường",
+      "chairSource": {
+        "url": "https://vinhtuy.tuyenquang.gov.vn/vi/tin-bai/vinh-tuy-so-ket-hoat-dong-cac-ban-chi-dao-9-thang-dau-nam-2026?id=259401&type=NEWS",
+        "date": "2026-09-22"
+      }
     },
     {
       "name": "Xã Xín Mần",
       "secretary": "Ngô Văn Tăng",
-      "chair": "Thèn Văn Tiến"
+      "secretarySource": {
+        "url": "https://xinman.tuyenquang.gov.vn/vi/tin-bai/xa-xin-man-tham-du-hoi-nghi-truc-tuyen-nghien-cuu-hoc-tap-quan-triet-va-trien-khai-thuc-hien-mot-so-nghi-quyet-chi-thi-cua-bo-chinh-tri?id=255276&type=NEWS",
+        "date": "2026-09-04"
+      },
+      "chair": "Thèn Văn Tiến",
+      "chairSource": {
+        "url": "https://xinman.tuyenquang.gov.vn/vi/tin-bai/xa-xin-man-tham-du-hoi-nghi-truc-tuyen-nghien-cuu-hoc-tap-quan-triet-va-trien-khai-thuc-hien-mot-so-nghi-quyet-chi-thi-cua-bo-chinh-tri?id=255276&type=NEWS",
+        "date": "2026-09-04"
+      }
     },
     {
       "name": "Xã Xuân Giang",
       "secretary": "Trần Trung Thành",
-      "chair": "Đỗ Diên Hiếu"
+      "secretarySource": {
+        "url": "https://xuangiang.tuyenquang.gov.vn/vi/tin-bai/dang-uy-xa-xuan-giang-quan-triet-cac-van-ban-cua-dang-dot-5-nam-2026?id=249155&type=NEWS",
+        "date": "2026-08-09"
+      },
+      "chair": "Đỗ Diên Hiếu",
+      "chairSource": {
+        "url": "https://xuangiang.tuyenquang.gov.vn/vi/tin-bai/ban-kinh-te-ngan-sach-hdnd-xa-xuan-giang-giam-sat-viec-thuc-hien-nghi-quyet-ve-phat-trien-nong-lam-nghiep-thuy-san?id=259667&type=NEWS",
+        "date": "2026-09-24"
+      }
     },
     {
       "name": "Xã Xuân Vân",
       "secretary": "Lê Thị Hoa",
-      "chair": "Hà Mạnh Linh"
+      "secretarySource": {
+        "url": "https://xuanvan.tuyenquang.gov.vn/vi/tin-bai/xa-xuan-van-to-chuc-le-dang-huong-dang-hoa-tuong-niem-cac-anh-hung-liet-si-nhan-ky-niem-79-nam-ngay-thuong-binh-liet-si-2771947-2772026?id=246124&type=NEWS",
+        "date": "2026-07-27"
+      },
+      "chair": "Hà Mạnh Linh",
+      "chairSource": {
+        "url": "https://xuanvan.tuyenquang.gov.vn/vi/tin-bai/chu-tich-ubnd-xa-xuan-van-tiep-cong-dan-dinh-ky-thang-9-nam-2026?id=259913&type=NEWS",
+        "date": "2026-09-24"
+      }
     },
     {
       "name": "Xã Yên Cường",
       "secretary": "Nông Văn Tuyến",
-      "chair": "Lê Minh Căn"
+      "secretarySource": {
+        "url": "https://btgdvtu.tuyenquang.dcs.vn/tin/van-phong-thong-tin-tong-hop/yen-cuong-gan-dao-tao-nghe-voi-giai-quyet-viec-lam-tao-sinh-ke-ben-vung",
+        "date": "2026-10-19"
+      },
+      "chair": "Lê Minh Căn",
+      "chairSource": {
+        "url": "https://btgdvtu.tuyenquang.dcs.vn/tin/van-phong-thong-tin-tong-hop/yen-cuong-gan-dao-tao-nghe-voi-giai-quyet-viec-lam-tao-sinh-ke-ben-vung",
+        "date": "2026-10-19"
+      }
     },
     {
       "name": "Xã Yên Hoa",
       "secretary": "Nguyễn Thế Mạnh",
-      "chair": "Vi Văn Chung"
+      "secretarySource": {
+        "url": "https://yenhoa.tuyenquang.gov.vn/vi/tin-bai/xa-yen-hoa-to-chuc-chuong-trinh-vui-hoi-trang-ram-nam-2026?id=259821&type=NEWS",
+        "date": "2026-09-24"
+      },
+      "chair": "Vi Văn Chung",
+      "chairSource": {
+        "url": "https://yenhoa.tuyenquang.gov.vn/vi/tin-bai/xa-yen-hoa-to-chuc-chuong-trinh-vui-hoi-trang-ram-nam-2026?id=259821&type=NEWS",
+        "date": "2026-09-24"
+      }
     },
     {
       "name": "Xã Yên Lập",
       "secretary": "Nguyễn Ngọc Hưng",
-      "chair": "Trần Văn Chính"
+      "secretarySource": {
+        "url": "https://yenlap.tuyenquang.gov.vn/vi/tin-bai/dong-chi-bi-thu-dang-uy-xa-yen-lap-tham-kiem-tra-mot-so-mo-hinh-phat-trien-kinh-te-tren-dia-ban-xa?id=222214&type=NEWS",
+        "date": "2026-04-09"
+      },
+      "chair": "Trần Văn Chính",
+      "chairSource": {
+        "url": "https://congan.tuyenquang.gov.vn/vi/tin-bai/lan-toa-suc-manh-toan-dan-bao-ve-an-ninh-to-quoc?id=252302&type=NEWS",
+        "date": "2026-08-20"
+      }
     },
     {
       "name": "Xã Yên Minh",
       "secretary": "Hoàng Cừ",
-      "chair": "Phạm Văn Sơn"
+      "secretarySource": {
+        "url": "https://yenminh.tuyenquang.gov.vn/vi/tin-bai/xa-yen-minh-tham-du-hoi-nghi-truc-tuyen-hoc-tap-quan-triet-trien-khai-thuc-hien-cac-van-ban-cua-tinh-uy?id=259976&type=NEWS",
+        "date": "2026-09-25"
+      },
+      "chair": "Phạm Văn Sơn",
+      "chairSource": {
+        "url": "https://yenminh.tuyenquang.gov.vn/vi/tin-bai/xa-yen-minh-tham-du-hoi-nghi-truc-tuyen-hoc-tap-quan-triet-trien-khai-thuc-hien-cac-van-ban-cua-tinh-uy?id=259976&type=NEWS",
+        "date": "2026-09-25"
+      }
     },
     {
       "name": "Xã Yên Nguyên",
       "secretary": "Hà Thị Minh Quang",
-      "chair": "Nguyễn Gia Luyện"
+      "secretarySource": {
+        "url": "https://yennguyen.tuyenquang.gov.vn/vi/tin-bai/hoi-nghi-giao-ban-cong-tac-dang-chinh-quyen-mttq-va-cac-to-chuc-chinh-tri-xa-hoi-thang-82026?id=256278&type=NEWS",
+        "date": "2026-08-29"
+      },
+      "chair": "Nguyễn Gia Luyện",
+      "chairSource": {
+        "url": "https://yennguyen.tuyenquang.gov.vn/vi/tin-bai/ubnd-xa-yen-nguyen-to-chuc-chuong-trinh-ban-giao-may-tinh-phuc-vu-cong-tac-chuyen-doi-so-o-co-so?id=259462&type=NEWS",
+        "date": "2026-09-23"
+      }
     },
     {
       "name": "Xã Yên Phú",
       "secretary": "Nguyễn Văn Ước",
-      "chair": "Trịnh Quốc Sáng"
+      "secretarySource": {
+        "url": "https://yenphu.tuyenquang.gov.vn/vi/tin-tuc-47?id=1525&type=NEWS",
+        "date": "2026-11-17"
+      },
+      "chair": "Trịnh Quốc Sáng",
+      "chairSource": {
+        "url": "https://yenphu.tuyenquang.gov.vn/vi/tin-tuc-47?id=1525&type=NEWS",
+        "date": "2026-11-17"
+      }
     },
     {
       "name": "Xã Yên Sơn",
-      "secretary": "Nguyễn Văn Thắng",
-      "chair": "Đinh Văn Tính"
+      "secretary": "Khánh Thị Xuyến",
+      "secretarySource": {
+        "url": "https://yenson.tuyenquang.gov.vn/vi/tin-bai/hoi-nghi-ban-thuong-vu-dang-uy-xa-yen-son?id=259778&type=NEWS",
+        "date": "2026-09-24"
+      },
+      "chair": "Đinh Văn Tính",
+      "chairSource": {
+        "url": "https://yenson.tuyenquang.gov.vn/vi/tin-bai/hoi-nghi-ban-thuong-vu-dang-uy-xa-yen-son?id=259778&type=NEWS",
+        "date": "2026-09-24"
+      }
     },
     {
       "name": "Xã Yên Thành",
       "secretary": "Chẳng Thị Liên",
-      "chair": "Lò Mùi Hàn"
+      "secretarySource": {
+        "url": "https://yenthanh.tuyenquang.gov.vn/vi/tin-bai/yen-thanh-trien-khai-cong-tac-tuyen-chon-goi-cong-dan-nhap-ngu-nam-2027?id=257213&type=NEWS",
+        "date": "2026-09-12"
+      },
+      "chair": "Lò Mùi Hàn",
+      "chairSource": {
+        "url": "https://yenthanh.tuyenquang.gov.vn/vi/tin-bai/bch-quan-su-xa-yen-thanh-hoi-nghi-cong-bo-quyet-dinh-mien-nhiem-bo-nhiem-can-bo-dan-quan?id=240483&type=NEWS",
+        "date": "2026-07-03"
+      }
     }
   ]
 }
