@@ -7,10 +7,11 @@ deployment:
       WEB=/home/capnachi/giaoducdiaphuong.com;
       test -f "$WEB/config/config.local.php" ||
       { echo "Thieu config/config.local.php. Chua trien khai."; exit 1; };
+      bash "$REPO/deploy/install-teacher-export-deps.sh";
       mkdir -p "$WEB/admin" "$WEB/inc" "$WEB/assets/brand";
+      cp -R "$REPO/inc/." "$WEB/inc/";
       cp -R "$REPO/public/." "$WEB/";
       cp -R "$REPO/admin/." "$WEB/admin/";
-      cp -R "$REPO/inc/." "$WEB/inc/";
       for item in "$REPO"/assets/*; do
         test "$(basename "$item")" = brand && continue;
         cp -R "$item" "$WEB/assets/";

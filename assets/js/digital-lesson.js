@@ -3,8 +3,8 @@
  const cfg=window.GDDP_LESSON,questions=window.GDDP_PRACTICE||[];
  const storage='gddp-'+cfg.key+'-'+(window.GDDP_LEARNER||'guest');
  let state={answers:{},practice:{},gallery:cfg.defaultGallery||'slides'};
- try{const old=JSON.parse(localStorage.getItem(storage)||'null');if(old&&old.answers&&old.practice&&typeof old.answers==='object'&&typeof old.practice==='object')state={...state,...old};}catch{}
- function save(){try{localStorage.setItem(storage,JSON.stringify(state));}catch{}}
+ try{const old=cfg.draftPreview?null:JSON.parse(localStorage.getItem(storage)||'null');if(old&&old.answers&&old.practice&&typeof old.answers==='object'&&typeof old.practice==='object')state={...state,...old};}catch{}
+ function save(){if(cfg.draftPreview)return;try{localStorage.setItem(storage,JSON.stringify(state));}catch{}}
  window.pilot={getState:()=>state};
  document.querySelectorAll('[data-note]').forEach(x=>{x.value=typeof state.answers[x.dataset.note]==='string'?state.answers[x.dataset.note]:'';x.addEventListener('input',()=>{state.answers[x.dataset.note]=x.value;save();});});
  function node(tag,text,cls){const x=document.createElement(tag);if(text!==undefined)x.textContent=text;if(cls)x.className=cls;return x;}
