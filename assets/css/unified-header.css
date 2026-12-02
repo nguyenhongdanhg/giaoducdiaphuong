@@ -3,3 +3,12 @@
 .gddp-sr-only{position:absolute!important;width:1px;height:1px;padding:0!important;margin:-1px!important;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0!important}
 .gddp-category-tabs a{display:inline-flex;align-items:center;justify-content:center;gap:7px;flex:none}.gddp-tab-icon{width:20px;height:20px;flex:none;vertical-align:middle}.gddp-unified,.gddp-tabs-shell{box-sizing:border-box;max-width:100%}.gddp-unified .nav-action{font-family:system-ui,sans-serif}.gddp-tabs-shell .gddp-category-tabs{min-width:0}@media(max-width:700px){.gddp-tab-icon{width:17px;height:17px}}
 .gddp-category-tabs:before,.gddp-category-tabs:after{height:32px;min-width:0;flex:1 1 0;max-width:260px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2256%22%20height%3D%2232%22%20viewBox%3D%220%200%2056%2032%22%3E%3Cg%20fill%3D%22%23e7a6b6%22%20stroke%3D%22%23ce8499%22%20stroke-width%3D%22.45%22%20transform%3D%22translate(28%2016)%22%3E%3Cellipse%20cy%3D%22-6%22%20rx%3D%224%22%20ry%3D%226%22%2F%3E%3Cellipse%20cy%3D%22-6%22%20rx%3D%224%22%20ry%3D%226%22%20transform%3D%22rotate(72)%22%2F%3E%3Cellipse%20cy%3D%22-6%22%20rx%3D%224%22%20ry%3D%226%22%20transform%3D%22rotate(144)%22%2F%3E%3Cellipse%20cy%3D%22-6%22%20rx%3D%224%22%20ry%3D%226%22%20transform%3D%22rotate(216)%22%2F%3E%3Cellipse%20cy%3D%22-6%22%20rx%3D%224%22%20ry%3D%226%22%20transform%3D%22rotate(288)%22%2F%3E%3Ccircle%20r%3D%222.4%22%20fill%3D%22%23d4ad71%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M3%2022Q9%2014%2016%2020M40%2012Q47%2018%2053%2010%22%20stroke%3D%22%239cb8a3%22%20fill%3D%22none%22%20stroke-width%3D%221%22%2F%3E%3C%2Fsvg%3E") center / 56px 32px repeat-x;opacity:.42;mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent)}.gddp-tabs-shell .gddp-category-tabs{justify-content:safe center}
+.gddp-unified .gddp-survey-link[aria-current="page"] {
+    color: #ffe4a4;
+    text-decoration: underline;
+    text-underline-offset: .28em;
+}
+@media (min-width: 1200px) and (max-width: 1379px) {
+    .gddp-unified .nav { gap: 12px; }
+    .gddp-unified .nav-links { gap: 11px; font-size: 13px; }
+}

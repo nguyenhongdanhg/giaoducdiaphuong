@@ -22,7 +22,7 @@ foreach ($stats as [$ic, $lbl, $num, $cls]) {
 echo '</div>';
 echo '<div class="admin-quicklinks">';
 $modules=[['Khám phá và bản đồ','places.php','Quản lý địa danh và dữ liệu bản đồ.'],['Học tập và đánh giá','questions.php','Quản lý ngân hàng câu hỏi.'],['Đa phương tiện','media.php','Quản lý ảnh, video và âm thanh.']];
-if(($_SESSION['role']??'')==='admin')$modules=array_merge($modules,[['Giao diện website','brand.php','Logo, banner và bộ nhận diện.'],['Trí tuệ nhân tạo','ai-assistant.php','Cấu hình trợ lý AI học sinh.'],['Cài đặt hệ thống','settings.php','Cấu hình và công cụ quản trị.'],['Bài viết Khám phá','discovery.php','Biên tập và công khai bài viết.']]);
+if(($_SESSION['role']??'')==='admin')$modules=array_merge($modules,[['Khảo sát – Góp ý','khao-sat.php','Xem thống kê và phản hồi về website.'],['Giao diện website','brand.php','Logo, banner và bộ nhận diện.'],['Trí tuệ nhân tạo','ai-assistant.php','Cấu hình trợ lý AI học sinh.'],['Cài đặt hệ thống','settings.php','Cấu hình và công cụ quản trị.'],['Bài viết Khám phá','discovery.php','Biên tập và công khai bài viết.']]);
 foreach($modules as [$name,$href,$desc])echo '<a class="panel" href="'.e($href).'"><h2>'.e($name).'</h2><p>'.e($desc).'</p></a>';
 echo '</div>';
 
