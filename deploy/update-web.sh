@@ -11,6 +11,7 @@ STAMP="$(date +%Y%m%d-%H%M%S)"
 
 cd "$REPO"
 [ "${SKIP_PULL:-0}" = "1" ] || git pull --ff-only
+bash deploy/install-teacher-export-deps.sh
 
 mkdir -p "$WEB/admin" "$WEB/inc" "$WEB/config"
 

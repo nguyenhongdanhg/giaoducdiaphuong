@@ -12,13 +12,14 @@ Bản nháp và URL xem trước là riêng tư. Tính năng này phục vụ bi
 ## Chuẩn bị trên cPanel
 
 - Dùng PHP 8.1 trở lên, bản 64 bit. Hệ thống học tập cần PDO MySQL. Trợ lý AI cần cURL và OpenSSL. Cài và kiểm tra các extension mà Composer yêu cầu, gồm `dom`, `fileinfo`, `gd`, `iconv`, `mbstring`, `simplexml`, `xml`, `xmlreader`, `xmlwriter`, `zip` và `zlib`. Dùng cùng phiên bản PHP cho Composer và website.
-- Trên Terminal cPanel, vào thư mục repo đã cập nhật và chạy các lệnh sau. `.cpanel.yml` hiện có sẽ sao chép `inc/vendor` khi triển khai. PHP trên web cần quyền ghi thư mục tạm.
+- Trong cPanel, chọn **Git Version Control → Manage → Update from Remote → Deploy HEAD Commit**. Trước khi chép mã, triển khai tự chạy `deploy/install-teacher-export-deps.sh` để cài thư viện theo `composer.lock` và kiểm tra PHP. Lỗi Composer hoặc thiếu extension sẽ hiện trong nhật ký triển khai. PHP trên web cần quyền ghi thư mục tạm.
+- Nếu cPanel dùng PHP khác trong Terminal, chọn đúng CLI của website khi chạy thủ công. Ví dụ dưới đây dùng EasyApache PHP 8.3 và chạy từ thư mục repo đã cập nhật.
 
   ```sh
-  composer install --no-dev --prefer-dist --optimize-autoloader
-  composer check-platform-reqs --no-dev
+  GDDP_DEPLOY_PHP=/opt/cpanel/ea-php83/root/usr/bin/php SKIP_PULL=1 bash deploy/update-web.sh
   ```
 
+  Nếu Composer ở đường dẫn riêng, đặt thêm `GDDP_DEPLOY_COMPOSER` trỏ đến tệp Composer. Có thể kiểm tra PHP và thư viện riêng bằng `bash deploy/install-teacher-export-deps.sh` trước khi cập nhật web.
 - Dùng kết nối OpenAI hiện có trong Trợ lý AI. Model phải hỗ trợ JSON Schema của Responses API. Nếu bật tìm web, model phải hỗ trợ công cụ `web_search`. Tìm web và soạn bài là hai lần gọi và dùng chung giới hạn ngày. Máy chủ cần đủ thời gian chạy cho hai lần gọi mạng liên tiếp.
 - Bảng `teacher_lesson_drafts` được tạo khi giáo viên mở tính năng lần đầu. Tài khoản DB cần quyền tạo bảng trong lần khởi tạo. Giữ quyền truy cập bảng như các bảng học tập.
 

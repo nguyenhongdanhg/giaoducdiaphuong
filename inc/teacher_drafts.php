@@ -3,6 +3,13 @@ require_once __DIR__.'/learning.php';
 require_once __DIR__.'/ai_assistant.php';
 
 function teacher_draft_schema(): void {
+    try {
+        db()->query('SELECT 1 FROM teacher_lesson_drafts LIMIT 0');
+        return;
+    } catch (PDOException $error) {
+        if ($error->getCode() !== '42S02') throw $error;
+    }
+
     db()->exec("CREATE TABLE IF NOT EXISTS teacher_lesson_drafts (
         id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
         teacher_id INT NOT NULL,

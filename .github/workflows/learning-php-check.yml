@@ -9,9 +9,23 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: curl, dom, fileinfo, gd, iconv, mbstring, openssl, pdo_mysql, simplexml, xml, xmlreader, xmlwriter, zip, zlib
+          tools: composer
+          coverage: none
       - name: Check PHP syntax
         run: |
           php --version
           git ls-files -z '*.php' | xargs -0 -r -n 1 php -l
       - name: Run offline assistant regression tests
         run: php tests/ai-assistant-smoke.php
+      - name: Install and check cPanel export dependencies
+        run: bash deploy/install-teacher-export-deps.sh
+      - name: Test saved drafts and downloads
+        run: php tests/teacher_drafts_test.php
+      - name: Check existing lesson rendering and grading
+        run: |
+          php tests/presentation_test.php
+          php tests/learning_test.php
