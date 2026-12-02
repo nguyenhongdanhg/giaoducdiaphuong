@@ -8,7 +8,7 @@ function admin_header(string $title, string $active) {
     $U = $GLOBALS['U'];
     $groups = [
  'Tổng quan'=>['dashboard'=>['◫','Tổng quan','dashboard.php'],'sync'=>['⇄','Đồng bộ website','site-sync.php']],
- 'Quản lý nội dung'=>['books'=>['▤','Học liệu hợp nhất','books.php?type=hop_nhat'],'source_books'=>['▤','Sách HTML nguồn','books.php?type=nguon'],'pages'=>['✎','Soạn bài & trang sách','pages.php'],'text_review'=>['✓','Rà soát nội dung','text-review.php'],'editorial_corpus'=>['▤','Kho chữ nguồn 1–12','editorial-corpus.php'],'reconciliation'=>['⇄','Đối chiếu & hợp nhất','reconciliation.php']],
+ 'Quản lý nội dung'=>['public_lessons'=>['▤','Học liệu số đang công khai','public-lessons.php'],'books'=>['▤','Học liệu hợp nhất','books.php?type=hop_nhat'],'source_books'=>['▤','Sách HTML nguồn','books.php?type=nguon'],'pages'=>['✎','Soạn bài & trang sách','pages.php'],'text_review'=>['✓','Rà soát nội dung','text-review.php'],'editorial_corpus'=>['▤','Kho chữ nguồn 1–12','editorial-corpus.php'],'reconciliation'=>['⇄','Đối chiếu & hợp nhất','reconciliation.php']],
  'Khám phá và bản đồ'=>['discovery'=>['✎','Bài viết Khám phá','discovery.php'],'places'=>['⌖','Địa danh trong bài đọc','places.php'],'map_data'=>['⌖','Dữ liệu bản đồ & liên kết','site-sync.php?view=map']],
  'Đa phương tiện'=>['media'=>['▦','Kho tệp media','media.php'],'gallery'=>['▦','Bộ sưu tập từ bài học','site-sync.php?view=media']],
  'Học tập và đánh giá'=>['learning'=>['◇','Lớp học & bài nộp','learning.php'],'questions'=>['?','Ngân hàng câu hỏi','questions.php']],
