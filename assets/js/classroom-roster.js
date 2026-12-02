@@ -4,6 +4,7 @@ const $=id=>document.getElementById(id);
 const select=$('classSelect'),data=$('rosterData'),className=$('className'),classNames=$('classNames'),save=$('saveClass');
 if(!select||!data||!save)return;
 const key='gddp.calling.rosters.v1';
+const isMuc=document.body.dataset.game==='muc';
 let rosters={};
 try{const stored=JSON.parse(localStorage.getItem(key)||'{}');if(stored&&typeof stored==='object'&&!Array.isArray(stored))rosters=stored;}catch{}
 function rows(raw){return raw.split(/[\r\n]+/).map(x=>x.trim()).filter(Boolean).slice(0,150);}
@@ -18,6 +19,6 @@ try{localStorage.setItem(key,JSON.stringify(rosters));}catch{alert('Không lưu 
 render();select.value=name;data.textContent=JSON.stringify(rosters);select.dispatchEvent(new Event('change',{bubbles:true}));syncEditor();
 });
 select.addEventListener('change',syncEditor);
-const first=Object.keys(rosters)[0];if(first&&select.value===''){select.value=first;select.dispatchEvent(new Event('change',{bubbles:true}));}
+const first=Object.keys(rosters)[0];if(first&&select.value===''){select.value=first;/* game initializes after this script, taking select.value */}
 syncEditor();
 })();
