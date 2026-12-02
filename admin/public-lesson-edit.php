@@ -72,7 +72,7 @@ $row = gddp_lesson_edit_row($key);
 $current = ($row['source_hash'] ?? null) === $source['hash'];
 $published = $current ? json_decode($row['published'] ?? '{}',true) : [];
 $draft = $current && isset($row['draft']) ? json_decode($row['draft'],true) : null;
-$field = (string)($_GET['field'] ?? '');
+$field = (string)($_GET['field'] ?? (isset($_GET['edit']) && $canEdit ? array_key_first($fields) : ''));
 admin_header('Biên tập học liệu công khai','public_lessons');
 flash($error,true);
 flash(['save'=>'Đã lưu bản nháp.','publish'=>'Đã xuất bản nội dung.'][$_GET['done'] ?? ''] ?? null);
@@ -87,7 +87,7 @@ flash(['save'=>'Đã lưu bản nháp.','publish'=>'Đã xuất bản nội dung
     <?= admin_csrf_field() ?>
     <input type="hidden" name="revision" value="<?= (int)$row['revision'] ?>">
     <input type="hidden" name="source_hash" value="<?= e($source['hash']) ?>">
-    <button class="btn" name="action" value="publish">Xuất bản các thay đổi bên dưới</button>
+    <button class="btn" name="action" value="publish">Xuất bản bản nháp</button>
   </form>
   <?php endif; ?>
 </section>
@@ -98,7 +98,7 @@ flash(['save'=>'Đã lưu bản nháp.','publish'=>'Đã xuất bản nội dung
   <input type="hidden" name="source_hash" value="<?= e($source['hash']) ?>">
   <input type="hidden" name="field" value="<?= e($field) ?>">
   <label for="lesson-text">Nội dung bản nháp</label>
-  <textarea id="lesson-text" class="txt" name="value" rows="8" maxlength="12000" required><?= e($error ? (string)($_POST['value'] ?? '') : ($draft !== null ? ($draft[$field] ?? $fields[$field]) : ($published[$field] ?? $fields[$field]))) ?></textarea>
+  <textarea id="lesson-text" class="txt" name="value" rows="8" style="display:block;width:100%;margin:.5rem 0" maxlength="12000" required><?= e($error ? (string)($_POST['value'] ?? '') : ($draft !== null ? ($draft[$field] ?? $fields[$field]) : ($published[$field] ?? $fields[$field]))) ?></textarea>
   <button class="btn" name="action" value="save">Lưu bản nháp</button>
   <a href="<?= e($page) ?>">Quay lại</a>
 </form>
@@ -116,7 +116,7 @@ flash(['save'=>'Đã lưu bản nháp.','publish'=>'Đã xuất bản nội dung
     ?>
     <tr><th scope="row"><?= e($label) ?></th><td><?= nl2br(e($live)) ?></td>
     <?php if ($draft !== null): ?><td><?= $pending === $live ? '—' : nl2br(e($pending)) ?></td><?php endif; ?>
-    <?php if ($canEdit): ?><td><a href="<?= e($page.'&field='.rawurlencode($name)) ?>">Sửa</a></td><?php endif; ?></tr>
+    <?php if ($canEdit): ?><td><a class="btn gray sm" href="<?= e($page.'&field='.rawurlencode($name).'#lesson-text') ?>">Sửa đoạn</a></td><?php endif; ?></tr>
     <?php endforeach; ?>
     </tbody>
   </table>
