@@ -4,13 +4,11 @@ const $=id=>document.getElementById(id);
 const select=$('classSelect'),data=$('rosterData'),className=$('className'),classNames=$('classNames'),save=$('saveClass');
 if(!select||!data||!save)return;
 const key='gddp.calling.rosters.v1';
-window.GDDP_CALL_ROSTERS={};
-const isMuc=document.body.dataset.game==='muc';
 let rosters={};
 try{const stored=JSON.parse(localStorage.getItem(key)||'{}');if(stored&&typeof stored==='object'&&!Array.isArray(stored))rosters=stored;}catch{}
 function rows(raw){return raw.split(/[\r\n]+/).map(x=>x.trim()).filter(Boolean).slice(0,150);}
 function render(){window.GDDP_CALL_ROSTERS=rosters;const previous=select.value;select.querySelectorAll('option:not(:first-child)').forEach(x=>x.remove());Object.keys(rosters).sort((a,b)=>a.localeCompare(b,'vi')).forEach(name=>{const opt=document.createElement('option');opt.value=name;opt.textContent=name+' · '+rosters[name].length+' học sinh';select.append(opt)});data.textContent=JSON.stringify(rosters);if(Object.prototype.hasOwnProperty.call(rosters,previous))select.value=previous;}
-render();window.GDDP_CALL_ROSTERS=rosters;
+render();
 function syncEditor(){const name=select.value;className.value=name;classNames.value=name?(rosters[name]||[]).map(s=>s.name).join('\n'):'';}
 save.addEventListener('click',()=>{
 const name=className.value.trim().slice(0,70),names=rows(classNames.value);
