@@ -163,6 +163,7 @@ textarea:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(142,181
 @media(prefers-reduced-motion:reduce){.confetti{display:none}.lot.shake{animation:none}}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 </style>
+<link rel="stylesheet" href="/assets/css/tien-ich-refresh.css?v=20261202-1">
 </head>
 <body>
 <?php gddp_header('tien-ich'); ?>
@@ -177,6 +178,7 @@ textarea:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(142,181
     <button class="tab-btn" id="tab-lot" role="tab" aria-selected="false" aria-controls="panel-lot" onclick="switchTab('lot')">🎴 Rút thăm</button>
     <button class="tab-btn" id="tab-team" role="tab" aria-selected="false" aria-controls="panel-team" onclick="switchTab('team')">👥 Chia nhóm</button>
     <button class="tab-btn" id="tab-timer" role="tab" aria-selected="false" aria-controls="panel-timer" onclick="switchTab('timer')">⏱️ Đồng hồ</button>
+    <button class="tab-btn" id="tab-call" role="tab" aria-selected="false" aria-controls="panel-call" onclick="switchTab('call')">🎯 Gọi tên học sinh</button>
     <button class="tab-btn" id="tab-memory" role="tab" aria-selected="false" aria-controls="panel-memory" onclick="switchTab('memory')">🧠 Trí nhớ</button>
   </div>
 
@@ -319,6 +321,17 @@ textarea:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(142,181
           <table><tbody id="lapsBody"></tbody></table>
         </div>
       </div>
+    </div>
+  </section>
+
+
+  <!-- Trò chơi gọi tên sử dụng danh sách nhập ngay trên trình duyệt, không truy cập dữ liệu CDS -->
+  <section class="panel" id="panel-call" role="tabpanel" aria-labelledby="tab-call">
+    <div class="call-intro"><div><strong>🎯 Gọi tên bất ngờ</strong><p>Ba sân chơi hoạt hình sinh động. Danh sách người chơi chỉ xử lý trên thiết bị của thầy cô.</p></div><span class="call-tag">Không cần đăng nhập</span></div>
+    <div class="call-games">
+      <a class="call-game" href="/tro-choi-goi-ten.php?game=muc"><span class="call-emoji">🐕</span><strong>Mực ơi đừng dậy!</strong><span>Mực tỉnh giấc, rượt đuổi và chọn một bạn may mắn.</span><b>Vào chơi →</b></a>
+      <a class="call-game" href="/tro-choi-goi-ten.php?game=egg"><span class="call-emoji">🥚</span><strong>Trộm trứng</strong><span>Gà mẹ phát hiện ai lấy trứng và gọi tên bất ngờ.</span><b>Vào chơi →</b></a>
+      <a class="call-game" href="/tro-choi-goi-ten.php?game=ufo"><span class="call-emoji">🛸</span><strong>UFO chọn bạn</strong><span>Đĩa bay đáp xuống, phát hiện bạn được chọn.</span><b>Vào chơi →</b></a>
     </div>
   </section>
 
@@ -743,7 +756,7 @@ function swTick(){
   swElapsed=performance.now()-swStart;
   swPaint();
 }
-function swStart(){
+function swStartTimer(){
   if(swRunning)return;
   swRunning=true;
   swStart=performance.now()-swElapsed;
@@ -756,7 +769,7 @@ function swStop(){
   if(swTimer){clearInterval(swTimer);swTimer=null;}
   swPaint();
 }
-function swToggle(){swRunning?swStop():swStart();}
+function swToggle(){swRunning?swStop():swStartTimer();}
 function swLap(){
   if(!swRunning&&!swElapsed)return;
   swLaps.unshift(swElapsed);
