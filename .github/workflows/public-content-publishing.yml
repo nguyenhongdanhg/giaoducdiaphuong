@@ -1,0 +1,43 @@
+name: Public content publishing
+on:
+  pull_request:
+    paths:
+      - 'admin/**'
+      - 'inc/**'
+      - 'public/**'
+      - 'tests/public-content-publishing.sh'
+      - '.github/workflows/public-content-publishing.yml'
+  push:
+    branches: [feature/admin-public-content-sync]
+permissions:
+  contents: read
+jobs:
+  mysql-publishing:
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ROOT_PASSWORD: fixture-root
+          MYSQL_DATABASE: gddp_test
+          MYSQL_USER: gddp_test
+          MYSQL_PASSWORD: fixture-password
+        ports:
+          - 3306:3306
+        options: >-
+          --health-cmd="mysqladmin ping --silent"
+          --health-interval=10s
+          --health-timeout=5s
+          --health-retries=10
+    env:
+      DB_HOST: 127.0.0.1
+      DB_NAME: gddp_test
+      DB_USER: gddp_test
+      DB_PASS: fixture-password
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test publishing with MySQL
+        run: |
+          php -m | grep -Fx pdo_mysql
+          php -m | grep -Fx mbstring
+          bash tests/public-content-publishing.sh
