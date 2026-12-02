@@ -24,6 +24,15 @@ admin="$base/admin/public-lesson-edit.php?lesson=l12-bdkh"
 public="$base/public/bai-hoc.php?lesson=l12-bdkh"
 marker='Noi dung kiem thu xuat ban 20701'
 curl --retry 10 --retry-connrefused --retry-delay 1 -fsS -b PHPSESSID=gddp-test-admin "$admin" >"$work/admin"
+curl -fsS -b PHPSESSID=gddp-test-editor "$base/admin/public-lessons.php?grade=12" >"$work/list"
+grep -Fq 'public-lesson-edit.php?lesson=l12-bdkh&amp;edit=1#lesson-text' "$work/list"
+curl -fsS -b PHPSESSID=gddp-test-editor "$admin&edit=1" >"$work/editor"
+grep -Fq 'id="lesson-text"' "$work/editor"
+curl -fsS -b PHPSESSID=gddp-test-editor "$base/admin/public-lessons.php?grade=1" >"$work/grade-one"
+if grep -Fq 'lesson=l12-bdkh' "$work/grade-one"; then
+  echo 'The class filter returned a lesson from the wrong grade' >&2
+  exit 1
+fi
 hash=$(sha256sum public/hoclieu/l12-bdkh/lesson.json | cut -d ' ' -f 1)
 
 post() {
