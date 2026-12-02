@@ -24,9 +24,9 @@ header('Content-Type: text/html; charset=utf-8');
     </div>
   </section>
   <aside class="game-settings" aria-label="Tùy chọn trò chơi">  <section class="card" id="participants">
-    <label class="roster-label">Chọn lớp<select id="classSelect"><option value="">— Nhập riêng / dùng số thứ tự —</option><option value="my">Danh sách của tôi</option></select></label>
+    <label class="roster-label">Chọn danh sách<select id="classSelect"><option value="">— Nhập riêng / dùng số thứ tự —</option><option value="my">Danh sách của tôi</option></select></label>
     <h2 class="step">Người chơi <small id="total"></small></h2>
-    <details class="roster-editor"><summary>Danh sách / nhập riêng</summary><div class="modes" role="radiogroup" aria-label="Cách nhập người chơi">
+    <details class="roster-editor"><summary>Danh sách / nhập riêng · Chỉ lưu trên thiết bị</summary><div class="modes" role="radiogroup" aria-label="Cách nhập người chơi">
       <label><input type="radio" name="mode" id="modeNum" value="num"> Dùng số thứ tự</label>
       <label><input type="radio" name="mode" id="modeName" value="name"> Dùng tên</label>
     </div>
@@ -58,7 +58,7 @@ header('Content-Type: text/html; charset=utf-8');
       <button type="button" class="small" id="fs" hidden>Toàn màn hình</button>
     </div>
     
-    <p class="hint">Hiệu ứng hoạt hình và âm thanh tạo trên trình duyệt, không tải học liệu học sinh lên máy chủ.</p>
+    <details class="audio-credits"><summary>Nguồn âm thanh</summary><p>Tiếng gà và giọng người: Breviceps, tonsil5 (Freesound), Joseph SARDIN (BigSoundBank), CC0 1.0. Nhạc Trộm trứng: Sneaky Snitch và Monkeys Spinning Monkeys — Kevin MacLeod (incompetech.com), <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Đã cắt 30 giây, chuẩn hóa mức âm và thêm fade. <a href="https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100772" target="_blank" rel="noopener">Nguồn Sneaky Snitch</a> · <a href="https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400011" target="_blank" rel="noopener">Nguồn Monkeys Spinning Monkeys</a>. Nhạc không gian và tiếng tia hút UFO: âm thanh tổng hợp được tạo cho CDS. Lời cảm thán tiếng Việt được tổng hợp bằng Piper / VAIS-1000; <a href="https://huggingface.co/rhasspy/piper-voices/tree/main/vi/vi_VN/vais1000/medium" target="_blank" rel="noopener">nguồn mô hình và dữ liệu CC BY 4.0</a>.</p></details>
     <div class="timeset">
       <div class="trow">
         <span class="tl">Thời gian chọn <output id="durOut">20 giây</output></span>
@@ -75,4 +75,4 @@ header('Content-Type: text/html; charset=utf-8');
   </section>
   </aside></main>
 </div>
-<script id="rosterData" type="application/json">{}</script><script src="/assets/js/gddp-calling-roster.js?v=1"></script><script src="/assets/goi-ten/assets.js?v=6"></script><script src="/assets/goi-ten/games.js?v=6"></script></body></html>
+<script id="rosterData" type="application/json">{}</script><script src="/assets/js/gddp-calling-roster.js?v=1"></script><script src="/assets/goi-ten/assets.js?v=7"></script><script src="/assets/goi-ten/audio.js?v=7"></script><script src="/assets/goi-ten/games.js?v=7"></script></body></html>
