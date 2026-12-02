@@ -18,7 +18,9 @@ jobs:
           php -l public/tien-ich-goi-ten.php
           node --check assets/goi-ten/games.js
           node --check assets/goi-ten/assets.js
-          node --check assets/js/gddp-muc-game.js
+          node --check assets/cds-muc.js
+          node --check assets/cds-muc-scene.js
+          node --check assets/js/gddp-muc-roster.js
           node --check assets/js/gddp-calling-roster.js
       - name: Utility logic and integration assertions
         run: node tests/utility_games_test.cjs
