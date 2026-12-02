@@ -49,20 +49,21 @@ if($kind==='image'){
  foreach(digital_topics() as $topic){
   if($grade&&(int)$topic['grade']!==$grade)continue;
   foreach(digital_topic_lessons($topic['id']) as $entry){
-   if(($entry['renderer']??'')!=='structured')continue;
    $base=__DIR__.'/hoclieu/'.$entry['key'];$file=$base.'/lesson.json';
    if(!is_file($file))continue;
    $lesson=json_decode(file_get_contents($file),true);if(!is_array($lesson))continue;
+   $legacy=($entry['renderer']??'')!=='structured';
    $images=[$lesson['hero']??[]];
+   if($legacy)foreach($lesson['sections']??[] as $section)foreach($section['blocks']??[] as $block)if(($block['type']??'')==='IMG'&&!empty($block['source'])&&!empty($block['caption'])&&!preg_match('/^Bảng\\s/iu',$block['caption']))$images[]=['path'=>$block['file']??'','caption'=>$block['caption'],'source'=>str_replace(['[1]','[2]'],['TQ12','HG12'],$block['source']),'legacy_crop'=>true];
    foreach($lesson['sections']??[] as $section)foreach($section['blocks']??[] as $block)if(($block['type']??'')==='gallery')foreach($block['items']??[] as $im)$images[]=$im;
    foreach($images as $im){
     $p=(string)($im['path']??'');$box=$im['bbox']??[];
-    if(!preg_match('~^assets/[a-zA-Z0-9_.-]+\\.(jpg|jpeg|png|webp)$~iD',$p)||count($box)!==4||!is_file($base.'/'.$p)||empty($im['source'])||empty($im['pdf']))continue;
-    $url=$entry['asset_path'].$p;$finger=$topic['id'].'|'.$im['source'].'|'.$im['pdf'].'|'.json_encode($box);
+    if(!preg_match('~^assets/[a-zA-Z0-9_.-]+\\.(jpg|jpeg|png|webp)$~iD',$p)||(empty($im['legacy_crop'])&&(count($box)!==4||empty($im['pdf'])))||!is_file($base.'/'.$p)||empty($im['source']))continue;
+    $url=$entry['asset_path'].$p;$finger=$topic['id'].'|'.(!empty($im['legacy_crop'])?$url:($im['source'].'|'.$im['pdf'].'|'.json_encode($box)));
     if(isset($seen[$finger]))continue;$seen[$finger]=true;
     $topicGroups[$topic['id']]=['title'=>$topic['title'],'grade'=>$topic['grade']];
     if($topicFilter!==''&&$topicFilter!==$topic['id'])continue;
-    $items[]=['url'=>$url,'caption'=>$im['caption']??'','source'=>$im['source'],'pdf'=>$im['pdf'],'topic'=>$topic['id'],'page'=>['grade_id'=>$entry['grade'],'topic_title'=>$entry['title'],'lesson_key'=>$entry['key']]];
+    $items[]=['url'=>$url,'caption'=>$im['caption']??'','source'=>$im['source'],'pdf'=>$im['pdf']??null,'topic'=>$topic['id'],'page'=>['grade_id'=>$entry['grade'],'topic_title'=>$entry['title'],'lesson_key'=>$entry['key']]];
    }
   }
  }
@@ -123,7 +124,7 @@ $grades = db()->query("SELECT id, name FROM grades ORDER BY id")->fetchAll();
              data-caption="<?= e($it['caption']) ?>" data-full="<?= e($it['url']) ?>"><?php endif;?>
         <figcaption class="gal-meta">
           <b><?= e($it['caption'] !== '' ? $it['caption'] : 'Hình minh hoạ') ?></b>
-          <?php if($kind==='image'):?><a href="/bai-hoc.php?lesson=<?= e($pg['lesson_key']) ?>"><?= e($pg['topic_title']) ?> ↗</a><div>Nguồn: <?= e($it['source']) ?> · trang PDF <?= (int)$it['pdf'] ?></div><?php else:?><a href="/doc.php?book=<?= (int)$pg['book_id'] ?>&p=<?= (int)$pg['page_no'] ?>">Lớp <?= (int)$pg['grade_id'] ?> · <?= e($pg['book_title']) ?> — <?= e($pg['topic_title']) ?></a><?php endif;?>
+          <?php if($kind==='image'):?><a href="/bai-hoc.php?lesson=<?= e($pg['lesson_key']) ?>"><?= e($pg['topic_title']) ?> ↗</a><div>Nguồn: <?= e($it['source']) ?><?php if($it['pdf']!==null):?> · trang PDF <?= (int)$it['pdf'] ?><?php endif;?></div><?php else:?><a href="/doc.php?book=<?= (int)$pg['book_id'] ?>&p=<?= (int)$pg['page_no'] ?>">Lớp <?= (int)$pg['grade_id'] ?> · <?= e($pg['book_title']) ?> — <?= e($pg['topic_title']) ?></a><?php endif;?>
         </figcaption>
       </figure>
     <?php endforeach; ?>
