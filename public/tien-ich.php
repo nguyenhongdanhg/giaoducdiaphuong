@@ -16,7 +16,7 @@ header('Content-Type: text/html; charset=utf-8');
 body{font-family:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;
   min-height:100vh;color:var(--ink);
   background:linear-gradient(135deg,#1a2c8f 0%,#1535e1 45%,#7e1b11 100%);background-attachment:fixed}
-.wrap{max-width:1200px;margin:0 auto;padding:32px 16px 64px}
+.toolkit-wrap{max-width:1200px;margin:0 auto;padding:32px 16px 64px}
 .hero{text-align:center;margin-bottom:24px}
 .hero h1{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;
   background:linear-gradient(135deg,#fff 0%,#bcd3ff 50%,#ffc7a8 100%);background-size:200% auto;
@@ -41,7 +41,7 @@ body{font-family:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,sans
 .pointer{width:0;height:0;border-left:13px solid transparent;border-right:13px solid transparent;
   border-top:22px solid var(--accent);filter:drop-shadow(0 3px 5px rgba(0,0,0,.4));margin-bottom:-4px;z-index:2}
 canvas{max-width:100%;height:auto;border-radius:50%;box-shadow:0 20px 50px rgba(0,0,0,.35)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 30px;border-radius:14px;cursor:pointer;
+.toolkit-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 30px;border-radius:14px;cursor:pointer;
   font:500 1.05rem 'Be Vietnam Pro',sans-serif;border:0;transition:.2s}
 .btn-dark{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(21,53,225,.4)}
 .btn-dark:hover{background:var(--brand-dark);transform:translateY(-2px)}
@@ -163,15 +163,74 @@ textarea:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(142,181
 @media(prefers-reduced-motion:reduce){.confetti{display:none}.lot.shake{animation:none}}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 </style>
+<style>
+/* New scoped toolkit presentation: avoids shared-header .wrap and .btn collisions. */
+body{background:radial-gradient(circle at 0 12%,#ddfaf0 0,transparent 30%),radial-gradient(circle at 100% 45%,#e7e8ff 0,transparent 34%),linear-gradient(155deg,#f7fbff,#eef7ff 58%,#fff9f1);background-attachment:fixed;color:#183b50}
+.toolkit-app .toolkit-wrap{max-width:1320px;padding:24px 20px 54px;margin:auto}
+.toolkit-app .hero{margin:0 0 20px;text-align:left;background:linear-gradient(110deg,#124c65,#087d82 70%,#3b749a);border-radius:24px;padding:26px 28px;color:#fff;box-shadow:0 14px 35px #1d567e25}
+.toolkit-app .hero h1{font-size:clamp(26px,3vw,39px);background:none;-webkit-text-fill-color:#fff;color:#fff;animation:none}
+.toolkit-app .hero p{font-size:.96rem;color:#d8f4f3;max-width:800px;margin-top:4px}
+.toolkit-kicker{display:block;font-size:11px;letter-spacing:.13em;font-weight:800;color:#b9f5da;margin-bottom:4px}
+.calling-games{margin:0 0 22px}.calling-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin:0 0 12px}.calling-head h2{font-size:clamp(18px,2.2vw,25px);color:#214e63}.calling-head .toolkit-kicker{color:#177b79}.calling-head p{font-size:13px;color:#5b7182;max-width:320px}
+.calling-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.calling-card{display:flex;align-items:center;gap:15px;padding:18px;border-radius:20px;min-height:140px;text-decoration:none;color:#143b4f;border:1px solid #d5e8e8;box-shadow:0 10px 25px #194f6910;transition:transform .2s,box-shadow .2s}
+.calling-card:hover{transform:translateY(-4px);box-shadow:0 16px 32px #194f6928}.calling-card:focus-visible{outline:3px solid #f4a532;outline-offset:3px}
+.calling-card.dog{background:linear-gradient(115deg,#ffecc2,#fff5e1)}
+.calling-card.egg{background:linear-gradient(115deg,#f9ddf0,#fff3fa)}
+.calling-card.ufo{background:linear-gradient(115deg,#dfe4ff,#eff3ff)}
+.calling-emoji{display:grid;place-items:center;flex:none;width:74px;height:74px;border-radius:22px;background:#ffffffb8;font-size:42px;box-shadow:inset 0 0 0 1px #ffffffa0}
+.calling-body{display:grid;gap:5px;min-width:0}.calling-body strong{font-size:17px;font-weight:800}.calling-body small{font-size:12px;color:#577084;line-height:1.5}.calling-body b{font-size:12px;color:#08766e;margin-top:4px}
+.toolkit-section-title{display:flex;justify-content:space-between;align-items:center;margin:16px 0 10px;gap:12px;flex-wrap:wrap}
+.toolkit-section-title h2{font-size:20px}.toolkit-section-title span{font-size:12px;color:#648092}
+.toolkit-app .tabs{justify-content:flex-start;gap:8px;margin-bottom:17px}
+.toolkit-app .tab-btn{background:#fff;color:#315d75;border:1px solid #d3e5ef;padding:10px 15px;font-weight:750;font-size:14px;box-shadow:0 5px 14px #2154770c}
+.toolkit-app .tab-btn:hover{background:#e7f7f4;transform:translateY(-2px)}
+.toolkit-app .tab-btn.active{background:#087a79;color:white;box-shadow:0 8px 20px #087a7930;border-color:#087a79}
+.toolkit-app .card{background:rgba(255,255,255,.95);color:#214354;border:1px solid #d9e7f1;box-shadow:0 12px 30px #234e7110;padding:20px;border-radius:20px;backdrop-filter:none}
+.toolkit-app .grid{gap:18px}.toolkit-app .clock-grid{gap:18px}
+.toolkit-app .toolkit-btn{font-weight:750;font-size:14px;min-height:41px;padding:10px 18px}
+.toolkit-app .btn-dark{background:#087c78;color:white;box-shadow:0 8px 16px #087c7820}
+.toolkit-app .btn-dark:hover{background:#056662}
+.toolkit-app .btn-ghost{background:#eef6fb;color:#285774;border:1px solid #bdd9e8}.toolkit-app .btn-ghost:hover{background:#ddecf5}
+.toolkit-app .tool-title{font-weight:800;color:#29546a;margin-bottom:16px}
+.toolkit-app .hint,.toolkit-app .count-note{color:#607889}
+.toolkit-app .field-label{color:#466b83;font-weight:700}
+.toolkit-app .chip{background:#e7f6f4;color:#175c61;border:1px solid #cee7e4}
+.toolkit-app .chip button{color:#0a777b}.toolkit-app .chip button:hover{color:#9b251f}
+.toolkit-app .winner .label{color:#56778a}.toolkit-app .winner .name{background:none;-webkit-text-fill-color:#007879;color:#007879}
+.toolkit-app .history span{background:#e7f5f2;border-color:#c6e5e0;color:#256260}
+.toolkit-app .dial .time{color:#145976}.toolkit-app .dial .time.low{color:#d14a34}.toolkit-app .dial .time.done{color:#178248}
+.toolkit-app .dial svg circle:first-child{stroke:#e6edf5}
+.toolkit-app .preset{background:#e8f1fb;color:#315d73}.toolkit-app .preset.active{background:#007e79;color:#fff}
+.toolkit-app .sw-display{color:#125a78;font-size:clamp(2.3rem,5vw,3rem)}
+.toolkit-app .laps td{border-color:#e2ebf1}.toolkit-app .laps td:first-child{color:#58778a}
+.toolkit-app .team-card{background:#f0f8fd;border-color:#d9e9f3;color:#21485f}.toolkit-app .team-card li{border-color:#dbe9f1}
+.toolkit-app .seg{border-color:#c9e0e8}.toolkit-app .seg button{background:#eff6fa;color:#295b72}.toolkit-app .seg button.active{background:#007e79;color:#fff}
+.toolkit-app .mem-back{background:linear-gradient(135deg,#087d83,#385dab)}
+.toolkit-app .card textarea,.toolkit-app .card input[type=text]{border-color:#c1dae6}
+.toolkit-app button:focus-visible{outline:3px solid #f2a11b;outline-offset:3px}
+@media(max-width:1050px){.calling-grid{gap:10px}.calling-card{padding:12px;gap:9px}.calling-emoji{width:56px;height:56px;font-size:32px}}
+@media(max-width:780px){.toolkit-app .toolkit-wrap{padding:16px 12px 45px}.toolkit-app .hero{padding:20px;border-radius:18px}.calling-head{display:block}.calling-head p{margin-top:6px;max-width:600px}.calling-grid{grid-template-columns:1fr}.calling-card{min-height:88px}.toolkit-app .tabs{display:flex;flex-wrap:nowrap;overflow-x:auto;padding:4px 0 10px;scroll-snap-type:x mandatory}.toolkit-app .tab-btn{flex:none;scroll-snap-align:center}.toolkit-app .card{padding:15px}}
+@media(prefers-reduced-motion:reduce){.toolkit-app .hero h1,.toolkit-app .winner .name{animation:none}}
+</style>
 </head>
 <body>
 <?php gddp_header('tien-ich'); ?>
-<div class="wrap">
+<main class="toolkit-app"><div class="toolkit-wrap">
   <div class="hero">
-    <h1>Tiện ích lớp học</h1>
-    <p>Vòng quay may mắn, rút thăm, chia nhóm, đồng hồ đếm ngược, bấm giờ và trò chơi trí nhớ — kèm nhạc nền nhẹ nhàng không bản quyền.</p>
+    <span class="toolkit-kicker">HỌC VUI · TƯƠNG TÁC · SÁNG TẠO</span><h1>Tiện ích lớp học</h1>
+    <p>Bộ công cụ tương tác, gọi học sinh lên bảng và tổ chức hoạt động lớp học sinh động.</p>
   </div>
 
+<section id="goi-ten" class="calling-games" aria-labelledby="callingTitle">
+  <div class="calling-head"><div><span class="toolkit-kicker">TRÒ CHƠI GỌI TÊN HỌC SINH</span><h2 id="callingTitle">Ai sẽ được gọi lên bảng hôm nay?</h2></div><p>Nhập danh sách một lần, dùng chung với vòng quay và các trò chơi. Không yêu cầu đăng nhập.</p></div>
+  <div class="calling-grid">
+    <a class="calling-card dog" href="/tien-ich-muc.php"><span class="calling-emoji" aria-hidden="true">🐕</span><span class="calling-body"><strong>Mực ơi đừng dậy!</strong><small>Rón rén qua sân trường, rồi chạy trốn chú chó Mực.</small><b>Vào sân chơi <span aria-hidden="true">→</span></b></span></a>
+    <a class="calling-card egg" href="/tien-ich-goi-ten.php?game=egg"><span class="calling-emoji" aria-hidden="true">🥚</span><span class="calling-body"><strong>Trộm trứng</strong><small>Gà mẹ thức giấc, một bạn sẽ được chọn bất ngờ.</small><b>Khám phá trò chơi <span aria-hidden="true">→</span></b></span></a>
+    <a class="calling-card ufo" href="/tien-ich-goi-ten.php?game=ufo"><span class="calling-emoji" aria-hidden="true">🛸</span><span class="calling-body"><strong>UFO gọi tên</strong><small>Đĩa bay xuất hiện, chiếu tia sáng và chọn người may mắn.</small><b>Bắt đầu hành trình <span aria-hidden="true">→</span></b></span></a>
+  </div>
+</section>
+<div class="toolkit-section-title"><h2>⏱ Công cụ lớp học</h2><span>Vòng quay · Rút thăm · Chia nhóm · Đồng hồ · Trí nhớ</span></div>
   <div class="tabs" role="tablist">
     <button class="tab-btn active" id="tab-wheel" role="tab" aria-selected="true" aria-controls="panel-wheel" onclick="switchTab('wheel')">🎡 Vòng quay</button>
     <button class="tab-btn" id="tab-lot" role="tab" aria-selected="false" aria-controls="panel-lot" onclick="switchTab('lot')">🎴 Rút thăm</button>
@@ -186,7 +245,7 @@ textarea:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(142,181
       <div class="card wheel-box">
         <div class="pointer" aria-hidden="true"></div>
         <canvas id="wheel" width="380" height="380" aria-label="Vòng quay may mắn"></canvas>
-        <button class="btn btn-dark" id="spinBtn" style="margin-top:24px" onclick="spin()">Quay ngay</button>
+        <button class="toolkit-btn btn-dark" id="spinBtn" style="margin-top:24px" onclick="spin()">Quay ngay</button>
         <div class="winner" id="winnerBox" hidden>
           <div class="label">Người được chọn là:</div>
           <div class="name" id="winnerName"></div>
@@ -198,7 +257,7 @@ textarea:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(142,181
         <div class="name-input">
           <input id="nameInput" placeholder="Nhập tên học sinh…" maxlength="60"
                  onkeydown="if(event.key==='Enter'){addName()}">
-          <button class="btn btn-dark btn-sm" onclick="addName()">＋ Thêm</button>
+          <button class="toolkit-btn btn-dark btn-sm" onclick="addName()">＋ Thêm</button>
         </div>
         <div class="chips" id="chips"></div>
         <label class="field-label" for="bulkNames">Danh sách nhanh (mỗi tên một dòng)</label>
@@ -220,8 +279,8 @@ textarea:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(142,181
           </div>
         </div>
         <div class="controls">
-          <button class="btn btn-gold" id="lotBtn" onclick="drawLot()">🎴 Rút thăm</button>
-          <button class="btn btn-ghost btn-sm" onclick="lotReset()">↺ Đặt lại</button>
+          <button class="toolkit-btn btn-gold" id="lotBtn" onclick="drawLot()">🎴 Rút thăm</button>
+          <button class="toolkit-btn btn-ghost btn-sm" onclick="lotReset()">↺ Đặt lại</button>
         </div>
         <div class="winner" id="lotResultBox" hidden>
           <div class="label">Thẻ may mắn thuộc về:</div>
@@ -234,7 +293,7 @@ textarea:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(142,181
         <div class="name-input">
           <input id="lotNameInput" placeholder="Nhập tên học sinh…" maxlength="60"
                  onkeydown="if(event.key==='Enter'){addLotName()}">
-          <button class="btn btn-dark btn-sm" onclick="addLotName()">＋ Thêm</button>
+          <button class="toolkit-btn btn-dark btn-sm" onclick="addLotName()">＋ Thêm</button>
         </div>
         <div class="chips" id="lotChips"></div>
         <label class="field-label" for="lotBulk">Danh sách nhanh (mỗi tên một dòng)</label>
@@ -259,8 +318,8 @@ textarea:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(142,181
           <span id="teamCountLabel">số nhóm</span>
         </div>
         <div class="controls" style="justify-content:flex-start">
-          <button class="btn btn-green" onclick="makeTeams()">⚡ Chia nhóm</button>
-          <button class="btn btn-ghost btn-sm" onclick="teamReset()">↺ Đặt lại</button>
+          <button class="toolkit-btn btn-green" onclick="makeTeams()">⚡ Chia nhóm</button>
+          <button class="toolkit-btn btn-ghost btn-sm" onclick="teamReset()">↺ Đặt lại</button>
         </div>
         <div class="count-note" id="teamNote" style="margin-top:12px"></div>
       </div>
@@ -268,7 +327,7 @@ textarea:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(142,181
         <div class="name-input">
           <input id="teamNameInput" placeholder="Nhập tên học sinh…" maxlength="60"
                  onkeydown="if(event.key==='Enter'){addTeamName()}">
-          <button class="btn btn-dark btn-sm" onclick="addTeamName()">＋ Thêm</button>
+          <button class="toolkit-btn btn-dark btn-sm" onclick="addTeamName()">＋ Thêm</button>
         </div>
         <div class="chips" id="teamChips"></div>
         <label class="field-label" for="teamBulk">Danh sách nhanh (mỗi tên một dòng)</label>
@@ -302,8 +361,8 @@ textarea:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(142,181
           <button class="preset" data-m="15">15p</button>
         </div>
         <div class="controls">
-          <button class="btn btn-dark btn-sm" id="cdToggle" onclick="cdToggle()">▶ Bắt đầu</button>
-          <button class="btn btn-ghost btn-sm" onclick="cdReset()">↺ Đặt lại</button>
+          <button class="toolkit-btn btn-dark btn-sm" id="cdToggle" onclick="cdToggle()">▶ Bắt đầu</button>
+          <button class="toolkit-btn btn-ghost btn-sm" onclick="cdReset()">↺ Đặt lại</button>
         </div>
       </div>
       <!-- Bấm giờ -->
@@ -311,9 +370,9 @@ textarea:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(142,181
         <div class="tool-title">⏱️ Bấm giờ</div>
         <div class="sw-display" id="swDisplay">00:00.00</div>
         <div class="controls">
-          <button class="btn btn-dark btn-sm" id="swToggle" onclick="swToggle()">▶ Bắt đầu</button>
-          <button class="btn btn-ghost btn-sm" id="swLapBtn" onclick="swLap()" disabled>Lap</button>
-          <button class="btn btn-ghost btn-sm" onclick="swReset()">↺ Đặt lại</button>
+          <button class="toolkit-btn btn-dark btn-sm" id="swToggle" onclick="swToggle()">▶ Bắt đầu</button>
+          <button class="toolkit-btn btn-ghost btn-sm" id="swLapBtn" onclick="swLap()" disabled>Lap</button>
+          <button class="toolkit-btn btn-ghost btn-sm" onclick="swReset()">↺ Đặt lại</button>
         </div>
         <div class="laps" id="lapsBox" hidden>
           <table><tbody id="lapsBody"></tbody></table>
@@ -329,13 +388,13 @@ textarea:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(142,181
       <div class="mem-stats">
         <span id="memMoves">Lượt lật: 0</span>
         <span id="memPairs">Cặp: 0/8</span>
-        <button class="btn btn-green btn-sm" onclick="memInit()">↺ Chơi lại</button>
+        <button class="toolkit-btn btn-green btn-sm" onclick="memInit()">↺ Chơi lại</button>
       </div>
       <div class="mem-board" id="memBoard"></div>
       <div class="hint">Lật 2 thẻ cùng loại để ghép cặp. Cố gắng hết ít lượt nhất!</div>
     </div>
   </section>
-</div>
+</div></main>
 
 <!-- Lớp hiệu ứng giấy sắc màu -->
 <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
