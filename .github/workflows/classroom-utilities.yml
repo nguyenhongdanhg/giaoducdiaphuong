@@ -1,0 +1,53 @@
+name: Classroom utilities checks
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [feature/compact-utilities-calling-games]
+permissions:
+  contents: read
+jobs:
+  lint-and-unit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: PHP and JavaScript syntax
+        run: |
+          php -l public/tien-ich.php
+          php -l public/tien-ich-muc.php
+          php -l public/tien-ich-goi-ten.php
+          node --check assets/goi-ten/games.js
+          node --check assets/goi-ten/assets.js
+          node --check assets/cds-muc.js
+          node --check assets/cds-muc-scene.js
+          node --check assets/js/gddp-muc-roster.js
+          node --check assets/js/gddp-calling-roster.js
+      - name: Utility logic and integration assertions
+        run: node tests/utility_games_test.cjs
+  chromium-smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install headless Chromium testing
+        run: |
+          npm install --no-save --ignore-scripts --package-lock=false playwright@1.58.0
+          npx playwright install --with-deps chromium
+      - name: Test live PHP pages on desktop and mobile
+        run: |
+          set -euo pipefail
+          ROOT="$(mktemp -d)"
+          cp public/tien-ich.php public/tien-ich-muc.php public/tien-ich-goi-ten.php "$ROOT/"
+          ln -s "$GITHUB_WORKSPACE/inc" "$ROOT/inc"
+          ln -s "$GITHUB_WORKSPACE/assets" "$ROOT/assets"
+          php -S 127.0.0.1:18871 -t "$ROOT" > "$RUNNER_TEMP/classroom-php.log" 2>&1 &
+          SERVER=$!
+          trap 'kill "$SERVER" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:18871/tien-ich-muc.php >/dev/null; then break; fi
+            sleep 1
+          done
+          node tests/utility_browser_test.cjs
