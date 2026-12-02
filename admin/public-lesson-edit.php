@@ -6,13 +6,17 @@ require_once __DIR__.'/../inc/public_lesson_edits.php';
 
 $key = (string)($_GET['lesson'] ?? '');
 $entry = digital_lesson($key);
-$source = ($entry['renderer'] ?? '') === 'structured' ? gddp_lesson_source($key) : null;
+$source = $entry ? gddp_lesson_source($key) : null;
 if (!$source) {
     http_response_code(404);
     exit('Không tìm thấy bài học có thể biên tập.');
 }
 $lesson = $source['lesson'];
 $fields = gddp_lesson_edit_fields($lesson);
+if (!$fields) {
+    http_response_code(404);
+    exit('Bài học chưa có mục văn bản để biên tập.');
+}
 $canEdit = in_array($U['role'], ['admin','bien_tap'], true);
 $canPublish = in_array($U['role'], ['admin','kiem_duyet'], true);
 $page = 'public-lesson-edit.php?lesson='.rawurlencode($key);

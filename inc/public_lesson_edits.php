@@ -26,11 +26,12 @@ function gddp_lesson_edit_row(string $key, bool $lock = false): array {
 }
 
 function gddp_lesson_edit_fields(array &$lesson): array {
-    $fields = ['subtitle'=>&$lesson['subtitle']];
+    $fields = [];
+    if (is_string($lesson['subtitle'] ?? null)) $fields['subtitle'] = &$lesson['subtitle'];
     foreach ($lesson['sections'] as $i=>&$section) {
         $fields['section:'.$i] = &$section['title'];
         foreach ($section['blocks'] as $j=>&$block) {
-            if (in_array($block['type'], ['p','question','discussion','source_note','updated_evidence'], true)
+            if (in_array($block['type'], ['p','question','discussion','source_note','updated_evidence','P','B','Q','H2','H3','NOTE','UPDATE'], true)
                 && is_string($block['text'] ?? null)) {
                 $fields['text:'.$i.':'.$j] = &$block['text'];
             }
