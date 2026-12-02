@@ -839,6 +839,8 @@ renderLotChips();
 renderTeamChips();
 cdPaint();
 memInit();
+if(location.hash==='#call')switchTab('call');
+window.addEventListener('hashchange',function(){if(location.hash==='#call')switchTab('call');});
 </script>
 </body>
 </html>
