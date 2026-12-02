@@ -23,7 +23,7 @@ jobs:
       - name: Utility logic and integration assertions
         run: node tests/utility_games_test.cjs
   chromium-smoke:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
