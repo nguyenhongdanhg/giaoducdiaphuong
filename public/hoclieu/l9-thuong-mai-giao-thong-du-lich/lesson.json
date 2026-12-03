@@ -80,8 +80,8 @@
               "source": "TQ9",
               "pdf": 45,
               "bbox": [
-                125.0,
-                222.0,
+                125,
+                222,
                 441.4,
                 412.3
               ],
@@ -94,7 +94,7 @@
               "pdf": 45,
               "bbox": [
                 279.1,
-                499.0,
+                499,
                 527.1,
                 645.7
               ],
@@ -221,7 +221,7 @@
         {
           "id": "giao-thong",
           "type": "p",
-          "text": "2. Giao thông vận tải. Hạ tầng nối các địa bàn, trung tâm kinh tế, phục vụ giao thương và người dân. Tên tỉnh/thành lân cận như Vĩnh Phúc, Bắc Kạn, Hà Giang được giữ trong bối cảnh địa lí–liên kết trước sáp nhập; tên tuyến đường là tên trong tư liệu, không tự đổi thành ranh giới mới.",
+          "text": "2. Giao thông vận tải. Hạ tầng kết nối các khu vực trong tỉnh Tuyên Quang với các tỉnh Phú Thọ, Thái Nguyên, Cao Bằng và Lào Cai, phục vụ giao thương và đời sống người dân. Quốc lộ 2 kết nối Hà Nội, Phú Thọ và Tuyên Quang đến cửa khẩu Thanh Thủy. Các số liệu trong sách trước sáp nhập được giữ theo phạm vi thống kê ban đầu.",
           "source": "TQ9, tr.46–48 (PDF47–49)"
         },
         {
@@ -276,10 +276,10 @@
               "source": "TQ9",
               "pdf": 48,
               "bbox": [
-                54.0,
-                65.0,
-                263.0,
-                204.0
+                54,
+                65,
+                263,
+                204
               ],
               "method": "reviewed_figure_crop"
             },
@@ -289,10 +289,10 @@
               "source": "TQ9",
               "pdf": 48,
               "bbox": [
-                273.0,
-                65.0,
-                482.0,
-                204.0
+                273,
+                65,
+                482,
+                204
               ],
               "method": "reviewed_figure_crop"
             },
@@ -302,10 +302,10 @@
               "source": "TQ9",
               "pdf": 48,
               "bbox": [
-                54.0,
+                54,
                 439.5,
-                264.0,
-                564.0
+                264,
+                564
               ],
               "method": "reviewed_figure_crop"
             },
@@ -315,10 +315,10 @@
               "source": "TQ9",
               "pdf": 48,
               "bbox": [
-                271.0,
-                439.0,
+                271,
+                439,
                 481.2,
-                564.0
+                564
               ],
               "method": "reviewed_figure_crop"
             }
@@ -438,10 +438,10 @@
               "source": "TQ9",
               "pdf": 50,
               "bbox": [
-                265.0,
-                414.0,
-                483.0,
-                550.0
+                265,
+                414,
+                483,
+                550
               ],
               "method": "reviewed_figure_crop"
             }
@@ -493,10 +493,10 @@
               "source": "TQ9",
               "pdf": 51,
               "bbox": [
-                66.0,
+                66,
                 263.4,
-                274.0,
-                403.0
+                274,
+                403
               ],
               "method": "reviewed_figure_crop"
             },
@@ -506,7 +506,7 @@
               "source": "TQ9",
               "pdf": 51,
               "bbox": [
-                285.0,
+                285,
                 256.4,
                 495.6,
                 396.8
@@ -557,7 +557,7 @@
                 48.6,
                 211.6,
                 257.5,
-                351.0
+                351
               ],
               "method": "reviewed_figure_crop"
             },
@@ -729,10 +729,10 @@
               "source": "TQ9",
               "pdf": 55,
               "bbox": [
-                55.0,
-                65.0,
-                507.0,
-                666.0
+                55,
+                65,
+                507,
+                666
               ],
               "method": "reviewed_figure_crop"
             }
