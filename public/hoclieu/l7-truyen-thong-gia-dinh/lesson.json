@@ -51,7 +51,7 @@
         {
           "id": "ho-ho",
           "type": "p",
-          "text": "Nguồn dẫn Báo Hà Giang kể dòng họ Hờ tại thôn Ha Chế trong địa bàn xã Sủng Trà trước sắp xếp, có 15 gia đình ở thời điểm được kể. Những nét nhấn mạnh là đoàn kết, chăm lao động, chấp hành pháp luật, hỗ trợ phòng ngừa tội phạm và giữ an ninh; đó là ví dụ về đóng góp cộng đồng, không phải số hộ hiện tại đã kiểm tra.",
+          "text": "Nguồn dẫn Báo Hà Giang kể dòng họ Hờ tại thôn Ha Chế, xã Sủng Máng, tỉnh Tuyên Quang (trước thuộc xã Sủng Trà, huyện Mèo Vạc), có 15 gia đình ở thời điểm được kể. Những nét nhấn mạnh là đoàn kết, chăm lao động, chấp hành pháp luật, hỗ trợ phòng ngừa tội phạm và giữ an ninh; đó là ví dụ về đóng góp cộng đồng, không phải số hộ hiện tại đã kiểm tra.",
           "source": "HG7, tr. 62"
         },
         {
@@ -77,10 +77,10 @@
               "source": "HG7",
               "pdf": 63,
               "bbox": [
-                46.0,
-                308.0,
-                264.0,
-                460.0
+                46,
+                308,
+                264,
+                460
               ],
               "method": "reviewed_figure_crop"
             },
@@ -90,10 +90,10 @@
               "source": "HG7",
               "pdf": 63,
               "bbox": [
-                282.0,
-                308.0,
-                502.0,
-                460.0
+                282,
+                308,
+                502,
+                460
               ],
               "method": "reviewed_figure_crop"
             },
@@ -103,10 +103,10 @@
               "source": "HG7",
               "pdf": 63,
               "bbox": [
-                46.0,
-                516.0,
-                264.0,
-                680.0
+                46,
+                516,
+                264,
+                680
               ],
               "method": "reviewed_figure_crop"
             },
@@ -116,10 +116,10 @@
               "source": "HG7",
               "pdf": 63,
               "bbox": [
-                282.0,
-                516.0,
-                502.0,
-                680.0
+                282,
+                516,
+                502,
+                680
               ],
               "method": "reviewed_figure_crop"
             }
@@ -231,10 +231,10 @@
     "source": "HG7",
     "pdf": 63,
     "bbox": [
-      46.0,
-      308.0,
-      264.0,
-      460.0
+      46,
+      308,
+      264,
+      460
     ],
     "method": "reviewed_figure_crop"
   },

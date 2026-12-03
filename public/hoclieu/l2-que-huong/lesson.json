@@ -76,7 +76,7 @@
           "items": [
             {
               "path": "assets/hg2-6-1.jpg",
-              "caption": "Trụ sở Ủy ban nhân dân trong tư liệu; tên nguồn: phường Minh Khai, thành phố Hà Giang trước sắp xếp",
+              "caption": "Trụ sở Ủy ban nhân dân trong tư liệu; tên nguồn: phường Hà Giang 2, tỉnh Tuyên Quang (trước là phường Minh Khai, thành phố Hà Giang)",
               "source": "HG2",
               "pdf": 6,
               "bbox": [
@@ -128,11 +128,11 @@
             },
             {
               "path": "assets/tq2-7-13.jpg",
-              "caption": "Trụ sở Ủy ban nhân dân trong tư liệu; tên nguồn: xã Phú Thịnh, huyện Yên Sơn trước sắp xếp",
+              "caption": "Trụ sở Ủy ban nhân dân trong tư liệu; tên nguồn: xã Thái Bình, tỉnh Tuyên Quang (trước là xã Phú Thịnh, huyện Yên Sơn)",
               "source": "TQ2",
               "pdf": 7,
               "bbox": [
-                114.0,
+                114,
                 140.6,
                 404.7,
                 355.2
@@ -371,7 +371,7 @@
                 28.650000000000002,
                 392.20000000000005,
                 269.31,
-                555.0
+                555
               ],
               "method": "reviewed_illustration_crop"
             },
@@ -384,7 +384,7 @@
                 280.77,
                 392.20000000000005,
                 521.4300000000001,
-                555.0
+                555
               ],
               "method": "reviewed_illustration_crop"
             }
@@ -518,7 +518,7 @@
                 74.23,
                 392.20000000000005,
                 433.96,
-                629.0
+                629
               ],
               "method": "reviewed_illustration_crop"
             }

@@ -72,10 +72,10 @@
               "source": "TQ8",
               "pdf": 25,
               "bbox": [
-                240.0,
-                399.0,
-                511.0,
-                596.0
+                240,
+                399,
+                511,
+                596
               ],
               "method": "reviewed_figure_crop"
             }
@@ -112,10 +112,10 @@
               "source": "HG8",
               "pdf": 6,
               "bbox": [
-                271.0,
-                43.0,
-                451.0,
-                285.0
+                271,
+                43,
+                451,
+                285
               ],
               "method": "reviewed_figure_crop"
             }
@@ -124,7 +124,7 @@
         {
           "id": "chuong-tu-lieu",
           "type": "p",
-          "text": "Chùa Sùng Khánh được sách ghi xây năm 1356; chuông đúc1705. Bài minh được nguồn dẫn nhắc đồn Hà Giang, xứ Tuyên Quang, người hưng công Nguyễn Văn Trân, quê Phương Độ, châu Vị Xuyên. Địa chỉ Đạo Đức, huyện Vị Xuyên là cách ghi của sách cũ. Khẳng định “lần đầu tiên” xuất hiện tên Hà Giang cần khảo chứng rộng hơn, không dùng làm đáp án chắc chắn.",
+          "text": "Chùa Sùng Khánh được sách ghi xây năm 1356; chuông đúc1705. Bài minh được nguồn dẫn nhắc đồn Hà Giang, xứ Tuyên Quang, người hưng công Nguyễn Văn Trân, quê Phương Độ, châu Vị Xuyên. Địa điểm chùa hiện thuộc xã Vị Xuyên, tỉnh Tuyên Quang (trước là xã Đạo Đức, huyện Vị Xuyên). Khẳng định “lần đầu tiên” xuất hiện tên Hà Giang cần khảo chứng rộng hơn, không dùng làm đáp án chắc chắn.",
           "source": "HG8, tr. 5–6"
         },
         {
@@ -180,10 +180,10 @@
               "source": "TQ8",
               "pdf": 26,
               "bbox": [
-                221.0,
-                207.0,
-                508.0,
-                601.0
+                221,
+                207,
+                508,
+                601
               ],
               "method": "reviewed_figure_crop"
             }
@@ -212,10 +212,10 @@
               "source": "HG8",
               "pdf": 8,
               "bbox": [
-                74.0,
-                447.0,
-                504.0,
-                716.0
+                74,
+                447,
+                504,
+                716
               ],
               "method": "reviewed_figure_crop"
             }
@@ -287,10 +287,10 @@
               "source": "HG8",
               "pdf": 9,
               "bbox": [
-                107.0,
-                285.0,
-                444.0,
-                458.0
+                107,
+                285,
+                444,
+                458
               ],
               "method": "reviewed_figure_crop"
             }
@@ -331,10 +331,10 @@
               "source": "TQ8",
               "pdf": 28,
               "bbox": [
-                295.0,
-                52.0,
-                511.0,
-                185.0
+                295,
+                52,
+                511,
+                185
               ],
               "method": "reviewed_figure_crop"
             }
@@ -381,10 +381,10 @@
               "source": "TQ8",
               "pdf": 30,
               "bbox": [
-                285.0,
-                162.0,
-                491.0,
-                269.0
+                285,
+                162,
+                491,
+                269
               ],
               "method": "reviewed_figure_crop"
             }
@@ -425,10 +425,10 @@
               "source": "HG8",
               "pdf": 10,
               "bbox": [
-                77.0,
-                385.0,
-                470.0,
-                703.0
+                77,
+                385,
+                470,
+                703
               ],
               "method": "reviewed_figure_crop"
             }
@@ -716,10 +716,10 @@
     "source": "TQ8",
     "pdf": 25,
     "bbox": [
-      240.0,
-      399.0,
-      511.0,
-      596.0
+      240,
+      399,
+      511,
+      596
     ],
     "method": "reviewed_figure_crop"
   },

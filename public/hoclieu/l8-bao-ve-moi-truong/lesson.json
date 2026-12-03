@@ -104,7 +104,7 @@
           ],
           "rows": [
             [
-              "Khu vực xã Ngọc Linh, mỏ manganese",
+              "Khu vực xã Linh Hồ, tỉnh Tuyên Quang (trước là xã Ngọc Linh), mỏ manganese",
               "2020",
               "BOD5, COD vượt giới hạn theo báo cáo được sách dẫn"
             ],
@@ -144,7 +144,7 @@
           "items": [
             {
               "path": "assets/hg8-72-1.svg",
-              "caption": "Hình 1. Rác bên suối tại địa bàn xã Đồng Yên, huyện Bắc Quang trong nguồn (địa danh trước sáp nhập); nguồn baohagiang.vn.",
+              "caption": "Hình 1. Rác bên suối tại xã Đồng Yên, tỉnh Tuyên Quang (trước thuộc huyện Bắc Quang); nguồn baohagiang.vn.",
               "source": "HG8",
               "pdf": 72,
               "bbox": [
@@ -222,7 +222,7 @@
         {
           "id": "khong-khi",
           "type": "p",
-          "text": "1.3. Không khí. Sách nêu bụi cục bộ tăng tại giao thông, cơ sở sản xuất, khai mỏ. Ví dụ điểm đường vào mỏ đá tổ 5 phường Ngọc Hà năm 2016 có 0,378 mg/m³; đợt 1 năm 2020 nêu trạm nghiền xi măng Bắc Quang, cụm công nghiệp Nam Quang, Quảng trường 26/3 và Cầu Mè. Đó là tên, phạm vi tại thời điểm quan trắc; chưa đủ xác nhận nồng độ, giới hạn áp dụng hiện nay.",
+          "text": "1.3. Không khí. Sách nêu bụi cục bộ tăng tại giao thông, cơ sở sản xuất, khai mỏ. Ví dụ điểm đường vào mỏ đá tổ 5 phường Ngọc Hà năm 2016 (địa bàn nay thuộc phường Hà Giang 2, tỉnh Tuyên Quang) có 0,378 mg/m³; đợt 1 năm 2020 nêu trạm nghiền xi măng Bắc Quang, cụm công nghiệp Nam Quang, Quảng trường 26/3 và Cầu Mè. Đó là tên, phạm vi tại thời điểm quan trắc; chưa đủ xác nhận nồng độ, giới hạn áp dụng hiện nay.",
           "source": "HG8, tr.73"
         },
         {
@@ -434,7 +434,7 @@
   },
   "hero": {
     "path": "assets/hg8-72-1.svg",
-    "caption": "Hình 1. Rác bên suối tại địa bàn xã Đồng Yên, huyện Bắc Quang trong nguồn (địa danh trước sáp nhập); nguồn baohagiang.vn.",
+    "caption": "Hình 1. Rác bên suối tại xã Đồng Yên, tỉnh Tuyên Quang (trước thuộc huyện Bắc Quang); nguồn baohagiang.vn.",
     "source": "HG8",
     "pdf": 72,
     "bbox": [

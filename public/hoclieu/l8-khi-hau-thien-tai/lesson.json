@@ -67,10 +67,10 @@
               "source": "HG8",
               "pdf": 63,
               "bbox": [
-                69.0,
-                440.0,
-                476.0,
-                689.0
+                69,
+                440,
+                476,
+                689
               ],
               "method": "reviewed_figure_crop"
             }
@@ -93,10 +93,10 @@
               "source": "TQ8",
               "pdf": 86,
               "bbox": [
-                129.0,
-                479.0,
-                483.0,
-                667.0
+                129,
+                479,
+                483,
+                667
               ],
               "method": "reviewed_figure_crop"
             }
@@ -211,7 +211,7 @@
             },
             {
               "path": "assets/hg8-65-2.svg",
-              "caption": "Hình 2. Khai thác gỗ trái phép tại thôn Nà Bó, xã Đức Xuân, huyện Bắc Quang trong nguồn (địa danh trước sáp nhập); nguồn baohagiang.vn.",
+              "caption": "Hình 2. Khai thác gỗ trái phép tại thôn Nà Bó, xã Liên Hiệp, tỉnh Tuyên Quang (trước thuộc xã Đức Xuân, huyện Bắc Quang); nguồn baohagiang.vn.",
               "source": "HG8",
               "pdf": 65,
               "bbox": [
@@ -228,10 +228,10 @@
               "source": "TQ8",
               "pdf": 87,
               "bbox": [
-                99.0,
-                437.0,
-                482.0,
-                643.0
+                99,
+                437,
+                482,
+                643
               ],
               "method": "reviewed_figure_crop"
             }
@@ -291,10 +291,10 @@
               "source": "TQ8",
               "pdf": 88,
               "bbox": [
-                95.0,
-                194.0,
-                298.0,
-                325.0
+                95,
+                194,
+                298,
+                325
               ],
               "method": "reviewed_figure_crop"
             },
@@ -304,10 +304,10 @@
               "source": "TQ8",
               "pdf": 88,
               "bbox": [
-                312.0,
-                194.0,
-                515.0,
-                325.0
+                312,
+                194,
+                515,
+                325
               ],
               "method": "reviewed_figure_crop"
             }
@@ -376,7 +376,7 @@
               "bbox": [
                 45.7,
                 53.1,
-                269.0,
+                269,
                 201.9
               ],
               "method": "reviewed_figure_crop"
@@ -400,10 +400,10 @@
               "source": "TQ8",
               "pdf": 91,
               "bbox": [
-                77.0,
-                57.0,
-                280.0,
-                187.0
+                77,
+                57,
+                280,
+                187
               ],
               "method": "reviewed_figure_crop"
             },
@@ -413,10 +413,10 @@
               "source": "TQ8",
               "pdf": 91,
               "bbox": [
-                296.0,
-                57.0,
-                499.0,
-                185.0
+                296,
+                57,
+                499,
+                185
               ],
               "method": "reviewed_figure_crop"
             }
@@ -620,20 +620,20 @@
           "items": [
             {
               "path": "assets/hg8-67-1.svg",
-              "caption": "Hình 3. Trồng rừng tại địa bàn xã Bạch Ngọc, huyện Vị Xuyên trước sáp nhập; nguồn baohagiang.vn.",
+              "caption": "Hình 3. Trồng rừng tại xã Bạch Ngọc, tỉnh Tuyên Quang (trước thuộc huyện Vị Xuyên); nguồn baohagiang.vn.",
               "source": "HG8",
               "pdf": 67,
               "bbox": [
                 45.4,
                 254.4,
                 263.5,
-                387.0
+                387
               ],
               "method": "reviewed_figure_crop"
             },
             {
               "path": "assets/hg8-67-2.svg",
-              "caption": "Hình 4. Thuỷ lợi tại địa bàn xã Vĩ Thượng, huyện Quang Bình trước sáp nhập; nguồn baohagiang.vn.",
+              "caption": "Hình 4. Thuỷ lợi tại xã Tiên Yên, tỉnh Tuyên Quang (trước là xã Vĩ Thượng, huyện Quang Bình); nguồn baohagiang.vn.",
               "source": "HG8",
               "pdf": 67,
               "bbox": [
@@ -663,7 +663,7 @@
               "source": "HG8",
               "pdf": 69,
               "bbox": [
-                288.0,
+                288,
                 366.4,
                 501.3,
                 554.8
@@ -676,23 +676,23 @@
               "source": "TQ8",
               "pdf": 93,
               "bbox": [
-                74.0,
-                61.0,
-                280.0,
-                191.0
+                74,
+                61,
+                280,
+                191
               ],
               "method": "reviewed_figure_crop"
             },
             {
               "path": "assets/tq8-93-2.svg",
-              "caption": "Hình 10.8. Tưới nhỏ giọt tại địa bàn phường Ỷ La, thành phố Tuyên Quang trong nguồn (địa danh trước sáp nhập); nguồn baotuyenquang.com.vn theo bảng nguồn ảnh.",
+              "caption": "Hình 10.8. Tưới nhỏ giọt tại phường Minh Xuân, tỉnh Tuyên Quang (trước là phường Ỷ La, thành phố Tuyên Quang); nguồn baotuyenquang.com.vn theo bảng nguồn ảnh.",
               "source": "TQ8",
               "pdf": 93,
               "bbox": [
-                299.0,
-                61.0,
-                504.0,
-                191.0
+                299,
+                61,
+                504,
+                191
               ],
               "method": "reviewed_figure_crop"
             }
@@ -886,10 +886,10 @@
     "source": "TQ8",
     "pdf": 86,
     "bbox": [
-      129.0,
-      479.0,
-      483.0,
-      667.0
+      129,
+      479,
+      483,
+      667
     ],
     "method": "reviewed_figure_crop"
   },
