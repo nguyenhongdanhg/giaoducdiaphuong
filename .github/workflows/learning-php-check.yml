@@ -15,3 +15,5 @@ jobs:
           git ls-files -z '*.php' | xargs -0 -r -n 1 php -l
       - name: Run offline assistant regression tests
         run: php tests/ai-assistant-smoke.php
+      - name: Verify administrative names in revised lessons
+        run: php tests/administrative_2025_sync_test.php
