@@ -253,14 +253,14 @@
               "bbox": [
                 50.8,
                 57.9,
-                261.0,
+                261,
                 197.7
               ],
               "method": "reviewed_figure_crop"
             },
             {
               "path": "assets/hg8-52-2.svg",
-              "caption": "Hình 3. Truyền thông cho thanh thiếu niên tại thị trấn Yên Phú, huyện Bắc Mê trong nguồn (địa danh trước sáp nhập); nguồn baohagiang.vn.",
+              "caption": "Hình 3. Truyền thông cho thanh thiếu niên tại xã Bắc Mê, tỉnh Tuyên Quang (trước là thị trấn Yên Phú, huyện Bắc Mê); nguồn baohagiang.vn.",
               "source": "HG8",
               "pdf": 52,
               "bbox": [
@@ -446,7 +446,7 @@
   },
   "hero": {
     "path": "assets/hg8-52-2.svg",
-    "caption": "Hình 3. Truyền thông cho thanh thiếu niên tại thị trấn Yên Phú, huyện Bắc Mê trong nguồn (địa danh trước sáp nhập); nguồn baohagiang.vn.",
+    "caption": "Hình 3. Truyền thông cho thanh thiếu niên tại xã Bắc Mê, tỉnh Tuyên Quang (trước là thị trấn Yên Phú, huyện Bắc Mê); nguồn baohagiang.vn.",
     "source": "HG8",
     "pdf": 52,
     "bbox": [

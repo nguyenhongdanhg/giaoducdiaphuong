@@ -71,10 +71,10 @@
               "source": "TQ8",
               "pdf": 78,
               "bbox": [
-                201.0,
-                391.0,
-                433.0,
-                489.0
+                201,
+                391,
+                433,
+                489
               ],
               "method": "reviewed_figure_crop"
             },
@@ -84,10 +84,10 @@
               "source": "TQ8",
               "pdf": 78,
               "bbox": [
-                201.0,
-                520.0,
-                433.0,
-                642.0
+                201,
+                520,
+                433,
+                642
               ],
               "method": "reviewed_figure_crop"
             }
@@ -223,20 +223,20 @@
           "items": [
             {
               "path": "assets/hg8-58-1.svg",
-              "caption": "Hình 2. Tặng quà dịp Tết Quý Mão tại địa bàn xã Pả Vi, huyện Mèo Vạc trong nguồn (địa danh trước sáp nhập); nguồn hagiangtv.vn.",
+              "caption": "Hình 2. Tặng quà dịp Tết Quý Mão tại xã Mèo Vạc, tỉnh Tuyên Quang (trước là xã Pả Vi, huyện Mèo Vạc); nguồn hagiangtv.vn.",
               "source": "HG8",
               "pdf": 58,
               "bbox": [
                 46.3,
                 52.8,
-                275.0,
+                275,
                 197.3
               ],
               "method": "reviewed_figure_crop"
             },
             {
               "path": "assets/hg8-58-2.svg",
-              "caption": "Hình 3. Bàn giao nhà, tặng quà tại thôn Bản Chuối, xã Xín Cái trong nguồn (địa danh trước sáp nhập); nguồn hagiangtv.vn.",
+              "caption": "Hình 3. Bàn giao nhà, tặng quà tại thôn Bản Chuối, xã Sơn Vĩ, tỉnh Tuyên Quang (trước thuộc xã Xín Cái, huyện Mèo Vạc); nguồn hagiangtv.vn.",
               "source": "HG8",
               "pdf": 58,
               "bbox": [
@@ -271,7 +271,7 @@
         {
           "id": "ba-sang",
           "type": "p",
-          "text": "Bài được sách dẫn từ nhandaovtv.vn ngày 20/4/2017 kể bà Giàng Thị Sáng, sinh 1940, dù gia đình khó khăn vẫn đón và nuôi em Sùng Mí Lử từ năm 2006 sau khi em mất chỗ dựa gia đình. Bà lao động, chăm sóc và động viên em tiếp tục học; em biết ơn và cố gắng học tập. Địa chỉ thôn Lùng Vi, xã Nà Khương, huyện Quang Bình và xã Pha Long, huyện Mường Khương là địa chỉ trong câu chuyện lịch sử. Chi tiết “gần 80 tuổi” thuộc thời điểm bài 2017, không phải tuổi hiện nay.",
+          "text": "Bài được sách dẫn từ nhandaovtv.vn ngày 20/4/2017 kể bà Giàng Thị Sáng, sinh 1940, dù gia đình khó khăn vẫn đón và nuôi em Sùng Mí Lử từ năm 2006 sau khi em mất chỗ dựa gia đình. Bà lao động, chăm sóc và động viên em tiếp tục học; em biết ơn và cố gắng học tập. Địa chỉ thôn Lùng Vi hiện thuộc xã Xuân Giang, tỉnh Tuyên Quang (trước thuộc xã Nà Khương, huyện Quang Bình); xã Pha Long, huyện Mường Khương được giữ theo địa danh thời điểm câu chuyện. Chi tiết “gần 80 tuổi” thuộc thời điểm bài 2017, không phải tuổi hiện nay.",
           "source": "HG8, tr. 59; bài nguồn20/4/2017"
         },
         {
@@ -492,7 +492,7 @@
         {
           "id": "ban-bung",
           "type": "p",
-          "text": "2.3. Cùng xây dựng nơi sống. Bản Bung được nguồn ghi có 48 hộ, chủ yếu Tày, Dao; địa chỉ xã Thanh Tương, huyện Na Hang thuộc trước sáp nhập. Từ hỗ trợ xi măng giữa 2018, cộng đồng góp sức làm tuyến 7 km từ Yên Thượng đến Bản Bung trong 3 năm; điện lưới đến đầu 2021. Câu chuyện nêu sức hợp tác vượt khó, không dùng sức lao động trẻ em làm mẫu huy động.",
+          "text": "2.3. Cùng xây dựng nơi sống. Bản Bung được nguồn ghi có 48 hộ, chủ yếu Tày, Dao; nay thuộc xã Nà Hang, tỉnh Tuyên Quang (trước là xã Thanh Tương, huyện Na Hang). Từ hỗ trợ xi măng giữa 2018, cộng đồng góp sức làm tuyến 7 km từ Yên Thượng đến Bản Bung trong 3 năm; điện lưới đến đầu 2021. Câu chuyện nêu sức hợp tác vượt khó, không dùng sức lao động trẻ em làm mẫu huy động.",
           "source": "TQ8, tr. 77–78 (PDF80–81); baotuyenquang.com.vn/phong-su/ban-bung-doan-ket được sách dẫn"
         },
         {
@@ -502,14 +502,14 @@
           "items": [
             {
               "path": "assets/tq8-81-1.svg",
-              "caption": "Hình 9.3. Đường vào Bản Bung trong tư liệu; địa chỉ xã Thanh Tương, huyện Na Hang là địa danh trước sáp nhập.",
+              "caption": "Hình 9.3. Đường vào Bản Bung trong tư liệu; địa chỉ hiện nay là xã Nà Hang, tỉnh Tuyên Quang (trước là xã Thanh Tương, huyện Na Hang).",
               "source": "TQ8",
               "pdf": 81,
               "bbox": [
-                144.0,
-                255.0,
-                428.0,
-                435.0
+                144,
+                255,
+                428,
+                435
               ],
               "method": "reviewed_figure_crop"
             }
@@ -518,7 +518,7 @@
         {
           "id": "lang-han",
           "type": "p",
-          "text": "Ngày 23/7/2023, tư liệu thôn Làng Hản, xã Kim Quan kể hơn 150 đoàn viên, thanh niên và người dân cùng làm tuyến đường mẫu:26 cây hoa giấy,154 tường vi,25 bằng lăng và 55 cột đèn. Địa chỉ giữ theo bản ghi nguồn, chưa đối chiếu đơn vị mới; đây là kết quả một hoạt động, không là chỉ tiêu mọi thôn phải đạt.",
+          "text": "Ngày 23/7/2023, tư liệu về thôn Làng Hản, nay thuộc xã Tân Trào, tỉnh Tuyên Quang (trước là xã Kim Quan), kể hơn 150 đoàn viên, thanh niên và người dân cùng làm tuyến đường mẫu:26 cây hoa giấy,154 tường vi,25 bằng lăng và 55 cột đèn. Địa danh đã được đối chiếu theo Nghị quyết 1684/NQ-UBTVQH15; đây là kết quả một hoạt động, không là chỉ tiêu mọi thôn phải đạt.",
           "source": "TQ8, tr. 78 (PDF81)"
         },
         {

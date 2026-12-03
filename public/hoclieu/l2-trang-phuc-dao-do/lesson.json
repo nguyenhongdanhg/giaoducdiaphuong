@@ -46,7 +46,7 @@
               "pdf": 17,
               "bbox": [
                 22.72,
-                481.0,
+                481,
                 244.24,
                 621.6
               ],
@@ -59,7 +59,7 @@
               "pdf": 17,
               "bbox": [
                 278.32,
-                481.0,
+                481,
                 488.48,
                 621.6
               ],
@@ -129,12 +129,12 @@
             },
             {
               "path": "assets/tq2-19-4.jpg",
-              "caption": "Trang phục người Dao Đỏ; chú thích nguồn: Đà Vị, huyện Na Hang trước sáp nhập",
+              "caption": "Trang phục người Dao Đỏ; chú thích nguồn: xã Hồng Thái, tỉnh Tuyên Quang (trước là xã Đà Vị, huyện Na Hang)",
               "source": "TQ2",
               "pdf": 19,
               "bbox": [
                 22.8,
-                259.0,
+                259,
                 222.3,
                 547.6
               ],
@@ -142,7 +142,7 @@
             },
             {
               "path": "assets/tq2-19-5.jpg",
-              "caption": "Trang phục người Dao Đỏ; chú thích nguồn: Thổ Bình, huyện Lâm Bình trước sáp nhập",
+              "caption": "Trang phục người Dao Đỏ; chú thích nguồn: xã Bình An, tỉnh Tuyên Quang (trước là xã Thổ Bình, huyện Lâm Bình)",
               "source": "TQ2",
               "pdf": 19,
               "bbox": [
@@ -155,12 +155,12 @@
             },
             {
               "path": "assets/tq2-19-6.jpg",
-              "caption": "Trang phục người Dao Đỏ; chú thích nguồn: Phù Lưu, huyện Hàm Yên trước sáp nhập",
+              "caption": "Trang phục người Dao Đỏ; chú thích nguồn: xã Phù Lưu, tỉnh Tuyên Quang (trước thuộc huyện Hàm Yên)",
               "source": "TQ2",
               "pdf": 19,
               "bbox": [
                 250.8,
-                481.0,
+                481,
                 478.79999999999995,
                 599.4000000000001
               ],
@@ -267,13 +267,13 @@
                 63.14,
                 125.80000000000001,
                 470.67999999999995,
-                333.0
+                333
               ],
               "method": "reviewed_illustration_crop"
             },
             {
               "path": "assets/tq2-21-11.jpg",
-              "caption": "Trải nghiệm làm trang phục Dao Đỏ; chú thích nguồn: thị trấn Lăng Can, huyện Lâm Bình trước sáp nhập",
+              "caption": "Trải nghiệm làm trang phục Dao Đỏ; chú thích nguồn: xã Lâm Bình, tỉnh Tuyên Quang (trước là thị trấn Lăng Can, huyện Lâm Bình)",
               "source": "TQ2",
               "pdf": 21,
               "bbox": [
@@ -399,7 +399,7 @@
     "pdf": 17,
     "bbox": [
       22.72,
-      481.0,
+      481,
       244.24,
       621.6
     ],

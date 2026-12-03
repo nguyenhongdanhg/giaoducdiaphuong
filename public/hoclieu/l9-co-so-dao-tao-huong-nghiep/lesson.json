@@ -173,7 +173,7 @@
                 45.6,
                 533.1,
                 264.1,
-                677.0
+                677
               ],
               "method": "reviewed_figure_crop"
             },
@@ -184,7 +184,7 @@
               "pdf": 68,
               "bbox": [
                 284.9,
-                533.0,
+                533,
                 502.2,
                 676.9
               ],
@@ -249,7 +249,7 @@
                 62.1,
                 62.5,
                 267.1,
-                194.0
+                194
               ],
               "method": "reviewed_figure_crop"
             },
@@ -274,7 +274,7 @@
               "bbox": [
                 65.1,
                 250.5,
-                267.0,
+                267,
                 383.9
               ],
               "method": "reviewed_figure_crop"
@@ -285,7 +285,7 @@
               "source": "TQ9",
               "pdf": 67,
               "bbox": [
-                277.0,
+                277,
                 252.5,
                 500.7,
                 383.9
@@ -346,9 +346,9 @@
               "source": "TQ9",
               "pdf": 68,
               "bbox": [
-                282.0,
-                62.0,
-                487.0,
+                282,
+                62,
+                487,
                 200.9
               ],
               "method": "reviewed_figure_crop"
@@ -381,7 +381,7 @@
                 58.7,
                 523.5,
                 266.4,
-                659.0
+                659
               ],
               "method": "reviewed_figure_crop"
             },
@@ -442,7 +442,7 @@
           "items": [
             {
               "path": "assets/hg9-69-1.svg",
-              "caption": "Hình 3. Chè Shan tuyết ở địa bàn Trung Thành, khu vực huyện Vị Xuyên trước sáp nhập; chứng nhận hữu cơ là thông tin trong nguồn, chưa kiểm tra hiệu lực hiện nay.",
+              "caption": "Hình 3. Chè Shan tuyết ở xã Linh Hồ, tỉnh Tuyên Quang (trước là xã Trung Thành, huyện Vị Xuyên); chứng nhận hữu cơ là thông tin trong nguồn, chưa kiểm tra hiệu lực hiện nay.",
               "source": "HG9",
               "pdf": 69,
               "bbox": [
@@ -575,7 +575,7 @@
                 66.5,
                 211.6,
                 479.2,
-                480.0
+                480
               ],
               "method": "reviewed_figure_crop"
             }
