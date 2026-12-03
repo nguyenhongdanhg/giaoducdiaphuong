@@ -48,7 +48,7 @@
               "bbox": [
                 45.7,
                 523.4,
-                265.0,
+                265,
                 693.8
               ],
               "method": "reviewed_figure_crop"
@@ -62,7 +62,7 @@
                 273.7,
                 522.5,
                 502.2,
-                694.0
+                694
               ],
               "method": "reviewed_figure_crop"
             },
@@ -207,11 +207,11 @@
               "Hỗ trợ đường bê tông, điện, sửa nhà, vệ sinh, nghề thanh niên, thiết chế và trang phục truyền thống."
             ],
             [
-              "Cháng Lộ, xã Sủng Cháng, huyện Yên Minh trước sáp nhập",
+              "Cháng Lộ, xã Thắng Mố, tỉnh Tuyên Quang (trước thuộc xã Sủng Cháng, huyện Yên Minh)",
               "Đường đất năm 2014 được thay bằng đường bê tông dài hơn 1,5 km theo bài nguồn; không rõ năm hoàn thành trong đoạn."
             ],
             [
-              "Sán Séo Tỷ, xã Khâu Vai, huyện Mèo Vạc trước sáp nhập",
+              "Sán Séo Tỷ, xã Khâu Vai, tỉnh Tuyên Quang (trước thuộc huyện Mèo Vạc)",
               "Nguồn nêu 94 hộ, sinh kế nương rẫy/chăn nuôi; người dân góp công làm đường để đi lại, giao thương, trẻ em đến trường. Không xem 94 là số hộ hiện nay."
             ],
             [
@@ -367,7 +367,7 @@
       273.7,
       522.5,
       502.2,
-      694.0
+      694
     ],
     "method": "reviewed_figure_crop"
   },
