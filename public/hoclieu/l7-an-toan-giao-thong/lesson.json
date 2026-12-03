@@ -54,7 +54,7 @@
         {
           "id": "tuyen-duong",
           "type": "p",
-          "text": "Nguồn liệt kê Quốc lộ 2, 4, 4C, 34, 279, 280 và các tuyến tỉnh 176, 177, 178, 181, 182, 217. Đây là danh mục ghi trong sách về vùng Hà Giang trước sắp xếp; mã tuyến, cấp đường và kết nối hiện nay cần hồ sơ giao thông cập nhật, không dùng làm dữ liệu dẫn đường.",
+          "text": "Mạng lưới giao thông tỉnh Tuyên Quang có các quốc lộ 2, 4, 4C, 34, 279, 280 và nhiều tuyến đường tỉnh. Quốc lộ 2 kết nối Hà Nội, Phú Thọ và Tuyên Quang đến cửa khẩu Thanh Thủy. Sách trước sáp nhập còn liệt kê các đường tỉnh 176, 177, 178, 181, 182, 217; khi tham gia giao thông cần tuân thủ biển báo và thông tin quản lý tuyến hiện hành.",
           "source": "HG7, tr. 55–56"
         },
         {
@@ -74,10 +74,10 @@
               "source": "HG7",
               "pdf": 56,
               "bbox": [
-                46.0,
-                118.0,
-                264.0,
-                300.0
+                46,
+                118,
+                264,
+                300
               ],
               "method": "reviewed_figure_crop"
             },
@@ -87,10 +87,10 @@
               "source": "HG7",
               "pdf": 56,
               "bbox": [
-                282.0,
-                118.0,
-                502.0,
-                300.0
+                282,
+                118,
+                502,
+                300
               ],
               "method": "reviewed_figure_crop"
             },
@@ -100,10 +100,10 @@
               "source": "HG7",
               "pdf": 56,
               "bbox": [
-                46.0,
-                366.0,
-                264.0,
-                526.0
+                46,
+                366,
+                264,
+                526
               ],
               "method": "reviewed_figure_crop"
             },
@@ -113,10 +113,10 @@
               "source": "HG7",
               "pdf": 56,
               "bbox": [
-                282.0,
-                366.0,
-                502.0,
-                526.0
+                282,
+                366,
+                502,
+                526
               ],
               "method": "reviewed_figure_crop"
             },
@@ -126,10 +126,10 @@
               "source": "HG7",
               "pdf": 57,
               "bbox": [
-                70.0,
-                54.0,
-                478.0,
-                284.0
+                70,
+                54,
+                478,
+                284
               ],
               "method": "reviewed_figure_crop"
             }
@@ -283,10 +283,10 @@
     "source": "HG7",
     "pdf": 56,
     "bbox": [
-      282.0,
-      118.0,
-      502.0,
-      300.0
+      282,
+      118,
+      502,
+      300
     ],
     "method": "reviewed_figure_crop"
   },

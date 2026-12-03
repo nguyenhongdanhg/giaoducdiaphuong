@@ -139,32 +139,32 @@
           "id": "tuyen-duong",
           "type": "table",
           "head": [
-            "Tuyến theo nguồn",
+            "Tuyến đường",
             "Vai trò và phạm vi"
           ],
           "rows": [
             [
               "Quốc lộ 2",
-              "Kết nối các địa bàn Vĩnh Phúc, Phú Thọ, Tuyên Quang theo địa giới nguồn và tới cửa khẩu Thanh Thuỷ."
+              "Kết nối Hà Nội, Phú Thọ và Tuyên Quang, từ xã Sóc Sơn đến cửa khẩu Thanh Thủy, xã Thanh Thủy, tỉnh Tuyên Quang. Theo Quyết định 2470/QĐ-BXD ngày 30/12/2025, toàn tuyến khoảng 300 km."
             ],
             [
               "Quốc lộ 279",
-              "Nguồn ghi 72 km trong địa bàn Hà Giang, gồm đoạn Việt Vinh – Nghĩa Đô và Pắc Há – Liên Hiệp."
+              "Tuyến kết nối ngang vùng trung du và miền núi phía Bắc. Theo sách, các đoạn qua tỉnh Hà Giang cũ dài khoảng 72 km, gồm đoạn Việt Vinh – Nghĩa Đô và Pắc Há – Liên Hiệp (tên địa danh trong tư liệu)."
             ],
             [
               "Quốc lộ 34",
-              "Nối Hà Giang với Cao Bằng, nguồn ghi khoảng 260 km toàn tuyến. Địa hình, điều kiện sông suối và mùa mưa làm tăng nguy cơ gián đoạn."
+              "Kết nối tỉnh Tuyên Quang với tỉnh Cao Bằng; đoạn trong tỉnh bắt đầu tại phường Hà Giang 1, qua xã Bắc Mê. Sách ghi toàn tuyến khoảng 260 km. Địa hình, điều kiện sông suối và mùa mưa làm tăng nguy cơ gián đoạn."
             ],
             [
               "Hệ thống quốc lộ 4 và 4C",
-              "Nhiều nhánh dọc biên giới phía Bắc. Sách ghi 4C dài khoảng 185 km, nối vùng trung tâm Hà Giang qua Quản Bạ, Yên Minh, Đồng Văn, Mèo Vạc tới Bảo Lâm. Tư liệu liên hệ lịch sử Con đường Hạnh Phúc."
+              "Các tuyến kết nối vùng cao và biên giới phía Bắc. Quốc lộ 4C đi từ khu vực đô thị Hà Giang qua Quản Bạ, Yên Minh, Đồng Văn, Mèo Vạc, kết nối sang Cao Bằng. Sách ghi chiều dài khoảng 185 km theo phạm vi tư liệu cũ; tuyến gắn với lịch sử Con đường Hạnh Phúc."
             ],
             [
               "Đường tỉnh, cửa khẩu và nông thôn",
               "Ví dụ 176, 177, 178, 183, 184 và các tuyến đến Thanh Thuỷ, Săm Pun, Xín Mần, Nghĩa Thuận, Bạch Đích, Phó Bảng."
             ]
           ],
-          "source": "HG12, tr. 41–42"
+          "source": "HG12, tr. 41–42; Quyết định 2470/QĐ-BXD ngày 30/12/2025; hồ sơ điều chỉnh quy hoạch tỉnh Tuyên Quang năm 2026"
         },
         {
           "id": "van-chuyen",
@@ -175,7 +175,7 @@
         {
           "id": "phan-tich-tuyen",
           "type": "question",
-          "text": "Chọn một tuyến, nêu điểm kết nối, đối tượng sử dụng, vai trò và khó khăn trong điều kiện địa hình, thiên tai. Ghi chú địa danh theo thời kỳ.",
+          "text": "Chọn một tuyến, nêu điểm kết nối, đối tượng sử dụng, vai trò và khó khăn do địa hình, thiên tai. Sử dụng địa danh hành chính hiện nay; phân biệt số liệu lịch sử với số liệu hiện hành.",
           "source": "HG12, tr. 42"
         },
         {
@@ -198,7 +198,7 @@
                 100.5,
                 65.3,
                 444.7,
-                244.0
+                244
               ],
               "method": "reviewed_figure_crop"
             }
@@ -546,7 +546,7 @@
       100.5,
       65.3,
       444.7,
-      244.0
+      244
     ],
     "method": "reviewed_figure_crop"
   },
