@@ -1,0 +1,386 @@
+{
+  "schema": 2,
+  "key": "l10-huong-nghiep",
+  "grade": 10,
+  "title": "Tìm hiểu nghề nghiệp ở địa phương",
+  "subtitle": "Khám phá hoạt động nghề nghiệp và lập kế hoạch học tập, rèn luyện.",
+  "review_status": "in_review",
+  "sources": [
+    {
+      "id": "TQ10",
+      "unit": "TQ10.6",
+      "title": "Tài liệu GDĐP Tuyên Quang trước sáp nhập – Lớp 10",
+      "pages": "53–66",
+      "pdf": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66
+      ]
+    },
+    {
+      "id": "HG10",
+      "unit": "HG10.5",
+      "title": "Tài liệu GDĐP Hà Giang trước sáp nhập – Lớp 10",
+      "pages": "50–66",
+      "pdf": [
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "book",
+      "color": "blue",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nhận diện các hoạt động sản xuất, kinh doanh và dịch vụ ở địa phương. Trình bày các biện pháp bảo đảm an toàn và sức khỏe nghề nghiệp. Tìm hiểu sở thích, năng lực, yêu cầu nghề và cơ sở đào tạo để lập kế hoạch học tập, rèn luyện.",
+          "source": "TQ10, tr. 53; HG10, tr. 50"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Kể tên một sản phẩm hoặc dịch vụ tiêu biểu ở nơi em sống. Những người nào tham gia tạo ra, vận chuyển, giới thiệu và đưa sản phẩm hoặc dịch vụ ấy đến người sử dụng?",
+          "source": "TQ10, tr. 53; HG10, tr. 50"
+        }
+      ]
+    },
+    {
+      "id": "san-xuat",
+      "title": "2. Sản xuất, kinh doanh và dịch vụ",
+      "icon": "book",
+      "color": "blue",
+      "blocks": [
+        {
+          "id": "khai-niem",
+          "type": "p",
+          "text": "Sản xuất tạo ra sản phẩm qua các hoạt động như trồng trọt, chăn nuôi, khai thác, chế biến, gia công và lắp ráp. Kinh doanh gồm các công đoạn từ đầu tư, sản xuất đến tiêu thụ hoặc cung ứng dịch vụ nhằm tìm kiếm lợi nhuận. Dịch vụ đáp ứng nhu cầu của người tiêu dùng hoặc hỗ trợ sản xuất, kinh doanh. Ví dụ có sửa chữa, vận tải, cấp nước, vệ sinh đô thị, ngân hàng và tư vấn chuyên môn.",
+          "source": "TQ10, tr. 53–56; HG10, tr. 51"
+        },
+        {
+          "id": "mo-hinh-tq",
+          "type": "p",
+          "text": "Tư liệu Tuyên Quang trước sáp nhập nêu các mô hình hợp tác xã chăn nuôi, dược liệu và nuôi cá. Hợp tác xã Dược liệu Thuận Hằng liên kết với 7 nhóm, hộ trên địa bàn Thái Hoà và Thái Sơn trước sắp xếp, trồng hơn 4 ha dược liệu theo tiêu chuẩn hữu cơ, trong đó 1 ha sâm bố chính, 3 ha cát sâm và phần còn lại trồng khôi nhung. Hợp tác xã liên kết với một doanh nghiệp ở Quảng Bình để tiêu thụ sản phẩm. Nhãn hiệu Cá chiên đặc sản Thái Hoà được cấp giấy chứng nhận đăng kí vào tháng 5/2020 theo tài liệu. Chè Shan tuyết vùng Na Hang là ví dụ kết hợp sản xuất với xây dựng nhãn hiệu và truy xuất nguồn gốc.",
+          "source": "TQ10, tr. 54–55"
+        },
+        {
+          "id": "mo-hinh-hg",
+          "type": "p",
+          "text": "Ở địa bàn Hà Giang trước sáp nhập, các hoạt động tiêu biểu gồm trồng và chế biến chè, cam và gỗ rừng trồng. Chè được chế biến thành chè đen, chè xanh, chè vàng và chè Phổ Nhĩ. Gỗ phục vụ sản xuất ván ép, ván bóc, gỗ xẻ, viên nén, giấy và đồ gia dụng. Cam được tiêu thụ dưới dạng quả tươi hoặc đưa vào chế biến nước hoa quả. Việc đầu tư công nghệ và liên kết đầu ra giúp nâng cao chất lượng và giá trị sản phẩm.",
+          "source": "HG10, tr. 51–53"
+        },
+        {
+          "id": "bang-san-xuat",
+          "type": "table",
+          "head": [
+            "Hoạt động ở Hà Giang trước sáp nhập",
+            "Số liệu trong tư liệu"
+          ],
+          "rows": [
+            [
+              "Chè năm 2020",
+              "20.353,4 ha, khoảng 257 cơ sở chế biến, công suất 14.320 tấn/năm"
+            ],
+            [
+              "Gỗ rừng trồng",
+              "31.011,1 ha đến kì khai thác, 128.500 m³ gỗ khai thác, khoảng 190 cơ sở chế biến"
+            ],
+            [
+              "Cam",
+              "8.610 ha trồng, 7.418 ha thu hoạch, khoảng 80.979 tấn"
+            ]
+          ],
+          "source": "HG10, tr. 52–53. Nguồn dẫn của mục chè là Kế hoạch 269/KH-UBND ngày 05/11/2021."
+        },
+        {
+          "id": "kinh-doanh",
+          "type": "p",
+          "text": "Các sản phẩm dùng trong kinh doanh ở địa phương gồm cam sành, na, bưởi, chè, dược liệu, lạc Chiêm Hoá, miến dong Hợp Thành, mật ong bạc hà, trà tam giác mạch, gạo Già Dui và gạo Khẩu Mang. Tư liệu Hà Giang nêu hai sản phẩm chè Phìn Hồ được công nhận OCOP 5 sao tại thời điểm tài liệu. Các hoạt động khác gồm bán hàng tiêu dùng, điện máy và sản phẩm phục vụ du khách.",
+          "source": "TQ10, tr. 55–56; HG10, tr. 54"
+        },
+        {
+          "id": "dich-vu",
+          "type": "p",
+          "text": "Các điểm đến như Tân Trào, vùng Na Hang, suối khoáng Mỹ Lâm, Cột cờ Lũng Cú, Nhà Vương, Cao nguyên đá Đồng Văn và đèo Mã Pì Lèng tạo điều kiện phát triển dịch vụ du lịch lịch sử, sinh thái và cộng đồng. Tư liệu Hà Giang nêu tốc độ tăng bình quân doanh thu du lịch và dịch vụ du lịch trên 17,84% trong giai đoạn 2015–2020. Các chỉ tiêu về lượt khách, doanh thu và việc làm đến năm 2025 và 2030 trong sách là mục tiêu của thời kì lập kế hoạch.",
+          "source": "TQ10, tr. 56; HG10, tr. 55"
+        },
+        {
+          "id": "bang-phan-loai",
+          "type": "table",
+          "head": [
+            "Hoạt động minh họa",
+            "Nhóm điển hình"
+          ],
+          "rows": [
+            [
+              "Trồng và chế biến chè, làm miến dong, chế biến gỗ ván ép",
+              "Sản xuất"
+            ],
+            [
+              "Bán nông sản sạch, mua bán thiết bị điện tử và điện lạnh",
+              "Kinh doanh"
+            ],
+            [
+              "Vận chuyển hành khách và hàng hóa, sửa chữa và cho thuê xe máy",
+              "Dịch vụ"
+            ]
+          ],
+          "source": "TQ10, tr. 56; HG10, tr. 56"
+        },
+        {
+          "id": "phan-tich-dia-phuong",
+          "type": "question",
+          "text": "Bổ sung ví dụ vào bảng. Chọn một hoạt động để giới thiệu và phân tích thuận lợi, khó khăn về nhân lực, giao thông, thị trường tiêu thụ hoặc xây dựng thương hiệu.",
+          "source": "TQ10, tr. 56; HG10, tr. 56"
+        }
+      ]
+    },
+    {
+      "id": "an-toan",
+      "title": "3. An toàn và sức khỏe nghề nghiệp",
+      "icon": "book",
+      "color": "blue",
+      "blocks": [
+        {
+          "id": "phong-ngua",
+          "type": "p",
+          "text": "Các cơ sở sản xuất có thể phòng ngừa rủi ro bằng huấn luyện, phổ biến nội quy, trang bị bảo hộ, kiểm tra và bảo dưỡng thiết bị, tổ chức khám sức khỏe định kì và giám sát việc thực hiện quy trình. Ví dụ trong tư liệu gồm công nhân ngành gang thép, chế biến gỗ và cơ sở sản xuất gạch thường xuyên tiếp xúc với bụi hoặc tiếng ồn.",
+          "source": "TQ10, tr. 57–59; HG10, tr. 56–58"
+        },
+        {
+          "id": "han-che",
+          "type": "p",
+          "text": "Những hạn chế được ghi nhận trong tư liệu gồm việc tự kiểm tra và giám sát chưa thường xuyên, người lao động chủ quan hoặc vi phạm quy trình và việc chấp hành quy định còn hạn chế ở một số cơ sở. Người lao động cần tuân thủ nội quy, sử dụng và bảo quản phương tiện được trang bị, báo cáo nguy cơ và tham gia ứng cứu theo phương án, nhiệm vụ được giao.",
+          "source": "TQ10, tr. 58–59; HG10, tr. 57–59"
+        },
+        {
+          "id": "nhan-dien-nguy-co",
+          "type": "question",
+          "text": "Nêu việc cơ sở sản xuất có thể làm để giảm nguy cơ tai nạn. Chọn một tình huống trong ảnh tư liệu hoặc do giáo viên cung cấp, chỉ ra nguy cơ và cách báo cho người có trách nhiệm.",
+          "source": "TQ10, tr. 59; HG10, tr. 58–59"
+        }
+      ]
+    },
+    {
+      "id": "ban-than",
+      "title": "4. Tìm hiểu bản thân và lập kế hoạch học tập",
+      "icon": "book",
+      "color": "blue",
+      "blocks": [
+        {
+          "id": "so-thich-nang-luc",
+          "type": "p",
+          "text": "Sở thích là những hoạt động thu hút sự chú ý và khiến em muốn dành thời gian theo đuổi. Năng lực thể hiện qua những việc em thực hiện thành thạo và đạt kết quả tốt. Hãy dựa vào kết quả học tập, trải nghiệm, phản hồi của người khác và các công cụ hướng nghiệp phù hợp để nhận diện điểm mạnh. Các công cụ như bộ câu hỏi hướng nghiệp ILO hoặc Holland cho thêm thông tin tham khảo.",
+          "source": "TQ10, tr. 60–61; HG10, tr. 59–60"
+        },
+        {
+          "id": "ho-so-so-thich",
+          "type": "question",
+          "text": "Liệt kê ít nhất 5 sở thích và 5 điểm mạnh. Chọn từ 3 đến 5 nghề có thể phù hợp, giải thích mỗi lựa chọn bằng sở thích, năng lực hoặc trải nghiệm cụ thể.",
+          "source": "TQ10, tr. 60–61; HG10, tr. 59–61"
+        },
+        {
+          "id": "sau-buoc",
+          "type": "p",
+          "text": "Các bước lập kế hoạch: nhận diện sở thích, hứng thú và điểm mạnh, xác định nghề dự định, tìm ngành học và cơ sở đào tạo, tìm hiểu môn học liên quan, so sánh kết quả hiện tại với yêu cầu và lập lịch học tập, rèn luyện. Em có thể điều chỉnh kế hoạch theo kết quả từng giai đoạn.",
+          "source": "TQ10, tr. 61–63; HG10, tr. 61–62"
+        },
+        {
+          "id": "ke-hoach-co-khi",
+          "type": "table",
+          "head": [
+            "Môn",
+            "Hiện tại",
+            "Mục tiêu",
+            "Thời gian",
+            "Biện pháp minh họa"
+          ],
+          "rows": [
+            [
+              "Vật lí",
+              "Khá",
+              "Giỏi",
+              "Học kì I",
+              "Tăng thời gian học, trao đổi bài và tập trung nghe giảng"
+            ],
+            [
+              "Hoá học",
+              "Trung bình",
+              "Khá",
+              "Cả năm",
+              "Học cùng bạn, đọc thêm và tìm tài liệu"
+            ],
+            [
+              "Toán",
+              "Khá",
+              "Giỏi",
+              "Cả năm",
+              "Học cùng bạn, học bổ trợ và dùng sách tham khảo"
+            ]
+          ],
+          "source": "TQ10, tr. 62"
+        }
+      ]
+    },
+    {
+      "id": "dao-tao",
+      "title": "5. Tìm hiểu ngành học và cơ sở đào tạo",
+      "icon": "book",
+      "color": "blue",
+      "blocks": [
+        {
+          "id": "tq-dao-tao",
+          "type": "p",
+          "text": "Tư liệu Tuyên Quang giới thiệu Trường Cao đẳng nghề Kĩ thuật – Công nghệ Tuyên Quang với các ngành như hàn, công nghệ ô tô, cơ khí, điện công nghiệp, công nghệ thông tin, kế toán và kinh doanh thương mại. Trường Đại học Tân Trào, theo đề án năm 2022 được dẫn trong tài liệu, có ngành Giáo dục Mầm non ở trình độ cao đẳng và các nhóm ngành đại học về giáo dục, sức khỏe, kinh tế, du lịch, công nghệ và nông lâm nghiệp.",
+          "source": "TQ10, tr. 63–64"
+        },
+        {
+          "id": "hg-dao-tao",
+          "type": "p",
+          "text": "Tư liệu Hà Giang giới thiệu 18 ngành trung cấp và 7 ngành cao đẳng tại Trường Cao đẳng Kĩ thuật và Công nghệ tỉnh Hà Giang. Các ví dụ gồm vận hành nhà máy thủy điện, thú y, quản trị cơ sở dữ liệu, kĩ thuật xây dựng, công nghệ ô tô, kế toán doanh nghiệp và điện công nghiệp. Trường Trung cấp Y tế Hà Giang trong tư liệu đào tạo y sĩ và dược sĩ. Tên trường, ngành và điều kiện nêu ở hai sách phản ánh thời điểm biên soạn. Khi lập hồ sơ, hãy kiểm tra thông báo chính thức của trường theo năm dự tuyển.",
+          "source": "HG10, tr. 62–63; TQ10, tr. 63–64"
+        },
+        {
+          "id": "tra-cuu-tuyen-sinh",
+          "type": "question",
+          "text": "Chọn một nghề. Lập bảng gồm mô tả công việc, yêu cầu về phẩm chất và năng lực, môi trường làm việc, ngành đào tạo, trường và nguồn thông tin tuyển sinh. Ghi năm của thông báo đã tra.",
+          "source": "TQ10, tr. 63–64; HG10, tr. 62–63"
+        }
+      ]
+    },
+    {
+      "id": "luyen-tap",
+      "title": "6. Luyện tập và vận dụng",
+      "icon": "book",
+      "color": "blue",
+      "blocks": [
+        {
+          "id": "tu-hao-que-huong",
+          "type": "question",
+          "text": "Theo nhóm, chọn một nghề hoặc sản phẩm tiêu biểu. Giới thiệu nguyên liệu, quá trình sản xuất hoặc cung ứng, chất lượng và thương hiệu bằng tranh, bài thuyết trình hoặc tiểu phẩm.",
+          "source": "TQ10, tr. 64–65; HG10, tr. 64"
+        },
+        {
+          "id": "thong-diep",
+          "type": "question",
+          "text": "Thiết kế thông điệp ngắn về an toàn và sức khỏe nghề nghiệp, minh họa bằng tranh hoặc áp phích và giải thích lựa chọn của nhóm.",
+          "source": "TQ10, tr. 65; HG10, tr. 64"
+        },
+        {
+          "id": "tu-van",
+          "type": "question",
+          "text": "Đóng vai tư vấn tuyển sinh hoặc trao đổi với bạn về nghề phù hợp. Giải thích căn cứ từ sở thích, năng lực và yêu cầu của ngành.",
+          "source": "TQ10, tr. 65–66; HG10, tr. 64–65"
+        },
+        {
+          "id": "mau-ke-hoach",
+          "type": "table",
+          "head": [
+            "Nội dung",
+            "Hiện tại",
+            "Thời gian",
+            "Điều kiện thực hiện",
+            "Kết quả dự kiến"
+          ],
+          "rows": [
+            [
+              "Môn học",
+              "…",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "Phẩm chất",
+              "…",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "Năng lực",
+              "…",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "TQ10, tr. 66; HG10, tr. 66"
+        },
+        {
+          "id": "van-dung",
+          "type": "question",
+          "text": "Lập kế hoạch học tập, rèn luyện cho một nghề dự định. Nêu điểm mạnh, hạn chế, thuận lợi và khó khăn, rồi trao đổi với gia đình. Nếu có điều kiện, tìm hiểu một cơ sở đào tạo qua chuyến tham quan do nhà trường tổ chức hoặc qua thông tin chính thức của trường.",
+          "source": "TQ10, tr. 65–66; HG10, tr. 65–66"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "phan-loai-hoat-dong",
+      "type": "single",
+      "q": "Vận chuyển hành khách và hàng hóa thuộc nhóm điển hình nào trong bảng?",
+      "options": [
+        "Sản xuất",
+        "Dịch vụ",
+        "Trồng trọt"
+      ],
+      "answer": 1,
+      "source": "TQ10, tr. 56; HG10, tr. 56",
+      "explain": "Vận chuyển đáp ứng nhu cầu đi lại và lưu thông hàng hóa."
+    },
+    {
+      "id": "chon-ke-hoach",
+      "type": "single",
+      "q": "Nguồn phù hợp để kiểm tra điều kiện dự tuyển của năm em dự định đăng kí là gì?",
+      "options": [
+        "Thông báo tuyển sinh chính thức của trường cho năm đó",
+        "Ví dụ trong sách không ghi năm",
+        "Kết quả trắc nghiệm sở thích"
+      ],
+      "answer": 0,
+      "source": "TQ10, tr. 61–64; HG10, tr. 61–63",
+      "explain": "Cơ sở đào tạo có thể điều chỉnh ngành và phương thức tuyển sinh theo năm."
+    }
+  ],
+  "assignment": {
+    "title": "Kế hoạch học tập và rèn luyện theo một nghề",
+    "prompt": "Nộp bảng kế hoạch có căn cứ lựa chọn nghề, thông tin cơ sở đào tạo, kết quả hiện tại, mục tiêu, thời hạn và biện pháp. Ghi nguồn và năm của thông tin tuyển sinh.",
+    "source": "TQ10, tr. 65–66; HG10, tr. 65–66",
+    "rubric": "Căn cứ lựa chọn nghề 3 điểm, kế hoạch cụ thể 4 điểm, kiểm chứng nguồn 2 điểm, trình bày 1 điểm."
+  },
+  "editorial_notes": [
+    "Bản đối chiếu trực tiếp từ TQ10.6 và HG10.5. Cần kiểm tra hình, bảng, đối chiếu địa danh chi tiết và kiểm chứng thông tin hiện hành trước khi đăng ký phát hành."
+  ]
+}
