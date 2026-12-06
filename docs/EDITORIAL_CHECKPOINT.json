@@ -277,6 +277,27 @@
       }
     ],
     "pending": "Đối chiếu chuyên môn từng bài với hai bộ PDF và bản Word hợp nhất, kiểm tra ma trận nguồn, bản quyền nguyên tác, hình ảnh, bảng biểu, bài tập, dữ liệu quản trị, AI, bản đồ, bộ sưu tập và website sau triển khai.",
-    "production_deployment_verified": false
+    "production_deployment_verified": false,
+    "source_basis": "Đối chiếu và hợp nhất trực tiếp từ 24 PDF gốc theo xác nhận của người dùng. Số trang của cả 24 tệp đã khớp với danh mục SOURCE_BOOKS.json.",
+    "grade10_drafts": [
+      {
+        "lesson": "l10-huong-nghiep",
+        "source_units": [
+          "TQ10.6",
+          "HG10.5"
+        ],
+        "commit": "45592cfc0b1b11dc908d3d0345d7ac8af97787cd",
+        "status": "in_review"
+      },
+      {
+        "lesson": "l10-giao-duc-phap-luat",
+        "source_units": [
+          "TQ10.7",
+          "HG10.6"
+        ],
+        "commit": "fb457a769db3cf78598ebaeda61e84c67895eadb",
+        "status": "in_review"
+      }
+    ]
   }
 }
