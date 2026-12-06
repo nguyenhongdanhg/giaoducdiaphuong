@@ -52,7 +52,7 @@
         {
           "id": "ten-noi-o",
           "type": "discussion",
-          "text": "Kể tên xã, phường nơi em đang sống theo tên hiện nay được thầy cô xác nhận.",
+          "text": "Em đang sống ở xã hoặc phường nào? Nếu chưa chắc tên hiện nay, em hãy hỏi thầy cô.",
           "source": "HG2, hoạt động 1; TQ2, hoạt động 1"
         }
       ],
@@ -67,7 +67,7 @@
         {
           "id": "so-do-noi-o",
           "type": "question",
-          "text": "Nghe thầy cô giới thiệu và hoàn thiện sơ đồ: tên xã/phường; nơi giáp ranh; các dân tộc sinh sống; cảnh đẹp; nghệ thuật truyền thống.",
+          "text": "Viết tên xã hoặc phường em ở giữa sơ đồ. Cùng thầy cô điền vào bốn nhánh: xã hoặc phường giáp ranh, các dân tộc sinh sống, cảnh đẹp và nghệ thuật truyền thống.",
           "source": "HG2, hoạt động 2; TQ2, hoạt động 2"
         },
         {
@@ -184,7 +184,7 @@
         {
           "id": "cong-trinh-cong-cong",
           "type": "question",
-          "text": "Nói tên công trình công cộng nơi em ở. Người dân thường làm gì ở mỗi công trình đó?",
+          "text": "Quan sát hình trụ sở ủy ban nhân dân, quảng trường, bảo tàng và chợ phiên. Nơi em ở có công trình công cộng nào? Người dân thường làm gì ở đó?",
           "source": "HG2, hoạt động 3; TQ2, hoạt động 3"
         },
         {
