@@ -65,8 +65,17 @@
         {
           "id": "kien-truc",
           "type": "p",
-          "text": "Khu nhà Vương ở xã Sà Phìn, tỉnh Tuyên Quang, được xây dựng vào những năm đầu thế kỉ XX. Công trình kết hợp kiến trúc Hoa, Pháp và cách xây dựng của người Mông; có bốn dãy nhà ngang, sáu dãy nhà dọc. Bên ngoài trình tường đất; bên trong dùng gỗ thông đá, mái lợp ngói máng địa phương.",
+          "text": "Khu nhà Vương ở xã Sà Phìn, tỉnh Tuyên Quang. Tài liệu Giáo dục địa phương Hà Giang mô tả công trình được xây dựng vào những năm đầu thế kỉ XX. Công trình kết hợp kiến trúc Hoa, Pháp và cách xây dựng của người Mông, với bốn dãy nhà ngang, sáu dãy nhà dọc. Bên ngoài là tường đất; bên trong dùng gỗ thông đá, mái lợp ngói máng địa phương.",
           "source": "HG3, tr. 15"
+        },
+        {
+          "id": "moc-khoi-cong",
+          "type": "updated_evidence",
+          "title": "Mốc khởi công trong nguồn đối chiếu",
+          "text": "Cổng thông tin điện tử tỉnh Tuyên Quang ghi công trình khởi công năm 1898. Khi đọc hai nguồn, phân biệt mốc khởi công với giai đoạn xây dựng mà sách mô tả.",
+          "source_url": "https://doingoai.tuyenquang.gov.vn/vi/post/di-tich-kien-truc-doc-dao-giua-cao-nguyen-da?id=249528&type=NEWS",
+          "source_name": "Cổng thông tin điện tử tỉnh Tuyên Quang",
+          "checked_at": "2026-12-06"
         },
         {
           "id": "cong-nang",
@@ -86,7 +95,7 @@
         {
           "id": "doc-hieu",
           "type": "question",
-          "text": "Ghép câu hỏi với thông tin đúng: địa điểm; thời gian xây dựng; công dụng trước đây; năm xếp hạng di tích.",
+          "text": "Ghép câu hỏi với thông tin đúng: địa điểm, giai đoạn xây dựng được ghi trong sách, công dụng trước đây và năm xếp hạng di tích.",
           "source": "HG3, hoạt động 1 tr. 15–16"
         }
       ]
@@ -135,7 +144,7 @@
               "bbox": [
                 269.29,
                 453.44,
-                477.0,
+                477,
                 591.02
               ],
               "caption": "Khu hậu dinh",
@@ -208,7 +217,7 @@
     {
       "id": "thoi-gian",
       "type": "single",
-      "q": "Công trình được xây dựng vào giai đoạn nào?",
+      "q": "Theo Tài liệu Giáo dục địa phương Hà Giang lớp 3, công trình được xây dựng vào giai đoạn nào?",
       "options": [
         "Đầu thế kỉ XX",
         "Đầu thế kỉ XV",
