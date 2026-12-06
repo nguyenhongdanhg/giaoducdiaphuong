@@ -73,7 +73,7 @@
         {
           "id": "khai-niem",
           "type": "p",
-          "text": "Cấp sắc là nghi lễ truyền thống trong cộng đồng Dao, công nhận sự trưởng thành của người con trai theo quan niệm gia đình, dòng tộc. Đây còn là dịp gặp gỡ, sinh hoạt văn hoá, nghe giáo huấn về đạo đức và trách nhiệm. Sách ghi nghi lễ được đưa vào danh mục di sản văn hoá phi vật thể quốc gia năm 2012. Các niềm tin trong bài được tìm hiểu như văn hoá cộng đồng, không phải kết luận khoa học.",
+          "text": "Cấp sắc là nghi lễ truyền thống của người Dao nhằm công nhận sự trưởng thành của người con trai trong gia đình, dòng tộc. Đây cũng là dịp để bà con trong thôn bản gặp gỡ, vui chơi, ca hát và nghe người có uy tín dạy về đạo đức, trách nhiệm với gia đình, dòng họ và xã hội. Sách ghi nghi lễ được đưa vào danh mục di sản văn hoá phi vật thể quốc gia năm 2012.",
           "source": "HG4, tr. 49–50"
         },
         {
@@ -101,6 +101,12 @@
           "source": "HG4, tr. 51–52"
         },
         {
+          "id": "cap-do-thu-den",
+          "type": "p",
+          "text": "Trong chú thích về lễ thụ đèn, sách nêu các cấp 3, 5, 7 và 12 đèn. Cấp độ được mô tả gắn với tuổi tác, năng lực và uy tín. Người mới lớn thường thụ 3 đèn theo cách tổ chức được giới thiệu trong tài liệu.",
+          "source": "HG4, tr. 51, chú thích 3"
+        },
+        {
           "id": "nghi-thuc-anh",
           "type": "gallery",
           "layout": "slides",
@@ -123,7 +129,7 @@
         {
           "id": "mau-thuan-nhom-dao",
           "type": "source_note",
-          "text": "HG4 tr. 51 ghi hoá kiếp chỉ có ở Dao áo dài, nhưng chú thích ảnh tr. 52 lại ghi Dao đỏ. Bản kiểm thử giữ ảnh như tư liệu nghi lễ, chưa khẳng định nhóm Dao của ảnh và không chấm tự động nội dung đang mâu thuẫn. Chú thích cấp độ đèn ở tr. 51 xem trong nguồn.",
+          "text": "Hai trang sách mô tả chi tiết hoá kiếp khác nhau. Trang 51 gắn nghi thức với người Dao áo dài, còn chú thích ảnh trang 52 ghi người Dao đỏ. Khi quan sát ảnh, em có thể mô tả điều nhìn thấy và trao đổi với thầy cô về sự khác nhau trong cách ghi.",
           "source": "HG4, tr. 51–52"
         },
         {
@@ -163,10 +169,10 @@
               "source": "HG4",
               "pdf": 53,
               "bbox": [
-                81.0,
-                286.0,
-                491.0,
-                452.0
+                81,
+                286,
+                491,
+                452
               ],
               "method": "reviewed_figure_crop"
             }

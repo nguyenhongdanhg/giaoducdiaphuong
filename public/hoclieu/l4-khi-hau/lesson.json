@@ -80,7 +80,7 @@
         {
           "id": "dac-diem",
           "type": "p",
-          "text": "Sách mô tả khí hậu nhiệt đới ẩm gió mùa: mùa hè nóng ẩm, nhiều mưa; mùa đông lạnh, khô. Nhiệt độ trung bình năm được nêu 18–25°C, lượng mưa năm gần 3.000 mm, độ ẩm cao. Mùa mưa từ tháng 5 đến tháng 10; mùa khô từ tháng 11 đến tháng 4 năm sau. Bắc Quang được giới thiệu như một vùng mưa lớn trong phạm vi huyện cũ.",
+          "text": "Theo sách, địa bàn Hà Giang trước sáp nhập có khí hậu nhiệt đới ẩm gió mùa. Mùa hè nóng ẩm, mưa nhiều; mùa đông lạnh, khô. Tư liệu nêu nhiệt độ trung bình năm từ 18 đến 25°C, lượng mưa năm gần 3.000 mm và độ ẩm cao. Địa bàn huyện Bắc Quang cũ là một trong những vùng mưa lớn được sách giới thiệu. Em xem bảng dưới đây để xác định các tháng mùa mưa và mùa khô.",
           "source": "HG4, tr. 15"
         },
         {
@@ -158,7 +158,7 @@
           "id": "cao-ma-po",
           "type": "updated_evidence",
           "title": "📍 Địa danh đã đối chiếu",
-          "text": "Xã Cao Mã Pờ trong chú thích ảnh băng giá năm 2022 nay thuộc xã Tùng Vài; đây là đối chiếu địa danh, không thay thời gian của ảnh.",
+          "text": "Hình chụp băng giá tháng 02/2022 ở địa bàn xã Tùng Vài, tỉnh Tuyên Quang (trước thuộc xã Cao Mã Pờ, huyện Quản Bạ, tỉnh Hà Giang). Địa chỉ trong chú thích gốc phản ánh thời điểm chụp.",
           "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
           "source_name": "Nghị quyết 1684/NQ-UBTVQH15, khoản 65",
           "checked_at": "2026-11-29"
@@ -215,7 +215,7 @@
               "pdf": 19,
               "bbox": [
                 80.7,
-                350.0,
+                350,
                 292.48,
                 513.9
               ],
