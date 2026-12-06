@@ -1,0 +1,246 @@
+{
+  "schema": 2,
+  "key": "l10-giao-duc-phap-luat",
+  "grade": 10,
+  "title": "Phổ biến, giáo dục pháp luật ở Tuyên Quang",
+  "subtitle": "Tìm hiểu các hình thức phổ biến pháp luật và thực hành tra cứu văn bản.",
+  "review_status": "in_review",
+  "sources": [
+    {
+      "id": "TQ10",
+      "unit": "TQ10.7",
+      "title": "Tài liệu GDĐP Tuyên Quang trước sáp nhập – Lớp 10",
+      "pages": "67–76",
+      "pdf": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76
+      ]
+    },
+    {
+      "id": "HG10",
+      "unit": "HG10.6",
+      "title": "Tài liệu GDĐP Hà Giang trước sáp nhập – Lớp 10",
+      "pages": "67–75",
+      "pdf": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "mo-dau",
+      "title": "1. Mở đầu",
+      "icon": "book",
+      "color": "blue",
+      "blocks": [
+        {
+          "id": "muc-tieu",
+          "type": "p",
+          "text": "Nêu được nội dung, hình thức và ý nghĩa của phổ biến, giáo dục pháp luật tại địa phương. Nhận diện trách nhiệm của công dân và học sinh. Vận dụng vào việc lựa chọn nguồn tra cứu và tổ chức một hoạt động phổ biến pháp luật.",
+          "source": "TQ10, tr. 67; HG10, tr. 67"
+        },
+        {
+          "id": "khoi-dong",
+          "type": "question",
+          "text": "Em đã tiếp cận thông tin pháp luật qua buổi sinh hoạt, báo đài, cổng thông tin hay hoạt động nào ở trường? Nêu một điều em nhớ và cách em kiểm tra nguồn thông tin ấy.",
+          "source": "TQ10, tr. 67; HG10, tr. 67–68"
+        }
+      ]
+    },
+    {
+      "id": "noi-dung",
+      "title": "2. Nội dung phổ biến, giáo dục pháp luật",
+      "icon": "book",
+      "color": "blue",
+      "blocks": [
+        {
+          "id": "nguoi-dan",
+          "type": "p",
+          "text": "Nội dung gần với đời sống cộng đồng gồm quyền và nghĩa vụ công dân, bình đẳng giới, hôn nhân và gia đình, hộ tịch, đất đai, bảo vệ môi trường và phòng, chống bạo lực gia đình. Ở địa bàn biên giới, hai nhóm nội dung được chú trọng là bảo vệ biên giới và chủ quyền lãnh thổ, bảo vệ rừng và tài nguyên thiên nhiên.",
+          "source": "TQ10, tr. 67–69; HG10, tr. 71–72"
+        },
+        {
+          "id": "can-bo-hoc-sinh",
+          "type": "p",
+          "text": "Với cán bộ, công chức, viên chức, nội dung có thể gắn với đạo đức công vụ, kỉ luật hành chính, phòng, chống tham nhũng, cải cách thủ tục và lĩnh vực chuyên môn. Với học sinh, sinh viên, các ví dụ trong tài liệu gồm an toàn giao thông, an toàn trên môi trường mạng và phòng, chống bạo lực học đường.",
+          "source": "TQ10, tr. 68"
+        },
+        {
+          "id": "tu-lieu-ma-luong",
+          "type": "p",
+          "text": "Ngày 25/8/2022, UBND xã Linh Phú theo địa giới thời điểm đó tổ chức tuyên truyền tại thôn Mã Lương. Cán bộ tư pháp hộ tịch giới thiệu các nội dung về đất đai, lâm nghiệp, môi trường và hôn nhân, gia đình. Tư liệu còn ghi hoạt động hướng dẫn người dân tìm hiểu dịch vụ công trực tuyến.",
+          "source": "TQ10, tr. 68–69"
+        },
+        {
+          "id": "tu-lieu-bau-cu",
+          "type": "p",
+          "text": "Kế hoạch 67/KH-HĐPH ngày 03/3/2021 trong tư liệu Hà Giang cho thấy một đợt phổ biến tập trung vào bầu cử đại biểu Quốc hội khóa XV và đại biểu Hội đồng nhân dân nhiệm kỳ 2021–2026. Tình huống bà Chá và chị Thu minh họa một buổi phổ biến ở thôn bản với các nội dung về bảo hiểm y tế, xử lí vi phạm hành chính và nghị quyết của tỉnh.",
+          "source": "HG10, tr. 70–72"
+        },
+        {
+          "id": "doc-tu-lieu",
+          "type": "question",
+          "text": "So sánh nội dung của buổi tuyên truyền tại thôn Mã Lương với đợt tuyên truyền về bầu cử. Giải thích vì sao nội dung cần phù hợp với đối tượng, địa bàn và thời điểm.",
+          "source": "TQ10, tr. 68–69; HG10, tr. 70–72"
+        }
+      ]
+    },
+    {
+      "id": "hinh-thuc",
+      "title": "3. Hình thức và thực tiễn tại địa phương",
+      "icon": "book",
+      "color": "blue",
+      "blocks": [
+        {
+          "id": "hinh-thuc-dia-phuong",
+          "type": "p",
+          "text": "Có thể phổ biến trực tiếp, tư vấn, phát tờ gấp, cung cấp tài liệu, đăng chuyên mục trên báo đài và cổng thông tin, sử dụng loa truyền thanh hoặc lồng ghép trong sinh hoạt cộng đồng. Tư liệu vùng biên còn minh họa tuyên truyền tại chợ phiên, đến nhà dân, chiếu phim lưu động, phối hợp đồn biên phòng với chính quyền và người có uy tín. Trong nhà trường có thể lồng ghép qua môn học, chuyên đề và phiên tòa giả định.",
+          "source": "TQ10, tr. 69–73; HG10, tr. 72–74"
+        },
+        {
+          "id": "so-lieu-hg",
+          "type": "table",
+          "head": [
+            "Phạm vi và thời điểm trong tư liệu",
+            "Số liệu",
+            "Nội dung"
+          ],
+          "rows": [
+            [
+              "Hà Giang trước sáp nhập, năm 2021",
+              "78 cuộc; 178 cuộc",
+              "Thanh tra hành chính; thanh tra, kiểm tra chuyên ngành"
+            ],
+            [
+              "Khu vực biên giới Hà Giang, 2016–2021",
+              "34/34 xã, thị trấn; 3.227 buổi",
+              "Có câu lạc bộ tư vấn pháp luật; phối hợp tuyên truyền"
+            ],
+            [
+              "So sánh giai đoạn 2016–2021 với 2013–2016 ở khu vực biên giới",
+              "Giảm 11,7% về số vụ; giảm 29,8% về số đối tượng",
+              "Thay đổi được báo cáo trong tư liệu"
+            ],
+            [
+              "Hà Giang trước sáp nhập, năm 2021",
+              "1.431 buổi; 100.438 lượt người; 13.895 tờ",
+              "Tuyên truyền trực tiếp; lượt nghe; tờ rơi, tờ gấp đã cấp phát"
+            ]
+          ],
+          "source": "HG10, tr. 68–70, dẫn Sở Tư pháp tỉnh Hà Giang và Báo Hà Giang"
+        },
+        {
+          "id": "nhan-xet-so-lieu",
+          "type": "p",
+          "text": "Các số liệu trên phản ánh những địa bàn, giai đoạn và đơn vị đo khác nhau. Một lượt nghe không đồng nghĩa với một người riêng biệt. Tư liệu cũng nêu các khó khăn như nội dung ở một số nơi chưa sát nhu cầu hoặc ứng dụng công nghệ thông tin còn hạn chế.",
+          "source": "HG10, tr. 68–70"
+        },
+        {
+          "id": "chon-hinh-thuc",
+          "type": "question",
+          "text": "Chọn cách tuyên truyền phù hợp cho một lớp học và một buổi sinh hoạt thôn. So sánh khả năng tiếp cận, cách trình bày bằng ngôn ngữ dễ hiểu và điều kiện để người nghe đặt câu hỏi.",
+          "source": "TQ10, tr. 69–73; HG10, tr. 72–74"
+        }
+      ]
+    },
+    {
+      "id": "y-nghia",
+      "title": "4. Ý nghĩa và trách nhiệm",
+      "icon": "book",
+      "color": "blue",
+      "blocks": [
+        {
+          "id": "y-nghia",
+          "type": "p",
+          "text": "Phổ biến, giáo dục pháp luật giúp người dân hiểu quyền và nghĩa vụ, sử dụng pháp luật để bảo vệ lợi ích hợp pháp, nâng cao ý thức chấp hành và góp phần giữ gìn an ninh, trật tự. Tình huống tổ hòa giải trong sách Tuyên Quang minh họa cách lắng nghe, giải thích và hỗ trợ giải quyết mâu thuẫn ở cộng đồng.",
+          "source": "TQ10, tr. 74"
+        },
+        {
+          "id": "trach-nhiem",
+          "type": "p",
+          "text": "Công dân có thể chủ động tìm hiểu pháp luật và tham gia các hoạt động phổ biến phù hợp. Nhà trường, cơ quan chuyên môn, doanh nghiệp và cơ quan truyền thông có những hình thức tham gia khác nhau. Học sinh cần thực hiện quy định của nhà trường, cộng đồng và Nhà nước, chủ động tra cứu nguồn chính thức trước khi chia sẻ thông tin.",
+          "source": "TQ10, tr. 74–75"
+        },
+        {
+          "id": "tra-cuu",
+          "type": "question",
+          "text": "Chọn một văn bản được nhắc tới trong tài liệu. Tra cứu số hiệu, tên, ngày ban hành và tình trạng hiệu lực trên nguồn chính thức. Giải thích sự khác nhau giữa dẫn một văn bản trong tư liệu lịch sử và dùng văn bản để xử lí tình huống hiện nay.",
+          "source": "TQ10, tr. 68, 75; HG10, tr. 70–72"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "5. Luyện tập và vận dụng",
+      "icon": "book",
+      "color": "blue",
+      "blocks": [
+        {
+          "id": "tinh-huong",
+          "type": "question",
+          "text": "Thảo luận tình huống về trật tự, an toàn giao thông do giáo viên cung cấp. Nêu các dữ kiện cần xác minh trước khi nhận xét. Phân vai trình bày cách trao đổi với người có trách nhiệm và tra cứu căn cứ chính thức.",
+          "source": "TQ10, tr. 75–76; HG10, tr. 74–75"
+        },
+        {
+          "id": "ke-hoach",
+          "type": "question",
+          "text": "Thiết kế khẩu hiệu hoặc lập kế hoạch phổ biến một chủ đề cho học sinh. Nêu đối tượng, mục tiêu, nội dung, hình thức, người thực hiện, thời gian, nguồn văn bản và cách thu nhận phản hồi.",
+          "source": "TQ10, tr. 76; HG10, tr. 75"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "quiz-so-lieu",
+      "type": "single",
+      "q": "Số 100.438 trong tư liệu Hà Giang năm 2021 đếm đối tượng nào?",
+      "options": [
+        "Lượt người nghe tuyên truyền trực tiếp",
+        "Tờ rơi, tờ gấp được phát",
+        "Cuộc thanh tra chuyên ngành"
+      ],
+      "answer": 0,
+      "source": "HG10, tr. 70",
+      "explain": "Tư liệu ghi đơn vị là lượt người nghe."
+    },
+    {
+      "id": "quiz-nguon",
+      "type": "single",
+      "q": "Khi dùng văn bản pháp luật cho tình huống hiện nay, em cần làm gì trước tiên?",
+      "options": [
+        "Chọn văn bản ghi trong sách mà không tra cứu",
+        "Kiểm tra nội dung, hiệu lực và phạm vi áp dụng ở nguồn chính thức",
+        "Dựa hoàn toàn vào khẩu hiệu"
+      ],
+      "answer": 1,
+      "source": "TQ10, tr. 75; hoạt động tra cứu",
+      "explain": "Văn bản dẫn trong tư liệu có thể thuộc một thời kỳ khác."
+    }
+  ],
+  "assignment": {
+    "title": "Kế hoạch phổ biến pháp luật trong trường học",
+    "prompt": "Nộp kế hoạch một trang và một sản phẩm truyền thông ngắn. Ghi nguồn cho từng thông tin pháp luật đưa vào sản phẩm.",
+    "source": "TQ10, tr. 76; HG10, tr. 75",
+    "rubric": "Nội dung và nguồn 4 điểm, kế hoạch thực hiện 3 điểm, cách trình bày 2 điểm, phản hồi đánh giá 1 điểm."
+  },
+  "editorial_notes": [
+    "Bản đối chiếu trực tiếp từ TQ10.7 và HG10.6. Cần kiểm tra hình, nguyên tác các tình huống và căn cứ pháp lý hiện hành trước khi đăng ký phát hành."
+  ]
+}
