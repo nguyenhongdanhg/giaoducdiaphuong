@@ -94,10 +94,108 @@
           "source": "TQ10, tr. 54–55"
         },
         {
+          "id": "anh-san-xuat-tq",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-54-291.webp",
+              "source": "TQ10",
+              "pdf": 54,
+              "bbox": [
+                45.60590744018555,
+                469.3874816894531,
+                260.4571228027344,
+                620.691162109375
+              ],
+              "embedded_xref": 291,
+              "method": "embedded_image_crop",
+              "caption": "Hình 6.1. Hợp tác xã sản xuất và kinh doanh cá đặc sản Thái Hoà."
+            },
+            {
+              "path": "assets/tq10-54-292.webp",
+              "source": "TQ10",
+              "pdf": 54,
+              "bbox": [
+                275.6251525878906,
+                469.3874206542969,
+                490.29205322265625,
+                621.76123046875
+              ],
+              "embedded_xref": 292,
+              "method": "embedded_image_crop",
+              "caption": "Hình 6.2. Hợp tác xã Dược liệu Thuận Hằng."
+            },
+            {
+              "path": "assets/tq10-55-296.webp",
+              "source": "TQ10",
+              "pdf": 55,
+              "bbox": [
+                166.30868530273438,
+                85.03932189941406,
+                372.2740478515625,
+                337.6901550292969
+              ],
+              "embedded_xref": 296,
+              "method": "embedded_image_crop",
+              "caption": "Hình 6.3. Thu hoạch chè Shan tuyết ở địa bàn Sơn Phú."
+            }
+          ]
+        },
+        {
           "id": "mo-hinh-hg",
           "type": "p",
           "text": "Ở địa bàn Hà Giang trước sáp nhập, các hoạt động tiêu biểu gồm trồng và chế biến chè, cam và gỗ rừng trồng. Chè được chế biến thành chè đen, chè xanh, chè vàng và chè Phổ Nhĩ. Gỗ phục vụ sản xuất ván ép, ván bóc, gỗ xẻ, viên nén, giấy và đồ gia dụng. Cam được tiêu thụ dưới dạng quả tươi hoặc đưa vào chế biến nước hoa quả. Việc đầu tư công nghệ và liên kết đầu ra giúp nâng cao chất lượng và giá trị sản phẩm.",
           "source": "HG10, tr. 51–53"
+        },
+        {
+          "id": "anh-san-xuat-hg",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg10-52-1910.webp",
+              "source": "HG10",
+              "pdf": 52,
+              "bbox": [
+                128.09811401367188,
+                201.0341339111328,
+                411.5627136230469,
+                380.87298583984375
+              ],
+              "embedded_xref": 1910,
+              "method": "embedded_image_crop",
+              "caption": "Hình 5.1. Chè Shan tuyết cổ thụ ở Nà Thác."
+            },
+            {
+              "path": "assets/hg10-53-1911.webp",
+              "source": "HG10",
+              "pdf": 53,
+              "bbox": [
+                127.55905151367188,
+                55.128936767578125,
+                411.0235900878906,
+                223.1427001953125
+              ],
+              "embedded_xref": 1911,
+              "method": "embedded_image_crop",
+              "caption": "Hình 5.2. Sản xuất ván dán tại Nhà máy chế biến gỗ công nghiệp Vị Xuyên."
+            },
+            {
+              "path": "assets/hg10-53-923.webp",
+              "source": "HG10",
+              "pdf": 53,
+              "bbox": [
+                128.08663940429688,
+                476.91644287109375,
+                411.55120849609375,
+                646.5416259765625
+              ],
+              "embedded_xref": 923,
+              "method": "embedded_image_crop",
+              "caption": "Hình 5.3. Chăm sóc cam theo tiêu chuẩn VietGAP tại địa bàn Vĩnh Tuy."
+            }
+          ]
         },
         {
           "id": "bang-san-xuat",
@@ -129,10 +227,52 @@
           "source": "TQ10, tr. 55–56; HG10, tr. 54"
         },
         {
+          "id": "anh-kinh-doanh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg10-54-926.webp",
+              "source": "HG10",
+              "pdf": 54,
+              "bbox": [
+                83.50634765625,
+                363.8038330078125,
+                457.29693603515625,
+                545.0922241210938
+              ],
+              "embedded_xref": 926,
+              "method": "embedded_image_crop",
+              "caption": "Hình 5.4. Giới thiệu nông sản đặc trưng của hội viên nông dân."
+            }
+          ]
+        },
+        {
           "id": "dich-vu",
           "type": "p",
           "text": "Các điểm đến như Tân Trào, vùng Na Hang, suối khoáng Mỹ Lâm, Cột cờ Lũng Cú, Nhà Vương, Cao nguyên đá Đồng Văn và đèo Mã Pì Lèng tạo điều kiện phát triển dịch vụ du lịch lịch sử, sinh thái và cộng đồng. Tư liệu Hà Giang nêu tốc độ tăng bình quân doanh thu du lịch và dịch vụ du lịch trên 17,84% trong giai đoạn 2015–2020. Các chỉ tiêu về lượt khách, doanh thu và việc làm đến năm 2025 và 2030 trong sách là mục tiêu của thời kì lập kế hoạch.",
           "source": "TQ10, tr. 56; HG10, tr. 55"
+        },
+        {
+          "id": "anh-dich-vu",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg10-55-929.webp",
+              "source": "HG10",
+              "pdf": 55,
+              "bbox": [
+                76.53543090820312,
+                271.417236328125,
+                459.9278259277344,
+                487.0754699707031
+              ],
+              "embedded_xref": 929,
+              "method": "embedded_image_crop",
+              "caption": "Hình 5.5. Làng văn hóa du lịch cộng đồng người Mông ở Pả Vi."
+            }
+          ]
         },
         {
           "id": "bang-phan-loai",
@@ -178,10 +318,80 @@
           "source": "TQ10, tr. 57–59; HG10, tr. 56–58"
         },
         {
+          "id": "anh-phong-ngua",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-57-303.webp",
+              "source": "TQ10",
+              "pdf": 57,
+              "bbox": [
+                72.28347778320312,
+                370.3290100097656,
+                466.2992248535156,
+                631.38720703125
+              ],
+              "embedded_xref": 303,
+              "method": "embedded_image_crop",
+              "caption": "Hình 6.4. Công nhân tại Công ty TNHH Gang thép Tuyên Quang."
+            },
+            {
+              "path": "assets/tq10-58-307.webp",
+              "source": "TQ10",
+              "pdf": 58,
+              "bbox": [
+                73.1331787109375,
+                316.93267822265625,
+                465.107177734375,
+                566.0432739257812
+              ],
+              "embedded_xref": 307,
+              "method": "embedded_image_crop",
+              "caption": "Hình 6.5. Người lao động tại Công ty Cổ phần WoodsLand Tuyên Quang."
+            },
+            {
+              "path": "assets/hg10-57-934.webp",
+              "source": "HG10",
+              "pdf": 57,
+              "bbox": [
+                72.59002685546875,
+                289.49847412109375,
+                463.4718017578125,
+                445.26702880859375
+              ],
+              "embedded_xref": 934,
+              "method": "embedded_image_crop",
+              "caption": "Hình 5.6. Trang bị bảo hộ tại cơ sở sản xuất gạch."
+            }
+          ]
+        },
+        {
           "id": "han-che",
           "type": "p",
           "text": "Những hạn chế được ghi nhận trong tư liệu gồm việc tự kiểm tra và giám sát chưa thường xuyên, người lao động chủ quan hoặc vi phạm quy trình và việc chấp hành quy định còn hạn chế ở một số cơ sở. Người lao động cần tuân thủ nội quy, sử dụng và bảo quản phương tiện được trang bị, báo cáo nguy cơ và tham gia ứng cứu theo phương án, nhiệm vụ được giao.",
           "source": "TQ10, tr. 58–59; HG10, tr. 57–59"
+        },
+        {
+          "id": "anh-nguy-co",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg10-58-937.webp",
+              "source": "HG10",
+              "pdf": 58,
+              "bbox": [
+                128.08663940429688,
+                191.59991455078125,
+                411.55120849609375,
+                399.3822021484375
+              ],
+              "embedded_xref": 937,
+              "method": "embedded_image_crop",
+              "caption": "Hình 5.7. Nguy cơ mất an toàn khi làm việc trên cao thiếu thiết bị bảo hộ."
+            }
+          ]
         },
         {
           "id": "nhan-dien-nguy-co",
@@ -381,6 +591,70 @@
     "rubric": "Căn cứ lựa chọn nghề 3 điểm, kế hoạch cụ thể 4 điểm, kiểm chứng nguồn 2 điểm, trình bày 1 điểm."
   },
   "editorial_notes": [
-    "Bản đối chiếu trực tiếp từ TQ10.6 và HG10.5. Cần kiểm tra hình, bảng, đối chiếu địa danh chi tiết và kiểm chứng thông tin hiện hành trước khi đăng ký phát hành."
+    "Bản đối chiếu trực tiếp từ hai PDF gốc. Đã tách và đối chiếu hình minh họa đánh số. Cần rà lại độ đầy đủ của nguyên tác, chú thích địa danh và thử hiển thị trước khi phát hành."
+  ],
+  "hero": {
+    "path": "assets/tq10-54-291.webp",
+    "source": "TQ10",
+    "pdf": 54,
+    "bbox": [
+      45.60590744018555,
+      469.3874816894531,
+      260.4571228027344,
+      620.691162109375
+    ],
+    "embedded_xref": 291,
+    "method": "embedded_image_crop",
+    "caption": "Hình 6.1. Hợp tác xã sản xuất và kinh doanh cá đặc sản Thái Hoà."
+  },
+  "coverage": [
+    {
+      "unit": "TQ10.6",
+      "source_activity": "Tr. 53–56 · Mở đầu, ví dụ sản xuất, kinh doanh, dịch vụ và bảng phân loại",
+      "target": "phan-tich-dia-phuong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.5",
+      "source_activity": "Tr. 50–56 · Sản xuất chè, gỗ, cam; sản phẩm địa phương, dịch vụ du lịch và thảo luận",
+      "target": "phan-tich-dia-phuong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.6",
+      "source_activity": "Tr. 57–59 · An toàn và sức khỏe nghề nghiệp",
+      "target": "nhan-dien-nguy-co",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.5",
+      "source_activity": "Tr. 56–59 · Thực trạng, hạn chế và hình minh họa",
+      "target": "nhan-dien-nguy-co",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.6",
+      "source_activity": "Tr. 60–64 · Sở thích, năng lực, kế hoạch học tập và cơ sở đào tạo",
+      "target": "tra-cuu-tuyen-sinh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.5",
+      "source_activity": "Tr. 59–63 · Nhận diện bản thân, định hướng và thông tin đào tạo",
+      "target": "tra-cuu-tuyen-sinh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.6",
+      "source_activity": "Tr. 64–66 · Luyện tập, xây dựng kế hoạch và tham quan cơ sở đào tạo",
+      "target": "van-dung",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.5",
+      "source_activity": "Tr. 64–66 · Giới thiệu sản phẩm, trao đổi chọn nghề, lập kế hoạch và chia sẻ với gia đình",
+      "target": "van-dung",
+      "treatment": "adapted_with_source_scope"
+    }
   ]
 }

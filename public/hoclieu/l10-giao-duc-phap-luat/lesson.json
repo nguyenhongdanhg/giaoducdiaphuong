@@ -110,8 +110,176 @@
         {
           "id": "hinh-thuc-dia-phuong",
           "type": "p",
-          "text": "Có thể phổ biến trực tiếp, tư vấn, phát tờ gấp, cung cấp tài liệu, đăng chuyên mục trên báo đài và cổng thông tin, sử dụng loa truyền thanh hoặc lồng ghép trong sinh hoạt cộng đồng. Tư liệu vùng biên còn minh họa tuyên truyền tại chợ phiên, đến nhà dân, chiếu phim lưu động, phối hợp đồn biên phòng với chính quyền và người có uy tín. Trong nhà trường có thể lồng ghép qua môn học, chuyên đề và phiên tòa giả định.",
+          "text": "Có thể phổ biến trực tiếp, tư vấn, phát tờ gấp, cung cấp tài liệu, đăng chuyên mục trên báo đài và cổng thông tin, sử dụng loa truyền thanh hoặc lồng ghép trong sinh hoạt cộng đồng. Tư liệu vùng biên còn minh họa tuyên truyền tại chợ phiên, đến nhà dân, chiếu phim lưu động, phối hợp đồn biên phòng với chính quyền và người có uy tín. Trong nhà trường có thể lồng ghép qua môn học, chuyên đề và phiên tòa giả định. Tư liệu Tuyên Quang còn nêu thi tìm hiểu pháp luật, trợ giúp pháp lí, hòa giải ở cơ sở và phổ biến gắn với tiếp công dân, giải quyết khiếu nại, tố cáo. Ngày Pháp luật Việt Nam và các phong trào ở địa phương là dịp tổ chức hoạt động theo chủ đề.",
           "source": "TQ10, tr. 69–73; HG10, tr. 72–74"
+        },
+        {
+          "id": "anh-tuyen-truyen-cong-dong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-69-411.webp",
+              "source": "TQ10",
+              "pdf": 69,
+              "bbox": [
+                58.46017074584961,
+                510.8445129394531,
+                267.51031494140625,
+                654.7119750976562
+              ],
+              "embedded_xref": 411,
+              "method": "embedded_image_crop",
+              "caption": "Hình 7.1. Hội Luật gia tỉnh Tuyên Quang tuyên truyền lưu động ở Thượng Lâm."
+            },
+            {
+              "path": "assets/tq10-69-412.webp",
+              "source": "TQ10",
+              "pdf": 69,
+              "bbox": [
+                272.1259765625,
+                507.6221923828125,
+                479.05511474609375,
+                652.1542358398438
+              ],
+              "embedded_xref": 412,
+              "method": "embedded_image_crop",
+              "caption": "Hình 7.2. Cán bộ xã Tri Phú hướng dẫn tìm hiểu pháp luật trên báo chí."
+            },
+            {
+              "path": "assets/tq10-70-416.webp",
+              "source": "TQ10",
+              "pdf": 70,
+              "bbox": [
+                59.527587890625,
+                164.03684997558594,
+                267.7376708984375,
+                297.22247314453125
+              ],
+              "embedded_xref": 416,
+              "method": "embedded_image_crop",
+              "caption": "Hình 7.3. Công an huyện Na Hang diễu hành tuyên truyền."
+            },
+            {
+              "path": "assets/tq10-70-418.webp",
+              "source": "TQ10",
+              "pdf": 70,
+              "bbox": [
+                272.1259765625,
+                165.1595001220703,
+                479.0550842285156,
+                296.5905456542969
+              ],
+              "embedded_xref": 418,
+              "method": "embedded_image_crop",
+              "caption": "Hình 7.4. Công an huyện Lâm Bình phổ biến pháp luật."
+            },
+            {
+              "path": "assets/tq10-70-419.webp",
+              "source": "TQ10",
+              "pdf": 70,
+              "bbox": [
+                165.82676696777344,
+                440.0212707519531,
+                372.7558898925781,
+                569.8145141601562
+              ],
+              "embedded_xref": 419,
+              "method": "embedded_image_crop",
+              "caption": "Hình 7.5. Hội thi tiểu phẩm tuyên truyền pháp luật."
+            },
+            {
+              "path": "assets/hg10-73-1174.webp",
+              "source": "HG10",
+              "pdf": 73,
+              "bbox": [
+                56.7022705078125,
+                55.5758056640625,
+                256.5260925292969,
+                177.74298095703125
+              ],
+              "embedded_xref": 1174,
+              "method": "embedded_image_crop",
+              "caption": "Hình 6.5. Cán bộ xã và Đồn Biên phòng Nghĩa Thuận tuyên truyền pháp luật."
+            },
+            {
+              "path": "assets/hg10-73-1177.webp",
+              "source": "HG10",
+              "pdf": 73,
+              "bbox": [
+                55.86761474609375,
+                251.1456298828125,
+                255.6914825439453,
+                373.2254943847656
+              ],
+              "embedded_xref": 1177,
+              "method": "embedded_image_crop",
+              "caption": "Hình 6.7. Hội nghị phổ biến Luật Thú y tại địa bàn Xín Mần."
+            },
+            {
+              "path": "assets/hg10-73-1178.webp",
+              "source": "HG10",
+              "pdf": 73,
+              "bbox": [
+                281.4501953125,
+                251.241943359375,
+                481.7637939453125,
+                373.535400390625
+              ],
+              "embedded_xref": 1178,
+              "method": "embedded_image_crop",
+              "caption": "Hình 6.8. Phát tờ rơi phổ biến pháp luật với sự tham gia của Đồn Biên phòng Bản Máy."
+            }
+          ]
+        },
+        {
+          "id": "anh-giao-duc-trong-truong",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq10-72-426.webp",
+              "source": "TQ10",
+              "pdf": 72,
+              "bbox": [
+                130.39373779296875,
+                490.6885986328125,
+                408.1889953613281,
+                652.31494140625
+              ],
+              "embedded_xref": 426,
+              "method": "embedded_image_crop",
+              "caption": "Hình 7.6. Sinh hoạt tuyên truyền tại Trường THPT Nguyễn Văn Huyên."
+            },
+            {
+              "path": "assets/tq10-73-430.webp",
+              "source": "TQ10",
+              "pdf": 73,
+              "bbox": [
+                128.40948486328125,
+                160.59410095214844,
+                410.17327880859375,
+                317.81829833984375
+              ],
+              "embedded_xref": 430,
+              "method": "embedded_image_crop",
+              "caption": "Hình 7.7. Thi hỏi đáp về pháp luật tại Trường THPT Hà Lang."
+            },
+            {
+              "path": "assets/hg10-73-1175.webp",
+              "source": "HG10",
+              "pdf": 73,
+              "bbox": [
+                282.28485107421875,
+                55.65138244628906,
+                482.5984191894531,
+                176.16522216796875
+              ],
+              "embedded_xref": 1175,
+              "method": "embedded_image_crop",
+              "caption": "Hình 6.6. Học sinh thực hiện phiên tòa giả định."
+            }
+          ]
         },
         {
           "id": "so-lieu-hg",
@@ -144,6 +312,69 @@
             ]
           ],
           "source": "HG10, tr. 68–70, dẫn Sở Tư pháp tỉnh Hà Giang và Báo Hà Giang"
+        },
+        {
+          "id": "anh-tu-lieu-thi-hanh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg10-68-1160.webp",
+              "source": "HG10",
+              "pdf": 68,
+              "bbox": [
+                56.7022705078125,
+                469.24493408203125,
+                256.5260925292969,
+                617.2625732421875
+              ],
+              "embedded_xref": 1160,
+              "method": "embedded_image_crop",
+              "caption": "Hình 6.1. Thu giữ cây thuốc phiện trồng trái phép."
+            },
+            {
+              "path": "assets/hg10-68-1161.webp",
+              "source": "HG10",
+              "pdf": 68,
+              "bbox": [
+                282.28485107421875,
+                469.50970458984375,
+                482.59844970703125,
+                617.0728759765625
+              ],
+              "embedded_xref": 1161,
+              "method": "embedded_image_crop",
+              "caption": "Hình 6.2. Thu giữ gỗ khai thác trái phép."
+            },
+            {
+              "path": "assets/hg10-69-1164.webp",
+              "source": "HG10",
+              "pdf": 69,
+              "bbox": [
+                56.86761474609375,
+                55.38783264160156,
+                256.69146728515625,
+                192.72259521484375
+              ],
+              "embedded_xref": 1164,
+              "method": "embedded_image_crop",
+              "caption": "Hình 6.3. Tư liệu về vi phạm giao thông đường bộ."
+            },
+            {
+              "path": "assets/hg10-69-1165.webp",
+              "source": "HG10",
+              "pdf": 69,
+              "bbox": [
+                282.4501953125,
+                55.651397705078125,
+                482.7637939453125,
+                192.18182373046875
+              ],
+              "embedded_xref": 1165,
+              "method": "embedded_image_crop",
+              "caption": "Hình 6.4. Tư liệu về vụ khai thác khoáng sản trái phép."
+            }
+          ]
         },
         {
           "id": "nhan-xet-so-lieu",
@@ -268,6 +499,64 @@
     "rubric": "Nội dung và nguồn 4 điểm, kế hoạch thực hiện 3 điểm, cách trình bày 2 điểm, phản hồi đánh giá 1 điểm."
   },
   "editorial_notes": [
-    "Bản đối chiếu trực tiếp từ TQ10.7 và HG10.6. Cần kiểm tra hình, nguyên tác các tình huống và căn cứ pháp lý hiện hành trước khi đăng ký phát hành."
+    "Bản đối chiếu trực tiếp từ hai PDF gốc. Đã tách và đối chiếu hình minh họa đánh số. Cần rà lại độ đầy đủ của nguyên tác, chú thích địa danh và thử hiển thị trước khi phát hành."
+  ],
+  "hero": {
+    "path": "assets/tq10-69-411.webp",
+    "source": "TQ10",
+    "pdf": 69,
+    "bbox": [
+      58.46017074584961,
+      510.8445129394531,
+      267.51031494140625,
+      654.7119750976562
+    ],
+    "embedded_xref": 411,
+    "method": "embedded_image_crop",
+    "caption": "Hình 7.1. Hội Luật gia tỉnh Tuyên Quang tuyên truyền lưu động ở Thượng Lâm."
+  },
+  "coverage": [
+    {
+      "unit": "TQ10.7",
+      "source_activity": "Tr. 67–69 · Nội dung phổ biến theo nhóm đối tượng và ví dụ Mã Lương",
+      "target": "doc-tu-lieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.6",
+      "source_activity": "Tr. 67–72 · Tình hình thực hiện, số liệu và các chủ đề phổ biến",
+      "target": "doc-tu-lieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.7",
+      "source_activity": "Tr. 69–73 · Hình thức phổ biến, truyền thông và giáo dục ở trường học",
+      "target": "chon-hinh-thuc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.6",
+      "source_activity": "Tr. 72–74 · Hình thức phổ biến ở cộng đồng, khu vực biên giới và nhà trường",
+      "target": "chon-hinh-thuc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.7",
+      "source_activity": "Tr. 74–75 · Ý nghĩa và trách nhiệm",
+      "target": "tra-cuu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ10.7",
+      "source_activity": "Tr. 75–76 · Luyện tập, đóng vai và vận dụng",
+      "target": "ke-hoach",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG10.6",
+      "source_activity": "Tr. 74–75 · Luyện tập, xây dựng thông điệp và kế hoạch",
+      "target": "ke-hoach",
+      "treatment": "adapted_with_source_scope"
+    }
   ]
 }
