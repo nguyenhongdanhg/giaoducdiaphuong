@@ -178,6 +178,24 @@
           "source": "TQ10, tr. 74–75"
         },
         {
+          "id": "quyen-thong-tin",
+          "type": "updated_evidence",
+          "title": "Quyền được thông tin về pháp luật",
+          "text": "Điều 2 Luật số 14/2012/QH13 quy định công dân có quyền được thông tin về pháp luật và có trách nhiệm chủ động tìm hiểu, học tập pháp luật.",
+          "source_url": "https://vanban.chinhphu.vn/?docid=163007&pageid=27160",
+          "source_name": "Quốc hội, Luật Phổ biến, giáo dục pháp luật số 14/2012/QH13",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "id": "luat-ban-hanh-2026",
+          "type": "updated_evidence",
+          "title": "Văn bản đã ban hành và thời điểm áp dụng",
+          "text": "Quốc hội ban hành Luật Phổ biến, giáo dục pháp luật số 12/2026/QH16 ngày 23/8/2026. Cổng Văn bản Chính phủ ghi ngày có hiệu lực là 01/3/2027. Khi tra cứu cho một ngày cụ thể, hãy kiểm tra mốc hiệu lực trước khi áp dụng.",
+          "source_url": "https://vanban.chinhphu.vn/?docid=219298&pageid=27160",
+          "source_name": "Quốc hội, Luật Phổ biến, giáo dục pháp luật số 12/2026/QH16",
+          "checked_at": "2026-12-06"
+        },
+        {
           "id": "tra-cuu",
           "type": "question",
           "text": "Chọn một văn bản được nhắc tới trong tài liệu. Tra cứu số hiệu, tên, ngày ban hành và tình trạng hiệu lực trên nguồn chính thức. Giải thích sự khác nhau giữa dẫn một văn bản trong tư liệu lịch sử và dùng văn bản để xử lí tình huống hiện nay.",
@@ -191,6 +209,15 @@
       "icon": "book",
       "color": "blue",
       "blocks": [
+        {
+          "id": "nguon-giao-thong",
+          "type": "updated_evidence",
+          "title": "Nguồn tra cứu cho bài tập giao thông",
+          "text": "Dùng Văn bản hợp nhất số 55/VBHN-VPQH ngày 23/3/2026 làm điểm bắt đầu để tra cứu Luật Trật tự, an toàn giao thông đường bộ. Đối chiếu điều khoản và ngày áp dụng theo thời điểm của tình huống.",
+          "source_url": "https://vanban.chinhphu.vn/?docid=217295&pageid=27160",
+          "source_name": "Văn phòng Quốc hội, Văn bản hợp nhất số 55/VBHN-VPQH",
+          "checked_at": "2026-12-06"
+        },
         {
           "id": "tinh-huong",
           "type": "question",
