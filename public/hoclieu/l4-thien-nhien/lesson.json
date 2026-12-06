@@ -80,7 +80,7 @@
         {
           "id": "vi-tri-cu",
           "type": "source_note",
-          "text": "Hai bản đồ nguồn phản ánh hai tỉnh trước sáp nhập. HG4 nêu Hà Giang giáp Trung Quốc, Tuyên Quang, Lào Cai, Yên Bái, Cao Bằng; các điểm cực thuộc Lũng Cú, Đồng Yên, Sơn Vĩ, Pà Vầy Sủ. TQ4 nêu Tuyên Quang giáp Hà Giang, Cao Bằng, Bắc Kạn, Thái Nguyên, Vĩnh Phúc, Phú Thọ, Yên Bái; trung tâm là thành phố Tuyên Quang, cách trung tâm Hà Nội khoảng 129.000 m. Đây là phạm vi và số liệu của sách trước sáp nhập, không phải các điểm cực, tỉnh giáp ranh hoặc khoảng cách đã xác minh cho tỉnh mới.",
+          "text": "Hai bản đồ thể hiện địa giới trước sáp nhập. HG4 mô tả Hà Giang giáp Trung Quốc với đường biên giới dài khoảng 277 km, đồng thời giáp Tuyên Quang, Lào Cai, Yên Bái và Cao Bằng. Các điểm cực được sách đặt tại Lũng Cú, Đồng Yên, Sơn Vĩ và Pà Vầy Sủ. TQ4 mô tả Tuyên Quang giáp Hà Giang, Cao Bằng, Bắc Kạn, Thái Nguyên, Vĩnh Phúc, Phú Thọ và Yên Bái; trung tâm tỉnh khi đó là thành phố Tuyên Quang, cách trung tâm Hà Nội khoảng 129 km theo sách. Các địa danh tiếp giáp và số liệu đều thuộc phạm vi hai tỉnh trước sáp nhập.",
           "source": "HG4, tr. 6–13; TQ4, tr. 5–12"
         },
         {
@@ -139,10 +139,10 @@
               "source": "HG4",
               "pdf": 9,
               "bbox": [
-                79.0,
-                428.0,
-                215.0,
-                600.0
+                79,
+                428,
+                215,
+                600
               ],
               "method": "reviewed_figure_crop"
             },
@@ -152,10 +152,10 @@
               "source": "HG4",
               "pdf": 9,
               "bbox": [
-                216.0,
-                428.0,
-                352.0,
-                600.0
+                216,
+                428,
+                352,
+                600
               ],
               "method": "reviewed_figure_crop"
             },
@@ -165,10 +165,10 @@
               "source": "HG4",
               "pdf": 9,
               "bbox": [
-                353.0,
-                428.0,
-                491.0,
-                600.0
+                353,
+                428,
+                491,
+                600
               ],
               "method": "reviewed_figure_crop"
             },
@@ -288,7 +288,7 @@
               "source": "TQ4",
               "pdf": 10,
               "bbox": [
-                298.0,
+                298,
                 55.63,
                 502.63,
                 190.72

@@ -58,7 +58,7 @@
               "source": "TQ2",
               "pdf": 22,
               "bbox": [
-                294.0,
+                294,
                 456.28,
                 472.5,
                 635.8
@@ -86,7 +86,7 @@
         {
           "id": "cong-cu",
           "type": "p",
-          "text": "Trước đây, dệt vải hoàn toàn thủ công nên cần nhiều thời gian để làm một tấm thổ cẩm. Tài liệu giới thiệu việc sử dụng máy dệt, máy làm sợi, máy tạo mẫu mã đã giúp rút ngắn thời gian tạo sản phẩm. Đây là mô tả của tư liệu, không phải khẳng định mọi cơ sở đều sử dụng cùng công cụ.",
+          "text": "Trước đây, người thợ dệt vải hoàn toàn bằng tay nên mất nhiều thời gian để làm một tấm thổ cẩm. Ở một số nơi, người thợ dùng máy làm sợi, máy dệt hoặc máy tạo mẫu để làm sản phẩm nhanh hơn.",
           "source": "TQ2, tr. 21"
         },
         {
@@ -127,7 +127,7 @@
               "bbox": [
                 125.75999999999999,
                 74.7,
-                393.0,
+                393,
                 246.51000000000002
               ],
               "method": "reviewed_illustration_crop"
@@ -241,7 +241,7 @@
               "bbox": [
                 47.25,
                 172.04000000000002,
-                252.0,
+                252,
                 336.6
               ],
               "method": "reviewed_illustration_crop"
@@ -254,7 +254,7 @@
               "bbox": [
                 278.25,
                 172.04000000000002,
-                483.0,
+                483,
                 336.6
               ],
               "method": "reviewed_illustration_crop"
@@ -278,7 +278,7 @@
               "source": "TQ2",
               "pdf": 26,
               "bbox": [
-                84.0,
+                84,
                 448.05199999999996,
                 498.75,
                 685.916

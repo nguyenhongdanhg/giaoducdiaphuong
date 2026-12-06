@@ -105,8 +105,8 @@
         {
           "id": "nguyen-lieu",
           "type": "p",
-          "text": "Những nguyên liệu được hai tài liệu nêu gồm nứa, giang, vầu, tre, trúc, mây và guột.",
-          "source": "HG1, tr. 33; TQ1, tr. 28"
+          "text": "Người làm nghề có thể dùng nứa, giang, tre và mây để đan. Tài liệu Hà Giang còn giới thiệu cây vầu, cây trúc. Tài liệu Tuyên Quang còn giới thiệu cây guột.",
+          "source": "HG1, tr. 33–34; TQ1, tr. 28–29"
         },
         {
           "id": "anh-nguyen-lieu",
@@ -226,7 +226,7 @@
         {
           "id": "quy-trinh",
           "type": "p",
-          "text": "Các bước làm sản phẩm đan lát được giới thiệu: chẻ nan → vót nan → đan → lát → hun khói.",
+          "text": "Để làm sản phẩm theo cách giới thiệu trong tài liệu Hà Giang, người thợ chẻ nan, vót nan, đan, lát rồi hun khói.",
           "source": "HG1, tr. 33, 36"
         },
         {
@@ -281,7 +281,7 @@
               "pdf": 18,
               "bbox": [
                 634.78,
-                450.0,
+                450,
                 785.7,
                 565.94
               ],
@@ -353,7 +353,7 @@
         {
           "id": "dia-ban-nguon",
           "type": "source_note",
-          "text": "Ở thời điểm biên soạn tài liệu, các làng nghề đan lát được giới thiệu tập trung chủ yếu ở huyện Chiêm Hoá và huyện Lâm Bình. Đây là phạm vi hành chính tại thời điểm biên soạn; không dùng hai tên huyện này làm địa chỉ hành chính hiện tại.",
+          "text": "Tài liệu Tuyên Quang giới thiệu nghề đan lát ở vùng Chiêm Hoá và Lâm Bình. Khi sách được biên soạn, đây là tên hai huyện của tỉnh.",
           "source": "TQ1, tr. 28"
         },
         {
@@ -365,7 +365,7 @@
         {
           "id": "t1",
           "type": "question",
-          "text": "Theo hộp tư liệu phía trên, các làng nghề đan lát được giới thiệu tập trung ở những huyện nào tại thời điểm biên soạn?",
+          "text": "Theo phần đọc, sách giới thiệu nghề đan lát ở hai vùng nào của Tuyên Quang?",
           "source": "TQ1, hoạt động 1; xem hộp tư liệu nguồn phía trên"
         }
       ],
@@ -604,7 +604,7 @@
               "pdf": 18,
               "bbox": [
                 634.78,
-                450.0,
+                450,
                 785.7,
                 565.94
               ],

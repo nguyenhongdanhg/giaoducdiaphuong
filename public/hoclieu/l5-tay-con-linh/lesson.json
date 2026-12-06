@@ -48,10 +48,10 @@
               "source": "HG5",
               "pdf": 48,
               "bbox": [
-                42.0,
-                203.0,
-                238.0,
-                338.0
+                42,
+                203,
+                238,
+                338
               ],
               "method": "reviewed_figure_crop"
             },
@@ -61,10 +61,10 @@
               "source": "HG5",
               "pdf": 48,
               "bbox": [
-                41.0,
-                379.0,
-                239.0,
-                514.0
+                41,
+                379,
+                239,
+                514
               ],
               "method": "reviewed_figure_crop"
             },
@@ -74,10 +74,10 @@
               "source": "HG5",
               "pdf": 48,
               "bbox": [
-                279.0,
-                202.0,
-                497.0,
-                511.0
+                279,
+                202,
+                497,
+                511
               ],
               "method": "reviewed_figure_crop"
             }
@@ -100,7 +100,7 @@
         {
           "id": "vi-tri-tu-nhien",
           "type": "p",
-          "text": "Nguồn giới thiệu Tây Côn Lĩnh ở phía Bắc địa bàn Hà Giang cũ, diện tích khoảng 15.000 ha, đỉnh cao khoảng 2.428 m, địa hình núi cao, chia cắt mạnh, khí hậu mát và nhiều mưa. Phạm vi được sách mô tả trên địa bàn mười xã thuộc thành phố Hà Giang và các huyện Vị Xuyên, Hoàng Su Phì (theo địa danh cũ trước sáp nhập), không tương đương ba xã hiện nay cùng tên.",
+          "text": "Khu bảo tồn nằm ở phía bắc địa bàn Hà Giang trước sáp nhập. Theo lược đồ và đoạn đọc trong sách, khu vực trải trên 10 xã thuộc thành phố Hà Giang và hai huyện Vị Xuyên, Hoàng Su Phì lúc bấy giờ. Sách nêu diện tích khoảng 15.000 ha. Đỉnh Tây Côn Lĩnh cao khoảng 2.428 m, được sách gọi là “nóc nhà của vùng Đông Bắc”. Khu vực có độ dốc lớn, địa hình chia cắt mạnh và khí hậu mát mẻ quanh năm.",
           "source": "HG5, tr. 49"
         },
         {
@@ -342,10 +342,10 @@
     "source": "HG5",
     "pdf": 48,
     "bbox": [
-      41.0,
-      379.0,
-      239.0,
-      514.0
+      41,
+      379,
+      239,
+      514
     ],
     "method": "reviewed_figure_crop"
   },

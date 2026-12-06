@@ -367,7 +367,7 @@
               "bbox": [
                 311.2,
                 126.9,
-                517.0,
+                517,
                 339.9
               ],
               "method": "reviewed_figure_crop"
@@ -559,6 +559,15 @@
             ]
           ],
           "source": "TQ11, tr. 31–32"
+        },
+        {
+          "id": "khuon-dien-dia-chi-hien-nay",
+          "type": "updated_evidence",
+          "title": "Địa chỉ hiện nay của thôn Khuôn Điển",
+          "text": "Thôn Khuôn Điển thuộc xã Tân Trào, tỉnh Tuyên Quang (trước thuộc xã Kim Quan, huyện Yên Sơn, tỉnh Tuyên Quang). Ban Tổ chức Tỉnh ủy sử dụng địa chỉ này khi giới thiệu di tích Ban Tổ chức Trung ương tại thôn Khuôn Điển trong bài đăng ngày 14/10/2026.",
+          "source_url": "https://btc.tuyenquang.dcs.vn/tin/xay-dung-dang/di-tich-cua-ban-to-chuc-trung-uong-tai-tinh-tuyen-quang-y-nghia-lich-su-va-giao",
+          "source_name": "Ban Tổ chức Tỉnh ủy Tuyên Quang",
+          "checked_at": "2026-12-06"
         },
         {
           "id": "ham-an-toan",

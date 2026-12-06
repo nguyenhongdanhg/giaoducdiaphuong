@@ -92,7 +92,7 @@
         {
           "id": "san-pham",
           "type": "p",
-          "text": "Cùng giống truyền thống, sách giới thiệu Kim Tuyên, Phúc Vân Tiên, Đại Bạch Trà; sản phẩm chè xanh, chè đen và các làng nghề Vĩnh Tân, Trung Long, Làng Bát, Sử Anh. Việc nâng chất lượng, gắn vùng nguyên liệu, áp dụng kĩ thuật, nhãn hiệu và quảng bá giúp tạo thu nhập và niềm tin sản phẩm. Mô tả VietGAP, nhãn hiệu của sách không thay chứng nhận hiện hành từng cơ sở.",
+          "text": "Sách giới thiệu các giống chè Kim Tuyên, Phúc Vân Tiên và Đại Bạch Trà, cùng các sản phẩm chè xanh và chè đen. Những làng nghề được nêu gồm Vĩnh Tân và Trung Long ở vùng Sơn Dương, Làng Bát ở vùng Hàm Yên và Sử Anh ở vùng Yên Sơn, theo phạm vi khi sách được biên soạn. Áp dụng kĩ thuật, gắn cơ sở chế biến với vùng nguyên liệu, đăng kí nhãn hiệu và giới thiệu sản phẩm giúp nâng cao chất lượng và mở rộng thị trường.",
           "source": "TQ4, tr. 22–23"
         },
         {
@@ -166,7 +166,7 @@
               "bbox": [
                 129.13,
                 190.72,
-                447.0,
+                447,
                 401.31
               ],
               "method": "reviewed_figure_crop"

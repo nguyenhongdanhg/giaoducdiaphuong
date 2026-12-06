@@ -223,5 +223,81 @@
     },
     "next_step": "Triển khai qua cPanel, xác minh danh mục và đường mở từ sách hợp nhất, kiểm tra quy trình bài nộp bằng tài khoản trên hosting.",
     "teacher_approval_confirmed_at": "2026-12-01"
+  },
+  "full_corpus_source_audit": {
+    "checked_at": "2026-12-06",
+    "status": "in_progress",
+    "parsed_lesson_files": 143,
+    "lesson_counts_by_grade": [
+      8,
+      12,
+      10,
+      13,
+      14,
+      16,
+      15,
+      16,
+      13,
+      7,
+      9,
+      10
+    ],
+    "source_units_pending_grade10": [
+      {
+        "unit": "HG10.5",
+        "pdf": "50–66",
+        "topic": "Hướng nghiệp"
+      },
+      {
+        "unit": "TQ10.6",
+        "pdf": "53–66",
+        "topic": "Hướng nghiệp"
+      },
+      {
+        "unit": "HG10.6",
+        "pdf": "67–75",
+        "topic": "Giáo dục pháp luật"
+      },
+      {
+        "unit": "TQ10.7",
+        "pdf": "67–76",
+        "topic": "Giáo dục pháp luật"
+      }
+    ],
+    "changes": [
+      {
+        "lesson": "l11-lang-xa",
+        "commit": "42c06126371319a73e509c17b555c25c263027d8",
+        "notes": "Đối chiếu HG11 tr. 7–16. Bổ sung chú giải, cụ thể hóa số trang nguồn, chuẩn hóa chú thích Na Léng theo khoản 98 Điều 1 Nghị quyết 1684/NQ-UBTVQH15."
+      },
+      {
+        "lesson": "l11-bac-ho-tuyen-quang",
+        "commit": "b3fd2b952f1cf5ca3fba45a92e9eb6a8c57e430a",
+        "notes": "Bổ sung nguồn xác thực địa chỉ thôn Khuôn Điển, xã Tân Trào."
+      }
+    ],
+    "pending": "Đối chiếu chuyên môn từng bài với hai bộ PDF và bản Word hợp nhất, kiểm tra ma trận nguồn, bản quyền nguyên tác, hình ảnh, bảng biểu, bài tập, dữ liệu quản trị, AI, bản đồ, bộ sưu tập và website sau triển khai.",
+    "production_deployment_verified": false,
+    "source_basis": "Đối chiếu và hợp nhất trực tiếp từ 24 PDF gốc theo xác nhận của người dùng. Số trang của cả 24 tệp đã khớp với danh mục SOURCE_BOOKS.json.",
+    "grade10_drafts": [
+      {
+        "lesson": "l10-huong-nghiep",
+        "source_units": [
+          "TQ10.6",
+          "HG10.5"
+        ],
+        "commit": "45592cfc0b1b11dc908d3d0345d7ac8af97787cd",
+        "status": "in_review"
+      },
+      {
+        "lesson": "l10-giao-duc-phap-luat",
+        "source_units": [
+          "TQ10.7",
+          "HG10.6"
+        ],
+        "commit": "fb457a769db3cf78598ebaeda61e84c67895eadb",
+        "status": "in_review"
+      }
+    ]
   }
 }

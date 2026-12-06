@@ -30,7 +30,7 @@
         {
           "id": "chon-nghe-thuat",
           "type": "question",
-          "text": "Tìm hiểu một loại hình nghệ thuật truyền thống quê hương: tên gọi, dân tộc, địa điểm biểu diễn, trang phục/nhạc cụ; mô tả động tác điệu múa hoặc đọc lời ca.",
+          "text": "Chọn một loại hình nghệ thuật truyền thống ở quê em. Ghi tên, dân tộc, nơi biểu diễn, trang phục và nhạc cụ. Nếu chọn điệu múa, em mô tả một động tác. Nếu chọn làn điệu dân ca, em đọc lời ca đã tìm hiểu.",
           "source": "TQ2, hoạt động 1, tr. 36"
         }
       ],
@@ -59,7 +59,7 @@
               "pdf": 37,
               "bbox": [
                 91.68,
-                444.0,
+                444,
                 458.40000000000003,
                 680.8000000000001
               ],
@@ -227,7 +227,7 @@
     "pdf": 37,
     "bbox": [
       91.68,
-      444.0,
+      444,
       458.40000000000003,
       680.8000000000001
     ],

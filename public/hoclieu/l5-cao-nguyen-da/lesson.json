@@ -105,7 +105,7 @@
         {
           "id": "dia-hinh",
           "type": "p",
-          "text": "Sách giới thiệu diện tích 2.345 km², độ cao trung bình khoảng 800–1.200 m, với địa hình đá vôi, vườn đá, rừng đá, hang động, đứt gãy và nếp uốn. Địa hình hiểm trở gắn với lịch sử địa chất lâu dài; khe núi và sông tạo những cảnh quan nổi bật.",
+          "text": "Sách giới thiệu cao nguyên có diện tích khoảng 2.345 km², độ cao trung bình từ 800 đến 1.200 m và nhiều đỉnh núi cao trên 1.500 m. Cảnh quan có những dải đá tai mèo, vườn đá, rừng đá, hang động, đứt gãy và nếp uốn. Khe núi sâu, hẹp và các dòng sông tạo nên những cảnh quan nổi bật.",
           "source": "HG5, tr. 25–26"
         },
         {
@@ -119,10 +119,10 @@
               "source": "HG5",
               "pdf": 25,
               "bbox": [
-                42.0,
-                340.0,
-                261.0,
-                491.0
+                42,
+                340,
+                261,
+                491
               ],
               "method": "reviewed_figure_crop"
             },
@@ -132,10 +132,10 @@
               "source": "HG5",
               "pdf": 25,
               "bbox": [
-                278.0,
-                340.0,
-                496.0,
-                491.0
+                278,
+                340,
+                496,
+                491
               ],
               "method": "reviewed_figure_crop"
             },
@@ -145,10 +145,10 @@
               "source": "HG5",
               "pdf": 25,
               "bbox": [
-                149.0,
-                532.0,
-                389.0,
-                674.0
+                149,
+                532,
+                389,
+                674
               ],
               "method": "reviewed_figure_crop"
             }
@@ -280,10 +280,10 @@
     "source": "HG5",
     "pdf": 25,
     "bbox": [
-      149.0,
-      532.0,
-      389.0,
-      674.0
+      149,
+      532,
+      389,
+      674
     ],
     "method": "reviewed_figure_crop"
   },

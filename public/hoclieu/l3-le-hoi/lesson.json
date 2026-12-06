@@ -59,13 +59,13 @@
         {
           "id": "nguoi-giay",
           "type": "p",
-          "text": "Lễ hội năm mới của người Giáy là sinh hoạt văn hoá truyền thống. Tư liệu mô tả lễ hội từ sáng mùng Một Tết đến hết tháng Giêng, nhằm cầu năm mới mùa màng bội thu, ấm no, hạnh phúc.",
+          "text": "Lễ hội năm mới là sinh hoạt văn hoá truyền thống của người Giáy. Tài liệu Hà Giang giới thiệu lễ hội vào dịp Tết Nguyên đán, từ sáng mùng Một đến hết tháng Giêng. Người dân cầu năm mới mùa màng bội thu, ấm no và hạnh phúc.",
           "source": "HG3, tr. 35"
         },
         {
           "id": "hoat-dong-giay",
           "type": "p",
-          "text": "Lễ hội có nghi thức cúng, rước trống từ miếu Bà đến miếu Ông, múa trống; sau đó có nhảy múa, hát đối, hát giao duyên, đánh đáo, đánh yến, tung còn. Sách ghi lễ hội được công nhận là di sản văn hoá phi vật thể quốc gia năm 2014.",
+          "text": "Lễ hội mở đầu bằng nghi thức cúng của thầy cúng, rước trống từ miếu Bà đến miếu Ông và múa trống. Sau đó, mọi người cùng nhảy múa, hát đối, hát giao duyên, chơi đánh đáo, đánh yến và tung còn. Sách ghi lễ hội được công nhận là di sản văn hoá phi vật thể quốc gia năm 2014.",
           "source": "HG3, tr. 35–37"
         },
         {
@@ -80,7 +80,7 @@
               "bbox": [
                 135.15,
                 515.78,
-                409.0,
+                409,
                 669.64
               ],
               "caption": "Ảnh tư liệu HG3, trang PDF 35, hình 1",
@@ -197,7 +197,7 @@
                 166.6,
                 96.2,
                 452.2,
-                296.0
+                296
               ],
               "caption": "Ảnh tư liệu TQ3, trang PDF 30, hình 1",
               "method": "reviewed_photo_crop"
@@ -440,7 +440,7 @@
     "bbox": [
       135.15,
       515.78,
-      409.0,
+      409,
       669.64
     ],
     "caption": "Ảnh tư liệu HG3, trang PDF 35, hình 1",
