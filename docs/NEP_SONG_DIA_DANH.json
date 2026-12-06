@@ -1,45 +1,46 @@
 {
-  "checked_at": "2026-11-28",
+  "checked_at": "2026-12-06",
   "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
-  "rules": "Only reviewed changed communes receive inline now-is notes; historical agencies and district territories are not renamed to same-name communes. Same-name retained communes do not receive redundant notes.",
+  "province_source_url": "https://vbpl.moj.gov.vn/thanhphohochiminh/Pages/vbpq-toanvan.aspx?ItemID=179501",
+  "rules": "Chú thích địa bàn hiện nay theo từng ngữ cảnh. Tên cơ quan, tên di sản và địa bàn cấp huyện trong tư liệu giữ theo thời kỳ nguồn.",
   "articles": [
     {
       "id": "588",
       "locality_notes": [
         {
           "old": "huyện Quang Bình",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
         },
         {
-          "old": "tỉnh Hà Giang",
+          "old": "Hà Giang",
           "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
           "kind": "former_province"
         }
       ],
-      "thumbnail_origin": "featured_attachment"
+      "thumbnail_origin": "source_photo"
     },
     {
       "id": "578",
       "locality_notes": [
         {
-          "old": "tỉnh Hà Giang",
+          "old": "Hà Giang",
           "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
           "kind": "former_province"
         }
       ],
-      "thumbnail_origin": "none"
+      "thumbnail_origin": "source_photo"
     },
     {
       "id": "585",
       "locality_notes": [
         {
-          "old": "tỉnh Hà Giang",
+          "old": "Hà Giang",
           "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
           "kind": "former_province"
         }
       ],
-      "thumbnail_origin": "featured_attachment"
+      "thumbnail_origin": "source_photo"
     },
     {
       "id": "591",
@@ -53,27 +54,27 @@
         },
         {
           "old": "huyện Quang Bình",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
         },
         {
-          "old": "tỉnh Hà Giang",
+          "old": "Hà Giang",
           "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
           "kind": "former_province"
         }
       ],
-      "thumbnail_origin": "featured_attachment"
+      "thumbnail_origin": "source_photo"
     },
     {
       "id": "773",
       "locality_notes": [
         {
-          "old": "tỉnh Hà Giang",
+          "old": "Hà Giang",
           "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
           "kind": "former_province"
         }
       ],
-      "thumbnail_origin": "featured_attachment"
+      "thumbnail_origin": "source_photo"
     },
     {
       "id": "777",
@@ -86,49 +87,77 @@
           "inline": true
         },
         {
+          "old": "xã Phú Linh",
+          "current": "xã Phú Linh, tỉnh Tuyên Quang",
+          "clause": 73,
+          "kind": "commune",
+          "inline": true
+        },
+        {
           "old": "huyện Vị Xuyên",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
         },
         {
-          "old": "tỉnh Hà Giang",
+          "old": "Hà Giang",
           "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
           "kind": "former_province"
         }
       ],
-      "thumbnail_origin": "featured_attachment"
+      "thumbnail_origin": "designed_cover"
     },
     {
       "id": "789",
       "locality_notes": [
         {
+          "old": "thị trấn Mèo Vạc",
+          "current": "xã Mèo Vạc, tỉnh Tuyên Quang",
+          "clause": 51,
+          "kind": "commune",
+          "inline": true
+        },
+        {
+          "old": "Cán Chu Phìn, Lũng Pù và Khâu Vai",
+          "current": "xã Khâu Vai, tỉnh Tuyên Quang",
+          "clause": 52,
+          "kind": "commune",
+          "inline": true
+        },
+        {
           "old": "huyện Mèo Vạc",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
         },
         {
-          "old": "tỉnh Hà Giang",
+          "old": "Hà Giang",
           "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
           "kind": "former_province"
         }
       ],
-      "thumbnail_origin": "featured_attachment"
+      "thumbnail_origin": "designed_cover"
     },
     {
       "id": "793",
       "locality_notes": [
         {
+          "old": "xã Lũng Cú",
+          "current": "xã Lũng Cú, tỉnh Tuyên Quang",
+          "clause": 44,
+          "kind": "commune",
+          "inline": true
+        },
+        {
           "old": "huyện Đồng Văn",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
         },
         {
-          "old": "tỉnh Hà Giang",
+          "old": "Hà Giang",
           "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
           "kind": "former_province"
         }
       ],
-      "thumbnail_origin": "featured_attachment"
+      "thumbnail_origin": "source_photo"
     },
     {
       "id": "796",
@@ -142,16 +171,16 @@
         },
         {
           "old": "huyện Đồng Văn",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
         },
         {
-          "old": "tỉnh Hà Giang",
+          "old": "Hà Giang",
           "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
           "kind": "former_province"
         }
       ],
-      "thumbnail_origin": "featured_attachment"
+      "thumbnail_origin": "designed_cover"
     },
     {
       "id": "799",
@@ -165,95 +194,158 @@
         },
         {
           "old": "huyện Đồng Văn",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
         },
         {
-          "old": "tỉnh Hà Giang",
+          "old": "Hà Giang",
           "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
           "kind": "former_province"
         }
       ],
-      "thumbnail_origin": "featured_attachment"
+      "thumbnail_origin": "designed_cover"
     },
     {
       "id": "802",
       "locality_notes": [
         {
+          "old": "xã Bản Díu",
+          "current": "xã Xín Mần, tỉnh Tuyên Quang",
+          "clause": 100,
+          "kind": "commune",
+          "inline": true
+        },
+        {
+          "old": "xã Bản Phùng",
+          "current": "xã Bản Máy, tỉnh Tuyên Quang",
+          "clause": 98,
+          "kind": "commune",
+          "inline": true
+        },
+        {
+          "old": "xã Bản Máy",
+          "current": "xã Bản Máy, tỉnh Tuyên Quang",
+          "clause": 98,
+          "kind": "commune",
+          "inline": true
+        },
+        {
           "old": "huyện Xín Mần",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
         },
         {
           "old": "huyện Hoàng Su Phì",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
+        },
+        {
+          "old": "Hà Giang",
+          "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
+          "kind": "former_province"
         }
       ],
-      "thumbnail_origin": "featured_attachment"
+      "thumbnail_origin": "designed_cover"
     },
     {
       "id": "806",
       "locality_notes": [
         {
+          "old": "xã Tát Ngà",
+          "current": "xã Tát Ngà, tỉnh Tuyên Quang",
+          "clause": 54,
+          "kind": "commune",
+          "inline": true
+        },
+        {
           "old": "huyện Mèo Vạc",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
         },
         {
-          "old": "tỉnh Hà Giang",
+          "old": "Hà Giang",
           "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
           "kind": "former_province"
         }
       ],
-      "thumbnail_origin": "featured_attachment"
+      "thumbnail_origin": "designed_cover"
     },
     {
       "id": "810",
       "locality_notes": [
         {
           "old": "huyện Quang Bình",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
         },
         {
-          "old": "tỉnh Hà Giang",
+          "old": "huyện Bắc Quang",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
+          "kind": "former_district"
+        },
+        {
+          "old": "huyện Vị Xuyên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
+          "kind": "former_district"
+        },
+        {
+          "old": "Hà Giang",
           "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
           "kind": "former_province"
         }
       ],
-      "thumbnail_origin": "featured_attachment"
+      "thumbnail_origin": "designed_cover"
     },
     {
       "id": "263",
       "locality_notes": [],
-      "thumbnail_origin": "article_image"
+      "thumbnail_origin": "designed_cover"
     },
     {
       "id": "493",
       "locality_notes": [
         {
+          "old": "huyện Xín Mần",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
+          "kind": "former_district"
+        },
+        {
           "old": "huyện Đồng Văn",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
         },
         {
           "old": "huyện Mèo Vạc",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
         },
         {
           "old": "huyện Yên Minh",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
         },
         {
-          "old": "tỉnh Hà Giang",
+          "old": "huyện Quang Bình",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
+          "kind": "former_district"
+        },
+        {
+          "old": "huyện Hoàng Su Phì",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
+          "kind": "former_district"
+        },
+        {
+          "old": "huyện Quản Bạ",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
+          "kind": "former_district"
+        },
+        {
+          "old": "Hà Giang",
           "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
           "kind": "former_province"
         }
       ],
-      "thumbnail_origin": "none"
+      "thumbnail_origin": "source_photo"
     },
     {
       "id": "922",
@@ -266,155 +358,182 @@
           "inline": true
         },
         {
+          "old": "xã Sủng Máng",
+          "current": "xã Sủng Máng, tỉnh Tuyên Quang",
+          "clause": 49,
+          "kind": "commune",
+          "inline": true
+        },
+        {
           "old": "huyện Mèo Vạc",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
         },
         {
           "old": "huyện Hoàng Su Phì",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
         },
         {
-          "old": "tỉnh Hà Giang",
+          "old": "Hà Giang",
           "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
           "kind": "former_province"
         }
       ],
-      "thumbnail_origin": "none"
+      "thumbnail_origin": "designed_cover"
     },
     {
       "id": "932",
       "locality_notes": [
         {
-          "old": "tỉnh Hà Giang",
+          "old": "Hà Giang",
           "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
           "kind": "former_province"
         }
       ],
-      "thumbnail_origin": "none"
+      "thumbnail_origin": "designed_cover"
     },
     {
       "id": "936",
       "locality_notes": [
         {
-          "old": "tỉnh Hà Giang",
+          "old": "Hà Giang",
           "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
           "kind": "former_province"
         }
       ],
-      "thumbnail_origin": "none"
+      "thumbnail_origin": "designed_cover"
     },
     {
       "id": "987",
       "locality_notes": [
         {
-          "old": "tỉnh Hà Giang",
+          "old": "Hà Giang",
           "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
           "kind": "former_province"
         }
       ],
-      "thumbnail_origin": "none"
+      "thumbnail_origin": "designed_cover"
     },
     {
       "id": "945",
       "locality_notes": [
         {
           "old": "huyện Xín Mần",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
         },
         {
-          "old": "tỉnh Hà Giang",
+          "old": "Hà Giang",
           "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
           "kind": "former_province"
         }
       ],
-      "thumbnail_origin": "none"
+      "thumbnail_origin": "designed_cover"
     },
     {
       "id": "967",
       "locality_notes": [],
-      "thumbnail_origin": "article_image"
+      "thumbnail_origin": "designed_cover"
     },
     {
       "id": "969",
-      "locality_notes": [],
-      "thumbnail_origin": "none"
+      "locality_notes": [
+        {
+          "old": "huyện Xín Mần",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
+          "kind": "former_district"
+        }
+      ],
+      "thumbnail_origin": "designed_cover"
     },
     {
       "id": "972",
       "locality_notes": [],
-      "thumbnail_origin": "none"
+      "thumbnail_origin": "designed_cover"
     },
     {
       "id": "975",
       "locality_notes": [],
-      "thumbnail_origin": "none"
+      "thumbnail_origin": "designed_cover"
     },
     {
       "id": "977",
       "locality_notes": [],
-      "thumbnail_origin": "none"
+      "thumbnail_origin": "designed_cover"
     },
     {
       "id": "1208",
       "locality_notes": [
         {
-          "old": "tỉnh Hà Giang",
+          "old": "Hà Giang",
           "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
           "kind": "former_province"
         }
       ],
-      "thumbnail_origin": "none"
+      "thumbnail_origin": "designed_cover"
     },
     {
       "id": "1233",
       "locality_notes": [
         {
+          "old": "xã Quảng Nguyên",
+          "current": "xã Quảng Nguyên, tỉnh Tuyên Quang",
+          "clause": 112,
+          "kind": "commune",
+          "inline": true
+        },
+        {
+          "old": "xã Xín Mần",
+          "current": "xã Xín Mần, tỉnh Tuyên Quang",
+          "clause": 100,
+          "kind": "commune",
+          "inline": true
+        },
+        {
           "old": "huyện Xín Mần",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
         },
         {
-          "old": "tỉnh Hà Giang",
+          "old": "Hà Giang",
           "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
           "kind": "former_province"
         }
       ],
-      "thumbnail_origin": "featured_attachment"
+      "thumbnail_origin": "designed_cover"
     },
     {
       "id": "1",
       "locality_notes": [],
-      "thumbnail_origin": "featured_attachment"
+      "thumbnail_origin": "designed_cover"
     },
     {
       "id": "428",
       "locality_notes": [
         {
           "old": "huyện Xín Mần",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
         },
         {
-          "old": "tỉnh Hà Giang",
+          "old": "Hà Giang",
           "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
           "kind": "former_province"
         }
       ],
-      "thumbnail_origin": "featured_attachment"
+      "thumbnail_origin": "source_photo"
     },
     {
       "id": "431",
       "locality_notes": [
         {
-          "old": "tỉnh Hà Giang",
+          "old": "Hà Giang",
           "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
           "kind": "former_province"
         }
       ],
-      "thumbnail_origin": "featured_attachment"
+      "thumbnail_origin": "source_photo"
     },
     {
       "id": "445",
@@ -428,38 +547,38 @@
         },
         {
           "old": "huyện Xín Mần",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
         }
       ],
-      "thumbnail_origin": "featured_attachment"
+      "thumbnail_origin": "designed_cover"
     },
     {
       "id": "1236",
       "locality_notes": [
         {
           "old": "huyện Xín Mần",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
         },
         {
-          "old": "tỉnh Hà Giang",
+          "old": "Hà Giang",
           "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
           "kind": "former_province"
         }
       ],
-      "thumbnail_origin": "featured_attachment"
+      "thumbnail_origin": "designed_cover"
     },
     {
       "id": "1239",
       "locality_notes": [
         {
           "old": "huyện Mèo Vạc",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
         }
       ],
-      "thumbnail_origin": "featured_attachment"
+      "thumbnail_origin": "designed_cover"
     },
     {
       "id": "1244",
@@ -493,48 +612,88 @@
           "inline": true
         },
         {
+          "old": "xã Lũng Chinh",
+          "current": "xã Sủng Máng, tỉnh Tuyên Quang",
+          "clause": 49,
+          "kind": "commune",
+          "inline": true
+        },
+        {
+          "old": "xã Tân Quang",
+          "current": "xã Tân Quang, tỉnh Tuyên Quang",
+          "clause": 78,
+          "kind": "commune",
+          "inline": true
+        },
+        {
+          "old": "xã Đường Hồng",
+          "current": "xã Đường Hồng, tỉnh Tuyên Quang",
+          "clause": 67,
+          "kind": "commune",
+          "inline": true
+        },
+        {
+          "old": "xã Nấm Dẩn",
+          "current": "xã Nấm Dẩn, tỉnh Tuyên Quang",
+          "clause": 102,
+          "kind": "commune",
+          "inline": true
+        },
+        {
+          "old": "xã Hồ Thầu",
+          "current": "xã Hồ Thầu, tỉnh Tuyên Quang",
+          "clause": 93,
+          "kind": "commune",
+          "inline": true
+        },
+        {
           "old": "huyện Xín Mần",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
         },
         {
           "old": "huyện Đồng Văn",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
         },
         {
           "old": "huyện Mèo Vạc",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
         },
         {
           "old": "huyện Yên Minh",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
         },
         {
           "old": "huyện Quang Bình",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
         },
         {
           "old": "huyện Bắc Quang",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
         },
         {
           "old": "huyện Bắc Mê",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
         },
         {
           "old": "huyện Hoàng Su Phì",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
+          "kind": "former_district"
+        },
+        {
+          "old": "huyện Vị Xuyên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
         },
         {
           "old": "thành phố Hà Giang",
-          "current": "địa bàn thành phố trước sắp xếp; không tương đương riêng phường Hà Giang 1 hoặc phường Hà Giang 2",
+          "current": "địa bàn thành phố trước sắp xếp, liên quan đến phường Hà Giang 1 và phường Hà Giang 2",
           "kind": "former_city",
           "clauses": [
             110,
@@ -542,28 +701,28 @@
           ]
         },
         {
-          "old": "tỉnh Hà Giang",
+          "old": "Hà Giang",
           "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
           "kind": "former_province"
         }
       ],
-      "thumbnail_origin": "featured_attachment"
+      "thumbnail_origin": "designed_cover"
     },
     {
       "id": "1247",
       "locality_notes": [
         {
           "old": "huyện Xín Mần",
-          "current": "địa bàn cấp huyện trước sắp xếp; không còn đơn vị hành chính cấp huyện và không đồng nhất với xã cùng tên",
+          "current": "địa bàn huyện trước sắp xếp, hiện gồm nhiều đơn vị hành chính cấp xã",
           "kind": "former_district"
         },
         {
-          "old": "tỉnh Hà Giang",
+          "old": "Hà Giang",
           "current": "địa bàn tỉnh Hà Giang trước sáp nhập, nay thuộc tỉnh Tuyên Quang; tên cơ quan và số liệu trong tư liệu vẫn thuộc thời kỳ nguồn",
           "kind": "former_province"
         }
       ],
-      "thumbnail_origin": "featured_attachment"
+      "thumbnail_origin": "designed_cover"
     }
   ]
 }

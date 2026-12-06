@@ -23,9 +23,32 @@ assert counts=={'audio':18,'video':15,'details':29},counts
 print('PASS: 35 pages, 5 groups, provenance on every page, all media/accordion conversions, safe HTML/links; '+str(counts))
 
 for p in catalog['items']:
- if p.get('thumbnail',{}).get('src'):assert p['thumbnail']['origin'] in ['featured_attachment','article_image']
+ if p.get('thumbnail',{}).get('src'):assert p['thumbnail']['origin'] in ['featured_attachment','article_image','source_photo','designed_cover']
  if p['id']=='777':
   text=(folder/p['body']).read_text();assert 'nay là xã Vị Xuyên, tỉnh Tuyên Quang' in text;assert 'nay là xã Phú Linh' not in text
  if p['id']=='445':assert 'nay là xã Pà Vầy Sủ' in (folder/p['body']).read_text()
 assert 'civil-sidebar' in (base/'public/nep-song-van-minh.php').read_text()
-print('PASS: sidebar, own-article thumbnails, reviewed locality notes; unchanged commune names are not relabeled')
+print('PASS: sidebar, thumbnails and reviewed locality notes')
+
+items = {p['id']: p for p in catalog['items']}
+reviewed = {
+ '591': {'xã Tân Bắc': ('xã Tân Trịnh', 91)},
+ '777': {'xã Đạo Đức': ('xã Vị Xuyên', 76), 'xã Phú Linh': ('xã Phú Linh', 73)},
+ '789': {'thị trấn Mèo Vạc': ('xã Mèo Vạc', 51), 'Cán Chu Phìn, Lũng Pù và Khâu Vai': ('xã Khâu Vai', 52)},
+ '796': {'xã Phố Là': ('xã Phố Bảng', 47)},
+ '802': {'xã Bản Díu': ('xã Xín Mần', 100), 'xã Bản Phùng': ('xã Bản Máy', 98)},
+ '806': {'xã Tát Ngà': ('xã Tát Ngà', 54)},
+}
+for article_id, mappings in reviewed.items():
+ item = items[article_id]
+ page = html.fragment_fromstring((folder/item['body']).read_text(), create_parent='div')
+ notes = {note['old']: note for note in item['locality_notes']}
+ for old, (current, clause) in mappings.items():
+  assert notes[old]['current'] == current+', tỉnh Tuyên Quang' and notes[old]['clause'] == clause
+  assert notes[old]['inline']
+  assert any(current in node.text_content() for node in page.xpath('.//em[@class="civil-locality-note"]'))
+  if (article_id, old) != ('789', 'thị trấn Mèo Vạc'):
+   assert current.removeprefix('xã ') in item['description']
+assert 'huyện Mèo Vạc' in (folder/items['789']['body']).read_text()
+assert 'huyện Mèo Vạc' not in items['806']['description']
+print('PASS: discovery cards and in-article notes agree on verified modern localities')
