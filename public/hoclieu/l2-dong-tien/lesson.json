@@ -67,7 +67,7 @@
         {
           "id": "vi-tri",
           "type": "p",
-          "text": "Động Tiên ở trong núi Chân Quỳ, bên phải quốc lộ 2, chen giữa núi Đá Đen và núi Bạch Mã; thuộc xã Yên Phú, tỉnh Tuyên Quang.",
+          "text": "Động Tiên nằm trong núi Chân Quỳ, giữa núi Đá Đen và núi Bạch Mã, thuộc xã Yên Phú, tỉnh Tuyên Quang. Sách mô tả động ở bên phải quốc lộ 2.",
           "source": "TQ2, tr. 11; Cổng thông tin xã Yên Phú, thông tin lễ hội Động Tiên năm 2026"
         },
         {
@@ -128,7 +128,7 @@
                 74.23,
                 59.2,
                 439.67,
-                296.0
+                296
               ],
               "method": "reviewed_illustration_crop"
             },
@@ -164,7 +164,7 @@
           "id": "dia-danh-doi-chieu",
           "type": "updated_evidence",
           "title": "Địa danh đã đối chiếu",
-          "text": "Cổng thông tin xã Yên Phú đăng thông tin Lễ hội Thắng cảnh quốc gia Động Tiên – Chợ quê năm 2026 diễn ra tại xã Yên Phú. Tên xã Yên Phú vẫn được dùng; không thêm chú thích địa danh cũ cho tên còn tồn tại.",
+          "text": "Cổng thông tin xã Yên Phú giới thiệu Lễ hội Thắng cảnh quốc gia Động Tiên – Chợ quê năm 2026 tại xã Yên Phú, tỉnh Tuyên Quang.",
           "source_name": "Ủy ban nhân dân xã Yên Phú",
           "source_url": "https://yenphu.tuyenquang.gov.vn/vi/tin-bai/xa-yen-phu-to-chuc-thanh-cong-le-hoi-dong-tien-cho-que-nam-2026?id=213241&type=NEWS",
           "checked_at": "2026-11-27"
