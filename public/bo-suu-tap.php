@@ -7,14 +7,19 @@ $kind=(string)($_GET['loai']??'image');if(!in_array($kind,['image','video','audi
 $grade = isset($_GET['lop']) ? (int)$_GET['lop'] : 0;
 $bookId = isset($_GET['book']) ? (int)$_GET['book'] : 0;
 
-require_once (is_file(__DIR__.'/inc/public_media.php') ? __DIR__ : dirname(__DIR__)).'/inc/public_media.php';
+$mediaDirectory = (is_file(__DIR__.'/inc/public_media.php') ? __DIR__ : dirname(__DIR__)).'/inc';
+require_once $mediaDirectory.'/public_media.php';
 $topicFilter = (string)($_GET['chu-de'] ?? '');
 $topicGroups = [];
+$videoGroups = [];
 if ($kind === 'image') {
     require_once (is_file(__DIR__.'/inc/public_images.php') ? __DIR__ : dirname(__DIR__)).'/inc/public_images.php';
     [$items, $topicGroups] = gddp_public_images(__DIR__, $grade, $topicFilter);
 } else {
     $items = gddp_public_media($kind, $grade, $bookId);
+    if ($kind === 'video' && !$grade && !$bookId) {
+        $videoGroups = require $mediaDirectory.'/collection_videos.php';
+    }
 }
 
 $grades = db()->query("SELECT id, name FROM grades ORDER BY id")->fetchAll();
@@ -39,6 +44,7 @@ $grades = db()->query("SELECT id, name FROM grades ORDER BY id")->fetchAll();
 .gal-meta{padding:9px 11px;font-size:.8rem;color:var(--muted)}
 .gal-meta b{display:block;color:var(--text);font-size:.85rem;margin-bottom:2px}
 .gal-meta a{color:var(--blue);text-decoration:none;font-weight:700}
+.gal-video{display:block;width:100%;height:auto;aspect-ratio:16/9;border:0;background:#172134}
 .gal-empty{padding:40px;text-align:center;color:var(--muted)}
 .gal-topic{grid-column:1/-1;margin:20px 0 0;padding:12px 16px;border-left:4px solid #187c68;background:#edf6f1;color:#15584b;border-radius:8px}.gal-topic-filter{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:18px 0}.gal-topic-filter select{max-width:100%;padding:10px;border:1px solid #cbded5;border-radius:8px}.gal-grid{margin-bottom:28px}
 </style>
@@ -60,11 +66,29 @@ $grades = db()->query("SELECT id, name FROM grades ORDER BY id")->fetchAll();
     <p style="margin:10px 0 0;color:var(--muted);font-size:.9rem">Đang lọc theo một sách — <a href="?loai=<?= e($kind) ?>&amp;lop=<?= $grade ?>" style="color:var(--blue)">bỏ lọc sách</a></p>
   <?php endif; ?>
 
-  <?php if (!$items): ?>
+  <?php if (!$items && !$videoGroups): ?>
     <div class="gal-empty">Chưa có tư liệu nào trong phạm vi này.</div>
   <?php endif; ?>
 
   <div class="gal-grid">
+    <?php foreach ($videoGroups as $group => $videos): ?>
+      <h2 class="gal-topic"><?= e($group) ?></h2>
+      <?php foreach ($videos as $id => $title): ?>
+        <figure class="gal-card">
+          <iframe class="gal-video"
+                  src="https://www.youtube-nocookie.com/embed/<?= e($id) ?>"
+                  title="<?= e($title) ?>" loading="lazy"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowfullscreen></iframe>
+          <figcaption class="gal-meta">
+            <b><?= e($title) ?></b>
+            <a href="https://www.youtube.com/watch?v=<?= e($id) ?>" target="_blank" rel="noopener noreferrer">Mở trên YouTube ↗</a>
+          </figcaption>
+        </figure>
+      <?php endforeach; ?>
+    <?php endforeach; ?>
+    <?php if ($videoGroups && $items): ?><h2 class="gal-topic">Video theo bài học</h2><?php endif; ?>
     <?php  $lastTopic=null;foreach ($items as $it): $pg = $it['page']; ?>
       <?php if($kind==='image'&&$lastTopic!==$it['topic']):$lastTopic=$it['topic'];$t=$topicGroups[$lastTopic];?><h2 class="gal-topic">Lớp <?= (int)$t['grade'] ?> · <?= e($t['title']) ?></h2><?php endif;?>
       <figure class="gal-card">
