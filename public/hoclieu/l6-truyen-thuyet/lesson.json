@@ -56,7 +56,7 @@
         {
           "id": "kho-tang",
           "type": "p",
-          "text": "Truyền thuyết địa phương lí giải nguồn gốc dân tộc, vũ trụ, địa danh, di tích, phong tục, đồng thời bày tỏ tình cảm và quan niệm. Nguồn kể Bàn Vương Xướng, Quả sơn bảng văn, chuyện rồng thiêng ở Lũng Cú, Cấm Sơn, Núi Cô Tiên, chàng Khổng Lồ, chợ Phong lưu Khâu Vai. Có nhiều cách kể khác nhau, không lấy một truyền thuyết làm chứng cứ duy nhất về tên địa danh.",
+          "text": "Truyền thuyết địa phương lí giải nguồn gốc dân tộc, vũ trụ, địa danh, di tích và phong tục. Bàn Vương Xướng kể về Bàn Cổ tạo dựng vũ trụ. Quả sơn bảng văn thể hiện niềm tự hào của người Dao về thủy tổ Bàn Vương. Một lời kể gắn tên Lũng Cú với Long Cư, nơi rồng cư ngụ. Lời kể khác gắn tên này với chiếc trống có hình rồng trong chuyện về vua Quang Trung. Tư liệu còn giới thiệu các chuyện về Cấm Sơn, Núi Cô Tiên, chàng Khổng Lồ và chợ Phong lưu Khâu Vai. Khi đọc, em phân biệt cách giải thích của truyền thuyết với kết luận lịch sử.",
           "source": "HG6, tr. 26–27"
         },
         {
@@ -145,7 +145,7 @@
               "pdf": 29,
               "bbox": [
                 66.09,
-                222.0,
+                222,
                 479.58,
                 440.63
               ],
@@ -190,7 +190,7 @@
               "bbox": [
                 95.67,
                 38.27,
-                450.0,
+                450,
                 259.91
               ],
               "method": "reviewed_figure_crop"
@@ -291,7 +291,7 @@
     "pdf": 29,
     "bbox": [
       66.09,
-      222.0,
+      222,
       479.58,
       440.63
     ],
