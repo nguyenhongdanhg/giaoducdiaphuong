@@ -81,11 +81,11 @@
           "rows": [
             [
               "Mông Trắng",
-              "Áo xẻ ngực, nẹp hoa văn, váy xếp li trắng theo truyền thống, tạp dề và phụ kiện; có cách tân dùng vải hoa."
+              "Áo xẻ ngực có nẹp trang trí, váy xếp li bằng vải trắng theo truyền thống, tạp dề phủ trước và sau váy. Phụ kiện gồm khăn đội đầu, thắt lưng và trang sức. Sách cũng giới thiệu cách tân dùng vải hoa."
             ],
             [
               "Mông Hoa",
-              "Áo xẻ nách, nẹp cổ, ống tay và váy có nhiều mảng hoa văn; thắt lưng, khăn, xà cạp."
+              "Áo xẻ nách, nẹp cổ và ống tay trang trí hoa văn. Váy xếp nếp, xoè rộng, là nơi tập trung nhiều mảng thổ cẩm. Phụ kiện gồm thắt lưng vải to bản, khăn đội đầu và xà cạp."
             ],
             [
               "Nam Mông",
@@ -295,7 +295,7 @@
               "bbox": [
                 317.95,
                 571.93,
-                492.0,
+                492,
                 676.66
               ],
               "method": "reviewed_figure_crop"
