@@ -44,7 +44,21 @@ $grades = db()->query("SELECT id, name FROM grades ORDER BY id")->fetchAll();
 .gal-meta{padding:9px 11px;font-size:.8rem;color:var(--muted)}
 .gal-meta b{display:block;color:var(--text);font-size:.85rem;margin-bottom:2px}
 .gal-meta a{color:var(--blue);text-decoration:none;font-weight:700}
-.gal-video{display:block;width:100%;height:auto;aspect-ratio:16/9;border:0;background:#172134}
+.gal-video-link{display:block;height:100%;color:var(--text);text-decoration:none}
+.gal-video-link:focus-visible{outline:3px solid #265ee8;outline-offset:-3px}
+.gal-video-preview{position:relative;display:grid;place-items:center;aspect-ratio:16/9;background:#172134;overflow:hidden}
+.gal-video-preview img{position:absolute;inset:0;height:100%;object-fit:cover;cursor:pointer}
+.gal-video-play{position:relative;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:#172134;color:#fff;font-size:1.1rem;pointer-events:none}
+.gal-video-title{display:block;padding:10px 12px;font-size:.85rem;font-weight:700}
+.gal-video-dialog{box-sizing:border-box;width:min(960px,calc(100% - 24px));max-height:calc(100% - 24px);padding:0;border:0;border-radius:14px;background:#172134;color:#fff}
+.gal-video-dialog::backdrop{background:rgba(10,16,28,.84)}
+.gal-video-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px}
+.gal-video-toolbar h2{margin:0;font-size:clamp(.9rem,2.2vw,1.1rem)}
+.gal-video-toolbar button{flex-shrink:0;padding:7px 10px;border:1px solid #aab7cc;border-radius:6px;background:transparent;color:#fff;cursor:pointer}
+.gal-video-stage{display:grid;place-items:center;background:#000}
+.gal-video-stage iframe{display:block;width:100%;height:auto;aspect-ratio:16/9;border:0}
+.gal-video-stage:fullscreen iframe{width:min(100%,177.78vh)}
+.gal-video-source{color:#d6e4fc;font-size:.85rem}
 .gal-empty{padding:40px;text-align:center;color:var(--muted)}
 .gal-topic{grid-column:1/-1;margin:20px 0 0;padding:12px 16px;border-left:4px solid #187c68;background:#edf6f1;color:#15584b;border-radius:8px}.gal-topic-filter{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:18px 0}.gal-topic-filter select{max-width:100%;padding:10px;border:1px solid #cbded5;border-radius:8px}.gal-grid{margin-bottom:28px}
 </style>
@@ -75,16 +89,14 @@ $grades = db()->query("SELECT id, name FROM grades ORDER BY id")->fetchAll();
       <h2 class="gal-topic"><?= e($group) ?></h2>
       <?php foreach ($videos as $id => $title): ?>
         <figure class="gal-card">
-          <iframe class="gal-video"
-                  src="https://www.youtube-nocookie.com/embed/<?= e($id) ?>"
-                  title="<?= e($title) ?>" loading="lazy"
-                  referrerpolicy="strict-origin-when-cross-origin"
-                  allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  allowfullscreen></iframe>
-          <figcaption class="gal-meta">
-            <b><?= e($title) ?></b>
-            <a href="https://www.youtube.com/watch?v=<?= e($id) ?>" target="_blank" rel="noopener noreferrer">Mở trên YouTube ↗</a>
-          </figcaption>
+          <a class="gal-video-link" href="https://www.youtube.com/watch?v=<?= e($id) ?>"
+             data-video-id="<?= e($id) ?>" aria-haspopup="dialog">
+            <span class="gal-video-preview">
+              <img src="https://i.ytimg.com/vi/<?= e($id) ?>/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+              <span class="gal-video-play" aria-hidden="true">▶</span>
+            </span>
+            <span class="gal-video-title"><?= e($title) ?></span>
+          </a>
         </figure>
       <?php endforeach; ?>
     <?php endforeach; ?>
@@ -110,6 +122,20 @@ $grades = db()->query("SELECT id, name FROM grades ORDER BY id")->fetchAll();
     <div id="siteModalBody"></div>
   </div>
 </div>
+<?php if ($videoGroups): ?>
+<dialog id="collectionVideo" class="gal-video-dialog" aria-labelledby="collectionVideoTitle">
+  <div class="gal-video-toolbar">
+    <h2 id="collectionVideoTitle"></h2>
+    <button type="button" data-video-close autofocus>Đóng</button>
+  </div>
+  <div class="gal-video-stage" data-video-stage></div>
+  <div class="gal-video-toolbar">
+    <a class="gal-video-source" data-video-source target="_blank" rel="noopener noreferrer">Mở trên YouTube ↗</a>
+    <button type="button" data-video-fullscreen hidden>Toàn màn hình</button>
+  </div>
+</dialog>
+<script src="/assets/js/collection-video.js" defer></script>
+<?php endif; ?>
 <script src="/assets/js/site.js" defer></script>
 </body>
 </html>
