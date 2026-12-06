@@ -74,7 +74,7 @@
         {
           "id": "san-pham",
           "type": "p",
-          "text": "Nghề rèn truyền thống tạo dao, cuốc, xẻng, liềm và nông cụ phục vụ lao động, sinh hoạt. Nguồn kể nghề ở địa bàn các huyện Hàm Yên, Yên Sơn, Sơn Dương (theo địa danh cũ trước sáp nhập), nhấn mạnh nghề rèn ở Hàm Yên; không đổi những vùng huyện này thành các xã cùng tên.",
+          "text": "Nghề rèn tạo ra nông cụ như cuốc, xẻng, dao, liềm và hái, phục vụ lao động và sinh hoạt. Sách giới thiệu nghề ở các vùng Hàm Yên, Yên Sơn và Sơn Dương theo địa giới trước sáp nhập, trong đó nhấn mạnh nghề rèn ở Hàm Yên. Quan sát ảnh dập phôi bằng máy để nhận biết một công đoạn cơ giới hoá.",
           "source": "TQ5, tr. 23–25"
         },
         {
@@ -187,7 +187,7 @@
                 222.36,
                 569.16,
                 456.96,
-                714.0
+                714
               ],
               "method": "reviewed_figure_crop"
             },
@@ -211,7 +211,7 @@
               "pdf": 28,
               "bbox": [
                 244.8,
-                510.0,
+                510,
                 479.4,
                 652.8
               ],
@@ -225,7 +225,7 @@
               "bbox": [
                 228.48,
                 140.76,
-                459.0,
+                459,
                 287.64
               ],
               "method": "reviewed_figure_crop"
@@ -238,8 +238,8 @@
               "bbox": [
                 228.48,
                 365.16,
-                459.0,
-                510.0
+                459,
+                510
               ],
               "method": "reviewed_figure_crop"
             },

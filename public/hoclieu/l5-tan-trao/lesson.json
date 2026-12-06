@@ -53,7 +53,7 @@
         {
           "id": "pham-vi-lich-su",
           "type": "source_note",
-          "text": "Sách mô tả khu di tích ATK trên địa bàn 11 xã thuộc các huyện Sơn Dương, Yên Sơn (theo địa danh cũ trước sáp nhập), khoảng 530,9 km² và 177 điểm theo phạm vi thống kê nguồn. Không hiểu mọi điểm đều có cùng loại xếp hạng, hoặc toàn bộ khu di tích chỉ nằm trong xã Tân Trào hiện nay.",
+          "text": "Theo sơ đồ và thông tin trong sách, khu di tích lịch sử ATK Tân Trào trải trên 11 xã của hai huyện Sơn Dương và Yên Sơn trước sắp xếp, với diện tích tự nhiên khoảng 530,9 km² và 177 điểm di tích lịch sử, văn hoá. Bốn địa danh được giới thiệu là lán Nà Nưa, cây đa Tân Trào, đình Tân Trào và đình Hồng Thái. Các số liệu mô tả phạm vi khu di tích trong sách.",
           "source": "TQ5, tr. 36–37"
         },
         {
@@ -135,9 +135,9 @@
               "pdf": 39,
               "bbox": [
                 373.32,
-                510.0,
+                510,
                 548.76,
-                663.0
+                663
               ],
               "method": "reviewed_figure_crop"
             }

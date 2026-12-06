@@ -80,7 +80,7 @@
         {
           "id": "the-loai",
           "type": "p",
-          "text": "Nguồn chia theo nội dung thành mừng năm mới, giao duyên, đám cưới, hát đố. Cách chia theo thời gian có Sình ca ban ngày và ban đêm; hai tiêu chí phân loại không loại trừ nhau. Tên gọi phiên âm ở sách cần nghe nghệ nhân khi tập phát âm, không đọc máy suy đoán.",
+          "text": "Theo nội dung, sách chia Sình ca thành bốn loại: hát mừng năm mới, hát giao duyên, hát trong đám cưới và hát đố. Hát mừng năm mới gửi lời chúc no đủ, hạnh phúc; hát giao duyên dùng để bày tỏ tình cảm; hát đám cưới có lời dí dỏm; hát đố đòi hỏi người hát biết ứng tác từ những bài có sẵn. Theo thời gian diễn xướng, sách còn chia thành Sình ca ban ngày và ban đêm.",
           "source": "TQ5, tr. 17"
         },
         {
@@ -213,7 +213,7 @@
               "bbox": [
                 157.08,
                 542.64,
-                357.0,
+                357,
                 691.56
               ],
               "method": "reviewed_figure_crop"
