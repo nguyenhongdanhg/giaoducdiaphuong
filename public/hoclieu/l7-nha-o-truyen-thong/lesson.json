@@ -54,10 +54,10 @@
               "source": "HG7",
               "pdf": 21,
               "bbox": [
-                46.0,
-                426.0,
-                500.0,
-                672.0
+                46,
+                426,
+                500,
+                672
               ],
               "method": "reviewed_figure_crop"
             }
@@ -74,7 +74,7 @@
         {
           "id": "da-dang",
           "type": "p",
-          "text": "Nguồn giới thiệu nhà trình tường, nhà sàn, nhà đất và công trình giao thoa phong cách. Đây là những ví dụ trong vùng Hà Giang trước sắp xếp; không coi mỗi dân tộc chỉ có một kiểu nhà hoặc mọi nhà hiện nay vẫn giống mô tả.",
+          "text": "Sách giới thiệu nhà trình tường của người Mông, nhà sàn của người Tày và nhà xây bằng gạch, đá của người Giáy. Phố cổ Đồng Văn còn có những công trình pha trộn phong cách bản địa với ảnh hưởng Hoa và Pháp. Mỗi kiểu nhà phản ánh điều kiện nơi ở, quan niệm và cách sinh hoạt của người dân.",
           "source": "HG7, tr. 22"
         },
         {
@@ -115,10 +115,10 @@
               "source": "HG7",
               "pdf": 22,
               "bbox": [
-                94.0,
-                342.0,
-                454.0,
-                552.0
+                94,
+                342,
+                454,
+                552
               ],
               "method": "reviewed_figure_crop"
             },
@@ -128,10 +128,10 @@
               "source": "HG7",
               "pdf": 23,
               "bbox": [
-                120.0,
-                166.0,
-                426.0,
-                358.0
+                120,
+                166,
+                426,
+                358
               ],
               "method": "reviewed_figure_crop"
             },
@@ -141,10 +141,10 @@
               "source": "HG7",
               "pdf": 23,
               "bbox": [
-                120.0,
-                524.0,
-                426.0,
-                704.0
+                120,
+                524,
+                426,
+                704
               ],
               "method": "reviewed_figure_crop"
             },
@@ -154,10 +154,10 @@
               "source": "HG7",
               "pdf": 24,
               "bbox": [
-                46.0,
-                260.0,
-                500.0,
-                540.0
+                46,
+                260,
+                500,
+                540
               ],
               "method": "reviewed_figure_crop"
             }
@@ -186,10 +186,10 @@
               "source": "HG7",
               "pdf": 25,
               "bbox": [
-                46.0,
-                246.0,
-                500.0,
-                472.0
+                46,
+                246,
+                500,
+                472
               ],
               "method": "reviewed_figure_crop"
             },
@@ -199,10 +199,10 @@
               "source": "HG7",
               "pdf": 26,
               "bbox": [
-                70.0,
-                54.0,
-                478.0,
-                328.0
+                70,
+                54,
+                478,
+                328
               ],
               "method": "reviewed_figure_crop"
             }
@@ -231,10 +231,10 @@
               "source": "HG7",
               "pdf": 27,
               "bbox": [
-                74.0,
-                54.0,
-                472.0,
-                352.0
+                74,
+                54,
+                472,
+                352
               ],
               "method": "reviewed_figure_crop"
             }
@@ -340,10 +340,10 @@
     "source": "HG7",
     "pdf": 21,
     "bbox": [
-      46.0,
-      426.0,
-      500.0,
-      672.0
+      46,
+      426,
+      500,
+      672
     ],
     "method": "reviewed_figure_crop"
   },

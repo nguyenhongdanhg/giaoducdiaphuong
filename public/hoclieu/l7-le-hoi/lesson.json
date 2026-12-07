@@ -54,10 +54,10 @@
               "source": "HG7",
               "pdf": 28,
               "bbox": [
-                118.0,
-                376.0,
-                432.0,
-                562.0
+                118,
+                376,
+                432,
+                562
               ],
               "method": "reviewed_figure_crop"
             }
@@ -80,7 +80,7 @@
         {
           "id": "long-tong-hoat-dong",
           "type": "p",
-          "text": "Phần lễ chuẩn bị sản vật, hạt giống, nước và cây nêu, sau nghi thức có vạch luống cày đầu năm. Phần hội có ném còn, đẩy gậy, kéo co, đánh yến, đánh quay, thi cày cấy, hát đối đáp. Quan niệm quả còn qua vòng đem may mắn là tín ngưỡng được giới thiệu, không phải quan hệ nhân quả dự báo mùa vụ. Then, Sli, Lượn và trò chơi tạo dịp gặp gỡ, giao lưu.",
+          "text": "Phần lễ diễn ra trên một thửa ruộng, với mâm lễ, cây nêu, quả còn, nước sạch và hạt giống. Sau nghi thức cúng là lễ xuống đồng, vạch luống cày đầu năm. Phần hội có đánh yến, đánh quay, kéo co, đẩy gậy, hát đối đáp, ném còn và thi cày cấy. Theo quan niệm dân gian, quả còn bay qua vòng trên cây nêu gửi gắm ước mong một năm may mắn, bản làng bình yên và mùa màng tốt tươi.",
           "source": "HG7, tr. 29–30"
         },
         {
@@ -94,10 +94,10 @@
               "source": "HG7",
               "pdf": 29,
               "bbox": [
-                78.0,
-                284.0,
-                466.0,
-                542.0
+                78,
+                284,
+                466,
+                542
               ],
               "method": "reviewed_figure_crop"
             },
@@ -107,10 +107,10 @@
               "source": "HG7",
               "pdf": 30,
               "bbox": [
-                46.0,
-                90.0,
-                266.0,
-                252.0
+                46,
+                90,
+                266,
+                252
               ],
               "method": "reviewed_figure_crop"
             },
@@ -120,10 +120,10 @@
               "source": "HG7",
               "pdf": 30,
               "bbox": [
-                282.0,
-                90.0,
-                502.0,
-                252.0
+                282,
+                90,
+                502,
+                252
               ],
               "method": "reviewed_figure_crop"
             }
@@ -158,10 +158,10 @@
               "source": "HG7",
               "pdf": 31,
               "bbox": [
-                116.0,
-                332.0,
-                430.0,
-                540.0
+                116,
+                332,
+                430,
+                540
               ],
               "method": "reviewed_figure_crop"
             }
@@ -202,10 +202,10 @@
               "source": "HG7",
               "pdf": 32,
               "bbox": [
-                249.0,
-                465.0,
-                501.0,
-                619.0
+                249,
+                465,
+                501,
+                619
               ],
               "method": "reviewed_figure_crop"
             },
@@ -215,10 +215,10 @@
               "source": "HG7",
               "pdf": 33,
               "bbox": [
-                96.0,
-                140.0,
-                450.0,
-                390.0
+                96,
+                140,
+                450,
+                390
               ],
               "method": "reviewed_figure_crop"
             },
@@ -228,10 +228,10 @@
               "source": "HG7",
               "pdf": 33,
               "bbox": [
-                96.0,
-                442.0,
-                450.0,
-                684.0
+                96,
+                442,
+                450,
+                684
               ],
               "method": "reviewed_figure_crop"
             }
@@ -343,10 +343,10 @@
     "source": "HG7",
     "pdf": 29,
     "bbox": [
-      78.0,
-      284.0,
-      466.0,
-      542.0
+      78,
+      284,
+      466,
+      542
     ],
     "method": "reviewed_figure_crop"
   },
