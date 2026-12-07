@@ -50,10 +50,10 @@
               "source": "TQ8",
               "pdf": 16,
               "bbox": [
-                135.0,
-                453.0,
-                294.0,
-                556.0
+                135,
+                453,
+                294,
+                556
               ],
               "method": "reviewed_figure_crop"
             },
@@ -63,10 +63,10 @@
               "source": "TQ8",
               "pdf": 16,
               "bbox": [
-                135.0,
-                579.0,
-                294.0,
-                681.0
+                135,
+                579,
+                294,
+                681
               ],
               "method": "reviewed_figure_crop"
             },
@@ -76,10 +76,10 @@
               "source": "TQ8",
               "pdf": 16,
               "bbox": [
-                308.0,
-                453.0,
-                504.0,
-                679.0
+                308,
+                453,
+                504,
+                679
               ],
               "method": "reviewed_figure_crop"
             }
@@ -108,7 +108,7 @@
         {
           "id": "ki-thuat",
           "type": "p",
-          "text": "Dệt, thêu bằng chỉ màu, ghép vải, vẽ hoặc in sáp ong, nhuộm tạo nên những cách trang trí đa dạng. Nguồn nhắc các màu đen, xanh, vàng, đỏ, trắng; không coi đó là giới hạn màu cho mọi trang phục. Hoa văn mô phỏng động vật, cây cối, hình học, cảnh vật và chứa những cách diễn giải văn hoá.",
+          "text": "Người làm trang phục có thể dệt, thêu chỉ màu, ghép vải, nhuộm hoặc vẽ, in sáp ong. Tài liệu nêu năm màu thường gặp là đen, xanh, vàng, đỏ và trắng. Ví dụ, nghệ nhân Mông có thể lấy cảm hứng từ động vật, cây cối và hình ảnh thiên nhiên. Trong các ví dụ của người Dao có hoạ tiết cây thông, quả trám và hình tháp.",
           "source": "TQ8, tr. 14 (PDF17)"
         },
         {
@@ -134,10 +134,10 @@
               "source": "TQ8",
               "pdf": 18,
               "bbox": [
-                92.0,
-                85.0,
-                284.0,
-                235.0
+                92,
+                85,
+                284,
+                235
               ],
               "method": "reviewed_figure_crop"
             },
@@ -147,10 +147,10 @@
               "source": "TQ8",
               "pdf": 18,
               "bbox": [
-                302.0,
-                85.0,
-                493.0,
-                235.0
+                302,
+                85,
+                493,
+                235
               ],
               "method": "reviewed_figure_crop"
             },
@@ -160,10 +160,10 @@
               "source": "TQ8",
               "pdf": 18,
               "bbox": [
-                92.0,
-                254.0,
-                284.0,
-                404.0
+                92,
+                254,
+                284,
+                404
               ],
               "method": "reviewed_figure_crop"
             },
@@ -173,10 +173,10 @@
               "source": "TQ8",
               "pdf": 18,
               "bbox": [
-                302.0,
-                254.0,
-                493.0,
-                404.0
+                302,
+                254,
+                493,
+                404
               ],
               "method": "reviewed_figure_crop"
             }
@@ -232,10 +232,10 @@
               "source": "TQ8",
               "pdf": 19,
               "bbox": [
-                280.0,
-                435.0,
-                371.0,
-                538.0
+                280,
+                435,
+                371,
+                538
               ],
               "method": "reviewed_figure_crop"
             },
@@ -245,10 +245,10 @@
               "source": "TQ8",
               "pdf": 19,
               "bbox": [
-                377.0,
-                435.0,
-                503.0,
-                538.0
+                377,
+                435,
+                503,
+                538
               ],
               "method": "reviewed_figure_crop"
             },
@@ -258,10 +258,10 @@
               "source": "TQ8",
               "pdf": 19,
               "bbox": [
-                280.0,
-                543.0,
-                503.0,
-                656.0
+                280,
+                543,
+                503,
+                656
               ],
               "method": "reviewed_figure_crop"
             }
@@ -296,10 +296,10 @@
               "source": "TQ8",
               "pdf": 20,
               "bbox": [
-                89.0,
-                480.0,
-                290.0,
-                659.0
+                89,
+                480,
+                290,
+                659
               ],
               "method": "reviewed_figure_crop"
             },
@@ -309,10 +309,10 @@
               "source": "TQ8",
               "pdf": 20,
               "bbox": [
-                309.0,
-                479.0,
-                513.0,
-                657.0
+                309,
+                479,
+                513,
+                657
               ],
               "method": "reviewed_figure_crop"
             }
@@ -335,10 +335,10 @@
               "source": "TQ8",
               "pdf": 21,
               "bbox": [
-                86.0,
-                392.0,
-                296.0,
-                518.0
+                86,
+                392,
+                296,
+                518
               ],
               "method": "reviewed_figure_crop"
             },
@@ -348,10 +348,10 @@
               "source": "TQ8",
               "pdf": 21,
               "bbox": [
-                296.0,
-                392.0,
-                495.0,
-                518.0
+                296,
+                392,
+                495,
+                518
               ],
               "method": "reviewed_figure_crop"
             },
@@ -361,10 +361,10 @@
               "source": "TQ8",
               "pdf": 21,
               "bbox": [
-                86.0,
-                518.0,
-                296.0,
-                635.0
+                86,
+                518,
+                296,
+                635
               ],
               "method": "reviewed_figure_crop"
             },
@@ -374,10 +374,10 @@
               "source": "TQ8",
               "pdf": 21,
               "bbox": [
-                296.0,
-                518.0,
-                495.0,
-                635.0
+                296,
+                518,
+                495,
+                635
               ],
               "method": "reviewed_figure_crop"
             }
@@ -412,10 +412,10 @@
               "source": "TQ8",
               "pdf": 23,
               "bbox": [
-                78.0,
-                88.0,
-                210.0,
-                260.0
+                78,
+                88,
+                210,
+                260
               ],
               "method": "reviewed_figure_crop"
             },
@@ -425,10 +425,10 @@
               "source": "TQ8",
               "pdf": 23,
               "bbox": [
-                222.0,
-                88.0,
-                352.0,
-                260.0
+                222,
+                88,
+                352,
+                260
               ],
               "method": "reviewed_figure_crop"
             },
@@ -438,10 +438,10 @@
               "source": "TQ8",
               "pdf": 23,
               "bbox": [
-                374.0,
-                88.0,
-                500.0,
-                260.0
+                374,
+                88,
+                500,
+                260
               ],
               "method": "reviewed_figure_crop"
             },
@@ -451,10 +451,10 @@
               "source": "TQ8",
               "pdf": 23,
               "bbox": [
-                78.0,
-                273.0,
-                264.0,
-                412.0
+                78,
+                273,
+                264,
+                412
               ],
               "method": "reviewed_figure_crop"
             },
@@ -464,10 +464,10 @@
               "source": "TQ8",
               "pdf": 23,
               "bbox": [
-                278.0,
-                273.0,
-                500.0,
-                412.0
+                278,
+                273,
+                500,
+                412
               ],
               "method": "reviewed_figure_crop"
             }
@@ -611,10 +611,10 @@
     "source": "TQ8",
     "pdf": 20,
     "bbox": [
-      89.0,
-      480.0,
-      290.0,
-      659.0
+      89,
+      480,
+      290,
+      659
     ],
     "method": "reviewed_figure_crop"
   },
