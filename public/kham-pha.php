@@ -38,7 +38,7 @@ $post = $id ? (array_column($posts, null, 'id')[$id] ?? null) : null;
 $items = [];
 $festival = ['578','591','773','777','789','796','806'];
 $custom = ['585','793','799','802','810'];
-foreach (civil_catalog()['items'] as $item) {
+foreach (civil_directory_items(civil_catalog()) as $item) {
     $itemId = (string)$item['id'];
     $category = 'hu-tuc';
     if (in_array($itemId, $festival, true)) {
@@ -73,6 +73,7 @@ $legalSource = 'https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684
     .discover-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px}
     .discover-card{display:block;background:white;border:1px solid #cbded4;border-radius:14px;overflow:hidden;color:#176047;text-decoration:none}
     .discover-card img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#e6eee9}
+    .discover-card.discover-outreach img{object-fit:contain}
     .discover-card div{padding:16px}
     .discover-card h2{font-size:19px;margin:0}
     .discover-card p,.discover-card small{color:#526b65}
@@ -166,7 +167,7 @@ $legalSource = 'https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684
       </a>
     <?php endforeach; ?>
     <?php foreach ($items as $item): ?>
-      <a class="discover-card" href="/nep-song-van-minh.php?bai=<?= e($item['id']) ?>&amp;tab=<?= e($key) ?>">
+      <a class="discover-card<?= $key === 'hu-tuc' ? ' discover-outreach' : '' ?>" href="/nep-song-van-minh.php?bai=<?= e($item['id']) ?>&amp;tab=<?= e($key) ?>">
         <?php if (!empty($item['thumbnail']['src'])): ?>
           <img loading="lazy" decoding="async" width="640" height="360" src="<?= e($item['thumbnail']['src']) ?>" alt="">
         <?php endif; ?>
