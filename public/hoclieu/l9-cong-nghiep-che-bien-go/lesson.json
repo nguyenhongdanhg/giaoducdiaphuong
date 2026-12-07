@@ -65,7 +65,7 @@
                 265.1,
                 507.7,
                 517.3,
-                649.0
+                649
               ],
               "method": "reviewed_figure_crop"
             }
@@ -121,7 +121,7 @@
         {
           "id": "hoi-vai-tro",
           "type": "question",
-          "text": "Trình bày vai trò, chọn dữ kiện minh hoạ có năm/phạm vi; phân biệt doanh thu, nộp ngân sách, thu nhập và lượng nguyên liệu, không cộng các đại lượng khác nhau.",
+          "text": "Dựa vào bảng doanh nghiệp, giải thích hai đóng góp của chế biến gỗ đối với vùng nguyên liệu và việc làm. Em có thể dùng ví dụ Giấy An Hoà thu mua nguyên liệu ở nhiều địa phương và Woodsland Tuyên Quang tạo việc làm trong năm 2022. Khi trình bày, ghi rõ đại lượng được dùng là doanh thu, nộp ngân sách, thu nhập, lượng nguyên liệu hay số lao động.",
           "source": "TQ9, tr.57 (PDF58)"
         },
         {
@@ -221,9 +221,9 @@
               "source": "TQ9",
               "pdf": 60,
               "bbox": [
-                54.0,
-                188.0,
-                262.0,
+                54,
+                188,
+                262,
                 330.6
               ],
               "method": "reviewed_figure_crop"
@@ -234,8 +234,8 @@
               "source": "TQ9",
               "pdf": 60,
               "bbox": [
-                273.0,
-                189.0,
+                273,
+                189,
                 483.3,
                 331.4
               ],
@@ -411,10 +411,10 @@
               "source": "TQ9",
               "pdf": 62,
               "bbox": [
-                61.0,
-                468.0,
-                264.0,
-                602.0
+                61,
+                468,
+                264,
+                602
               ],
               "method": "reviewed_figure_crop"
             },
@@ -424,10 +424,10 @@
               "source": "TQ9",
               "pdf": 62,
               "bbox": [
-                282.0,
-                468.0,
-                484.0,
-                602.0
+                282,
+                468,
+                484,
+                602
               ],
               "method": "reviewed_figure_crop"
             }
@@ -661,7 +661,7 @@
       265.1,
       507.7,
       517.3,
-      649.0
+      649
     ],
     "method": "reviewed_figure_crop"
   },

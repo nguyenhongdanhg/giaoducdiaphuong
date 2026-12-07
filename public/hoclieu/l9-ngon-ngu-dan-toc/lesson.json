@@ -76,7 +76,7 @@
         {
           "id": "da-dang",
           "type": "p",
-          "text": "1. Đa ngữ trong đời sống. Cư trú, giao lưu giữa cộng đồng làm xuất hiện nhiều cách nói địa phương và tình huống dùng hơn một ngôn ngữ. Con số 22 dân tộc trong nguồn chỉ phạm vi Tuyên Quang trước sáp nhập, chưa phải kiểm kê toàn tỉnh hiện nay; dân tộc, ngôn ngữ, phương ngữ và chữ viết không phải các khái niệm trùng nhau.",
+          "text": "Ở Tuyên Quang trước sáp nhập, các cộng đồng cùng sinh sống và giao lưu, tạo nên nhiều phương ngữ, thổ ngữ và hoàn cảnh sử dụng hơn một ngôn ngữ. Sách giới thiệu tiếng Việt trong giao tiếp, giáo dục và truyền thông, đồng thời nêu tiếng Tày được sử dụng rộng rãi tại địa bàn khảo sát. Con số 22 dân tộc thuộc phạm vi tỉnh trước sáp nhập. Khi đọc bảng, phân biệt dân tộc, ngôn ngữ, phương ngữ và chữ viết.",
           "source": "TQ9, tr.6–7 (PDF7–8)"
         },
         {
@@ -125,7 +125,7 @@
               "bbox": [
                 122.8,
                 326.4,
-                422.0,
+                422,
                 547.4
               ],
               "method": "reviewed_figure_crop"
@@ -289,7 +289,7 @@
               "source": "TQ9",
               "pdf": 11,
               "bbox": [
-                178.0,
+                178,
                 353.6,
                 502.3,
                 526.3
@@ -397,7 +397,7 @@
               "source": "TQ9",
               "pdf": 14,
               "bbox": [
-                131.0,
+                131,
                 102.5,
                 397.3,
                 304.7

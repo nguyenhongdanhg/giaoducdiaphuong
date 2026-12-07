@@ -52,8 +52,8 @@
               "source": "HG9",
               "pdf": 41,
               "bbox": [
-                314.0,
-                581.0,
+                314,
+                581,
                 499.8,
                 705.4
               ],
@@ -92,10 +92,10 @@
               "source": "HG9",
               "pdf": 42,
               "bbox": [
-                48.0,
-                91.0,
-                503.0,
-                700.0
+                48,
+                91,
+                503,
+                700
               ],
               "method": "reviewed_figure_crop"
             }
@@ -141,7 +141,7 @@
         {
           "id": "hoi-quy-mo",
           "type": "question",
-          "text": "Nhận xét quy mô và biến động gia tăng tự nhiên từ bảng 1; phân biệt phần trăm với phần nghìn, dân số và tỉ lệ.",
+          "text": "Dựa vào bảng 1, nhận xét quy mô dân số và tỉ lệ gia tăng tự nhiên theo các mốc. Sau đó đọc chú giải bản đồ năm 2020 để phân biệt màu nền biểu thị mật độ dân số với cột thể hiện cơ cấu thành thị, nông thôn. Chỉ rõ em dùng bảng hay bản đồ để trả lời từng câu hỏi.",
           "source": "HG9, tr.43"
         },
         {
@@ -244,7 +244,7 @@
               "bbox": [
                 115.5,
                 136.3,
-                433.0,
+                433,
                 338.4
               ],
               "method": "reviewed_figure_crop"
@@ -283,7 +283,7 @@
                 45.4,
                 433.9,
                 269.4,
-                602.0
+                602
               ],
               "method": "reviewed_figure_crop"
             },
