@@ -83,7 +83,7 @@
               "pdf": 77,
               "bbox": [
                 86.5,
-                453.0,
+                453,
                 452.1,
                 658.5
               ],
@@ -126,7 +126,7 @@
         {
           "id": "cao-nguyen-da",
           "type": "p",
-          "text": "1. Cao nguyên đá Đồng Văn. Nguồn ghi diện tích khoảng 2.345 km² trên Quản Bạ, Yên Minh, Đồng Văn, Mèo Vạc trong địa giới huyện cũ; độ cao trung bình 1.000–1.600 m. Núi đá tai mèo, khe sâu hẹp, vách đứng, hang/vườn đá tạo giá trị địa mạo, cảnh quan và du lịch. Sách nêu công nhận 2010; cần phân biệt lịch sử mạng lưới với danh hiệu trong đối chiếu UNESCO bên dưới.",
+          "text": "1. Cao nguyên đá Đồng Văn. Sách nêu diện tích khoảng 2.345 km², trên địa bàn các huyện Quản Bạ, Yên Minh, Đồng Văn và Mèo Vạc trước sắp xếp, với độ cao trung bình 1.000–1.600 m. Địa hình bị chia cắt mạnh, có núi đá tai mèo, thung lũng và khe sâu, vách dựng đứng, hang động và vườn đá. Các đặc điểm này tạo giá trị địa chất, địa mạo và cảnh quan, đồng thời gắn với đa dạng sinh học và du lịch sinh thái. Mốc năm 2010 trong sách được giải thích cùng mốc ghi danh trong phần đối chiếu UNESCO.",
           "source": "HG10, tr.77–78"
         },
         {
@@ -166,7 +166,7 @@
                 56.7,
                 55.5,
                 256.5,
-                204.0
+                204
               ],
               "method": "reviewed_figure_crop"
             },
@@ -215,7 +215,7 @@
               "source": "HG10",
               "pdf": 79,
               "bbox": [
-                283.0,
+                283,
                 234.2,
                 481.9,
                 382.7
@@ -289,7 +289,7 @@
               "source": "HG10",
               "pdf": 81,
               "bbox": [
-                283.0,
+                283,
                 81.4,
                 481.9,
                 345.5
@@ -315,7 +315,7 @@
               "source": "HG10",
               "pdf": 82,
               "bbox": [
-                282.0,
+                282,
                 56.6,
                 481.9,
                 203.8
@@ -600,7 +600,7 @@
               "bbox": [
                 65.6,
                 296.3,
-                265.0,
+                265,
                 431.1
               ],
               "method": "reviewed_figure_crop"
@@ -633,7 +633,7 @@
               "bbox": [
                 270.9,
                 217.2,
-                480.0,
+                480,
                 365.5
               ],
               "method": "reviewed_figure_crop"
@@ -645,7 +645,7 @@
               "pdf": 82,
               "bbox": [
                 59.4,
-                438.0,
+                438,
                 266.3,
                 573.6
               ],
@@ -657,7 +657,7 @@
               "source": "TQ10",
               "pdf": 82,
               "bbox": [
-                271.0,
+                271,
                 436.9,
                 479.1,
                 575.4
@@ -670,7 +670,7 @@
               "source": "TQ10",
               "pdf": 83,
               "bbox": [
-                63.0,
+                63,
                 403.7,
                 263.3,
                 545.7
