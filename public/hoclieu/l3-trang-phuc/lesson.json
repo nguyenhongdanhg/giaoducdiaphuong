@@ -354,7 +354,7 @@
         {
           "id": "gioi-thieu",
           "type": "question",
-          "text": "Chọn một dân tộc để giới thiệu trang phục theo ba mảng: bộ phận; màu/hoa văn; trang sức/phụ kiện.",
+          "text": "Chọn một dân tộc để giới thiệu trang phục theo bốn gợi ý: các bộ phận, màu sắc và hoa văn, trang sức và phụ kiện, dịp sử dụng.",
           "source": "HG3, hoạt động 2 tr. 25; TQ3, hoạt động 2 trang in 40"
         },
         {
@@ -399,7 +399,7 @@
                 535.5,
                 494.46
               ],
-              "caption": "Thêu trang phục truyền thống",
+              "caption": "Hình 13. Người Dao Đỏ thêu trang phục truyền thống tại địa bàn nay thuộc xã Minh Quang, tỉnh Tuyên Quang (trước là xã Phúc Sơn, huyện Lâm Bình).",
               "method": "reviewed_photo_crop"
             }
           ]
@@ -562,5 +562,14 @@
     "Đối chiếu trang PDF trực quan, không xuất bản nguyên OCR.",
     "Câu hỏi mở, sản phẩm và bài nộp do giáo viên nhận xét; không chấm bằng từ khóa.",
     "Giữ riêng cách mô tả vải thô/vải bông/vải lụa của từng nguồn; không sửa thành một chất liệu duy nhất."
+  ],
+  "additional_sources": [
+    {
+      "title": "Nghị quyết 1684/NQ-UBTVQH15",
+      "agency": "Ủy ban Thường vụ Quốc hội",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+      "checked_at": "2026-12-08",
+      "scope": "Điều 1, khoản 3, đối chiếu tên xã trong chú thích Hình 13."
+    }
   ]
 }
