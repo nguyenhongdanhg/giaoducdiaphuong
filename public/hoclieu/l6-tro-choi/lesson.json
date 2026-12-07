@@ -94,7 +94,7 @@
             ],
             [
               "Ô ăn quan",
-              "Bàn mười ô nhỏ, hai ô quan; thường hai người, quân lớn, nhỏ phân biệt. Lần lượt rải và ăn quân theo luật thống nhất; rèn tính toán, ghi nhớ."
+              "Bàn có 10 ô dân và 2 ô quan. Mỗi ô dân đặt 5 quân nhỏ, mỗi ô quan đặt 1 quân lớn. Đến lượt, bốc quân ở một ô dân bên mình rồi rải từng quân sang các ô tiếp theo. Trong biến thể mô tả ở sách, nếu ô ngay sau quân cuối có quân thì bốc tiếp để rải. Nếu ô đó trống và ô kế sau còn quân thì được ăn số quân ở ô kế sau. Thống nhất điều kiện dừng và cách tính thắng trước khi chơi."
             ],
             [
               "Kéo co",
@@ -173,6 +173,15 @@
           "type": "p",
           "text": "Trò chơi vừa là vui chơi vừa có thể gắn nghi lễ; nguồn nêu kéo co truyền thống Tuyên Quang vào danh mục di sản phi vật thể quốc gia năm 2015. Các ví dụ lễ hội, địa bàn trong sách là tư liệu, không tự chuyển vùng huyện cũ sang xã cùng tên.",
           "source": "TQ6, tr. 22"
+        },
+        {
+          "id": "dia-danh-le-hoi-tro-choi",
+          "type": "updated_evidence",
+          "title": "Địa danh lễ hội",
+          "text": "Lễ hội Đầm Mây trong sách thuộc xã Lang Quán, huyện Yên Sơn cũ, nay ở xã Yên Sơn, tỉnh Tuyên Quang. Địa bàn xã Minh Quang cũ, huyện Chiêm Hoá, nơi sách nhắc đến lễ hội đền Bó Cuống, nay thuộc xã Minh Quang, tỉnh Tuyên Quang. Với lễ hội đình Giếng Tanh, sách ghi xã Kim Phú cũ. Địa bàn xã Kim Phú được chia giữa phường Mỹ Lâm và phường Minh Xuân, nên ở đây ghi địa chỉ đến cấp tỉnh Tuyên Quang khi chưa đối chiếu vị trí đình với địa giới mới.",
+          "source_name": "Ủy ban Thường vụ Quốc hội, Nghị quyết 1684/NQ-UBTVQH15, Điều 1, khoản 3, 32, 105 và 106",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "checked_at": "2026-12-07"
         },
         {
           "id": "doc-hieu",
