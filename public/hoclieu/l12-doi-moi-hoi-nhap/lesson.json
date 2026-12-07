@@ -67,7 +67,7 @@
         {
           "id": "thuc-day",
           "type": "question",
-          "text": "Nêu những khó khăn chính trước Đổi mới và phân tích yếu tố thúc đẩy thay đổi ở địa phương.",
+          "text": "Lập trục thời gian từ năm 1979 đến 1989 và đánh dấu năm 1986. Từ tư liệu, trình bày những khó khăn kinh tế – xã hội trước Đổi mới, rồi giải thích vì sao chính sách Đổi mới tạo cơ hội cải thiện sản xuất và đời sống ngay trong giai đoạn địa phương còn chịu ảnh hưởng của cuộc chiến đấu bảo vệ biên giới phía Bắc.",
           "source": "HG12, tr. 15"
         },
         {
@@ -113,7 +113,7 @@
               "source": "HG12",
               "pdf": 16,
               "bbox": [
-                301.0,
+                301,
                 528.7,
                 490.4,
                 667.1
@@ -160,7 +160,7 @@
               "bbox": [
                 291.7,
                 147.2,
-                490.0,
+                490,
                 294.9
               ],
               "method": "reviewed_figure_crop"
