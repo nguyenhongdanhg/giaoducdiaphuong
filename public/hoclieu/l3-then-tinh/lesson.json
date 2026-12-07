@@ -212,7 +212,7 @@
                 267.75,
                 312.38
               ],
-              "caption": "Ảnh tư liệu TQ3, trang PDF 21, hình 1",
+              "caption": "Hình 5. Đàn tính (tính tẩu).",
               "method": "reviewed_photo_crop"
             },
             {
@@ -225,7 +225,7 @@
                 422.45,
                 312.38
               ],
-              "caption": "Ảnh tư liệu TQ3, trang PDF 21, hình 2",
+              "caption": "Hình 6. Chùm xóc nhạc.",
               "method": "reviewed_photo_crop"
             },
             {
@@ -238,7 +238,7 @@
                 303.45,
                 313.22
               ],
-              "caption": "Ảnh tư liệu TQ3, trang PDF 22, hình 1",
+              "caption": "Hình 7. Học sinh học đàn và hát then.",
               "method": "reviewed_photo_crop"
             },
             {
@@ -251,7 +251,7 @@
                 541.45,
                 313.22
               ],
-              "caption": "Ảnh tư liệu TQ3, trang PDF 22, hình 2",
+              "caption": "Hình 8. Học đàn và hát then cùng người hướng dẫn.",
               "method": "reviewed_photo_crop"
             },
             {
@@ -264,7 +264,7 @@
                 303.45,
                 534.32
               ],
-              "caption": "Ảnh tư liệu TQ3, trang PDF 22, hình 3",
+              "caption": "Hình 9. Biểu diễn hát then, tính tẩu.",
               "method": "reviewed_photo_crop"
             },
             {
@@ -277,7 +277,7 @@
                 541.45,
                 534.32
               ],
-              "caption": "Ảnh tư liệu TQ3, trang PDF 22, hình 4",
+              "caption": "Hình 10. Hoạt động trải nghiệm Em yêu làn điệu hát then.",
               "method": "reviewed_photo_crop"
             }
           ]
@@ -526,5 +526,14 @@
     "Bản biên tập để kiểm thử; chưa thay thế nghiệm thu chuyên môn.",
     "Đối chiếu trang PDF trực quan, không xuất bản nguyên OCR.",
     "Câu hỏi mở, sản phẩm và bài nộp do giáo viên nhận xét; không chấm bằng từ khóa."
+  ],
+  "additional_sources": [
+    {
+      "title": "Thực hành Then của người Tày, Nùng, Thái ở Việt Nam",
+      "agency": "UNESCO",
+      "url": "https://ich.unesco.org/en/Decisions/14.COM/10.b.42",
+      "checked_at": "2026-12-07",
+      "scope": "Quyết định ghi danh vào Danh sách Di sản văn hóa phi vật thể đại diện của nhân loại năm 2019."
+    }
   ]
 }
