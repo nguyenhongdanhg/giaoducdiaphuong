@@ -102,7 +102,7 @@
             },
             {
               "path": "assets/tq2-38-3.jpg",
-              "caption": "Học sinh học hát Páo dung tại Trường Tiểu học Thổ Bình; địa danh huyện Lâm Bình trong chú thích nguồn là địa danh trước sáp nhập",
+              "caption": "Học sinh học hát Páo dung tại Trường Tiểu học Thổ Bình. Địa bàn nay thuộc xã Bình An, tỉnh Tuyên Quang (trước là xã Thổ Bình, huyện Lâm Bình).",
               "source": "TQ2",
               "pdf": 38,
               "bbox": [
@@ -238,5 +238,14 @@
     "prompt": "Kể tên hoạt động đã tham gia, điều học được và cảm nhận của em. Nếu chưa tham gia, trao đổi với giáo viên để được giao hoạt động phù hợp; không kể như đã trải nghiệm.",
     "source": "TQ2, tr. 36–38",
     "rubric": "Trình bày trung thực; đúng hoạt động, có cảm nhận riêng; thầy cô nhận xét câu mở."
-  }
+  },
+  "additional_sources": [
+    {
+      "title": "Nghị quyết 1684/NQ-UBTVQH15",
+      "agency": "Ủy ban Thường vụ Quốc hội",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+      "checked_at": "2026-12-07",
+      "scope": "Điều 1, khoản 4, đối chiếu địa bàn nêu trong chú thích ảnh."
+    }
+  ]
 }

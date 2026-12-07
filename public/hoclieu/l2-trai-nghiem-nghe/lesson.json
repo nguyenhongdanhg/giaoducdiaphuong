@@ -121,7 +121,7 @@
             },
             {
               "path": "assets/hg2-37-4.jpg",
-              "caption": "Học sinh Trường Tiểu học Sính Lủng trải nghiệm nghề đan lát của người Cờ Lao; tên trường theo ảnh nguồn",
+              "caption": "Học sinh Trường Tiểu học Sính Lủng trải nghiệm nghề đan lát của người Cờ Lao. Địa bàn nay thuộc xã Sà Phìn, tỉnh Tuyên Quang (trước là xã Sính Lủng, huyện Đồng Văn).",
               "source": "HG2",
               "pdf": 37,
               "bbox": [
@@ -246,5 +246,14 @@
     "prompt": "Giới thiệu nghề đã trải nghiệm, hiểu biết mới, cảm xúc và một việc bảo vệ môi trường làng nghề.",
     "source": "HG2, tr. 35–37",
     "rubric": "Kể đúng trải nghiệm thực tế; nêu điều học được và việc làm phù hợp."
-  }
+  },
+  "additional_sources": [
+    {
+      "title": "Nghị quyết 1684/NQ-UBTVQH15",
+      "agency": "Ủy ban Thường vụ Quốc hội",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+      "checked_at": "2026-12-07",
+      "scope": "Điều 1, khoản 46, đối chiếu địa bàn nêu trong chú thích ảnh."
+    }
+  ]
 }
