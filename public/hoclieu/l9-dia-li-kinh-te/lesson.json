@@ -81,10 +81,10 @@
               "source": "HG9",
               "pdf": 53,
               "bbox": [
-                48.0,
-                93.0,
-                500.0,
-                405.0
+                48,
+                93,
+                500,
+                405
               ],
               "method": "reviewed_figure_crop"
             }
@@ -140,7 +140,7 @@
         {
           "id": "nhan-co-cau",
           "type": "source_note",
-          "text": "Biểu đồ có trục năm 2019 nhưng không thấy nhãn giá trị riêng; không tự nội suy. Tổng các nhãn 2020 là 99,5%, cần niên giám gốc; giữ nguyên số in. Nông nghiệp giảm so đầu kì nhưng không giảm mọi mốc, công nghiệp–xây dựng tăng; dịch vụ lớn nhất trong các nhóm ở mốc có nhãn.",
+          "text": "Dựa vào biểu đồ, so sánh năm 2015 với năm 2020. Tỉ trọng nông, lâm nghiệp và thuỷ sản giảm từ 34,20% xuống 31,18%, còn công nghiệp – xây dựng tăng từ 20,19% lên 22,50%. Dịch vụ chiếm tỉ trọng lớn nhất ở các mốc có nhãn. Trục thời gian có năm 2019 nhưng biểu đồ không ghi nhãn riêng. Tổng bốn nhãn năm 2020 là 99,50%, nên giữ các trị số bản in và đối chiếu niên giám trước khi hiệu chỉnh.",
           "source": "HG9,tr.53"
         },
         {
@@ -675,7 +675,7 @@
               "pdf": 59,
               "bbox": [
                 45.7,
-                535.0,
+                535,
                 265.1,
                 690.6
               ],
@@ -689,7 +689,7 @@
               "bbox": [
                 274.9,
                 535.7,
-                501.0,
+                501,
                 689.9
               ],
               "method": "reviewed_figure_crop"

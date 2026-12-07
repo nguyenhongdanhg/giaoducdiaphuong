@@ -49,7 +49,7 @@
               "pdf": 15,
               "bbox": [
                 58.8,
-                403.0,
+                403,
                 264.2,
                 534.1
               ],
@@ -62,9 +62,9 @@
               "pdf": 15,
               "bbox": [
                 290.1,
-                398.0,
+                398,
                 488.8,
-                535.0
+                535
               ],
               "method": "reviewed_figure_crop"
             }
@@ -124,7 +124,7 @@
         {
           "id": "danh-muc-pham-vi",
           "type": "source_note",
-          "text": "Các ví dụ là danh mục chọn trong sách; không kết luận mọi tập quán, mọi bản diễn hay mọi địa điểm đều có cùng danh hiệu. Địa bàn huyện trong danh mục gốc là trước sáp nhập; danh mục pháp lí cần kiểm tra tên, quyết định và phạm vi riêng. “Lễ” và “hội” thay đổi theo từng di sản, không áp một lịch chung cho tất cả.",
+          "text": "Tài liệu nêu ví dụ ở từng nhóm: lễ hội Lồng tông và các lễ hội đền; nghệ thuật trình diễn như Páo dung, Then, Soọng cô và Sình ca; tập quán, tín ngưỡng như Cấp sắc và Đại Phan; tri thức dân gian như trang trí hoa văn trên trang phục. Một số di sản được sách xếp vào nhiều loại hình, chẳng hạn tri thức và tập quán trồng lúa nước của người Tày. Khi tra cứu danh hiệu, hãy kiểm tra tên, quyết định và phạm vi ghi danh của từng di sản.",
           "source": "TQ9, tr.15–16 (PDF16–17)"
         },
         {
@@ -237,9 +237,9 @@
               "pdf": 19,
               "bbox": [
                 274.5,
-                158.0,
-                491.0,
-                296.0
+                158,
+                491,
+                296
               ],
               "method": "reviewed_figure_crop"
             }
@@ -280,7 +280,7 @@
                 240.3,
                 299.7,
                 489.4,
-                467.0
+                467
               ],
               "method": "reviewed_figure_crop"
             }
@@ -486,9 +486,9 @@
     "pdf": 19,
     "bbox": [
       274.5,
-      158.0,
-      491.0,
-      296.0
+      158,
+      491,
+      296
     ],
     "method": "reviewed_figure_crop"
   },

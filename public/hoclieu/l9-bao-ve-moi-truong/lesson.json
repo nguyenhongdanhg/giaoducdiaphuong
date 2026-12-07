@@ -51,7 +51,7 @@
               "bbox": [
                 51.1,
                 476.5,
-                265.0,
+                265,
                 613.5
               ],
               "method": "reviewed_figure_crop"
@@ -62,7 +62,7 @@
               "source": "TQ9",
               "pdf": 77,
               "bbox": [
-                275.0,
+                275,
                 479.5,
                 498.8,
                 632.5
@@ -74,7 +74,7 @@
         {
           "id": "quan-sat",
           "type": "question",
-          "text": "Nhận xét môi trường trong hình; kể điều quan sát trên đường đi học. Phân biệt dấu hiệu nhìn thấy với kết luận cần quan trắc; không đi vào điểm rác/nước bẩn để lấy mẫu.",
+          "text": "Quan sát bốn ảnh về kênh mương, rác từ vỏ thuốc bảo vệ thực vật, khói bụi giao thông và tiếng ồn. Nêu dấu hiệu mà ảnh thể hiện, rồi đề xuất thông tin cần thu thập để kiểm tra mức độ tác động. Em có thể dùng một quan sát trên đường đi học làm ví dụ mà không cần lấy mẫu hoặc tiếp xúc chất thải.",
           "source": "TQ9, tr.76 (PDF77)"
         }
       ]
@@ -104,8 +104,8 @@
               "bbox": [
                 60.1,
                 245.4,
-                263.0,
-                394.0
+                263,
+                394
               ],
               "method": "reviewed_figure_crop"
             },
@@ -115,7 +115,7 @@
               "source": "TQ9",
               "pdf": 78,
               "bbox": [
-                281.0,
+                281,
                 245.6,
                 497.7,
                 396.2
@@ -130,8 +130,8 @@
               "bbox": [
                 57.7,
                 432.5,
-                263.0,
-                581.0
+                263,
+                581
               ],
               "method": "reviewed_figure_crop"
             },
@@ -141,10 +141,10 @@
               "source": "TQ9",
               "pdf": 78,
               "bbox": [
-                281.0,
+                281,
                 432.5,
-                497.0,
-                582.0
+                497,
+                582
               ],
               "method": "reviewed_figure_crop"
             }
@@ -217,10 +217,10 @@
               "source": "TQ9",
               "pdf": 80,
               "bbox": [
-                54.0,
-                477.0,
-                258.0,
-                619.0
+                54,
+                477,
+                258,
+                619
               ],
               "method": "reviewed_figure_crop"
             },
@@ -230,10 +230,10 @@
               "source": "TQ9",
               "pdf": 80,
               "bbox": [
-                272.0,
-                477.0,
-                475.0,
-                619.0
+                272,
+                477,
+                475,
+                619
               ],
               "method": "reviewed_figure_crop"
             },
@@ -256,9 +256,9 @@
               "source": "TQ9",
               "pdf": 81,
               "bbox": [
-                287.0,
+                287,
                 57.7,
-                490.0,
+                490,
                 204.1
               ],
               "method": "reviewed_figure_crop"
@@ -271,7 +271,7 @@
               "bbox": [
                 65.1,
                 239.9,
-                273.0,
+                273,
                 383.9
               ],
               "method": "reviewed_figure_crop"
@@ -295,9 +295,9 @@
               "source": "TQ9",
               "pdf": 81,
               "bbox": [
-                65.0,
+                65,
                 432.3,
-                268.0,
+                268,
                 574.5
               ],
               "method": "reviewed_figure_crop"
@@ -308,9 +308,9 @@
               "source": "TQ9",
               "pdf": 81,
               "bbox": [
-                287.0,
-                432.0,
-                490.0,
+                287,
+                432,
+                490,
                 574.5
               ],
               "method": "reviewed_figure_crop"
@@ -441,7 +441,7 @@
               "source": "TQ9",
               "pdf": 84,
               "bbox": [
-                132.0,
+                132,
                 245.4,
                 406.9,
                 432.1
@@ -586,10 +586,10 @@
     "source": "TQ9",
     "pdf": 80,
     "bbox": [
-      54.0,
-      477.0,
-      258.0,
-      619.0
+      54,
+      477,
+      258,
+      619
     ],
     "method": "reviewed_figure_crop"
   },

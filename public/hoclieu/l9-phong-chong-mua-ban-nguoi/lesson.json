@@ -125,7 +125,7 @@
         {
           "id": "bien-phap-nguon",
           "type": "p",
-          "text": "2. Biện pháp trong tư liệu: điều tra, đấu tranh và giải cứu; tiếp nhận, bảo vệ, hỗ trợ tái hoà nhập; phối hợp Tổ chức Trẻ em Rồng Xanh (BDCF); truyền thông pháp luật; tự quản thôn bản; hợp tác lực lượng công an, biên phòng hai bên biên giới; hỗ trợ kinh tế, giảm nghèo tại vùng khó khăn. Tên tổ chức, cơ chế và kết quả giữ theo giai đoạn nguồn, không xác nhận mọi dự án còn hoạt động.",
+          "text": "Tư liệu mô tả việc điều tra, giải cứu, tiếp nhận, bảo vệ và hỗ trợ người bị hại trở về cộng đồng. Các biện pháp khác gồm truyền thông pháp luật, phối hợp với Tổ chức Trẻ em Rồng Xanh, tổ chức tự quản tại thôn bản, phối hợp lực lượng biên phòng và hỗ trợ sinh kế ở địa bàn khó khăn. Khi thảo luận, phân biệt việc cần cơ quan chuyên trách thực hiện với việc học sinh có thể làm, như báo cho người lớn đáng tin cậy khi nhận thấy nguy cơ.",
           "source": "HG9, tr.80–81"
         },
         {
@@ -147,7 +147,7 @@
               "bbox": [
                 44.3,
                 126.4,
-                260.0,
+                260,
                 303.7
               ],
               "method": "reviewed_figure_crop"
@@ -158,7 +158,7 @@
               "source": "HG9",
               "pdf": 81,
               "bbox": [
-                281.0,
+                281,
                 126.4,
                 501.3,
                 304.2
@@ -352,7 +352,7 @@
     "bbox": [
       44.3,
       126.4,
-      260.0,
+      260,
       303.7
     ],
     "method": "reviewed_figure_crop"

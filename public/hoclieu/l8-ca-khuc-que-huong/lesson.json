@@ -54,10 +54,10 @@
               "source": "HG8",
               "pdf": 18,
               "bbox": [
-                113.0,
-                492.0,
-                435.0,
-                699.0
+                113,
+                492,
+                435,
+                699
               ],
               "method": "reviewed_figure_crop"
             }
@@ -80,7 +80,7 @@
         {
           "id": "thanh-phuc",
           "type": "p",
-          "text": "Thanh Phúc không sinh tại Hà Giang nhưng gắn bó từ trẻ. Hà Giang quê tôi được nguồn giới thiệu với lời ca giản dị, giai điệu trong sáng, tha thiết, âm hưởng dân gian; như lời mời đến thăm, bộc lộ tình yêu, tự hào và sự gắn bó xuôi – ngược. Sách ghi bài từng được chọn làm nhạc hiệu Đài Phát thanh và Truyền hình Hà Giang; đây là thông tin theo thời điểm nguồn, không xác nhận nhạc hiệu cơ quan hiện nay.",
+          "text": "Nhạc sĩ Thanh Phúc không sinh tại Hà Giang nhưng đã gắn bó với nơi đây từ khi còn trẻ. Sách giới thiệu Hà Giang quê tôi bằng lời ca giản dị, giai điệu trong sáng, tha thiết và mang âm hưởng dân gian. Phần mở đầu gợi lời mời đến thăm quê hương, còn phần kết bộc lộ tình yêu và niềm tự hào của người nhạc sĩ. Theo tư liệu, ca khúc từng được chọn làm nhạc hiệu của Đài Phát thanh và Truyền hình Hà Giang.",
           "source": "HG8, tr. 19–20"
         },
         {
@@ -118,10 +118,10 @@
               "source": "HG8",
               "pdf": 21,
               "bbox": [
-                44.0,
-                195.0,
-                501.0,
-                452.0
+                44,
+                195,
+                501,
+                452
               ],
               "method": "reviewed_figure_crop"
             }
@@ -162,10 +162,10 @@
               "source": "HG8",
               "pdf": 22,
               "bbox": [
-                75.0,
-                78.0,
-                474.0,
-                256.0
+                75,
+                78,
+                474,
+                256
               ],
               "method": "reviewed_figure_crop"
             }
@@ -194,10 +194,10 @@
               "source": "HG8",
               "pdf": 22,
               "bbox": [
-                269.0,
-                505.0,
-                502.0,
-                639.0
+                269,
+                505,
+                502,
+                639
               ],
               "method": "reviewed_figure_crop"
             }
@@ -226,10 +226,10 @@
               "source": "HG8",
               "pdf": 23,
               "bbox": [
-                104.0,
-                137.0,
-                441.0,
-                343.0
+                104,
+                137,
+                441,
+                343
               ],
               "method": "reviewed_figure_crop"
             }
@@ -258,10 +258,10 @@
               "source": "HG8",
               "pdf": 23,
               "bbox": [
-                104.0,
-                519.0,
-                441.0,
-                699.0
+                104,
+                519,
+                441,
+                699
               ],
               "method": "reviewed_figure_crop"
             }
@@ -398,10 +398,10 @@
     "source": "HG8",
     "pdf": 18,
     "bbox": [
-      113.0,
-      492.0,
-      435.0,
-      699.0
+      113,
+      492,
+      435,
+      699
     ],
     "method": "reviewed_figure_crop"
   },

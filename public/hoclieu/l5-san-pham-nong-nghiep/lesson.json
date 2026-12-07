@@ -139,7 +139,7 @@
         {
           "id": "cam-sanh",
           "type": "p",
-          "text": "Cam sành có quả tròn hơi dẹt, vỏ sần, cùi tương đối dày, tép mọng nước, vị ngọt pha chua. Nguồn mô tả thời gian chín từ tháng 12 đến tháng 2 năm sau; mùa thu hoạch thực tế cần hỏi cơ sở sản xuất. Quan sát để phân biệt với cam Vinh, không kết luận giống chỉ từ màu ảnh.",
+          "text": "Cam sành trong tư liệu có quả tròn hơi dẹt, vỏ sần và cùi dày. Khi chín, vỏ có màu vàng cam, tép vàng đỏ, mọng nước, vị ngọt pha chua và có mùi thơm nhẹ. Sách ghi thời gian cam chín từ tháng 12 đến tháng 2 năm sau. Khi so sánh với cam Vinh, em hãy quan sát cả hình dáng và bề mặt vỏ.",
           "source": "HG5, tr. 31"
         },
         {
@@ -384,10 +384,10 @@
               "source": "HG5",
               "pdf": 36,
               "bbox": [
-                41.0,
-                140.0,
-                258.0,
-                249.0
+                41,
+                140,
+                258,
+                249
               ],
               "method": "reviewed_figure_crop"
             },
@@ -397,10 +397,10 @@
               "source": "HG5",
               "pdf": 36,
               "bbox": [
-                307.0,
-                162.0,
-                468.0,
-                245.0
+                307,
+                162,
+                468,
+                245
               ],
               "method": "reviewed_figure_crop"
             },
@@ -410,10 +410,10 @@
               "source": "HG5",
               "pdf": 36,
               "bbox": [
-                86.0,
-                503.0,
-                470.0,
-                688.0
+                86,
+                503,
+                470,
+                688
               ],
               "method": "reviewed_figure_crop"
             }

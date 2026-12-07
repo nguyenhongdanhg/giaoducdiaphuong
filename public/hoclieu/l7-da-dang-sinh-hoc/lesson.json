@@ -56,10 +56,10 @@
               "source": "HG7",
               "pdf": 66,
               "bbox": [
-                46.0,
-                396.0,
-                326.0,
-                558.0
+                46,
+                396,
+                326,
+                558
               ],
               "method": "reviewed_figure_crop"
             }
@@ -111,7 +111,7 @@
         {
           "id": "thuc-vat",
           "type": "p",
-          "text": "Nguồn giới thiệu sa mộc dầu, thông, pơ mu, bách, nghiến, trai lí, cây thuốc và lan; ước khoảng 1 500 loài thực vật có mạch theo tư liệu quy hoạch đến 2020. Những con số, nhóm phân loại cũ, tỷ lệ so cả nước và tính đặc hữu cần nguồn điều tra tương ứng, không coi là kiểm kê năm hiện tại.",
+          "text": "Sách giới thiệu sa mộc dầu, pơ mu, bách, nghiến, trai lí, cây thuốc và lan. Tại khu vực Du Già, sách nêu hơn 100 loài thực vật và dẫn ví dụ về lan hài để minh hoạ giá trị bảo tồn. Con số khoảng 1.500 loài thực vật có mạch ở Hà Giang là ước tính theo tài liệu quy hoạch đến năm 2020, thuộc phạm vi Hà Giang trước sáp nhập.",
           "source": "HG7, tr. 67–68,70–71"
         },
         {
@@ -125,10 +125,10 @@
               "source": "HG7",
               "pdf": 68,
               "bbox": [
-                46.0,
-                142.0,
-                264.0,
-                294.0
+                46,
+                142,
+                264,
+                294
               ],
               "method": "reviewed_figure_crop"
             },
@@ -138,10 +138,10 @@
               "source": "HG7",
               "pdf": 68,
               "bbox": [
-                282.0,
-                142.0,
-                502.0,
-                294.0
+                282,
+                142,
+                502,
+                294
               ],
               "method": "reviewed_figure_crop"
             },
@@ -151,10 +151,10 @@
               "source": "HG7",
               "pdf": 71,
               "bbox": [
-                118.0,
-                140.0,
-                432.0,
-                318.0
+                118,
+                140,
+                432,
+                318
               ],
               "method": "reviewed_figure_crop"
             }
@@ -186,10 +186,10 @@
               "source": "HG7",
               "pdf": 68,
               "bbox": [
-                104.0,
-                514.0,
-                444.0,
-                690.0
+                104,
+                514,
+                444,
+                690
               ],
               "method": "reviewed_figure_crop"
             },
@@ -199,10 +199,10 @@
               "source": "HG7",
               "pdf": 69,
               "bbox": [
-                132.0,
-                54.0,
-                414.0,
-                260.0
+                132,
+                54,
+                414,
+                260
               ],
               "method": "reviewed_figure_crop"
             },
@@ -212,10 +212,10 @@
               "source": "HG7",
               "pdf": 71,
               "bbox": [
-                132.0,
-                508.0,
-                392.0,
-                682.0
+                132,
+                508,
+                392,
+                682
               ],
               "method": "reviewed_figure_crop"
             },
@@ -225,10 +225,10 @@
               "source": "HG7",
               "pdf": 72,
               "bbox": [
-                74.0,
-                132.0,
-                238.0,
-                284.0
+                74,
+                132,
+                238,
+                284
               ],
               "method": "reviewed_figure_crop"
             },
@@ -238,10 +238,10 @@
               "source": "HG7",
               "pdf": 72,
               "bbox": [
-                46.0,
-                356.0,
-                270.0,
-                500.0
+                46,
+                356,
+                270,
+                500
               ],
               "method": "reviewed_figure_crop"
             },
@@ -251,10 +251,10 @@
               "source": "HG7",
               "pdf": 72,
               "bbox": [
-                46.0,
-                564.0,
-                270.0,
-                708.0
+                46,
+                564,
+                270,
+                708
               ],
               "method": "reviewed_figure_crop"
             }
@@ -289,10 +289,10 @@
               "source": "HG7",
               "pdf": 70,
               "bbox": [
-                60.0,
-                55.0,
-                489.0,
-                325.0
+                60,
+                55,
+                489,
+                325
               ],
               "method": "reviewed_figure_crop"
             }
@@ -354,10 +354,10 @@
               "source": "HG7",
               "pdf": 73,
               "bbox": [
-                46.0,
-                422.0,
-                264.0,
-                580.0
+                46,
+                422,
+                264,
+                580
               ],
               "method": "reviewed_figure_crop"
             },
@@ -367,10 +367,10 @@
               "source": "HG7",
               "pdf": 73,
               "bbox": [
-                282.0,
-                422.0,
-                502.0,
-                580.0
+                282,
+                422,
+                502,
+                580
               ],
               "method": "reviewed_figure_crop"
             }
@@ -462,10 +462,10 @@
     "source": "HG7",
     "pdf": 68,
     "bbox": [
-      104.0,
-      514.0,
-      444.0,
-      690.0
+      104,
+      514,
+      444,
+      690
     ],
     "method": "reviewed_figure_crop"
   },

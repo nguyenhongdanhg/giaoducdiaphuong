@@ -107,7 +107,7 @@
         {
           "id": "doc-bang",
           "type": "source_note",
-          "text": "Bảng phản ánh số được báo cáo trong phạm vi nguồn, không xác định toàn bộ vụ thực tế hoặc hiện trạng tỉnh mới. Số vụ tăng qua các dòng, nhưng số người nam và học sinh có nguy cơ không tăng liên tục; không lặp nhận xét “mọi chỉ tiêu đều gia tăng”. Số 0 không chứng minh không từng có bạo lực ngoài phạm vi ghi nhận.",
+          "text": "Đọc số liệu do Sở GDĐT Hà Giang báo cáo cho các năm học 2017–2018 đến 2021–2022. Chẳng hạn, số vụ ghi nhận lần lượt là 0, 1, 5, 8 và 15. Hãy so sánh với cột số học sinh có nguy cơ để tìm năm chỉ tiêu này giảm dù số vụ tăng. Số liệu phản ánh các trường hợp được báo cáo ở thời điểm đó.",
           "source": "HG7, tr. 51"
         },
         {
@@ -139,10 +139,10 @@
               "source": "HG7",
               "pdf": 52,
               "bbox": [
-                46.0,
-                520.0,
-                258.0,
-                664.0
+                46,
+                520,
+                258,
+                664
               ],
               "method": "reviewed_figure_crop"
             },
@@ -152,10 +152,10 @@
               "source": "HG7",
               "pdf": 52,
               "bbox": [
-                276.0,
-                520.0,
-                502.0,
-                664.0
+                276,
+                520,
+                502,
+                664
               ],
               "method": "reviewed_figure_crop"
             },
@@ -165,10 +165,10 @@
               "source": "HG7",
               "pdf": 53,
               "bbox": [
-                46.0,
-                58.0,
-                258.0,
-                268.0
+                46,
+                58,
+                258,
+                268
               ],
               "method": "reviewed_figure_crop"
             },
@@ -178,10 +178,10 @@
               "source": "HG7",
               "pdf": 53,
               "bbox": [
-                274.0,
-                58.0,
-                502.0,
-                268.0
+                274,
+                58,
+                502,
+                268
               ],
               "method": "reviewed_figure_crop"
             }
@@ -312,10 +312,10 @@
     "source": "HG7",
     "pdf": 52,
     "bbox": [
-      46.0,
-      520.0,
-      258.0,
-      664.0
+      46,
+      520,
+      258,
+      664
     ],
     "method": "reviewed_figure_crop"
   },

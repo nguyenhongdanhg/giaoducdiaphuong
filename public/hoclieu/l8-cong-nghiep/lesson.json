@@ -97,7 +97,7 @@
         {
           "id": "doc-dieu-kien",
           "type": "question",
-          "text": "Nêu điều kiện phát triển công nghiệp; chọn một ngành, giải thích vai trò của vị trí, nguyên liệu, lao động, hạ tầng, thị trường và khó khăn, không đồng nhất tiềm năng với kết quả.",
+          "text": "Chọn một ngành để giải thích vai trò của nguyên liệu, lao động, hạ tầng và thị trường. Ví dụ, sách nêu nguồn gỗ phục vụ chế biến, còn sông suối dốc và dòng chảy mạnh vào mùa lũ là điều kiện được xem xét khi đánh giá tiềm năng thuỷ điện. Phân tích cả thuận lợi và khó khăn, như vận chuyển ở địa bàn nội địa xa cảng và cửa khẩu.",
           "source": "TQ8, tr. 54 (PDF57)"
         },
         {
@@ -117,10 +117,10 @@
               "source": "TQ8",
               "pdf": 58,
               "bbox": [
-                106.0,
-                114.0,
-                496.0,
-                316.0
+                106,
+                114,
+                496,
+                316
               ],
               "method": "reviewed_figure_crop"
             }
@@ -168,10 +168,10 @@
               "source": "TQ8",
               "pdf": 58,
               "bbox": [
-                90.0,
-                453.0,
-                518.0,
-                638.0
+                90,
+                453,
+                518,
+                638
               ],
               "method": "reviewed_figure_crop"
             }
@@ -227,10 +227,10 @@
               "source": "TQ8",
               "pdf": 59,
               "bbox": [
-                151.0,
-                54.0,
-                417.0,
-                233.0
+                151,
+                54,
+                417,
+                233
               ],
               "method": "reviewed_figure_crop"
             },
@@ -240,10 +240,10 @@
               "source": "TQ8",
               "pdf": 60,
               "bbox": [
-                203.0,
-                132.0,
-                407.0,
-                275.0
+                203,
+                132,
+                407,
+                275
               ],
               "method": "reviewed_figure_crop"
             },
@@ -253,10 +253,10 @@
               "source": "TQ8",
               "pdf": 60,
               "bbox": [
-                203.0,
-                322.0,
-                407.0,
-                465.0
+                203,
+                322,
+                407,
+                465
               ],
               "method": "reviewed_figure_crop"
             }
@@ -373,10 +373,10 @@
               "source": "TQ8",
               "pdf": 61,
               "bbox": [
-                53.0,
-                84.0,
-                513.0,
-                679.0
+                53,
+                84,
+                513,
+                679
               ],
               "method": "reviewed_figure_crop"
             }
@@ -514,10 +514,10 @@
     "source": "TQ8",
     "pdf": 59,
     "bbox": [
-      151.0,
-      54.0,
-      417.0,
-      233.0
+      151,
+      54,
+      417,
+      233
     ],
     "method": "reviewed_figure_crop"
   },

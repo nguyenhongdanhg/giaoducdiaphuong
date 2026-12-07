@@ -64,7 +64,7 @@
         {
           "id": "dia-hinh-chung",
           "type": "p",
-          "text": "Địa hình đa dạng, núi chiếm ưu thế, bị sông suối chia cắt, phần lớn thấp từ bắc – tây bắc xuống nam – đông nam. Núi đá, núi đất chuyển tiếp sang đồi và trũng giữa núi. Nguồn nêu Tây Côn Lĩnh2419 m, Kiều Liêu Ti2402 m, Pu Tha La2276 m; diện tích dốc từ 25° chiếm72,48%. Đây là trị số nguồn, chưa đối chiếu đo đạc, không làm trắc nghiệm số chính xác.",
+          "text": "Ở địa bàn Hà Giang trước sáp nhập, núi chiếm ưu thế và mạng lưới sông suối chia cắt địa hình mạnh. Phần lớn địa hình thấp dần từ bắc – tây bắc xuống nam – đông nam, chuyển tiếp từ núi đá, núi đất sang đồi và trũng giữa núi. Sách đặt vùng cao tập trung ở phía bắc và tây bắc, nêu các đỉnh Tây Côn Lĩnh (2.419 m), Kiều Liêu Ti (2.402 m), Pu Tha La (2.276 m) và cho biết diện tích dốc từ 25° chiếm 72,48%. Các trị số này được ghi theo tài liệu nguồn.",
           "source": "HG8, tr. 26"
         },
         {
@@ -78,10 +78,10 @@
               "source": "HG8",
               "pdf": 27,
               "bbox": [
-                24.0,
-                52.0,
-                517.0,
-                705.0
+                24,
+                52,
+                517,
+                705
               ],
               "method": "reviewed_figure_crop"
             }
@@ -137,10 +137,10 @@
               "source": "HG8",
               "pdf": 28,
               "bbox": [
-                76.0,
-                315.0,
-                473.0,
-                537.0
+                76,
+                315,
+                473,
+                537
               ],
               "method": "reviewed_figure_crop"
             },
@@ -150,10 +150,10 @@
               "source": "HG8",
               "pdf": 29,
               "bbox": [
-                123.0,
-                53.0,
-                424.0,
-                240.0
+                123,
+                53,
+                424,
+                240
               ],
               "method": "reviewed_figure_crop"
             }
@@ -244,10 +244,10 @@
               "source": "HG8",
               "pdf": 30,
               "bbox": [
-                96.0,
-                491.0,
-                454.0,
-                699.0
+                96,
+                491,
+                454,
+                699
               ],
               "method": "reviewed_figure_crop"
             },
@@ -257,10 +257,10 @@
               "source": "HG8",
               "pdf": 31,
               "bbox": [
-                60.0,
-                309.0,
-                486.0,
-                519.0
+                60,
+                309,
+                486,
+                519
               ],
               "method": "reviewed_figure_crop"
             }
@@ -363,10 +363,10 @@
               "source": "HG8",
               "pdf": 33,
               "bbox": [
-                61.0,
-                18.0,
-                500.0,
-                287.0
+                61,
+                18,
+                500,
+                287
               ],
               "method": "reviewed_figure_crop"
             }
@@ -428,10 +428,10 @@
               "source": "HG8",
               "pdf": 34,
               "bbox": [
-                117.0,
-                187.0,
-                433.0,
-                392.0
+                117,
+                187,
+                433,
+                392
               ],
               "method": "reviewed_figure_crop"
             }
@@ -466,10 +466,10 @@
               "source": "HG8",
               "pdf": 35,
               "bbox": [
-                132.0,
-                234.0,
-                413.0,
-                445.0
+                132,
+                234,
+                413,
+                445
               ],
               "method": "reviewed_figure_crop"
             }
@@ -623,10 +623,10 @@
     "source": "HG8",
     "pdf": 28,
     "bbox": [
-      76.0,
-      315.0,
-      473.0,
-      537.0
+      76,
+      315,
+      473,
+      537
     ],
     "method": "reviewed_figure_crop"
   },

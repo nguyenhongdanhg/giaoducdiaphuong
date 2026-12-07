@@ -112,7 +112,7 @@
         {
           "id": "sinh-hoc",
           "type": "p",
-          "text": "Thảm rừng tạo nơi sống cho nhiều loài, nguồn giới thiệu voọc mũi hếch và các loài cần bảo vệ. Số loài thú, chim, bò sát, lưỡng cư, bướm, dơi được nêu là dữ liệu nguồn, các nhóm có thể bao hàm nhau; không cộng số dơi vào số thú để tạo tổng mới.",
+          "text": "Rừng nguyên sinh Na Hang – Lâm Bình là nơi sống của nhiều loài thực vật và động vật. Theo tư liệu trong sách, các nhà khoa học đã xác định hơn 2.000 loài thực vật, trong đó có những loài được ghi trong Sách đỏ Việt Nam. Voọc mũi hếch là một ví dụ về động vật quý hiếm ở khu bảo tồn. Khi đọc số liệu, chú ý dơi thuộc nhóm thú.",
           "source": "TQ5, tr. 11–12"
         },
         {
@@ -185,7 +185,7 @@
               "pdf": 15,
               "bbox": [
                 344.76,
-                102.0,
+                102,
                 548.76,
                 389.64
               ],
@@ -210,8 +210,8 @@
               "source": "TQ5",
               "pdf": 16,
               "bbox": [
-                255.0,
-                102.0,
+                255,
+                102,
                 497.76,
                 271.32
               ],

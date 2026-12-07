@@ -206,7 +206,7 @@
         {
           "id": "vai-tro-vi-tri-hg",
           "type": "question",
-          "text": "Dựa bản đồ và mục1, phân tích thế mạnh/hạn chế vị trí với kinh tế–xã hội, phân biệt giao lưu/biên giới với khó khăn tiếp cận. Ghi bản đồ địa giới cũ.",
+          "text": "Dựa vào lược đồ và mục 1, giải thích vai trò của quốc lộ 2 và cửa khẩu Thanh Thuỷ đối với giao lưu, vận chuyển hàng hoá và phát triển kinh tế. Từ cùng nguồn, nêu một khó khăn về kết nối ở địa bàn miền núi. Khi dẫn tên tỉnh tiếp giáp và cửa khẩu, ghi rõ phạm vi địa giới của bản đồ.",
           "source": "HG10, tr.37–38"
         },
         {
@@ -248,7 +248,7 @@
               "pdf": 35,
               "bbox": [
                 49.2,
-                84.0,
+                84,
                 489.5,
                 665.8
               ],
@@ -331,7 +331,7 @@
               "bbox": [
                 75.1,
                 56.7,
-                464.0,
+                464,
                 315.9
               ],
               "method": "reviewed_figure_crop"
@@ -391,7 +391,7 @@
                 91.4,
                 310.7,
                 446.4,
-                556.0
+                556
               ],
               "method": "reviewed_figure_crop"
             },
@@ -441,7 +441,7 @@
               "pdf": 38,
               "bbox": [
                 55.4,
-                326.0,
+                326,
                 483.1,
                 553.2
               ],
@@ -535,7 +535,7 @@
               "pdf": 40,
               "bbox": [
                 56.7,
-                85.0,
+                85,
                 481.9,
                 273.3
               ],
@@ -547,7 +547,7 @@
               "source": "TQ10",
               "pdf": 40,
               "bbox": [
-                144.0,
+                144,
                 514.6,
                 414.7,
                 695.1
@@ -782,8 +782,8 @@
               "pdf": 45,
               "bbox": [
                 57.1,
-                85.0,
-                264.0,
+                85,
+                264,
                 226.6
               ],
               "method": "reviewed_figure_crop"

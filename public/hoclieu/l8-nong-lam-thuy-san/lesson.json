@@ -97,7 +97,7 @@
         {
           "id": "nhan-to-xa-hoi",
           "type": "p",
-          "text": "Nguồn nhấn lao động, kinh nghiệm nhiều cộng đồng, cơ giới hoá, kênh mương, giống, tiến bộ kĩ thuật, thị trường và liên kết. Đoạn nói cơ cấu tuổi15–64, dân số, chất lượng lao động là mô tả nguồn thiếu bảng kì cụ thể, không phải dân số hiện nay. Các nhóm hỗ trợ giống, hạ tầng, đào tạo, chế biến, vốn, hợp tác xã, môi trường được giữ như nội dung lịch sử chính sách, không là cam kết đang có trợ cấp hoặc hướng dẫn vay.",
+          "text": "Tư liệu nêu lao động có kinh nghiệm sản xuất, cơ giới hoá và hệ thống kênh mương là những điều kiện phát triển nông, lâm nghiệp và thuỷ sản. Sách mô tả cơ giới hoá từ làm đất, gieo hạt đến chăm sóc và thu hoạch. Các chính sách được giới thiệu gồm hỗ trợ giống, hạ tầng nông thôn, đào tạo, chế biến nông sản, vốn, bảo vệ môi trường và phát triển hợp tác xã, liên kết sản xuất. Đây là các nhóm chính sách trong bối cảnh tài liệu.",
           "source": "TQ8, tr. 42–43 (PDF45–46)"
         },
         {
@@ -193,10 +193,10 @@
               "source": "TQ8",
               "pdf": 47,
               "bbox": [
-                78.0,
-                421.0,
-                502.0,
-                633.0
+                78,
+                421,
+                502,
+                633
               ],
               "method": "reviewed_figure_crop"
             }
@@ -303,10 +303,10 @@
               "source": "TQ8",
               "pdf": 48,
               "bbox": [
-                92.0,
-                363.0,
-                296.0,
-                499.0
+                92,
+                363,
+                296,
+                499
               ],
               "method": "reviewed_figure_crop"
             },
@@ -316,10 +316,10 @@
               "source": "TQ8",
               "pdf": 48,
               "bbox": [
-                307.0,
-                363.0,
-                511.0,
-                499.0
+                307,
+                363,
+                511,
+                499
               ],
               "method": "reviewed_figure_crop"
             }
@@ -395,10 +395,10 @@
               "source": "TQ8",
               "pdf": 49,
               "bbox": [
-                266.0,
-                359.0,
-                491.0,
-                506.0
+                266,
+                359,
+                491,
+                506
               ],
               "method": "reviewed_figure_crop"
             }
@@ -439,10 +439,10 @@
               "source": "TQ8",
               "pdf": 50,
               "bbox": [
-                297.0,
-                458.0,
-                530.0,
-                616.0
+                297,
+                458,
+                530,
+                616
               ],
               "method": "reviewed_figure_crop"
             }
@@ -465,10 +465,10 @@
               "source": "TQ8",
               "pdf": 51,
               "bbox": [
-                273.0,
-                171.0,
-                500.0,
-                317.0
+                273,
+                171,
+                500,
+                317
               ],
               "method": "reviewed_figure_crop"
             },
@@ -478,10 +478,10 @@
               "source": "TQ8",
               "pdf": 51,
               "bbox": [
-                77.0,
-                355.0,
-                495.0,
-                569.0
+                77,
+                355,
+                495,
+                569
               ],
               "method": "reviewed_figure_crop"
             }
@@ -547,10 +547,10 @@
               "source": "TQ8",
               "pdf": 52,
               "bbox": [
-                91.0,
-                288.0,
-                508.0,
-                503.0
+                91,
+                288,
+                508,
+                503
               ],
               "method": "reviewed_figure_crop"
             }
@@ -610,10 +610,10 @@
               "source": "TQ8",
               "pdf": 53,
               "bbox": [
-                234.0,
-                61.0,
-                505.0,
-                223.0
+                234,
+                61,
+                505,
+                223
               ],
               "method": "reviewed_figure_crop"
             }
@@ -642,10 +642,10 @@
               "source": "TQ8",
               "pdf": 54,
               "bbox": [
-                87.0,
-                78.0,
-                544.0,
-                676.0
+                87,
+                78,
+                544,
+                676
               ],
               "method": "reviewed_figure_crop"
             }
@@ -771,10 +771,10 @@
     "source": "TQ8",
     "pdf": 48,
     "bbox": [
-      307.0,
-      363.0,
-      511.0,
-      499.0
+      307,
+      363,
+      511,
+      499
     ],
     "method": "reviewed_figure_crop"
   },

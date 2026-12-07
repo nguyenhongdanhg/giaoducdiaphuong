@@ -61,7 +61,7 @@
         {
           "id": "dan-tinh",
           "type": "p",
-          "text": "Đàn tính, còn gọi tính tầu, gồm bầu, dây, cần. Nguồn mô tả bầu từ nửa quả bầu khô, đường kính miệng khoảng 7–10 cm; cần gỗ cứng nhẹ dài khoảng 80–100 cm, đầu có trang trí; dây bằng lụa, cước hoặc nilon. Chọn bầu, làm cần, ghép nắp, căng dây, hoàn thiện và chỉnh âm đòi hỏi kiên trì, khéo tay và tai nghe. Khoảng 4–5 ngày công, mức hoàn thành 80% trong lời kể không phải định mức mọi nghệ nhân.",
+          "text": "Đàn tính, còn gọi tính tẩu, gồm bầu, dây và cần. Sách mô tả bầu đàn làm từ nửa quả bầu khô, đường kính miệng khoảng 7–10 cm, có lỗ để tạo âm. Dây có thể làm bằng lụa, cước hoặc nilon, kéo qua thân đàn và mắc ở hai đầu. Cần bằng gỗ cứng, nhẹ, dài khoảng 80–100 cm; đầu cần có dạng lưỡi liềm, thường chạm hoa văn. Việc chọn vật liệu, ghép bầu, căng dây và chỉnh âm đòi hỏi người thợ khéo tay, kiên trì và có tai nghe.",
           "source": "TQ8, tr. 6–7 (PDF9–10)"
         },
         {
@@ -75,10 +75,10 @@
               "source": "TQ8",
               "pdf": 9,
               "bbox": [
-                78.0,
-                233.0,
-                220.0,
-                431.0
+                78,
+                233,
+                220,
+                431
               ],
               "method": "reviewed_figure_crop"
             },
@@ -88,10 +88,10 @@
               "source": "TQ8",
               "pdf": 9,
               "bbox": [
-                238.0,
-                233.0,
-                505.0,
-                431.0
+                238,
+                233,
+                505,
+                431
               ],
               "method": "reviewed_figure_crop"
             }
@@ -120,10 +120,10 @@
               "source": "TQ8",
               "pdf": 10,
               "bbox": [
-                80.0,
-                429.0,
-                284.0,
-                618.0
+                80,
+                429,
+                284,
+                618
               ],
               "method": "reviewed_figure_crop"
             },
@@ -133,10 +133,10 @@
               "source": "TQ8",
               "pdf": 10,
               "bbox": [
-                298.0,
-                429.0,
-                503.0,
-                618.0
+                298,
+                429,
+                503,
+                618
               ],
               "method": "reviewed_figure_crop"
             }
@@ -165,10 +165,10 @@
               "source": "TQ8",
               "pdf": 12,
               "bbox": [
-                120.0,
-                263.0,
-                288.0,
-                455.0
+                120,
+                263,
+                288,
+                455
               ],
               "method": "reviewed_figure_crop"
             },
@@ -178,10 +178,10 @@
               "source": "TQ8",
               "pdf": 12,
               "bbox": [
-                298.0,
-                263.0,
-                465.0,
-                455.0
+                298,
+                263,
+                465,
+                455
               ],
               "method": "reviewed_figure_crop"
             },
@@ -191,10 +191,10 @@
               "source": "TQ8",
               "pdf": 12,
               "bbox": [
-                175.0,
-                466.0,
-                409.0,
-                589.0
+                175,
+                466,
+                409,
+                589
               ],
               "method": "reviewed_figure_crop"
             }
@@ -223,10 +223,10 @@
               "source": "TQ8",
               "pdf": 13,
               "bbox": [
-                79.0,
-                334.0,
-                256.0,
-                505.0
+                79,
+                334,
+                256,
+                505
               ],
               "method": "reviewed_figure_crop"
             },
@@ -236,10 +236,10 @@
               "source": "TQ8",
               "pdf": 13,
               "bbox": [
-                267.0,
-                334.0,
-                505.0,
-                505.0
+                267,
+                334,
+                505,
+                505
               ],
               "method": "reviewed_figure_crop"
             },
@@ -249,10 +249,10 @@
               "source": "TQ8",
               "pdf": 13,
               "bbox": [
-                169.0,
-                519.0,
-                415.0,
-                659.0
+                169,
+                519,
+                415,
+                659
               ],
               "method": "reviewed_figure_crop"
             }
@@ -404,10 +404,10 @@
     "source": "TQ8",
     "pdf": 9,
     "bbox": [
-      78.0,
-      233.0,
-      220.0,
-      431.0
+      78,
+      233,
+      220,
+      431
     ],
     "method": "reviewed_figure_crop"
   },

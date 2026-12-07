@@ -79,10 +79,10 @@
               "source": "HG8",
               "pdf": 13,
               "bbox": [
-                110.0,
-                265.0,
-                436.0,
-                450.0
+                110,
+                265,
+                436,
+                450
               ],
               "method": "reviewed_figure_crop"
             }
@@ -91,7 +91,7 @@
         {
           "id": "nao-song",
           "type": "p",
-          "text": "Nào sồng được nguồn mô tả dịp đầu năm, gắn thần rừng và việc cộng đồng thống nhất quy ước bảo vệ mùa màng, vật nuôi, rừng. Thành phần tham dự trong mô tả không phải giới hạn quyền góp ý của người dân hiện nay. Quy ước cộng đồng không thay pháp luật.",
+          "text": "Theo sách, lễ Nào sồng được tổ chức đầu năm để cúng thần rừng và thống nhất những quy ước sẽ thực hiện trong năm. Các thành viên tham gia cam kết cùng bảo vệ mùa màng, gia súc và rừng cấm. Khi tìm hiểu, em có thể phân biệt ý nghĩa tín ngưỡng với vai trò của sự đồng thuận trong việc bảo vệ tài sản và môi trường chung.",
           "source": "HG8, tr. 13"
         },
         {
@@ -123,10 +123,10 @@
               "source": "HG8",
               "pdf": 14,
               "bbox": [
-                112.0,
-                354.0,
-                437.0,
-                569.0
+                112,
+                354,
+                437,
+                569
               ],
               "method": "reviewed_figure_crop"
             }
@@ -155,10 +155,10 @@
               "source": "HG8",
               "pdf": 15,
               "bbox": [
-                93.0,
-                322.0,
-                453.0,
-                561.0
+                93,
+                322,
+                453,
+                561
               ],
               "method": "reviewed_figure_crop"
             }
@@ -187,10 +187,10 @@
               "source": "HG8",
               "pdf": 16,
               "bbox": [
-                47.0,
-                113.0,
-                273.0,
-                260.0
+                47,
+                113,
+                273,
+                260
               ],
               "method": "reviewed_figure_crop"
             },
@@ -200,10 +200,10 @@
               "source": "HG8",
               "pdf": 16,
               "bbox": [
-                290.0,
-                113.0,
-                502.0,
-                260.0
+                290,
+                113,
+                502,
+                260
               ],
               "method": "reviewed_figure_crop"
             },
@@ -213,10 +213,10 @@
               "source": "HG8",
               "pdf": 16,
               "bbox": [
-                47.0,
-                321.0,
-                274.0,
-                465.0
+                47,
+                321,
+                274,
+                465
               ],
               "method": "reviewed_figure_crop"
             },
@@ -226,10 +226,10 @@
               "source": "HG8",
               "pdf": 16,
               "bbox": [
-                290.0,
-                321.0,
-                502.0,
-                465.0
+                290,
+                321,
+                502,
+                465
               ],
               "method": "reviewed_figure_crop"
             }
@@ -351,10 +351,10 @@
     "source": "HG8",
     "pdf": 13,
     "bbox": [
-      110.0,
-      265.0,
-      436.0,
-      450.0
+      110,
+      265,
+      436,
+      450
     ],
     "method": "reviewed_figure_crop"
   },

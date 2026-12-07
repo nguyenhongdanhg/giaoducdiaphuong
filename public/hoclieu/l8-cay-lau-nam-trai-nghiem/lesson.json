@@ -70,10 +70,10 @@
               "source": "HG8",
               "pdf": 42,
               "bbox": [
-                46.0,
-                414.0,
-                267.0,
-                543.0
+                46,
+                414,
+                267,
+                543
               ],
               "method": "reviewed_figure_crop"
             },
@@ -83,10 +83,10 @@
               "source": "TQ8",
               "pdf": 65,
               "bbox": [
-                288.0,
-                473.0,
-                499.0,
-                615.0
+                288,
+                473,
+                499,
+                615
               ],
               "method": "reviewed_figure_crop"
             }
@@ -115,7 +115,7 @@
         {
           "id": "hg-vai-tro",
           "type": "p",
-          "text": "HG8 nhấn phát triển cây có múi, chương trình phục hồi cam sành từ 2012 và nâng giá trị/VietGAP. Năng suất nguồn ghi52 tạ/ha năm 2012,110 tạ/ha niên vụ2019–2020, một số vườn trên 130 tạ/ha; đây là các ví dụ khác phạm vi, không coi vườn cá biệt là bình quân. Niên vụ2018–2019 gần9150 ha cam,79% cam sành,21% nhóm khác;2022 gần8000 hộ trồng cam, gần3000 hộ theo VietGAP theo sách. Không biến số hộ thành diện tích, hoặc quy chứng nhận cho mọi vườn.",
+          "text": "Sách giới thiệu chương trình phục hồi cam sành từ năm 2012 và phát triển sản xuất theo VietGAP. Năng suất bình quân trong tư liệu tăng từ 52 tạ/ha năm 2012 lên 110 tạ/ha niên vụ 2019–2020, một số vườn đạt trên 130 tạ/ha. Niên vụ 2018–2019 có gần 9.150 ha cam, trong đó cam sành chiếm 79%. Năm 2022, sách ghi gần 8.000 hộ trồng cam, gần 3.000 hộ sản xuất theo VietGAP. Các mốc này thuộc địa bàn Hà Giang trước sáp nhập và dùng các đơn vị khác nhau.",
           "source": "HG8, tr. 43"
         },
         {
@@ -211,10 +211,10 @@
               "source": "TQ8",
               "pdf": 65,
               "bbox": [
-                288.0,
-                473.0,
-                499.0,
-                615.0
+                288,
+                473,
+                499,
+                615
               ],
               "method": "reviewed_figure_crop"
             },
@@ -224,10 +224,10 @@
               "source": "TQ8",
               "pdf": 66,
               "bbox": [
-                260.0,
-                61.0,
-                517.0,
-                251.0
+                260,
+                61,
+                517,
+                251
               ],
               "method": "reviewed_figure_crop"
             }
@@ -321,10 +321,10 @@
               "source": "TQ8",
               "pdf": 67,
               "bbox": [
-                265.0,
-                60.0,
-                517.0,
-                208.0
+                265,
+                60,
+                517,
+                208
               ],
               "method": "reviewed_figure_crop"
             },
@@ -334,10 +334,10 @@
               "source": "TQ8",
               "pdf": 67,
               "bbox": [
-                67.0,
-                517.0,
-                276.0,
-                650.0
+                67,
+                517,
+                276,
+                650
               ],
               "method": "reviewed_figure_crop"
             },
@@ -347,10 +347,10 @@
               "source": "TQ8",
               "pdf": 67,
               "bbox": [
-                291.0,
-                517.0,
-                499.0,
-                650.0
+                291,
+                517,
+                499,
+                650
               ],
               "method": "reviewed_figure_crop"
             }
@@ -424,10 +424,10 @@
               "source": "HG8",
               "pdf": 43,
               "bbox": [
-                316.0,
-                582.0,
-                502.0,
-                692.0
+                316,
+                582,
+                502,
+                692
               ],
               "method": "reviewed_figure_crop"
             },
@@ -437,10 +437,10 @@
               "source": "HG8",
               "pdf": 44,
               "bbox": [
-                314.0,
-                52.0,
-                503.0,
-                156.0
+                314,
+                52,
+                503,
+                156
               ],
               "method": "reviewed_figure_crop"
             },
@@ -450,10 +450,10 @@
               "source": "HG8",
               "pdf": 44,
               "bbox": [
-                312.0,
-                219.0,
-                503.0,
-                351.0
+                312,
+                219,
+                503,
+                351
               ],
               "method": "reviewed_figure_crop"
             }
@@ -470,10 +470,10 @@
               "source": "HG8",
               "pdf": 44,
               "bbox": [
-                45.0,
-                491.0,
-                264.0,
-                671.0
+                45,
+                491,
+                264,
+                671
               ],
               "method": "reviewed_figure_crop"
             },
@@ -483,10 +483,10 @@
               "source": "HG8",
               "pdf": 44,
               "bbox": [
-                287.0,
-                491.0,
-                504.0,
-                671.0
+                287,
+                491,
+                504,
+                671
               ],
               "method": "reviewed_figure_crop"
             },
@@ -496,10 +496,10 @@
               "source": "HG8",
               "pdf": 45,
               "bbox": [
-                300.0,
-                52.0,
-                502.0,
-                193.0
+                300,
+                52,
+                502,
+                193
               ],
               "method": "reviewed_figure_crop"
             },
@@ -509,10 +509,10 @@
               "source": "HG8",
               "pdf": 45,
               "bbox": [
-                301.0,
-                242.0,
-                502.0,
-                373.0
+                301,
+                242,
+                502,
+                373
               ],
               "method": "reviewed_figure_crop"
             },
@@ -522,10 +522,10 @@
               "source": "HG8",
               "pdf": 45,
               "bbox": [
-                301.0,
-                426.0,
-                502.0,
-                543.0
+                301,
+                426,
+                502,
+                543
               ],
               "method": "reviewed_figure_crop"
             }
@@ -554,10 +554,10 @@
               "source": "TQ8",
               "pdf": 68,
               "bbox": [
-                87.0,
-                286.0,
-                297.0,
-                423.0
+                87,
+                286,
+                297,
+                423
               ],
               "method": "reviewed_figure_crop"
             },
@@ -567,10 +567,10 @@
               "source": "TQ8",
               "pdf": 68,
               "bbox": [
-                309.0,
-                286.0,
-                519.0,
-                423.0
+                309,
+                286,
+                519,
+                423
               ],
               "method": "reviewed_figure_crop"
             }
@@ -880,10 +880,10 @@
     "source": "HG8",
     "pdf": 42,
     "bbox": [
-      46.0,
-      414.0,
-      267.0,
-      543.0
+      46,
+      414,
+      267,
+      543
     ],
     "method": "reviewed_figure_crop"
   },

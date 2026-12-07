@@ -125,7 +125,7 @@
         {
           "id": "thang-den",
           "type": "p",
-          "text": "Thắng dền làm từ bột nếp, viên nhỏ, có loại không nhân và loại nhân đỗ xanh. Món dùng cùng nước đường gừng, có thể thêm vừng, lạc, dừa; thường được thưởng thức nóng khi trời lạnh. Khi tìm hiểu, phân biệt phần viên bánh, nhân và nước dùng.",
+          "text": "Thắng dền làm từ bột gạo nếp nương, có viên không nhân và viên nhân đỗ xanh. Theo sách, gạo được ngâm qua đêm, để ráo rồi xay nhuyễn. Người làm để bột ráo trong túi vải, nặn thành viên, luộc chín và chan nước đường gừng. Viên có nhân thường lớn hơn viên không nhân. Món ăn thường được dùng nóng vào ngày se lạnh.",
           "source": "HG5, tr. 38"
         },
         {
@@ -151,7 +151,7 @@
         {
           "id": "banh-tam-giac-mach",
           "type": "p",
-          "text": "Hạt tam giác mạch được nghiền thành bột làm bánh; sách mô tả bánh mềm hấp chín, có thể nướng, và sản phẩm bánh giòn được chế biến, đóng gói. Hình thức khác nhau cho thấy tri thức ẩm thực có thể gắn với cách giới thiệu sản phẩm mới.",
+          "text": "Cuối mùa hoa tam giác mạch, người dân thu hoạch hạt, phơi khô rồi xay thành bột. Bột hoà với nước, được cho vào khuôn tạo bánh tròn và hấp chín. Tài liệu còn giới thiệu bánh nướng và sản phẩm bánh giòn đóng gói.",
           "source": "HG5, tr. 38–39"
         },
         {
@@ -168,7 +168,7 @@
                 285.23,
                 522.55,
                 496.23,
-                673.0
+                673
               ],
               "method": "reviewed_figure_crop"
             },
@@ -178,10 +178,10 @@
               "source": "HG5",
               "pdf": 39,
               "bbox": [
-                285.0,
-                78.0,
-                496.0,
-                229.0
+                285,
+                78,
+                496,
+                229
               ],
               "method": "reviewed_figure_crop"
             }
@@ -204,10 +204,10 @@
               "source": "HG5",
               "pdf": 39,
               "bbox": [
-                41.0,
-                436.0,
-                261.0,
-                587.0
+                41,
+                436,
+                261,
+                587
               ],
               "method": "reviewed_figure_crop"
             },
@@ -217,10 +217,10 @@
               "source": "HG5",
               "pdf": 39,
               "bbox": [
-                277.0,
-                437.0,
-                497.0,
-                587.0
+                277,
+                437,
+                497,
+                587
               ],
               "method": "reviewed_figure_crop"
             }

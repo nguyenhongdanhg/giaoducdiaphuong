@@ -120,7 +120,7 @@
         {
           "id": "tro-cap",
           "type": "p",
-          "text": "Nguồn nhấn mạnh bố trí, huy động nguồn lực làm mới/sửa nhà, chi trả trợ cấp kịp thời, đầy đủ và hỗ trợ gia đình vượt khó. Các số kinh phí là kết quả giai đoạn được sách ghi, không phải mức hỗ trợ cố định cho từng hộ hiện nay.",
+          "text": "Sách giới thiệu việc làm mới, sửa nhà và chi trả trợ cấp cho người có công. Trong bảng, 139 căn nhà và 4,2 tỉ đồng là kết quả năm 2021; 71 căn và 2,5 tỉ đồng thuộc năm 2023 và sáu tháng đầu năm 2024. So sánh theo đúng khoảng thời gian trước khi nhận xét. Các khoản trong bảng là kinh phí của từng đợt hỗ trợ theo tài liệu.",
           "source": "TQ9, tr.72 (PDF73)"
         },
         {
@@ -175,10 +175,10 @@
               "source": "TQ9",
               "pdf": 74,
               "bbox": [
-                58.0,
-                142.0,
-                260.0,
-                293.0
+                58,
+                142,
+                260,
+                293
               ],
               "method": "reviewed_figure_crop"
             },
@@ -188,10 +188,10 @@
               "source": "TQ9",
               "pdf": 74,
               "bbox": [
-                283.0,
-                142.0,
-                485.0,
-                293.0
+                283,
+                142,
+                485,
+                293
               ],
               "method": "reviewed_figure_crop"
             },
@@ -201,10 +201,10 @@
               "source": "TQ9",
               "pdf": 74,
               "bbox": [
-                58.0,
-                367.0,
-                260.0,
-                517.0
+                58,
+                367,
+                260,
+                517
               ],
               "method": "reviewed_figure_crop"
             },
@@ -214,10 +214,10 @@
               "source": "TQ9",
               "pdf": 74,
               "bbox": [
-                283.0,
-                367.0,
-                485.0,
-                517.0
+                283,
+                367,
+                485,
+                517
               ],
               "method": "reviewed_figure_crop"
             }
@@ -368,10 +368,10 @@
     "source": "TQ9",
     "pdf": 74,
     "bbox": [
-      58.0,
-      142.0,
-      260.0,
-      293.0
+      58,
+      142,
+      260,
+      293
     ],
     "method": "reviewed_figure_crop"
   },

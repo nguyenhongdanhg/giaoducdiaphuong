@@ -68,7 +68,7 @@
         {
           "id": "khoi-dong",
           "type": "question",
-          "text": "Quan sát bản vẽ. Theo em, bản vẽ thể hiện công trình nào? Công trình gắn với sự kiện gì và sự kiện có ý nghĩa như thế nào đối với đồng bào Hà Giang?",
+          "text": "Quan sát bản vẽ và nêu dấu hiệu giúp em nhận ra công trình. Sau đó lập trục thời gian gồm thư vận động đóng góp lương thực năm 1949, thư khen năm 1950 và chuyến thăm tháng 3/1961. Phân biệt tư liệu minh hoạ công trình với tư liệu trực tiếp ghi lại từng sự kiện.",
           "source": "HG12, tr. 5"
         }
       ]
@@ -184,7 +184,7 @@
               "pdf": 10,
               "bbox": [
                 100.9,
-                273.0,
+                273,
                 450.7,
                 473.7
               ],
@@ -278,7 +278,7 @@
               "source": "HG12",
               "pdf": 11,
               "bbox": [
-                275.0,
+                275,
                 63.1,
                 491.3,
                 216.1

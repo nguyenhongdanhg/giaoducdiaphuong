@@ -131,7 +131,7 @@
         {
           "id": "truyen-thuyet",
           "type": "source_note",
-          "text": "Câu chuyện về các công chúa thời Hùng Vương, việc lập đền và mối liên hệ các đền là truyền thuyết, tín ngưỡng dân gian. Khi kể, dùng cách dẫn “theo truyền thuyết”; không coi đó là chứng cứ niên đại lịch sử đã xác minh.",
+          "text": "Tư liệu giới thiệu Đền Thượng thờ Mẫu thần, theo truyền thuyết là công chúa Ngọc Lân. Đền Ỷ La được sách mô tả khởi dựng thời Nguyễn, thế kỉ XIX. Theo truyền thuyết, đền thờ công chúa Phương Dung; sách còn nêu việc thờ Thổ công và tế danh nhân địa phương. Khi kể, em phân biệt phần truyền thuyết với thông tin về ngôi đền.",
           "source": "TQ5, tr. 32–33"
         },
         {
@@ -217,7 +217,7 @@
               "pdf": 35,
               "bbox": [
                 134.64,
-                102.0,
+                102,
                 332.52,
                 248.88
               ],
@@ -230,7 +230,7 @@
               "pdf": 35,
               "bbox": [
                 359.04,
-                102.0,
+                102,
                 556.92,
                 248.88
               ],
@@ -242,8 +242,8 @@
               "source": "TQ5",
               "pdf": 36,
               "bbox": [
-                204.0,
-                408.0,
+                204,
+                408,
                 518.16,
                 607.92
               ],

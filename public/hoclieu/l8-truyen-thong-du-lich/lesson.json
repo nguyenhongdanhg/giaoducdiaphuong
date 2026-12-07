@@ -53,10 +53,10 @@
               "source": "HG8",
               "pdf": 36,
               "bbox": [
-                46.0,
-                528.0,
-                266.0,
-                684.0
+                46,
+                528,
+                266,
+                684
               ],
               "method": "reviewed_figure_crop"
             },
@@ -66,10 +66,10 @@
               "source": "HG8",
               "pdf": 36,
               "bbox": [
-                282.0,
-                528.0,
-                503.0,
-                684.0
+                282,
+                528,
+                503,
+                684
               ],
               "method": "reviewed_figure_crop"
             },
@@ -79,10 +79,10 @@
               "source": "HG8",
               "pdf": 37,
               "bbox": [
-                44.0,
-                21.0,
-                266.0,
-                202.0
+                44,
+                21,
+                266,
+                202
               ],
               "method": "reviewed_figure_crop"
             },
@@ -92,10 +92,10 @@
               "source": "HG8",
               "pdf": 37,
               "bbox": [
-                278.0,
-                21.0,
-                502.0,
-                202.0
+                278,
+                21,
+                502,
+                202
               ],
               "method": "reviewed_figure_crop"
             },
@@ -105,10 +105,10 @@
               "source": "HG8",
               "pdf": 37,
               "bbox": [
-                44.0,
-                243.0,
-                266.0,
-                380.0
+                44,
+                243,
+                266,
+                380
               ],
               "method": "reviewed_figure_crop"
             },
@@ -118,10 +118,10 @@
               "source": "HG8",
               "pdf": 37,
               "bbox": [
-                278.0,
-                243.0,
-                502.0,
-                380.0
+                278,
+                243,
+                502,
+                380
               ],
               "method": "reviewed_figure_crop"
             }
@@ -138,7 +138,7 @@
         {
           "id": "yeu-cau-viet",
           "type": "p",
-          "text": "Bài viết cần nêu nét nổi bật, đặc trưng, dùng ngôn ngữ sinh động nhưng chính xác, ngắn gọn, dễ hiểu, thể hiện tình yêu di sản. Lập hồ sơ gồm tên điểm, vị trí có căn cứ, giá trị, điều quan sát được, nguồn chữ/ảnh và thông tin cần kiểm tra; không lấy câu quảng bá làm bằng chứng khoa học.",
+          "text": "Chọn một di tích hoặc danh thắng và tìm chi tiết về vị trí, cảnh quan, kiến trúc hoặc lịch sử. Viết đoạn giới thiệu ngắn, dễ hiểu, có dẫn chứng. Có thể quan sát ảnh đèo Mã Pì Lèng, Khu nhà Vương, Căng Bắc Mê và bãi đá mặt trăng để tập chọn một chi tiết đặc trưng. Ghi nguồn văn bản và ảnh, đồng thời cho biết thông tin nào còn cần kiểm tra.",
           "source": "HG8, tr. 37"
         },
         {
@@ -152,10 +152,10 @@
               "source": "HG8",
               "pdf": 37,
               "bbox": [
-                278.0,
-                563.0,
-                502.0,
-                706.0
+                278,
+                563,
+                502,
+                706
               ],
               "method": "reviewed_figure_crop"
             }
@@ -527,10 +527,10 @@
     "source": "HG8",
     "pdf": 36,
     "bbox": [
-      46.0,
-      528.0,
-      266.0,
-      684.0
+      46,
+      528,
+      266,
+      684
     ],
     "method": "reviewed_figure_crop"
   },

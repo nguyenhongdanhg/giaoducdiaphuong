@@ -67,7 +67,7 @@
         {
           "id": "quy-mo",
           "type": "p",
-          "text": "Dân số trung bình năm 2020 được nguồn nêu 792,9 nghìn người; biểu đồ thể hiện quy mô tăng từ 2009 đến 2020. So sánh thứ hạng, tỉ trọng cả nước trong đoạn nguồn chỉ có giá trị ở kỳ đó. Tăng tự nhiên liên quan sinh, tử; khác tổng thay đổi dân số còn chịu di cư và thay đổi phạm vi.",
+          "text": "Sách ghi dân số trung bình năm 2020 của Tuyên Quang trước sắp xếp là 792,9 nghìn người, chiếm hơn 0,8% dân số cả nước. Biểu đồ cho thấy quy mô dân số tăng trong giai đoạn 2009–2020. Gia tăng tự nhiên được tính từ số sinh và số tử. Khi giải thích biến động tổng dân số, cần xét thêm di cư và phạm vi địa giới của số liệu.",
           "source": "TQ7, tr. 34–35"
         },
         {
@@ -193,10 +193,10 @@
               "source": "TQ7",
               "pdf": 37,
               "bbox": [
-                171.0,
-                97.0,
-                371.0,
-                287.0
+                171,
+                97,
+                371,
+                287
               ],
               "method": "reviewed_figure_crop"
             },
@@ -206,10 +206,10 @@
               "source": "TQ7",
               "pdf": 37,
               "bbox": [
-                141.0,
-                430.0,
-                400.0,
-                645.0
+                141,
+                430,
+                400,
+                645
               ],
               "method": "reviewed_figure_crop"
             },
@@ -264,7 +264,7 @@
               "source": "TQ7",
               "pdf": 39,
               "bbox": [
-                40.0,
+                40,
                 68.49,
                 501.27,
                 678.92
@@ -427,10 +427,10 @@
               "source": "TQ7",
               "pdf": 42,
               "bbox": [
-                47.0,
-                237.0,
-                489.0,
-                421.0
+                47,
+                237,
+                489,
+                421
               ],
               "method": "reviewed_figure_crop"
             },
@@ -485,7 +485,7 @@
               "source": "TQ7",
               "pdf": 44,
               "bbox": [
-                270.0,
+                270,
                 98.2,
                 485.43,
                 230.69
