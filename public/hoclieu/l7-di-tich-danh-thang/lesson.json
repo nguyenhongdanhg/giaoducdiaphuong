@@ -70,10 +70,10 @@
               "source": "HG7",
               "pdf": 35,
               "bbox": [
-                114.0,
-                476.0,
-                432.0,
-                688.0
+                114,
+                476,
+                432,
+                688
               ],
               "method": "reviewed_figure_crop"
             }
@@ -104,10 +104,10 @@
               "source": "HG7",
               "pdf": 36,
               "bbox": [
-                140.0,
-                356.0,
-                410.0,
-                598.0
+                140,
+                356,
+                410,
+                598
               ],
               "method": "reviewed_figure_crop"
             }
@@ -116,7 +116,7 @@
         {
           "id": "kiem-ke",
           "type": "source_note",
-          "text": "HG7 nêu năm 2022 có 61 di tích, gồm 31 quốc gia, 30 cấp tỉnh; phân bố có di tích qua hai địa bàn nên không cộng số từng huyện thành số di tích độc lập. TQ7 nêu số chùa thời Lý, Trần và đang giữ gìn theo phạm vi tỉnh cũ; không cộng chéo các nhóm hoặc gọi là kiểm kê hiện nay. Chỉ tiêu du lịch năm 2025 dẫn từ bài năm 2022 là mục tiêu, không phải kết quả đạt được.",
+          "text": "HG7 ghi năm 2022 có 61 di tích, gồm 31 di tích cấp quốc gia và 30 di tích cấp tỉnh. Một di tích có thể trải trên hai địa bàn. TQ7 tr. 27 nêu hai ngôi chùa thời Lý tại địa bàn Chiêm Hoá, 35 ngôi chùa được xây thời Trần tại các địa bàn được liệt kê, và 21 ngôi chùa đang được giữ gìn, tôn tạo ở địa bàn Sơn Dương tại thời điểm nguồn. Các số liệu có phạm vi và tiêu chí khác nhau. Chỉ tiêu du lịch năm 2025 được dẫn từ bài năm 2022 là mục tiêu của tài liệu.",
           "source": "HG7, tr. 36–37; TQ7, tr. 27"
         },
         {
@@ -149,10 +149,10 @@
               "source": "HG7",
               "pdf": 37,
               "bbox": [
-                116.0,
-                478.0,
-                430.0,
-                688.0
+                116,
+                478,
+                430,
+                688
               ],
               "method": "reviewed_figure_crop"
             },
@@ -162,10 +162,10 @@
               "source": "HG7",
               "pdf": 38,
               "bbox": [
-                156.0,
-                410.0,
-                392.0,
-                594.0
+                156,
+                410,
+                392,
+                594
               ],
               "method": "reviewed_figure_crop"
             }
@@ -188,10 +188,10 @@
               "source": "HG7",
               "pdf": 39,
               "bbox": [
-                338.0,
-                182.0,
-                460.0,
-                360.0
+                338,
+                182,
+                460,
+                360
               ],
               "method": "reviewed_figure_crop"
             }
@@ -220,10 +220,10 @@
               "source": "HG7",
               "pdf": 40,
               "bbox": [
-                118.0,
-                290.0,
-                432.0,
-                498.0
+                118,
+                290,
+                432,
+                498
               ],
               "method": "reviewed_figure_crop"
             }
@@ -246,10 +246,10 @@
               "source": "HG7",
               "pdf": 41,
               "bbox": [
-                108.0,
-                160.0,
-                436.0,
-                364.0
+                108,
+                160,
+                436,
+                364
               ],
               "method": "reviewed_figure_crop"
             },
@@ -259,10 +259,10 @@
               "source": "HG7",
               "pdf": 41,
               "bbox": [
-                108.0,
-                466.0,
-                436.0,
-                682.0
+                108,
+                466,
+                436,
+                682
               ],
               "method": "reviewed_figure_crop"
             }
@@ -465,10 +465,10 @@
     "source": "HG7",
     "pdf": 35,
     "bbox": [
-      114.0,
-      476.0,
-      432.0,
-      688.0
+      114,
+      476,
+      432,
+      688
     ],
     "method": "reviewed_figure_crop"
   },

@@ -100,10 +100,10 @@
               "source": "HG7",
               "pdf": 44,
               "bbox": [
-                46.0,
-                498.0,
-                264.0,
-                670.0
+                46,
+                498,
+                264,
+                670
               ],
               "method": "reviewed_figure_crop"
             },
@@ -113,10 +113,10 @@
               "source": "HG7",
               "pdf": 44,
               "bbox": [
-                284.0,
-                498.0,
-                502.0,
-                670.0
+                284,
+                498,
+                502,
+                670
               ],
               "method": "reviewed_figure_crop"
             },
@@ -126,10 +126,10 @@
               "source": "HG7",
               "pdf": 45,
               "bbox": [
-                46.0,
-                54.0,
-                264.0,
-                202.0
+                46,
+                54,
+                264,
+                202
               ],
               "method": "reviewed_figure_crop"
             },
@@ -139,10 +139,10 @@
               "source": "HG7",
               "pdf": 45,
               "bbox": [
-                282.0,
-                54.0,
-                501.0,
-                202.0
+                282,
+                54,
+                501,
+                202
               ],
               "method": "reviewed_figure_crop"
             },
@@ -152,10 +152,10 @@
               "source": "HG7",
               "pdf": 45,
               "bbox": [
-                46.0,
-                225.0,
-                264.0,
-                374.0
+                46,
+                225,
+                264,
+                374
               ],
               "method": "reviewed_figure_crop"
             },
@@ -165,10 +165,10 @@
               "source": "HG7",
               "pdf": 45,
               "bbox": [
-                282.0,
-                225.0,
-                501.0,
-                374.0
+                282,
+                225,
+                501,
+                374
               ],
               "method": "reviewed_figure_crop"
             },
@@ -178,10 +178,10 @@
               "source": "HG7",
               "pdf": 45,
               "bbox": [
-                46.0,
-                396.0,
-                264.0,
-                538.0
+                46,
+                396,
+                264,
+                538
               ],
               "method": "reviewed_figure_crop"
             },
@@ -191,10 +191,10 @@
               "source": "HG7",
               "pdf": 45,
               "bbox": [
-                282.0,
-                396.0,
-                501.0,
-                538.0
+                282,
+                396,
+                501,
+                538
               ],
               "method": "reviewed_figure_crop"
             },
@@ -204,10 +204,10 @@
               "source": "HG7",
               "pdf": 45,
               "bbox": [
-                145.0,
-                562.0,
-                401.0,
-                704.0
+                145,
+                562,
+                401,
+                704
               ],
               "method": "reviewed_figure_crop"
             },
@@ -256,7 +256,7 @@
               "source": "TQ7",
               "pdf": 56,
               "bbox": [
-                270.0,
+                270,
                 357.53,
                 485.43,
                 500.22
@@ -326,7 +326,7 @@
         {
           "id": "doc-nghe",
           "type": "question",
-          "text": "Kể nghề, nhiệm vụ và sản phẩm từ ảnh, văn bản; bổ sung ví dụ có nguồn ở nơi em sống. Vì sao điều kiện tự nhiên, xã hội hỗ trợ nghề? Nêu cả khó khăn, giới hạn và điều cần xác minh về triển vọng.",
+          "text": "Dựa vào ảnh và văn bản, kể một nghề, công việc và sản phẩm của nghề đó. Sách nêu trồng cam, chè, bưởi, trồng rừng lấy gỗ và nuôi cá lồng. Chọn một ví dụ để giải thích điều kiện tự nhiên hoặc xã hội hỗ trợ nghề. Tìm thêm một ví dụ tại nơi em sống và ghi nguồn.",
           "source": "HG7, tr. 46–47; TQ7, tr. 56"
         },
         {
@@ -454,10 +454,10 @@
     "source": "HG7",
     "pdf": 44,
     "bbox": [
-      46.0,
-      498.0,
-      264.0,
-      670.0
+      46,
+      498,
+      264,
+      670
     ],
     "method": "reviewed_figure_crop"
   },

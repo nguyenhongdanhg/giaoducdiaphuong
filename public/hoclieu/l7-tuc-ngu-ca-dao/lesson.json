@@ -100,7 +100,7 @@
         {
           "id": "vi-du",
           "type": "p",
-          "text": "Ví dụ tục ngữ Dao: “Trồng ngô chọn đất chân đồi / Trồng lúa chọn đất cuối khe” (HG7, tr. 17). Cặp địa hình đối xứng gợi kinh nghiệm lựa đất theo cây; muốn áp dụng phải hỏi điều kiện đất, nước, giống. Hai nguồn cùng dẫn tục ngữ Pà Thẻn khuyên chăm chỉ: giữ một mục nội dung chung, ghi cả hai trang đối chiếu, không tính là hai bài học khác nhau.",
+          "text": "Tục ngữ Dao trong HG7, tr. 17 có câu “Trồng ngô chọn đất chân đồi / Trồng lúa chọn đất cuối khe”. Hai vế đối nhau gợi kinh nghiệm chọn đất phù hợp với từng cây. TQ7, tr. 6 dẫn câu tục ngữ Tày “Đom đóm bay cao, muỗi bay thấp, trời sắp mưa”, ghi lại cách quan sát thời tiết trong dân gian. Hai nguồn còn cùng dẫn tục ngữ Pà Thẻn khuyên chăm chỉ. Khi nhận xét, em phân biệt kinh nghiệm dân gian với kết quả kiểm chứng.",
           "source": "HG7, tr. 12,17; TQ7, tr. 6"
         },
         {
@@ -165,10 +165,10 @@
               "source": "HG7",
               "pdf": 18,
               "bbox": [
-                105.0,
-                317.0,
-                443.0,
-                538.0
+                105,
+                317,
+                443,
+                538
               ],
               "method": "reviewed_figure_crop"
             }
@@ -299,10 +299,10 @@
     "source": "HG7",
     "pdf": 18,
     "bbox": [
-      105.0,
-      317.0,
-      443.0,
-      538.0
+      105,
+      317,
+      443,
+      538
     ],
     "method": "reviewed_figure_crop"
   },
