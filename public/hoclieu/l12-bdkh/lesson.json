@@ -158,15 +158,15 @@
         {
           "id": "b-1a3e63b36b54",
           "type": "P",
-          "text": "Tài liệu Hà Giang dẫn kịch bản RCP4.5, lấy giai đoạn 1986–2005 làm thời kì cơ sở. Theo số liệu ghi trong sách, mức tăng nhiệt độ mạnh nhất vào cuối thế kỉ có thể khoảng 4,2°C; lượng mưa năm có thể tăng khoảng 5,8% ở đầu thế kỉ, 7,8% ở giữa thế kỉ và 11,8% ở cuối thế kỉ. Khi đọc, ghi rõ đây là giá trị trong kịch bản so với thời kì cơ sở, rồi phân biệt với số đo quan trắc tại một địa điểm và thời gian cụ thể.",
+          "text": "Theo kịch bản RCP4.5 được dẫn trong Kế hoạch hành động của tỉnh Hà Giang năm 2019, so với thời kỳ 1986–2005, nhiệt độ trung bình năm có thể tăng khoảng 0,6°C, 1,7°C và 2,3°C vào đầu, giữa và cuối thế kỷ XXI. Lượng mưa năm ở ba giai đoạn tương ứng có thể tăng 5,8%, 7,8% và 11,8%.",
           "source": "[2], trang 85, chú thích theo kịch bản RCP4.5."
         },
         {
           "id": "b-9cb81ad244c2",
           "type": "NOTE",
-          "text": "Các con số trên là nội dung kịch bản được dẫn trong sách, không phải kết quả quan trắc hiện tại hoặc dự báo mới cho tỉnh sau sắp xếp. Cần kiểm tra nguồn kịch bản trước khi sử dụng để lập kết luận định lượng.",
+          "text": "Sách Hà Giang trang 85 nêu mức 4,2°C gần chú thích RCP4.5. Kế hoạch gốc ghi riêng mức tăng mạnh nhất khoảng 4,2°C và mức tăng nhiệt độ trung bình năm cuối thế kỷ theo RCP4.5 khoảng 2,3°C. Khi làm bài, dùng 2,3°C cho câu hỏi về nhiệt độ trung bình năm theo RCP4.5. Các số liệu là dự tính cho địa bàn Hà Giang trước sắp xếp.",
           "attention": true,
-          "source": "[2], trang 85, chú thích theo kịch bản RCP4.5."
+          "source": "UBND tỉnh Hà Giang, Quyết định 2654/QĐ-UBND ngày 25/12/2019, phần I của Kế hoạch, https://adaptation.dcc.mae.gov.vn/wp-content/uploads/2024/06/QD_2654_QD-UBND_2019_yen-bai_KH-hanh-dong-UPBDKH.pdf"
         },
         {
           "id": "b-5e759e9990e7",
@@ -983,7 +983,7 @@
         {
           "id": "b-2fe58a530e42",
           "type": "P",
-          "text": "Cần duyệt trước khi dùng dạy học: số liệu kịch bản RCP4.5 trong tài liệu nguồn; tính hiện hành của các kế hoạch, cơ quan; quyền sử dụng hình ảnh; tính đầy đủ, chính xác khi đối chiếu với bản sách chính thức. Các trang sách gốc có liên kết đối chiếu trong hồ sơ biên tập để kiểm tra chi tiết và cách trình bày nguyên bản.",
+          "text": "Cần duyệt trước khi dùng dạy học: tính hiện hành của các kế hoạch, cơ quan; quyền sử dụng hình ảnh; tính đầy đủ, chính xác khi đối chiếu với bản sách chính thức. Các trang sách gốc có liên kết đối chiếu trong hồ sơ biên tập để kiểm tra chi tiết và cách trình bày nguyên bản.",
           "attribution": "Theo sách GDĐP Hà Giang cũ"
         }
       ]
@@ -1367,8 +1367,8 @@
     },
     {
       "id": "scenario",
-      "title": "Kịch bản khí hậu HG12 cần kiểm chứng nguồn dẫn",
-      "detail": "Các mức 4,2°C; 5,8%; 7,8%; 11,8% được ghi theo sách và thời kì cơ sở 1986–2005; không trình bày như quan trắc hiện tại."
+      "title": "Đã đối chiếu kịch bản khí hậu Hà Giang",
+      "detail": "Kế hoạch gốc phân biệt mức tăng mạnh nhất 4,2°C và mức 2,3°C vào cuối thế kỷ của nhiệt độ trung bình năm theo RCP4.5."
     },
     {
       "id": "scope",
