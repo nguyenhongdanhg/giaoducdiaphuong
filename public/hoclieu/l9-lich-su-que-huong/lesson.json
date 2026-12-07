@@ -124,7 +124,7 @@
         {
           "id": "truoc-1930",
           "type": "p",
-          "text": "Từ sau Chiến tranh thế giới thứ nhất đến cơ sở cách mạng. Tại Hà Giang, nguồn ghi đấu tranh chống Pháp trước 1930 chưa thành công; sau Đảng Cộng sản Việt Nam ra đời 2/1930, cán bộ tìm cách gây dựng cơ sở trong điều kiện giao thông, dân cư khó khăn. Tại Tuyên Quang, đồn điền/hầm mỏ và công nhân cùng các tầng lớp mới tạo biến đổi xã hội; từ 1937 ảnh hưởng của tổ chức Đảng được nguồn nhấn mạnh.",
+          "text": "Tư liệu ghi những cuộc đấu tranh chống Pháp ở Hà Giang từ sau Chiến tranh thế giới thứ nhất đến trước năm 1930 chưa thành công. Sau khi Đảng Cộng sản Việt Nam ra đời tháng 2/1930, các cán bộ như Hồ Xanh, Lê Đình Tuyển và Nguyễn Ngọc Thành được cử lên Hà Giang trong giai đoạn 1932–1939 để xây dựng cơ sở. Ở Tuyên Quang, sự xuất hiện của đồn điền, hầm mỏ và lực lượng công nhân làm thay đổi xã hội; nguồn nhấn mạnh ảnh hưởng của tổ chức Đảng từ năm 1937.",
           "source": "HG9,tr.6;TQ9,tr.22–24(PDF23–25)"
         },
         {
@@ -231,7 +231,7 @@
                 60.7,
                 276.9,
                 484.2,
-                576.0
+                576
               ],
               "method": "reviewed_figure_crop"
             }
@@ -490,8 +490,8 @@
               "pdf": 9,
               "bbox": [
                 44.3,
-                171.0,
-                274.0,
+                171,
+                274,
                 323.8
               ],
               "method": "reviewed_figure_crop"
@@ -772,7 +772,7 @@
               "pdf": 32,
               "bbox": [
                 241.6,
-                253.0,
+                253,
                 485.4,
                 423.5
               ],
@@ -797,8 +797,8 @@
               "source": "TQ9",
               "pdf": 33,
               "bbox": [
-                64.0,
-                428.0,
+                64,
+                428,
                 264.9,
                 606.8
               ],
@@ -810,8 +810,8 @@
               "source": "TQ9",
               "pdf": 33,
               "bbox": [
-                288.0,
-                446.0,
+                288,
+                446,
                 483.1,
                 604.6
               ],
@@ -948,7 +948,7 @@
               "source": "HG9",
               "pdf": 13,
               "bbox": [
-                129.0,
+                129,
                 505.6,
                 416.6,
                 698.8
@@ -1027,7 +1027,7 @@
               "bbox": [
                 62.8,
                 68.4,
-                270.0,
+                270,
                 212.7
               ],
               "method": "reviewed_figure_crop"
@@ -1041,7 +1041,7 @@
                 275.2,
                 70.2,
                 486.7,
-                211.0
+                211
               ],
               "method": "reviewed_figure_crop"
             },
@@ -1064,9 +1064,9 @@
               "source": "TQ9",
               "pdf": 39,
               "bbox": [
-                52.0,
+                52,
                 64.5,
-                251.0,
+                251,
                 235.1
               ],
               "method": "reviewed_figure_crop"
@@ -1077,7 +1077,7 @@
               "source": "TQ9",
               "pdf": 39,
               "bbox": [
-                282.0,
+                282,
                 64.5,
                 495.6,
                 235.5
@@ -1185,7 +1185,7 @@
               "source": "HG9",
               "pdf": 19,
               "bbox": [
-                102.0,
+                102,
                 199.7,
                 457.8,
                 450.3
@@ -1402,7 +1402,7 @@
                 274.8,
                 52.8,
                 501.7,
-                190.0
+                190
               ],
               "method": "reviewed_figure_crop"
             },
@@ -1413,7 +1413,7 @@
               "pdf": 22,
               "bbox": [
                 148.8,
-                534.0,
+                534,
                 399.7,
                 701.2
               ],
@@ -1469,7 +1469,7 @@
               "bbox": [
                 48.6,
                 507.9,
-                265.0,
+                265,
                 650.9
               ],
               "method": "reviewed_figure_crop"
@@ -1482,7 +1482,7 @@
               "bbox": [
                 279.3,
                 509.4,
-                500.0,
+                500,
                 653.8
               ],
               "method": "reviewed_figure_crop"
@@ -1495,7 +1495,7 @@
               "bbox": [
                 50.1,
                 45.2,
-                260.0,
+                260,
                 185.6
               ],
               "method": "reviewed_figure_crop"
@@ -1506,7 +1506,7 @@
               "source": "TQ9",
               "pdf": 43,
               "bbox": [
-                280.0,
+                280,
                 44.9,
                 502.8,
                 189.7
