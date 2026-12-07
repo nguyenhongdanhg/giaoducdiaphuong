@@ -46,7 +46,7 @@ foreach (civil_directory_items(civil_catalog()) as $item) {
     } elseif (in_array($itemId, $custom, true)) {
         $category = 'phong-tuc';
     } elseif ($itemId === '588') {
-        $category = 'dat-nguoi';
+        continue;
     }
     if ($category === $key) {
         $items[] = $item;
