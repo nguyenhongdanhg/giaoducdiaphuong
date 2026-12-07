@@ -178,7 +178,7 @@
           "id": "dia-danh-le-hoi-tro-choi",
           "type": "updated_evidence",
           "title": "Địa danh lễ hội",
-          "text": "Lễ hội Đầm Mây trong sách thuộc xã Lang Quán, huyện Yên Sơn cũ, nay ở xã Yên Sơn, tỉnh Tuyên Quang. Địa bàn xã Minh Quang cũ, huyện Chiêm Hoá, nơi sách nhắc đến lễ hội đền Bó Cuống, nay thuộc xã Minh Quang, tỉnh Tuyên Quang. Với lễ hội đình Giếng Tanh, sách ghi xã Kim Phú cũ. Địa bàn xã Kim Phú được chia giữa phường Mỹ Lâm và phường Minh Xuân, nên ở đây ghi địa chỉ đến cấp tỉnh Tuyên Quang khi chưa đối chiếu vị trí đình với địa giới mới.",
+          "text": "Lễ hội Đầm Mây trong sách thuộc xã Lang Quán, huyện Yên Sơn cũ, nay ở xã Yên Sơn, tỉnh Tuyên Quang. Địa bàn xã Minh Quang cũ, huyện Chiêm Hoá, nơi sách nhắc đến lễ hội đền Bó Cuống, nay thuộc xã Minh Quang, tỉnh Tuyên Quang. Đình Giếng Tanh nay ở tổ dân phố Giếng Tanh, phường Mỹ Lâm, tỉnh Tuyên Quang (trước thuộc xã Kim Phú).",
           "source_name": "Ủy ban Thường vụ Quốc hội, Nghị quyết 1684/NQ-UBTVQH15, Điều 1, khoản 3, 32, 105 và 106",
           "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
           "checked_at": "2026-12-07"
@@ -309,5 +309,14 @@
     "Bản biên tập kiểm thử, chưa nghiệm thu chuyên môn.",
     "Văn bản biên tập riêng; tác phẩm, lời ca và lược đồ gốc mở ở hồ sơ đối chiếu.",
     "Câu hỏi mở cần giáo viên nhận xét; không chấm bằng từ khoá."
+  ],
+  "additional_sources": [
+    {
+      "title": "Nhân rộng mô hình tự quản bảo vệ môi trường",
+      "agency": "Báo Tuyên Quang",
+      "url": "https://baotuyenquang.com.vn/xa-hoi/202612/nhan-rong-mo-hinh-tu-quan-bao-ve-moi-truong-2cb4f62/",
+      "checked_at": "2026-12-07",
+      "scope": "Xác nhận vị trí đình Giếng Tanh tại phường Mỹ Lâm."
+    }
   ]
 }
