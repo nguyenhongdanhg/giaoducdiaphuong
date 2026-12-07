@@ -40,7 +40,7 @@
         {
           "id": "khoi-dong",
           "type": "question",
-          "text": "Từ ảnh cam, chế biến gỗ, du lịch và chăn nuôi, kể ngành, sản phẩm và thế mạnh em biết; nêu điều mới chỉ suy đoán.",
+          "text": "Quan sát ảnh vườn cam sành ở Hàm Yên, cơ sở chế biến gỗ, lễ hội khinh khí cầu tháng 3/2022 và trang trại lợn ở Đông Thọ. Mỗi ảnh gợi một hoạt động kinh tế nào? Chọn một hoạt động và giải thích điều kiện địa phương có thể hỗ trợ hoạt động đó.",
           "source": "TQ7, tr. 47–48"
         },
         {
@@ -67,7 +67,7 @@
               "source": "TQ7",
               "pdf": 48,
               "bbox": [
-                270.0,
+                270,
                 140.04,
                 485.43,
                 277.46
@@ -93,7 +93,7 @@
               "source": "TQ7",
               "pdf": 48,
               "bbox": [
-                270.0,
+                270,
                 377.28,
                 485.43,
                 522.44
@@ -359,7 +359,7 @@
     "source": "TQ7",
     "pdf": 48,
     "bbox": [
-      270.0,
+      270,
       140.04,
       485.43,
       277.46

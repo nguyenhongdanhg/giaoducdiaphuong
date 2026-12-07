@@ -56,7 +56,7 @@
               "source": "TQ7",
               "pdf": 67,
               "bbox": [
-                268.0,
+                268,
                 367.1,
                 494.8,
                 537.1
@@ -160,7 +160,7 @@
         {
           "id": "doc-dien-tich",
           "type": "source_note",
-          "text": "Dữ liệu thuộc Tuyên Quang trước sắp xếp. Ba cột loại rừng năm 2017,2018 không cộng bằng tổng; cần quyết định gốc để biết phần thiếu phân loại hay lỗi bảng. Không tự sửa, không tính cơ cấu đủ 100% từ hai dòng này. Che phủ là chỉ tiêu diện tích, không thay đánh giá chất lượng hoặc đa dạng sinh học.",
+          "text": "Bảng 9.1 ghi độ che phủ rừng năm 2021 của Tuyên Quang trước sắp xếp là 65,21%. Hãy dùng cột độ che phủ để so sánh các năm. Khi đọc diện tích theo mục đích sử dụng, chú ý tổng ba cột rừng đặc dụng, phòng hộ và sản xuất ở hai dòng 2017, 2018 khác tổng diện tích ghi trong sách. Giữ nguyên số liệu và nêu điểm cần đối chiếu, thay vì tự phân bổ phần chênh lệch.",
           "source": "TQ7, tr. 68"
         },
         {
@@ -350,7 +350,7 @@
                 157.7,
                 123.9,
                 383.7,
-                283.0
+                283
               ],
               "method": "reviewed_figure_crop"
             }
