@@ -140,7 +140,7 @@
         {
           "id": "b-f0d958ae3745",
           "type": "P",
-          "text": "Hai bảng số giờ nắng và lượng mưa năm 2020, 2021 được giữ ở Phụ lục 1. Các dãy số trong hai bảng trùng nhau dù đơn vị khác nhau, nên cần đối chiếu bản chính thức trước khi thực hiện bài tập phân tích số liệu.",
+          "text": "Bảng lượng mưa trong sách TQ12 lặp dãy số giờ nắng. Khi phân tích, dùng Bảng 8 (giờ nắng) và Bảng 9 (lượng mưa) của Niên giám thống kê tỉnh Tuyên Quang năm 2021, được đối chiếu tại Phụ lục 1.",
           "source": "[1], trang 70–71. Phạm vi là tỉnh Tuyên Quang trước sắp xếp."
         },
         {
@@ -861,7 +861,7 @@
         {
           "id": "b-5685a7613378",
           "type": "NOTE",
-          "text": "Hai bảng dưới đây được giữ nguyên từ tài liệu nguồn. Tên bảng và đơn vị khác nhau nhưng dãy số giống nhau trong tệp được cung cấp. Chưa xác định bảng nào đúng hoặc sai; cần đối chiếu bản chính thức trước khi sử dụng để tính toán hoặc rút ra kết luận.",
+          "text": "Hai ảnh dưới đây lưu lại các bảng trong sách TQ12. Đối chiếu Niên giám thống kê tỉnh Tuyên Quang năm 2021 cho thấy Bảng 6.2 của sách lặp dãy số giờ nắng, trong khi lượng mưa được công bố riêng tại Bảng 9 của Niên giám. Dùng số liệu đã đối chiếu ở dưới để làm bài tập.",
           "attention": true,
           "attribution": "Theo sách GDĐP Tuyên Quang cũ"
         },
@@ -886,12 +886,13 @@
         {
           "id": "b-dd783799a2aa",
           "type": "Q",
-          "text": "Câu hỏi nguyên bản để bảo toàn nội dung: Quan sát Bảng 6.1, 6.2, em có nhận xét gì về mối liên hệ giữa số giờ nắng và lượng mưa từ tháng 4 đến tháng 9 năm 2020, năm 2021 ở tỉnh Tuyên Quang?"
+          "text": "Dùng Bảng 8 và Bảng 9 của Niên giám, so sánh số giờ nắng và lượng mưa từ tháng 4 đến tháng 9 trong từng năm 2020 và 2021 tại trạm quan trắc Tuyên Quang. Nêu một tháng cho thấy hai chỉ số có thể cùng cao. Đây là dữ liệu của một trạm trong hai năm, nên chỉ dùng để nhận xét mẫu số liệu quan sát được."
         },
         {
           "id": "b-f7c7d0796ed8",
           "type": "NOTE",
-          "text": "Chưa thực hiện hoặc chấm câu hỏi này khi dữ liệu hai bảng chưa được xác minh."
+          "text": "Lượng mưa tháng 4–9 (mm), đọc lần lượt theo tháng. Năm 2020: 225,6 | 260,7 | 61,4 | 257,9 | 203,5 | 263,4. Năm 2021: 126,5 | 266,6 | 230,8 | 203,6 | 329,5 | 236,0. Tổng năm: 1.505,0 mm (2020) và 1.889,5 mm (2021).",
+          "source": "Niên giám thống kê tỉnh Tuyên Quang năm 2021, Bảng 9, trang 40. https://apictt.tuyenquang.gov.vn/uploads/attachments/24sach-ngtk-tuyen-quang-2021-1.pdf#page=40"
         }
       ]
     },
@@ -982,7 +983,7 @@
         {
           "id": "b-2fe58a530e42",
           "type": "P",
-          "text": "Cần duyệt trước khi dùng dạy học: hai bảng số liệu Tuyên Quang; số liệu kịch bản RCP4.5 trong tài liệu nguồn; tính hiện hành của các kế hoạch, cơ quan; quyền sử dụng hình ảnh; tính đầy đủ, chính xác khi đối chiếu với bản sách chính thức. Các trang sách gốc có liên kết đối chiếu trong hồ sơ biên tập để kiểm tra chi tiết và cách trình bày nguyên bản.",
+          "text": "Cần duyệt trước khi dùng dạy học: số liệu kịch bản RCP4.5 trong tài liệu nguồn; tính hiện hành của các kế hoạch, cơ quan; quyền sử dụng hình ảnh; tính đầy đủ, chính xác khi đối chiếu với bản sách chính thức. Các trang sách gốc có liên kết đối chiếu trong hồ sơ biên tập để kiểm tra chi tiết và cách trình bày nguyên bản.",
           "attribution": "Theo sách GDĐP Hà Giang cũ"
         }
       ]
@@ -1070,7 +1071,7 @@
       ],
       "correct": 1,
       "source": "TQ12, bảng 6.1–6.2, tr. 70–71; mục Dữ liệu cần xác minh",
-      "explain": "Bản mẫu bảo toàn cả hai bảng nhưng chưa dùng chúng để chấm bài phân tích hoặc kết luận định lượng.",
+      "explain": "Bản chụp trong sách giữ để đối chiếu. Số giờ nắng và lượng mưa dùng để phân tích lấy theo Bảng 8 và Bảng 9 của Niên giám thống kê tỉnh Tuyên Quang năm 2021.",
       "kind": "Câu hỏi bổ trợ do bản mẫu biên tập, cần duyệt"
     },
     {
@@ -1362,7 +1363,7 @@
     {
       "id": "tables",
       "title": "Hai bảng số liệu TQ12 trùng dãy số",
-      "detail": "Giữ cả hai bảng gốc, chưa chấm bài tập quan hệ nắng–mưa; không tự sửa số liệu."
+      "detail": "Đã đối chiếu Bảng 8–9 của Niên giám thống kê tỉnh Tuyên Quang năm 2021. Bản chụp sách được lưu làm tư liệu; bài tập sử dụng số liệu quan trắc chính thức."
     },
     {
       "id": "scenario",
