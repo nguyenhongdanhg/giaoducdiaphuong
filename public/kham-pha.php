@@ -85,7 +85,11 @@ $legalSource = 'https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684
     .discover-lead{font-size:1.12rem;color:#36554c}
     .discover-location{margin:.2em 0;color:#526b65}
     .discover-sources{margin-top:24px;border-top:1px solid #cbded4;padding-top:8px}
-    .discover-sources h2{font-size:1.2rem}
+    .discover-detail section h2,.discover-sources h2{font-size:1.2rem}
+    .discover-detail section h2{margin-bottom:.25em}
+    .discover-detail section p{margin-top:.25em}
+    .discover-reference{margin-left:.18em}
+    .discover-sources li:target{background:#e8f4ed;outline:2px solid #7cb89b;outline-offset:2px}
     .discover-body{white-space:pre-wrap}
   </style>
 </head>
@@ -106,7 +110,17 @@ $legalSource = 'https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684
         <?= e($article['cover']['caption']) ?> · <a href="<?= e($article['cover']['url']) ?>" target="_blank" rel="noopener noreferrer"><?= e($article['cover']['credit']) ?></a>
       </figcaption>
     </figure>
-    <?php foreach ($article['paragraphs'] as $paragraph): ?>
+    <?php foreach ($article['sections'] ?? [] as $section): ?>
+      <section>
+        <h2><?= e($section['heading']) ?></h2>
+        <p><?= e($section['text']) ?>
+          <?php foreach ($section['refs'] as $reference): $number = $reference + 1; ?>
+            <sup class="discover-reference"><a href="#discovery-source-<?= $number ?>" aria-label="Nguồn <?= $number ?>">[<?= $number ?>]</a></sup>
+          <?php endforeach; ?>
+        </p>
+      </section>
+    <?php endforeach; ?>
+    <?php foreach ($article['paragraphs'] ?? [] as $paragraph): ?>
       <p><?= e($paragraph) ?></p>
     <?php endforeach; ?>
     <?php if (isset($article['location_note'])): ?>
@@ -114,12 +128,14 @@ $legalSource = 'https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684
     <?php endif; ?>
     <footer class="discover-sources">
       <h2>Nguồn biên tập</h2>
-      <ul>
-        <?php foreach ($article['sources'] as $source): ?>
-          <li><?= e($source['publisher']) ?> · <a href="<?= e($source['url']) ?>" target="_blank" rel="noopener noreferrer"><?= e($source['title']) ?></a></li>
+      <ol>
+        <?php foreach ($article['sources'] as $index => $source): ?>
+          <li id="discovery-source-<?= $index + 1 ?>"><?= e($source['publisher']) ?> · <a href="<?= e($source['url']) ?>" target="_blank" rel="noopener noreferrer"><?= e($source['title']) ?></a></li>
         <?php endforeach; ?>
-        <li><a href="<?= e($legalSource) ?>" target="_blank" rel="noopener noreferrer">Nghị quyết 1684/NQ-UBTVQH15 về địa danh hành chính</a></li>
-      </ul>
+        <?php if (!in_array($legalSource, array_column($article['sources'], 'url'), true)): ?>
+          <li><a href="<?= e($legalSource) ?>" target="_blank" rel="noopener noreferrer">Nghị quyết 1684/NQ-UBTVQH15 về địa danh hành chính</a></li>
+        <?php endif; ?>
+      </ol>
     </footer>
   </article>
 <?php elseif ($notFound): ?>
