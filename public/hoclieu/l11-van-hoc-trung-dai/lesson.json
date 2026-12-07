@@ -82,7 +82,7 @@
         {
           "id": "tong-quan",
           "type": "p",
-          "text": "Văn học trung đại xứ Tuyên gắn với văn học dân gian, phong tục và điều kiện lịch sử địa phương, đồng thời chịu ảnh hưởng của Nho giáo và Phật giáo. Tác phẩm còn lại viết bằng chữ Hán và chữ Nôm, phân bố không đều giữa các thời kỳ. Một số tác phẩm khuyết danh, nhưng giúp tìm hiểu lịch sử ngôn ngữ, văn chương và sinh hoạt văn hoá.",
+          "text": "Văn học trung đại xứ Tuyên gắn với văn học dân gian, phong tục và lịch sử địa phương, đồng thời chịu ảnh hưởng của Nho giáo và Phật giáo. Tác phẩm còn lại viết bằng chữ Hán và chữ Nôm, thuộc các thể như bi kí, thi, từ, phú, sắc phong, thần phả, đề từ và câu đối. Sách giới thiệu văn bia chùa Bảo Ninh Sùng Phúc, chùa Hương Nghiêm, chùa An Vinh và đền Hạ. Số tác phẩm còn lại ít, phân bố không đều giữa các thời kì và có tác phẩm khuyết danh. Đây là tư liệu để tìm hiểu lịch sử, ngôn ngữ và đời sống văn hoá.",
           "source": "TQ11, tr. 6"
         },
         {
@@ -188,10 +188,10 @@
               "source": "TQ11",
               "pdf": 13,
               "bbox": [
-                100.0,
+                100,
                 179.4,
                 282.1,
-                414.0
+                414
               ],
               "method": "reviewed_figure_crop"
             },
@@ -204,7 +204,7 @@
                 301.7,
                 178.5,
                 477.4,
-                414.0
+                414
               ],
               "method": "reviewed_figure_crop"
             }
@@ -400,10 +400,10 @@
     "source": "TQ11",
     "pdf": 13,
     "bbox": [
-      100.0,
+      100,
       179.4,
       282.1,
-      414.0
+      414
     ],
     "method": "reviewed_figure_crop"
   },
