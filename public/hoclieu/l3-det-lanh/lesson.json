@@ -35,6 +35,19 @@
           "layout": "slides",
           "items": [
             {
+              "path": "assets/hg3-30-fig1.svg",
+              "source": "HG3",
+              "pdf": 30,
+              "bbox": [
+                94,
+                328,
+                209,
+                473
+              ],
+              "caption": "Hình 1. Quan sát và gọi tên nghề.",
+              "method": "reviewed_photo_crop"
+            },
+            {
               "path": "assets/hg3-30-1.svg",
               "source": "HG3",
               "pdf": 30,
@@ -44,7 +57,20 @@
                 495.97,
                 472.55
               ],
-              "caption": "Ảnh tư liệu HG3, trang PDF 30, hình 1",
+              "caption": "Hình 2. Quan sát và gọi tên nghề.",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-30-fig3.svg",
+              "source": "HG3",
+              "pdf": 30,
+              "bbox": [
+                94,
+                488,
+                209,
+                633
+              ],
+              "caption": "Hình 3. Quan sát và gọi tên nghề.",
               "method": "reviewed_photo_crop"
             },
             {
@@ -57,7 +83,7 @@
                 497.1,
                 633.15
               ],
-              "caption": "Ảnh tư liệu HG3, trang PDF 30, hình 2",
+              "caption": "Hình 4. Quan sát và gọi tên nghề.",
               "method": "reviewed_photo_crop"
             }
           ]
@@ -112,7 +138,7 @@
         {
           "id": "lang-nghe",
           "type": "p",
-          "text": "Dệt vải lanh là nghề truyền thống của người Mông. Tư liệu giới thiệu thôn Hợp Tiến, xã Lùng Tám. Người làm nghề trồng lanh, thu hoạch, phơi, tách vỏ, xe sợi rồi dệt bằng phương pháp thủ công. Sợi lanh là nguyên liệu chính tạo nên tấm vải.",
+          "text": "Dệt vải lanh là nghề truyền thống của người Mông. Tư liệu giới thiệu thôn Hợp Tiến, xã Lùng Tám, tỉnh Tuyên Quang (trước thuộc huyện Quản Bạ, tỉnh Hà Giang). Người làm nghề trồng lanh, thu hoạch, phơi, tách vỏ, xe sợi rồi dệt bằng phương pháp thủ công. Sợi lanh là nguyên liệu chính tạo nên tấm vải.",
           "source": "HG3, tr. 31"
         },
         {
@@ -236,6 +262,40 @@
           "source": "HG3, tr. 32–33"
         },
         {
+          "id": "trang-tri-vai-lanh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg3-33-fig13.svg",
+              "source": "HG3",
+              "pdf": 33,
+              "bbox": [
+                41,
+                86,
+                259,
+                240
+              ],
+              "caption": "Hình 13. Vẽ họa tiết bằng sáp ong.",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-33-fig14.svg",
+              "source": "HG3",
+              "pdf": 33,
+              "bbox": [
+                278,
+                86,
+                496,
+                240
+              ],
+              "caption": "Hình 14. Thêu họa tiết trang trí.",
+              "method": "reviewed_photo_crop"
+            }
+          ],
+          "source": "HG3, tr. 33"
+        },
+        {
           "id": "san-pham",
           "type": "gallery",
           "layout": "slides",
@@ -250,7 +310,7 @@
                 380.79,
                 496.94
               ],
-              "caption": "Vẽ hoạ tiết bằng sáp ong",
+              "caption": "Hình 15. Túi vải.",
               "method": "reviewed_photo_crop"
             },
             {
@@ -263,7 +323,7 @@
                 260.79,
                 669.86
               ],
-              "caption": "Thêu hoạ tiết trang trí",
+              "caption": "Hình 16. Ví đeo vai.",
               "method": "reviewed_photo_crop"
             },
             {
@@ -276,7 +336,7 @@
                 496.06,
                 669.9
               ],
-              "caption": "Túi vải",
+              "caption": "Hình 17. Ví cầm tay.",
               "method": "reviewed_photo_crop"
             }
           ]
@@ -300,6 +360,27 @@
           "type": "p",
           "text": "Chuẩn bị bìa cứng, bút màu, ảnh và thông tin. Mặt trước ghi tên nghề, dán ảnh; mặt sau ghi thời gian hình thành, nơi sản xuất, nguyên liệu, sản phẩm và cách làm.",
           "source": "HG3, hoạt động 4 tr. 34"
+        },
+        {
+          "id": "anh-minh-hoa-the-nghe",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg3-34-fig18.svg",
+              "source": "HG3",
+              "pdf": 34,
+              "bbox": [
+                160,
+                243,
+                379,
+                393
+              ],
+              "caption": "Hình 18. Dệt vải lanh trên khung cửi.",
+              "method": "reviewed_photo_crop"
+            }
+          ],
+          "source": "HG3, tr. 34"
         },
         {
           "id": "gioi-thieu",
