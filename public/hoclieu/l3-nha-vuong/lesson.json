@@ -97,6 +97,33 @@
           "type": "question",
           "text": "Ghép câu hỏi với thông tin đúng: địa điểm, giai đoạn xây dựng được ghi trong sách, công dụng trước đây và năm xếp hạng di tích.",
           "source": "HG3, hoạt động 1 tr. 15–16"
+        },
+        {
+          "id": "ghep-thong-tin-nha-vuong",
+          "type": "table",
+          "head": [
+            "Cột A · Câu hỏi",
+            "Cột B · Thông tin để ghép"
+          ],
+          "rows": [
+            [
+              "1. Theo sách, khu nhà thuộc xã và huyện nào?",
+              "A. Nơi phòng thủ, sinh sống và làm việc của dòng họ Vương."
+            ],
+            [
+              "2. Sách mô tả khu nhà được xây dựng vào thời gian nào?",
+              "B. Năm 1993."
+            ],
+            [
+              "3. Khu nhà từng được dùng để làm gì?",
+              "C. Xã Sà Phìn, huyện Đồng Văn, tỉnh Hà Giang theo địa giới trong sách."
+            ],
+            [
+              "4. Khu nhà được xếp hạng di tích quốc gia năm nào?",
+              "D. Những năm đầu thế kỉ XX."
+            ]
+          ],
+          "source": "HG3, tr. 16"
         }
       ]
     },
@@ -174,6 +201,19 @@
                 457.95
               ],
               "caption": "Bàn ghế",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-18-fig6.svg",
+              "source": "HG3",
+              "pdf": 18,
+              "bbox": [
+                152,
+                289,
+                376,
+                457
+              ],
+              "caption": "Hình 6. Ang đựng nước được lưu giữ tại Khu nhà Vương.",
               "method": "reviewed_photo_crop"
             }
           ]
@@ -262,7 +302,7 @@
       395.62,
       685.58
     ],
-    "caption": "Lối dẫn vào Khu nhà Vương",
+    "caption": "Lối dẫn vào Khu nhà Vương, xã Sà Phìn, tỉnh Tuyên Quang (trước thuộc huyện Đồng Văn, tỉnh Hà Giang).",
     "method": "reviewed_photo_crop"
   },
   "coverage": [
