@@ -169,7 +169,7 @@ function offline_section(string $id, string $heading, string $body): string {
     return '<section id="'.offline_text($id).'"><h2>'.offline_text($heading).'</h2>'.$body.'</section>';
 }
 
-function offline_document(string $title, string $body, string $label): string {
+function offline_document(string $title, string $body, string $label, string $stylesheet = ''): string {
     $safeTitle = offline_text($title);
     return '<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
         .'<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; style-src \'unsafe-inline\'; img-src data:; media-src data:; base-uri \'none\'; form-action \'none\'">'
@@ -181,7 +181,7 @@ function offline_document(string $title, string $body, string $label): string {
         .'fieldset{border:1px solid #d5e4de;border-radius:12px;margin:18px 0;min-width:0}textarea{font:inherit;width:100%;padding:8px;border:1px solid #92aaa4;border-radius:8px}'
         .'.off-option{display:block;padding:5px 0}.off-table{overflow:auto}table{width:100%;border-collapse:collapse}th,td{padding:8px;border:1px solid #d5e4de}'
         .'@media print{body{background:white}header{background:white;color:#193c37}main{padding:0}section{break-inside:auto}}'
-        .'</style></head><body><main><header><small>'.offline_text($label).'</small><h1>'.$safeTitle.'</h1></header>'.$body.'</main></body></html>';
+        .$stylesheet.'</style></head><body><main><header><small>'.offline_text($label).'</small><h1>'.$safeTitle.'</h1></header>'.$body.'</main></body></html>';
 }
 
 function offline_send(string $filename, string $document): void {
