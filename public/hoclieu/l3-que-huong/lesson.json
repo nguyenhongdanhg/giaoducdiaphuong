@@ -217,8 +217,17 @@
         {
           "id": "nam-dan",
           "type": "p",
-          "text": "Tư liệu giới thiệu bãi đá cổ Nấm Dẩn có niên đại trên 1.000 năm; gồm hai di tích cự thạch, năm tảng đá khoét lỗ vũm và một tảng có hình khắc. Tảng khắc được gọi “Nà Lai Shứ”, nghĩa là ruộng/cánh đồng nhiều chữ; có hình tròn, vuông, chữ nhật và bộ phận con người. Sách ghi năm 2008 bãi đá được xếp hạng di tích khảo cổ quốc gia.",
+          "text": "Bãi đá nằm rải rác trong thung lũng thôn Nấm Dẩn. Tư liệu giới thiệu bãi đá cổ Nấm Dẩn có niên đại trên 1.000 năm; gồm hai di tích cự thạch, năm tảng đá khoét lỗ vũm và một tảng có hình khắc. Tảng khắc được gọi “Nà Lai Shứ”, nghĩa là ruộng/cánh đồng nhiều chữ; có hình tròn, vuông, chữ nhật và bộ phận con người. Sách ghi năm 2008 bãi đá được xếp hạng di tích khảo cổ quốc gia.",
           "source": "HG3, tr. 9"
+        },
+        {
+          "id": "dia-chi-nam-dan",
+          "type": "updated_evidence",
+          "title": "Địa chỉ bãi đá cổ Nấm Dẩn",
+          "text": "Bãi đá cổ thuộc xã Nấm Dẩn, tỉnh Tuyên Quang (trước thuộc huyện Xín Mần, tỉnh Hà Giang). Xã Nấm Dẩn hiện nay gồm địa bàn ba xã cũ: Chế Là, Tả Nhìu và Nấm Dẩn.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, Điều 1, khoản 102",
+          "checked_at": "2026-12-08"
         },
         {
           "id": "tan-trao",
@@ -278,6 +287,80 @@
           "type": "question",
           "text": "Chọn một mảng để tìm hiểu; xây dựng phiếu; phân công nhiệm vụ, người thực hiện và nguồn. Đề xuất câu hỏi cụ thể trước khi đi thu thập. Với mảng sản xuất, ghi hoạt động, sản phẩm, ích lợi và cách bảo vệ môi trường. Ví dụ sách nêu trồng dưa chuột để cung cấp thực phẩm và xuất khẩu, nuôi bò để lấy thịt và sức kéo. Khi tìm hiểu chăn nuôi, có thể hỏi về việc thu gom phân và vệ sinh chuồng trại.",
           "source": "HG3, hoạt động 1 tr. 5–7; TQ3, hoạt động 1 trang in 5–6 và ví dụ trang in 9 (PDF 10)."
+        },
+        {
+          "id": "phieu-thu-thap-nhom-1",
+          "type": "table",
+          "head": [
+            "Tên và vị trí xã/phường hiện nay",
+            "Địa phương tiếp giáp",
+            "Một số thôn hoặc tổ dân phố"
+          ],
+          "rows": [
+            [
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "HG3, tr. 6"
+        },
+        {
+          "id": "phieu-thu-thap-nhom-2",
+          "type": "table",
+          "head": [
+            "Tên dân tộc",
+            "Trang phục truyền thống",
+            "Nhà ở truyền thống",
+            "Lễ hội"
+          ],
+          "rows": [
+            [
+              "…",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "HG3, tr. 6"
+        },
+        {
+          "id": "phieu-thu-thap-nhom-3",
+          "type": "table",
+          "head": [
+            "Hoạt động sản xuất",
+            "Sản phẩm",
+            "Ích lợi",
+            "Đề xuất sử dụng sản phẩm và bảo vệ môi trường"
+          ],
+          "rows": [
+            [
+              "…",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "HG3, tr. 6"
+        },
+        {
+          "id": "phieu-thu-thap-nhom-4",
+          "type": "table",
+          "head": [
+            "Tên di tích hoặc cảnh đẹp",
+            "Địa chỉ hiện nay",
+            "Ý nghĩa",
+            "Việc nên làm để gìn giữ"
+          ],
+          "rows": [
+            [
+              "…",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "HG3, tr. 6"
         },
         {
           "id": "thu-thap",
