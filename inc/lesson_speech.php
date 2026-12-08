@@ -87,14 +87,16 @@ function lesson_speech_generate(array $payload, string $key): string {
 }
 
 function lesson_speech_cache_dir(): string {
-    $dir = lesson_speech_setting('GDDP_GEMINI_TTS_CACHE_DIR', sys_get_temp_dir().'/gddp-speech-'.substr(hash('sha256', dirname(__DIR__)), 0, 20));
+    $suffix = substr(hash('sha256', dirname(__DIR__)), 0, 20);
+    // The deployed site's parent directory is the hosting account home, outside the web root.
+    $dir = lesson_speech_setting('GDDP_GEMINI_TTS_CACHE_DIR', dirname(__DIR__, 2).'/.gddp-speech-'.$suffix);
     if ((!is_dir($dir) && !@mkdir($dir, 0700, true) && !is_dir($dir)) || !is_writable($dir)) {
         throw new RuntimeException('Không mở được thư mục âm thanh.');
     }
     return rtrim($dir, '/');
 }
 
-function lesson_speech_cached(array $payload, string $dir, callable $generate): string {
+function lesson_speech_cached(array $payload, string $dir, callable $generate, ?string $legacyDir = null): string {
     $hash = hash('sha256', json_encode($payload, JSON_THROW_ON_ERROR));
     $path = $dir.'/'.$hash.'.wav';
     if (is_file($path)) return $path;
@@ -104,8 +106,19 @@ function lesson_speech_cached(array $payload, string $dir, callable $generate): 
         if (!flock($lock, LOCK_EX)) throw new RuntimeException('Không khóa được kho âm thanh.');
         clearstatcache(true, $path);
         if (is_file($path)) return $path;
-        // Cached audio never consumes the site's shared AI allowance.
-        $wav = $generate($payload);
+        // Preserve recordings made before the cache moved out of the temporary directory.
+        $legacyDir ??= sys_get_temp_dir().'/gddp-speech-'.substr(hash('sha256', dirname(__DIR__)), 0, 20);
+        $legacyPath = rtrim($legacyDir, '/').'/'.$hash.'.wav';
+        $wav = '';
+        if ($legacyPath !== $path && is_file($legacyPath) && is_readable($legacyPath)) {
+            $old = @file_get_contents($legacyPath, false, null, 0, 12 * 1024 * 1024);
+            if (is_string($old) && strlen($old) > 44 && substr($old, 0, 4) === 'RIFF'
+                && substr($old, 8, 4) === 'WAVE' && unpack('Vsize', substr($old, 4, 4))['size'] + 8 === strlen($old)) {
+                $wav = $old;
+            }
+        }
+        // A cached recording never consumes the site's shared AI allowance.
+        if ($wav === '') $wav = $generate($payload);
         if ($wav === '') throw new RuntimeException('Đã hết lượt tạo âm thanh hôm nay.');
         $tmp = tempnam($dir, 'tts-');
         if ($tmp === false) throw new RuntimeException('Không tạo được tệp âm thanh.');
