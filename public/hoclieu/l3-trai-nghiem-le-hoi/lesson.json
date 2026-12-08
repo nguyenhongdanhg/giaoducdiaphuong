@@ -94,32 +94,6 @@
               ],
               "caption": "Lễ hội Gầu tào của người Mông",
               "method": "reviewed_photo_crop"
-            },
-            {
-              "path": "assets/hg3-40-1.svg",
-              "source": "HG3",
-              "pdf": 40,
-              "bbox": [
-                41.47,
-                397.5,
-                261.84,
-                544
-              ],
-              "caption": "Múa trống đồng của người Lô Lô",
-              "method": "reviewed_photo_crop"
-            },
-            {
-              "path": "assets/hg3-40-2.svg",
-              "source": "HG3",
-              "pdf": 40,
-              "bbox": [
-                275.79,
-                397.46,
-                496.18,
-                544.01
-              ],
-              "caption": "Lễ hội Lồng tông của người Tày",
-              "method": "reviewed_photo_crop"
             }
           ]
         },
@@ -255,6 +229,33 @@
           "source": "HG3, hoạt động 2 tr. 39–40; TQ3, hoạt động 2 trang in 43–44"
         },
         {
+          "id": "mau-phan-cong-le-hoi",
+          "type": "table",
+          "head": [
+            "Nhiệm vụ",
+            "Nguồn thông tin",
+            "Người thực hiện"
+          ],
+          "rows": [
+            [
+              "Tìm hiểu ai thực hiện nghi thức trong lễ Cầu mưa của người Lô Lô.",
+              "Hỏi người lớn hoặc tra cứu sách, báo, tài liệu và Internet.",
+              "Bạn Hương (ví dụ trong sách Hà Giang)"
+            ],
+            [
+              "Tìm hiểu lễ hội đền Hạ, đền Thượng, đền Ỷ La tưởng nhớ và tri ân ai.",
+              "Hỏi người lớn hoặc tra cứu sách, báo, tài liệu và Internet.",
+              "Bạn Hà (ví dụ trong sách Tuyên Quang)"
+            ],
+            [
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "HG3, tr. 40; TQ3, trang in 44 (PDF tr. 45)"
+        },
+        {
           "id": "tong-hop",
           "type": "question",
           "text": "Tổng hợp thông tin nhóm, phân biệt thông tin đã có nguồn với điều cần hỏi thêm; chia sẻ trước lớp.",
@@ -273,6 +274,39 @@
           "type": "question",
           "text": "Cùng thầy cô hoặc người thân tham gia một hoạt động lễ hội phù hợp. Nếu chưa có dịp tham dự, trao đổi kế hoạch tìm hiểu với giáo viên thay vì bịa trải nghiệm.",
           "source": "HG3, hoạt động 4 tr. 40; TQ3, hoạt động 4 trang in 44"
+        },
+        {
+          "id": "hinh-trai-nghiem-le-hoi",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg3-40-1.svg",
+              "source": "HG3",
+              "pdf": 40,
+              "bbox": [
+                41.47,
+                397.5,
+                261.84,
+                544
+              ],
+              "caption": "Múa trống đồng của người Lô Lô",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-40-2.svg",
+              "source": "HG3",
+              "pdf": 40,
+              "bbox": [
+                275.79,
+                397.46,
+                496.18,
+                544.01
+              ],
+              "caption": "Lễ hội Lồng tông của người Tày",
+              "method": "reviewed_photo_crop"
+            }
+          ]
         },
         {
           "id": "cam-nhan",
