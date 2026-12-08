@@ -47,7 +47,7 @@
           "items": [
             {
               "path": "assets/hg1-9-0.jpg",
-              "caption": "Di tích Kỳ Đài",
+              "caption": "Di tích Kỳ Đài, phường Hà Giang 1, tỉnh Tuyên Quang.",
               "source": "HG1",
               "pdf": 9,
               "bbox": [
@@ -61,7 +61,7 @@
             },
             {
               "path": "assets/hg1-9-2.jpg",
-              "caption": "Tiểu khu Trọng Con",
+              "caption": "Tiểu khu Trọng Con, xã Bằng Hành, tỉnh Tuyên Quang.",
               "source": "HG1",
               "pdf": 9,
               "bbox": [
@@ -75,7 +75,7 @@
             },
             {
               "path": "assets/hg1-9-3.jpg",
-              "caption": "Cột cờ Lũng Cú",
+              "caption": "Cột cờ Lũng Cú, xã Lũng Cú, tỉnh Tuyên Quang.",
               "source": "HG1",
               "pdf": 9,
               "bbox": [
@@ -89,7 +89,7 @@
             },
             {
               "path": "assets/hg1-9-4.jpg",
-              "caption": "Dinh thự họ Vương",
+              "caption": "Dinh thự họ Vương, xã Sà Phìn, tỉnh Tuyên Quang.",
               "source": "HG1",
               "pdf": 9,
               "bbox": [
@@ -131,7 +131,7 @@
           "items": [
             {
               "path": "assets/hg1-9-0.jpg",
-              "caption": "Di tích Kỳ Đài",
+              "caption": "Di tích Kỳ Đài, phường Hà Giang 1, tỉnh Tuyên Quang.",
               "source": "HG1",
               "pdf": 9,
               "bbox": [
@@ -145,7 +145,7 @@
             },
             {
               "path": "assets/hg1-9-2.jpg",
-              "caption": "Tiểu khu Trọng Con",
+              "caption": "Tiểu khu Trọng Con, xã Bằng Hành, tỉnh Tuyên Quang.",
               "source": "HG1",
               "pdf": 9,
               "bbox": [
@@ -159,7 +159,7 @@
             },
             {
               "path": "assets/hg1-9-3.jpg",
-              "caption": "Cột cờ Lũng Cú",
+              "caption": "Cột cờ Lũng Cú, xã Lũng Cú, tỉnh Tuyên Quang.",
               "source": "HG1",
               "pdf": 9,
               "bbox": [
@@ -173,7 +173,7 @@
             },
             {
               "path": "assets/hg1-9-4.jpg",
-              "caption": "Dinh thự họ Vương",
+              "caption": "Dinh thự họ Vương, xã Sà Phìn, tỉnh Tuyên Quang.",
               "source": "HG1",
               "pdf": 9,
               "bbox": [
@@ -252,6 +252,12 @@
       "color": "violet",
       "blocks": [
         {
+          "id": "danh-dau-di-tich-trong-bai",
+          "type": "question",
+          "text": "Quan sát bốn ảnh. Chỉ vào những ảnh có tên được nhắc đến trong đoạn đọc, rồi đọc tên từng di tích cho bạn nghe.",
+          "source": "HG1, hoạt động 3, tr. 17"
+        },
+        {
           "id": "anh-lua-chon",
           "type": "gallery",
           "items": [
@@ -313,6 +319,39 @@
             }
           ],
           "layout": "slides"
+        },
+        {
+          "id": "noi-di-tich-theo-sach",
+          "type": "table",
+          "head": [
+            "Di tích",
+            "Địa danh trong sách để ghép"
+          ],
+          "rows": [
+            [
+              "1. Dinh thự họ Vương",
+              "A. Huyện Bắc Quang"
+            ],
+            [
+              "2. Căng Bắc Mê",
+              "B. Huyện Đồng Văn"
+            ],
+            [
+              "3. Cột cờ Lũng Cú",
+              "C. Huyện Bắc Mê"
+            ],
+            [
+              "4. Tiểu khu Trọng Con",
+              "D. Huyện Đồng Văn"
+            ]
+          ],
+          "source": "HG1, hoạt động 4, tr. 18"
+        },
+        {
+          "id": "so-sanh-dia-chi-di-tich",
+          "type": "question",
+          "text": "Nối mỗi di tích ở cột trái với địa danh trong sách ở cột phải. Hai di tích có thể cùng thuộc một huyện trước sắp xếp. Sau đó, dùng bảng địa danh ở phần Khám phá để nói địa chỉ hiện nay của một di tích.",
+          "source": "HG1, hoạt động 4, tr. 18"
         },
         {
           "id": "tim-hieu",
