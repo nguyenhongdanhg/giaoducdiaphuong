@@ -60,7 +60,7 @@
         {
           "id": "dia-hinh",
           "type": "p",
-          "text": "Trong phạm vi Tuyên Quang trước sáp nhập, sách mô tả địa hình thấp dần từ bắc – tây bắc xuống nam – đông nam. Vùng phía bắc nhiều núi và thung lũng, độ cao phổ biến từ 200 đến 600 m, có đỉnh Cham Chu cao 1.587 m theo sách. Vùng trung tâm thấp hơn, có thung lũng và cánh đồng dọc sông Lô, sông Phó Đáy. Vùng phía nam có đồi bát úp và các cánh đồng trung du.",
+          "text": "Trong phạm vi Tuyên Quang trước sáp nhập, sách mô tả địa hình thấp dần từ bắc – tây bắc xuống nam – đông nam. Vùng phía bắc nhiều núi và thung lũng, độ cao phổ biến từ 200 đến 600 m, có đỉnh Cham Chu cao 1.587 m theo sách. Vùng trung tâm thấp hơn, có thung lũng và cánh đồng dọc sông Lô, sông Phó Đáy. Vùng phía nam có đồi bát úp và các cánh đồng trung du. Các dãy núi có dạng vòng cung, bị chia thành nhiều khối thuộc cánh cung sông Gâm. Theo địa giới dùng trong sách, vùng bắc gồm Na Hang, Chiêm Hoá, Hàm Yên, Lâm Bình và bắc Yên Sơn. Vùng giữa gồm nam Yên Sơn, thành phố Tuyên Quang và bắc Sơn Dương, cao trung bình dưới 500 m, một số nơi chỉ 23–24 m. Vùng đồi bát úp và đồng bằng có nơi dạng lòng chảo nằm ở nam Sơn Dương.",
           "source": "TQ6, tr. 40–41"
         },
         {
@@ -112,11 +112,11 @@
         {
           "id": "hoang-khai",
           "type": "updated_evidence",
-          "title": "📍 Địa danh đã đối chiếu",
-          "text": "Hoàng Khai trong chú thích cánh đồng nay thuộc phường An Tường. Những tên vùng huyện ở phân chia địa hình sách chỉ phạm vi trước sáp nhập, không thay bằng xã cùng tên.",
+          "title": "Địa danh theo đơn vị hành chính hiện hành",
+          "text": "Cánh đồng Hoàng Khai thuộc phường An Tường (trước là xã Hoàng Khai, huyện Yên Sơn). Đoạn sông Gâm trong Hình 6.5 chảy qua xã Nà Hang (trước là thị trấn Na Hang). Khu vực Tràng Đà thuộc phường Nông Tiến (trước là xã Tràng Đà). Cả ba địa danh đều thuộc tỉnh Tuyên Quang.",
           "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
-          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, khoản 108",
-          "checked_at": "2026-11-29"
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, Điều 1, các khoản 9, 107 và 108",
+          "checked_at": "2026-12-08"
         },
         {
           "id": "hoi-dia-hinh",
@@ -127,7 +127,7 @@
         {
           "id": "khi-hau",
           "type": "p",
-          "text": "Khí hậu nhiệt đới ẩm gió mùa, mùa hè nóng, ẩm, nhiều mưa; đông lạnh, ít mưa. Nguồn giai đoạn 2015–2019 nêu nhiệt độ trung bình năm 24,54°C, lượng mưa 1.789 mm, ẩm trên 80%; giữ nguyên giai đoạn, phạm vi, không gọi là dự báo hay số đo mới.",
+          "text": "Khí hậu nhiệt đới ẩm gió mùa, mùa hè nóng, ẩm, nhiều mưa; đông lạnh, ít mưa. Nguồn giai đoạn 2015–2019 nêu nhiệt độ trung bình năm 24,54°C, lượng mưa 1.789 mm, ẩm trên 80%; giữ nguyên giai đoạn, phạm vi, không gọi là dự báo hay số đo mới. Gió thịnh hành mùa hạ đến từ hướng đông nam và nam. Khi gió mùa đông bắc tràn về, hướng gió chủ yếu là bắc và đông bắc.",
           "source": "TQ6, tr. 42"
         },
         {
@@ -157,9 +157,53 @@
           "source": "TQ6, tr. 42"
         },
         {
+          "id": "bang-doc-nhiet-do",
+          "type": "table",
+          "head": [
+            "Nhiệt độ",
+            "Tháng",
+            "°C"
+          ],
+          "rows": [
+            [
+              "Cao nhất",
+              "…",
+              "…"
+            ],
+            [
+              "Thấp nhất",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "TQ6, tr. 42"
+        },
+        {
+          "id": "bang-doc-luong-mua",
+          "type": "table",
+          "head": [
+            "Lượng mưa",
+            "Tháng",
+            "mm"
+          ],
+          "rows": [
+            [
+              "Cao nhất",
+              "…",
+              "…"
+            ],
+            [
+              "Thấp nhất",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "TQ6, tr. 42"
+        },
+        {
           "id": "song-nuoc",
           "type": "p",
-          "text": "Lô, Gâm, Phó Đáy cùng sông suối nhỏ tạo mạng nước; lòng sông vùng núi dốc, mùa lũ nước tập trung nhanh. Các độ dài 145, 110, 81 km lần lượt trong nguồn là đoạn thuộc phạm vi tỉnh cũ, không phải tổng chiều dài sông hoặc đoạn tỉnh mới. Nước khoáng Mỹ Lâm, Bình Ca là những ví dụ tài nguyên nguồn nước.",
+          "text": "Lô, Gâm, Phó Đáy cùng sông suối nhỏ tạo mạng nước; lòng sông vùng núi dốc, mùa lũ nước tập trung nhanh. Các độ dài 145, 110, 81 km lần lượt trong nguồn là đoạn thuộc phạm vi tỉnh cũ, không phải tổng chiều dài sông hoặc đoạn tỉnh mới. Nước khoáng Mỹ Lâm, Bình Ca là những ví dụ tài nguyên nguồn nước. Theo sách, mùa lũ tập trung tới 80% tổng lượng nước năm. Các sông nhỏ hợp thành mạng lưới của ba lưu vực chính. Địa bàn còn có nguồn nước ngầm và nước khoáng.",
           "source": "TQ6, tr. 43"
         },
         {
@@ -169,7 +213,7 @@
           "items": [
             {
               "path": "assets/tq6-43-1.svg",
-              "caption": "Sông Gâm trong tư liệu",
+              "caption": "Hình 6.5. Sông Gâm qua xã Nà Hang, tỉnh Tuyên Quang (trước là thị trấn Na Hang).",
               "source": "TQ6",
               "pdf": 43,
               "bbox": [
@@ -185,8 +229,37 @@
         {
           "id": "dat-sinh-vat",
           "type": "p",
-          "text": "Đất feralit và phù sa ven sông suối là những nhóm chính, ngoài ra có đất mùn, nâu vàng và các nhóm khác. Rừng thay đổi theo độ cao, có rừng tự nhiên, thứ sinh, rừng trồng; cây trồng rừng được kể gồm mỡ, keo, bồ đề, bạch đàn. Mô tả động vật suy giảm và phân bố trong sách cần kiểm chứng trước khi kết luận hiện trạng từng loài.",
+          "text": "Đất feralit và phù sa ven sông suối là những nhóm chính, ngoài ra có đất mùn, nâu vàng và các nhóm khác. Rừng thay đổi theo độ cao, có rừng tự nhiên, thứ sinh, rừng trồng; cây trồng rừng được kể gồm mỡ, keo, bồ đề, bạch đàn. Mô tả động vật suy giảm và phân bố trong sách cần kiểm chứng trước khi kết luận hiện trạng từng loài. Sách còn ghi đất nâu đỏ và đất phù sa không được bồi đắp. Tầng đất nhìn chung khá dày, nhất là ở phần phía nam địa bàn trong sách.",
           "source": "TQ6, tr. 43–44"
+        },
+        {
+          "id": "dai-rung-theo-do-cao",
+          "type": "table",
+          "head": [
+            "Đai độ cao theo sách",
+            "Đặc điểm rừng"
+          ],
+          "rows": [
+            [
+              "Đến 600 m",
+              "Rừng nhiệt đới xanh quanh năm, nhiều dây leo. Dọc thung lũng sông Lô phần lớn là rừng thứ sinh."
+            ],
+            [
+              "Trên 600 m đến dưới 1.700 m",
+              "Rừng rậm thường xanh, chủ yếu ở các huyện Na Hang, Chiêm Hoá, Hàm Yên và Lâm Bình theo địa giới trong sách."
+            ],
+            [
+              "Từ 1.700 m",
+              "Rừng hỗn giao còn mang đặc điểm của rừng nguyên thuỷ."
+            ]
+          ],
+          "source": "TQ6, tr. 43–44"
+        },
+        {
+          "id": "vi-du-sinh-vat",
+          "type": "p",
+          "text": "Sách ghi nhận rừng gỗ trữ lượng lớn ở vùng núi Cham Chu và một số khu rừng Na Hang. Các ví dụ về thú hoang dã gồm hổ, báo, gấu và lợn rừng. Sách nêu săn bắt bừa bãi là nguyên nhân làm giảm số lượng và thu hẹp vùng phân bố của động vật.",
+          "source": "TQ6, tr. 44"
         },
         {
           "id": "sinh-vat",
@@ -224,7 +297,7 @@
         {
           "id": "khoang-san",
           "type": "p",
-          "text": "Nguồn kể barit, mangan, antimoan, đất sét, đá vôi; quy mô và điều kiện khai thác khác nhau. Tiềm năng nguyên liệu không có nghĩa được khai thác tuỳ tiện; sử dụng tài nguyên phải gắn bảo vệ môi trường, nước, cảnh quan. Các ước lượng trữ lượng trong sách là dữ liệu nguồn, không tự cộng hoặc coi là kết quả thăm dò mới.",
+          "text": "Nguồn kể barit, mangan, antimoan, đất sét, đá vôi; quy mô và điều kiện khai thác khác nhau. Tiềm năng nguyên liệu không có nghĩa được khai thác tuỳ tiện; sử dụng tài nguyên phải gắn bảo vệ môi trường, nước, cảnh quan. Các ước lượng trữ lượng trong sách là dữ liệu nguồn, không tự cộng hoặc coi là kết quả thăm dò mới. Nhiều mỏ barit là mỏ lộ thiên. Sách ước lượng trữ lượng đá vôi ở quy mô hàng tỉ mét khối, nêu mỏ Tràng Đà và mỏ đá trắng Bạch Mã (huyện Hàm Yên theo địa giới trong sách), tỉnh Tuyên Quang. Đá là nguyên liệu sản xuất xi măng và đá ốp lát.",
           "source": "TQ6, tr. 44"
         },
         {
@@ -234,7 +307,7 @@
           "items": [
             {
               "path": "assets/tq6-45-1.svg",
-              "caption": "Bản đồ tự nhiên Tuyên Quang trước sáp nhập",
+              "caption": "Hình 6.8. Bản đồ tự nhiên tỉnh Tuyên Quang theo địa giới trước sáp nhập (TQ6, tr. 45).",
               "source": "TQ6",
               "pdf": 45,
               "bbox": [
@@ -265,6 +338,68 @@
           "id": "bang-tac-dong",
           "type": "question",
           "text": "Đọc các nhận định tr. 46, chọn ý phù hợp đúng phạm vi nguồn và giải thích; lập bảng tác động tích cực, tiêu cực, ví dụ trồng rừng và canh tác quá mức. Không dùng đặc điểm vùng phía nam nguồn để mô tả vùng cao núi đá phía bắc tỉnh mới.",
+          "source": "TQ6, tr. 46"
+        },
+        {
+          "id": "chon-nhan-dinh-thien-nhien",
+          "type": "table",
+          "head": [
+            "Nhận định về địa bàn trong sách",
+            "Chọn"
+          ],
+          "rows": [
+            [
+              "Phía nam có địa hình hiểm trở, đi lại khó khăn.",
+              "…"
+            ],
+            [
+              "Phía bắc có thế mạnh kinh tế vườn rừng, cây công nghiệp, cây ăn quả và chăn nuôi.",
+              "…"
+            ],
+            [
+              "Sông ngòi phục vụ thủy điện, nông nghiệp, thủy sản và giao thông.",
+              "…"
+            ],
+            [
+              "Mùa đông lạnh góp phần đa dạng cây trồng và vật nuôi.",
+              "…"
+            ],
+            [
+              "Khoáng sản tạo điều kiện phát triển khai khoáng và sản xuất vật liệu xây dựng.",
+              "…"
+            ],
+            [
+              "Vùng giữa và vùng nam thuận lợi cho trồng trọt, chăn nuôi và thủy sản.",
+              "…"
+            ],
+            [
+              "Bão, lũ lụt và lũ quét ảnh hưởng đến đời sống, sản xuất.",
+              "…"
+            ],
+            [
+              "Điều kiện tự nhiên tạo thuận lợi cho du lịch.",
+              "…"
+            ]
+          ],
+          "source": "TQ6, tr. 46"
+        },
+        {
+          "id": "mau-tac-dong-thien-nhien",
+          "type": "table",
+          "head": [
+            "Tác động tích cực",
+            "Tác động tiêu cực"
+          ],
+          "rows": [
+            [
+              "Trồng rừng",
+              "Canh tác quá mức làm đất thoái hóa"
+            ],
+            [
+              "…",
+              "…"
+            ]
+          ],
           "source": "TQ6, tr. 46"
         }
       ]
