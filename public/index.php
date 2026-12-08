@@ -251,18 +251,28 @@ html{scroll-padding-top:100px}
 </style><style>
 /* Compact editorial homepage */
 .hero-shell{background:radial-gradient(ellipse at 85% 10%,#d9eee4,transparent 58%),linear-gradient(125deg,#fffaf0,#f5f8f3);color:#173b3a}
-.hero{grid-template-columns:minmax(0,1.03fr) minmax(0,1fr);padding:clamp(24px,3.5vw,52px) 0;gap:clamp(20px,4vw,54px);align-items:center}
+.hero{grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);padding:clamp(28px,3.7vw,56px) 0;gap:clamp(22px,4vw,56px);align-items:center}
 .hero-copy{min-width:0;container-type:inline-size}
 .hero-title .headline-opening,.hero-title .headline-accent{white-space:nowrap}
-.hero-title .headline-opening{font-size:min(2.4vw,2.8rem);font-size:min(5.65cqi,3.35rem);font-weight:700;letter-spacing:-.045em;line-height:1.22;color:#173b3a}
-.hero-title .headline-accent{font-size:min(2.75vw,3.3rem);font-size:min(6.55cqi,4.1rem);letter-spacing:-.045em;line-height:1.2;padding:4px 0 9px;background:linear-gradient(110deg,#12675b,#47836a,#865c29);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-.hero-highlights{margin-top:18px;padding:13px clamp(12px,3cqi,20px);border:1px solid #bcd7c9;border-left:4px solid #27806d;border-radius:14px;background:#ffffffd9;box-shadow:0 7px 26px #214b3710}
-.hero-highlights h2{margin:0 0 6px;color:#174f45;font-size:clamp(.92rem,4.2cqi,1.36rem);font-weight:800;line-height:1.4;letter-spacing:-.025em}
-.hero-highlights ul{list-style:none;margin:0;padding:0}
-.hero-highlights li{display:grid;grid-template-columns:22px minmax(0,1fr);align-items:center;gap:9px;padding:5px 0;color:#244841;font-size:clamp(.78rem,2.6cqi,1rem);font-weight:600;line-height:1.4}
-.hero-highlights li + li{border-top:1px solid #e2ece6}
-.hero-highlights li span{display:grid;place-items:center;height:22px;border-radius:6px;background:#e4f2e9;color:#1c6958;font-family:system-ui,sans-serif;font-size:.88rem;font-weight:800}
-.hero-highlights li:nth-child(even) span{background:#f6edda;color:#7d5c31}
+.hero-title .headline-opening{font:800 min(2.35vw,2.8rem)/1.25 'Be Vietnam Pro',system-ui,sans-serif;font-size:min(5.35cqi,3.05rem);letter-spacing:-.05em;color:#123c37}
+.hero-title .headline-accent{font-size:min(2.75vw,3.3rem);font-size:min(6.6cqi,4.1rem);letter-spacing:-.045em;line-height:1.2;padding:4px 0 9px;background:linear-gradient(105deg,#075d4d 15%,#286651 60%,#77551e 97%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero-title:after{width:90px;background:linear-gradient(90deg,#aa7439,#dcb578,transparent)}
+.hero-highlights{margin-top:21px;padding:16px clamp(12px,3.2cqi,22px);border:1px solid #cee2d8;border-radius:20px;background:linear-gradient(153deg,#fffefa 5%,#f1f8f2);box-shadow:0 12px 32px -24px #184b3d80}
+.hero-highlights h2{margin:0 0 14px;color:#183d36;font-size:clamp(.94rem,4.4cqi,1.45rem);font-weight:800;line-height:1.35;letter-spacing:-.045em}
+.hero-highlights h2 span{color:#196a54;white-space:nowrap}
+.hero-highlights ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;list-style:none;margin:0;padding:0}
+.hero-feature{--feature-ink:#176852;--feature-tint:#e5f4ed;position:relative;display:grid;grid-template-columns:32px minmax(0,1fr);align-items:center;gap:9px;padding:8px 10px;border:1px solid #e0ebe4;border-radius:12px;background:#ffffffc9;color:#2b473f;font-size:clamp(.77rem,2.5cqi,.94rem);font-weight:650;line-height:1.4}
+.hero-feature:first-child,.hero-feature:last-child{grid-column:1/-1}
+.hero-feature:first-child{margin-top:6px;border-color:#afd3c3;background:linear-gradient(115deg,#ddf1e7,#f5fbf6 70%);color:#124a3e;font-weight:800}
+.hero-feature:nth-child(3){--feature-ink:#8b5426;--feature-tint:#faeddc}
+.hero-feature:nth-child(4){--feature-ink:#315372;--feature-tint:#e6f0f8}
+.hero-feature:nth-child(5){--feature-ink:#694889;--feature-tint:#f0e9f8}
+.hero-feature:nth-child(6){--feature-ink:#815d24;--feature-tint:#f9eed5}
+.hero-feature-icon{display:grid;place-items:center;width:32px;height:32px;border-radius:9px;background:var(--feature-tint);color:var(--feature-ink)}
+.hero-feature:first-child .hero-feature-icon{background:#196c56;color:#fff}
+.hero-feature-icon svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.hero-feature-new{position:absolute;z-index:1;top:-8px;left:8px;padding:2px 5px;border:1px solid #fff8e9;border-radius:5px;background:#a3491d;color:#fff;font-size:.56rem;font-weight:800;line-height:1.1;letter-spacing:.08em}
+@container (max-width:435px){.hero-highlights ul{grid-template-columns:minmax(0,1fr)}}
 .hero .eyebrow{color:#49766b}.hero .light{background:linear-gradient(115deg,#0c675b,#238577)}.hero .outline{color:#17685c;border-color:#a8c9bc;background:#ffffffa6}
 .hero-actions{margin-top:16px;gap:10px}.hero-note{margin-top:12px}.hero .visual-card{min-height:0;height:clamp(245px,28vw,365px);border-radius:22px;overflow:hidden}
 .section{padding:clamp(28px,4vw,48px) 0}.head{margin-bottom:20px}.head h2{font-size:clamp(1.5rem,2.6vw,2.2rem)}
@@ -284,14 +294,33 @@ html{scroll-padding-top:100px}
   <em class="headline-accent">Tỉnh Tuyên Quang hợp nhất</em>
 </h1>
 <section class="hero-highlights" aria-labelledby="hero-highlights-title">
-  <h2 id="hero-highlights-title">Học giáo dục địa phương tất cả trong một</h2>
+  <h2 id="hero-highlights-title">Học giáo dục địa phương <span>tất cả trong một</span></h2>
   <ul>
-    <li><span aria-hidden="true">↔</span>Hợp nhất chủ đề và địa danh hành chính sau sáp nhập</li>
-    <li><span aria-hidden="true">⌖</span>Tra cứu bản đồ thuận tiện</li>
-    <li><span aria-hidden="true">▶</span>Nội dung đa phương tiện phong phú</li>
-    <li><span aria-hidden="true">✓</span>Luyện tập, củng cố linh hoạt</li>
-    <li><span aria-hidden="true">✦</span>Trợ lý AI tiện lợi</li>
-    <li><span aria-hidden="true">◆</span>Nhiều tiện ích và hoạt động học tập thú vị</li>
+    <li class="hero-feature">
+      <span class="hero-feature-new" lang="en" aria-label="Mới">NEW</span>
+      <span class="hero-feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h4a4 4 0 0 1 4 4v6a4 4 0 0 0 4 4h4m-4-4 4 4-4 4M4 19h4a4 4 0 0 0 4-4V9a4 4 0 0 1 4-4h4m-4-4 4 4-4 4"/></svg></span>
+      <span>Hợp nhất chủ đề và địa danh hành chính sau sáp nhập</span>
+    </li>
+    <li class="hero-feature">
+      <span class="hero-feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d='m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15'/></svg></span>
+      <span>Tra cứu bản đồ thuận tiện</span>
+    </li>
+    <li class="hero-feature">
+      <span class="hero-feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x='3' y='3' width='18' height='18' rx='3'/><circle cx='8' cy='8' r='2'/><path d='m3 17 6-6 4 4 3-3 5 5'/></svg></span>
+      <span>Nội dung đa phương tiện phong phú</span>
+    </li>
+    <li class="hero-feature">
+      <span class="hero-feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4v2h6V4m-6 9 2 2 4-4"/></svg></span>
+      <span>Luyện tập, củng cố linh hoạt</span>
+    </li>
+    <li class="hero-feature">
+      <span class="hero-feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x='4' y='6' width='16' height='14' rx='4'/><path d='M12 2v4M8 12h.01M16 12h.01M9 16h6'/></svg></span>
+      <span>Trợ lý AI tiện lợi</span>
+    </li>
+    <li class="hero-feature">
+      <span class="hero-feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 14v7M14 17.5h7"/></svg></span>
+      <span>Nhiều tiện ích và hoạt động học tập thú vị</span>
+    </li>
   </ul>
 </section>
 <div class="hero-actions"><a class="btn light" href="#khoi-lop">Khám phá học liệu số <span aria-hidden="true">↗</span></a><a class="btn outline" href="/thu-vien.php">Vào thư viện →</a></div>
