@@ -76,7 +76,7 @@
                 435.8,
                 696.13
               ],
-              "caption": "Ảnh tư liệu HG3, trang PDF 26, hình 1",
+              "caption": "Hình 1. Biểu diễn hát then.",
               "method": "reviewed_photo_crop"
             },
             {
@@ -89,7 +89,7 @@
                 476.41,
                 378.38
               ],
-              "caption": "Ảnh tư liệu HG3, trang PDF 27, hình 1",
+              "caption": "Hình 2. Hát then trong lễ hội.",
               "method": "reviewed_photo_crop"
             },
             {
@@ -102,7 +102,7 @@
                 475.4,
                 660.84
               ],
-              "caption": "Ảnh tư liệu HG3, trang PDF 27, hình 2",
+              "caption": "Hình 3. Hát then trong sinh hoạt hằng ngày.",
               "method": "reviewed_photo_crop"
             }
           ]
@@ -317,7 +317,7 @@
                 278.76,
                 281.8
               ],
-              "caption": "Ảnh tư liệu HG3, trang PDF 28, hình 1",
+              "caption": "Hình 4. Chùm xóc nhạc.",
               "method": "reviewed_photo_crop"
             },
             {
@@ -330,7 +330,7 @@
                 478.25,
                 380.74
               ],
-              "caption": "Ảnh tư liệu HG3, trang PDF 28, hình 2",
+              "caption": "Hình 5. Đàn tính (tính tẩu).",
               "method": "reviewed_photo_crop"
             },
             {
@@ -343,7 +343,7 @@
                 497.32,
                 693.11
               ],
-              "caption": "Ảnh tư liệu HG3, trang PDF 28, hình 3",
+              "caption": "Sơ đồ giới thiệu hát then: dân tộc, mục đích, nhạc cụ và dịp biểu diễn.",
               "method": "reviewed_photo_crop"
             },
             {
@@ -356,7 +356,7 @@
                 426.08,
                 373.82
               ],
-              "caption": "Ảnh tư liệu HG3, trang PDF 29, hình 1",
+              "caption": "Hình 6. Học sinh trường phổ thông dân tộc nội trú huyện Xín Mần biểu diễn hát then. Tên trường và huyện theo sách.",
               "method": "reviewed_photo_crop"
             },
             {
@@ -369,10 +369,19 @@
                 426.08,
                 623.8
               ],
-              "caption": "Ảnh tư liệu HG3, trang PDF 29, hình 2",
+              "caption": "Hình 7. Câu lạc bộ hát then tại địa bàn nay thuộc xã Thanh Thủy, tỉnh Tuyên Quang (trước là xã Phương Tiến, huyện Vị Xuyên, tỉnh Hà Giang).",
               "method": "reviewed_photo_crop"
             }
           ]
+        },
+        {
+          "id": "phuong-tien-thanh-thuy",
+          "type": "updated_evidence",
+          "title": "Địa danh câu lạc bộ hát then",
+          "text": "Địa bàn xã Phương Tiến trong chú thích hình 7 nay thuộc xã Thanh Thủy, tỉnh Tuyên Quang.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, Điều 1, khoản 72",
+          "checked_at": "2026-12-08"
         },
         {
           "id": "giu-gin",
