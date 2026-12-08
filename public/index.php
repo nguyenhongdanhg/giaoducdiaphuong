@@ -297,6 +297,14 @@ html{scroll-padding-top:100px}
   }
 }
 @keyframes hero-highlight-shine{0%,15%{background-position:100% 0}78%,100%{background-position:0 0}}
+.hero-highlights-graphic{display:none;width:100%;height:auto}
+@container (min-width:460px){
+  .hero-highlights.has-graphic .hero-highlights-graphic{display:block}
+  .hero-highlights.has-graphic .hero-highlights-copy{
+    position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+    clip-path:inset(50%);white-space:nowrap;border:0
+  }
+}
 .hero-highlights ul{display:grid;gap:7px;list-style:none;margin:0;padding:0}
 .hero-feature{
   --feature-ink:#176852;--feature-tint:#e0f1e8;
@@ -349,37 +357,40 @@ html{scroll-padding-top:100px}
 </div>
 <div class="hero-copy">
 <section class="hero-highlights" aria-labelledby="hero-highlights-title">
-  <h2 id="hero-highlights-title">Học <span>tất cả trong một</span></h2>
-  <ul>
-    <li class="hero-feature">
-      <span class="hero-feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h4a4 4 0 0 1 4 4v6a4 4 0 0 0 4 4h4m-4-4 4 4-4 4M4 19h4a4 4 0 0 0 4-4V9a4 4 0 0 1 4-4h4m-4-4 4 4-4 4"/></svg></span>
-      <span>Hợp nhất chủ đề và địa danh hành chính sau sáp <span class="hero-feature-tail">nhập<sup class="hero-feature-new" lang="en">NEW</sup></span></span>
-    </li>
-    <li class="hero-feature hero-feature--media">
-      <span class="hero-feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x='3' y='3' width='18' height='18' rx='3'/><circle cx='8' cy='8' r='2'/><path d='m3 17 6-6 4 4 3-3 5 5'/></svg></span>
-      <span>Nội dung đa phương tiện, cập nhật</span>
-    </li>
-    <li class="hero-feature hero-feature--create">
-      <span class="hero-feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6M8 9h4m-4 4h3m-3 4h5m5-14v6m-3-3h6"/></svg></span>
-      <span>Tạo nội dung học chủ đề bất kỳ</span>
-    </li>
-    <li class="hero-feature hero-feature--practice">
-      <span class="hero-feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4v2h6V4m-6 9 2 2 4-4"/></svg></span>
-      <span>Luyện tập, củng cố linh hoạt</span>
-    </li>
-    <li class="hero-feature hero-feature--map">
-      <span class="hero-feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d='m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15'/></svg></span>
-      <span>Tra cứu bản đồ thuận tiện</span>
-    </li>
-    <li class="hero-feature hero-feature--ai">
-      <span class="hero-feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x='4' y='6' width='16' height='14' rx='4'/><path d='M12 2v4M8 12h.01M16 12h.01M9 16h6'/></svg></span>
-      <span>Trợ lý AI tiện lợi</span>
-    </li>
-    <li class="hero-feature hero-feature--tools">
-      <span class="hero-feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 14v7M14 17.5h7"/></svg></span>
-      <span>Tiện ích học tập thú vị.</span>
-    </li>
-  </ul>
+  <img class="hero-highlights-graphic" src="/assets/img/hoc-tat-ca-trong-mot.webp" width="1280" height="680" alt="" decoding="async">
+  <div class="hero-highlights-copy">
+    <h2 id="hero-highlights-title">Học <span>tất cả trong một</span></h2>
+    <ul>
+      <li class="hero-feature">
+        <span class="hero-feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h4a4 4 0 0 1 4 4v6a4 4 0 0 0 4 4h4m-4-4 4 4-4 4M4 19h4a4 4 0 0 0 4-4V9a4 4 0 0 1 4-4h4m-4-4 4 4-4 4"/></svg></span>
+        <span>Hợp nhất chủ đề và địa danh hành chính sau sáp <span class="hero-feature-tail">nhập<sup class="hero-feature-new" lang="en">NEW</sup></span></span>
+      </li>
+      <li class="hero-feature hero-feature--media">
+        <span class="hero-feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x='3' y='3' width='18' height='18' rx='3'/><circle cx='8' cy='8' r='2'/><path d='m3 17 6-6 4 4 3-3 5 5'/></svg></span>
+        <span>Nội dung đa phương tiện, cập nhật</span>
+      </li>
+      <li class="hero-feature hero-feature--create">
+        <span class="hero-feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6M8 9h4m-4 4h3m-3 4h5m5-14v6m-3-3h6"/></svg></span>
+        <span>Tạo nội dung học chủ đề bất kỳ</span>
+      </li>
+      <li class="hero-feature hero-feature--practice">
+        <span class="hero-feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4v2h6V4m-6 9 2 2 4-4"/></svg></span>
+        <span>Luyện tập, củng cố linh hoạt</span>
+      </li>
+      <li class="hero-feature hero-feature--map">
+        <span class="hero-feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d='m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15'/></svg></span>
+        <span>Tra cứu bản đồ thuận tiện</span>
+      </li>
+      <li class="hero-feature hero-feature--ai">
+        <span class="hero-feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x='4' y='6' width='16' height='14' rx='4'/><path d='M12 2v4M8 12h.01M16 12h.01M9 16h6'/></svg></span>
+        <span>Trợ lý AI tiện lợi</span>
+      </li>
+      <li class="hero-feature hero-feature--tools">
+        <span class="hero-feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 14v7M14 17.5h7"/></svg></span>
+        <span>Tiện ích học tập thú vị.</span>
+      </li>
+    </ul>
+  </div>
 </section>
 <div class="hero-actions"><a class="btn light" href="#khoi-lop">Khám phá học liệu số <span aria-hidden="true">↗</span></a><a class="btn outline" href="/thu-vien.php">Vào thư viện →</a></div>
 <form class="search-bar" role="search" action="/thu-vien.php" method="get"><label for="book-search" aria-label="Tìm sách">⌕</label><input id="book-search" type="search" name="q" placeholder="Tìm học liệu theo tên…" aria-label="Tên sách cần tìm"><button class="btn primary" type="submit">Tìm kiếm</button></form>
@@ -411,6 +422,12 @@ html{scroll-padding-top:100px}
 <footer class="footer"><div class="wrap footer-inner"><div><strong>Giáo dục địa phương · Tuyên Quang</strong><small>© <?= date('Y') ?> Giaoducdiaphuong.com · Kết nối tri thức quê hương.</small><small>Ảnh minh họa: Pixabay, Wikimedia Commons. Họa tiết nền cách điệu từ mỹ thuật trống đồng Đông Sơn.</small></div><div class="footer-links"><a href="/thu-vien.php">Thư viện</a><a href="/khao-sat.php">Khảo sát – Góp ý</a><a href="#du-an">Về dự án</a><a href="/admin/">Quản trị</a><a href="#noi-dung">Về đầu trang ↑</a></div></div></footer>
 <script>
 (()=>{
+const highlightsImage=document.querySelector('.hero-highlights-graphic');
+function showHighlightsImage(){
+  if(highlightsImage.naturalWidth>0)highlightsImage.closest('.hero-highlights').classList.add('has-graphic');
+}
+if(highlightsImage.complete)showHighlightsImage();
+else highlightsImage.addEventListener('load',showHighlightsImage,{once:true});
 const menu=document.getElementById('menuBtn'),nav=document.getElementById('mobileNav');
 function closeMenu(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Mở menu')}
 menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Đóng menu':'Mở menu')});
