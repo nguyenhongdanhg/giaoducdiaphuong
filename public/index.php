@@ -344,6 +344,9 @@ html{scroll-padding-top:100px}
 }
 .hero .eyebrow{color:#49766b}.hero .light{background:linear-gradient(115deg,#0c675b,#238577)}.hero .outline{color:#17685c;border-color:#a8c9bc;background:#ffffffa6}
 .hero-actions{margin-top:0;gap:10px}.hero-note{margin-top:12px}
+@media(min-width:1200px){.hero-actions .btn{padding-inline:12px;font-size:.84rem;white-space:nowrap}}
+.hero-actions .btn.hero-create{color:#402d13;background:linear-gradient(118deg,#ffeab5,#efba53);border-color:#e1aa41;box-shadow:0 7px 19px #8f531f29}
+.hero-create svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .hero-search{align-self:start;justify-self:center;width:100%;max-width:510px;margin:0}
 .hero-search-icon{display:grid;place-items:center;padding-inline-start:8px;color:#8b5867;font-size:1.1rem}
 @media(max-width:760px){.hero-actions-group{grid-row:3}.hero-search{max-width:540px}}
@@ -412,7 +415,7 @@ html{scroll-padding-top:100px}
   <img class="heritage-slide" src="/assets/img/hero-van-hoa-tuyen-quang.webp" alt="Trang phục và nhạc cụ truyền thống bên cây hoa đào" width="1280" height="720" aria-hidden="true" decoding="async">
 </div>
 <div class="hero-actions-group">
-<div class="hero-actions"><a class="btn light" href="#khoi-lop">Khám phá học liệu số <span aria-hidden="true">↗</span></a><a class="btn outline" href="/thu-vien.php">Vào thư viện →</a></div>
+<div class="hero-actions"><a class="btn light" href="#khoi-lop">Khám phá học liệu số <span aria-hidden="true">↗</span></a><a class="btn outline" href="/thu-vien.php">Vào thư viện →</a><a class="btn hero-create" href="/tao-bai-hoc.php"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6M8 9h4m-4 4h3m-3 4h5m5-14v6m-3-3h6"/></svg>Tạo nội dung chủ đề tuỳ ý</a></div>
 <div class="hero-note"><span aria-hidden="true">▣</span>Mở trang sách · Chạm miền di sản</div>
 </div>
 <form class="search-bar hero-search" role="search" aria-label="Tìm trong học liệu hợp nhất" action="/thu-vien.php" method="get">
