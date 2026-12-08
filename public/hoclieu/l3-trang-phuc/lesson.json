@@ -172,7 +172,7 @@
         {
           "id": "dao",
           "type": "p",
-          "text": "Trang phục Dao đa dạng giữa các nhóm: khăn, áo, yếm, quần hoặc váy, dây lưng, xà cạp và trang sức bạc. Hoa văn có cây cỏ, chim, người, động vật, vật dụng. Tư liệu Tuyên Quang giới thiệu nhóm Dao Tiền dùng sáp ong vẽ hoạ tiết rồi nhuộm chàm trước khi thêu; khăn nữ Dao Thanh Y có chữ Nôm Dao.",
+          "text": "Trang phục Dao đa dạng giữa các nhóm: khăn, áo, yếm, quần hoặc váy, dây lưng, xà cạp và trang sức bạc. Hoa văn có cây cỏ, chim, người, động vật, vật dụng. Tư liệu Tuyên Quang giới thiệu nhóm Dao Tiền dùng sáp ong vẽ hoạ tiết rồi nhuộm chàm trước khi thêu; khăn nữ Dao Thanh Y có chữ Nôm Dao. Sách Tuyên Quang giới thiệu các nhóm Dao Đỏ, Dao Thanh Y, Dao Quần Trắng và Dao Quần Chẹt có áo hoặc váy thêu nhiều họa tiết, ví dụ cây thông, chữ vạn và lá cây.",
           "source": "HG3, tr. 23; TQ3, trang in 37–38"
         },
         {
@@ -202,7 +202,7 @@
                 446.25,
                 583.81
               ],
-              "caption": "Ảnh tư liệu TQ3, trang PDF 36, hình 1",
+              "caption": "Trang phục truyền thống của người Tày",
               "method": "reviewed_photo_crop"
             },
             {
@@ -215,7 +215,7 @@
                 404.6,
                 267.55
               ],
-              "caption": "Ảnh tư liệu TQ3, trang PDF 37, hình 1",
+              "caption": "Trang phục người Nùng",
               "method": "reviewed_photo_crop"
             },
             {
@@ -228,7 +228,7 @@
                 446.25,
                 549.75
               ],
-              "caption": "Ảnh tư liệu TQ3, trang PDF 37, hình 2",
+              "caption": "Trang phục người Nùng trong sinh hoạt",
               "method": "reviewed_photo_crop"
             },
             {
@@ -241,7 +241,7 @@
                 306.43,
                 262.34
               ],
-              "caption": "Ảnh tư liệu TQ3, trang PDF 38, hình 1",
+              "caption": "Trang phục truyền thống của người Dao",
               "method": "reviewed_photo_crop"
             },
             {
@@ -254,7 +254,7 @@
                 538.48,
                 262.34
               ],
-              "caption": "Ảnh tư liệu TQ3, trang PDF 38, hình 2",
+              "caption": "Trang phục người Dao trong hoạt động văn hóa",
               "method": "reviewed_photo_crop"
             },
             {
@@ -267,7 +267,7 @@
                 306.43,
                 480.35
               ],
-              "caption": "Ảnh tư liệu TQ3, trang PDF 38, hình 3",
+              "caption": "Trang phục của một nhóm người Dao",
               "method": "reviewed_photo_crop"
             },
             {
@@ -280,7 +280,7 @@
                 538.48,
                 480.35
               ],
-              "caption": "Ảnh tư liệu TQ3, trang PDF 38, hình 4",
+              "caption": "Trang phục nữ của một nhóm người Dao",
               "method": "reviewed_photo_crop"
             },
             {
@@ -293,7 +293,7 @@
                 523.6,
                 538.75
               ],
-              "caption": "Ảnh tư liệu TQ3, trang PDF 39, hình 1",
+              "caption": "Trang phục người Cao Lan",
               "method": "reviewed_photo_crop"
             },
             {
@@ -306,7 +306,7 @@
                 306.43,
                 262.34
               ],
-              "caption": "Ảnh tư liệu TQ3, trang PDF 40, hình 1",
+              "caption": "Trang phục người Mông trong tiết mục biểu diễn",
               "method": "reviewed_photo_crop"
             },
             {
@@ -319,7 +319,7 @@
                 538.48,
                 262.34
               ],
-              "caption": "Ảnh tư liệu TQ3, trang PDF 40, hình 2",
+              "caption": "Trang phục người Mông ở vùng núi",
               "method": "reviewed_photo_crop"
             },
             {
@@ -332,7 +332,7 @@
                 508.72,
                 557.95
               ],
-              "caption": "Ảnh tư liệu TQ3, trang PDF 40, hình 3",
+              "caption": "Trang phục người Mông tại liên hoan ca múa nhạc năm 2022 của huyện Yên Sơn trước sắp xếp",
               "method": "reviewed_photo_crop"
             }
           ]
@@ -387,6 +387,37 @@
           "type": "question",
           "text": "Kể tên các bộ phận của trang phục nam và nữ Pà Thẻn. Dựa vào hình và bài đọc để chọn hai đáp án về màu sắc, hoa văn ở bảng.",
           "source": "HG3, tr. 24"
+        },
+        {
+          "id": "lua-chon-trang-phuc-tq",
+          "type": "table",
+          "head": [
+            "Chọn một đáp án theo sách Tuyên Quang",
+            "Các phương án"
+          ],
+          "rows": [
+            [
+              "Màu chủ đạo trong trang phục người Tày là gì?",
+              "A. Đen và trắng · B. Chàm và đen · C. Chàm và đỏ"
+            ],
+            [
+              "Sách giới thiệu người Nùng may trang phục bằng loại vải nào?",
+              "A. Lanh · B. Lụa · C. Bông"
+            ],
+            [
+              "Nhóm Dao nào dùng sáp ong vẽ họa tiết trước khi nhuộm chàm và thêu?",
+              "A. Dao Tiền · B. Dao Đỏ · C. Dao Quần Trắng"
+            ],
+            [
+              "Trang phục của nhóm nào có hai màu chủ đạo là đen và đỏ?",
+              "A. Nùng · B. Cao Lan · C. Mông"
+            ],
+            [
+              "Họa tiết nào được giới thiệu trên trang phục người Mông?",
+              "A. Động vật và cây cối · B. Chữ nhật và xoáy ốc · C. Chữ vạn và lá cây"
+            ]
+          ],
+          "source": "TQ3, trang in 40 (PDF tr. 41)"
         },
         {
           "id": "doc-hieu",
