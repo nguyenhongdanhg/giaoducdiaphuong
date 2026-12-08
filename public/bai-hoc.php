@@ -3,14 +3,23 @@ require_once is_file(__DIR__.'/inc/site_ui.php')?__DIR__.'/inc/site_ui.php':dirn
 require_once file_exists(__DIR__.'/config/config.php')?__DIR__.'/config/config.php':dirname(__DIR__).'/config/config.php';
 require_once file_exists(__DIR__.'/inc/digital_lessons.php')?__DIR__.'/inc/digital_lessons.php':dirname(__DIR__).'/inc/digital_lessons.php';
 $key=(string)($_GET['lesson']??'l12-bdkh');$entry=digital_lesson($key);if(!$entry){http_response_code(404);exit('Không tìm thấy bài học.');}
+require_once (is_file(__DIR__.'/inc/public_lesson_edits.php') ? __DIR__ : dirname(__DIR__)).'/inc/public_lesson_edits.php';
+$offlineHref='/bai-hoc.php?lesson='.rawurlencode($key).'&offline=1';
+if(($_GET['offline']??'')==='1'){
+    require_once (is_file(__DIR__.'/inc/offline_lesson.php') ? __DIR__ : dirname(__DIR__)).'/inc/offline_lesson.php';
+    $source=gddp_lesson_source($key);
+    if(!$source){http_response_code(503);exit('Bài học chưa sẵn sàng để tải xuống.');}
+    offline_send('bai-hoc-'.$key.'.html',offline_existing_lesson(gddp_lesson_public_data($key,$source),$entry['asset_path']));
+    exit;
+}
 if(($entry['renderer']??'')==='structured'){require dirname(__FILE__).(is_file(__DIR__.'/inc/structured_lesson.php')?'/inc/structured_lesson.php':'/../inc/structured_lesson.php');exit;}
 $html=file_get_contents(__DIR__.'/hoclieu/'.$key.'/index.html');
-require_once (is_file(__DIR__.'/inc/public_lesson_edits.php') ? __DIR__ : dirname(__DIR__)).'/inc/public_lesson_edits.php';
 $lessonSource = gddp_lesson_source($key);
 if ($lessonSource) {
     $lessonData = json_encode(gddp_lesson_public_data($key, $lessonSource), JSON_HEX_TAG | JSON_INVALID_UTF8_SUBSTITUTE | JSON_THROW_ON_ERROR);
     $html = str_replace('</head>', '<script type="application/json" id="publicLessonData">'.$lessonData.'</script></head>', $html);
 }
+$html=str_replace('<div class="hero-buttons">','<div class="hero-buttons"><a class="button outline" href="'.e($offlineHref).'" download>Tải HTML dùng offline</a>',$html);
 $html=str_replace('<head>','<head><base href="'.e($entry['asset_path']).'">',$html);
 $html=str_replace('<head>','<head><script>window.GDDP_LESSON='.json_encode(['key'=>$key,'grade'=>$entry['grade'],'title'=>$entry['title'],'topicTitle'=>digital_topic((string)($entry['topic_id']??''))['title']??''],JSON_UNESCAPED_UNICODE|JSON_HEX_TAG).';window.GDDP_LEARNER='.json_encode((int)($_SESSION['learning_uid']??0)).';</script>',$html);
 $html=str_replace('app.js?v=20261128-map3d', 'app.js?v=20261202-public-edit', $html);

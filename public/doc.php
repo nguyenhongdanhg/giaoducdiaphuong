@@ -55,6 +55,39 @@ $st->execute([$page['id'], $bookId]); $quiz = $st->fetchAll();
 
 require_once file_exists(__DIR__.'/inc/lesson_editorial.php')?__DIR__.'/inc/lesson_editorial.php':dirname(__DIR__).'/inc/lesson_editorial.php';
 require_once file_exists(__DIR__.'/inc/reconciliation.php')?__DIR__.'/inc/reconciliation.php':dirname(__DIR__).'/inc/reconciliation.php';
+$wrongSource = !$overview && lesson_known_source_mismatch($book, $page);
+$offlineHref = '/doc.php?book='.$bookId.'&p='.(int)$page['page_no'].'&offline=1';
+if (($_GET['offline'] ?? '') === '1') {
+    if ($overview || $editorPreview || $wrongSource || !in_array($book['status'], ['da_duyet','da_xuat_ban'], true)) {
+        http_response_code(404);
+        exit('Bài học này chưa sẵn sàng để tải xuống.');
+    }
+    require_once (is_file(__DIR__.'/inc/offline_lesson.php') ? __DIR__ : dirname(__DIR__)).'/inc/offline_lesson.php';
+    $remaining = 12 * 1024 * 1024;
+    $content = '';
+    foreach ((array)json_decode($page['content'] ?? '', true) as $block) {
+        if (is_array($block)) $content .= offline_block($block, '/', $remaining);
+    }
+    foreach ($media as $item) {
+        $content .= offline_media($item['url'], $item['caption'] ?? '', '/', $remaining).offline_source($item['source'] ?? '');
+    }
+    $content = offline_section('noi-dung', 'Nội dung bài học', $content);
+    if ($places) {
+        $content .= offline_section('dia-diem', 'Địa điểm liên quan', offline_list(array_map(
+            fn($place) => $place['name'].(!empty($place['address']) ? ' · '.$place['address'] : ''), $places)));
+    }
+    if ($quiz) {
+        $practice = '';
+        foreach ($quiz as $question) {
+            $practice .= '<p><strong>'.offline_text($question['question']).'</strong></p><details><summary>Xem đáp án</summary><p>'
+                .offline_text($question['answer']).'</p><p>'.offline_text($question['explanation'] ?? '').'</p>'.offline_source($question['source'] ?? '').'</details>';
+        }
+        $content .= offline_section('luyen-tap', 'Luyện tập', $practice);
+    }
+    $label = !empty($page['needs_review']) ? 'Bài đang chờ đối chiếu bản gốc' : 'Học liệu giáo dục địa phương';
+    offline_send('hoc-lieu-'.$bookId.'-bai-'.(int)$page['page_no'].'.html', offline_document($page['title'], $content, $label));
+    exit;
+}
 $sourceReviewPending=($book['source_type']??'')==='hop_nhat' && (bool)reconciliation_gate($book,array_map(fn($p)=>$p+['grade_id'=>(int)$book['grade_id']],$pages),reconciliation_load($bookId));
 function render_paragraph_smart(string $text): string { return lesson_paragraph_html($text); }
 
@@ -349,8 +382,8 @@ document.querySelectorAll('#bookHead nav[aria-label] a').forEach(a=>{
       <div class="callout">🔍 Bài này <strong>đang chờ đối chiếu bản gốc</strong>. Giáo viên cần kiểm tra trước khi sử dụng để dạy học.</div>
     <?php endif; ?>
     <h1 class="lesson-title">Bài <?= $page['page_no'] ?>: <?= e(preg_replace('/^\s*\d+\s*[.:–-]\s*/u', '', $page['title'])) ?></h1>
-    <?php $wrongSource=lesson_known_source_mismatch($book,$page);
-    if($wrongSource){
+    <?php if(!$editorPreview && !$wrongSource): ?><p><a class="btn" href="<?= e($offlineHref) ?>" download>Tải HTML dùng offline</a></p><?php endif; ?>
+    <?php if($wrongSource){
         $pageHtml='<div class="callout"><strong>Bài đang được sửa do gộp nhầm nguồn lớp 6 vào lớp 9.</strong><p>Nội dung này chưa đủ điều kiện dùng để dạy học. Nguồn cần đối chiếu: TQ9 chủ đề 8 (chính sách gia đình có công), HG9 chủ đề 7 (đoàn kết) và HG9 chủ đề 8 (phòng, chống mua bán người).</p><p><a href="/sach-tham-khao.php?lop=9&amp;seri=tq">Mở nguồn TQ9</a> · <a href="/sach-tham-khao.php?lop=9&amp;seri=hg">Mở nguồn HG9</a></p></div>';
     }else{$pageHtml=render_blocks($page['content']??'');} // Do not display a known wrong-grade source as the target lesson.
  ?>
