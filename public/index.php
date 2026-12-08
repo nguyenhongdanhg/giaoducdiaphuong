@@ -267,7 +267,7 @@ html{scroll-padding-top:100px}
   grid-template-columns:var(--hero-columns);
   column-gap:var(--hero-column-gap);
   row-gap:clamp(15px,2.2vw,31px);
-  padding:clamp(28px,3.7vw,56px) 0;
+  padding:clamp(14px,1.4vw,22px) 0 clamp(14px,1.2vw,18px);
   align-items:start
 }
 .hero-intro{grid-column:1/-1;min-width:0;container-type:inline-size}
@@ -354,7 +354,7 @@ html{scroll-padding-top:100px}
 .collection-shelves{gap:16px}.collection-shelf{padding:18px;border:1px solid #dce8df;border-radius:20px;background:linear-gradient(145deg,#fff,#f5faf6);box-shadow:0 5px 18px #143e3310}
 .collection-shelf h3{margin-bottom:12px;color:#205e51}.collection-shelf .grades{gap:12px}
 .home-tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.home-tool{display:flex;align-items:center;gap:14px;padding:17px;border:1px solid #dce8e2;border-radius:18px;background:#fff;color:#23483f;text-decoration:none;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;min-width:0}.home-tool:hover,.home-tool:focus-visible{transform:translateY(-4px);box-shadow:0 12px 26px #164c3820;border-color:#8bbba9}.home-tool-icon{width:48px;height:48px;flex:0 0 48px;display:grid;place-items:center;border-radius:14px;background:#e5f4eb;color:#16725c}.home-tool-icon svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.home-tool strong{display:block;font-size:1rem}.home-tool small{display:block;font-size:.8rem;color:#526b64;line-height:1.4;margin-top:3px}.home-tool:first-child{background:linear-gradient(135deg,#e6f7ee,#fff);border-color:#a8d4c1}.home-tool:nth-child(2n) .home-tool-icon{background:#e9effa;color:#395e91}.home-tool:nth-child(3n) .home-tool-icon{background:#fff0d9;color:#9b692c}
-@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr);padding:26px 0;gap:20px}.home-tools{grid-template-columns:repeat(2,minmax(0,1fr))}.home-tool{padding:12px;gap:9px}.home-tool-icon{width:36px;height:36px;flex-basis:36px}.home-tool-icon svg{width:22px;height:22px}.collection-shelf{padding:12px}}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr);padding-block:14px;gap:20px}.home-tools{grid-template-columns:repeat(2,minmax(0,1fr))}.home-tool{padding:12px;gap:9px}.home-tool-icon{width:36px;height:36px;flex-basis:36px}.home-tool-icon svg{width:22px;height:22px}.collection-shelf{padding:12px}}
 @media(max-width:420px){.home-tools{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.home-tool{transition:none}.home-tool:hover{transform:none}}
 </style></head>
