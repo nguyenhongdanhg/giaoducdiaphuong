@@ -365,7 +365,7 @@
         {
           "id": "t1",
           "type": "question",
-          "text": "Theo phần đọc, sách giới thiệu nghề đan lát ở hai vùng nào của Tuyên Quang?",
+          "text": "Theo sách Tuyên Quang, làng nghề đan lát tập trung ở hai huyện nào theo địa giới khi sách được biên soạn? Kể thêm hai sản phẩm trong bài đọc hoặc trong ảnh.",
           "source": "TQ1, hoạt động 1; xem hộp tư liệu nguồn phía trên"
         }
       ],
@@ -380,7 +380,7 @@
         {
           "id": "cach-lam",
           "type": "p",
-          "text": "Quan sát kĩ hình và đọc tên. Chọn những nguyên liệu, sản phẩm phù hợp rồi kiểm tra ở phần Luyện tập.",
+          "text": "Quan sát các ảnh cây bên dưới. Chỉ vào từng ảnh và chọn những loại cây có thể dùng để đan lát.",
           "source": "HG1, hoạt động 4–6; TQ1, hoạt động 3–4"
         },
         {
@@ -533,6 +533,12 @@
             }
           ],
           "layout": "slides"
+        },
+        {
+          "id": "ai-nhanh-nhat-dan-lat",
+          "type": "question",
+          "text": "Chơi Ai nhanh nhất. Quan sát các đồ dùng trong ảnh. Khi thầy cô ra hiệu, hãy gọi tên một sản phẩm làm bằng cách đan lát và chỉ vào ảnh tương ứng.",
+          "source": "HG1, hoạt động 5, tr. 35; TQ1, hoạt động 4, tr. 30"
         },
         {
           "id": "phan-biet-do-dung",
@@ -713,7 +719,7 @@
         {
           "id": "cong-dung",
           "type": "question",
-          "text": "Kể tên và công dụng của các sản phẩm đan lát có trong gia đình em. Mẫu: Cái rá – dùng để đãi gạo; cái rổ – dùng để rửa rau.",
+          "text": "Kể tên và công dụng của các sản phẩm đan lát có trong gia đình em. Mẫu: Cái rá – dùng để đãi gạo; cái rổ – dùng để rửa rau. Điền thêm đồ dùng có trong gia đình em vào hai dòng trống.",
           "source": "HG1, hoạt động 8; TQ1, hoạt động 5"
         },
         {
@@ -731,6 +737,14 @@
             [
               "Cái rổ",
               "Rửa rau"
+            ],
+            [
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…"
             ]
           ],
           "source": "HG1, tr. 37; TQ1, tr. 30"
