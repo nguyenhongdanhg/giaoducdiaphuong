@@ -263,7 +263,7 @@ html{scroll-padding-top:100px}
 .hero-intro{grid-column:1/-1;min-width:0;container-type:inline-size}
 .hero-copy{min-width:0;container-type:inline-size}
 .hero>.hero-visual{align-self:center}
-.hero .hero-title{display:grid;grid-template-columns:var(--hero-columns);column-gap:var(--hero-column-gap);align-items:baseline}
+.hero .hero-title{display:flex;align-items:baseline;gap:.34em}
 .hero .hero-title::after{display:none}
 .hero-title .headline-opening,.hero-title .headline-accent{white-space:nowrap}
 .hero-title .headline-opening{
@@ -271,18 +271,32 @@ html{scroll-padding-top:100px}
   font-size:min(2.85cqi,3.05rem);letter-spacing:-.05em;color:#123c37
 }
 .hero-title .headline-accent{
-  justify-self:center;font-size:min(2.65vw,3.3rem);font-size:min(3.1cqi,4.1rem);
+  font-size:min(2.65vw,3.3rem);font-size:min(3.1cqi,4.1rem);
   letter-spacing:-.045em;line-height:1.2;padding:0 0 .13em;
   background:linear-gradient(105deg,#075d4d 15%,#286651 60%,#77551e 97%);
   background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent
 }
-.hero-highlights h2{margin-bottom:14px;color:#183d36;font-size:clamp(1.1rem,4.7cqi,1.7rem);font-weight:800;line-height:1.25;letter-spacing:-.045em}
-.hero-highlights h2 span{
-  display:block;width:fit-content;color:#146451;font:italic 700 1.42em/1.24 'Noto Serif',Georgia,serif;letter-spacing:-.045em
+.hero-highlights h2{
+  margin-bottom:14px;color:#183d36;font-size:clamp(1rem,5.25cqi,2rem);
+  font-weight:800;line-height:1.22;letter-spacing:-.045em;white-space:nowrap
 }
-.hero-highlights h2 span::after{
+.hero-highlights h2 span{
+  display:inline-block;color:#a71e30;font:italic 700 1.31em/1.28 'Noto Serif',Georgia,serif;letter-spacing:-.048em;
+  padding-block-end:.07em
+}
+.hero-highlights h2::after{
   content:'';display:block;width:68px;height:3px;margin-top:8px;border-radius:3px;background:linear-gradient(90deg,#a46a31,#e2bf83,transparent)
 }
+@supports (background-clip:text){
+  @media(prefers-reduced-motion:no-preference){
+    .hero-highlights h2 span{
+      background-image:linear-gradient(105deg,#a71e30 41%,#c83a38 46%,#f39a77 50%,#c83a38 54%,#a71e30 59%);
+      background-size:260% 100%;background-position:100% 0;background-clip:text;color:transparent;
+      animation:hero-highlight-shine 2.4s ease-in-out 2
+    }
+  }
+}
+@keyframes hero-highlight-shine{0%,15%{background-position:100% 0}78%,100%{background-position:0 0}}
 .hero-highlights ul{display:grid;gap:7px;list-style:none;margin:0;padding:0}
 .hero-feature{
   --feature-ink:#176852;--feature-tint:#e0f1e8;
@@ -307,9 +321,9 @@ html{scroll-padding-top:100px}
 @keyframes hero-new-pulse{0%,100%{opacity:1}50%{opacity:.58;box-shadow:0 0 8px #e89754a0}}
 @media(max-width:760px){
   .hero{--hero-columns:minmax(0,1fr)}
-  .hero .hero-title{row-gap:9px}
-  .hero-title .headline-opening{font-size:min(5.35cqi,2.8rem)}
-  .hero-title .headline-accent{justify-self:start;font-size:min(6.55cqi,3.3rem)}
+  .hero .hero-title{flex-direction:column;align-items:flex-start;gap:5px}
+  .hero-title .headline-opening{font-size:min(4.9cqi,2.8rem)}
+  .hero-title .headline-accent{font-size:min(6.55cqi,3.3rem)}
 }
 .hero .eyebrow{color:#49766b}.hero .light{background:linear-gradient(115deg,#0c675b,#238577)}.hero .outline{color:#17685c;border-color:#a8c9bc;background:#ffffffa6}
 .hero-actions{margin-top:16px;gap:10px}.hero-note{margin-top:12px}.hero .visual-card{min-height:0;height:clamp(245px,28vw,365px);border-radius:22px;overflow:hidden}
@@ -329,13 +343,13 @@ html{scroll-padding-top:100px}
 <div class="hero-intro">
   <span class="eyebrow"><i class="status-dot" aria-hidden="true"></i>Không gian học liệu số · Tuyên Quang</span>
   <h1 id="hero-title" class="hero-title">
-    <span class="headline-opening">Bộ học liệu giáo dục địa phương</span>
-    <em class="headline-accent">Tỉnh Tuyên Quang hợp nhất</em>
+    <span class="headline-opening">Bộ học liệu số giáo dục địa phương</span>
+    <em class="headline-accent">tỉnh Tuyên Quang hợp nhất</em>
   </h1>
 </div>
 <div class="hero-copy">
 <section class="hero-highlights" aria-labelledby="hero-highlights-title">
-  <h2 id="hero-highlights-title">Học giáo dục địa phương <span>tất cả trong một</span></h2>
+  <h2 id="hero-highlights-title">Học <span>tất cả trong một</span></h2>
   <ul>
     <li class="hero-feature">
       <span class="hero-feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h4a4 4 0 0 1 4 4v6a4 4 0 0 0 4 4h4m-4-4 4 4-4 4M4 19h4a4 4 0 0 0 4-4V9a4 4 0 0 1 4-4h4m-4-4 4 4-4 4"/></svg></span>
