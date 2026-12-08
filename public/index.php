@@ -343,7 +343,10 @@ html{scroll-padding-top:100px}
   .hero-title .headline-accent{font-size:min(6.55cqi,3.3rem)}
 }
 .hero .eyebrow{color:#49766b}.hero .light{background:linear-gradient(115deg,#0c675b,#238577)}.hero .outline{color:#17685c;border-color:#a8c9bc;background:#ffffffa6}
-.hero-actions{margin-top:16px;gap:10px}.hero-note{margin-top:12px}
+.hero-actions{margin-top:0;gap:10px}.hero-note{margin-top:12px}
+.hero-search{align-self:start;justify-self:center;width:100%;max-width:510px;margin:0}
+.hero-search-icon{display:grid;place-items:center;padding-inline-start:8px;color:#8b5867;font-size:1.1rem}
+@media(max-width:760px){.hero-actions-group{grid-row:3}.hero-search{max-width:540px}}
 .section{padding:clamp(28px,4vw,48px) 0}.head{margin-bottom:20px}.head h2{font-size:clamp(1.5rem,2.6vw,2.2rem)}
 .collection-shelves{gap:16px}.collection-shelf{padding:18px;border:1px solid #dce8df;border-radius:20px;background:linear-gradient(145deg,#fff,#f5faf6);box-shadow:0 5px 18px #143e3310}
 .collection-shelf h3{margin-bottom:12px;color:#205e51}.collection-shelf .grades{gap:12px}
@@ -401,15 +404,22 @@ html{scroll-padding-top:100px}
     </ul>
   </div>
 </section>
-<div class="hero-actions"><a class="btn light" href="#khoi-lop">Khám phá học liệu số <span aria-hidden="true">↗</span></a><a class="btn outline" href="/thu-vien.php">Vào thư viện →</a></div>
-<form class="search-bar" role="search" action="/thu-vien.php" method="get"><label for="book-search" aria-label="Tìm sách">⌕</label><input id="book-search" type="search" name="q" placeholder="Tìm học liệu theo tên…" aria-label="Tên sách cần tìm"><button class="btn primary" type="submit">Tìm kiếm</button></form>
-<div class="hero-note"><span aria-hidden="true">▣</span>Mở trang sách · Chạm miền di sản</div></div>
+</div>
 <?php $heritageFile=null; $heritageRoots=[__DIR__.'/assets/img',dirname(__DIR__).'/assets/img']; if(!empty($_SERVER['DOCUMENT_ROOT']))$heritageRoots[]=rtrim($_SERVER['DOCUMENT_ROOT'],'/').'/assets/img'; foreach(['heritage-hero.webp','heritage-hero.gif','heritage-hero.png'] as $candidate){foreach($heritageRoots as $dir){if(is_file($dir.'/'.$candidate)&&is_readable($dir.'/'.$candidate)){$heritageFile='/assets/img/'.$candidate.'?v='.filemtime($dir.'/'.$candidate);break 2;}}} ?>
 <div class="hero-visual heritage-visual" role="group" aria-label="Hình ảnh Tuyên Quang">
   <img class="heritage-slide is-active" src="<?= e($heritageFile ?? $frames[0][0]) ?>" alt="<?= e($heritageFile ? 'Cây đa, mái đình và cột cờ Lũng Cú' : ($frames[0][2] ?? $frames[0][1] ?? 'Cảnh quan Tuyên Quang')) ?>" width="1280" height="720" fetchpriority="high">
   <img class="heritage-slide" src="/assets/img/hero-ban-do-tuyen-quang.webp" alt="Hai bạn trẻ giới thiệu bản đồ tỉnh Tuyên Quang" width="1280" height="720" aria-hidden="true" decoding="async">
   <img class="heritage-slide" src="/assets/img/hero-van-hoa-tuyen-quang.webp" alt="Trang phục và nhạc cụ truyền thống bên cây hoa đào" width="1280" height="720" aria-hidden="true" decoding="async">
 </div>
+<div class="hero-actions-group">
+<div class="hero-actions"><a class="btn light" href="#khoi-lop">Khám phá học liệu số <span aria-hidden="true">↗</span></a><a class="btn outline" href="/thu-vien.php">Vào thư viện →</a></div>
+<div class="hero-note"><span aria-hidden="true">▣</span>Mở trang sách · Chạm miền di sản</div>
+</div>
+<form class="search-bar hero-search" role="search" aria-label="Tìm trong học liệu hợp nhất" action="/thu-vien.php" method="get">
+  <span class="hero-search-icon" aria-hidden="true">⌕</span>
+  <input id="book-search" type="search" name="q" maxlength="120" placeholder="Tìm tên bài, chủ đề hoặc lớp…" aria-label="Tên bài, chủ đề hoặc lớp">
+  <button class="btn primary" type="submit">Tìm kiếm</button>
+</form>
 </section><div class="trust-row"><div><b aria-hidden="true">12</b><span><strong>Từ lớp 1 đến lớp 12</strong>Lựa chọn theo cấp học</span></div><div><b aria-hidden="true">▤</b><span><strong><?= $bookCount ?> bộ học liệu trong thư viện</strong>Nội dung tổng hợp theo lớp</span></div><div><b aria-hidden="true">↗</b><span><strong>Kết nối hai bộ tài liệu nguồn</strong>Hà Giang cũ &amp; Tuyên Quang cũ</span></div></div></div></div>
 <section class="section grades-section" id="khoi-lop"><div class="wrap"><div class="head reveal"><div><span class="eyebrow">Bắt đầu hành trình</span><h2>Bộ học liệu số lớp 1–12</h2><p class="intro">Chọn cấp học và khối lớp để mở học liệu tổng hợp, mục lục bài học và nội dung đối chiếu.</p></div><a href="/thu-vien.php" class="text-link">Toàn bộ thư viện ↗</a></div>
 <div class="level-tabs" role="group" aria-label="Lọc khối lớp theo cấp học"><button class="level-tab" data-filter="all" aria-pressed="true">Tất cả</button><button class="level-tab" data-filter="th" aria-pressed="false">Tiểu học · 1–5</button><button class="level-tab" data-filter="thcs" aria-pressed="false">THCS · 6–9</button><button class="level-tab" data-filter="thpt" aria-pressed="false">THPT · 10–12</button></div>
