@@ -132,6 +132,12 @@
             }
           ],
           "layout": "slides"
+        },
+        {
+          "id": "pham-vi-hai-sach",
+          "type": "source_note",
+          "text": "Các hình và hoạt động trong bài đến từ sách GDĐP lớp 2 của Hà Giang và Tuyên Quang trước sáp nhập. Cả hai địa bàn nay thuộc tỉnh Tuyên Quang. Những ảnh dưới đây minh họa kiểu nhà hoặc vật liệu theo sách.",
+          "source": "HG2, tr. 18–22; TQ2, tr. 31–35"
         }
       ],
       "collapsible": true
@@ -259,6 +265,41 @@
           "type": "discussion",
           "text": "Quan sát các hình và nói tên nhà ở truyền thống, các dân tộc được giới thiệu. Chia sẻ về các vật liệu chính dùng để làm nhà.",
           "source": "HG2, tr. 18–22; TQ2, tr. 31–35"
+        },
+        {
+          "id": "chon-nhan-dinh-nha-o",
+          "type": "table",
+          "head": [
+            "Nhận định",
+            "Đúng hay sai?"
+          ],
+          "rows": [
+            [
+              "Kiểu nhà của mỗi dân tộc gắn với nơi cư trú và phong tục.",
+              "…"
+            ],
+            [
+              "Người dân chỉ dùng tre, cỏ gianh và lá cọ để làm nhà.",
+              "…"
+            ],
+            [
+              "Nhà ở truyền thống là nét đẹp văn hóa cần được giữ gìn.",
+              "…"
+            ]
+          ],
+          "source": "TQ2, tr. 32 (PDF tr. 33)"
+        },
+        {
+          "id": "giai-thich-vat-lieu",
+          "type": "question",
+          "text": "Chọn những nhận định đúng trong bảng. Với nhận định về vật liệu, hãy quan sát ảnh và kể thêm một vật liệu khác.",
+          "source": "TQ2, tr. 32 (PDF tr. 33)"
+        },
+        {
+          "id": "noi-dac-diem-nha",
+          "type": "question",
+          "text": "Trước khi xem bảng đối chiếu bên dưới, hãy chọn kiểu nhà phù hợp cho mỗi đặc điểm: tường đất, hàng rào đá, cầu thang, khung tre gỗ, mái ngói âm dương, mái lá cọ hoặc cỏ tranh. Một vật liệu lợp mái có thể xuất hiện ở cả hai kiểu nhà.",
+          "source": "HG2, hoạt động 3, tr. 21"
         },
         {
           "id": "dac-diem",
