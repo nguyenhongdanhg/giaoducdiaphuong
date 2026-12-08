@@ -2,6 +2,7 @@
 require_once is_file(__DIR__.'/config/config.php')?__DIR__.'/config/config.php':dirname(__DIR__).'/config/config.php';
 require_once is_file(__DIR__.'/inc/site_ui.php')?__DIR__.'/inc/site_ui.php':dirname(__DIR__).'/inc/site_ui.php';
 require_once is_file(__DIR__.'/inc/digital_lessons.php')?__DIR__.'/inc/digital_lessons.php':dirname(__DIR__).'/inc/digital_lessons.php';
+require_once is_file(__DIR__.'/inc/learning_search.php')?__DIR__.'/inc/learning_search.php':dirname(__DIR__).'/inc/learning_search.php';
 $grade = max(0, min(12, (int)($_GET['lop'] ?? 0)));
 $q = is_string($_GET['q'] ?? null) ? trim(mb_substr($_GET['q'], 0, 120, 'UTF-8')) : '';
 $sql = "SELECT * FROM books WHERE " . GDDP_PUBLIC_COMPILATION_FILTER . " ORDER BY grade_id,updated_at DESC";
@@ -11,26 +12,6 @@ $booksById = [];
 foreach ($rows as $book) {
     $byGrade[(int)$book['grade_id']][] = gddp_present_book($book);
     $booksById[(int)$book['id']] = $book;
-}
-
-function library_search_normalize(string $value): string {
-    $value = mb_strtolower($value, 'UTF-8');
-    $value = preg_replace(
-        ['/\p{M}+/u', '/[àáạảãâầấậẩẫăằắặẳẵ]/u', '/[èéẹẻẽêềếệểễ]/u', '/[ìíịỉĩ]/u',
-         '/[òóọỏõôồốộổỗơờớợởỡ]/u', '/[ùúụủũưừứựửữ]/u', '/[ỳýỵỷỹ]/u', '/đ/u'],
-        ['', 'a', 'e', 'i', 'o', 'u', 'y', 'd'],
-        $value
-    ) ?? '';
-    return trim(preg_replace('/[^a-z0-9]+/', ' ', $value) ?? '');
-}
-
-function library_search_matches(string $text, array $words): bool {
-    if (!$words) return false;
-    $normalized = ' ' . library_search_normalize($text) . ' ';
-    foreach ($words as $word) {
-        if (!str_contains($normalized, ' ' . $word . ' ')) return false;
-    }
-    return true;
 }
 
 $normalizedQuery = library_search_normalize($q);

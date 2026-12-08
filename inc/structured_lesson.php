@@ -36,10 +36,7 @@ $hasMap=(bool)array_filter($mapData['places']??[],fn($p)=>in_array($key,$p['less
 if($hasMap){$sourceStage=$navigation['nguon'];unset($navigation['nguon']);$navigation['bando']=['label'=>'Kết nối địa phương','icon'=>'leaf','color'=>'teal'];$navigation['nguon']=$sourceStage;}
 
 $asset=$entry['asset_path'];$topic=digital_topic((string)($entry['topic_id']??''));
-function sl_icon(string $name): string {
- $paths=['chat'=>'M4 4h16v12H9l-5 4ZM8 8h8M8 12h5','spark'=>'m12 3 2.6 6.4L21 12l-6.4 2.6L12 21l-2.6-6.4L3 12l6.4-2.6Z','book'=>'M12 6v15M3 3c4 0 6 1 9 3 3-2 5-3 9-3v15c-4 0-6 1-9 3-3-2-5-3-9-3Z','pencil'=>'m4 15 11-11 5 5L9 20l-6 1ZM13 6l5 5','leaf'=>'M20 3C9 3 3 7 3 13c0 5 4 8 8 7 6-1 9-8 9-17ZM4 20 16 8','quiz'=>'M5 3h14v18H5ZM8 8l1 1 2-2m2 1h3M8 14l1 1 2-2m2 1h3','source'=>'M8 3h9l4 4v14H3V3Zm9 0v5h4M7 12h10M7 16h7','audio'=>'m3 10 4 0 5-5v14l-5-5H3Zm12-3c3 3 3 7 0 10m3-13c5 5 5 11 0 16'];
- return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'.($paths[$name]??$paths['book']).'"/></svg>';
-}
+require_once __DIR__.'/lesson_icons.php';
 function sl_date(string $value): string {return preg_match('/^\d{4}-\d{2}-\d{2}$/D',$value)?implode('/',array_reverse(explode('-',$value))):$value;}
 function sl_source(?string $text): string {return $text?'<small class="sl-source">Nguồn: '.e(preg_replace_callback('/\b(HG|TQ)(1[0-2]|[1-9])\b/u',fn($m)=>'sách GDĐP '.($m[1]==='HG'?'Hà Giang':'Tuyên Quang').' cũ, lớp '.$m[2],$text)).'</small>':'';}
 function sl_figure(array $image,string $asset): string {
