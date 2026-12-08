@@ -251,17 +251,25 @@ html{scroll-padding-top:100px}
 </style><style>
 /* Compact editorial homepage */
 .hero-shell{background:radial-gradient(ellipse at 85% 10%,#d9eee4,transparent 58%),linear-gradient(125deg,#fffaf0,#f5f8f3);color:#173b3a}
-.hero{padding:clamp(24px,3.5vw,52px) 0;gap:clamp(20px,4vw,54px);align-items:center}
-.hero-title .headline-opening{font-size:clamp(1.65rem,2.65vw,2.8rem);letter-spacing:-.035em;line-height:1.22;color:#173b3a}
-.hero-title .headline-accent{font-size:clamp(1.85rem,3.15vw,3.3rem);letter-spacing:-.045em;line-height:1.2;padding:4px 0 9px;background:linear-gradient(110deg,#12675b,#47836a,#a17637);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-.hero-copy>p{margin-top:12px;line-height:1.65;font-size:.96rem;color:#425d59}
+.hero{grid-template-columns:minmax(0,1.03fr) minmax(0,1fr);padding:clamp(24px,3.5vw,52px) 0;gap:clamp(20px,4vw,54px);align-items:center}
+.hero-copy{min-width:0;container-type:inline-size}
+.hero-title .headline-opening,.hero-title .headline-accent{white-space:nowrap}
+.hero-title .headline-opening{font-size:min(2.4vw,2.8rem);font-size:min(5.65cqi,3.35rem);font-weight:700;letter-spacing:-.045em;line-height:1.22;color:#173b3a}
+.hero-title .headline-accent{font-size:min(2.75vw,3.3rem);font-size:min(6.55cqi,4.1rem);letter-spacing:-.045em;line-height:1.2;padding:4px 0 9px;background:linear-gradient(110deg,#12675b,#47836a,#865c29);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero-highlights{margin-top:18px;padding:13px clamp(12px,3cqi,20px);border:1px solid #bcd7c9;border-left:4px solid #27806d;border-radius:14px;background:#ffffffd9;box-shadow:0 7px 26px #214b3710}
+.hero-highlights h2{margin:0 0 6px;color:#174f45;font-size:clamp(.92rem,4.2cqi,1.36rem);font-weight:800;line-height:1.4;letter-spacing:-.025em}
+.hero-highlights ul{list-style:none;margin:0;padding:0}
+.hero-highlights li{display:grid;grid-template-columns:22px minmax(0,1fr);align-items:center;gap:9px;padding:5px 0;color:#244841;font-size:clamp(.78rem,2.6cqi,1rem);font-weight:600;line-height:1.4}
+.hero-highlights li + li{border-top:1px solid #e2ece6}
+.hero-highlights li span{display:grid;place-items:center;height:22px;border-radius:6px;background:#e4f2e9;color:#1c6958;font-family:system-ui,sans-serif;font-size:.88rem;font-weight:800}
+.hero-highlights li:nth-child(even) span{background:#f6edda;color:#7d5c31}
 .hero .eyebrow{color:#49766b}.hero .light{background:linear-gradient(115deg,#0c675b,#238577)}.hero .outline{color:#17685c;border-color:#a8c9bc;background:#ffffffa6}
 .hero-actions{margin-top:16px;gap:10px}.hero-note{margin-top:12px}.hero .visual-card{min-height:0;height:clamp(245px,28vw,365px);border-radius:22px;overflow:hidden}
 .section{padding:clamp(28px,4vw,48px) 0}.head{margin-bottom:20px}.head h2{font-size:clamp(1.5rem,2.6vw,2.2rem)}
 .collection-shelves{gap:16px}.collection-shelf{padding:18px;border:1px solid #dce8df;border-radius:20px;background:linear-gradient(145deg,#fff,#f5faf6);box-shadow:0 5px 18px #143e3310}
 .collection-shelf h3{margin-bottom:12px;color:#205e51}.collection-shelf .grades{gap:12px}
 .home-tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.home-tool{display:flex;align-items:center;gap:14px;padding:17px;border:1px solid #dce8e2;border-radius:18px;background:#fff;color:#23483f;text-decoration:none;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;min-width:0}.home-tool:hover,.home-tool:focus-visible{transform:translateY(-4px);box-shadow:0 12px 26px #164c3820;border-color:#8bbba9}.home-tool-icon{width:48px;height:48px;flex:0 0 48px;display:grid;place-items:center;border-radius:14px;background:#e5f4eb;color:#16725c}.home-tool-icon svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.home-tool strong{display:block;font-size:1rem}.home-tool small{display:block;font-size:.8rem;color:#526b64;line-height:1.4;margin-top:3px}.home-tool:first-child{background:linear-gradient(135deg,#e6f7ee,#fff);border-color:#a8d4c1}.home-tool:nth-child(2n) .home-tool-icon{background:#e9effa;color:#395e91}.home-tool:nth-child(3n) .home-tool-icon{background:#fff0d9;color:#9b692c}
-@media(max-width:760px){.hero{padding:26px 0;gap:20px}.hero-title .headline-opening{font-size:clamp(1.65rem,6vw,2.4rem)}.hero-title .headline-accent{font-size:clamp(1.8rem,7vw,2.65rem)}.home-tools{grid-template-columns:repeat(2,minmax(0,1fr))}.home-tool{padding:12px;gap:9px}.home-tool-icon{width:36px;height:36px;flex-basis:36px}.home-tool-icon svg{width:22px;height:22px}.collection-shelf{padding:12px}}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr);padding:26px 0;gap:20px}.home-tools{grid-template-columns:repeat(2,minmax(0,1fr))}.home-tool{padding:12px;gap:9px}.home-tool-icon{width:36px;height:36px;flex-basis:36px}.home-tool-icon svg{width:22px;height:22px}.collection-shelf{padding:12px}}
 @media(max-width:420px){.home-tools{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.home-tool{transition:none}.home-tool:hover{transform:none}}
 </style></head>
@@ -271,7 +279,21 @@ html{scroll-padding-top:100px}
 <main id="noi-dung">
 <div class="hero-shell"><div class="wrap"><section class="hero" aria-labelledby="hero-title">
 <div class="hero-copy"><span class="eyebrow"><i class="status-dot" aria-hidden="true"></i>Không gian học liệu số · Tuyên Quang</span>
-<h1 id="hero-title" class="hero-title"><span class="headline-opening">Bộ học liệu số Giáo dục địa phương</span><em class="headline-accent">Tỉnh Tuyên Quang hợp nhất</em></h1><p>Học liệu lớp 1–12 từ Hà Giang cũ và Tuyên Quang cũ. Khám phá quê hương qua bài học, hình ảnh, bản đồ và trợ lý AI.</p>
+<h1 id="hero-title" class="hero-title">
+  <span class="headline-opening">Bộ học liệu giáo dục địa phương</span>
+  <em class="headline-accent">Tỉnh Tuyên Quang hợp nhất</em>
+</h1>
+<section class="hero-highlights" aria-labelledby="hero-highlights-title">
+  <h2 id="hero-highlights-title">Học giáo dục địa phương tất cả trong một</h2>
+  <ul>
+    <li><span aria-hidden="true">↔</span>Hợp nhất chủ đề và địa danh hành chính sau sáp nhập</li>
+    <li><span aria-hidden="true">⌖</span>Tra cứu bản đồ thuận tiện</li>
+    <li><span aria-hidden="true">▶</span>Nội dung đa phương tiện phong phú</li>
+    <li><span aria-hidden="true">✓</span>Luyện tập, củng cố linh hoạt</li>
+    <li><span aria-hidden="true">✦</span>Trợ lý AI tiện lợi</li>
+    <li><span aria-hidden="true">◆</span>Nhiều tiện ích và hoạt động học tập thú vị</li>
+  </ul>
+</section>
 <div class="hero-actions"><a class="btn light" href="#khoi-lop">Khám phá học liệu số <span aria-hidden="true">↗</span></a><a class="btn outline" href="/thu-vien.php">Vào thư viện →</a></div>
 <form class="search-bar" role="search" action="/thu-vien.php" method="get"><label for="book-search" aria-label="Tìm sách">⌕</label><input id="book-search" type="search" name="q" placeholder="Tìm học liệu theo tên…" aria-label="Tên sách cần tìm"><button class="btn primary" type="submit">Tìm kiếm</button></form>
 <div class="hero-note"><span aria-hidden="true">▣</span>Mở trang sách · Chạm miền di sản</div></div>
