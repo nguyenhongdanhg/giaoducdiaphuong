@@ -117,7 +117,7 @@
                 470.05,
                 383.24
               ],
-              "caption": "Thác Bản Ba",
+              "caption": "Thác Bản Ba, xã Trung Hà, tỉnh Tuyên Quang (trước thuộc huyện Chiêm Hoá).",
               "method": "reviewed_photo_crop"
             },
             {
@@ -170,7 +170,7 @@
         {
           "id": "canh-quan",
           "type": "p",
-          "text": "Hai bên thác có rừng xanh, cây cổ thụ và thảm thực vật phong phú, tạo nên cảnh quan nguyên sơ. Tư liệu ghi thác được xếp hạng di tích quốc gia năm 2007.",
+          "text": "Hai bên thác có rừng xanh, cây cổ thụ hàng trăm năm tuổi và thảm thực vật phong phú. Theo sách, Bộ Văn hóa – Thông tin xếp hạng thác Bản Ba là di tích quốc gia năm 2007.",
           "source": "TQ3, trang in 14"
         },
         {
@@ -234,6 +234,40 @@
           "type": "question",
           "text": "Đóng vai người dân địa phương giới thiệu thác Bản Ba. Quan sát sự khác nhau của dòng thác trong các ảnh.",
           "source": "TQ3, hoạt động 2 trang in 15"
+        },
+        {
+          "id": "hoat-dong-qua-anh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq3-17-fig11.svg",
+              "source": "TQ3",
+              "pdf": 17,
+              "bbox": [
+                59,
+                111,
+                284,
+                290
+              ],
+              "caption": "Hình 11. Ngắm cảnh thác Bản Ba, xã Trung Hà, tỉnh Tuyên Quang.",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-17-fig12.svg",
+              "source": "TQ3",
+              "pdf": 17,
+              "bbox": [
+                296,
+                111,
+                518,
+                290
+              ],
+              "caption": "Hình 12. Tham quan bản làng và tìm hiểu sinh hoạt của người dân địa phương.",
+              "method": "reviewed_photo_crop"
+            }
+          ],
+          "source": "TQ3, tr. 16"
         },
         {
           "id": "hoat-dong",
@@ -310,7 +344,7 @@
       470.05,
       383.24
     ],
-    "caption": "Thác Bản Ba",
+    "caption": "Thác Bản Ba, xã Trung Hà, tỉnh Tuyên Quang (trước thuộc huyện Chiêm Hoá).",
     "method": "reviewed_photo_crop"
   },
   "coverage": [
