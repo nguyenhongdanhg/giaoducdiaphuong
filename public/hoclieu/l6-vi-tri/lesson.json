@@ -113,7 +113,7 @@
           "items": [
             {
               "path": "assets/hg6-56-1.svg",
-              "caption": "Lược đồ hành chính Hà Giang năm nguồn, trước sáp nhập",
+              "caption": "Hình 2. Lược đồ hành chính tỉnh Hà Giang cũ. Dùng để đọc địa giới lịch sử trong sách (HG6, tr. 56).",
               "source": "HG6",
               "pdf": 56,
               "bbox": [
@@ -126,7 +126,7 @@
             },
             {
               "path": "assets/tq6-37-1.svg",
-              "caption": "Bản đồ hành chính Tuyên Quang trước sáp nhập",
+              "caption": "Hình 5.1. Bản đồ hành chính tỉnh Tuyên Quang cũ. Dùng để xác định các điểm cực, địa bàn tiếp giáp và đơn vị hành chính trong sách (TQ6, tr. 37).",
               "source": "TQ6",
               "pdf": 37,
               "bbox": [
@@ -157,6 +157,110 @@
             ]
           ],
           "source": "HG6, tr. 54–59; TQ6, tr. 36–39"
+        },
+        {
+          "id": "pham-vi-bang-hg6",
+          "type": "p",
+          "text": "Bảng 1. Diện tích và đơn vị hành chính của tỉnh Hà Giang cũ năm 2020. Tên thành phố, huyện và các cột xã, phường, thị trấn phản ánh địa giới và cơ cấu hành chính tại thời điểm thống kê.",
+          "source": "HG6, tr. 57"
+        },
+        {
+          "id": "bang-hanh-chinh-hg6-2020",
+          "type": "table",
+          "head": [
+            "Huyện, thành phố năm 2020",
+            "Số xã",
+            "Số phường",
+            "Số thị trấn",
+            "Diện tích (km²)"
+          ],
+          "rows": [
+            [
+              "Toàn tỉnh",
+              "175",
+              "5",
+              "13",
+              "7.929,48"
+            ],
+            [
+              "Thành phố Hà Giang",
+              "3",
+              "5",
+              "0",
+              "133,46"
+            ],
+            [
+              "Huyện Bắc Quang",
+              "21",
+              "0",
+              "2",
+              "1.105,64"
+            ],
+            [
+              "Huyện Quang Bình",
+              "14",
+              "0",
+              "1",
+              "791,78"
+            ],
+            [
+              "Huyện Vị Xuyên",
+              "22",
+              "0",
+              "2",
+              "1.478,41"
+            ],
+            [
+              "Huyện Bắc Mê",
+              "12",
+              "0",
+              "1",
+              "856,06"
+            ],
+            [
+              "Huyện Hoàng Su Phì",
+              "23",
+              "0",
+              "1",
+              "632,38"
+            ],
+            [
+              "Huyện Xín Mần",
+              "17",
+              "0",
+              "1",
+              "587,02"
+            ],
+            [
+              "Huyện Quản Bạ",
+              "12",
+              "0",
+              "1",
+              "542,24"
+            ],
+            [
+              "Huyện Yên Minh",
+              "17",
+              "0",
+              "1",
+              "776,59"
+            ],
+            [
+              "Huyện Đồng Văn",
+              "17",
+              "0",
+              "2",
+              "451,71"
+            ],
+            [
+              "Huyện Mèo Vạc",
+              "17",
+              "0",
+              "1",
+              "574,19"
+            ]
+          ],
+          "source": "HG6, Bảng 1, tr. 57"
         },
         {
           "id": "bien-doi-lanh-tho",
@@ -253,6 +357,97 @@
           "type": "question",
           "text": "Giải thích vai trò cửa khẩu, đường giao thông; tính khoảng cách trung tâm – Hà Nội theo tỉ lệ bản đồ nguồn và nói rõ là khoảng cách đường chim bay hay hành trình. Không coi độ dài tuyến ở sách là độ dài đường từ mọi xã.",
           "source": "HG6, tr. 58–59"
+        },
+        {
+          "id": "bang-toa-do-tq6",
+          "type": "table",
+          "head": [
+            "Điểm cực của Tuyên Quang cũ",
+            "Tọa độ địa lí"
+          ],
+          "rows": [
+            [
+              "Bắc",
+              "22°41′B"
+            ],
+            [
+              "Nam",
+              "…"
+            ],
+            [
+              "Đông",
+              "…"
+            ],
+            [
+              "Tây",
+              "…"
+            ]
+          ],
+          "source": "TQ6, tr. 38"
+        },
+        {
+          "id": "bang-tiep-giap-tq6",
+          "type": "table",
+          "head": [
+            "Hướng tiếp giáp của Tuyên Quang cũ",
+            "Tỉnh tiếp giáp tại thời điểm trong sách"
+          ],
+          "rows": [
+            [
+              "Bắc và tây bắc",
+              "Hà Giang"
+            ],
+            [
+              "Nam",
+              "…"
+            ],
+            [
+              "Đông và đông bắc",
+              "…"
+            ],
+            [
+              "Tây",
+              "…"
+            ]
+          ],
+          "source": "TQ6, tr. 38"
+        },
+        {
+          "id": "dien-bang-tq6",
+          "type": "question",
+          "text": "Dùng thông tin trong sách và Hình 5.1 để điền hai bảng. Chỉ trên bản đồ đường giới hạn của tỉnh Tuyên Quang cũ và kể tên thành phố, các huyện trên bản đồ.",
+          "source": "TQ6, tr. 36–38"
+        },
+        {
+          "id": "bang-nhan-dinh-tq6",
+          "type": "table",
+          "head": [
+            "Nhận định cần xét theo địa giới trong sách",
+            "Đúng hay sai?"
+          ],
+          "rows": [
+            [
+              "Hà Giang nằm ở phía bắc và tây bắc của Tuyên Quang.",
+              "…"
+            ],
+            [
+              "Phía tây của Tuyên Quang tiếp giáp cả Yên Bái và Lào Cai.",
+              "…"
+            ],
+            [
+              "Quốc lộ 2 là tuyến giao thông quan trọng chạy qua Tuyên Quang.",
+              "…"
+            ],
+            [
+              "Thành phố Tuyên Quang là trung tâm chính trị, kinh tế, văn hóa và xã hội của tỉnh.",
+              "…"
+            ],
+            [
+              "Tuyên Quang có đường bờ biển, thuận tiện giao lưu qua biển.",
+              "…"
+            ]
+          ],
+          "source": "TQ6, tr. 38"
         },
         {
           "id": "nhan-xet-pham-vi",
