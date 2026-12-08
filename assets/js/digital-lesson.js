@@ -43,8 +43,89 @@
  const dialog=document.getElementById('imageDialog');document.querySelectorAll('[data-full]').forEach(x=>x.onclick=()=>{dialog.querySelector('img').src=x.dataset.full;dialog.querySelector('img').alt=x.querySelector('img').alt;dialog.querySelector('p').textContent=x.closest('figure').querySelector('figcaption').textContent;dialog.showModal();});document.getElementById('closeImage').onclick=()=>dialog.close();
  function reveal(id){const target=document.getElementById(id);if(!target)return;let el=target;while(el){if(el.tagName==='DETAILS')el.open=true;el=el.parentElement;}target.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});}
  document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a)reveal(a.getAttribute('href').slice(1));});window.addEventListener('hashchange',()=>reveal(location.hash.slice(1)));if(location.hash)reveal(location.hash.slice(1));
- const read=document.getElementById('readLesson'),status=document.getElementById('speechStatus');let reading=false;
- read.onclick=()=>{if(!('speechSynthesis'in window)){status.textContent='Thiết bị chưa hỗ trợ đọc văn bản.';return;}if(reading){speechSynthesis.cancel();reading=false;status.textContent='Đã dừng nghe đọc.';return;}const text=[cfg.title,...document.querySelectorAll('.sl-reading-column [data-lesson-prose] > p')].map(x=>typeof x==='string'?x:x.textContent).join('. ');const u=new SpeechSynthesisUtterance(text);u.lang='vi-VN';u.rate=.85;u.onend=()=>{reading=false;status.textContent='Đã đọc xong.';};u.onerror=()=>{reading=false;status.textContent='Thiết bị chưa phát được giọng đọc tiếng Việt.';};reading=true;status.textContent='Đang đọc bằng giọng của thiết bị · bấm lại để dừng.';speechSynthesis.speak(u);};window.addEventListener('pagehide',()=>{if('speechSynthesis'in window)speechSynthesis.cancel();});
+ const read=document.getElementById('readLesson'),speechStatus=document.getElementById('speechStatus');
+ if(read&&speechStatus){
+  const audio=new Audio();
+  let run=0, controller, url='', waitingForTap=false, usingDevice=false;
+  const speech=cfg.speech;
+  function releaseAudio(){
+   audio.onended=null;
+   audio.pause();
+   audio.removeAttribute('src');
+   if(url)URL.revokeObjectURL(url);
+   url='';
+  }
+  function stopReading(message=''){
+   run++;
+   controller?.abort();
+   controller=null;
+   waitingForTap=false;
+   releaseAudio();
+   if(usingDevice&&'speechSynthesis'in window)speechSynthesis.cancel();
+   usingDevice=false;
+   read.setAttribute('aria-pressed','false');
+   speechStatus.textContent=message;
+  }
+  function readOnDevice(id){
+   if(!('speechSynthesis'in window)){
+    stopReading('Thiết bị chưa hỗ trợ đọc văn bản.');
+    return;
+   }
+   const text=[cfg.title,...[...document.querySelectorAll('.sl-reading-column [data-lesson-prose] > p')].map(el=>el.textContent)].join('. ');
+   const utterance=new SpeechSynthesisUtterance(text);
+   utterance.lang='vi-VN';
+   utterance.rate=.85;
+   utterance.voice=speechSynthesis.getVoices().find(voice=>/^vi(?:-|$)/i.test(voice.lang))||null;
+   utterance.onend=()=>{if(id===run)stopReading('Đã đọc xong.');};
+   utterance.onerror=()=>{if(id===run)stopReading('Thiết bị chưa phát được giọng đọc tiếng Việt.');};
+   usingDevice=true;
+   speechStatus.textContent='Đang đọc bằng giọng thiết bị · bấm lại để dừng.';
+   speechSynthesis.speak(utterance);
+  }
+  async function playAudio(id){
+   try{
+    await audio.play();
+    if(id===run)speechStatus.textContent='Đang đọc bằng giọng Gemini · bấm lại để dừng.';
+   }catch(error){
+    if(id!==run)return;
+    if(error.name==='NotAllowedError'){
+     waitingForTap=true;
+     speechStatus.textContent='Âm thanh đã sẵn sàng. Bấm lại để phát.';
+    }else stopReading('Chưa phát được âm thanh. Bấm để thử lại.');
+   }
+  }
+  async function readPart(index,id){
+   if(index===speech.parts){stopReading('Đã đọc xong.');return;}
+   releaseAudio();
+   speechStatus.textContent='Đang chuẩn bị âm thanh bài học…';
+   try{
+    const response=await fetch('/nghe-bai-hoc.php',{
+     method:'POST', signal:controller.signal,
+     body:new URLSearchParams({lesson:cfg.key,part:String(index),csrf:speech.csrf})
+    });
+    if(!response.ok||!response.headers.get('Content-Type')?.startsWith('audio/wav'))throw new Error('Speech unavailable');
+    const blob=await response.blob();
+    if(id!==run)return;
+    url=URL.createObjectURL(blob);
+    audio.src=url;
+    audio.onended=()=>{if(id===run)readPart(index+1,id);};
+    await playAudio(id);
+   }catch(error){
+    if(id!==run)return;
+    if(index===0)readOnDevice(id);
+    else stopReading('Chưa tải được đoạn tiếp theo. Hãy thử lại.');
+   }
+  }
+  read.addEventListener('click',()=>{
+   if(waitingForTap){waitingForTap=false;void playAudio(run);return;}
+   if(controller||usingDevice){stopReading('Đã dừng nghe đọc.');return;}
+   const id=++run;
+   read.setAttribute('aria-pressed','true');
+   if(speech?.parts){controller=new AbortController();void readPart(0,id);}
+   else readOnDevice(id);
+  });
+  window.addEventListener('pagehide',()=>stopReading());
+ }
  document.querySelectorAll('[data-load-lesson-map]').forEach(button=>button.addEventListener('click',()=>{const frame=button.parentElement.querySelector('[data-lesson-map]');frame.src='/ban-do-bai-hoc.php?lesson='+encodeURIComponent(button.dataset.loadLessonMap);frame.hidden=false;button.hidden=true;}));
  // Reader controls never modify lesson content or answer state.
  const fontSizes=[-2,0,2,4];let fontStep=1;
