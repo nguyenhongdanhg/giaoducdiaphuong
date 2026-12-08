@@ -109,7 +109,7 @@
                 260.45,
                 270.55
               ],
-              "caption": "Ảnh tư liệu HG3, trang PDF 37, hình 1",
+              "caption": "Hình 3. Rước trống.",
               "method": "reviewed_photo_crop"
             },
             {
@@ -122,7 +122,7 @@
                 497.34,
                 270.62
               ],
-              "caption": "Ảnh tư liệu HG3, trang PDF 37, hình 2",
+              "caption": "Hình 4. Thầy cúng làm lễ bên trống.",
               "method": "reviewed_photo_crop"
             },
             {
@@ -135,7 +135,7 @@
                 260.2,
                 450.57
               ],
-              "caption": "Ảnh tư liệu HG3, trang PDF 37, hình 3",
+              "caption": "Hình 5. Múa trống.",
               "method": "reviewed_photo_crop"
             },
             {
@@ -148,7 +148,7 @@
                 497.2,
                 450.56
               ],
-              "caption": "Ảnh tư liệu HG3, trang PDF 37, hình 4",
+              "caption": "Hình 6. Múa kiếm.",
               "method": "reviewed_photo_crop"
             }
           ]
@@ -264,7 +264,7 @@
                 499.8,
                 378.01
               ],
-              "caption": "Ảnh tư liệu TQ3, trang PDF 33, hình 1",
+              "caption": "Hình 7. Rước kiệu Thành hoàng ra quảng trường Tân Trào.",
               "method": "reviewed_photo_crop"
             },
             {
@@ -277,7 +277,7 @@
                 285.6,
                 623.9
               ],
-              "caption": "Ảnh tư liệu TQ3, trang PDF 33, hình 2",
+              "caption": "Hình 8. Biểu diễn văn nghệ.",
               "method": "reviewed_photo_crop"
             },
             {
@@ -290,7 +290,7 @@
                 520.62,
                 623.9
               ],
-              "caption": "Ảnh tư liệu TQ3, trang PDF 33, hình 3",
+              "caption": "Hình 9. Kéo co.",
               "method": "reviewed_photo_crop"
             },
             {
@@ -303,7 +303,7 @@
                 304.64,
                 228.35
               ],
-              "caption": "Ảnh tư liệu TQ3, trang PDF 34, hình 1",
+              "caption": "Hình 10. Tung còn.",
               "method": "reviewed_photo_crop"
             },
             {
@@ -316,7 +316,7 @@
                 536.1,
                 228.35
               ],
-              "caption": "Ảnh tư liệu TQ3, trang PDF 34, hình 2",
+              "caption": "Hình 11. Hoạt cảnh xuống đồng.",
               "method": "reviewed_photo_crop"
             }
           ]
@@ -326,6 +326,25 @@
           "type": "p",
           "text": "Phần lễ trang nghiêm ở đình: sách mô tả tám mâm cỗ do tám thanh niên đội vào, nghi thức khi trống vang; tiếp đó rước kiệu Thành hoàng ra quảng trường. Phần hội có văn nghệ, kéo co, tung còn, leo cầu vồng, hoạt cảnh xuống đồng và sinh hoạt nông nghiệp. Đây là hoạt động quan sát, tìm hiểu, không yêu cầu học sinh thực hiện nghi thức tín ngưỡng.",
           "source": "TQ3, trang in 31–33"
+        },
+        {
+          "id": "chon-dap-an-le-nguoi-giay",
+          "type": "table",
+          "head": [
+            "Câu hỏi",
+            "Các phương án"
+          ],
+          "rows": [
+            [
+              "Bài đọc giới thiệu lễ hội năm mới của dân tộc nào?",
+              "A. Dao · B. Giáy · C. Mông"
+            ],
+            [
+              "Lễ hội diễn ra trong tháng nào theo âm lịch?",
+              "A. Tháng Giêng · B. Tháng Hai · C. Tháng Ba"
+            ]
+          ],
+          "source": "HG3, tr. 36"
         },
         {
           "id": "doc-hieu",
@@ -361,6 +380,26 @@
       "icon": "leaf",
       "color": "rose",
       "blocks": [
+        {
+          "id": "hinh-goi-y-buu-thiep",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq3-35-fig12.svg",
+              "source": "TQ3",
+              "pdf": 35,
+              "bbox": [
+                177.2,
+                254.3,
+                395.7,
+                395.7
+              ],
+              "caption": "Hình 12. Cảnh rước hội dùng làm gợi ý trang trí bưu thiếp.",
+              "method": "reviewed_photo_crop"
+            }
+          ]
+        },
         {
           "id": "buu-thiep",
           "type": "p",
