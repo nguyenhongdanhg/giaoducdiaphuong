@@ -137,7 +137,7 @@
         {
           "id": "duong-hanh-phuc",
           "type": "p",
-          "text": "Đèo Mã Pì Lèng nằm trên con đường Hạnh Phúc, giữa cảnh quan Công viên Địa chất toàn cầu Cao nguyên đá Đồng Văn. Nhìn từ đèo có thể thấy hẻm vực sông Nho Quế.",
+          "text": "Đèo Mã Pì Lèng nằm trên con đường Hạnh Phúc, giữa cảnh quan Công viên Địa chất toàn cầu Cao nguyên đá Đồng Văn. Nhìn từ đèo có thể thấy hẻm vực sông Nho Quế. Theo địa giới ghi trong sách, con đường nối hai huyện Đồng Văn và Mèo Vạc của tỉnh Hà Giang cũ.",
           "source": "HG3, tr. 12"
         },
         {
@@ -229,6 +229,40 @@
       "color": "rose",
       "blocks": [
         {
+          "id": "hinh-goi-y-buu-thiep",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/hg3-14-fig9.svg",
+              "source": "HG3",
+              "pdf": 14,
+              "bbox": [
+                42,
+                228,
+                263,
+                376
+              ],
+              "caption": "Hình 9. Đường đèo Mã Pì Lèng uốn theo sườn núi.",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/hg3-14-fig10.svg",
+              "source": "HG3",
+              "pdf": 14,
+              "bbox": [
+                276,
+                228,
+                496,
+                376
+              ],
+              "caption": "Hình 10. Sông Nho Quế chảy giữa hai vách núi.",
+              "method": "reviewed_photo_crop"
+            }
+          ],
+          "source": "HG3, tr. 14"
+        },
+        {
           "id": "buoc-buu-thiep",
           "type": "p",
           "text": "Chuẩn bị bìa cứng, bút màu, kéo, hồ dán và ảnh. Dán/vẽ cảnh đẹp; viết thông tin giới thiệu; ghi lời chúc; trang trí bưu thiếp. Trưng bày và giới thiệu sản phẩm trước lớp.",
@@ -293,7 +327,7 @@
       262.04,
       324.58
     ],
-    "caption": "Đèo Mã Pì Lèng",
+    "caption": "Đèo Mã Pì Lèng, tỉnh Tuyên Quang. Theo sách, đoạn đèo đi qua địa bàn Pải Lủng và Pả Vi cũ, nay thuộc các xã Đồng Văn và Mèo Vạc.",
     "method": "reviewed_photo_crop"
   },
   "coverage": [
