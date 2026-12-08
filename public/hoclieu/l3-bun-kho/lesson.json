@@ -45,7 +45,7 @@
                 261.8,
                 447.13
               ],
-              "caption": "Ảnh tư liệu TQ3, trang PDF 23, hình 1",
+              "caption": "Hình 1. Quan sát và chọn tên nghề phù hợp.",
               "method": "reviewed_photo_crop"
             },
             {
@@ -58,7 +58,7 @@
                 499.8,
                 447.13
               ],
-              "caption": "Ảnh tư liệu TQ3, trang PDF 23, hình 2",
+              "caption": "Hình 2. Quan sát và chọn tên nghề phù hợp.",
               "method": "reviewed_photo_crop"
             },
             {
@@ -71,7 +71,7 @@
                 261.8,
                 626.72
               ],
-              "caption": "Ảnh tư liệu TQ3, trang PDF 23, hình 3",
+              "caption": "Hình 3. Quan sát và chọn tên nghề phù hợp.",
               "method": "reviewed_photo_crop"
             },
             {
@@ -84,7 +84,7 @@
                 499.8,
                 626.72
               ],
-              "caption": "Ảnh tư liệu TQ3, trang PDF 23, hình 4",
+              "caption": "Hình 4. Quan sát và chọn tên nghề phù hợp.",
               "method": "reviewed_photo_crop"
             }
           ]
@@ -285,7 +285,7 @@
         {
           "id": "ke-quy-trinh",
           "type": "question",
-          "text": "Kể lại các bước làm bún: ngâm và vo gạo; nghiền; nhào bột; ép, cắt sợi; phơi; đóng gói.",
+          "text": "Quan sát các hình 9–14 rồi kể lại sáu bước làm bún khô theo đúng thứ tự. Chỉ vào ảnh tương ứng khi giới thiệu mỗi bước.",
           "source": "TQ3, hoạt động 2a trang in 25"
         },
         {
@@ -352,6 +352,40 @@
           "type": "p",
           "text": "Lá cơm tím hoặc cơm đỏ được rửa, đun lấy nước, để nguội và dùng ngâm gạo 6–8 giờ theo sách. Màu vàng lấy từ nghệ tươi nghiền, lọc nước để ngâm gạo. Màu xanh dùng lá chùm ngây rửa sạch, phơi khô, nghiền bột, trộn với bột gạo. Đây là kiến thức tìm hiểu nghề, không phải nhiệm vụ tự chế biến khi thiếu người lớn hướng dẫn.",
           "source": "TQ3, hoạt động 2b trang in 26"
+        },
+        {
+          "id": "gao-ngam-nuoc-la-com",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
+            {
+              "path": "assets/tq3-27-fig15.svg",
+              "source": "TQ3",
+              "pdf": 27,
+              "bbox": [
+                57.65,
+                163.53,
+                278.82,
+                317.65
+              ],
+              "caption": "Hình 15. Gạo ngâm nước lá cơm tím.",
+              "method": "reviewed_photo_crop"
+            },
+            {
+              "path": "assets/tq3-27-fig16.svg",
+              "source": "TQ3",
+              "pdf": 27,
+              "bbox": [
+                290.59,
+                163.53,
+                511.76,
+                317.65
+              ],
+              "caption": "Hình 16. Gạo ngâm nước lá cơm đỏ.",
+              "method": "reviewed_photo_crop"
+            }
+          ],
+          "source": "TQ3, trang in 26"
         },
         {
           "id": "thu-nghe",
