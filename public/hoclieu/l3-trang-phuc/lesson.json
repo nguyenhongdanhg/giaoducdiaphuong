@@ -166,7 +166,7 @@
         {
           "id": "nung",
           "type": "p",
-          "text": "Trang phục Nùng nhuộm chàm; hai nguồn mô tả vải thô và vải bông tự dệt theo phạm vi riêng. Trang phục nữ gồm khăn, áo ngắn hoặc dài, váy, xà cạp, giày và trang sức bạc. Các nhóm khác nhau ở phối màu cổ áo, tay áo, phần ngực và dáng áo. Nam giới mặc áo ngắn, quần, khăn hoặc mũ.",
+          "text": "Trang phục Nùng nhuộm chàm; hai nguồn mô tả vải thô và vải bông tự dệt theo phạm vi riêng. Trang phục nữ gồm khăn, áo ngắn hoặc dài, váy, xà cạp, giày và trang sức bạc. Các nhóm khác nhau ở phối màu cổ áo, tay áo, phần ngực và dáng áo. Nam giới mặc áo ngắn, quần, khăn hoặc mũ. Sách Hà Giang nêu các ví dụ trang sức như vòng cổ, vòng tai, trâm cài tóc và dây chuyền.",
           "source": "HG3, tr. 22; TQ3, trang in 36"
         },
         {
@@ -178,7 +178,7 @@
         {
           "id": "pa-then",
           "type": "p",
-          "text": "Nữ phục Pà Thẻn có khăn, áo, thắt lưng, váy, yếm; nền đỏ, hoa văn chữ A, hình thoi, núi, sao, mắt cua, chân gà. Trang phục nam dùng bông nhuộm chàm hoặc đen bằng tro nếp theo sách, kèm khăn hoặc mũ. Nam và nữ đều dùng trang sức; nữ thường dùng nhiều hơn.",
+          "text": "Nữ phục Pà Thẻn có khăn, áo, thắt lưng, váy, yếm; nền đỏ, hoa văn chữ A, hình thoi, núi, sao, mắt cua, chân gà. Trang phục nam dùng bông nhuộm chàm hoặc đen bằng tro nếp theo sách, kèm khăn hoặc mũ. Nam và nữ đều dùng trang sức; nữ thường dùng nhiều hơn. Vòng tay, nhẫn và vòng cổ là các ví dụ được nêu trong sách.",
           "source": "HG3, tr. 24"
         },
         {
@@ -336,6 +336,57 @@
               "method": "reviewed_photo_crop"
             }
           ]
+        },
+        {
+          "id": "cau-hoi-mong",
+          "type": "question",
+          "text": "Kể các bộ phận của trang phục nam và nữ người Mông. So sánh màu sắc và hoa văn của hai bộ trang phục.",
+          "source": "HG3, tr. 20"
+        },
+        {
+          "id": "lua-chon-trang-phuc",
+          "type": "table",
+          "head": [
+            "Câu hỏi",
+            "Các phương án"
+          ],
+          "rows": [
+            [
+              "Sách Hà Giang mô tả trang phục người Tày như thế nào?",
+              "A. Phức tạp · B. Đa dạng · C. Giản dị"
+            ],
+            [
+              "Theo sách Hà Giang, người Tày dùng loại vải nào để may trang phục?",
+              "A. Lụa · B. Bông · C. Vải thô"
+            ],
+            [
+              "Màu chủ đạo của trang phục nữ Pà Thẻn là gì?",
+              "A. Đỏ · B. Đen · C. Chàm"
+            ],
+            [
+              "Nhóm hoa văn nào xuất hiện trên trang phục nữ Pà Thẻn?",
+              "A. Con ốc, hình vuông, quả trám · B. Mặt trời, hoa lá, vật dụng · C. Chữ A, mắt cua, chân gà"
+            ]
+          ],
+          "source": "HG3, tr. 21, 24"
+        },
+        {
+          "id": "cau-hoi-nung",
+          "type": "question",
+          "text": "Người Nùng dùng loại vải nào theo sách Hà Giang? Kể những đồ trang sức bằng bạc của phụ nữ Nùng được giới thiệu.",
+          "source": "HG3, tr. 22"
+        },
+        {
+          "id": "cau-hoi-dao",
+          "type": "question",
+          "text": "Tìm các hoa văn trên trang phục người Dao. Quan sát ảnh Dao Áo Dài và Dao Đỏ rồi nêu một điểm khác về kiểu dáng hoặc màu sắc.",
+          "source": "HG3, tr. 23"
+        },
+        {
+          "id": "cau-hoi-pa-then",
+          "type": "question",
+          "text": "Kể tên các bộ phận của trang phục nam và nữ Pà Thẻn. Dựa vào hình và bài đọc để chọn hai đáp án về màu sắc, hoa văn ở bảng.",
+          "source": "HG3, tr. 24"
         },
         {
           "id": "doc-hieu",
