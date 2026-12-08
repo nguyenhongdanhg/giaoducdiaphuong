@@ -41,7 +41,7 @@
           "items": [
             {
               "path": "assets/hg2-27-1.jpg",
-              "caption": "Nghề chạm bạc của người Nùng; chú thích nguồn: thôn Tà Đản, xã Pờ Ly Ngài, huyện Hoàng Su Phì trước sáp nhập",
+              "caption": "Nghề chạm bạc của người Nùng ở thôn Tà Đản, xã Pờ Ly Ngài, tỉnh Tuyên Quang (trước thuộc huyện Hoàng Su Phì, tỉnh Hà Giang).",
               "source": "HG2",
               "pdf": 27,
               "bbox": [
@@ -54,7 +54,7 @@
             },
             {
               "path": "assets/hg2-28-2.jpg",
-              "caption": "Nghề làm giấy bản của người Dao; chú thích nguồn: thôn Thanh Sơn, thị trấn Việt Quang, huyện Bắc Quang trước sáp nhập",
+              "caption": "Nghề làm giấy bản của người Dao ở thôn Thanh Sơn, xã Bắc Quang, tỉnh Tuyên Quang (trước thuộc thị trấn Việt Quang, huyện Bắc Quang, tỉnh Hà Giang).",
               "source": "HG2",
               "pdf": 28,
               "bbox": [
@@ -80,7 +80,7 @@
         {
           "id": "cham-bac",
           "type": "p",
-          "text": "Tại Pờ Ly Ngài, người Nùng có nghề chạm bạc từ lâu đời. Người thợ làm vòng cổ, hoa tai, xà tích, nhẫn và nhiều đồ trang sức khác. Kĩ thuật chạm bạc của người Nùng đã được đưa vào danh mục di sản văn hoá phi vật thể quốc gia.",
+          "text": "Tại thôn Tà Đản, xã Pờ Ly Ngài, tỉnh Tuyên Quang, người Nùng có nghề chạm bạc từ lâu đời. Người thợ làm vòng cổ, hoa tai, xà tích, nhẫn và nhiều đồ trang sức khác. Kĩ thuật chạm bạc của người Nùng đã được đưa vào danh mục di sản văn hoá phi vật thể quốc gia.",
           "source": "HG2, tr. 27"
         },
         {
@@ -100,9 +100,12 @@
         },
         {
           "id": "dia-chi-nguon",
-          "type": "source_note",
-          "text": "Địa chỉ lịch sử trong nguồn: nghề chạm bạc tại thôn Tà Đản, xã Pờ Ly Ngài, huyện Hoàng Su Phì; nghề giấy bản tại thôn Thanh Sơn, thị trấn Việt Quang, huyện Bắc Quang. Các huyện/thị trấn ở đây là địa danh trước sắp xếp; không chuyển cả huyện thành một xã.",
-          "source": "HG2, tr. 27–28"
+          "type": "updated_evidence",
+          "text": "Xã Pờ Ly Ngài hiện nay được thành lập từ ba xã Sán Sả Hồ, Nàng Đôn và Pờ Ly Ngài trước sắp xếp.",
+          "title": "Địa danh chạm bạc theo đơn vị hành chính hiện hành",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, Điều 1, khoản 99",
+          "checked_at": "2026-12-08"
         },
         {
           "id": "huyen-trong-nguon",
@@ -259,7 +262,7 @@
         {
           "id": "gioi-thieu-quy-trinh",
           "type": "question",
-          "text": "Quan sát, giới thiệu các bước chính: ngâm cây vầu; xay nhuyễn thành bột; tráng theo khuôn; ép; bóc tách từng tờ; phơi giấy.",
+          "text": "Quan sát sáu ảnh theo thứ tự, rồi kể lại từng bước làm giấy bản, từ ngâm cây vầu đến phơi giấy. Chỉ vào ảnh minh họa cho từng bước khi trình bày.",
           "source": "HG2, hoạt động 3, tr. 30"
         },
         {
@@ -326,7 +329,7 @@
         {
           "id": "duy-tri-nghe",
           "type": "question",
-          "text": "Nêu những việc nên làm để duy trì nghề truyền thống ở quê hương.",
+          "text": "Nêu những việc nên làm để duy trì nghề chạm bạc và nghề làm giấy bản ở vùng Hà Giang cũ, nay thuộc tỉnh Tuyên Quang. Dựa vào hai hình ở trang 31 để nêu ví dụ.",
           "source": "HG2, hoạt động 5, tr. 31"
         },
         {
@@ -441,7 +444,7 @@
   ],
   "hero": {
     "path": "assets/hg2-27-1.jpg",
-    "caption": "Nghề chạm bạc của người Nùng; chú thích nguồn: thôn Tà Đản, xã Pờ Ly Ngài, huyện Hoàng Su Phì trước sáp nhập",
+    "caption": "Nghề chạm bạc của người Nùng ở thôn Tà Đản, xã Pờ Ly Ngài, tỉnh Tuyên Quang (trước thuộc huyện Hoàng Su Phì, tỉnh Hà Giang).",
     "source": "HG2",
     "pdf": 27,
     "bbox": [
