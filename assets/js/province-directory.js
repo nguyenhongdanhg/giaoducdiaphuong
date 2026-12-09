@@ -6,6 +6,13 @@ const provinceRegions = Array.from(document.querySelectorAll('.province-region')
 const provinceDialog = document.querySelector('#province-dialog');
 const provinceDialogBody = document.querySelector('#province-dialog-body');
 
+document.addEventListener('error', event => {
+    const image = event.target;
+    if (!(image instanceof HTMLImageElement) || !image.closest('.province-photo-link')) return;
+    image.hidden = true;
+    image.nextElementSibling.hidden = false;
+}, true);
+
 function provinceSearchText(value) {
     return value.toLowerCase().normalize('NFD').replace(/\p{M}+/gu, '').replace(/đ/g, 'd')
         .replace(/[^a-z0-9]+/g, ' ').trim();
