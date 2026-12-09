@@ -1,0 +1,655 @@
+{
+  "01": {
+    "label": "Phiếu 01 · Học sinh trước thực nghiệm",
+    "title": "THỰC TRẠNG, KHÓ KHĂN KHAI THÁC TÀI LIỆU, TRA CỨU THÔNG TIN VÀ NHU CẦU HỌC LIỆU SỐ GDĐP",
+    "grade_label": "Khối lớp",
+    "sections": [
+      {
+        "title": "Thực trạng khai thác tài liệu",
+        "questions": [
+          {
+            "id": "q1",
+            "number": 1,
+            "prompt": "Em đang sử dụng tài liệu GDĐP từ nguồn nào?",
+            "type": "multi",
+            "options": [
+              "Tài liệu GDĐP do nhà trường cung cấp",
+              "Học liệu do giáo viên hoặc bạn bè chia sẻ",
+              "Internet (Google, YouTube, website...)",
+              "Sách, báo, thư viện điện tử",
+              "Gia đình, cộng đồng hoặc tư liệu thực tế",
+              "Nguồn khác"
+            ],
+            "other": 6
+          },
+          {
+            "id": "q2",
+            "number": 2,
+            "prompt": "Em đang sử dụng bộ tài liệu Giáo dục địa phương nào?",
+            "type": "single",
+            "options": [
+              "Tài liệu Giáo dục địa phương tỉnh Hà Giang",
+              "Tài liệu Giáo dục địa phương tỉnh Tuyên Quang",
+              "Cả hai bộ tài liệu trên",
+              "Chưa từng sử dụng bộ tài liệu nào",
+              "Đã sử dụng nhưng không nhớ rõ bộ tài liệu của tỉnh nào"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Khó khăn và mức độ ảnh hưởng",
+        "questions": [
+          {
+            "id": "q3",
+            "number": 3,
+            "prompt": "Em gặp khó khăn ở mức nào khi thực hiện các việc sau với môn Giáo dục địa phương?",
+            "type": "matrix",
+            "options": [
+              "Không khó khăn",
+              "Ít khó khăn",
+              "Trung bình",
+              "Khó khăn",
+              "Rất khó khăn",
+              "Chưa đánh giá"
+            ],
+            "rows": [
+              "Tìm được tài liệu GDĐP",
+              "Tìm kiếm thông tin cần thiết",
+              "So sánh nội dung hai bộ tài liệu cũ",
+              "Tìm tên địa danh trước và sau sáp nhập",
+              "Kiểm tra thông tin có đúng không",
+              "Tìm hình ảnh, video, bản đồ minh họa",
+              "Tự học và ôn tập"
+            ]
+          },
+          {
+            "id": "q4",
+            "number": 4,
+            "prompt": "Khi tìm kiếm tài liệu và tra cứu thông tin môn Giáo dục địa phương, em có thường xuyên gặp khó khăn không?",
+            "type": "single",
+            "options": [
+              "Rất thường xuyên",
+              "Thường xuyên",
+              "Thỉnh thoảng",
+              "Hiếm khi",
+              "Không bao giờ gặp khó khăn",
+              "Chưa từng tìm kiếm tài liệu hoặc tra cứu thông tin Giáo dục địa phương"
+            ]
+          },
+          {
+            "id": "q5",
+            "number": 5,
+            "prompt": "Thông thường, em mất bao lâu để tìm thông tin cho một nhiệm vụ học tập GDĐP?",
+            "type": "single",
+            "options": [
+              "Dưới 5 phút",
+              "5 đến dưới 10 phút",
+              "10 đến dưới 20 phút",
+              "20 đến dưới 30 phút",
+              "30 phút trở lên",
+              "Đã tìm nhưng chưa hoàn thành công việc",
+              "Chưa thực hiện"
+            ]
+          },
+          {
+            "id": "q6",
+            "number": 6,
+            "prompt": "Em đánh giá mức độ dễ hay khó khi thực hiện các việc sau như thế nào với môn GDĐP?",
+            "type": "matrix",
+            "options": [
+              "Rất khó khăn",
+              "Khó khăn",
+              "Trung bình",
+              "Thuận lợi",
+              "Rất thuận lợi",
+              "Chưa đánh giá"
+            ],
+            "rows": [
+              "Hiểu nội dung bài học",
+              "Ghi nhớ kiến thức",
+              "Tự học và ôn tập",
+              "Hứng thú học tập",
+              "Liên hệ kiến thức với thực tế"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Nhu cầu và mức độ cần thiết",
+        "questions": [
+          {
+            "id": "q7",
+            "number": 7,
+            "prompt": "Em đánh giá mức độ cần thiết của hệ thống tài liệu điện tử GDĐP tập trung như thế nào?",
+            "type": "single",
+            "options": [
+              "Không cần thiết",
+              "Ít cần thiết",
+              "Cần thiết ở mức vừa phải",
+              "Cần thiết",
+              "Rất cần thiết",
+              "Chưa biết rõ để đánh giá"
+            ]
+          },
+          {
+            "id": "q8",
+            "number": 8,
+            "prompt": "Em ưu tiên những chức năng nào?",
+            "type": "multi",
+            "options": [
+              "Sách điện tử tập hợp tài liệu theo lớp và chủ đề",
+              "Tìm kiếm và tra cứu nội dung",
+              "Thông tin địa danh cũ – mới",
+              "Hình ảnh, video và tư liệu địa phương",
+              "Bản đồ điện tử có thể tìm và xem địa điểm",
+              "Trợ lý AI (công cụ trả lời câu hỏi tự động)",
+              "Câu hỏi, bài tập và trò chơi",
+              "Tư liệu văn hóa và bài trừ hủ tục",
+              "Không có nhu cầu",
+              "Khác"
+            ],
+            "max": 4,
+            "other": 10,
+            "exclusive": 9
+          },
+          {
+            "id": "q9",
+            "number": 9,
+            "prompt": "Em đánh giá mức độ cần thiết của trợ lý AI hỗ trợ hỏi đáp kiến thức GDĐP như thế nào?",
+            "type": "single",
+            "options": [
+              "Không cần thiết",
+              "Ít cần thiết",
+              "Cần thiết ở mức vừa phải",
+              "Cần thiết",
+              "Rất cần thiết",
+              "Chưa biết rõ để đánh giá"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Điều kiện sử dụng và đề xuất",
+        "questions": [
+          {
+            "id": "q10",
+            "number": 10,
+            "prompt": "Em có thể sử dụng thiết bị nào để truy cập tài liệu điện tử?",
+            "type": "multi",
+            "options": [
+              "Điện thoại thông minh",
+              "Máy tính bảng",
+              "Máy tính để bàn hoặc xách tay",
+              "Thiết bị dùng chung tại trường",
+              "Chưa có điều kiện sử dụng thiết bị"
+            ],
+            "exclusive": 5
+          },
+          {
+            "id": "q11",
+            "number": 11,
+            "prompt": "Thiết bị của em có điều kiện kết nối Internet như thế nào?",
+            "type": "single",
+            "options": [
+              "Ổn định",
+              "Đôi khi gián đoạn",
+              "Thường xuyên gián đoạn",
+              "Không có kết nối",
+              "Chưa từng truy cập"
+            ]
+          },
+          {
+            "id": "q12",
+            "number": 12,
+            "prompt": "Em có đề xuất gì để việc sử dụng tài liệu GDĐP thuận tiện và hiệu quả hơn?",
+            "type": "text"
+          }
+        ]
+      }
+    ]
+  },
+  "02": {
+    "label": "Phiếu 02 · Giáo viên trước thực nghiệm",
+    "title": "THỰC TRẠNG KHAI THÁC HỌC LIỆU VÀ NHU CẦU HỖ TRỢ  GIẢNG DẠY GDĐP",
+    "grade_label": "Khối lớp giảng dạy GDĐP",
+    "sections": [
+      {
+        "title": "Thực trạng khai thác tài liệu",
+        "questions": [
+          {
+            "id": "q1",
+            "number": 1,
+            "prompt": "Thầy/cô thường sử dụng nguồn tài liệu nào?",
+            "type": "multi",
+            "options": [
+              "Tài liệu GDĐP do nhà trường/ngành Giáo dục cung cấp",
+              "Học liệu do giáo viên hoặc đồng nghiệp chia sẻ",
+              "Internet (Google, YouTube, website...)",
+              "Sách, báo, thư viện điện tử",
+              "Gia đình, cộng đồng hoặc tư liệu thực tế",
+              "Nguồn khác"
+            ],
+            "other": 6
+          },
+          {
+            "id": "q2",
+            "number": 2,
+            "prompt": "Thầy/cô đang sử dụng bộ tài liệu Giáo dục địa phương nào được biên soạn sau khi hai tỉnh Hà Giang và Tuyên Quang sáp nhập?",
+            "type": "single",
+            "options": [
+              "Tài liệu Giáo dục địa phương tỉnh Hà Giang",
+              "Tài liệu Giáo dục địa phương tỉnh Tuyên Quang",
+              "Cả hai bộ tài liệu trên",
+              "Chưa từng sử dụng bộ tài liệu nào",
+              "Đã sử dụng nhưng không nhớ rõ bộ tài liệu của tỉnh nào"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Khó khăn và mức độ ảnh hưởng",
+        "questions": [
+          {
+            "id": "q3",
+            "number": 3,
+            "prompt": "Thầy/cô gặp khó khăn ở mức nào khi thực hiện các việc sau?",
+            "type": "matrix",
+            "options": [
+              "Không khó khăn",
+              "Ít khó khăn",
+              "Trung bình",
+              "Khó khăn",
+              "Rất khó khăn",
+              "Chưa đánh giá"
+            ],
+            "rows": [
+              "Tìm tài liệu GDĐP",
+              "Tìm kiếm thông tin cần thiết",
+              "So sánh nội dung hai bộ tài liệu cũ",
+              "Tìm tên địa danh trước và sau sáp nhập",
+              "Kiểm tra thông tin có đúng không",
+              "Tìm hình ảnh, video, bản đồ minh họa",
+              "Chuẩn bị học liệu cho bài dạy"
+            ]
+          },
+          {
+            "id": "q4",
+            "number": 4,
+            "prompt": "Thầy/cô gặp khó khăn khi tra cứu tài liệu, thông tin môn GDĐP với tần suất như thế nào?",
+            "type": "single",
+            "options": [
+              "Chưa bao giờ",
+              "Hiếm khi",
+              "Thỉnh thoảng",
+              "Thường xuyên",
+              "Rất thường xuyên",
+              "Chưa tra cứu"
+            ]
+          },
+          {
+            "id": "q5",
+            "number": 5,
+            "prompt": "Thông thường, thầy/cô mất bao lâu để chuẩn bị học liệu cho một bài dạy GDĐP?",
+            "type": "single",
+            "options": [
+              "Dưới 5 phút",
+              "5 đến dưới 10 phút",
+              "10 đến dưới 20 phút",
+              "20 đến dưới 30 phút",
+              "30 phút trở lên",
+              "Đã tìm nhưng chưa hoàn thành công việc",
+              "Chưa thực hiện"
+            ]
+          },
+          {
+            "id": "q6",
+            "number": 6,
+            "prompt": "Thầy/cô đánh giá mức độ dễ hay khó khi thực hiện các việc sau như thế nào với môn GDĐP?",
+            "type": "matrix",
+            "options": [
+              "Rất khó khăn",
+              "Khó khăn",
+              "Trung bình",
+              "Thuận lợi",
+              "Rất thuận lợi",
+              "Chưa đánh giá"
+            ],
+            "rows": [
+              "Hoàn thành việc chuẩn bị bài dạy",
+              "Tổ chức hoạt động dạy học",
+              "Liên hệ bài học với thực tế"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Nhu cầu và mức độ cần thiết",
+        "questions": [
+          {
+            "id": "q7",
+            "number": 7,
+            "prompt": "Thầy/cô đánh giá mức độ cần thiết của hệ thống tài liệu điện tử GDĐP tập trung như thế nào?",
+            "type": "single",
+            "options": [
+              "Không cần thiết",
+              "Ít cần thiết",
+              "Cần thiết ở mức vừa phải",
+              "Cần thiết",
+              "Rất cần thiết",
+              "Chưa biết rõ để đánh giá"
+            ]
+          },
+          {
+            "id": "q8",
+            "number": 8,
+            "prompt": "Thầy/cô ưu tiên những chức năng nào?",
+            "type": "multi",
+            "options": [
+              "Sách điện tử tập hợp tài liệu theo lớp và chủ đề",
+              "Tìm kiếm và tra cứu nội dung",
+              "Thông tin địa danh cũ – mới",
+              "Hình ảnh, video và tư liệu địa phương",
+              "Bản đồ điện tử có thể tìm và xem địa điểm",
+              "Trợ lý AI (công cụ trả lời câu hỏi tự động)",
+              "Câu hỏi, bài tập và trò chơi",
+              "Tư liệu văn hóa và bài trừ hủ tục",
+              "Không có nhu cầu",
+              "Khác"
+            ],
+            "max": 4,
+            "other": 10,
+            "exclusive": 9
+          },
+          {
+            "id": "q9",
+            "number": 9,
+            "prompt": "Thầy/cô đánh giá mức độ cần thiết của trợ lý AI hỗ trợ hỏi đáp kiến thức GDĐP như thế nào?",
+            "type": "single",
+            "options": [
+              "Không cần thiết",
+              "Ít cần thiết",
+              "Cần thiết ở mức vừa phải",
+              "Cần thiết",
+              "Rất cần thiết",
+              "Chưa biết rõ để đánh giá"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Điều kiện sử dụng và đề xuất",
+        "questions": [
+          {
+            "id": "q10",
+            "number": 10,
+            "prompt": "Thầy/cô có thể sử dụng thiết bị nào để truy cập tài liệu điện tử?",
+            "type": "multi",
+            "options": [
+              "Điện thoại thông minh",
+              "Máy tính bảng",
+              "Máy tính để bàn hoặc xách tay",
+              "Thiết bị dùng chung tại trường",
+              "Chưa có điều kiện sử dụng thiết bị"
+            ],
+            "exclusive": 5
+          },
+          {
+            "id": "q11",
+            "number": 11,
+            "prompt": "Điều kiện kết nối Internet của thầy/cô khi dạy GDĐP như thế nào?",
+            "type": "single",
+            "options": [
+              "Ổn định",
+              "Đôi khi gián đoạn",
+              "Thường xuyên gián đoạn",
+              "Không có kết nối",
+              "Chưa từng truy cập"
+            ]
+          },
+          {
+            "id": "q12",
+            "number": 12,
+            "prompt": "Thầy/cô có đề xuất gì để việc sử dụng tài liệu GDĐP thuận tiện và hiệu quả hơn?",
+            "type": "text"
+          }
+        ]
+      }
+    ]
+  },
+  "03": {
+    "label": "Phiếu 03 · Học sinh sau thực nghiệm",
+    "title": "ĐÁNH GIÁ TRẢI NGHIỆM, HIỆU QUẢ HỌC TẬP VÀ KHẢ NĂNG ỨNG DỤNG HỆ THỐNG SÁCH ĐIỆN TỬ GDĐP",
+    "grade_label": "Khối lớp",
+    "sections": [
+      {
+        "title": "Mức độ trải nghiệm",
+        "questions": [
+          {
+            "id": "q1",
+            "number": 1,
+            "prompt": "Em đã sử dụng hệ thống trong bao lâu?",
+            "type": "single",
+            "options": [
+              "Chưa sử dụng",
+              "Dưới 1 tuần",
+              "1–4 tuần",
+              "Trên 4 tuần"
+            ]
+          },
+          {
+            "id": "q2",
+            "number": 2,
+            "prompt": "Em đã sử dụng những chức năng nào?",
+            "type": "multi",
+            "options": [
+              "Sách điện tử tập hợp tài liệu theo lớp và chủ đề",
+              "Tìm kiếm và tra cứu nội dung",
+              "Thông tin địa danh cũ – mới",
+              "Hình ảnh, video và tư liệu địa phương",
+              "Bản đồ số có thể tìm và xem địa điểm",
+              "Trợ lý AI (công cụ trả lời câu hỏi tự động)",
+              "Câu hỏi, bài tập và trò chơi",
+              "Tư liệu văn hóa và bài trừ hủ tục"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Đối chiếu hiệu quả khai thác học liệu",
+        "questions": [
+          {
+            "id": "q3",
+            "number": 3,
+            "prompt": "Khi sử dụng hệ thống tài liệu, sách điện tử em gặp khó khăn ở mức nào khi thực hiện các việc sau?",
+            "type": "matrix",
+            "options": [
+              "Không khó khăn",
+              "Ít khó khăn",
+              "Trung bình",
+              "Khó khăn",
+              "Rất khó khăn",
+              "Chưa đánh giá"
+            ],
+            "rows": [
+              "Tìm được tài liệu GDĐP",
+              "Tìm kiếm thông tin cần thiết",
+              "So sánh nội dung hai bộ tài liệu cũ",
+              "Tìm tên địa danh trước và sau sáp nhập",
+              "Kiểm tra thông tin có đúng không",
+              "Tìm hình ảnh, video, bản đồ minh họa",
+              "Tự học và ôn tập"
+            ]
+          },
+          {
+            "id": "q4",
+            "number": 4,
+            "prompt": "Khi sử dụng hệ thống tài liệu, sách điện tử em gặp khó khăn khi tra cứu thông tin GDĐP với tần suất như thế nào?",
+            "type": "single",
+            "options": [
+              "Chưa bao giờ",
+              "Hiếm khi",
+              "Thỉnh thoảng",
+              "Thường xuyên",
+              "Rất thường xuyên",
+              "Chưa tra cứu"
+            ]
+          },
+          {
+            "id": "q5",
+            "number": 5,
+            "prompt": "Thông thường, em mất bao lâu để tìm thông tin cho một nhiệm vụ học tập GDĐP?",
+            "type": "single",
+            "options": [
+              "Dưới 5 phút",
+              "5 đến dưới 10 phút",
+              "10 đến dưới 20 phút",
+              "20 đến dưới 30 phút",
+              "30 phút trở lên",
+              "Đã tìm nhưng chưa hoàn thành công việc",
+              "Chưa thực hiện"
+            ]
+          },
+          {
+            "id": "q6",
+            "number": 6,
+            "prompt": "Em hãy đánh giá mức độ thực hiện các việc sau như thế nào khi sử dụng trang giaoducdiaphuong.com?",
+            "type": "matrix",
+            "options": [
+              "Rất khó khăn",
+              "Khó khăn",
+              "Trung bình",
+              "Thuận lợi",
+              "Rất thuận lợi",
+              "Chưa đánh giá"
+            ],
+            "rows": [
+              "Hiểu nội dung bài học",
+              "Ghi nhớ kiến thức",
+              "Tự học và ôn tập",
+              "Hứng thú học tập",
+              "Liên hệ kiến thức với thực tế"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Chất lượng và hiệu quả chức năng",
+        "questions": [
+          {
+            "id": "q7",
+            "number": 7,
+            "prompt": "Em đánh giá mức độ hữu ích của từng chức năng đã sử dụng như thế nào?",
+            "type": "matrix",
+            "options": [
+              "Không hữu ích",
+              "Ít hữu ích",
+              "Trung bình",
+              "Hữu ích",
+              "Rất hữu ích",
+              "Chưa đánh giá"
+            ],
+            "rows": [
+              "Sách điện tử tập hợp tài liệu theo lớp và chủ đề",
+              "Tìm kiếm và tra cứu nội dung",
+              "Thông tin địa danh cũ – mới",
+              "Hình ảnh, video và tư liệu địa phương",
+              "Bản đồ điện tử có thể tìm và xem địa điểm",
+              "Trợ lý AI (công cụ trả lời câu hỏi tự động)",
+              "Câu hỏi, bài tập và trò chơi",
+              "Tư liệu văn hóa và bài trừ hủ tục"
+            ]
+          },
+          {
+            "id": "q8",
+            "number": 8,
+            "prompt": "Em đánh giá chất lượng hệ thống như thế nào?",
+            "type": "matrix",
+            "options": [
+              "Rất kém",
+              "Kém",
+              "Trung bình",
+              "Tốt",
+              "Rất tốt",
+              "Chưa đánh giá"
+            ],
+            "rows": [
+              "Màn hình dễ đọc",
+              "Dễ sử dụng",
+              "Tốc độ trả lời",
+              "Ít bị lỗi hoặc gián đoạn khi sử dụng",
+              "Tài liệu ghi rõ nguồn cung cấp"
+            ]
+          },
+          {
+            "id": "q9",
+            "number": 9,
+            "prompt": "Em đánh giá trợ lý AI đã sử dụng như thế nào?",
+            "type": "matrix",
+            "options": [
+              "Rất kém",
+              "Kém",
+              "Trung bình",
+              "Tốt",
+              "Rất tốt",
+              "Chưa đánh giá"
+            ],
+            "rows": [
+              "Câu trả lời dễ hiểu",
+              "Câu trả lời phù hợp câu hỏi GDĐP",
+              "Mức độ em tin tưởng câu trả lời",
+              "Tốc độ trả lời"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Khả năng ứng dụng và đề xuất",
+        "questions": [
+          {
+            "id": "q10",
+            "number": 10,
+            "prompt": "Em có nhu cầu tiếp tục sử dụng hệ thống GDĐP ở mức nào?",
+            "type": "single",
+            "options": [
+              "Rất thấp",
+              "Thấp",
+              "Trung bình",
+              "Cao",
+              "Rất cao",
+              "Chưa biết rõ để đánh giá"
+            ]
+          },
+          {
+            "id": "q11",
+            "number": 11,
+            "prompt": "Em muốn cải thiện nội dung nào trước?",
+            "type": "multi",
+            "options": [
+              "Sách điện tử tập hợp tài liệu theo lớp và chủ đề",
+              "Tìm kiếm và tra cứu nội dung",
+              "Thông tin địa danh cũ – mới",
+              "Hình ảnh, video và tư liệu địa phương",
+              "Bản đồ điện tử có thể tìm và xem địa điểm",
+              "Trợ lý AI (công cụ trả lời câu hỏi tự động)",
+              "Câu hỏi, bài tập và trò chơi",
+              "Tư liệu văn hóa và bài trừ hủ tục",
+              "Cách trình bày, tốc độ và tình trạng lỗi",
+              "Chưa cần cải tiến",
+              "Khác"
+            ],
+            "max": 3,
+            "other": 11,
+            "exclusive": 10
+          },
+          {
+            "id": "q12",
+            "number": 12,
+            "prompt": "Em có đề xuất gì để việc sử dụng tài liệu GDĐP thuận tiện và hiệu quả hơn?",
+            "type": "text"
+          }
+        ]
+      }
+    ]
+  }
+}

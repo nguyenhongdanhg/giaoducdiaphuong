@@ -4,8 +4,62 @@ declare(strict_types=1);
 require __DIR__.'/_bootstrap.php';
 require_role(['admin']);
 require_once dirname(__DIR__).'/inc/website_survey.php';
+require_once dirname(__DIR__).'/inc/research_survey.php';
 
 header('Cache-Control: no-store');
+$forms = research_survey_forms();
+$export = $_GET['xuat_phieu'] ?? '';
+if (is_string($export) && isset($forms[$export])) {
+    $form = $forms[$export];
+    try {
+        $query = research_survey_database()->prepare('SELECT created_at, answers_json FROM website_research_survey WHERE form_id = ? ORDER BY id');
+        $query->execute([$export]);
+    } catch (PDOException $e) {
+        error_log('Research survey export unavailable (SQLSTATE '.$e->getCode().')');
+        http_response_code(503);
+        exit;
+    }
+    header('Content-Type: text/csv; charset=UTF-8');
+    header('Content-Disposition: attachment; filename="phieu-khao-sat-'.$export.'.csv"');
+    $out = fopen('php://output', 'w');
+    fwrite($out, "\xEF\xBB\xBF");
+    $headings = ['Thời gian gửi','Trường',$form['grade_label']];
+    $questions = [];
+    foreach ($form['sections'] as $section) {
+        foreach ($section['questions'] as $q) {
+            $questions[] = $q;
+            $title = 'Câu '.$q['number'].'. '.$q['prompt'];
+            if ($q['type'] === 'matrix') {
+                foreach ($q['rows'] as $row) $headings[] = $title.' — '.$row;
+            } else {
+                $headings[] = $title;
+                if (isset($q['other'])) $headings[] = 'Câu '.$q['number'].' — Nội dung phương án khác';
+            }
+        }
+    }
+    fputcsv($out, $headings, ',', '"', '');
+    while ($entry = $query->fetch()) {
+        $data = json_decode($entry['answers_json'], true);
+        $row = [$entry['created_at'], $data['school'] ?? '', $data['grade'] ?? ''];
+        foreach ($questions as $q) {
+            $value = $data[$q['id']] ?? null;
+            $options = $q['options'] ?? [];
+            $label = static fn($index): string => $index ? ($options[$index - 1] ?? '') : '';
+            if ($q['type'] === 'matrix') {
+                foreach ($q['rows'] as $i => $unused) $row[] = $label($value[$i] ?? null);
+            } elseif ($q['type'] === 'multi') {
+                $row[] = implode(', ', array_map($label, $value ?? []));
+                if (isset($q['other'])) $row[] = $data[$q['id'].'_other'] ?? '';
+            } else {
+                $row[] = $q['type'] === 'text' ? ($value ?? '') : $label($value);
+            }
+        }
+        $cells = array_map(static fn(string $cell): string => preg_match('/^\s*[=+\-@]/u', $cell) ? "'".$cell : $cell, $row);
+        fputcsv($out, $cells, ',', '"', '');
+    }
+    fclose($out);
+    exit;
+}
 if (isset($_GET['tep'])) {
     $id = filter_input(INPUT_GET, 'tep', FILTER_VALIDATE_INT, ['options' => ['min_range' => 1]]);
     if (!$id) {
@@ -53,6 +107,14 @@ $total = (int)$summary['total'];
 $paginationUrl = static fn(int $target): string => '/admin/khao-sat.php?'.http_build_query(['vai_tro' => $role, 'trang' => $target]);
 admin_header('Khảo sát – Góp ý', 'survey');
 ?>
+<section class="panel">
+    <h2>Phiếu khảo sát theo báo cáo</h2>
+    <div class="toolbar">
+        <?php foreach ($forms as $key => $form): ?>
+            <a class="btn gray sm" href="/admin/khao-sat.php?xuat_phieu=<?= e($key) ?>">Tải CSV · <?= e($form['label']) ?></a>
+        <?php endforeach; ?>
+    </div>
+</section>
 <div class="panel survey-admin-filter">
     <form method="get" action="/admin/khao-sat.php" class="toolbar">
         <label for="survey-role-filter">Nhóm người trả lời</label>
