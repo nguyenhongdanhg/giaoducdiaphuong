@@ -81,7 +81,7 @@
         {
           "id": "khai-quat",
           "type": "p",
-          "text": "Nghề truyền thống lưu giữ kĩ năng và sản phẩm được truyền qua các thế hệ. Các nghề được giới thiệu ở tỉnh Tuyên Quang gồm dệt vải lanh, chạm khắc bạc, làm khèn Mông, làm giấy bản, thêu thổ cẩm, rèn, chế biến chè, đan lát và chế biến nông lâm sản. Khi giới thiệu địa phương, phân biệt một nghề đang được thực hành với danh hiệu làng nghề đã được công nhận.",
+          "text": "Nghề truyền thống lưu giữ kĩ năng và sản phẩm được truyền qua các thế hệ. TQ6 dùng “làng nghề” để chỉ nơi có nhiều người cùng làm một nghề, đem lại việc làm và giá trị kinh tế tại chỗ; “làng nghề truyền thống” gắn với nghề truyền thống hình thành lâu đời. Ở Tuyên Quang có các nghề dệt vải lanh, chạm khắc bạc, làm khèn, làm giấy bản, thêu thổ cẩm, rèn, chế biến chè, đan lát và chế biến nông lâm sản. Khi tra cứu hiện trạng, ghi riêng nghề đang thực hành và danh hiệu đã được công nhận.",
           "source": "HG6, tr. 60–61; TQ6, tr. 47–49"
         },
         {
@@ -349,8 +349,40 @@
         {
           "id": "hoi-che",
           "type": "question",
-          "text": "Nêu sáu phần việc; dùng một ví dụ để phân tích công việc, sản phẩm, thu nhập theo năm nguồn và tác động của tổ chức sản xuất, thương hiệu.",
+          "text": "Hoàn thành sơ đồ sáu công đoạn chế biến chè xanh, bắt đầu từ để héo nhẹ. Chọn Làng Bát hoặc Vĩnh Tân để trình bày ba nhánh: công việc, sản phẩm và thu nhập. Ghi năm và phạm vi của số liệu.",
           "source": "TQ6, tr. 53–54"
+        },
+        {
+          "id": "bang-che-lich-su",
+          "type": "table",
+          "head": [
+            "Năm",
+            "Phạm vi",
+            "Chỉ tiêu trong nguồn"
+          ],
+          "rows": [
+            [
+              "2017",
+              "Tỉnh Tuyên Quang trước sắp xếp",
+              "Trên 8.500 ha chè; 18 cơ sở chế biến."
+            ],
+            [
+              "2018",
+              "Tỉnh Tuyên Quang trước sắp xếp",
+              "6 làng nghề chè được công nhận; 45 cơ sở chế biến chè; trên 1.300 lao động tại các làng nghề được nêu."
+            ],
+            [
+              "2019",
+              "Làng nghề chè Vĩnh Tân",
+              "180,2 ha; 100 hộ trồng và chế biến chè."
+            ],
+            [
+              "2020",
+              "Tỉnh Tuyên Quang trước sắp xếp",
+              "Trên 8.500 ha chè; sản lượng trên 71.700 tấn/năm."
+            ]
+          ],
+          "source": "TQ6, tr. 51–52"
         },
         {
           "id": "det-tho-cam",
@@ -433,7 +465,7 @@
         {
           "id": "hoi-det",
           "type": "question",
-          "text": "Trình bày sản phẩm, công đoạn, hoa văn, môi trường làm việc và phẩm chất người thợ; so sánh thủ công, máy móc bằng thông tin nguồn.",
+          "text": "Vẽ sơ đồ dệt thổ cẩm từ trồng bông, kéo sợi, quay tơ, nhuộm màu sợi đến dệt. Dựa vào ảnh và tư liệu, nêu công việc, sản phẩm, môi trường làm việc và phẩm chất người thợ; so sánh dệt thủ công với sử dụng máy.",
           "source": "TQ6, tr. 56"
         },
         {
@@ -588,7 +620,7 @@
         {
           "id": "phan-tich-nghe",
           "type": "question",
-          "text": "Liệt kê sản phẩm từng nghề; nêu đóng góp, thuận lợi, khó khăn ở nguồn và đối chiếu nơi em sống bằng phỏng vấn có ngày. Chọn nghề yêu thích, mô tả sản phẩm, chất liệu, kĩ năng, giá trị.",
+          "text": "Vẽ sơ đồ sản phẩm của một nghề. Nếu chọn mây tre đan, dùng rổ và rá làm hai ví dụ, tìm thêm bốn sản phẩm. Sau đó, chọn một nghề em yêu thích và mô tả sản phẩm, chất liệu, kĩ năng và giá trị đối với cộng đồng.",
           "source": "HG6, tr. 60–69; TQ6, tr. 47–62"
         }
       ]
@@ -606,9 +638,106 @@
           "source": "HG6, tr. 64–66; TQ6, tr. 60"
         },
         {
+          "id": "phieu-ke-hoach-lang-nghe",
+          "type": "table",
+          "head": [
+            "Nội dung",
+            "Nhiệm vụ",
+            "Thời gian",
+            "Phương tiện",
+            "Sản phẩm",
+            "Người thực hiện"
+          ],
+          "rows": [
+            [
+              "…",
+              "…",
+              "…",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…",
+              "…",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…",
+              "…",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "HG6, tr. 65"
+        },
+        {
+          "id": "phieu-bao-cao-lang-nghe",
+          "type": "table",
+          "head": [
+            "Phần báo cáo",
+            "Thông tin của nhóm"
+          ],
+          "rows": [
+            [
+              "Tên dự án và nhóm",
+              "…"
+            ],
+            [
+              "Địa điểm",
+              "…"
+            ],
+            [
+              "Thời gian",
+              "…"
+            ],
+            [
+              "Kết quả",
+              "…"
+            ],
+            [
+              "Đánh giá chung",
+              "…"
+            ]
+          ],
+          "source": "HG6, tr. 66; TQ6, tr. 60"
+        },
+        {
           "id": "truyen-thong",
           "type": "question",
           "text": "Lập kế hoạch giới thiệu nghề dệt hoặc nghề đã chọn: thông điệp, người xem, hình thức tờ rơi/áp phích/video, nơi thực hiện, người và thiết bị, phân công, lịch trình, đánh giá.",
+          "source": "TQ6, tr. 61"
+        },
+        {
+          "id": "ke-hoach-truyen-thong-nghe",
+          "type": "table",
+          "head": [
+            "Họ và tên",
+            "Công việc",
+            "Thời gian hoàn thành"
+          ],
+          "rows": [
+            [
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…",
+              "…"
+            ]
+          ],
           "source": "TQ6, tr. 61"
         },
         {
@@ -618,7 +747,7 @@
           "items": [
             {
               "path": "assets/tq6-57-1.svg",
-              "caption": "Học tại đồi chè",
+              "caption": "Hình 7.16. Học sinh THPT Sơn Dương trong tiết học tại đồi chè",
               "source": "TQ6",
               "pdf": 57,
               "bbox": [
@@ -631,7 +760,7 @@
             },
             {
               "path": "assets/tq6-57-2.svg",
-              "caption": "Trải nghiệm xưởng dệt",
+              "caption": "Hình 7.17. Giáo viên và học sinh trải nghiệm tại xưởng dệt Mạnh Bình",
               "source": "TQ6",
               "pdf": 57,
               "bbox": [
@@ -657,6 +786,29 @@
           "type": "question",
           "text": "Chọn chia sẻ nghề nơi sống, làm poster, hoặc xác định ba việc nên và không nên để giữ nghề. Nếu thử công việc đơn giản, cần thầy cô/người thợ hướng dẫn; không vận hành máy, lò, xử lí hoá chất. Nêu kết quả dự án và cách quảng bá có nguồn, không tự nhận chứng nhận sản phẩm.",
           "source": "HG6, tr. 66; TQ6, tr. 62"
+        },
+        {
+          "id": "phieu-viec-bao-ton",
+          "type": "table",
+          "head": [
+            "Việc nên làm",
+            "Việc nên tránh"
+          ],
+          "rows": [
+            [
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…"
+            ]
+          ],
+          "source": "TQ6, tr. 62"
         }
       ]
     }
