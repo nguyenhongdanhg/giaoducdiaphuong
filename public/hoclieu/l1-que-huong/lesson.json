@@ -661,7 +661,7 @@
             },
             {
               "path": "assets/hg1-5-1.jpg",
-              "caption": "Phong bì minh hoạ trong tài liệu",
+              "caption": "Phong bì minh họa theo địa chỉ trước sắp xếp. Xem phần địa chỉ hiện nay bên dưới.",
               "source": "HG1",
               "pdf": 5,
               "bbox": [
@@ -701,6 +701,38 @@
           "type": "source_note",
           "text": "Hai địa chỉ minh hoạ trong sách, thuộc thời điểm trước sắp xếp: “Bác Phạm Đức An, số nhà 8, đường Lâm Đồng, phường Trần Phú, thành phố Hà Giang”; “Cháu Trần Minh An, thôn Làng Nùng, xã Đạo Đức, huyện Vị Xuyên, tỉnh Hà Giang”. Đây là ví dụ trong tài liệu, không dùng làm mẫu địa chỉ hành chính hiện tại.",
           "source": "HG1, tr. 8"
+        },
+        {
+          "id": "cap-nhat-dia-chi-minh-hoa",
+          "type": "updated_evidence",
+          "title": "Địa chỉ cấp xã, phường hiện nay",
+          "text": "Địa bàn phường Trần Phú cũ nay thuộc phường Hà Giang 2. Địa bàn xã Đạo Đức cũ nay thuộc xã Vị Xuyên. Cả hai thuộc tỉnh Tuyên Quang.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, Điều 1, khoản 76 và 111",
+          "checked_at": "2026-12-09"
+        },
+        {
+          "id": "mau-noi-em-o",
+          "type": "table",
+          "head": [
+            "Bạn hỏi",
+            "Em trả lời"
+          ],
+          "rows": [
+            [
+              "Bạn ở thôn, bản hoặc tổ dân phố nào?",
+              "Mình ở …, xã/phường …, tỉnh Tuyên Quang."
+            ],
+            [
+              "Nơi bạn ở có sản vật gì?",
+              "Quê mình có …"
+            ],
+            [
+              "Người dân nơi bạn ở làm những công việc gì?",
+              "Mình biết nghề …"
+            ]
+          ],
+          "source": "HG1, tr. 8; TQ1, tr. 8"
         },
         {
           "id": "san-vat-yeu-thich",
