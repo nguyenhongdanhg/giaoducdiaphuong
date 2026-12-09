@@ -344,20 +344,24 @@
         "l5-tuc-ngu",
         "l5-tet-ca",
         "l5-cang-bac-me",
-        "l5-cao-nguyen-da"
+        "l5-cao-nguyen-da",
+        "l5-san-pham-nong-nghiep",
+        "l5-am-thuc",
+        "l5-nghe-lam-khen",
+        "l5-tay-con-linh"
       ],
       "registry_and_local_route_checks": 143,
       "production_revisions_verified": 0,
       "last_reviewed": {
-        "lesson": "l5-cao-nguyen-da",
-        "HG5_pdf": "24–29"
+        "lesson": "l5-tay-con-linh",
+        "HG5_pdf": "48–54"
       },
       "next_review": {
-        "lesson": "l5-san-pham-nong-nghiep",
-        "source_unit": "HG5.5",
-        "start_pdf": 30,
-        "end_pdf": 36,
-        "scope": "Đối chiếu số liệu, chú thích ảnh và các hoạt động tìm hiểu sản phẩm với bản quét."
+        "lesson": "l6-lich-su-co",
+        "source_unit": "HG6.1",
+        "start_pdf": 6,
+        "end_pdf": 15,
+        "scope": "Đối chiếu chú thích hiện vật, mốc niên đại, câu đọc và hoạt động với bản quét."
       },
       "ledger": "docs/DOI_CHIEU_TRANG_NGUON_143_BAI.csv",
       "release_gate": "Chỉ hợp nhất khi đã đối chiếu toàn bộ 143 bài, kiểm thử đạt và ghi rõ những vấn đề cần xác minh. Hai bản nháp lớp 10 được theo dõi riêng."
