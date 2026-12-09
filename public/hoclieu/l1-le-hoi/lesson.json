@@ -636,8 +636,25 @@
         {
           "id": "chia-se",
           "type": "question",
-          "text": "Giới thiệu một lễ hội ở nơi em sống hoặc lễ hội em biết: tên lễ hội, thời gian và địa điểm, những hoạt động em biết.",
+          "text": "Giới thiệu một lễ hội ở nơi em sống hoặc lễ hội em biết: tên lễ hội, thời gian và địa điểm, những hoạt động em biết. Dùng bảng gợi ý để ghi hoặc nói với bạn. Nếu chưa biết địa chỉ hiện nay, hãy hỏi thầy cô hoặc người thân.",
           "source": "HG1, hoạt động 6; TQ1, hoạt động 5"
+        },
+        {
+          "id": "phieu-chia-se-le-hoi",
+          "type": "table",
+          "head": [
+            "Tên lễ hội",
+            "Thời gian và địa điểm",
+            "Hoạt động trong lễ hội"
+          ],
+          "rows": [
+            [
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "TQ1, hoạt động 5, tr. 35"
         },
         {
           "id": "yeu-thich",
@@ -665,6 +682,12 @@
             }
           ],
           "layout": "slides"
+        },
+        {
+          "id": "thao-luan-cach-ung-xu",
+          "type": "discussion",
+          "text": "Mỗi nhóm chọn một tình huống. Một bạn kể lại chuyện, một bạn nói lời khuyên phù hợp, rồi cả nhóm giải thích vì sao nên làm như vậy.",
+          "source": "HG1, hoạt động 8, tr. 42; TQ1, hoạt động 7, tr. 35"
         },
         {
           "id": "tinh-huong-nem-da",
