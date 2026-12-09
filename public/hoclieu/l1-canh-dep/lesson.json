@@ -377,6 +377,12 @@
       "color": "violet",
       "blocks": [
         {
+          "id": "chon-canh-dep-trong-bai-doc",
+          "type": "question",
+          "text": "Quan sát các ảnh dưới đây. Chỉ vào những cảnh đẹp được nhắc đến trong đoạn đọc, rồi đọc tên từng cảnh cho bạn nghe.",
+          "source": "TQ1, hoạt động 3, tr. 11–12"
+        },
+        {
           "id": "anh-lua-chon",
           "type": "gallery",
           "items": [
@@ -708,6 +714,29 @@
           "type": "question",
           "text": "Giới thiệu tranh hoặc ảnh: đó là cảnh gì, ở đâu, em thích nhất điều gì ở cảnh đẹp đó?",
           "source": "HG1, hoạt động 6; TQ1, hoạt động 7"
+        },
+        {
+          "id": "goi-y-hoi-dap-canh-dep",
+          "type": "table",
+          "head": [
+            "Bạn hỏi",
+            "Em nhìn tranh hoặc ảnh rồi trả lời"
+          ],
+          "rows": [
+            [
+              "Bạn vẽ hoặc chọn ảnh cảnh gì?",
+              "Mình chọn cảnh …"
+            ],
+            [
+              "Cảnh đó ở đâu?",
+              "Cảnh đó ở …"
+            ],
+            [
+              "Bạn thích nhất điều gì ở đó?",
+              "Mình thích nhất …"
+            ]
+          ],
+          "source": "TQ1, hoạt động 7, tr. 15"
         }
       ],
       "collapsible": true
