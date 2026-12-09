@@ -26,7 +26,15 @@ if ($lessonSource) {
 $html=str_replace('<div class="hero-buttons">','<div class="hero-buttons"><a class="button outline" href="'.e($offlineHref).'" download>Tải HTML dùng offline</a><button type="button" class="button outline" id="watchLesson">▶ Xem video bài học</button>',$html);
 $html=str_replace('<head>','<head><base href="'.e($entry['asset_path']).'">',$html);
 $html=str_replace('<head>','<head><script>window.GDDP_LESSON='.json_encode(['readingParts'=>$readingParts,'speech'=>$speech,'key'=>$key,'grade'=>$entry['grade'],'title'=>$entry['title'],'topicTitle'=>digital_topic((string)($entry['topic_id']??''))['title']??''],JSON_UNESCAPED_UNICODE|JSON_HEX_TAG).';window.GDDP_LEARNER='.json_encode((int)($_SESSION['learning_uid']??0)).';</script>',$html);
-$html=str_replace('app.js?v=20261128-map3d', 'app.js?v=20261202-public-edit', $html);
+require_once (is_file(__DIR__.'/inc/lesson_share.php') ? __DIR__ : dirname(__DIR__)).'/inc/lesson_share.php';
+$html=str_replace(
+    ['<button class="button ghost" id="shareBtn">Chia sẻ</button>', '<div class="hero-buttons">'],
+    ['', '<div class="hero-buttons"><button type="button" class="button outline" id="shareBtn" data-lesson-share aria-haspopup="dialog" aria-controls="lessonShareDialog">Chia sẻ</button>'],
+    $html
+);
+$html=str_replace('app.js?v=20261128-map3d', 'app.js?v=20261210-share', $html);
+$html=str_replace('</head>', '<link rel="stylesheet" href="/assets/css/lesson-share.css?v=1"></head>', $html);
+$html=str_replace('</body>', gddp_lesson_share_dialog($key, $entry['title']).'</body>', $html);
 $topic=digital_topic((string)($entry['topic_id']??''));
 $html=str_replace('</head>','<link rel="stylesheet" href="/assets/css/lesson-typography.css"></head>',$html);
 $html=str_replace('<body>','<body data-grade="'.(int)$entry['grade'].'">'.($topic?'<nav class="sl-heading-path" aria-label="Vị trí bài học" style="padding:12px 24px"><a href="/bai-hoc-so.php?lop='.(int)$entry['grade'].'">Lớp '.(int)$entry['grade'].'</a><span>›</span><a href="/bai-hoc-so.php?chu-de='.e($topic['id']).'">'.e($topic['title']).'</a><span>›</span><span>'.e($entry['title']).'</span></nav>':''),$html);

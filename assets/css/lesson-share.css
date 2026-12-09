@@ -1,0 +1,51 @@
+.lesson-share-dialog {
+    box-sizing: border-box;
+    width: min(23rem, calc(100% - 2rem));
+    max-height: calc(100% - 2rem);
+    margin: auto;
+    padding: 1rem;
+    border: 1px solid #d5e5df;
+    border-radius: 1rem;
+    background: #fff;
+    color: #203b43;
+    box-shadow: 0 16px 50px rgb(18 49 52 / .25);
+    font: 500 1rem/1.45 system-ui, sans-serif;
+}
+.lesson-share-dialog::backdrop { background: rgb(16 38 44 / .42); }
+.lesson-share-dialog header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    margin-bottom: .65rem;
+}
+.lesson-share-dialog h2 { margin: 0; font: 700 1.1rem/1.3 system-ui, sans-serif; }
+.lesson-share-dialog form { margin: 0; }
+.lesson-share-dialog :is(button, a) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: .45rem .65rem;
+    border: 1px solid #d5e5df;
+    border-radius: .6rem;
+    background: #f2f8f6;
+    color: #194e4d;
+    font: inherit;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+.lesson-share-dialog form button { min-width: 44px; padding: 0; font-size: 1.5rem; }
+.lesson-share-dialog .lesson-share-copy { width: 100%; background: #126c66; color: white; }
+.lesson-share-dialog .lesson-share-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .5rem;
+    margin-top: .5rem;
+}
+.lesson-share-dialog .lesson-share-native { width: 100%; margin-top: .5rem; }
+.lesson-share-dialog [hidden], .lesson-share-dialog [role="status"]:empty { display: none; }
+.lesson-share-dialog input { width: 100%; margin-top: .65rem; padding: .45rem; font: inherit; }
+.lesson-share-dialog [role="status"] { margin: .55rem 0 0; font-size: .875rem; }
+.lesson-share-dialog :focus-visible { outline: 2px solid #126c66; outline-offset: 2px; }
