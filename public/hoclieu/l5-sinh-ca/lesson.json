@@ -40,7 +40,7 @@
         {
           "id": "khoi-dong",
           "type": "question",
-          "text": "Kể một làn điệu dân ca em biết; khi có bản trình diễn được thầy cô lựa chọn, nghe và nêu cảm nhận. Không dùng giọng đọc văn bản thay giọng hát dân ca.",
+          "text": "Kể tên một làn điệu dân ca và một điệu múa ở Tuyên Quang mà em biết. Nếu thầy cô chọn được bản trình diễn, nghe và nêu cảm nhận.",
           "source": "TQ5, tr. 16"
         },
         {
@@ -50,7 +50,7 @@
           "items": [
             {
               "path": "assets/tq5-17-1.svg",
-              "caption": "Giao lưu hát Sình ca",
+              "caption": "Hình 1. Giao lưu hát Sình ca",
               "source": "TQ5",
               "pdf": 17,
               "bbox": [
@@ -90,7 +90,7 @@
           "items": [
             {
               "path": "assets/tq5-18-1.svg",
-              "caption": "Sình ca Thsao bao trong tư liệu",
+              "caption": "Hình 2. Sình ca Thsao bao (đối giao duyên)",
               "source": "TQ5",
               "pdf": 18,
               "bbox": [
@@ -106,7 +106,7 @@
         {
           "id": "bo-cuc",
           "type": "p",
-          "text": "Bài thường có thơ bảy chữ, khổ bốn câu; có trường hợp mở bằng câu ít chữ và sử dụng tiếng đệm, luyến láy. Cụm hát có những bài đối nhau, lời mở, kết có thể gần nhau nhưng phần giữa thay đổi. Không coi mọi bài là một khuôn cứng giống nhau.",
+          "text": "Lời Sình ca thường có dạng thơ thất ngôn tứ tuyệt: mỗi bài bốn câu, mỗi câu bảy chữ. Đôi khi câu đầu chỉ có ba hoặc bốn chữ, người hát dùng tiếng láy để ngân nga. Một cụm ca thường gồm hai bài, đôi khi có một bài hoặc nhiều hơn. Phần đầu trong cùng cụm thường giống nhau, có thể là lời chào, câu hỏi hoặc lời kể; phần giữa và phần kết thay đổi nội dung.",
           "source": "TQ5, tr. 18"
         },
         {
@@ -122,7 +122,7 @@
           "items": [
             {
               "path": "assets/tq5-19-1.svg",
-              "caption": "Trống tang sành",
+              "caption": "Hình 3. Trống tang sành",
               "source": "TQ5",
               "pdf": 19,
               "bbox": [
@@ -154,7 +154,7 @@
           "items": [
             {
               "path": "assets/tq5-20-1.svg",
-              "caption": "Sinh hoạt câu lạc bộ Sình ca",
+              "caption": "Hình 4. Sinh hoạt câu lạc bộ Sình ca ở Sơn Dương (địa danh theo sách)",
               "source": "TQ5",
               "pdf": 20,
               "bbox": [
@@ -167,7 +167,7 @@
             },
             {
               "path": "assets/tq5-21-1.svg",
-              "caption": "Truyền dạy hát Sình ca",
+              "caption": "Hình 5. Truyền dạy hát Sình ca",
               "source": "TQ5",
               "pdf": 21,
               "bbox": [
@@ -183,8 +183,32 @@
         {
           "id": "doc-hieu",
           "type": "question",
-          "text": "Kể nội dung, các cách phân loại, đặc điểm thơ và nhạc cụ; người Cao Lan hát trong hoàn cảnh nào? Nêu việc giữ gìn, phát huy.",
+          "text": "Sình ca của người Cao Lan có những nội dung chính nào?",
           "source": "TQ5, tr. 17–20"
+        },
+        {
+          "id": "hoi-the-loai",
+          "type": "question",
+          "text": "Sình ca gồm mấy loại khi phân theo nội dung? Kể tên từng loại. Khi phân theo thời gian diễn xướng, có những nhóm nào?",
+          "source": "TQ5, tr. 17"
+        },
+        {
+          "id": "hoi-bo-cuc",
+          "type": "question",
+          "text": "Nêu số câu và số chữ thường gặp trong một bài. So sánh phần đầu với phần giữa và phần kết của một cụm ca.",
+          "source": "TQ5, tr. 18"
+        },
+        {
+          "id": "hoi-nhac-cu",
+          "type": "question",
+          "text": "Quan sát hình 3 và kể tên các nhạc cụ được dùng khi hát Sình ca.",
+          "source": "TQ5, tr. 18"
+        },
+        {
+          "id": "hoi-dien-xuong",
+          "type": "question",
+          "text": "Người Cao Lan hát Sình ca vào dịp nào và ở đâu?",
+          "source": "TQ5, tr. 19"
         }
       ]
     },
@@ -197,8 +221,22 @@
         {
           "id": "so-do",
           "type": "question",
-          "text": "Vẽ sơ đồ tên gọi, nội dung, thể loại, bố cục, nhạc cụ, thời gian và không gian; sưu tầm, giới thiệu hoặc tập hát dưới sự hướng dẫn. Đọc phần lời ở tr. 21 trong sách đối chiếu nếu cần, không tự gọi bản đọc là bản trình diễn.",
+          "text": "Vẽ sơ đồ về Sình ca của người Cao Lan, gồm sáu nhánh: tên gọi, nội dung, thể loại, bố cục, nhạc cụ, thời gian và không gian diễn xướng. Điền ít nhất một chi tiết vào mỗi nhánh.",
           "source": "TQ5, tr. 20–21"
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
+        {
+          "id": "hat-sinh-ca",
+          "type": "question",
+          "text": "Sưu tầm, giới thiệu hoặc thực hành hát Sình ca với người hướng dẫn. Xem hai đoạn lời Cao Lan và phần giải nghĩa ở trang in 21, PDF 22, trong Nguồn đối chiếu.",
+          "source": "TQ5, tr. 21"
         },
         {
           "id": "van-hoa-ket-noi",
@@ -207,7 +245,7 @@
           "items": [
             {
               "path": "assets/tq5-22-1.svg",
-              "caption": "Múa giã cốm",
+              "caption": "Hình 6. Múa giã cốm",
               "source": "TQ5",
               "pdf": 22,
               "bbox": [
@@ -220,7 +258,7 @@
             },
             {
               "path": "assets/tq5-22-2.svg",
-              "caption": "Múa chim gâu",
+              "caption": "Hình 7. Múa chim gâu",
               "source": "TQ5",
               "pdf": 22,
               "bbox": [
@@ -233,7 +271,7 @@
             },
             {
               "path": "assets/tq5-23-1.svg",
-              "caption": "Hát ru con",
+              "caption": "Hình 8. Hát ru em",
               "source": "TQ5",
               "pdf": 23,
               "bbox": [
@@ -246,7 +284,7 @@
             },
             {
               "path": "assets/tq5-23-2.svg",
-              "caption": "Múa xúc tép",
+              "caption": "Hình 9. Múa xúc tép",
               "source": "TQ5",
               "pdf": 23,
               "bbox": [
@@ -258,20 +296,18 @@
               "method": "reviewed_figure_crop"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "van-dung",
-      "title": "4. Vận dụng",
-      "icon": "leaf",
-      "color": "rose",
-      "blocks": [
+        },
         {
           "id": "truyen-thong",
           "type": "question",
-          "text": "Tìm thêm hát ru, múa giã cốm, múa chim gâu, múa xúc tép và các sinh hoạt Cao Lan. Chọn biện pháp bảo tồn, lập kế hoạch nhỏ với người thực hiện và nguồn tư liệu.",
+          "text": "Quan sát hình 6–9, rồi tìm hiểu và chia sẻ một làn điệu dân ca, điệu múa hoặc phong tục khác của người Cao Lan ở Tuyên Quang.",
           "source": "TQ5, tr. 21–22"
+        },
+        {
+          "id": "giu-gin-dan-ca",
+          "type": "question",
+          "text": "Đề xuất một việc để giữ gìn dân ca, dân vũ ở Tuyên Quang. Nêu người tham gia, cách thực hiện và cách ghi nguồn tư liệu.",
+          "source": "TQ5, tr. 22"
         }
       ]
     }
@@ -355,6 +391,42 @@
       "unit": "TQ5.3",
       "source_activity": "TQ5, tr. 21–22 · Tìm thêm hát ru, múa giã cốm, múa chim gâu, múa xúc tép và các sinh hoạt Cao Lan",
       "target": "truyen-thong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.3",
+      "source_activity": "TQ5, tr. 17 · Hỏi nội dung và thể loại",
+      "target": "hoi-the-loai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.3",
+      "source_activity": "TQ5, tr. 18 · Bố cục cụm ca và câu hỏi nhạc cụ với hình 3",
+      "target": "hoi-bo-cuc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.3",
+      "source_activity": "TQ5, tr. 19 · Thời điểm và không gian diễn xướng",
+      "target": "hoi-dien-xuong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.3",
+      "source_activity": "TQ5, tr. 20 · Sơ đồ sáu nhánh",
+      "target": "so-do",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.3",
+      "source_activity": "TQ5, tr. 21 · Sưu tầm, giới thiệu hoặc hát và dẫn hai đoạn lời",
+      "target": "hat-sinh-ca",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.3",
+      "source_activity": "TQ5, tr. 21–22 · Hình 6–9, dân ca dân vũ và biện pháp giữ gìn",
+      "target": "giu-gin-dan-ca",
       "treatment": "adapted_with_source_scope"
     }
   ],

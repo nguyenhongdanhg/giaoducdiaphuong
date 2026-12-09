@@ -42,7 +42,7 @@
           "items": [
             {
               "path": "assets/hg5-19-1.svg",
-              "caption": "Cổng di tích Căng Bắc Mê",
+              "caption": "Hình 3.1. Cổng di tích Căng Bắc Mê",
               "source": "HG5",
               "pdf": 19,
               "bbox": [
@@ -91,7 +91,7 @@
           "items": [
             {
               "path": "assets/hg5-20-1.svg",
-              "caption": "Vị trí di tích trên lược đồ Hà Giang trước sáp nhập",
+              "caption": "Hình 3.2. Vị trí di tích trên lược đồ Hà Giang trước sáp nhập",
               "source": "HG5",
               "pdf": 20,
               "bbox": [
@@ -107,7 +107,7 @@
         {
           "id": "vai-tro",
           "type": "p",
-          "text": "Từ năm 1939 đến 1942, nơi đây giam giữ tù chính trị qua các đợt chuyển tù, nguồn nêu khoảng 300 người. Trong số những người được kể có Xuân Thuỷ, Trần Cung, Phan Bôi, Hoàng Bắc Dũng, Nguyên Hồng và các nữ chiến sĩ. Điều kiện giam giữ, lao động nặng nề và kiểm soát khắc nghiệt không khuất phục ý chí đấu tranh.",
+          "text": "Từ năm 1939 đến 1942, thực dân Pháp hai lần đưa khoảng 300 tù chính trị đến đây. Sách nêu các nhân vật Xuân Thủy, Trần Cung (Nguyễn Ngọc Cư), Phan Bôi (Hoàng Hữu Nam), Hoàng Bắc Dũng, Nguyên Hồng, cùng các nữ chiến sĩ Nguyễn Thị Thoa, Trần Thị Khánh, Nguyễn Thị Sửu và Minh Tân (Nguyễn Thị Mỳ). Dù bị giam giữ và lao động khổ sai, các chiến sĩ vẫn kiên trì đấu tranh.",
           "source": "HG5, tr. 21"
         },
         {
@@ -123,7 +123,7 @@
           "items": [
             {
               "path": "assets/hg5-21-1.svg",
-              "caption": "Phù điêu tưởng niệm tại Căng Bắc Mê",
+              "caption": "Hình 3.3. Phù điêu tưởng niệm tại Căng Bắc Mê",
               "source": "HG5",
               "pdf": 21,
               "bbox": [
@@ -145,7 +145,7 @@
         {
           "id": "cau-truc",
           "type": "p",
-          "text": "Nguồn mô tả khu di tích rộng khoảng 2.500 m², gồm trung tâm Căng, khu vực Bang tá và kho muối. Khu trung tâm có nhà giam, bốt gác, nhà ở, trạm thông tin, bếp và chuồng trại. Tường đá được sách mô tả dài 190 m, cao 2 m, dày 40 cm, có lỗ châu mai. Đây là số đo trong nguồn, chưa phải kết quả khảo sát hiện trạng mới.",
+          "text": "Nguồn mô tả khu di tích rộng khoảng 2.500 m², gồm trung tâm Căng, khu vực Bang tá và kho muối. Khu trung tâm có nhà giam, bãi tập, nhà trung tâm, nhà ở của đồn trưởng, công trình phụ, nhà lính kiêm bốt gác, nhà thông tin, nhà kho và bốt gác. Tường đá được sách mô tả dài 190 m, cao 2 m, dày 40 cm, có lỗ châu mai. Đây là số đo trong nguồn, chưa phải kết quả khảo sát hiện trạng mới.",
           "source": "HG5, tr. 22"
         },
         {
@@ -155,7 +155,7 @@
           "items": [
             {
               "path": "assets/hg5-22-1.svg",
-              "caption": "Sơ đồ cấu trúc Căng Bắc Mê trong nguồn",
+              "caption": "Hình 3.4. Sơ đồ cấu trúc Căng Bắc Mê trong nguồn",
               "source": "HG5",
               "pdf": 22,
               "bbox": [
@@ -189,6 +189,33 @@
       "color": "violet",
       "blocks": [
         {
+          "id": "phieu-nghien-cuu-cang",
+          "type": "table",
+          "head": [
+            "Tên di tích",
+            "Căng Bắc Mê"
+          ],
+          "rows": [
+            [
+              "Địa điểm",
+              "…"
+            ],
+            [
+              "Thời gian xây dựng",
+              "…"
+            ],
+            [
+              "Vai trò của di tích trong lịch sử",
+              "…"
+            ],
+            [
+              "Giá trị của di tích",
+              "…"
+            ]
+          ],
+          "source": "HG5, tr. 23"
+        },
+        {
           "id": "bang-nghien-cuu",
           "type": "question",
           "text": "Hoàn thành bảng gồm tên di tích, địa điểm, thời gian xây dựng, vai trò lịch sử, giá trị; phân biệt thời gian xây đồn với thời gian giam tù chính trị.",
@@ -205,7 +232,13 @@
         {
           "id": "ke-chuyen",
           "type": "question",
-          "text": "Chọn kể câu chuyện có nguồn về một chiến sĩ từng bị giam, hoặc viết thư gửi thế hệ sau về giá trị di tích. Ghi tư liệu đã dùng, tách lời tưởng tượng của em khỏi sự kiện lịch sử.",
+          "text": "Sưu tầm tư liệu và kể về một cán bộ, chiến sĩ từng bị giam ở Căng Bắc Mê. Ghi tên tư liệu đã dùng.",
+          "source": "HG5, tr. 23"
+        },
+        {
+          "id": "thu-gui-the-he-sau",
+          "type": "question",
+          "text": "Viết thư tưởng tượng gửi thế hệ sau, giải thích vì sao Căng Bắc Mê cần được bảo tồn. Phân biệt sự kiện tra cứu được với lời tưởng tượng trong thư.",
           "source": "HG5, tr. 23"
         }
       ]
@@ -290,6 +323,30 @@
       "unit": "HG5.3",
       "source_activity": "HG5, tr. 23 · Chọn kể câu chuyện có nguồn về một chiến sĩ từng bị giam, hoặc viết thư gửi thế ",
       "target": "ke-chuyen",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.3",
+      "source_activity": "HG5, tr. 21 · Tên người bị giam và hoạt động đấu tranh",
+      "target": "vai-tro",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.3",
+      "source_activity": "HG5, tr. 22 · Sơ đồ phục dựng và vị trí ba khu",
+      "target": "so-do-cau-truc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.3",
+      "source_activity": "HG5, tr. 23 · Bảng nghiên cứu đủ bốn trường",
+      "target": "phieu-nghien-cuu-cang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.3",
+      "source_activity": "HG5, tr. 23 · Hai nhiệm vụ vận dụng, kể chuyện và viết thư",
+      "target": "thu-gui-the-he-sau",
       "treatment": "adapted_with_source_scope"
     }
   ],
