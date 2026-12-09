@@ -530,6 +530,34 @@
           "type": "question",
           "text": "Chia sẻ cảm nghĩ sau khi tham gia hoạt động.",
           "source": "HG2, hoạt động 8; TQ2, hoạt động 8"
+        },
+        {
+          "id": "phieu-ke-hoach-xanh-sach-dep",
+          "type": "table",
+          "head": [
+            "Người thực hiện",
+            "Nhiệm vụ",
+            "Thời gian",
+            "Địa điểm",
+            "Chuẩn bị"
+          ],
+          "rows": [
+            [
+              "Em và người thân",
+              "Dọn vệ sinh quanh nhà văn hoá",
+              "Sáng Chủ nhật",
+              "Đường vào nhà văn hoá",
+              "Chổi, găng tay"
+            ],
+            [
+              "…",
+              "…",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "HG2, tr. 9"
         }
       ],
       "collapsible": true
