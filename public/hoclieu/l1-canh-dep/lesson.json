@@ -131,7 +131,7 @@
             },
             {
               "path": "assets/tq1-12-0.jpg",
-              "caption": "Ruộng bậc thang Hồng Thái",
+              "caption": "Ruộng bậc thang Hồng Thái, xã Hồng Thái, tỉnh Tuyên Quang.",
               "source": "TQ1",
               "pdf": 12,
               "bbox": [
@@ -145,7 +145,7 @@
             },
             {
               "path": "assets/tq1-12-2.jpg",
-              "caption": "Thác Bản Ba",
+              "caption": "Thác Bản Ba, xã Trung Hà, tỉnh Tuyên Quang.",
               "source": "TQ1",
               "pdf": 12,
               "bbox": [
@@ -205,7 +205,7 @@
           "items": [
             {
               "path": "assets/hg1-6-2.jpg",
-              "caption": "Núi đôi Quản Bạ",
+              "caption": "Núi đôi Quản Bạ, xã Quản Bạ, tỉnh Tuyên Quang.",
               "source": "HG1",
               "pdf": 6,
               "bbox": [
@@ -233,7 +233,7 @@
             },
             {
               "path": "assets/hg1-6-5.jpg",
-              "caption": "Hang Lùng Khúy",
+              "caption": "Hang Lùng Khúy, xã Quản Bạ, tỉnh Tuyên Quang.",
               "source": "HG1",
               "pdf": 6,
               "bbox": [
@@ -317,7 +317,7 @@
             },
             {
               "path": "assets/tq1-12-0.jpg",
-              "caption": "Ruộng bậc thang Hồng Thái",
+              "caption": "Ruộng bậc thang Hồng Thái, xã Hồng Thái, tỉnh Tuyên Quang.",
               "source": "TQ1",
               "pdf": 12,
               "bbox": [
@@ -331,7 +331,7 @@
             },
             {
               "path": "assets/tq1-12-2.jpg",
-              "caption": "Thác Bản Ba",
+              "caption": "Thác Bản Ba, xã Trung Hà, tỉnh Tuyên Quang.",
               "source": "TQ1",
               "pdf": 12,
               "bbox": [
@@ -362,9 +362,51 @@
           "checked_at": "2026-11-27"
         },
         {
+          "id": "dia-chi-canh-dep-hien-nay",
+          "type": "place_cards",
+          "title": "Địa chỉ hiện nay của một số cảnh đẹp",
+          "items": [
+            {
+              "name": "Núi đôi Quản Bạ",
+              "locality": "Xã Quản Bạ, tỉnh Tuyên Quang",
+              "source_url": "https://congan.tuyenquang.gov.vn/vi/tin-bai/cong-an-xa-quan-ba-kip-thoi-dua-nan-nhan-bi-tai-nan-khi-tham-gia-giao-thong-di-cap-cuu?id=259748&type=NEWS",
+              "source_name": "Cổng thông tin điện tử tỉnh Tuyên Quang",
+              "checked_at": "2026-12-09"
+            },
+            {
+              "name": "Hang Lùng Khúy",
+              "locality": "Xã Quản Bạ, tỉnh Tuyên Quang",
+              "source_url": "https://tanmy.tuyenquang.gov.vn/vi/tin-bai/kham-pha-trai-nghiem-he-thong-hang-dong-ky-bi-o-tuyen-quang?id=153606&type=NEWS",
+              "source_name": "Cổng thông tin điện tử tỉnh Tuyên Quang",
+              "checked_at": "2026-12-09"
+            },
+            {
+              "name": "Thác Tiên – đèo Gió",
+              "locality": "Xã Nấm Dẩn, tỉnh Tuyên Quang",
+              "source_url": "https://hamyen.tuyenquang.gov.vn/vi/tin-bai/thac-tien-deo-gio-diem-den-di-san-thien-nhien-cap-quoc-gia?id=165145&type=NEWS",
+              "source_name": "Cổng thông tin điện tử tỉnh Tuyên Quang",
+              "checked_at": "2026-12-09"
+            },
+            {
+              "name": "Ruộng bậc thang Hồng Thái",
+              "locality": "Xã Hồng Thái, tỉnh Tuyên Quang",
+              "source_url": "https://bqlckcn.tuyenquang.gov.vn/vi/media/image?id=539&type=TYPE_IMAGE",
+              "source_name": "Cổng thông tin điện tử tỉnh Tuyên Quang",
+              "checked_at": "2026-12-09"
+            },
+            {
+              "name": "Thác Bản Ba",
+              "locality": "Xã Trung Hà, tỉnh Tuyên Quang",
+              "source_url": "https://xaydungchinhsach.chinhphu.vn/sap-xep-dvhc-danh-sach-124-xa-phuong-moi-cua-tinh-tuyen-quang-119250623090353584.htm",
+              "source_name": "Nghị quyết 1684/NQ-UBTVQH15 (xã Trung Hà giữ nguyên), đối chiếu TQ3, tr. 13",
+              "checked_at": "2026-12-09"
+            }
+          ]
+        },
+        {
           "id": "pham-vi-cu",
           "type": "source_note",
-          "text": "Địa bàn trong sách được ghi theo thời điểm trước sắp xếp: đèo Mã Pì Lèng gắn với Mèo Vạc; thác Tiên đèo Gió với Xín Mần; hồ Quang Minh với Bắc Quang; núi đôi, hang Lùng Khuý với Quản Bạ; hang Rồng với Đồng Văn. Ảnh TQ1 ghi Cọc Vài, Khuổi Nhi ở huyện Lâm Bình; cây đa Tân Trào ở huyện Sơn Dương; Hồ và Đài tưởng niệm ở thành phố Tuyên Quang; Động Tiên ở huyện Hàm Yên; núi Pắc Tạ và ruộng Hồng Thái ở huyện Na Hang; thác Bản Ba ở huyện Chiêm Hoá. Các phạm vi cấp huyện này không được dùng như địa chỉ hành chính hiện tại.",
+          "text": "Địa bàn trong sách được ghi theo thời điểm trước sắp xếp: đèo Mã Pì Lèng gắn với Mèo Vạc; thác Tiên đèo Gió với Xín Mần; hồ Quang Minh với Bắc Quang; núi đôi, hang Lùng Khuý với Quản Bạ; hang Rồng với Đồng Văn. Ảnh TQ1 ghi Cọc Vài, Khuổi Nhi ở huyện Lâm Bình; cây đa Tân Trào ở huyện Sơn Dương; Hồ và Đài tưởng niệm ở thành phố Tuyên Quang; Động Tiên ở huyện Hàm Yên; núi Pắc Tạ và ruộng Hồng Thái ở huyện Na Hang; thác Bản Ba ở huyện Chiêm Hoá. Các phạm vi cấp huyện này không được dùng như địa chỉ hành chính hiện tại. Với cảnh đẹp chỉ xác định được phạm vi huyện trong sách, ghi theo địa bàn cũ để đối chiếu và dùng tỉnh Tuyên Quang khi nêu địa chỉ hiện nay. Tên danh thắng như Ruộng bậc thang Hoàng Su Phì được giữ nguyên.",
           "source": "HG1, tr. 10; TQ1, tr. 10–12"
         }
       ],
