@@ -32,6 +32,27 @@
           "type": "question",
           "text": "Chọn một loại hình nghệ thuật truyền thống ở quê em. Ghi tên, dân tộc, nơi biểu diễn, trang phục và nhạc cụ. Nếu chọn điệu múa, em mô tả một động tác. Nếu chọn làn điệu dân ca, em đọc lời ca đã tìm hiểu.",
           "source": "TQ2, hoạt động 1, tr. 36"
+        },
+        {
+          "id": "phieu-tim-hieu-nghe-thuat",
+          "type": "table",
+          "head": [
+            "Tên loại hình",
+            "Dân tộc",
+            "Nơi biểu diễn",
+            "Trang phục hoặc nhạc cụ",
+            "Động tác múa hoặc lời ca"
+          ],
+          "rows": [
+            [
+              "…",
+              "…",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "TQ2, trang in 36 (PDF tr. 37)"
         }
       ],
       "collapsible": true
