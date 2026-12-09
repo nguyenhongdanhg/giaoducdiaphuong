@@ -35,5 +35,5 @@ $html=preg_replace('~<a class="brand"[^>]*>.*?</a>~s',$sharedBrand,$html,1);
 $html=str_replace('<header class="topbar">','<header class="topbar gddp-legacy-header">',$html);
 $html=str_replace('</head>','<link rel="stylesheet" href="/assets/css/site-ui.css?v=20261128-1"></head>',$html);
 $html=str_replace('</body>','<aside style="padding:16px;text-align:center"><a href="/tro-ly-ai.php?lesson='.rawurlencode($key).'">Hỏi trợ lý AI về bài học này</a></aside></body>',$html);
-$html=str_replace('</body>','<link rel="stylesheet" href="/assets/css/lesson-video.css?v=2"><script src="/assets/js/legacy-video-narration.js?v=2" defer></script><script src="/assets/js/learning-server.js" defer></script></body>',$html);
+$html=str_replace('</body>','<link rel="stylesheet" href="/assets/css/lesson-video.css?v=4"><script src="/assets/js/legacy-video-narration.js?v=4" defer></script><script src="/assets/js/learning-server.js" defer></script></body>',$html);
 header('Cache-Control: no-store');echo $html;
