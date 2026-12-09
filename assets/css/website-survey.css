@@ -5,7 +5,7 @@
     font: 16px/1.45 Arial, sans-serif;
 }
 .survey-page *, .survey-page *::before, .survey-page *::after { box-sizing: border-box; }
-.survey-layout { width: min(1060px, calc(100% - 28px)); margin: 16px auto 36px; }
+.survey-layout { width: 100%; max-width: none; padding-inline: clamp(8px, 1vw, 20px); margin: 12px auto 36px; }
 .survey-intro {
     padding: clamp(16px, 3vw, 27px);
     margin-bottom: 10px;
@@ -14,7 +14,7 @@
     color: #f5fffd;
 }
 .survey-intro h1 { font-size: clamp(1.6rem, 4vw, 2.4rem); line-height: 1.18; margin: 0 0 .6rem; }
-.survey-intro p { max-width: 62ch; margin: 0 0 .65rem; }
+.survey-intro p { max-width: 80ch; margin: 0 0 .65rem; }
 .survey-intro small { color: #d5eee7; }
 .survey-form { display: grid; gap: 18px; }
 .survey-card {
@@ -78,7 +78,7 @@
     border-radius: 11px;
     background: #e5f1ed;
 }
-.survey-tabs a { flex: 1; text-align: center; padding: .56rem .4rem; border-radius: 8px; color: #21574a; font-weight: 700; text-decoration: none; }
+.survey-tabs a { flex: 1 1 0; text-align: center; padding: .56rem .4rem; border-radius: 8px; color: #21574a; font-weight: 700; text-decoration: none; }
 .survey-tabs a:hover { background: #f5faf7; }
 .survey-tabs a[aria-current="page"] { color: #fff; background: #176057; }
 .survey-form { gap: 10px; }
@@ -100,8 +100,13 @@
 .survey-percent meter::-webkit-meter-optimum-value { background: #25836b; }
 .survey-percent meter::-moz-meter-bar { background: #25836b; }
 @media (min-width: 820px) {
-    .survey-form { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+    .survey-form-feedback, .survey-question-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 16px; }
+    .survey-form-feedback { align-items: start; }
+    .survey-question-grid .survey-question { margin-top: .55rem; }
     .survey-form .survey-submit { grid-column: 1 / -1; }
+}
+@media (min-width: 1130px) {
+    .survey-results-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 @media (max-width: 560px) {
     .survey-layout { margin-top: 10px; }
