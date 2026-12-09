@@ -6,6 +6,33 @@ require_role(['admin']);
 require_once dirname(__DIR__).'/inc/website_survey.php';
 
 header('Cache-Control: no-store');
+if (isset($_GET['tep'])) {
+    $id = filter_input(INPUT_GET, 'tep', FILTER_VALIDATE_INT, ['options' => ['min_range' => 1]]);
+    if (!$id) {
+        http_response_code(404);
+        exit;
+    }
+    try {
+        $pdo = survey_database();
+        survey_attachment_table($pdo);
+        $file = $pdo->prepare('SELECT filename, document FROM website_survey_attachments WHERE response_id = ?');
+        $file->execute([$id]);
+        $attachment = $file->fetch();
+    } catch (PDOException $e) {
+        error_log('Website survey attachment unavailable (SQLSTATE '.$e->getCode().')');
+        http_response_code(503);
+        exit;
+    }
+    if (!$attachment) {
+        http_response_code(404);
+        exit;
+    }
+    header('Content-Type: application/octet-stream');
+    header('X-Content-Type-Options: nosniff');
+    header("Content-Disposition: attachment; filename*=UTF-8''".rawurlencode($attachment['filename']));
+    echo $attachment['document'];
+    exit;
+}
 $questions = survey_questions();
 $roles = survey_roles();
 $improvements = survey_improvements();
@@ -51,11 +78,15 @@ admin_header('Khảo sát – Góp ý', 'survey');
         <?php foreach ($questions as $key => $question): ?>
             <article class="panel survey-admin-rating">
                 <h2><?= e($question['label']) ?></h2>
+                <?php $ratingTotal = (int)$summary[$key.'_total']; ?>
+                <?php if ($ratingTotal === 0): ?>
+                    <p>Chưa có đánh giá.</p>
+                <?php else: ?>
                 <p>Trung bình <strong><?= number_format((float)$summary[$key.'_average'], 2, ',', '.') ?>/5</strong></p>
                 <ul>
                     <?php foreach ($question['scale'] as $index => $label):
                         $count = (int)$summary[$key.'_'.($index + 1)];
-                        $percent = round(100 * $count / $total, 1);
+                        $percent = round(100 * $count / $ratingTotal, 1);
                     ?>
                         <li>
                             <span><?= e($label) ?></span>
@@ -64,6 +95,7 @@ admin_header('Khảo sát – Góp ý', 'survey');
                         </li>
                     <?php endforeach; ?>
                 </ul>
+                <?php endif; ?>
             </article>
         <?php endforeach; ?>
     </section>
@@ -85,18 +117,25 @@ admin_header('Khảo sát – Góp ý', 'survey');
             <article class="survey-admin-response">
                 <h3><?= e($roles[$response['respondent_role']] ?? 'Người dùng khác') ?></h3>
                 <time><?= e($response['created_at']) ?></time>
+                <?php if ((int)$response['necessity'] !== 0): ?>
                 <dl>
                     <?php foreach ($questions as $key => $question): ?>
                         <div><dt><?= e($question['label']) ?></dt><dd><?= (int)$response[$key] ?>/5</dd></div>
                     <?php endforeach; ?>
                 </dl>
+                <?php endif; ?>
                 <?php
                 $priorities = array_intersect_key($improvements, array_flip(explode(',', $response['improvements'])));
                 if ($priorities):
                 ?>
                     <p><strong>Đề xuất ưu tiên:</strong> <?= e(implode(', ', $priorities)) ?></p>
                 <?php endif; ?>
-                <p class="survey-admin-comment"><?= $response['comment'] !== '' ? e($response['comment']) : 'Phiếu này không có góp ý bằng lời.' ?></p>
+                <?php if ($response['comment'] !== ''): ?>
+                    <p class="survey-admin-comment"><?= e($response['comment']) ?></p>
+                <?php endif; ?>
+                <?php if ($response['filename'] !== null): ?>
+                    <p><a href="/admin/khao-sat.php?tep=<?= (int)$response['id'] ?>">Tải văn bản góp ý: <?= e($response['filename']) ?></a></p>
+                <?php endif; ?>
             </article>
         <?php endforeach; ?>
 
