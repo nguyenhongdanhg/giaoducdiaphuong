@@ -15,14 +15,14 @@ $lessons = lesson_play_lessons($grade);
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Chơi mà học | Học liệu số giáo dục địa phương</title>
-    <link rel="stylesheet" href="/assets/css/lesson-play.css?v=1">
+    <link rel="stylesheet" href="/assets/css/lesson-play.css?v=2">
 </head>
 <body class="play-page">
 <?php gddp_header('library'); ?>
 <main class="play-layout">
     <header class="play-hero">
         <h1>Chơi mà học</h1>
-        <p>Chọn lớp và thử sức với câu hỏi từ phần luyện tập của các bài học.</p>
+        <p>Chọn khối lớp, chọn bài và thử sức với câu hỏi từ nội dung bài học và phần luyện tập.</p>
     </header>
     <nav class="play-grades" aria-label="Chọn khối lớp">
         <?php foreach (range(1, 12) as $class): ?>
@@ -33,14 +33,26 @@ $lessons = lesson_play_lessons($grade);
         <p class="play-surface">Lớp <?= $grade ?> chưa có câu hỏi phù hợp. Hãy chọn một lớp khác.</p>
     <?php else: ?>
         <div class="play-setup">
-            <label for="play-lesson">Bài học lớp <?= $grade ?></label>
-            <select id="play-lesson">
-                <option value="">Tất cả bài học</option>
+            <details class="play-picker">
+                <summary id="play-scope">Lớp <?= $grade ?> · Tất cả bài học</summary>
+                <label class="play-pick-all"><input id="play-all" type="checkbox" checked> Tất cả bài học</label>
+                <div id="play-lessons">
                 <?php foreach ($lessons as $lesson): ?>
-                    <option value="<?= e($lesson['key']) ?>"><?= e($lesson['title']) ?></option>
+                    <label><input type="checkbox" value="<?= e($lesson['key']) ?>"> <?= e($lesson['title']) ?></label>
                 <?php endforeach; ?>
-            </select>
+                </div>
+            </details>
+            <div class="play-settings">
+                <label for="play-time">Thời gian mỗi câu</label>
+                <select id="play-time">
+                    <option value="45">45 giây</option>
+                    <option value="90">90 giây</option>
+                    <option value="0">Không giới hạn</option>
+                </select>
+                <button id="play-sound" type="button" aria-pressed="false">🔇 Bật nhạc</button>
+            </div>
         </div>
+        <p id="play-selection-note" role="status" hidden>Hãy chọn ít nhất một bài hoặc chọn tất cả.</p>
         <section class="play-games" aria-label="Chọn trò chơi">
             <button type="button" data-game="doors" class="play-game play-purple">
                 <span aria-hidden="true" class="play-game-icon">🚪</span>
@@ -63,6 +75,10 @@ $lessons = lesson_play_lessons($grade);
                 <h2 id="play-title" tabindex="-1"></h2>
                 <p id="play-progress" role="status"></p>
             </div>
+            <div id="play-clock" class="play-clock" hidden>
+                <span>Thời gian còn lại</span> <strong id="play-seconds"></strong>
+                <meter id="play-time-meter" min="0" max="45" value="45" aria-label="Thời gian còn lại"></meter>
+            </div>
             <div id="play-board" class="play-board"></div>
             <form id="play-question" hidden>
                 <h3 id="play-prompt" tabindex="-1"></h3>
@@ -71,10 +87,11 @@ $lessons = lesson_play_lessons($grade);
                 <div id="play-feedback" aria-live="polite"></div>
             </form>
             <div id="play-finish" hidden aria-live="polite"></div>
+            <div id="play-confetti" aria-hidden="true"></div>
         </section>
         <noscript><p class="play-surface">Bật JavaScript để chơi và kiểm tra đáp án.</p></noscript>
         <script type="application/json" id="play-bank"><?= json_encode($lessons, JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_INVALID_UTF8_SUBSTITUTE | JSON_THROW_ON_ERROR) ?></script>
-        <script src="/assets/js/lesson-play.js?v=1" defer></script>
+        <script src="/assets/js/lesson-play.js?v=2" defer></script>
     <?php endif; ?>
 </main>
 </body>

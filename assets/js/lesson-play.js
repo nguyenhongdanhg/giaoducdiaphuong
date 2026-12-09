@@ -1,7 +1,16 @@
 'use strict';
 
 const bank = JSON.parse(document.querySelector('#play-bank').textContent);
-const lessonSelect = document.querySelector('#play-lesson');
+const allLessons = document.querySelector('#play-all');
+const lessonChecks = [...document.querySelectorAll('#play-lessons input')];
+const scope = document.querySelector('#play-scope');
+const selectionNote = document.querySelector('#play-selection-note');
+const timeSelect = document.querySelector('#play-time');
+const soundButton = document.querySelector('#play-sound');
+const clock = document.querySelector('#play-clock');
+const seconds = document.querySelector('#play-seconds');
+const meter = document.querySelector('#play-time-meter');
+const confetti = document.querySelector('#play-confetti');
 const arena = document.querySelector('#play-arena');
 const title = document.querySelector('#play-title');
 const progress = document.querySelector('#play-progress');
@@ -14,6 +23,112 @@ const finish = document.querySelector('#play-finish');
 const checkButton = form.querySelector('[type="submit"]');
 const games = document.querySelectorAll('[data-game]');
 let round;
+let timer;
+let melodyTimer;
+let audio;
+const AudioEngine = window.AudioContext || window.webkitAudioContext;
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+const melody = [60, 64, 67, 72, 69, 67, 64, 67, 62, 65, 69, 74, 72, 69, 67, 65];
+let noteIndex = 0;
+soundButton.disabled = !AudioEngine;
+
+function playNotes(notes, volume, pace = .12) {
+    if (!audio || soundButton.getAttribute('aria-pressed') !== 'true' || audio.state !== 'running') return;
+    notes.forEach((note, i) => {
+        const start = audio.currentTime + i * pace;
+        const oscillator = audio.createOscillator();
+        const gain = audio.createGain();
+        oscillator.type = 'sine';
+        oscillator.frequency.value = 440 * 2 ** ((note - 69) / 12);
+        gain.gain.setValueAtTime(0, start);
+        gain.gain.linearRampToValueAtTime(volume, start + .025);
+        gain.gain.exponentialRampToValueAtTime(.001, start + .26);
+        oscillator.connect(gain).connect(audio.destination);
+        oscillator.start(start);
+        oscillator.stop(start + .28);
+    });
+}
+
+function syncMusic() {
+    clearInterval(melodyTimer);
+    if (!round || round.finished || soundButton.getAttribute('aria-pressed') !== 'true') return;
+    melodyTimer = setInterval(() => {
+        if (!document.hidden) playNotes([melody[noteIndex++ % melody.length]], .025);
+    }, 420);
+}
+
+soundButton.addEventListener('click', () => {
+    const on = soundButton.getAttribute('aria-pressed') !== 'true';
+    soundButton.setAttribute('aria-pressed', String(on));
+    soundButton.textContent = on ? '🔊 Tắt nhạc' : '🔇 Bật nhạc';
+    if (on) {
+        audio ??= new AudioEngine();
+        audio.resume().catch(() => {});
+    } else if (audio) {
+        audio.suspend().catch(() => {});
+    }
+    syncMusic();
+});
+
+function celebrate() {
+    if (reducedMotion.matches) return;
+    confetti.replaceChildren();
+    for (let i = 0; i < 24; i++) {
+        const particle = element('span');
+        particle.style.setProperty('--x', (8 + Math.random() * 84) + '%');
+        particle.style.setProperty('--spin', (180 + Math.random() * 540) + 'deg');
+        particle.style.setProperty('--wait', Math.random() * .22 + 's');
+        particle.style.setProperty('--color', ['#f88b76', '#ffe178', '#61dfc4', '#b4a2ff', '#69aaff'][i % 5]);
+        particle.addEventListener('animationend', () => particle.remove(), {once: true});
+        confetti.append(particle);
+    }
+}
+
+function stopClock() {
+    clearInterval(timer);
+    clock.hidden = true;
+}
+
+function startClock() {
+    stopClock();
+    const limit = Number(timeSelect.value);
+    if (!limit) return;
+    const deadline = performance.now() + limit * 1000;
+    const update = () => {
+        const remaining = Math.max(0, Math.ceil((deadline - performance.now()) / 1000));
+        seconds.textContent = `${remaining} giây`;
+        meter.value = remaining;
+        clock.classList.toggle('play-clock-urgent', remaining <= 8);
+        if (!remaining) closeQuestion(false, 'Hết giờ! Cùng xem đáp án.');
+    };
+    meter.max = limit;
+    clock.hidden = false;
+    update();
+    timer = setInterval(update, 150);
+}
+
+function selectedLessons() {
+    if (allLessons.checked) return bank;
+    const keys = new Set(lessonChecks.filter(input => input.checked).map(input => input.value));
+    return bank.filter(lesson => keys.has(lesson.key));
+}
+
+function selectDeck(selection, max) {
+    const pools = shuffled(selection).map(lesson => shuffled(lesson.questions.map(q =>
+        ({...q, lessonTitle: lesson.title, lessonUrl: q.reviewUrl || lesson.url}))));
+    const deck = [];
+    while (deck.length < max) {
+        let added = false;
+        for (const pool of pools) {
+            if (!pool.length) continue;
+            deck.push(pool.pop());
+            added = true;
+            if (deck.length === max) break;
+        }
+        if (!added) break;
+    }
+    return deck;
+}
 
 function element(tag, label = '', css = '') {
     const node = document.createElement(tag);
@@ -72,11 +187,14 @@ function renderBoard() {
 }
 
 function start(mode) {
-    const selected = bank.find(lesson => lesson.key === lessonSelect.value);
-    const pool = (selected ? [selected] : bank).flatMap(lesson =>
-        lesson.questions.map(q => ({...q, lessonTitle: lesson.title, lessonUrl: lesson.url})));
-    round = {mode, deck: shuffled(pool).slice(0, mode === 'doors' ? 5 : 8),
-        results: new Map(), correct: 0, index: null};
+    const selection = selectedLessons();
+    selectionNote.hidden = selection.length > 0;
+    if (!selection.length) return;
+    stopClock();
+    confetti.replaceChildren();
+    round = {mode, deck: selectDeck(selection, mode === 'doors' ? 5 : 8),
+        results: new Map(), correct: 0, index: null, finished: false};
+    syncMusic();
     games.forEach(game => game.setAttribute('aria-pressed', String(game.dataset.game === mode)));
     title.textContent = [...games].find(game => game.dataset.game === mode).querySelector('strong').textContent;
     arena.dataset.mode = mode;
@@ -106,7 +224,7 @@ function openQuestion(index) {
             if (!form.contains(photo) || checkButton.hidden) return;
             photo.remove();
             checkButton.hidden = true;
-            closeQuestion(false, 'Ảnh chưa tải được. Có thể sang câu tiếp.');
+            closeQuestion(false, 'Ảnh chưa tải được. Có thể sang câu tiếp.', false);
         }, {once:true});
         choices.append(photo);
     }
@@ -137,6 +255,7 @@ function openQuestion(index) {
         choices.append(group);
     }
     prompt.focus();
+    startClock();
 }
 
 function solution(q) {
@@ -146,20 +265,26 @@ function solution(q) {
     return (Array.isArray(q.answer) ? q.answer : [q.answer]).map(i => q.options[i]).join(q.type === 'order' ? ' → ' : ' · ');
 }
 
-function closeQuestion(correct, skipped = '') {
+function closeQuestion(correct, notice = '', reveal = true) {
+    if (!round || round.index === null || round.results.has(round.index)) return;
+    stopClock();
     const q = round.deck[round.index];
     round.results.set(round.index, correct);
-    if (correct) round.correct++;
+    if (correct) {
+        round.correct++;
+        playNotes([72, 76, 79], .075);
+        celebrate();
+    }
     form.querySelectorAll('input, select').forEach(control => { control.disabled = true; });
     checkButton.hidden = true;
     showProgress();
     renderBoard();
-    feedback.replaceChildren(element('strong', skipped || (correct ? 'Chính xác! +10 điểm' : 'Cùng xem lại đáp án!')));
-    if (!skipped) {
+    feedback.replaceChildren(element('strong', notice || (correct ? 'Chính xác! +10 điểm' : 'Cùng xem lại đáp án!')));
+    if (reveal) {
         feedback.append(element('p', 'Đáp án: ' + solution(q)));
         if (q.explain) feedback.append(element('p', q.explain));
     }
-    const link = element('a', 'Luyện tập: ' + q.lessonTitle);
+    const link = element('a', 'Xem lại bài: ' + q.lessonTitle);
     link.href = q.lessonUrl;
     feedback.append(link);
     if (q.source) feedback.append(element('small', q.source));
@@ -172,12 +297,20 @@ function closeQuestion(correct, skipped = '') {
 function advance() {
     if (round.results.size === round.deck.length) {
         round.index = null;
+        round.finished = true;
+        syncMusic();
         form.hidden = true;
         finish.hidden = false;
         renderBoard();
         const result = element('h3', `Kết quả: ${round.correct}/${round.deck.length} câu đúng`);
         result.tabIndex = -1;
-        finish.replaceChildren(result, button('Chơi lại', 'play-action', () => start(round.mode)));
+        const message = round.correct === round.deck.length ? 'Xuất sắc! Em đã trả lời đúng tất cả.'
+            : (round.correct > 0 ? 'Chúc mừng em đã hoàn thành lượt chơi!' : 'Hãy thử lại để ôn bài và cải thiện kết quả nhé!');
+        finish.replaceChildren(result, element('p', message, 'play-celebration'), button('Chơi lại', 'play-action', () => start(round.mode)));
+        if (round.correct > 0) {
+            playNotes([67, 72, 76, 79, 84], .08);
+            celebrate();
+        }
         result.focus();
     } else if (round.mode === 'doors') {
         round.index = null;
@@ -212,9 +345,22 @@ form.addEventListener('submit', event => {
 });
 
 games.forEach(game => game.addEventListener('click', () => start(game.dataset.game)));
-lessonSelect.addEventListener('change', () => {
+function updateSelection() {
+    const selected = selectedLessons().length;
+    scope.textContent = allLessons.checked ? 'Tất cả bài học' : (selected ? `${selected} bài học đã chọn` : 'Chọn bài học');
+    selectionNote.hidden = selected > 0;
     arena.hidden = true;
     choices.replaceChildren();
     games.forEach(game => game.setAttribute('aria-pressed', 'false'));
     round = null;
+    stopClock();
+    syncMusic();
+}
+allLessons.addEventListener('change', () => {
+    if (allLessons.checked) lessonChecks.forEach(item => { item.checked = false; });
+    updateSelection();
 });
+lessonChecks.forEach(item => item.addEventListener('change', () => {
+    allLessons.checked = false;
+    updateSelection();
+}));
