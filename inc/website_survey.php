@@ -53,20 +53,24 @@ function survey_improvements(): array
 }
 
 /** Return only known values so an invalid submission can be redisplayed safely. */
-function survey_validate(array $input): array
+function survey_validate(array $input, bool $hasAttachment = false): array
 {
     $answers = [];
     $errors = [];
     $role = $input['respondent_role'] ?? '';
     $answers['respondent_role'] = is_string($role) && isset(survey_roles()[$role]) ? $role : '';
-    if ($answers['respondent_role'] === '') {
+    $hasRatings = false;
+    foreach (survey_questions() as $key => $question) {
+        $hasRatings = $hasRatings || (array_key_exists($key, $input) && $input[$key] !== '');
+    }
+    if (($role !== '' || $hasRatings) && $answers['respondent_role'] === '') {
         $errors['respondent_role'] = 'Hãy chọn vai trò hoặc chọn “Không muốn nêu”.';
     }
 
     foreach (survey_questions() as $key => $question) {
         $value = $input[$key] ?? '';
         $answers[$key] = is_string($value) && preg_match('/^[1-5]$/D', $value) ? (int)$value : 0;
-        if ($answers[$key] === 0) {
+        if ($hasRatings && $answers[$key] === 0) {
             $errors[$key] = 'Hãy chọn một mức đánh giá.';
         }
     }
@@ -99,7 +103,60 @@ function survey_validate(array $input): array
         }
     }
 
+    if (!$hasRatings && !$hasAttachment && !$answers['improvements'] && $answers['comment'] === '' && !$errors) {
+        $errors['response'] = 'Hãy trả lời khảo sát, chọn đề xuất cải tiến, nhập góp ý hoặc đính kèm văn bản.';
+    }
+    if ($answers['respondent_role'] === '') {
+        $answers['respondent_role'] = 'undisclosed';
+    }
     return [$answers, $errors];
+}
+
+function survey_uploaded_document(array $file): ?array
+{
+    $error = $file['error'] ?? UPLOAD_ERR_NO_FILE;
+    if ($error === UPLOAD_ERR_NO_FILE) return null;
+    if (in_array($error, [UPLOAD_ERR_INI_SIZE, UPLOAD_ERR_FORM_SIZE], true)) {
+        throw new InvalidArgumentException('Văn bản đính kèm tối đa 2 MB.');
+    }
+    $path = $file['tmp_name'] ?? '';
+    $name = $file['name'] ?? '';
+    if ($error !== UPLOAD_ERR_OK || !is_string($path) || !is_uploaded_file($path)
+        || !is_string($name) || !mb_check_encoding($name, 'UTF-8')) {
+        throw new InvalidArgumentException('Không tải được văn bản. Vui lòng chọn lại tệp.');
+    }
+    $name = basename(str_replace('\\', '/', $name));
+    $name = preg_replace('/[\x00-\x1f\x7f]/', '', $name);
+    $extension = strtolower(pathinfo($name, PATHINFO_EXTENSION));
+    $data = file_get_contents($path, false, null, 0, 2 * 1024 * 1024 + 1);
+    if ($data === false || $data === '' || strlen($data) > 2 * 1024 * 1024 || mb_strlen($name) > 180) {
+        throw new InvalidArgumentException('Chọn văn bản có nội dung, dung lượng tối đa 2 MB và tên tệp tối đa 180 ký tự.');
+    }
+    $isDocument = match ($extension) {
+        'pdf' => str_starts_with($data, '%PDF-'),
+        'txt' => !str_contains($data, "\0") && mb_check_encoding($data, 'UTF-8'),
+        'docx' => survey_is_docx($path, $data),
+        default => false,
+    };
+    if (!$isDocument) throw new InvalidArgumentException('Chỉ nhận văn bản PDF, DOCX hoặc TXT (UTF-8) hợp lệ.');
+    return ['name' => $name, 'data' => $data];
+}
+
+function survey_is_docx(string $path, string $data): bool
+{
+    if (!str_starts_with($data, "PK\x03\x04")) return false;
+    if (!class_exists(ZipArchive::class)) {
+        throw new InvalidArgumentException('Máy chủ chưa mở được DOCX. Vui lòng gửi PDF hoặc TXT.');
+    }
+    $archive = new ZipArchive();
+    if ($archive->open($path, ZipArchive::RDONLY) !== true) return false;
+    try {
+        return $archive->locateName('[Content_Types].xml') !== false
+            && $archive->locateName('word/document.xml') !== false
+            && $archive->locateName('word/vbaProject.bin', ZipArchive::FL_NOCASE) === false;
+    } finally {
+        $archive->close();
+    }
 }
 
 function survey_database(): PDO
@@ -128,25 +185,59 @@ function survey_database(): PDO
     return $pdo;
 }
 
-function survey_save(PDO $pdo, string $token, array $answers): void
+function survey_attachment_table(PDO $pdo): void
 {
-    $insert = $pdo->prepare('INSERT INTO website_survey_responses
-        (submission_token, respondent_role, necessity, usefulness, ease, reuse, improvements, comment)
-        VALUES (?, ?, ?, ?, ?, ?, ?, ?)
-        ON DUPLICATE KEY UPDATE id = id');
-    $insert->execute([
-        $token, $answers['respondent_role'], $answers['necessity'], $answers['usefulness'],
-        $answers['ease'], $answers['reuse'], implode(',', $answers['improvements']), $answers['comment'],
-    ]);
+    try {
+        $pdo->query('SELECT response_id FROM website_survey_attachments LIMIT 0');
+    } catch (PDOException $e) {
+        if ((string)$e->getCode() !== '42S02') throw $e;
+        $pdo->exec('CREATE TABLE IF NOT EXISTS website_survey_attachments (
+            response_id BIGINT UNSIGNED NOT NULL PRIMARY KEY,
+            filename VARCHAR(180) NOT NULL,
+            document MEDIUMBLOB NOT NULL,
+            FOREIGN KEY (response_id) REFERENCES website_survey_responses(id) ON DELETE CASCADE
+        ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci');
+    }
 }
 
-function survey_report(PDO $pdo, string $role, int $requestedPage): array
+function survey_save(PDO $pdo, string $token, array $answers, ?array $attachment = null): void
+{
+    if ($attachment !== null) {
+        survey_attachment_table($pdo);
+        $pdo->beginTransaction();
+    }
+    try {
+        $insert = $pdo->prepare('INSERT INTO website_survey_responses
+        (submission_token, respondent_role, necessity, usefulness, ease, reuse, improvements, comment)
+        VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+        ON DUPLICATE KEY UPDATE id = LAST_INSERT_ID(id)');
+        $insert->execute([
+            $token, $answers['respondent_role'], $answers['necessity'], $answers['usefulness'],
+            $answers['ease'], $answers['reuse'], implode(',', $answers['improvements']), $answers['comment'],
+        ]);
+        if ($attachment !== null) {
+            $file = $pdo->prepare('INSERT INTO website_survey_attachments (response_id, filename, document)
+                VALUES (?, ?, ?) ON DUPLICATE KEY UPDATE filename = filename');
+            $file->bindValue(1, $pdo->lastInsertId());
+            $file->bindValue(2, $attachment['name']);
+            $file->bindValue(3, $attachment['data'], PDO::PARAM_LOB);
+            $file->execute();
+            $pdo->commit();
+        }
+    } catch (Throwable $e) {
+        if ($attachment !== null && $pdo->inTransaction()) $pdo->rollBack();
+        throw $e;
+    }
+}
+
+function survey_summary(PDO $pdo, string $role = ''): array
 {
     $where = $role === '' ? '' : ' WHERE respondent_role = ?';
     $params = $role === '' ? [] : [$role];
     $fields = ['COUNT(*) AS total', "COUNT(CASE WHEN comment <> '' THEN 1 END) AS with_comment"];
     foreach (survey_questions() as $key => $question) {
-        $fields[] = "AVG(`$key`) AS `{$key}_average`";
+        $fields[] = "AVG(NULLIF(`$key`, 0)) AS `{$key}_average`";
+        $fields[] = "COUNT(CASE WHEN `$key` BETWEEN 1 AND 5 THEN 1 END) AS `{$key}_total`";
         for ($rating = 1; $rating <= 5; $rating++) {
             $fields[] = "COUNT(CASE WHEN `$key` = $rating THEN 1 END) AS `{$key}_$rating`";
         }
@@ -157,14 +248,22 @@ function survey_report(PDO $pdo, string $role, int $requestedPage): array
     }
     $stats = $pdo->prepare('SELECT '.implode(', ', $fields).' FROM website_survey_responses'.$where);
     $stats->execute(array_merge($improvementKeys, $params));
-    $summary = $stats->fetch();
+    return $stats->fetch();
+}
 
+function survey_report(PDO $pdo, string $role, int $requestedPage): array
+{
+    survey_attachment_table($pdo);
+    $summary = survey_summary($pdo, $role);
+    $where = $role === '' ? '' : ' WHERE r.respondent_role = ?';
+    $params = $role === '' ? [] : [$role];
     $perPage = 25;
     $pages = max(1, (int)ceil($summary['total'] / $perPage));
     $page = max(1, min($requestedPage, $pages));
     $offset = ($page - 1) * $perPage;
-    $rows = $pdo->prepare('SELECT respondent_role, necessity, usefulness, ease, reuse, improvements,
-        comment, created_at FROM website_survey_responses'.$where." ORDER BY id DESC LIMIT $perPage OFFSET $offset");
+    $rows = $pdo->prepare('SELECT r.id, r.respondent_role, r.necessity, r.usefulness, r.ease, r.reuse, r.improvements,
+        r.comment, r.created_at, a.filename FROM website_survey_responses r
+        LEFT JOIN website_survey_attachments a ON a.response_id = r.id'.$where." ORDER BY r.id DESC LIMIT $perPage OFFSET $offset");
     $rows->execute($params);
     return [$summary, $rows->fetchAll(), $page, $pages];
 }

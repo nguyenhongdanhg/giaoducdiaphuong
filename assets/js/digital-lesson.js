@@ -46,7 +46,7 @@
  const read=document.getElementById('readLesson'),speechStatus=document.getElementById('speechStatus');
  if(read&&speechStatus){
   const audio=new Audio();
-  let run=0, controller, url='', waitingForTap=false, usingDevice=false, currentPart=0;
+  let run=0, controller, url='', waitingForTap=false, usingDevice=false, currentPart=0, pausedByUser=false, playbackRate=1;
   const speech=cfg.speech;
   function releaseAudio(){
    audio.onended=null;
@@ -57,7 +57,9 @@
    url='';
   }
   function stopReading(message=''){
+   document.dispatchEvent(new CustomEvent('lesson-narration-stop',{detail:{message}}));
    run++;
+   pausedByUser=false;
    controller?.abort();
    controller=null;
    waitingForTap=false;
@@ -78,7 +80,7 @@
    }
    const fallback=[cfg.title,...[...document.querySelectorAll('.sl-reading-column [data-lesson-prose] > p')].map(el=>el.textContent)];
    const source=cfg.readingParts?.length?cfg.readingParts.slice(startPart):fallback;
-   const phrases=source.flatMap(part=>part.replace(/\s+/gu,' ').match(/.{1,280}(?:\s|$)|.{1,280}/gu)||[]);
+   const phrases=source.flatMap((part,i)=>(part.replace(/\s+/gu,' ').match(/.{1,280}(?:\s|$)|.{1,280}/gu)||[]).map(text=>({text,index:startPart+i})));
    waitingForTap=false;
    usingDevice=true;
    speechStatus.textContent=startPart>0?'Gemini chưa phát được đoạn tiếp theo. Đang đọc phần còn lại bằng giọng thiết bị.':'Đang đọc bằng giọng thiết bị · bấm lại để dừng.';
@@ -87,19 +89,25 @@
    function speakNext(){
     if(id!==run)return;
     if(cursor===phrases.length){stopReading('Đã đọc xong.');return;}
-    const utterance=new SpeechSynthesisUtterance(phrases[cursor++].trim());
+    const phrase=phrases[cursor++];
+    document.dispatchEvent(new CustomEvent('lesson-narration-part',{detail:{index:phrase.index}}));
+    const utterance=new SpeechSynthesisUtterance(phrase.text.trim());
     utterance.lang='vi-VN';
-    utterance.rate=.85;
+    utterance.rate=.85*playbackRate;
     utterance.voice=voice;
     utterance.onend=speakNext;
     utterance.onerror=()=>{if(id===run)stopReading('Thiết bị chưa phát được giọng đọc tiếng Việt.');};
     speechSynthesis.speak(utterance);
+    if(pausedByUser)speechSynthesis.pause();
    }
    speakNext();
   }
   async function playAudio(id){
    try{
+    if(pausedByUser)return;
+    audio.playbackRate=playbackRate;
     await audio.play();
+    document.dispatchEvent(new CustomEvent('lesson-narration-audio',{detail:{audio}}));
     if(id===run&&!usingDevice)speechStatus.textContent='Đang đọc bằng giọng Gemini · đoạn '+(currentPart+1)+'/'+speech.parts+' · bấm lại để dừng.';
    }catch(error){
     if(id!==run)return;
@@ -113,6 +121,7 @@
   async function readPart(index,id){
    if(index===speech.parts){stopReading('Đã đọc xong.');return;}
    currentPart=index;
+   document.dispatchEvent(new CustomEvent('lesson-narration-part',{detail:{index}}));
    releaseAudio();
    speechStatus.textContent='Đang chuẩn bị đoạn '+(index+1)+'/'+speech.parts+'…';
    try{
@@ -141,6 +150,7 @@
    if(speech?.parts){controller=new AbortController();void readPart(0,id);}
    else readOnDevice(id);
   });
+  window.GDDP_NARRATION={start(index=0){stopReading();const id=++run;read.setAttribute('aria-pressed','true');if(speech?.parts){controller=new AbortController();void readPart(index,id);}else readOnDevice(id,index);},stop:()=>stopReading(),setRate(rate){playbackRate=rate;audio.playbackRate=rate;},pause(){pausedByUser=true;if(usingDevice)speechSynthesis.pause();else audio.pause();},resume(){pausedByUser=false;if(usingDevice)speechSynthesis.resume();else if(audio.src)void playAudio(run);},get audio(){return usingDevice?null:audio;}};
   window.addEventListener('pagehide',()=>stopReading());
  }
  document.querySelectorAll('[data-load-lesson-map]').forEach(button=>button.addEventListener('click',()=>{const frame=button.parentElement.querySelector('[data-lesson-map]');frame.src='/ban-do-bai-hoc.php?lesson='+encodeURIComponent(button.dataset.loadLessonMap);frame.hidden=false;button.hidden=true;}));
@@ -152,7 +162,6 @@
  resizeText();document.getElementById('fontDown')?.addEventListener('click',()=>{fontStep=Math.max(0,fontStep-1);resizeText();});document.getElementById('fontUp')?.addEventListener('click',()=>{fontStep=Math.min(3,fontStep+1);resizeText();});
  const parts=[...document.querySelectorAll('.sl-reading-column > .sl-section')];const fold=document.getElementById('toggleSections');
  function updateFold(){if(fold)fold.textContent=parts.some(x=>x.open)?'Thu gọn các phần':'Mở các phần';} parts.forEach(x=>x.addEventListener('toggle',updateFold)); fold?.addEventListener('click',()=>{const collapse=parts.some(x=>x.open);parts.forEach(x=>x.open=!collapse);updateFold();});updateFold();
- document.getElementById('shareLesson')?.addEventListener('click',async()=>{const status=document.getElementById('shareStatus');const url=new URL('/bai-hoc.php',location.origin);url.searchParams.set('lesson',cfg.key);try{if(navigator.share)await navigator.share({title:cfg.title,url:url.href});else if(navigator.clipboard){await navigator.clipboard.writeText(url.href);status.textContent='Đã sao chép liên kết bài học.';}else{status.textContent='Liên kết bài học: '+url.href;}}catch(error){if(error.name!=='AbortError')status.textContent='Liên kết bài học: '+url.href;}});
  let scheduled=false;function updateReading(){scheduled=false;const links=[...document.querySelectorAll('.sl-contents a[href^="#"]')];let current=links[0];for(const a of links){const section=document.querySelector(a.getAttribute('href'));if(section&&section.getBoundingClientRect().top<=160)current=a;}links.forEach(a=>{if(a===current)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});const start=document.querySelector('.sl-workspace')?.offsetTop||0;const length=document.documentElement.scrollHeight-innerHeight-start;const value=length>0?Math.round(Math.min(1,Math.max(0,(scrollY-start)/length))*100):0;const bar=document.getElementById('lessonProgress');if(bar)bar.value=value;const label=document.getElementById('lessonPercent');if(label)label.textContent=value+'%';}
  window.addEventListener('scroll',()=>{if(!scheduled){scheduled=true;requestAnimationFrame(updateReading);}},{passive:true});window.addEventListener('resize',updateReading);updateReading();
  window.dispatchEvent(new Event('lesson-ready'));

@@ -1,9 +1,13 @@
 <?php
 require __DIR__.'/_bootstrap.php';
 admin_header('Không gian làm việc', 'dashboard');
-echo '<div class="admin-intro"><h2>Tổng quan quản trị học liệu số</h2><p>Quản lý nội dung, học liệu, giao diện và hệ thống từ một không gian làm việc thống nhất.</p></div><div class="admin-quicklinks"><a class="panel" href="books.php"><h2>📚 Mở sách để chỉnh sửa</h2><p>Tìm theo lớp và trạng thái, vào ngay mục lục sách.</p></a><a class="panel" href="media.php"><h2>▦ Chuẩn bị media</h2><p>Tải ảnh, video, âm thanh và bổ sung nguồn ghi công.</p></a><a class="panel" href="pages.php"><h2>✎ Soạn bài & bố cục</h2><p>Tạo hàng media 1–4 cột, xem trước và lưu phiên bản.</p></a></div>';
-
-
+?>
+<div class="admin-quicklinks">
+    <a class="panel" href="public-lessons.php"><h2>Chủ đề và bài học lớp 1–12</h2><p>Tìm bài học, đối chiếu nguồn, xem bản nháp và tư liệu đang công khai.</p></a>
+    <a class="panel" href="books.php"><h2>Sách và học liệu</h2><p>Lọc học liệu hợp nhất và sách nguồn theo lớp và trạng thái.</p></a>
+    <a class="panel" href="media.php"><h2>Kho tệp đa phương tiện</h2><p>Chuẩn bị ảnh, video, âm thanh và thông tin ghi công.</p></a>
+</div>
+<?php
 $c = fn($q) => (int)db()->query($q)->fetchColumn();
 $stats = [
     ['📚','Sách', $c("SELECT COUNT(*) FROM books"), ''],
@@ -20,12 +24,26 @@ foreach ($stats as [$ic, $lbl, $num, $cls]) {
     echo '<div class="stat '.($cls?:'').'"><div class="num">'.(int)$num.'</div><div class="lbl">'.$ic.' '.e($lbl).'</div></div>';
 }
 echo '</div>';
-echo '<div class="admin-quicklinks">';
-$modules=[['Khám phá và bản đồ','places.php','Quản lý địa danh và dữ liệu bản đồ.'],['Học tập và đánh giá','questions.php','Quản lý ngân hàng câu hỏi.'],['Đa phương tiện','media.php','Quản lý ảnh, video và âm thanh.']];
-if(($_SESSION['role']??'')==='admin')$modules=array_merge($modules,[['Khảo sát – Góp ý','khao-sat.php','Xem thống kê và phản hồi về website.'],['Giao diện website','brand.php','Logo, banner và bộ nhận diện.'],['Trí tuệ nhân tạo','ai-assistant.php','Cấu hình trợ lý AI học sinh.'],['Cài đặt hệ thống','settings.php','Cấu hình và công cụ quản trị.'],['Bài viết Khám phá','discovery.php','Biên tập và công khai bài viết.']]);
-foreach($modules as [$name,$href,$desc])echo '<a class="panel" href="'.e($href).'"><h2>'.e($name).'</h2><p>'.e($desc).'</p></a>';
-echo '</div>';
-
+$navigation = admin_navigation($U['role']);
+?>
+<section class="panel">
+    <h2>Các phân hệ theo website</h2>
+    <div class="workspace-cards">
+        <?php foreach (gddp_public_navigation() as [$label, $publicUrl]): ?>
+            <?php if (empty($navigation[$label])) continue; ?>
+            <div>
+                <h3><?= e($label) ?></h3>
+                <ul>
+                    <?php foreach ($navigation[$label] as [, $name, $href]): ?>
+                        <li><a href="<?= e($href) ?>"><?= e($name) ?></a></li>
+                    <?php endforeach; ?>
+                </ul>
+                <a href="<?= e($publicUrl) ?>">Xem công khai</a>
+            </div>
+        <?php endforeach; ?>
+    </div>
+</section>
+<?php
 $recent=db()->query("SELECT b.id,b.title,b.grade_id,(SELECT COUNT(*) FROM pages p WHERE p.book_id=b.id) page_count FROM books b ORDER BY updated_at DESC,id DESC LIMIT 6")->fetchAll();
 echo '<div class="panel"><h2>Sách cập nhật gần đây</h2><div class="recent-books">';
 foreach($recent as $book) echo '<a class="recent-book" href="pages.php?book='.(int)$book['id'].'"><strong>'.e($book['title']).'</strong><span>Lớp '.(int)$book['grade_id'].' · '.(int)$book['page_count'].' bài</span><b>Tiếp tục soạn →</b></a>';

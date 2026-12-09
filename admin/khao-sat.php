@@ -4,8 +4,89 @@ declare(strict_types=1);
 require __DIR__.'/_bootstrap.php';
 require_role(['admin']);
 require_once dirname(__DIR__).'/inc/website_survey.php';
+require_once dirname(__DIR__).'/inc/research_survey.php';
 
 header('Cache-Control: no-store');
+$forms = research_survey_forms();
+$export = $_GET['xuat_phieu'] ?? '';
+if (is_string($export) && isset($forms[$export])) {
+    $form = $forms[$export];
+    try {
+        $query = research_survey_database()->prepare('SELECT created_at, answers_json FROM website_research_survey WHERE form_id = ? ORDER BY id');
+        $query->execute([$export]);
+    } catch (PDOException $e) {
+        error_log('Research survey export unavailable (SQLSTATE '.$e->getCode().')');
+        http_response_code(503);
+        exit;
+    }
+    header('Content-Type: text/csv; charset=UTF-8');
+    header('Content-Disposition: attachment; filename="phieu-khao-sat-'.$export.'.csv"');
+    $out = fopen('php://output', 'w');
+    fwrite($out, "\xEF\xBB\xBF");
+    $headings = ['Thời gian gửi','Trường',$form['grade_label']];
+    $questions = [];
+    foreach ($form['sections'] as $section) {
+        foreach ($section['questions'] as $q) {
+            $questions[] = $q;
+            $title = 'Câu '.$q['number'].'. '.$q['prompt'];
+            if ($q['type'] === 'matrix') {
+                foreach ($q['rows'] as $row) $headings[] = $title.' — '.$row;
+            } else {
+                $headings[] = $title;
+                if (isset($q['other'])) $headings[] = 'Câu '.$q['number'].' — Nội dung phương án khác';
+            }
+        }
+    }
+    fputcsv($out, $headings, ',', '"', '');
+    while ($entry = $query->fetch()) {
+        $data = json_decode($entry['answers_json'], true);
+        $row = [$entry['created_at'], $data['school'] ?? '', $data['grade'] ?? ''];
+        foreach ($questions as $q) {
+            $value = $data[$q['id']] ?? null;
+            $options = $q['options'] ?? [];
+            $label = static fn($index): string => $index ? ($options[$index - 1] ?? '') : '';
+            if ($q['type'] === 'matrix') {
+                foreach ($q['rows'] as $i => $unused) $row[] = $label($value[$i] ?? null);
+            } elseif ($q['type'] === 'multi') {
+                $row[] = implode(', ', array_map($label, $value ?? []));
+                if (isset($q['other'])) $row[] = $data[$q['id'].'_other'] ?? '';
+            } else {
+                $row[] = $q['type'] === 'text' ? ($value ?? '') : $label($value);
+            }
+        }
+        $cells = array_map(static fn(string $cell): string => preg_match('/^\s*[=+\-@]/u', $cell) ? "'".$cell : $cell, $row);
+        fputcsv($out, $cells, ',', '"', '');
+    }
+    fclose($out);
+    exit;
+}
+if (isset($_GET['tep'])) {
+    $id = filter_input(INPUT_GET, 'tep', FILTER_VALIDATE_INT, ['options' => ['min_range' => 1]]);
+    if (!$id) {
+        http_response_code(404);
+        exit;
+    }
+    try {
+        $pdo = survey_database();
+        survey_attachment_table($pdo);
+        $file = $pdo->prepare('SELECT filename, document FROM website_survey_attachments WHERE response_id = ?');
+        $file->execute([$id]);
+        $attachment = $file->fetch();
+    } catch (PDOException $e) {
+        error_log('Website survey attachment unavailable (SQLSTATE '.$e->getCode().')');
+        http_response_code(503);
+        exit;
+    }
+    if (!$attachment) {
+        http_response_code(404);
+        exit;
+    }
+    header('Content-Type: application/octet-stream');
+    header('X-Content-Type-Options: nosniff');
+    header("Content-Disposition: attachment; filename*=UTF-8''".rawurlencode($attachment['filename']));
+    echo $attachment['document'];
+    exit;
+}
 $questions = survey_questions();
 $roles = survey_roles();
 $improvements = survey_improvements();
@@ -26,6 +107,14 @@ $total = (int)$summary['total'];
 $paginationUrl = static fn(int $target): string => '/admin/khao-sat.php?'.http_build_query(['vai_tro' => $role, 'trang' => $target]);
 admin_header('Khảo sát – Góp ý', 'survey');
 ?>
+<section class="panel">
+    <h2>Phiếu khảo sát theo báo cáo</h2>
+    <div class="toolbar">
+        <?php foreach ($forms as $key => $form): ?>
+            <a class="btn gray sm" href="/admin/khao-sat.php?xuat_phieu=<?= e($key) ?>">Tải CSV · <?= e($form['label']) ?></a>
+        <?php endforeach; ?>
+    </div>
+</section>
 <div class="panel survey-admin-filter">
     <form method="get" action="/admin/khao-sat.php" class="toolbar">
         <label for="survey-role-filter">Nhóm người trả lời</label>
@@ -51,11 +140,15 @@ admin_header('Khảo sát – Góp ý', 'survey');
         <?php foreach ($questions as $key => $question): ?>
             <article class="panel survey-admin-rating">
                 <h2><?= e($question['label']) ?></h2>
+                <?php $ratingTotal = (int)$summary[$key.'_total']; ?>
+                <?php if ($ratingTotal === 0): ?>
+                    <p>Chưa có đánh giá.</p>
+                <?php else: ?>
                 <p>Trung bình <strong><?= number_format((float)$summary[$key.'_average'], 2, ',', '.') ?>/5</strong></p>
                 <ul>
                     <?php foreach ($question['scale'] as $index => $label):
                         $count = (int)$summary[$key.'_'.($index + 1)];
-                        $percent = round(100 * $count / $total, 1);
+                        $percent = round(100 * $count / $ratingTotal, 1);
                     ?>
                         <li>
                             <span><?= e($label) ?></span>
@@ -64,6 +157,7 @@ admin_header('Khảo sát – Góp ý', 'survey');
                         </li>
                     <?php endforeach; ?>
                 </ul>
+                <?php endif; ?>
             </article>
         <?php endforeach; ?>
     </section>
@@ -85,18 +179,25 @@ admin_header('Khảo sát – Góp ý', 'survey');
             <article class="survey-admin-response">
                 <h3><?= e($roles[$response['respondent_role']] ?? 'Người dùng khác') ?></h3>
                 <time><?= e($response['created_at']) ?></time>
+                <?php if ((int)$response['necessity'] !== 0): ?>
                 <dl>
                     <?php foreach ($questions as $key => $question): ?>
                         <div><dt><?= e($question['label']) ?></dt><dd><?= (int)$response[$key] ?>/5</dd></div>
                     <?php endforeach; ?>
                 </dl>
+                <?php endif; ?>
                 <?php
                 $priorities = array_intersect_key($improvements, array_flip(explode(',', $response['improvements'])));
                 if ($priorities):
                 ?>
                     <p><strong>Đề xuất ưu tiên:</strong> <?= e(implode(', ', $priorities)) ?></p>
                 <?php endif; ?>
-                <p class="survey-admin-comment"><?= $response['comment'] !== '' ? e($response['comment']) : 'Phiếu này không có góp ý bằng lời.' ?></p>
+                <?php if ($response['comment'] !== ''): ?>
+                    <p class="survey-admin-comment"><?= e($response['comment']) ?></p>
+                <?php endif; ?>
+                <?php if ($response['filename'] !== null): ?>
+                    <p><a href="/admin/khao-sat.php?tep=<?= (int)$response['id'] ?>">Tải văn bản góp ý: <?= e($response['filename']) ?></a></p>
+                <?php endif; ?>
             </article>
         <?php endforeach; ?>
 
