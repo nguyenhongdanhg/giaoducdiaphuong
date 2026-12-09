@@ -13,7 +13,7 @@ $grade = lesson_play_grade($_GET['lop'] ?? null);
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Chơi mà học | Học liệu số giáo dục địa phương</title>
-    <link rel="stylesheet" href="/assets/css/lesson-play.css?v=4">
+    <link rel="stylesheet" href="/assets/css/lesson-play.css?v=5">
 </head>
 <body class="play-page">
 <?php gddp_header('library'); ?>
