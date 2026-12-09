@@ -197,25 +197,6 @@
           "source": "TQ2, hoạt động 5, tr. 19"
         },
         {
-          "id": "phieu-quan-sat-trang-phuc",
-          "type": "table",
-          "head": [
-            "Trang phục em tìm hiểu",
-            "Bộ phận",
-            "Màu sắc",
-            "Hoa văn"
-          ],
-          "rows": [
-            [
-              "…",
-              "…",
-              "…",
-              "…"
-            ]
-          ],
-          "source": "TQ2, trang in 19–20 (PDF tr. 20–21)"
-        },
-        {
           "id": "trang-phuc-tham-khao",
           "type": "gallery",
           "items": [
@@ -305,6 +286,25 @@
             }
           ],
           "layout": "slides"
+        },
+        {
+          "id": "phieu-quan-sat-trang-phuc",
+          "type": "table",
+          "head": [
+            "Trang phục em tìm hiểu",
+            "Bộ phận",
+            "Màu sắc",
+            "Hoa văn"
+          ],
+          "rows": [
+            [
+              "…",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "TQ2, trang in 19–20 (PDF tr. 20–21)"
         }
       ],
       "collapsible": true
