@@ -113,3 +113,58 @@
     .survey-results-grid, .survey-checkboxes { grid-template-columns: minmax(0, 1fr); }
     .survey-form .survey-submit { width: 100%; }
 }
+
+.survey-intro { padding-block: clamp(14px, 2vw, 24px); }
+.survey-intro p { max-width: none; margin: 0 0 .35rem; text-wrap: pretty; }
+.survey-intro small { display: block; }
+.research-form-tabs { display: flex; flex-wrap: wrap; gap: 7px; margin: 0 0 10px; }
+.research-form-tabs a {
+    display: inline-flex; align-items: center; padding: 7px 12px; border: 1px solid #c4d9d3;
+    border-radius: 9px; color: #1c5448; background: #fff; font-weight: 700; font-size: .9rem; text-decoration: none;
+}
+.research-form-tabs a[aria-current="page"] { background: #dcefe7; border-color: #3c8570; }
+.research-current { margin: 0 0 4px; color: #21634f; font-size: .9rem; font-weight: 700; }
+.research-meta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 14px; max-width: 850px; }
+.survey-form input[type="text"] { width: 100%; min-width: 0; padding: .55rem .7rem; border: 1px solid #95b5af; border-radius: 8px; font: inherit; color: inherit; }
+.research-contact, .research-question, .research-matrix { min-inline-size: 0; border: 0; margin-inline: 0; padding: 0; }
+.research-contact { border-top: 1px solid #dfebe6; margin-top: 13px; }
+.research-contact legend, .research-question > legend { font-weight: 700; }
+.research-contact .survey-role { margin-top: .55rem; }
+.research-section > h3 { margin: 0 0 12px; font-size: 1.12rem; color: #155949; }
+.research-question { margin: 0 0 13px; padding: 9px 11px; border: 1px solid #d7e5df; border-radius: 10px; }
+.research-question legend { max-width: 100%; padding: 0 4px; }
+.research-options, .research-levels { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 6px; }
+.research-levels { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.research-matrix { margin-top: 8px; padding: 4px 0; }
+.research-matrix > legend { font-size: .9rem; font-weight: 700; padding: 0; }
+.research-tone-1 { --level-bg: #f7e9ef; --level-ink: #923d68; }
+.research-tone-2 { --level-bg: #fff0e4; --level-ink: #915120; }
+.research-tone-3 { --level-bg: #fff5da; --level-ink: #7e5c10; }
+.research-tone-4 { --level-bg: #e4f3ec; --level-ink: #216954; }
+.research-tone-5 { --level-bg: #e8f0fb; --level-ink: #345d91; }
+.research-tone-6 { --level-bg: #edf0f3; --level-ink: #526172; }
+.research-choice {
+    display: flex; align-items: center; gap: 7px; min-width: 0; min-height: 39px; padding: 5px 8px;
+    border: 1px solid transparent; border-radius: 8px; background: var(--level-bg); color: #243e3d;
+    font-size: .88rem; line-height: 1.3; cursor: pointer;
+}
+.research-choice input { flex: none; margin: 0; accent-color: var(--level-ink); }
+.research-choice:has(input:checked) { border-color: var(--level-ink); box-shadow: inset 0 0 0 1px var(--level-ink); }
+.research-choice:hover { border-color: var(--level-ink); }
+.research-chart { margin-bottom: 7px; padding-block: 10px; }
+.research-chart summary { cursor: pointer; font-weight: 700; }
+.research-chart[open] summary { margin-bottom: 8px; }
+.research-chart h3 { margin-top: 12px; }
+.survey-percent meter::-webkit-meter-optimum-value { background: var(--level-ink, #25836b); }
+.survey-percent meter::-moz-meter-bar { background: var(--level-ink, #25836b); }
+.research-stacked { display: flex; overflow: hidden; width: 100%; height: 11px; border-radius: 20px; background: #edf3ef; margin: 4px 0; }
+.research-stacked span { display: block; background: var(--level-ink); }
+.survey-results .research-chart-key { display: flex; flex-wrap: wrap; gap: 4px 7px; margin-bottom: 8px; }
+.research-chart-key li { background: var(--level-bg); color: var(--level-ink); border-radius: 6px; padding: 3px 6px; font-size: .83rem; }
+[data-research-after-use][hidden], .research-section[hidden] { display: none; }
+@media (max-width: 760px) { .research-levels { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 470px) {
+    .research-meta { grid-template-columns: minmax(0, 1fr); }
+    .research-levels { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .research-form-tabs { gap: 5px; }
+}
