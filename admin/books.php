@@ -74,6 +74,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['delete'])) {
 if (isset($_POST['save']) && !$err && !empty($id)) $_GET['edit']=$id;
 $type=in_array($_GET['type']??'', ['nguon','hop_nhat'],true)?$_GET['type']:'';admin_header($type==='nguon'?'Sách HTML nguồn':'Sách & học liệu',$type==='nguon'?'source_books':'books');
 $edit = null;
+$gradeFilter = filter_input(INPUT_GET, 'grade', FILTER_VALIDATE_INT, ['options'=>['min_range'=>1, 'max_range'=>12]]) ?: 0;
+$statusLabels = [
+    STATUS_DRAFT => 'Bản nháp',
+    STATUS_PENDING => 'Chờ duyệt',
+    STATUS_APPROVED => 'Đã duyệt',
+    STATUS_PUBLISHED => 'Đã xuất bản',
+];
 if (isset($_GET['edit'])) {
     $st = db()->prepare("SELECT * FROM books WHERE id=?"); $st->execute([(int)$_GET['edit']]); $edit = $st->fetch();
 }
@@ -127,18 +134,21 @@ flash($msg); flash($err, true);
     </div>
   </form>
 </div></details>
-<div class="panel"><div class="toolbar"><input id="librarySearch" class="txt" type="search" placeholder="Tìm tên sách…" aria-label="Tìm sách"><select id="libraryGrade" class="sel" aria-label="Lọc theo lớp"><option value="">Tất cả lớp</option><?php for($i=1;$i<=12;$i++): ?><option value="<?= $i ?>">Lớp <?= $i ?></option><?php endfor; ?></select><select id="libraryStatus" class="sel" aria-label="Lọc trạng thái"><option value="">Mọi trạng thái</option><option value="nhap">Bản nháp</option><option value="cho_duyet">Chờ duyệt</option><option value="da_duyet">Đã duyệt</option><option value="da_xuat_ban">Đã xuất bản</option></select></div><p id="libraryCount" class="help" role="status"></p>
+<div class="panel"><div class="toolbar"><input id="librarySearch" class="txt" type="search" placeholder="Tìm tên sách…" aria-label="Tìm sách"><select id="libraryGrade" class="sel" aria-label="Lọc theo lớp"><option value="">Tất cả lớp</option><?php for($i=1;$i<=12;$i++): ?><option value="<?= $i ?>"<?= $gradeFilter === $i ? ' selected' : '' ?>>Lớp <?= $i ?></option><?php endfor; ?></select><select id="libraryStatus" class="sel" aria-label="Lọc trạng thái"><option value="">Mọi trạng thái</option><option value="nhap">Bản nháp</option><option value="cho_duyet">Chờ duyệt</option><option value="da_duyet">Đã duyệt</option><option value="da_xuat_ban">Đã xuất bản</option></select></div><p id="libraryCount" class="help" role="status"></p>
   <h2>Danh sách sách</h2>
   <table class="list">
     <tr><th>Tên sách</th><th>Lớp</th><th>Loại</th><th>Trạng thái</th><th>Thao tác</th></tr>
     <?php
     $rows = db()->query("SELECT b.*, g.name gn,(SELECT COUNT(*) FROM pages p WHERE p.book_id=b.id) page_count FROM books b LEFT JOIN grades g ON g.id=b.grade_id ORDER BY b.id DESC")->fetchAll();
-    foreach ($rows as $b): if($type!==''&&$b['source_type']!==$type)continue; ?>
+    foreach ($rows as $b):
+        if ($type !== '' && $b['source_type'] !== $type) continue;
+        $inReader = in_array($b['status'], [STATUS_APPROVED, STATUS_PUBLISHED], true);
+    ?>
     <tr data-library-book data-grade="<?= (int)$b['grade_id'] ?>" data-state="<?= e($b['status']) ?>">
       <td><a href="books.php?edit=<?= $b['id'] ?>"><strong><?= e($b['title']) ?></strong></a><small class="help"><?= (int)$b['page_count'] ?> bài / trang</small></td>
       <td><?= $b['grade_id']?'Lớp '.(int)$b['grade_id']:'—' ?></td>
       <td><?= $b['source_type']==='nguon' ? 'Nguồn' : 'Hợp nhất' ?></td>
-      <td><span class="badge badge-<?= e($b['status']) ?>"><?= e($b['status']) ?></span></td>
+      <td><span class="badge badge-<?= e($b['status']) ?>"><?= e($statusLabels[$b['status']] ?? $b['status']) ?></span></td>
       <td class="toolbar"><a class="btn sm" href="pages.php?book=<?= (int)$b['id'] ?>">Soạn bài</a><a class="btn gray sm" href="books.php?edit=<?= (int)$b['id'] ?>">Thông tin</a>
         <?php if ($b['status']==='nhap'): ?>
           <form method="post"><?= admin_csrf_field() ?><input type="hidden" name="book_id" value="<?= $b['id'] ?>"><button class="btn sm" name="action" value="gui_duyet">Gửi duyệt</button></form>
@@ -149,7 +159,7 @@ flash($msg); flash($err, true);
         <?php elseif ($b['status']==='da_duyet'): ?>
           <form method="post"><?= admin_csrf_field() ?><input type="hidden" name="book_id" value="<?= $b['id'] ?>"><button class="btn green sm" name="action" value="xuat_ban">Xuất bản</button></form>
         <?php endif; ?>
-        <a class="btn gray sm" href="/doc.php?book=<?= $b['id'] ?>" target="_blank">Xem</a>
+        <a class="btn gray sm" href="/doc.php?book=<?= (int)$b['id'] ?><?= $inReader ? '' : '&amp;preview=1' ?>" target="_blank" rel="noopener"><?= $inReader ? 'Mở trình đọc' : 'Xem trước' ?></a>
         <?php if ($U['role']==='admin'): ?>
         <form method="post" onsubmit="return confirm('Xóa sách vĩnh viễn?')"><?= admin_csrf_field() ?><button class="btn red sm" name="delete" value="<?= $b['id'] ?>">Xóa</button></form>
         <?php endif; ?>
