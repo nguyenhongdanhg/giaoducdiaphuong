@@ -128,6 +128,11 @@ html{scroll-padding-top:100px}
 .hero-shell .trust-row{border-color:#cbb4bc80}
 .hero-shell .trust-row>div{color:#6e5d67}.hero-shell .trust-row strong{color:#44394a}
 .hero-shell .trust-row b{color:#87525b;background:#ffffff80;border-color:#d7bdc6}
+.home-provinces{position:relative;display:flex;justify-content:flex-end;padding:0 0 18px}
+.home-provinces a{display:inline-flex;align-items:center;gap:12px;padding:10px 15px;border-radius:12px;color:#12574e;background:#fffdf3;border:1px solid #9ebbaa;font-weight:750;font-size:.9rem}
+.home-provinces a:hover{background:#e5f3e9;border-color:#549785}
+.home-provinces a:focus-visible{outline:3px solid #176e5c;outline-offset:3px}
+@media(max-width:760px){.home-provinces{justify-content:flex-start}}
 .search-bar{padding:5px 6px 5px 10px;min-height:52px;max-width:480px;border:1px solid #d7c3ca;background:#ffffffdf;border-radius:999px;box-shadow:0 6px 20px #6740560a;margin-top:24px}
 .search-bar label{color:#8b5867;padding-left:8px;font-size:1.1rem}
 .search-bar input{padding:7px 5px;font-size:.83rem}
@@ -423,7 +428,7 @@ html{scroll-padding-top:100px}
   <input id="book-search" type="search" name="q" maxlength="120" placeholder="Tìm tên bài, chủ đề hoặc lớp…" aria-label="Tên bài, chủ đề hoặc lớp">
   <button class="btn primary" type="submit">Tìm kiếm</button>
 </form>
-</section><div class="trust-row"><div><b aria-hidden="true">12</b><span><strong>Từ lớp 1 đến lớp 12</strong>Lựa chọn theo cấp học</span></div><div><b aria-hidden="true">▤</b><span><strong><?= $bookCount ?> bộ học liệu trong thư viện</strong>Nội dung tổng hợp theo lớp</span></div><div><b aria-hidden="true">↗</b><span><strong>Kết nối hai bộ tài liệu nguồn</strong>Hà Giang cũ &amp; Tuyên Quang cũ</span></div></div></div></div>
+</section><div class="trust-row"><div><b aria-hidden="true">12</b><span><strong>Từ lớp 1 đến lớp 12</strong>Lựa chọn theo cấp học</span></div><div><b aria-hidden="true">▤</b><span><strong><?= $bookCount ?> bộ học liệu trong thư viện</strong>Nội dung tổng hợp theo lớp</span></div><div><b aria-hidden="true">↗</b><span><strong>Kết nối hai bộ tài liệu nguồn</strong>Hà Giang cũ &amp; Tuyên Quang cũ</span></div></div><div class="home-provinces"><a href="/tinh-thanh.php">Xem thêm các tỉnh, thành phố khác <span aria-hidden="true">↗</span></a></div></div></div>
 <section class="section grades-section" id="khoi-lop"><div class="wrap"><div class="head reveal"><div><span class="eyebrow">Bắt đầu hành trình</span><h2>Bộ học liệu số lớp 1–12</h2><p class="intro">Chọn cấp học và khối lớp để mở học liệu tổng hợp, mục lục bài học và nội dung đối chiếu.</p></div><a href="/thu-vien.php" class="text-link">Toàn bộ thư viện ↗</a></div>
 <div class="level-tabs" role="group" aria-label="Lọc khối lớp theo cấp học"><button class="level-tab" data-filter="all" aria-pressed="true">Tất cả</button><button class="level-tab" data-filter="th" aria-pressed="false">Tiểu học · 1–5</button><button class="level-tab" data-filter="thcs" aria-pressed="false">THCS · 6–9</button><button class="level-tab" data-filter="thpt" aria-pressed="false">THPT · 10–12</button></div>
 <div class="collection-shelves"><?php foreach(['th'=>['Tiểu học',1,5],'thcs'=>['Trung học cơ sở',6,9],'thpt'=>['Trung học phổ thông',10,12]] as $level=>$group): ?><div class="collection-shelf" data-shelf="<?= e($level) ?>"><h3><?= e($group[0]) ?> <small>Lớp <?= $group[1] ?>–<?= $group[2] ?></small></h3><div class="grades"><?php for($i=$group[1];$i<=$group[2];$i++): ?><a class="grade collection-grade" data-level="<?= e($level) ?>" href="/thu-vien.php?lop=<?= $i ?>" aria-label="Học liệu số Giáo dục địa phương lớp <?= $i ?>"><div class="collection-cover"><img src="<?= e(gddp_compilation_cover($i)) ?>" alt="" width="900" height="1200" loading="lazy"></div><span>Lớp <?= $i ?><small>Truy cập học liệu →</small></span></a><?php endfor; ?></div></div><?php endforeach; ?></div></div></section>

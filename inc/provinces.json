@@ -1,0 +1,767 @@
+{
+  "sources": {
+    "law": {
+      "label": "Nghị quyết 202/2025/QH15 · Công báo Chính phủ",
+      "url": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-202-2025-qh15-45050-56708?format=pdf"
+    },
+    "communes": {
+      "label": "Cổng Thông tin điện tử Chính phủ · Các nghị quyết sắp xếp cấp xã",
+      "url": "https://xaydungchinhsach.chinhphu.vn/danh-sach-3321-don-vi-hanh-chinh-cap-xa-tai-34-tinh-thanh-sau-sap-xep-sap-nhap-119250710102358656.htm"
+    },
+    "reference": {
+      "label": "Thư Viện Pháp Luật · Bảng tổng hợp diện tích và dân số",
+      "url": "https://thuvienphapluat.vn/chinh-sach-phap-luat-moi/vn/ho-tro-phap-luat/chinh-sach-moi/88579/danh-sach-nhung-tinh-cu-khong-con-ten-don-vi-cap-tinh-sau-ngay-01-7-2025"
+    }
+  },
+  "regions": {
+    "northern-midlands-mountains": "Trung du và miền núi phía Bắc",
+    "red-river-delta": "Đồng bằng sông Hồng",
+    "north-central-coast": "Bắc Trung Bộ",
+    "south-central-coast-central-highlands": "Nam Trung Bộ và Tây Nguyên",
+    "southeastern-vietnam": "Đông Nam Bộ",
+    "mekong-delta": "Đồng bằng sông Cửu Long"
+  },
+  "provinces": {
+    "cao-bang": {
+      "name": "Cao Bằng",
+      "area": 6700.39,
+      "population": 573119,
+      "merged_from": [],
+      "communes": 53,
+      "wards": 3,
+      "special_zones": 0,
+      "city": false,
+      "region": "northern-midlands-mountains",
+      "culture": "Lễ hội Lồng Tồng gắn với sinh hoạt nông nghiệp. Phở chua và hạt dẻ Trùng Khánh là những đặc sản tiêu biểu.",
+      "tourism": "Thác Bản Giốc, động Ngườm Ngao và khu di tích Pác Bó.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Cao Bằng",
+          "url": "https://vietnam.travel/vi/place-to-go/northern-midlands-mountains/cao-bang/"
+        }
+      ]
+    },
+    "tuyen-quang": {
+      "name": "Tuyên Quang",
+      "area": 13795.5,
+      "population": 1865270,
+      "merged_from": [
+        "Hà Giang",
+        "Tuyên Quang"
+      ],
+      "communes": 117,
+      "wards": 7,
+      "special_zones": 0,
+      "city": false,
+      "region": "northern-midlands-mountains",
+      "culture": "Lễ hội Thành Tuyên nổi bật với đèn Trung thu. Lễ hội Lồng Tồng và món mèn mén gợi mở cách tìm hiểu văn hóa vùng cao.",
+      "tourism": "Khu di tích Tân Trào, cao nguyên đá Đồng Văn, đèo Mã Pí Lèng và vùng hồ Na Hang – Lâm Bình.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Tuyên Quang",
+          "url": "https://vietnam.travel/vi/place-to-go/northern-midlands-mountains/tuyen-quang/"
+        },
+        {
+          "label": "Cục Du lịch Quốc gia · Khu di tích Tân Trào",
+          "url": "https://csdl.vietnamtourism.gov.vn/dest/?item=512"
+        }
+      ]
+    },
+    "lao-cai": {
+      "name": "Lào Cai",
+      "area": 13256.92,
+      "population": 1778785,
+      "merged_from": [
+        "Yên Bái",
+        "Lào Cai"
+      ],
+      "communes": 89,
+      "wards": 10,
+      "special_zones": 0,
+      "city": false,
+      "region": "northern-midlands-mountains",
+      "culture": "Chợ phiên Bắc Hà, thắng cố và nếp Tú Lệ là những gợi ý để tìm hiểu đời sống và ẩm thực vùng cao.",
+      "tourism": "Sa Pa, thung lũng Mường Hoa, ruộng bậc thang Mù Cang Chải và hồ Thác Bà.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Lào Cai",
+          "url": "https://vietnam.travel/vi/place-to-go/northern-midlands-mountains/lao-cai/"
+        }
+      ]
+    },
+    "dien-bien": {
+      "name": "Điện Biên",
+      "area": 9539.93,
+      "population": 673091,
+      "merged_from": [],
+      "communes": 42,
+      "wards": 3,
+      "special_zones": 0,
+      "city": false,
+      "region": "northern-midlands-mountains",
+      "culture": "Tìm hiểu lịch sử qua Bảo tàng Chiến thắng Điện Biên Phủ và ẩm thực người Thái qua cá nướng, nếp nương.",
+      "tourism": "Quần thể di tích chiến trường Điện Biên Phủ, hồ Pá Khoang và đèo Pha Đin.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Điện Biên",
+          "url": "https://vietnam.travel/vi/place-to-go/northern-midlands-mountains/dien-bien/"
+        }
+      ]
+    },
+    "lai-chau": {
+      "name": "Lai Châu",
+      "area": 9068.73,
+      "population": 512601,
+      "merged_from": [],
+      "communes": 36,
+      "wards": 2,
+      "special_zones": 0,
+      "city": false,
+      "region": "northern-midlands-mountains",
+      "culture": "Bản Sin Suối Hồ là điểm du lịch cộng đồng. Xôi tím và chẩm chéo là những hương vị gắn với bữa ăn vùng núi.",
+      "tourism": "Động Pu Sam Cáp, cao nguyên Sìn Hồ và đỉnh Pu Ta Leng.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Lai Châu",
+          "url": "https://vietnam.travel/vi/place-to-go/northern-midlands-mountains/lai-chau/"
+        }
+      ]
+    },
+    "son-la": {
+      "name": "Sơn La",
+      "area": 14109.83,
+      "population": 1404587,
+      "merged_from": [],
+      "communes": 67,
+      "wards": 8,
+      "special_zones": 0,
+      "city": false,
+      "region": "northern-midlands-mountains",
+      "culture": "Pa pính tộ là món cá nướng trong ẩm thực người Thái. Mộc Châu còn có các sản phẩm từ sữa và chè.",
+      "tourism": "Cao nguyên Mộc Châu, rừng thông bản Áng, Tả Xùa và thác Dải Yếm.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Sơn La",
+          "url": "https://vietnam.travel/vi/place-to-go/northern-midlands-mountains/son-la/"
+        }
+      ]
+    },
+    "thai-nguyen": {
+      "name": "Thái Nguyên",
+      "area": 8375.21,
+      "population": 1799489,
+      "merged_from": [
+        "Bắc Kạn",
+        "Thái Nguyên"
+      ],
+      "communes": 77,
+      "wards": 15,
+      "special_zones": 0,
+      "city": false,
+      "region": "northern-midlands-mountains",
+      "culture": "Nghề làm chè Tân Cương và lễ hội Lồng Tồng phản ánh đời sống của các cộng đồng trong tỉnh.",
+      "tourism": "Hồ Ba Bể, hồ Núi Cốc, đồi chè Tân Cương và bản Pác Ngòi.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Thái Nguyên",
+          "url": "https://vietnam.travel/vi/place-to-go/northern-midlands-mountains/thai-nguyen/"
+        }
+      ]
+    },
+    "lang-son": {
+      "name": "Lạng Sơn",
+      "area": 8310.18,
+      "population": 881384,
+      "merged_from": [],
+      "communes": 61,
+      "wards": 4,
+      "special_zones": 0,
+      "city": false,
+      "region": "northern-midlands-mountains",
+      "culture": "Vịt quay lá mắc mật, phở chua và khâu nhục là những món ăn quen thuộc của xứ Lạng.",
+      "tourism": "Quần thể Tam Thanh – Nhị Thanh, Mẫu Sơn, thung lũng Bắc Sơn và làng Quỳnh Sơn.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Lạng Sơn",
+          "url": "https://vietnam.travel/vi/place-to-go/northern-midlands-mountains/lang-son/"
+        }
+      ]
+    },
+    "phu-tho": {
+      "name": "Phú Thọ",
+      "area": 9361.38,
+      "population": 4022638,
+      "merged_from": [
+        "Vĩnh Phúc",
+        "Hòa Bình",
+        "Phú Thọ"
+      ],
+      "communes": 133,
+      "wards": 15,
+      "special_zones": 0,
+      "city": false,
+      "region": "northern-midlands-mountains",
+      "culture": "Đền Hùng là nơi tìm hiểu truyền thống tưởng nhớ các Vua Hùng. Cơm lam và món lợn nướng kiểu Mường là những nét ẩm thực địa phương.",
+      "tourism": "Khu di tích Đền Hùng, Tam Đảo, hồ Hòa Bình và Vườn quốc gia Xuân Sơn.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Phú Thọ",
+          "url": "https://vietnam.travel/vi/place-to-go/northern-midlands-mountains/phu-tho/"
+        }
+      ]
+    },
+    "ha-noi": {
+      "name": "Hà Nội",
+      "area": 3359.84,
+      "population": 8807523,
+      "merged_from": [],
+      "communes": 75,
+      "wards": 51,
+      "special_zones": 0,
+      "city": true,
+      "region": "red-river-delta",
+      "culture": "Phố cổ, ẩm thực phở và lễ hội Cổ Loa là những gợi ý tìm hiểu lịch sử và đời sống Thăng Long – Hà Nội.",
+      "tourism": "Hồ Hoàn Kiếm, Văn Miếu – Quốc Tử Giám và Hoàng thành Thăng Long.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Hà Nội",
+          "url": "https://vietnam.travel/vi/place-to-go/red-river-delta/ha-noi/"
+        }
+      ]
+    },
+    "quang-ninh": {
+      "name": "Quảng Ninh",
+      "area": 6207.93,
+      "population": 1497447,
+      "merged_from": [],
+      "communes": 22,
+      "wards": 30,
+      "special_zones": 2,
+      "city": false,
+      "region": "red-river-delta",
+      "culture": "Hội xuân Yên Tử gắn với văn hóa Phật giáo. Đua thuyền Quan Lạn là một nét sinh hoạt của cư dân vùng biển.",
+      "tourism": "Vịnh Hạ Long, vịnh Bái Tử Long, quần đảo Cô Tô và quần thể Yên Tử.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Quảng Ninh",
+          "url": "https://vietnam.travel/vi/place-to-go/red-river-delta/quang-ninh/"
+        }
+      ]
+    },
+    "bac-ninh": {
+      "name": "Bắc Ninh",
+      "area": 4718.6,
+      "population": 3619433,
+      "merged_from": [
+        "Bắc Giang",
+        "Bắc Ninh"
+      ],
+      "communes": 66,
+      "wards": 33,
+      "special_zones": 0,
+      "city": false,
+      "region": "red-river-delta",
+      "culture": "Làng tranh Đông Hồ và chùa Vĩnh Nghiêm giới thiệu hai lát cắt của đời sống làng nghề và văn hóa Phật giáo.",
+      "tourism": "Đền Đô, Tây Yên Tử, hồ Cấm Sơn và làng tranh Đông Hồ.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Bắc Ninh",
+          "url": "https://vietnam.travel/vi/place-to-go/red-river-delta/bac-ninh/"
+        }
+      ]
+    },
+    "hai-phong": {
+      "name": "Hải Phòng",
+      "area": 3194.72,
+      "population": 4664124,
+      "merged_from": [
+        "Hải Phòng",
+        "Hải Dương"
+      ],
+      "communes": 67,
+      "wards": 45,
+      "special_zones": 2,
+      "city": true,
+      "region": "red-river-delta",
+      "culture": "Bánh đa cua và nem cua bể là hai món ăn tiêu biểu. Đình Kênh và chùa Dư Hàng gợi mở lịch sử đô thị cảng.",
+      "tourism": "Quần đảo Cát Bà, vịnh Lan Hạ, Đồ Sơn và Nhà hát Lớn Hải Phòng.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Hải Phòng",
+          "url": "https://vietnam.travel/vi/place-to-go/red-river-delta/hai-phong/"
+        }
+      ]
+    },
+    "hung-yen": {
+      "name": "Hưng Yên",
+      "area": 2514.81,
+      "population": 3567943,
+      "merged_from": [
+        "Thái Bình",
+        "Hưng Yên"
+      ],
+      "communes": 93,
+      "wards": 11,
+      "special_zones": 0,
+      "city": false,
+      "region": "red-river-delta",
+      "culture": "Phố Hiến lưu dấu lịch sử giao thương. Nhãn lồng và tương Bần là những đặc sản quen thuộc.",
+      "tourism": "Quần thể di tích Phố Hiến, Văn miếu Xích Đằng, làng cổ Nôm và đền Chử Đồng Tử.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Hưng Yên",
+          "url": "https://vietnam.travel/vi/place-to-go/red-river-delta/hung-yen/"
+        }
+      ]
+    },
+    "ninh-binh": {
+      "name": "Ninh Bình",
+      "area": 3942.62,
+      "population": 4412264,
+      "merged_from": [
+        "Hà Nam",
+        "Nam Định",
+        "Ninh Bình"
+      ],
+      "communes": 97,
+      "wards": 32,
+      "special_zones": 0,
+      "city": false,
+      "region": "red-river-delta",
+      "culture": "Cố đô Hoa Lư là nơi tìm hiểu lịch sử các triều Đinh và Tiền Lê. Cơm cháy là món ăn quen thuộc của vùng.",
+      "tourism": "Quần thể danh thắng Tràng An, Tam Cốc – Bích Động và Vườn quốc gia Cúc Phương.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Ninh Bình",
+          "url": "https://vietnam.travel/vi/place-to-go/red-river-delta/ninh-binh/"
+        }
+      ]
+    },
+    "thanh-hoa": {
+      "name": "Thanh Hóa",
+      "area": 11114.71,
+      "population": 4324783,
+      "merged_from": [],
+      "communes": 147,
+      "wards": 19,
+      "special_zones": 0,
+      "city": false,
+      "region": "north-central-coast",
+      "culture": "Thành Nhà Hồ và Lam Kinh là hai địa chỉ tìm hiểu lịch sử. Nem chua là đặc sản của xứ Thanh.",
+      "tourism": "Thành Nhà Hồ, biển Sầm Sơn, khu bảo tồn Pù Luông và Vườn quốc gia Bến En.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Thanh Hóa",
+          "url": "https://vietnam.travel/vi/place-to-go/north-central-coast/thanh-hoa/"
+        }
+      ]
+    },
+    "nghe-an": {
+      "name": "Nghệ An",
+      "area": 16486.49,
+      "population": 3831694,
+      "merged_from": [],
+      "communes": 119,
+      "wards": 11,
+      "special_zones": 0,
+      "city": false,
+      "region": "north-central-coast",
+      "culture": "Dân ca ví, giặm và lễ hội Làng Sen là những nội dung tiêu biểu khi tìm hiểu văn hóa xứ Nghệ.",
+      "tourism": "Khu di tích Kim Liên, biển Cửa Lò, Vườn quốc gia Pù Mát và di tích Truông Bồn.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Nghệ An",
+          "url": "https://vietnam.travel/vi/place-to-go/north-central-coast/nghe-an/"
+        }
+      ]
+    },
+    "ha-tinh": {
+      "name": "Hà Tĩnh",
+      "area": 5994.45,
+      "population": 1622901,
+      "merged_from": [],
+      "communes": 60,
+      "wards": 9,
+      "special_zones": 0,
+      "city": false,
+      "region": "north-central-coast",
+      "culture": "Khu lưu niệm Nguyễn Du là điểm bắt đầu để tìm hiểu di sản văn chương. Kẹo cu đơ là một đặc sản địa phương.",
+      "tourism": "Ngã ba Đồng Lộc, biển Thiên Cầm, chùa Hương Tích và Vườn quốc gia Vũ Quang.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Hà Tĩnh",
+          "url": "https://vietnam.travel/vi/place-to-go/north-central-coast/ha-tinh/"
+        }
+      ]
+    },
+    "quang-tri": {
+      "name": "Quảng Trị",
+      "area": 12700.0,
+      "population": 1870845,
+      "merged_from": [
+        "Quảng Bình",
+        "Quảng Trị"
+      ],
+      "communes": 69,
+      "wards": 8,
+      "special_zones": 1,
+      "city": false,
+      "region": "north-central-coast",
+      "culture": "Thành cổ Quảng Trị và địa đạo Vịnh Mốc là những địa chỉ tìm hiểu lịch sử chiến tranh và ký ức cộng đồng.",
+      "tourism": "Phong Nha – Kẻ Bàng, địa đạo Vịnh Mốc, cầu Hiền Lương và biển Cửa Tùng.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Quảng Trị",
+          "url": "https://vietnam.travel/vi/place-to-go/north-central-coast/quang-tri/"
+        },
+        {
+          "label": "Cổng thông tin tỉnh Quảng Trị · Phong Nha – Kẻ Bàng",
+          "url": "https://www.quangtri.gov.vn/tin-tuc/cong-bo-khu-du-lich-cap-tinh-phong-nha-ke-bang"
+        }
+      ]
+    },
+    "hue": {
+      "name": "Huế",
+      "area": 4947.11,
+      "population": 1432986,
+      "merged_from": [],
+      "communes": 19,
+      "wards": 21,
+      "special_zones": 0,
+      "city": true,
+      "region": "north-central-coast",
+      "culture": "Di sản cung đình triều Nguyễn và ẩm thực Huế, như bún bò và các loại bánh bèo, nậm, lọc, là những nét nổi bật.",
+      "tourism": "Đại Nội, chùa Thiên Mụ, các lăng vua Nguyễn và vịnh Lăng Cô.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Huế",
+          "url": "https://vietnam.travel/vi/place-to-go/north-central-coast/hue/"
+        }
+      ]
+    },
+    "da-nang": {
+      "name": "Đà Nẵng",
+      "area": 11859.59,
+      "population": 3065628,
+      "merged_from": [
+        "Đà Nẵng",
+        "Quảng Nam"
+      ],
+      "communes": 70,
+      "wards": 23,
+      "special_zones": 1,
+      "city": true,
+      "region": "south-central-coast-central-highlands",
+      "culture": "Phố cổ Hội An lưu dấu đời sống thương cảng. Mì Quảng là một nét ẩm thực của vùng Quảng Nam – Đà Nẵng.",
+      "tourism": "Phố cổ Hội An, Ngũ Hành Sơn, bán đảo Sơn Trà và bãi biển Mỹ Khê.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Đà Nẵng",
+          "url": "https://vietnam.travel/vi/place-to-go/south-central-coast-central-highlands/da-nang/"
+        },
+        {
+          "label": "Cổng thông tin phường Hội An",
+          "url": "https://hoian.danang.gov.vn/gioi-thieu-chung.html"
+        }
+      ]
+    },
+    "quang-ngai": {
+      "name": "Quảng Ngãi",
+      "area": 14832.55,
+      "population": 2161755,
+      "merged_from": [
+        "Kon Tum",
+        "Quảng Ngãi"
+      ],
+      "communes": 86,
+      "wards": 9,
+      "special_zones": 1,
+      "city": false,
+      "region": "south-central-coast-central-highlands",
+      "culture": "Muối Sa Huỳnh, tỏi Lý Sơn và món don gắn với đời sống ven biển. Măng Đen mở thêm hướng tìm hiểu không gian cao nguyên.",
+      "tourism": "Đảo Lý Sơn, đồng muối Sa Huỳnh, núi Thiên Ấn và Măng Đen.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Quảng Ngãi",
+          "url": "https://vietnam.travel/vi/place-to-go/south-central-coast-central-highlands/quang-ngai/"
+        },
+        {
+          "label": "Cổng thông tin tỉnh Quảng Ngãi · Các điểm du lịch",
+          "url": "https://hoinghiketnoi.quangngai.gov.vn/news/201/20/danh-sach-cac-diem-du-lich-tinh-quang-ngai"
+        }
+      ]
+    },
+    "khanh-hoa": {
+      "name": "Khánh Hòa",
+      "area": 8555.86,
+      "population": 2243554,
+      "merged_from": [
+        "Ninh Thuận",
+        "Khánh Hòa"
+      ],
+      "communes": 48,
+      "wards": 16,
+      "special_zones": 1,
+      "city": false,
+      "region": "south-central-coast-central-highlands",
+      "culture": "Lễ hội Katê, làng gốm Bàu Trúc và tháp Po Klong Garai giới thiệu di sản của cộng đồng Chăm.",
+      "tourism": "Vịnh Nha Trang, vịnh Vĩnh Hy, Vườn quốc gia Núi Chúa và Hang Rái.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Khánh Hòa",
+          "url": "https://vietnam.travel/vi/place-to-go/south-central-coast-central-highlands/khanh-hoa/"
+        }
+      ]
+    },
+    "gia-lai": {
+      "name": "Gia Lai",
+      "area": 21576.53,
+      "population": 3583693,
+      "merged_from": [
+        "Bình Định",
+        "Gia Lai"
+      ],
+      "communes": 110,
+      "wards": 25,
+      "special_zones": 0,
+      "city": false,
+      "region": "south-central-coast-central-highlands",
+      "culture": "Không gian cồng chiêng và làng truyền thống của người Bahnar, Jrai là những chủ đề văn hóa tiêu biểu.",
+      "tourism": "Biển Hồ, núi lửa Chư Đăng Ya, Vườn quốc gia Kon Ka Kinh và thác Phú Cường.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Gia Lai",
+          "url": "https://vietnam.travel/vi/place-to-go/south-central-coast-central-highlands/gia-lai/"
+        }
+      ]
+    },
+    "dak-lak": {
+      "name": "Đắk Lắk",
+      "area": 18096.4,
+      "population": 3346853,
+      "merged_from": [
+        "Phú Yên",
+        "Đắk Lắk"
+      ],
+      "communes": 88,
+      "wards": 14,
+      "special_zones": 0,
+      "city": false,
+      "region": "south-central-coast-central-highlands",
+      "culture": "Cà phê Buôn Ma Thuột và cơm lam ở Bản Đôn gợi mở đời sống cao nguyên. Ẩm thực cá ngừ đại dương phản ánh sinh hoạt ven biển Phú Yên cũ.",
+      "tourism": "Hồ Lắk, Vườn quốc gia Yok Đôn, thác Dray Nur và gành Đá Đĩa.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Đắk Lắk",
+          "url": "https://vietnam.travel/vi/place-to-go/south-central-coast-central-highlands/dak-lak/"
+        }
+      ]
+    },
+    "lam-dong": {
+      "name": "Lâm Đồng",
+      "area": 24233.07,
+      "population": 3872999,
+      "merged_from": [
+        "Đắk Nông",
+        "Bình Thuận",
+        "Lâm Đồng"
+      ],
+      "communes": 103,
+      "wards": 20,
+      "special_zones": 1,
+      "city": false,
+      "region": "south-central-coast-central-highlands",
+      "culture": "Canh thụt của người Mạ, M’nông và nghề làm nước mắm Phan Thiết gợi mở sự đa dạng văn hóa từ cao nguyên đến miền biển.",
+      "tourism": "Đà Lạt, hồ Tà Đùng, Mũi Né và đặc khu Phú Quý.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Lâm Đồng",
+          "url": "https://vietnam.travel/vi/place-to-go/south-central-coast-central-highlands/lam-dong/"
+        }
+      ]
+    },
+    "tay-ninh": {
+      "name": "Tây Ninh",
+      "area": 8536.44,
+      "population": 3254170,
+      "merged_from": [
+        "Long An",
+        "Tây Ninh"
+      ],
+      "communes": 82,
+      "wards": 14,
+      "special_zones": 0,
+      "city": false,
+      "region": "southeastern-vietnam",
+      "culture": "Tòa Thánh Cao Đài và bánh tráng phơi sương Trảng Bàng là những dấu ấn văn hóa, ẩm thực địa phương.",
+      "tourism": "Núi Bà Đen, làng nổi Tân Lập và khu bảo tồn đất ngập nước Láng Sen.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Tây Ninh",
+          "url": "https://vietnam.travel/vi/place-to-go/southeastern-vietnam/tay-ninh/"
+        }
+      ]
+    },
+    "dong-nai": {
+      "name": "Đồng Nai",
+      "area": 12737.18,
+      "population": 4491408,
+      "merged_from": [
+        "Bình Phước",
+        "Đồng Nai"
+      ],
+      "communes": 72,
+      "wards": 23,
+      "special_zones": 0,
+      "city": false,
+      "region": "southeastern-vietnam",
+      "culture": "Văn miếu Trấn Biên và Sóc Bom Bo là hai địa chỉ tìm hiểu lịch sử và đời sống văn hóa địa phương.",
+      "tourism": "Vườn quốc gia Cát Tiên, Vườn quốc gia Bù Gia Mập và hồ Trị An.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Đồng Nai",
+          "url": "https://vietnam.travel/vi/place-to-go/southeastern-vietnam/dong-nai/"
+        }
+      ]
+    },
+    "ho-chi-minh-city": {
+      "name": "Hồ Chí Minh",
+      "area": 6772.59,
+      "population": 14002598,
+      "merged_from": [
+        "Hồ Chí Minh",
+        "Bà Rịa - Vũng Tàu",
+        "Bình Dương"
+      ],
+      "communes": 54,
+      "wards": 113,
+      "special_zones": 1,
+      "city": true,
+      "region": "southeastern-vietnam",
+      "culture": "Chợ Bến Thành, địa đạo Củ Chi và các làng nghề thủ công Bình Dương gợi mở nhiều lớp lịch sử của thành phố.",
+      "tourism": "Dinh Độc Lập, Cần Giờ, biển Vũng Tàu và đặc khu Côn Đảo.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Hồ Chí Minh",
+          "url": "https://vietnam.travel/vi/place-to-go/southeastern-vietnam/ho-chi-minh-city/"
+        }
+      ]
+    },
+    "vinh-long": {
+      "name": "Vĩnh Long",
+      "area": 6296.2,
+      "population": 4257581,
+      "merged_from": [
+        "Bến Tre",
+        "Trà Vinh",
+        "Vĩnh Long"
+      ],
+      "communes": 105,
+      "wards": 19,
+      "special_zones": 0,
+      "city": false,
+      "region": "mekong-delta",
+      "culture": "Nghề gạch gốm Mang Thít, sản phẩm từ dừa Bến Tre và văn hóa Khmer quanh ao Bà Om là những chủ đề tìm hiểu địa phương.",
+      "tourism": "Cù lao An Bình, lò gạch gốm Mang Thít, ao Bà Om và biển Ba Động.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Vĩnh Long",
+          "url": "https://vietnam.travel/vi/place-to-go/mekong-delta/vinh-long/"
+        }
+      ]
+    },
+    "dong-thap": {
+      "name": "Đồng Tháp",
+      "area": 5938.64,
+      "population": 4370046,
+      "merged_from": [
+        "Tiền Giang",
+        "Đồng Tháp"
+      ],
+      "communes": 82,
+      "wards": 20,
+      "special_zones": 0,
+      "city": false,
+      "region": "mekong-delta",
+      "culture": "Mùa hoa Sa Đéc, văn hóa sen và món hủ tiếu Mỹ Tho cho thấy những nét sinh hoạt khác nhau trong vùng sông nước.",
+      "tourism": "Vườn quốc gia Tràm Chim, làng hoa Sa Đéc, khu di tích Xẻo Quýt và cù lao Thới Sơn.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Đồng Tháp",
+          "url": "https://vietnam.travel/vi/place-to-go/mekong-delta/dong-thap/"
+        }
+      ]
+    },
+    "an-giang": {
+      "name": "An Giang",
+      "area": 9888.91,
+      "population": 4952238,
+      "merged_from": [
+        "Kiên Giang",
+        "An Giang"
+      ],
+      "communes": 85,
+      "wards": 14,
+      "special_zones": 3,
+      "city": false,
+      "region": "mekong-delta",
+      "culture": "Lễ hội Vía Bà Chúa Xứ núi Sam và đua bò Bảy Núi là hai sinh hoạt văn hóa tiêu biểu.",
+      "tourism": "Rừng tràm Trà Sư, núi Sam, Phú Quốc, Nam Du và Hà Tiên.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · An Giang",
+          "url": "https://vietnam.travel/vi/place-to-go/mekong-delta/an-giang/"
+        }
+      ]
+    },
+    "can-tho": {
+      "name": "Cần Thơ",
+      "area": 6360.83,
+      "population": 4199824,
+      "merged_from": [
+        "Cần Thơ",
+        "Sóc Trăng",
+        "Hậu Giang"
+      ],
+      "communes": 72,
+      "wards": 31,
+      "special_zones": 0,
+      "city": true,
+      "region": "mekong-delta",
+      "culture": "Chợ nổi phản ánh nếp sống sông nước. Lễ hội Ok Om Bok và đua ghe ngo là những nét văn hóa Khmer tiêu biểu.",
+      "tourism": "Chợ nổi Cái Răng, bến Ninh Kiều, chùa Dơi và khu bảo tồn Lung Ngọc Hoàng.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Cần Thơ",
+          "url": "https://vietnam.travel/vi/place-to-go/mekong-delta/can-tho/"
+        }
+      ]
+    },
+    "ca-mau": {
+      "name": "Cà Mau",
+      "area": 7942.39,
+      "population": 2606672,
+      "merged_from": [
+        "Bạc Liêu",
+        "Cà Mau"
+      ],
+      "communes": 55,
+      "wards": 9,
+      "special_zones": 0,
+      "city": false,
+      "region": "mekong-delta",
+      "culture": "Lễ hội Nghinh Ông gắn với cư dân ven biển. Ở vùng Bạc Liêu cũ có di sản đờn ca tài tử và nghề làm muối.",
+      "tourism": "Mũi Cà Mau, Vườn quốc gia U Minh Hạ và cánh đồng điện gió Bạc Liêu.",
+      "tourism_sources": [
+        {
+          "label": "Cục Du lịch Quốc gia Việt Nam · Cà Mau",
+          "url": "https://vietnam.travel/vi/place-to-go/mekong-delta/ca-mau/"
+        },
+        {
+          "label": "Cục Du lịch Quốc gia · Du lịch muối và đờn ca tài tử",
+          "url": "https://nongthon.vietnamtourism.gov.vn/du-lich-muoi-ket-hop-don-ca-tai-tu-o-ca-mau/"
+        }
+      ]
+    }
+  }
+}
