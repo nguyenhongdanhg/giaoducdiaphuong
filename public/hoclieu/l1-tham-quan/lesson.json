@@ -243,6 +243,25 @@
           "type": "question",
           "text": "Quan sát các hình. Em chọn những đồ dùng cá nhân nào để chuẩn bị cho buổi tham quan? Kể thêm những đồ dùng khác em có thể mang theo.",
           "source": "HG1, hoạt động 1a–1b; TQ1, hoạt động 1a–1b"
+        },
+        {
+          "id": "do-dung-mang-them",
+          "type": "table",
+          "head": [
+            "Đồ dùng khác em có thể mang theo",
+            "Em dùng để làm gì?"
+          ],
+          "rows": [
+            [
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…"
+            ]
+          ],
+          "source": "HG1, hoạt động 1b, tr. 43; TQ1, hoạt động 1b, tr. 36"
         }
       ],
       "collapsible": true
@@ -295,7 +314,7 @@
         {
           "id": "goi-y-chia-se",
           "type": "p",
-          "text": "Em có thể bắt đầu: “Khi đi tham quan, em đã nhìn thấy…”; “Em rất thích…”.",
+          "text": "Em có thể bắt đầu bằng “Khi đi tham quan, em đã nhìn thấy…” hoặc “Em rất thích…”. Sau khi nghe bạn, hãy kể thêm một điều bằng lời gợi ý “Còn em nhìn thấy…”.",
           "source": "HG1, tr. 46; TQ1, tr. 38"
         },
         {
@@ -372,6 +391,29 @@
           "id": "to-roi",
           "type": "question",
           "text": "Cùng làm tờ rơi giới thiệu cảnh đẹp quê em: viết và trang trí tên cảnh đẹp; chọn ảnh, bài viết để giới thiệu. Nếu không có ảnh hoặc bài viết, em có thể tự viết, vẽ để trang trí.",
+          "source": "HG1, hoạt động 4b, tr. 47"
+        },
+        {
+          "id": "mau-to-roi-canh-dep",
+          "type": "table",
+          "head": [
+            "Phần trên tờ rơi",
+            "Em điền hoặc vẽ"
+          ],
+          "rows": [
+            [
+              "Tên cảnh đẹp",
+              "…"
+            ],
+            [
+              "Tranh hoặc ảnh",
+              "…"
+            ],
+            [
+              "Điều em muốn giới thiệu với người đọc",
+              "…"
+            ]
+          ],
           "source": "HG1, hoạt động 4b, tr. 47"
         }
       ],
