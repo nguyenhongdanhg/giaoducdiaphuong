@@ -221,28 +221,28 @@ function lesson_play_games(): array
 {
     return [
         'doors'=>[
-            'title'=>'Giải mã lâu đài thần bí', 'alias'=>'Ô cửa bí mật',
+            'title'=>'Ô cửa bí mật', 'alias'=>'Giải mã lâu đài thần bí',
             'description'=>'Thu thập chìa khóa vàng qua năm căn phòng phép thuật.',
-            'place'=>'Phố cổ Đồng Văn · Hà Giang cũ', 'action'=>'Khám phá lâu đài',
+            'place'=>'Cổng trời Quản Bạ · Tuyên Quang', 'action'=>'Khám phá lâu đài',
             'stages'=>['Cổng phép thuật', 'Phòng ánh sáng', 'Tháp bản đồ', 'Phòng tinh thể', 'Điện vương miện'],
             'icons'=>['🗝️', '✨', '🗺️', '🔮', '👑'], 'prize'=>'Vương miện tri thức', 'reward'=>'🗝️',
         ],
         'race'=>[
-            'title'=>'Đường đua siêu trí tuệ', 'alias'=>'Đường đua tri thức',
-            'description'=>'Đưa xe qua bốn chặng đèo và tranh cúp vàng.',
+            'title'=>'Đường đua tri thức', 'alias'=>'Đua xe gỗ',
+            'description'=>'Đưa xe gỗ qua bốn chặng đèo và tranh cúp vàng.',
             'place'=>'Mã Pì Lèng – sông Nho Quế · Hà Giang cũ', 'action'=>'Vào đường đua',
             'stages'=>['Vạch xuất phát', 'Khúc cua Nho Quế', 'Dốc Mã Pì Lèng', 'Cờ ca rô'],
-            'icons'=>['🚦', '🏞️', '⛰️', '🏁'], 'prize'=>'Cúp Đường đua siêu trí tuệ', 'reward'=>'🏁',
+            'icons'=>['🚦', '🏞️', '⛰️', '🏁'], 'prize'=>'Cúp Đường đua tri thức', 'reward'=>'🏁',
         ],
         'treasure'=>[
             'title'=>'Truy tìm kho báu', 'alias'=>'Săn kho báu',
-            'description'=>'Vượt mê cung trên đảo, mở rương và gom kim cương.',
+            'description'=>'Vượt mê cung bên hồ Na Hang, mở rương và gom kim cương.',
             'place'=>'Na Hang – Lâm Bình · Tuyên Quang cũ', 'action'=>'Lên đường thám hiểm',
-            'stages'=>['Bãi biển bí ẩn', 'Rừng thần kỳ', 'Cây cầu thử thách', 'Hang động kim cương', 'Kho báu tri thức'],
+            'stages'=>['Bến hồ bí ẩn', 'Rừng thần kỳ', 'Cây cầu thử thách', 'Hang động kim cương', 'Kho báu tri thức'],
             'icons'=>['🏝️', '🌳', '🌉', '💎', '🧰'], 'prize'=>'Nhà thám hiểm tri thức', 'reward'=>'💎',
         ],
         'peak'=>[
-            'title'=>'Chinh phục đỉnh Chiêu Lầu Thi', 'alias'=>'Thử thách leo núi',
+            'title'=>'Chinh phục Chiêu Lầu Thi', 'alias'=>'Thử thách leo núi',
             'description'=>'Tích lũy sao, vượt bốn chặng để chạm tới đỉnh núi.',
             'place'=>'Chiêu Lầu Thi · Hà Giang cũ', 'action'=>'Bắt đầu leo núi',
             'stages'=>['Khởi động', 'Vượt chướng ngại vật', 'Tăng tốc', 'Về đích'],
