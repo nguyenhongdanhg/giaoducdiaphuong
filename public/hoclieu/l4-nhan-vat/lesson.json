@@ -300,7 +300,30 @@
         {
           "id": "tim-tu",
           "type": "question",
-          "text": "Tìm từ trong đoạn đọc để hoàn thành các ý: Sùng Mí Chảng chứng kiến cảnh đồng bào… dưới ách…; Vương Chí Sình cùng cha… người Mông…; Sùng Dúng Lù ngày đêm… và quyết tâm…. Dùng kết quả để nêu biểu hiện yêu thương, nhân ái, trách nhiệm.",
+          "text": "Dựa vào ba đoạn đọc, tìm từ hoặc cụm từ thích hợp để điền vào tám chỗ trống trong bảng. Từ đó, nêu một biểu hiện của lòng nhân ái hoặc tinh thần trách nhiệm mà em học được.",
+          "source": "HG4, tr. 28"
+        },
+        {
+          "id": "phieu-tim-chi-tiet-nhan-vat",
+          "type": "table",
+          "head": [
+            "Nhân vật",
+            "Điền từ hoặc cụm từ dựa vào bài đọc"
+          ],
+          "rows": [
+            [
+              "Sùng Mí Chảng",
+              "Khi chứng kiến đồng bào (1) … dưới ách (2) …, ông cảm thấy (3) …"
+            ],
+            [
+              "Vương Chí Sình",
+              "Khi lớn lên, ông cùng cha (4) …, (5) … người Mông trong vùng (6) …"
+            ],
+            [
+              "Sùng Dúng Lù",
+              "Ông ngày đêm (7) … và (8) … vào hang vận động Vạn Ly cùng đồng bọn đầu hàng."
+            ]
+          ],
           "source": "HG4, tr. 28"
         }
       ]
