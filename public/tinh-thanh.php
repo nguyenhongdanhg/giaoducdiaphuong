@@ -25,6 +25,8 @@ function province_icon(string $name, string $class = 'province-icon'): string {
         'area'=>'M8 3H3v5m13-5h5v5m0 8v5h-5M3 16v5h5M8 16l8-8',
         'people'=>'M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm6 8v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2m14-8a3 3 0 0 0 0-6m4 14v-2a4 4 0 0 0-3-4',
         'grid'=>'M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z',
+        'food'=>'M4 3v4a3 3 0 0 0 6 0V3M7 3v18M19 3c-3 1-4 5-4 8h4m0-8v18',
+        'photo'=>'M3 6h4l2-3h6l2 3h4v14H3zm9 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6z',
         'close'=>'m6 6 12 12M18 6 6 18',
     ];
     return '<svg class="'.$class.'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'.$paths[$name].'"/></svg>';
@@ -64,15 +66,40 @@ function province_profile(array $row, array $sources, string $headingId): void {
                 <div><dt><?= province_icon('people') ?><?= $merged ? 'Quy mô dân số' : 'Dân số tham chiếu' ?></dt><dd><?= e($population) ?> <small>người</small></dd></div>
                 <div><dt><?= province_icon('grid') ?>Đơn vị cấp xã</dt><dd><?= $total ?></dd><small><?= $row['communes'] ?> xã · <?= $row['wards'] ?> phường<?= $row['special_zones'] > 0 ? ' · '.$row['special_zones'].' đặc khu' : '' ?></small></div>
             </dl>
+            <p class="province-density">Mật độ ước tính theo số liệu trên: <strong><?= number_format($row['population'] / $row['area'], 0, ',', '.') ?> người/km²</strong>.</p>
             <ul class="province-source-list" aria-label="Nguồn hành chính và số liệu">
                 <li><?php province_source($sources['law']); ?></li>
                 <?php if (!$merged): ?><li><?php province_source($sources['reference']); ?></li><?php endif; ?>
                 <li><?php province_source($sources['communes']); ?></li>
             </ul>
         </section>
+        <?php if (!empty($row['photos'])): ?>
+            <section class="province-photo-section">
+                <h3><?= province_icon('photo') ?>Ảnh điểm đến</h3>
+                <div class="province-photo-grid">
+                    <?php foreach ($row['photos'] as $photo): ?>
+                        <figure class="province-photo">
+                            <a class="province-photo-link" href="<?= e($photo['source']) ?>" target="_blank" rel="noopener noreferrer" aria-label="<?= e('Xem ảnh '.$photo['caption'].' trên Wikimedia Commons') ?>">
+                                <img src="<?= e($photo['url']) ?>" alt="<?= e($photo['caption']) ?>" width="<?= (int)$photo['width'] ?>" height="<?= (int)$photo['height'] ?>" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+                                <span class="province-photo-unavailable" hidden>Xem ảnh trên Wikimedia Commons ↗</span>
+                            </a>
+                            <figcaption>
+                                <strong><?= e($photo['caption']) ?></strong>
+                                <small><?= e($photo['author']) ?> · <a href="<?= e($photo['source']) ?>" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> ·
+                                    <?php if (!empty($photo['license_url'])): ?><a href="<?= e($photo['license_url']) ?>" target="_blank" rel="noopener noreferrer"><?= e($photo['license']) ?></a><?php else: ?><?= e($photo['license']) ?><?php endif; ?>
+                                </small>
+                            </figcaption>
+                        </figure>
+                    <?php endforeach; ?>
+                </div>
+            </section>
+        <?php endif; ?>
         <section class="province-local">
             <div><h3><?= province_icon('heritage') ?>Văn hóa địa phương</h3><p><?= e($row['culture']) ?></p></div>
             <div><h3><?= province_icon('mountain') ?>Điểm đến tiêu biểu</h3><p><?= e($row['tourism']) ?></p></div>
+            <?php if (!empty($row['food'])): ?>
+                <div><h3><?= province_icon('food') ?>Ẩm thực địa phương</h3><p><?= e($row['food']) ?></p></div>
+            <?php endif; ?>
         </section>
         <ul class="province-source-list" aria-label="Nguồn văn hóa và du lịch">
             <?php foreach ($row['tourism_sources'] as $source): ?><li><?php province_source($source); ?></li><?php endforeach; ?>
@@ -89,10 +116,10 @@ function province_profile(array $row, array $sources, string $headingId): void {
     <title><?= e($selected ? province_name($selected).' · '.$title : $title) ?></title>
     <meta name="description" content="Tra cứu địa phương trước và sau sắp xếp, diện tích, dân số, số xã, phường, đặc khu và các điểm văn hóa, du lịch của 34 tỉnh, thành phố Việt Nam.">
     <link rel="stylesheet" href="/assets/css/site-ui.css">
-    <link rel="stylesheet" href="/assets/css/province-directory.css?v=2">
-    <script defer src="/assets/js/province-directory.js?v=1"></script>
+    <link rel="stylesheet" href="/assets/css/province-directory.css?v=3">
+    <script defer src="/assets/js/province-directory.js?v=2"></script>
 </head>
-<body>
+<body class="province-directory-body">
 <?php gddp_header(); ?>
 <main class="province-page">
     <header class="province-hero">

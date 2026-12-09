@@ -1,4 +1,5 @@
-body { margin: 0; background: #f3f8f5; }
+.province-directory-body { margin: 0; background: #f3f8f5; font-family: Arial, Helvetica, sans-serif; }
+.province-directory-body .province-page, .province-directory-body .province-dialog { font-family: Arial, Helvetica, sans-serif; }
 .province-page {
     --ink: #173e37;
     --muted: #45635b;
@@ -151,6 +152,9 @@ body { margin: 0; background: #f3f8f5; }
     max-height: min(90vh, 880px);
     max-height: min(90dvh, 880px);
     margin: auto;
+    overflow-y: auto;
+    scrollbar-gutter: stable;
+    scrollbar-color: #729e8e #edf5f1;
     overscroll-behavior: contain;
     box-shadow: 0 20px 70px #123b3570;
 }
@@ -193,12 +197,24 @@ body { margin: 0; background: #f3f8f5; }
 .province-stats .province-icon { width: 15px; height: 15px; }
 .province-stats dt, .province-stats small { color: #425e57; font-size: .78rem; }
 .province-stats dd { margin: 1px 0; font-weight: 800; font-size: 1.15rem; }
-.province-local { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 10px; }
+.province-profile-content .province-density { color: #425e57; font-size: .84rem; }
+.province-local { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 10px; }
 .province-local > div { padding: 8px 10px; border-radius: 8px; background: #f0f6f9; }
 .province-local > div:first-child { background: #f6f0f9; }
 .province-local p { margin-bottom: 0; }
 .province-source-list { margin: 5px 0 0; padding-left: 16px; font-size: .76rem; color: #205e50; }
 .province-source-list a { color: inherit; overflow-wrap: anywhere; text-decoration: underline; text-underline-offset: 2px; }
+.province-photo-section { border-top: 1px solid #d8e6df; margin-top: 12px; padding-top: 10px; }
+.province-photo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr)); gap: 9px; margin-top: 7px; }
+.province-photo { min-width: 0; margin: 0; border: 1px solid #d8e6df; border-radius: 9px; overflow: hidden; background: #f7faf8; }
+.province-photo-link { display: grid; place-items: center; aspect-ratio: 16/9; color: #205e50; background: #e3f0ea; }
+.province-photo-link img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.province-photo-link [hidden] { display: none; }
+.province-photo-unavailable { padding: 8px; text-align: center; font-weight: 700; }
+.province-photo figcaption { padding: 6px 8px; }
+.province-photo strong, .province-photo small { display: block; }
+.province-photo small { color: #425e57; font-size: .75rem; overflow-wrap: anywhere; }
+.province-photo small a { color: #205e50; text-decoration: underline; text-underline-offset: 2px; }
 .province-message { background: #fff; padding: 10px; border: 1px solid var(--line); border-radius: 8px; }
 .province-page [hidden] { display: none; }
 .province-page :focus-visible, .province-dialog :focus-visible { outline: 2px solid #236b59; outline-offset: 2px; }
