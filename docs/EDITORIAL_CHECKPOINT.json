@@ -355,21 +355,21 @@
         "l5-am-thuc",
         "l5-nghe-lam-khen",
         "l5-tay-con-linh",
-        "l6-lich-su-co"
+        "l6-lich-su-co",
+        "l6-am-nhac"
       ],
       "registry_and_local_route_checks": 143,
       "production_revisions_verified": 0,
       "last_reviewed": {
-        "lesson": "l6-lich-su-co",
-        "HG6_pdf": "6–15",
-        "TQ6_pdf": "24–35"
+        "lesson": "l6-am-nhac",
+        "HG6_pdf": "16–24"
       },
       "next_review": {
-        "lesson": "l6-am-nhac",
-        "source_unit": "HG6.2",
-        "start_pdf": 16,
-        "end_pdf": 24,
-        "scope": "Đối chiếu các nhạc cụ, giai điệu, hình ảnh và nhiệm vụ nghe, thực hành."
+        "lesson": "l6-truyen-thuyet",
+        "source_unit": "HG6.3",
+        "start_pdf": 25,
+        "end_pdf": 33,
+        "scope": "Đối chiếu tên truyện, lời kể dị bản, ảnh và nhiệm vụ đọc hiểu."
       },
       "ledger": "docs/DOI_CHIEU_TRANG_NGUON_143_BAI.csv",
       "release_gate": "Chỉ hợp nhất khi đã đối chiếu toàn bộ 143 bài, kiểm thử đạt và ghi rõ những vấn đề cần xác minh. Hai bản nháp lớp 10 được theo dõi riêng."

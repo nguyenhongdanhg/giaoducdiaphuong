@@ -94,7 +94,7 @@
         {
           "id": "sli",
           "type": "p",
-          "text": "Sli của người Nùng gắn với thơ, hát đối đáp. Nguồn mô tả lối hoà giọng cao thấp, không nhạc đệm, không vũ đạo; các nhánh Nùng có làn điệu khác nhau. Có thể hát lúc lao động, sinh hoạt, ven suối, đầu hoặc cuối chợ.",
+          "text": "Sli của người Nùng gắn với thơ, hát đối đáp. Nguồn mô tả lối hoà giọng cao thấp, không nhạc đệm, không vũ đạo; các nhánh Nùng có làn điệu khác nhau. Có thể hát lúc lao động, sinh hoạt, ven suối, đầu hoặc cuối chợ. Sách nêu các ví dụ Sli Nùng Inh, Sli soong hao của Nùng Phàn Slình, Sli slình làng của Nùng Cháo và Sli giang của Nùng Giang.",
           "source": "HG6, tr. 18"
         },
         {
@@ -159,7 +159,7 @@
           "items": [
             {
               "path": "assets/hg6-19-1.svg",
-              "caption": "Hát Páo dung đối đáp trong đám cưới người Dao Đỏ",
+              "caption": "Hình 3. Đội diễn nhà trai và nhà gái hát Páo dung đối đáp khi đoàn nhà trai đến đón dâu trong đám cưới người Dao Đỏ",
               "source": "HG6",
               "pdf": 19,
               "bbox": [
@@ -200,7 +200,7 @@
           "rows": [
             [
               "Khèn Mông",
-              "Nhạc cụ hơi, sáu ống và thân; lưỡi gà bằng đồng tạo âm. Khèn làm thủ công nên kích thước, âm có thể khác. Gắn sinh hoạt, văn hoá và nghi lễ."
+              "Nhạc cụ hơi hình thước thợ, có thân khèn, sáu ống, lưỡi gà bằng đồng. Hai ống to nhất phát âm trầm, ống ngắn phát âm bổng. Kích thước và hệ âm thay đổi theo cách chế tác. Khèn gắn với sinh hoạt và nghi lễ."
             ],
             [
               "Trống đồng Lô Lô",
@@ -208,11 +208,11 @@
             ],
             [
               "Trống, chiêng La Chí",
-              "Trống có mặt da, chiêng bằng đồng; bộ nhạc cụ được sử dụng trong lễ, tết, tang lễ theo tập quán."
+              "Theo sách, trống có mặt da bò, chiêng bằng đồng. Bộ nhạc cụ dùng trong lễ, tết và tang lễ theo tập quán; ngày thường được cất tại nhà chung của bản."
             ],
             [
               "Đàn tính Tày",
-              "Nhạc cụ dây gảy; gồm cần, bầu, dây, ngựa đàn. Có loại hai hoặc ba dây, đệm hát và Then. Bầu thường từ quả bầu; dây, vật liệu có thể thay đổi."
+              "Nhạc cụ dây gảy, gồm cần, bầu, dây và ngựa đàn. Bầu làm từ vỏ quả bầu già theo sách. Có loại hai hoặc ba dây; người thực hành Then có thể tự đệm và hát."
             ]
           ],
           "source": "HG6, tr. 20–23"
@@ -299,7 +299,7 @@
         {
           "id": "thuc-hanh-hat",
           "type": "question",
-          "text": "Tập bài đồng dao ở tr. 24 trong sách đối chiếu hoặc một làn điệu địa phương với thầy cô, nghệ nhân; ghi người hướng dẫn, tên làn điệu. Chọn cách hát phù hợp khả năng, tôn trọng tiếng nói và văn hoá cộng đồng.",
+          "text": "Tập theo bản nhạc “Hát đồng dao” (Hồng Thao ghi âm, phỏng dịch) ở HG6 trang 24, hoặc chọn một làn điệu địa phương với thầy cô hay nghệ nhân. Ghi tên làn điệu và người hướng dẫn.",
           "source": "HG6, tr. 24"
         }
       ]
@@ -313,7 +313,25 @@
         {
           "id": "van-dung-am-nhac",
           "type": "question",
-          "text": "Chọn viết giới thiệu dân ca, giới thiệu nhạc cụ hoặc thể hiện bài hát cho người thân. Nêu ý nghĩa và cách gìn giữ; nếu chia sẻ bản thu cần ghi nguồn và được người tham gia đồng ý.",
+          "text": "Chọn một trong ba nhiệm vụ phù hợp với địa phương. Nếu chia sẻ bản thu, ghi nguồn và xin ý kiến người tham gia.",
+          "source": "HG6, tr. 24"
+        },
+        {
+          "id": "gioi-thieu-lan-dieu",
+          "type": "question",
+          "text": "Viết giới thiệu một làn điệu dân ca em yêu thích. Nêu cộng đồng thực hành và dịp em được nghe.",
+          "source": "HG6, tr. 24"
+        },
+        {
+          "id": "gioi-thieu-nhac-cu",
+          "type": "question",
+          "text": "Viết giới thiệu một nhạc cụ truyền thống ở địa phương. Dựa vào tư liệu để mô tả cấu tạo và dịp sử dụng.",
+          "source": "HG6, tr. 24"
+        },
+        {
+          "id": "the-hien-lan-dieu",
+          "type": "question",
+          "text": "Thể hiện một bài hát hoặc làn điệu em yêu thích cho người thân hoặc người cùng địa phương nghe.",
           "source": "HG6, tr. 24"
         }
       ]
