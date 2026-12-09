@@ -80,7 +80,7 @@ $jsonFlags = JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_INVALID_UTF8_SUBSTITUT
     <?php if ($offline): ?>
         <style><?= file_get_contents($root.'/assets/css/lesson-play.css') ?></style>
     <?php else: ?>
-        <link rel="stylesheet" href="/assets/css/lesson-play.css?v=4">
+        <link rel="stylesheet" href="/assets/css/lesson-play.css?v=5">
     <?php endif; ?>
 </head>
 <body class="play-page play-room" data-theme="<?= e($mode) ?>">
@@ -182,7 +182,7 @@ $jsonFlags = JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_INVALID_UTF8_SUBSTITUT
         <?php if ($offline): ?>
             <script><?= file_get_contents($root.'/assets/js/lesson-play.js') ?></script>
         <?php else: ?>
-            <script src="/assets/js/lesson-play.js?v=4" defer></script>
+            <script src="/assets/js/lesson-play.js?v=5" defer></script>
         <?php endif; ?>
     <?php endif; ?>
 </main>
