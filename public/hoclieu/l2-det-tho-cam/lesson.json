@@ -195,6 +195,29 @@
           "source": "TQ2, hoạt động 4, tr. 24"
         },
         {
+          "id": "phieu-cong-dung-tho-cam",
+          "type": "table",
+          "head": [
+            "Sản phẩm thổ cẩm",
+            "Công dụng"
+          ],
+          "rows": [
+            [
+              "Khăn",
+              "Quàng cổ"
+            ],
+            [
+              "Chăn",
+              "…"
+            ],
+            [
+              "…",
+              "…"
+            ]
+          ],
+          "source": "TQ2, PDF tr. 25"
+        },
+        {
           "id": "chia-se-cong-dung",
           "type": "gallery",
           "items": [
