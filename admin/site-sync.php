@@ -1,27 +1,69 @@
 <?php
-require __DIR__.'/_bootstrap.php';require_role(['admin']);
+require __DIR__.'/_bootstrap.php';
+require_role(['admin']);
 require_once __DIR__.'/../inc/digital_lessons.php';
-$view=$_GET['view']??'';$root=dirname(__DIR__);
-if($_SERVER['REQUEST_METHOD']==='POST'){admin_verify_csrf();$title=trim((string)($_POST['title']??''));$domain=trim((string)($_POST['domain']??''));if($title!==''&&mb_strlen($title)<=100&&$domain!==''&&mb_strlen($domain)<=80){setting_set('public_banner_title',$title);setting_set('public_banner_domain',$domain);audit('cai_dat','public_banner');$msg='Đã lưu banner chung.';}else $msg='Tên hoặc dòng phụ không hợp lệ.';}
-admin_header('Đồng bộ website',['map'=>'map_data','media'=>'gallery','brand'=>'banner'][$view]??'sync');flash($msg??null);
-$links=['Học liệu hợp nhất'=>['books.php?type=hop_nhat','/thu-vien.php'],'Sách HTML'=>['books.php?type=nguon','/tham-khao-html.php'],'Khám phá'=>['discovery.php','/kham-pha.php'],'Bản đồ hành chính'=>['site-sync.php?view=map','/tra-cuu-xa-phuong.php'],'Bản đồ kiến thức'=>['site-sync.php?view=map','/ban-do.php'],'Bài học liên quan'=>['site-sync.php?view=map','/ban-do.php?tab=related'],'Bộ sưu tập'=>['site-sync.php?view=media','/bo-suu-tap.php'],'Hỏi đáp kiến thức'=>['ai-assistant.php','/tro-ly-ai.php'],'Biên soạn theo chủ đề'=>['ai-assistant.php','/tro-ly-ai.php?task=compile'],'Trang chủ'=>['home.php','/'],'Banner chung'=>['site-sync.php?view=brand','/']];
-if($view==='brand'):?><form class="panel" method="post"><?= admin_csrf_field() ?><h2>Banner dùng chung</h2><img src="/assets/img/brand-gddp-transparent.webp?v=4" alt="Logo hiện tại" width="100"><div class="form-grid"><label class="f">Tên hiển thị<input class="txt" name="title" maxlength="100" required value="<?= e(setting('public_banner_title','HỌC LIỆU SỐ GIÁO DỤC ĐỊA PHƯƠNG')) ?>"></label><label class="f">Dòng phụ<input class="txt" name="domain" maxlength="80" required value="<?= e(setting('public_banner_domain','giaoducdiaphuong.com')) ?>"></label></div><p class="help">Giữ nguyên logo, hoa đào, trống đồng và menu hiện tại.</p><button class="btn">Lưu banner</button></form>
-<?php elseif($view==='map'):require_once $root.'/inc/public_map_places.php';$data=gddp_map_places();flash(isset($_GET['saved'])?'Đã cập nhật liên kết bài học.':null);?><div class="panel"><h2>Nguồn bản đồ đang sử dụng</h2><p>Ranh giới hành chính: 124 xã, phường. <?= is_readable($root.'/public/data/communes.geojson')?'Có dữ liệu cục bộ':(is_readable($root.'/public/data/communes-cache.geojson')?'Có bộ nhớ đệm':'Chưa thấy dữ liệu cục bộ; endpoint tải từ nguồn khi cần') ?>.</p><p class="help">Quản lý liên kết học liệu hiển thị trên bản đồ và trong bài học. Tọa độ và ranh giới hành chính lấy từ dữ liệu nguồn.</p><a href="/tra-cuu-xa-phuong.php">Mở bản đồ hành chính</a> · <a href="/ban-do.php">Mở bản đồ kiến thức</a></div><div class="panel"><table class="list"><tr><th>Địa danh</th><th>Loại</th><th>Bài học đang liên kết</th><th>Thao tác</th></tr><?php foreach($data['places']??[] as $p):?><tr><td><?= e($p['name']) ?></td><td><?= e($p['category']??'') ?></td><td><?php foreach($p['lessons']??[] as $key):$l=digital_lesson($key);if($l):?><?= e($l['title']) ?><br><?php endif;endforeach;?></td><td><a href="map-lesson-links.php?place=<?= rawurlencode($p['id']) ?>">Sửa liên kết</a></td></tr><?php endforeach;?></table></div>
-<?php elseif($view==='media'):
-require_once $root.'/inc/public_images.php';
-$publicRoot=is_dir($root.'/public/hoclieu')?$root.'/public':$root;
-[$images,$topics]=gddp_public_images($publicRoot);
-?><div class="panel"><h2>Hình ảnh đang công khai (<?= count($images) ?>)</h2><p>Cùng nguồn và quy tắc lọc với bộ sưu tập công khai.</p><table class="list"><tr><th>Ảnh</th><th>Chủ đề và bài học</th><th>Nguồn</th></tr><?php foreach($images as $im):?><tr><td><img loading="lazy" width="100" src="<?= e($im['url']) ?>" alt="<?= e($im['caption']) ?>"></td><td><?= e($im['caption']) ?><br><a href="/bai-hoc.php?lesson=<?= e($im['page']['lesson_key']) ?>">Lớp <?= (int)$im['page']['grade_id'] ?> · <?= e($im['page']['topic_title']) ?></a></td><td><?= e($im['source']) ?> · PDF <?= (int)$im['pdf'] ?></td></tr><?php endforeach;?></table></div><div class="panel"><h2>Video và âm thanh đang công khai</h2>
-<?php require_once $root.'/inc/public_media.php'; ?>
-<?php foreach (['video'=>'Video','audio'=>'Âm thanh'] as $kind=>$label): ?>
-<?php $media = gddp_public_media($kind); ?>
-<h3><a href="/bo-suu-tap.php?loai=<?= e($kind) ?>"><?= e($label) ?> (<?= count($media) ?>)</a></h3>
-<?php if (!$media): ?><p>Chưa có tư liệu công khai.</p><?php else: ?>
-<table class="list"><tr><th>Tư liệu</th><th>Bài học công khai</th><th>Quản trị</th></tr>
-<?php foreach ($media as $item): $page = $item['page']; ?>
-<tr><td><a href="<?= e($item['url']) ?>" target="_blank" rel="noopener"><?= e($item['caption'] ?: $label) ?></a></td>
-<td><a href="/doc.php?book=<?= (int)$page['book_id'] ?>&amp;p=<?= (int)$page['page_no'] ?>">Lớp <?= (int)$page['grade_id'] ?> · <?= e($page['topic_title']) ?></a></td>
-<td><a href="pages.php?book=<?= (int)$page['book_id'] ?>">Mở sách trong trình soạn thảo</a></td></tr>
-<?php endforeach; ?></table>
-<?php endif; endforeach; ?></div>
-<?php else:?><div class="panel"><h2>Đối chiếu chức năng công khai và quản trị</h2><table class="list"><tr><th>Danh mục</th><th>Quản trị</th><th>Website</th></tr><?php foreach($links as $name=>[$admin,$public]):?><tr><td><?= e($name) ?></td><td><a href="<?= e($admin) ?>">Mở quản trị</a></td><td><a href="<?= e($public) ?>" target="_blank" rel="noopener">Xem công khai</a></td></tr><?php endforeach;?></table></div><?php endif;admin_footer();
+
+$view = filter_input(INPUT_GET, 'view') ?? '';
+$root = dirname(__DIR__);
+$mediaKinds = ['image'=>['Hình ảnh','gallery'], 'video'=>['Video','videos'], 'audio'=>['Âm thanh','audio']];
+$kind = filter_input(INPUT_GET, 'kind') ?? 'image';
+if (!isset($mediaKinds[$kind])) $kind = 'image';
+
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    admin_verify_csrf();
+    // Retain the existing banner form and its field validation.
+    $title = trim((string)($_POST['title'] ?? ''));
+    $domain = trim((string)($_POST['domain'] ?? ''));
+    if ($title !== '' && mb_strlen($title) <= 100 && $domain !== '' && mb_strlen($domain) <= 80) {
+        setting_set('public_banner_title', $title);
+        setting_set('public_banner_domain', $domain);
+        audit('cai_dat', 'public_banner');
+        $msg = 'Đã lưu banner chung.';
+    } else {
+        $msg = 'Tên hoặc dòng phụ không hợp lệ.';
+    }
+}
+[$title, $active] = match ($view) {
+    'map' => ['Bản đồ số và liên kết bài học','map_data'],
+    'media' => $mediaKinds[$kind],
+    'brand' => ['Banner chung','banner'],
+    default => ['Đối chiếu website','sync'],
+};
+admin_header($title, $active);
+flash($msg ?? null);
+?>
+<?php if ($view === 'brand'): ?>
+    <form class="panel" method="post">
+        <?= admin_csrf_field() ?>
+        <h2>Banner dùng chung</h2>
+        <img src="/assets/img/brand-gddp-transparent.webp?v=4" alt="Logo hiện tại" width="100">
+        <div class="form-grid">
+            <label class="f">Tên hiển thị
+                <input class="txt" name="title" maxlength="100" required value="<?= e(setting('public_banner_title','HỌC LIỆU SỐ GIÁO DỤC ĐỊA PHƯƠNG')) ?>">
+            </label>
+            <label class="f">Dòng phụ
+                <input class="txt" name="domain" maxlength="80" required value="<?= e(setting('public_banner_domain','giaoducdiaphuong.com')) ?>">
+            </label>
+        </div>
+        <button class="btn">Lưu banner</button>
+    </form>
+<?php elseif ($view === 'map'): ?>
+    <?php require __DIR__.'/_map-overview.php'; ?>
+<?php elseif ($view === 'media'): ?>
+    <?php require __DIR__.'/_collection.php'; ?>
+<?php else: ?>
+    <?php $groups = admin_navigation($U['role']); ?>
+    <div class="workspace-cards">
+    <?php foreach (gddp_public_navigation() as [$label, $url]): ?>
+        <section class="panel">
+            <h2><?= e($label) ?></h2>
+            <a href="<?= e($url) ?>">Mở trang công khai</a>
+            <ul>
+                <?php foreach ($groups[$label] ?? [] as [, $name, $href]): ?>
+                    <li><a href="<?= e($href) ?>"><?= e($name) ?></a></li>
+                <?php endforeach; ?>
+            </ul>
+        </section>
+    <?php endforeach; ?>
+    </div>
+<?php endif; admin_footer(); ?>

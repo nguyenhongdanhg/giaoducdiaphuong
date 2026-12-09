@@ -4,7 +4,7 @@ require_role(['admin','bien_tap','kiem_duyet']);
 require_once __DIR__.'/../inc/digital_lessons.php';
 require_once __DIR__.'/../inc/public_lesson_edits.php';
 
-$key = (string)($_GET['lesson'] ?? '');
+$key = filter_input(INPUT_GET, 'lesson') ?? '';
 $entry = digital_lesson($key);
 $source = $entry ? gddp_lesson_source($key) : null;
 if (!$source) {
@@ -72,6 +72,7 @@ $row = gddp_lesson_edit_row($key);
 $current = ($row['source_hash'] ?? null) === $source['hash'];
 $published = $current ? json_decode($row['published'] ?? '{}',true) : [];
 $draft = $current && isset($row['draft']) ? json_decode($row['draft'],true) : null;
+$materials = ($_GET['view'] ?? '') === 'materials';
 $field = (string)($_GET['field'] ?? (isset($_GET['edit']) && $canEdit ? array_key_first($fields) : ''));
 admin_header('Biên tập học liệu công khai','public_lessons');
 flash($error,true);
@@ -81,8 +82,16 @@ flash(['save'=>'Đã lưu bản nháp.','publish'=>'Đã xuất bản nội dung
   <h2><?= e($entry['title']) ?></h2>
   <p><a href="public-lessons.php?grade=<?= (int)$entry['grade'] ?>">Danh mục học liệu</a>
   · <a href="/bai-hoc.php?lesson=<?= rawurlencode($key) ?>">Mở bài công khai</a></p>
+  <nav class="workspace-tabs" aria-label="Nội dung bài học">
+    <a class="btn gray sm" href="<?= e($page) ?>"<?= !$materials ? ' aria-current="page"' : '' ?>>Văn bản và bản nháp</a>
+    <a class="btn gray sm" href="<?= e($page.'&view=materials') ?>"<?= $materials ? ' aria-current="page"' : '' ?>>Hình ảnh, bảng và bài tập</a>
+  </nav>
+  <p><strong>Nguồn</strong> · <?= e(implode(', ', $entry['source_units'])) ?>
+    · <a href="editorial-corpus.php?grade=<?= (int)$entry['grade'] ?>&amp;group=<?= rawurlencode($entry['group']) ?>">Đối chiếu sách nguồn</a></p>
+  <p><strong>Đang công khai</strong> · <?= $current && $row['published'] !== null ? 'Văn bản đã xuất bản kết hợp với học liệu nguồn' : 'Nội dung nguồn' ?>
+  <br><strong>Bản nháp</strong> · <?= $draft !== null ? 'Có bản nháp văn bản' : 'Chưa có bản nháp hiện hành' ?></p>
   <?php if ($row && !$current): ?><p>Tệp nguồn đã cập nhật. Website đang dùng phiên bản nguồn mới. Bản nháp mới sẽ dựa trên phiên bản này.</p><?php endif; ?>
-  <?php if ($canPublish && $draft !== null): ?>
+  <?php if (!$materials && $canPublish && $draft !== null): ?>
   <form method="post">
     <?= admin_csrf_field() ?>
     <input type="hidden" name="revision" value="<?= (int)$row['revision'] ?>">
@@ -91,6 +100,13 @@ flash(['save'=>'Đã lưu bản nháp.','publish'=>'Đã xuất bản nội dung
   </form>
   <?php endif; ?>
 </section>
+<?php
+if ($materials) {
+    require __DIR__.'/_lesson-materials.php';
+    admin_footer();
+    return;
+}
+?>
 <?php if ($canEdit && array_key_exists($field,$fields)): ?>
 <form method="post" class="panel">
   <?= admin_csrf_field() ?>
@@ -103,9 +119,9 @@ flash(['save'=>'Đã lưu bản nháp.','publish'=>'Đã xuất bản nội dung
   <a href="<?= e($page) ?>">Quay lại</a>
 </form>
 <?php endif; ?>
-<section class="panel">
+<section class="panel workspace-table">
   <table class="list">
-    <thead><tr><th>Mục</th><th>Đang công khai</th><?php if ($draft !== null): ?><th>Bản nháp</th><?php endif; ?><?php if ($canEdit): ?><th>Thao tác</th><?php endif; ?></tr></thead>
+    <thead><tr><th>Mục</th><th>Nội dung nguồn</th><th>Đang công khai</th><?php if ($draft !== null): ?><th>Bản nháp</th><?php endif; ?><?php if ($canEdit): ?><th>Thao tác</th><?php endif; ?></tr></thead>
     <tbody>
     <?php foreach ($fields as $name=>$original):
         $parts = explode(':',$name);
@@ -114,8 +130,8 @@ flash(['save'=>'Đã lưu bản nháp.','publish'=>'Đã xuất bản nội dung
         $live = $published[$name] ?? $original;
         $pending = $draft[$name] ?? $original;
     ?>
-    <tr><th scope="row"><?= e($label) ?></th><td><?= nl2br(e($live)) ?></td>
-    <?php if ($draft !== null): ?><td><?= $pending === $live ? '—' : nl2br(e($pending)) ?></td><?php endif; ?>
+    <tr><th scope="row"><?= e($label) ?></th><td><?= nl2br(e($original)) ?></td><td><?= nl2br(e($live)) ?></td>
+    <?php if ($draft !== null): ?><td><?= $pending === $live ? 'Giống bản công khai' : nl2br(e($pending)) ?></td><?php endif; ?>
     <?php if ($canEdit): ?><td><a class="btn gray sm" href="<?= e($page.'&field='.rawurlencode($name).'#lesson-text') ?>">Sửa đoạn</a></td><?php endif; ?></tr>
     <?php endforeach; ?>
     </tbody>

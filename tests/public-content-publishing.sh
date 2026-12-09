@@ -28,6 +28,14 @@ curl -fsS -b PHPSESSID=gddp-test-editor "$base/admin/public-lessons.php?grade=12
 grep -Fq 'public-lesson-edit.php?lesson=l12-bdkh&amp;edit=1#lesson-text' "$work/list"
 curl -fsS -b PHPSESSID=gddp-test-editor "$admin&edit=1" >"$work/editor"
 grep -Fq 'id="lesson-text"' "$work/editor"
+grep -Fq 'Nội dung nguồn' "$work/editor"
+curl -fsS -b PHPSESSID=gddp-test-editor "$admin&view=materials" >"$work/materials"
+grep -Fq 'Bảng biểu (2)' "$work/materials"
+grep -Fq 'Luyện tập trong bài' "$work/materials"
+grep -Fq 'Chơi mà học' "$work/materials"
+curl -fsS -b PHPSESSID=gddp-test-editor "$base/admin/public-tools.php?view=games&grade=12" >"$work/games"
+grep -Fq '/choi-tro.php?tro=doors&amp;lop=12' "$work/games"
+[[ $(curl -sS -o /dev/null -w '%{http_code}' -b PHPSESSID=gddp-test-editor "$base/admin/site-sync.php?view=media") == 403 ]]
 curl -fsS -b PHPSESSID=gddp-test-editor "$base/admin/public-lessons.php?grade=1" >"$work/grade-one"
 if grep -Fq 'lesson=l12-bdkh' "$work/grade-one"; then
   echo 'The class filter returned a lesson from the wrong grade' >&2
@@ -45,6 +53,9 @@ post() {
 
 [[ $(post admin wrong-token 0 save) == 403 ]]
 [[ $(post editor fixture-token 0 save) == 303 ]]
+curl -fsS -b PHPSESSID=gddp-test-editor "$base/admin/public-lessons.php?grade=12&state=draft" >"$work/catalog-draft"
+grep -Fq '1 bài học · 1 chủ đề' "$work/catalog-draft"
+grep -Fq 'Có bản nháp hiện hành' "$work/catalog-draft"
 curl -fsS -b PHPSESSID=gddp-test-admin "$admin" | grep -F "$marker" > "$work/draft"
 curl -fsS "$public" >"$work/before"
 grep -Fq 'id="publicLessonData"' "$work/before"
@@ -54,6 +65,9 @@ if grep -Fq "$marker" "$work/before"; then
 fi
 [[ $(post editor fixture-token 1 publish) == 403 ]]
 [[ $(post admin fixture-token 1 publish) == 303 ]]
+curl -fsS -b PHPSESSID=gddp-test-editor "$base/admin/public-lessons.php?grade=12&state=published" >"$work/catalog-published"
+grep -Fq '1 bài học · 1 chủ đề' "$work/catalog-published"
+grep -Fq 'Có văn bản đã xuất bản' "$work/catalog-published"
 curl -fsS "$public" >"$work/after"
 grep -Fq "$marker" "$work/after"
 echo 'MySQL draft, role enforcement and public publishing verified.'

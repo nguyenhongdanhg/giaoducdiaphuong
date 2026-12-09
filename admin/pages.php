@@ -4,8 +4,10 @@ require_role(['admin','bien_tap','kiem_duyet']);
 if ($_SERVER['REQUEST_METHOD'] === 'POST') admin_verify_csrf();
 
 $msg = null; $err = null;
-$books = db()->query("SELECT id,title FROM books ORDER BY title")->fetchAll();
+$books = db()->query("SELECT id,title,status FROM books ORDER BY title")->fetchAll();
 $bookId = (int)($_GET['book'] ?? ($_POST['book_id'] ?? 0));
+$bookStatus = array_column($books, 'status', 'id')[$bookId] ?? null;
+$bookInReader = in_array($bookStatus, [STATUS_APPROVED, STATUS_PUBLISHED], true);
 
 // Reorder the complete book inside one transaction, with membership checks.
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['reorder'])) {
@@ -228,6 +230,13 @@ try { $mediaAll = db()->query("SELECT id,url,type,caption FROM media ORDER BY id
 <?php if ($bookId): ?>
 <div class="panel">
   <h2><?= $editPage ? '✏️ Sửa bài #'.(int)$editPage['page_no'] : '➕ Thêm bài mới' ?></h2>
+  <?php if ($bookStatus !== null): ?>
+    <p class="help"><?= $bookInReader
+      ? 'Sách đang mở trong trình đọc. Nội dung lưu vào sách có thể xuất hiện ngay trên website.'
+      : 'Sách đang biên tập. Dùng chế độ xem trước để kiểm tra nội dung đã lưu.' ?>
+      <a href="/doc.php?book=<?= $bookId ?><?= $bookInReader ? '' : '&amp;preview=1' ?>"><?= $bookInReader ? 'Mở trình đọc' : 'Xem trước sách' ?></a>
+    </p>
+  <?php endif; ?>
   <form method="post" id="pageForm">
     <?= admin_csrf_field() ?>
     <input type="hidden" name="block_count" value="0">
