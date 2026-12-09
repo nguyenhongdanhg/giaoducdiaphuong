@@ -56,3 +56,17 @@ function learning_answer_payload(array $input): string {
 }
 
 function learning_note_label(string $key,string $id): string {foreach(learning_data($key)['sections'] as $section)foreach($section['blocks'] as $b)if(isset($b['id'])&&str_starts_with($id,$b['id']))return mb_substr((string)($b['text']??$section['title']),0,180);return 'Câu trả lời trong bài học';}
+
+/** Public demo account is isolated from official classes; never overwrite an existing account. */
+function learning_demo_prepare(): void {
+ $pdo=db();$lock=$pdo->query("SELECT GET_LOCK('gddp_learning_demo_v1',5)")->fetchColumn();if((int)$lock!==1)throw new RuntimeException('Hệ thống thử nghiệm đang bận.');
+ try {
+ $pdo->beginTransaction();
+ $q=$pdo->prepare('SELECT a.*,c.name AS class_name FROM learning_accounts a LEFT JOIN learning_classes c ON c.id=a.class_id WHERE a.username=?');$q->execute(['hocsinh']);$a=$q->fetch();
+ if($a){if($a['role']!=='student'||$a['class_name']!=='Lớp 12 - Trải nghiệm công khai'||$a['full_name']!=='Học sinh thử nghiệm'){$pdo->rollBack();return;} $class=(int)$a['class_id'];}
+ else{$pdo->prepare('INSERT INTO learning_classes(name,grade) VALUES(?,12)')->execute(['Lớp 12 - Trải nghiệm công khai']);$class=(int)$pdo->lastInsertId();$pdo->prepare("INSERT INTO learning_accounts(username,password_hash,full_name,role,class_id) VALUES(?,?,?,'student',?)")->execute(['hocsinh',password_hash('123456',PASSWORD_DEFAULT),'Học sinh thử nghiệm',$class]);}
+ $insert=$pdo->prepare('INSERT IGNORE INTO learning_assignments(class_id,lesson_key,title,rubric) VALUES(?,?,?,?)');
+ foreach(digital_lessons() as $lesson){if((int)$lesson['grade']!==12||!digital_lesson($lesson['key']))continue;$insert->execute([$class,$lesson['key'],mb_substr($lesson['title'],0,200),'Bài nộp thử nghiệm; không dùng để đánh giá chính thức.']);}
+ $pdo->commit();
+ }catch(Throwable $e){if($pdo->inTransaction())$pdo->rollBack();throw new RuntimeException('Chưa khởi tạo được lớp thử nghiệm.');}finally{$pdo->query("SELECT RELEASE_LOCK('gddp_learning_demo_v1')");}
+}
