@@ -73,6 +73,95 @@ function lesson_play_question(array $raw, string $asset): ?array
     return $q;
 }
 
+function lesson_play_review_questions(array $sections, string $baseUrl, array $practice = []): array
+{
+    $candidates = [];
+    $seen = [];
+    foreach ($sections as $section) {
+        $sectionId = $section['id'] ?? '';
+        if ($sectionId === '' || in_array($sectionId, [
+            'muctieu', 'muc-tieu', 'khoidong', 'khoi-dong', 'mo-dau',
+            'luyentap', 'luyen-tap', 'thuc-hanh', 'vandung', 'van-dung',
+            'dulieu', 'du-lieu', 'nguon', 'tai-lieu', 'media',
+        ], true)) continue;
+        foreach ($section['blocks'] ?? [] as $block) {
+            $source = $block['source'] ?? '';
+            if (!in_array($block['type'] ?? '', ['p', 'P'], true) || !is_string($source) || trim($source) === '') continue;
+            $text = preg_replace('/\s+/u', ' ', trim($block['text'] ?? ''));
+            $sentences = preg_split('/(?<=[.!?]) +(?=\p{Lu})/u', $text ?? '') ?: [];
+            foreach ($sentences as $sentence) {
+                if (!preg_match('/^\p{Lu}[^!?]+\.$/uD', $sentence)
+                    || preg_match('/[\[\]<>]|^(?:Lưu ý|Cần|Không|Hãy|Tránh|Đọc|Quan sát)\b/u', $sentence)) continue;
+                $words = explode(' ', $sentence);
+                if (count($words) < 7 || count($words) > 38) continue;
+                $definition = '/\b(?:gồm|là|có|diễn ra|dùng để|gắn với|được gọi là|thuộc|làm bằng|nằm ở|nằm trên|bắt nguồn từ|nhằm|như) ([^,:;().“”]{6,68})(?=[,.;])/u';
+                $placeOrName = '/ (?=\p{Lu})(\p{Lu}[\p{L}\p{M}]+(?: \p{Lu}[\p{L}\p{M}]+){1,4})(?=[ .,;])/u';
+                $end = '/(?:^| )([\p{L}\p{N}]+(?: [\p{L}\p{N}]+){2,4})\.$/u';
+                if (!preg_match($definition, $sentence, $match, PREG_OFFSET_CAPTURE)
+                    && !preg_match($placeOrName, $sentence, $match, PREG_OFFSET_CAPTURE)
+                    && !preg_match($end, $sentence, $match, PREG_OFFSET_CAPTURE)) continue;
+                [$phrase, $offset] = $match[1];
+                $phraseWords = count(explode(' ', $phrase));
+                if ($phraseWords < 2 || $phraseWords > 9 || $offset < 12
+                    || !preg_match('/^\p{L}.*[\p{L}\p{N}]$/uD', $phrase)
+                    || preg_match('/^(?:không|thể|thêm|nhiều|ít|những|các|một số|một vài)\b/u', $phrase)) continue;
+                $normalized = mb_strtolower($phrase, 'UTF-8');
+                if (isset($seen[$normalized])) continue;
+                $seen[$normalized] = true;
+                $candidates[] = [
+                    'phrase'=>$phrase, 'sentence'=>$sentence, 'before'=>substr($sentence, 0, $offset),
+                    'after'=>substr($sentence, $offset + strlen($phrase)), 'source'=>$source,
+                    'section'=>$sectionId, 'size'=>$phraseWords,
+                ];
+                if (count($candidates) === 48) break 3;
+            }
+        }
+    }
+    $questions = [];
+    $usedStems = [];
+    $practiceOptions = [];
+    foreach ($practice as $question) {
+        if (!is_array($question) || ($question['type'] ?? '') !== 'single') continue;
+        foreach ($question['options'] as $option) {
+            if (preg_match('/^\p{L}[\p{L}\p{N}]{1,25}(?: [\p{L}\p{N}]{1,25}){1,8}$/uD', $option)) $practiceOptions[] = $option;
+        }
+    }
+    foreach ($candidates as $candidate) {
+        $stem = $candidate['before'];
+        if (isset($usedStems[$stem])) continue;
+        $options = [$candidate['phrase']];
+        $alternatives = $candidates;
+        usort($alternatives, fn($a, $b) => abs($a['size'] - $candidate['size']) <=> abs($b['size'] - $candidate['size']));
+        foreach ($alternatives as $other) {
+            if ($other['before'] === $stem || mb_stripos($candidate['sentence'], $other['phrase'], 0, 'UTF-8') !== false
+                || mb_stripos($other['phrase'], $candidate['phrase'], 0, 'UTF-8') !== false) continue;
+            $options[] = $other['phrase'];
+            if (count($options) === 4) break;
+        }
+        if (count($options) < 3) {
+            foreach ($practiceOptions as $option) {
+                if (mb_stripos($candidate['sentence'], $option, 0, 'UTF-8') !== false
+                    || mb_stripos($option, $candidate['phrase'], 0, 'UTF-8') !== false
+                    || in_array(mb_strtolower($option, 'UTF-8'), array_map('mb_strtolower', $options), true)) continue;
+                $options[] = $option;
+                if (count($options) === 3) break;
+            }
+        }
+        if (count($options) < 2) continue;
+        $answer = count($questions) % count($options);
+        $options[0] = $options[$answer];
+        $options[$answer] = $candidate['phrase'];
+        $questions[] = [
+            'type'=>'single', 'prompt'=>'Theo đúng đoạn học liệu, cụm từ nào điền vào chỗ trống? “'.$stem.'[…]'.$candidate['after'].'”',
+            'options'=>$options, 'answer'=>$answer, 'explain'=>$candidate['sentence'],
+            'source'=>$candidate['source'], 'reviewUrl'=>$baseUrl.'#'.rawurlencode($candidate['section']),
+        ];
+        $usedStems[$stem] = true;
+        if (count($questions) === 8) break;
+    }
+    return $questions;
+}
+
 function lesson_play_lessons(int $grade): array
 {
     $extra = json_decode(file_get_contents(__DIR__.'/lesson-play-extra.json'), true, 512, JSON_THROW_ON_ERROR);
@@ -111,6 +200,7 @@ function lesson_play_lessons(int $grade): array
                 }
             }
         }
+        $questions = array_merge($questions, lesson_play_review_questions($lesson['sections'] ?? [], $baseUrl, $questions));
         if (!$questions) continue;
         $result[] = [
             'key'=>$key, 'title'=>$entry['title'],
