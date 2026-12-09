@@ -8,13 +8,54 @@ function lesson_speech_key(): string {
     return lesson_speech_setting('GDDP_GEMINI_TTS_API_KEY');
 }
 
-function lesson_speech_parts(array $lesson): array {
-    $blocks = [$lesson['title'] ?? ''];
-    foreach ($lesson['sections'] ?? [] as $section) {
-        foreach ($section['blocks'] ?? [] as $block) {
-            if (in_array($block['type'] ?? '', ['p', 'P', 'B'], true)) $blocks[] = $block['text'] ?? '';
+function lesson_speech_parts(array $lesson, array $extraReading = []): array {
+    $blocks = [$lesson['title'] ?? '', $lesson['subtitle'] ?? ''];
+    $practice = [];
+    foreach ($lesson['practice'] ?? [] as $question) {
+        $practice[] = $question['q'] ?? '';
+        foreach (['options','items','choices'] as $field) {
+            foreach ($question[$field] ?? [] as $item) $practice[] = $item;
         }
     }
+    if ($practice) array_unshift($practice, 'Luyện tập');
+    foreach ($lesson['sections'] ?? [] as $section) {
+        if (($section['id'] ?? '') === 'van-dung' && $practice) {
+            $blocks = array_merge($blocks, $practice);
+            $practice = [];
+        }
+        $blocks[] = $section['title'] ?? '';
+        foreach ($section['blocks'] ?? [] as $block) {
+            $blocks[] = $block['title'] ?? '';
+            $blocks[] = $block['text'] ?? '';
+            if (($block['type'] ?? '') === 'gallery') {
+                foreach ($block['items'] ?? [] as $image) $blocks[] = $image['caption'] ?? '';
+            }
+            if (($block['type'] ?? '') === 'place_cards') {
+                foreach ($block['items'] ?? [] as $place) {
+                    $blocks[] = $place['name'] ?? '';
+                    $blocks[] = $place['locality'] ?? '';
+                }
+            }
+            if (($block['type'] ?? '') === 'table') {
+                foreach (array_merge([$block['head'] ?? []], $block['rows'] ?? []) as $row) {
+                    $blocks[] = implode(', ', array_map('strval', $row));
+                }
+            }
+        }
+    }
+    $blocks = array_merge($blocks, $practice);
+    if ($extraReading) $blocks[] = 'Tìm hiểu thêm';
+    foreach ($extraReading as $extra) {
+        $blocks[] = $extra['title'] ?? '';
+        $blocks[] = $extra['text'] ?? '';
+        $blocks[] = $extra['question'] ?? '';
+    }
+    if (!empty($lesson['assignment']['prompt'])) {
+        $blocks[] = 'Bài nộp cho giáo viên';
+        $blocks[] = $lesson['assignment']['title'] ?? '';
+        $blocks[] = $lesson['assignment']['prompt'];
+    }
+
     $parts = [];
     $part = '';
     $limit = 1500;
