@@ -26,7 +26,7 @@ function offline_source($source): string {
 function offline_media(string $url, string $caption, string $asset, int &$remaining): string {
     if ($url === '') return '';
     $path = str_starts_with($url, '/') || preg_match('~^https?://~i', $url) ? $url : $asset.$url;
-    $mimes = ['jpg'=>'image/jpeg','jpeg'=>'image/jpeg','png'=>'image/png','webp'=>'image/webp','gif'=>'image/gif',
+    $mimes = ['jpg'=>'image/jpeg','jpeg'=>'image/jpeg','png'=>'image/png','webp'=>'image/webp','gif'=>'image/gif','svg'=>'image/svg+xml',
         'mp3'=>'audio/mpeg','ogg'=>'audio/ogg','wav'=>'audio/wav','mp4'=>'video/mp4','webm'=>'video/webm'];
     $mapped = parse_url($path, PHP_URL_PATH);
     if (is_string($mapped) && str_starts_with($path, '/') && preg_match('~^/(assets|hoclieu)/[A-Za-z0-9_./-]+$~D', $mapped)

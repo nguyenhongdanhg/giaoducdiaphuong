@@ -7,6 +7,10 @@ function generated_text($value, int $limit): string {
     return is_string($value) ? trim(mb_substr($value, 0, $limit, 'UTF-8')) : '';
 }
 
+function generated_grade_label(int $grade): string {
+    return $grade === 0 ? 'Tất cả các lớp' : 'Lớp '.$grade;
+}
+
 function generated_parse(array $response, array $local = [], bool $requireWeb = true): array {
     $parts = [];
     $webSources = [];
@@ -82,17 +86,24 @@ function generated_parse(array $response, array $local = [], bool $requireWeb = 
             $lesson['practice'][] = ['q'=>$question, 'options'=>$options, 'correct'=>$answer, 'explain'=>$explain];
         }
     }
-    foreach (['title','opening','activity','application','assignment','objectives','knowledge','practice'] as $field) {
-        if ($lesson[$field]) continue;
+    $complete = $lesson['title'] && $lesson['opening'] && $lesson['activity'] && $lesson['application'] && $lesson['assignment']
+        && count($lesson['objectives']) >= 2 && count($lesson['knowledge']) >= 2 && count($lesson['practice']) >= 3;
+    if (!$complete) {
         if (!$requireWeb) return [];
         throw new RuntimeException('Nguồn hoặc nội dung chưa đủ để tạo bài hoàn chỉnh. Hãy thử một chủ đề cụ thể hơn.');
     }
+    $localImages = [];
     foreach (array_keys($usedLocal) as $ref) {
-        foreach ($local[$ref]['images'] ?? [] as $image) $lesson['images'][$image['url']] = $image + ['source_url'=>$local[$ref]['url']];
+        foreach ($local[$ref]['images'] ?? [] as $index=>$image) {
+            $localImages[$ref.'-I'.($index+1)] = $image + ['source_url'=>$local[$ref]['url'], 'source_title'=>$local[$ref]['title']];
+        }
     }
-    if ($requireWeb && !$lesson['images']) {
-        foreach (array_slice((array)($json['image_refs'] ?? []), 0, 3) as $ref) {
-            if (!is_string($ref) || !isset($webSources[$ref])) continue;
+    foreach (array_slice((array)($json['image_refs'] ?? []), 0, 4) as $ref) {
+        if (!is_string($ref)) continue;
+        if (isset($localImages[$ref])) {
+            $image = $localImages[$ref];
+            $lesson['images'][$image['url']] = $image;
+        } elseif ($requireWeb && isset($webSources[$ref])) {
             $url = parse_url($ref);
             if (($url['host'] ?? '') !== 'commons.wikimedia.org' || !str_starts_with($url['path'] ?? '', '/wiki/File:')) continue;
             $name = rawurldecode(substr($url['path'], strlen('/wiki/File:')));
@@ -101,6 +112,12 @@ function generated_parse(array $response, array $local = [], bool $requireWeb = 
             $lesson['images'][$imageUrl] = ['url'=>$imageUrl, 'caption'=>str_replace('_', ' ', pathinfo($name, PATHINFO_FILENAME)),
                 'credit'=>'Wikimedia Commons · Xem tác giả và giấy phép', 'source_url'=>$ref];
             $lesson['sources'][$ref] = $webSources[$ref];
+        }
+    }
+    if (!$lesson['images']) {
+        foreach (array_keys($usedLocal) as $ref) {
+            $image = $localImages[$ref.'-I1'] ?? null;
+            if ($image) $lesson['images'][$image['url']] = $image;
         }
     }
     $lesson['images'] = array_values(array_slice($lesson['images'], 0, 4));
@@ -127,20 +144,22 @@ function generated_images(array $lesson, bool $offline): string {
         if ($offline) {
             $media = str_starts_with($url, '/') ? offline_media($url, $caption, '', $remaining) : '<p>'.offline_link($image['source_url'], $caption.' · Mở ảnh khi có mạng').'</p>';
         } else {
-            $media = '<img src="'.offline_text($url).'" alt="'.offline_text($caption).'" loading="lazy" referrerpolicy="no-referrer"><p>'.offline_text($caption).'</p>';
+            $media = '<figure><img src="'.offline_text($url).'" alt="'.offline_text($caption).'" loading="lazy" referrerpolicy="no-referrer"><figcaption>'.offline_text($caption).'</figcaption></figure>';
         }
-        $body .= '<article class="generated-figure">'.$media.generated_note([$image['source_url']=>$image['credit']]).'</article>';
+        $citation = isset($image['source_title']) ? $image['source_title'].' · '.$image['credit'] : $image['credit'];
+        $body .= '<article class="generated-figure">'.$media.generated_note([$image['source_url']=>$citation]).'</article>';
     }
     if ($body !== '') return '<div class="generated-gallery">'.$body.'</div>';
     $headings = array_column($lesson['knowledge'], 'heading');
-    return '<figure class="generated-outline" aria-label="Sơ đồ tóm tắt chủ đề"><figcaption>Sơ đồ tóm tắt chủ đề</figcaption>'
+    return '<p class="sl-source off-source">Chưa có ảnh minh họa có nguồn phù hợp cho bài này.</p>'
+        .'<figure class="generated-outline" aria-label="Sơ đồ tóm tắt chủ đề"><figcaption>Sơ đồ tóm tắt chủ đề</figcaption>'
         .'<strong>'.offline_text($lesson['title']).'</strong>'.offline_list($headings).'</figure>';
 }
 
 function generated_stages(array $lesson, bool $offline): array {
     $config = json_decode(file_get_contents(__DIR__.'/lessons/presentation.json'), true, 512, JSON_THROW_ON_ERROR);
     $grade = (int)($lesson['grade'] ?? 6);
-    $profile = $grade <= 2 ? 'early_primary' : ($grade <= 5 ? 'primary' : 'secondary');
+    $profile = $grade >= 1 && $grade <= 2 ? 'early_primary' : ($grade >= 3 && $grade <= 5 ? 'primary' : 'secondary');
     $stages = $config['stages'];
     foreach ($config['profiles'][$profile]['stage_labels'] as $id=>$label) $stages[$id]['label'] = $label;
     $knowledge = '';

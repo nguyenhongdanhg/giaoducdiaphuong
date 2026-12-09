@@ -11,21 +11,24 @@ $_SESSION['ai_csrf'] ??= bin2hex(random_bytes(32));
 $csrf = $_SESSION['ai_csrf'];
 $topic = is_string($_POST['topic'] ?? null) ? trim($_POST['topic']) : '';
 $focus = is_string($_POST['focus'] ?? null) ? trim($_POST['focus']) : '';
-$grade = is_string($_POST['grade'] ?? null) ? (int)$_POST['grade'] : 0;
+$gradeInput = $_POST['grade'] ?? '0';
+$grade = is_string($gradeInput) && preg_match('/^(?:[0-9]|1[0-2])$/D', $gradeInput) ? (int)$gradeInput : -1;
 $id = is_string($_GET['id'] ?? null) && preg_match('/^[a-f0-9]{24}$/D', $_GET['id']) ? $_GET['id'] : '';
 $result = $_SESSION['generated_lessons'][$id] ?? null;
 $error = '';
 
 if (($_GET['offline'] ?? '') === '1') {
     if (!$result) { http_response_code(404); exit('Không tìm thấy bài tự tạo trong phiên này.'); }
-    offline_send('bai-hoc-tu-tao.html', offline_document($result['title'], generated_body($result), 'Bản dự thảo tự tạo · Lớp '.$result['grade'], generated_styles()));
+    offline_send('bai-hoc-tu-tao.html', offline_document($result['title'], generated_body($result),
+        'Bản dự thảo tự tạo · '.generated_grade_label((int)$result['grade']), generated_styles()));
     exit;
 }
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     try {
         if (!is_string($_POST['csrf'] ?? null) || !hash_equals($csrf, $_POST['csrf'])) throw new RuntimeException('Phiên đã hết hạn. Hãy tải lại trang.');
-        if (mb_strlen($topic) < 3 || mb_strlen($topic) > 240 || $grade < 1 || $grade > 12) throw new RuntimeException('Nhập chủ đề từ 3 đến 240 ký tự và chọn khối lớp.');
+        if (mb_strlen($topic) < 3 || mb_strlen($topic) > 240) throw new RuntimeException('Nhập chủ đề từ 3 đến 240 ký tự.');
+        if ($grade < 0) throw new RuntimeException('Chọn Tất cả các lớp hoặc một lớp từ 1 đến 12.');
         if (time() - (int)($_SESSION['ai_last'] ?? 0) < 10) throw new RuntimeException('Vui lòng đợi 10 giây trước khi tạo lại.');
         if (mb_strlen($focus) > 500) throw new RuntimeException('Yêu cầu bổ sung tối đa 500 ký tự.');
         $settings = ai_settings();
@@ -79,24 +82,24 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <div class="builder-guide" id="topic-help">
 <strong>Cách nhập để bài sát yêu cầu</strong>
 <ol><li>Ghi rõ đối tượng và phạm vi. Ví dụ “Nghề dệt thổ cẩm của người Mông ở Tuyên Quang”.</li>
-<li>Chọn lớp để AI điều chỉnh cách giải thích, độ khó của bài tập và nhiệm vụ vận dụng.</li>
+<li>Mặc định là <strong>Tất cả các lớp</strong>. AI đối chiếu các bài cùng chủ đề từ lớp 1 đến lớp 12. Chọn một lớp nếu muốn điều chỉnh cách giải thích và độ khó cho lớp đó.</li>
 <li>Ở ô yêu cầu bổ sung, ghi điều muốn học sinh làm được hoặc nội dung cần nhấn mạnh.</li></ol>
 <div class="builder-examples" aria-label="Chủ đề mẫu">
-<button type="button" data-topic="Nghề dệt thổ cẩm của người Mông ở Tuyên Quang" data-grade="6" data-focus="Nhận biết nguyên liệu, quy trình dệt và ý nghĩa của nghề truyền thống.">Nghề dệt thổ cẩm</button>
-<button type="button" data-topic="Di tích lịch sử Tân Trào" data-grade="4" data-focus="Giúp học sinh giới thiệu một địa điểm và nêu cách giữ gìn di tích.">Di tích Tân Trào</button>
-<button type="button" data-topic="Ứng phó với biến đổi khí hậu ở Tuyên Quang" data-grade="12" data-focus="Liên hệ thiên tai tại địa phương và lập một phương án ứng phó.">Biến đổi khí hậu</button>
+<button type="button" data-topic="Nghề dệt thổ cẩm của người Mông ở Tuyên Quang" data-focus="Nhận biết nguyên liệu, quy trình dệt và ý nghĩa của nghề truyền thống.">Nghề dệt thổ cẩm</button>
+<button type="button" data-topic="Di tích lịch sử Tân Trào" data-focus="Giúp học sinh giới thiệu một địa điểm và nêu cách giữ gìn di tích.">Di tích Tân Trào</button>
+<button type="button" data-topic="Ứng phó với biến đổi khí hậu ở Tuyên Quang" data-focus="Liên hệ thiên tai tại địa phương và lập một phương án ứng phó.">Biến đổi khí hậu</button>
 </div></div>
 <?php if($error !== ''): ?><p class="builder-error" role="alert"><?= e($error) ?></p><?php endif; ?>
 <form method="post" action="/tao-bai-hoc.php" id="builder-form">
 <input type="hidden" name="csrf" value="<?= e($csrf) ?>">
 <label for="topic">Chủ đề</label><input id="topic" name="topic" type="text" minlength="3" maxlength="240" required aria-describedby="topic-help" placeholder="Ví dụ: Nghề dệt thổ cẩm của người Mông ở Tuyên Quang" value="<?= e(mb_substr($topic, 0, 240, 'UTF-8')) ?>">
-<label for="grade">Khối lớp</label><select id="grade" name="grade" required><option value="">Chọn lớp</option><?php for($i=1;$i<=12;$i++): ?><option value="<?= $i ?>"<?= $grade===$i?' selected':'' ?>>Lớp <?= $i ?></option><?php endfor; ?></select>
+<label for="grade">Khối lớp</label><select id="grade" name="grade" required><option value="0"<?= $grade <= 0 ? ' selected' : '' ?>>Tất cả các lớp</option><?php for($i=1;$i<=12;$i++): ?><option value="<?= $i ?>"<?= $grade===$i?' selected':'' ?>>Lớp <?= $i ?></option><?php endfor; ?></select>
 <label for="focus">Yêu cầu bổ sung <span class="builder-note">(không bắt buộc)</span></label><textarea id="focus" name="focus" rows="2" maxlength="500" placeholder="Ví dụ: Giải thích quy trình dệt bằng từ ngữ dễ hiểu và cho học sinh so sánh hai sản phẩm."><?= e(mb_substr($focus, 0, 500, 'UTF-8')) ?></textarea>
 <button type="submit" class="builder-action">Tạo bài học</button>
 <p class="builder-note">Chủ đề và yêu cầu bổ sung được gửi đến OpenAI để biên soạn. Không nhập thông tin cá nhân. Kiểm tra nguồn trước khi dùng bài dự thảo để dạy học.</p>
 </form></section>
 <?php if($result): ?><article class="lesson-result">
-<section class="sl-hero"><div><span class="sl-eyebrow">BẢN DỰ THẢO TỰ TẠO · LỚP <?= (int)$result['grade'] ?></span><h1><?= e($result['title']) ?></h1>
+<section class="sl-hero"><div><span class="sl-eyebrow">Bản dự thảo tự tạo · <?= e(generated_grade_label((int)$result['grade'])) ?></span><h1><?= e($result['title']) ?></h1>
 <div class="sl-actions"><a class="button dark" href="#muc-tieu">Bắt đầu bài học</a><a class="button outline" href="?id=<?= e($id) ?>&amp;offline=1" download>Tải HTML dùng offline</a></div></div></section>
 <nav class="sl-learning-strip" aria-label="Các hoạt động trong bài"><a href="#kien-thuc"><b>Khám phá</b></a><a href="#luyen-tap"><b>Luyện tập</b></a><a href="#van-dung"><b>Vận dụng</b></a><a href="#nguon"><b>Đối chiếu nguồn</b></a></nav>
 <?= generated_body($result, false) ?></article><?php endif; ?>
@@ -104,7 +107,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 document.querySelectorAll('[data-topic]').forEach(function (example) {
   example.addEventListener('click', function () {
     document.getElementById('topic').value = example.dataset.topic;
-    document.getElementById('grade').value = example.dataset.grade;
     document.getElementById('focus').value = example.dataset.focus;
     document.getElementById('topic').focus();
   });
