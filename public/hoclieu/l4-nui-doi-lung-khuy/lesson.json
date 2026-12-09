@@ -247,6 +247,31 @@
           "type": "question",
           "text": "Đọc bản truyện trong hồ sơ nguồn. Chia đoạn, nêu ý từng đoạn; tóm tắt và kể lại từng truyện, giải thích thông điệp. Phân biệt chi tiết tưởng tượng với thông tin địa lí.",
           "source": "HG4, tr. 35"
+        },
+        {
+          "id": "phieu-ke-lai-truyen",
+          "type": "table",
+          "head": [
+            "Câu chuyện",
+            "Các đoạn và ý chính",
+            "Sự việc chính",
+            "Thông điệp"
+          ],
+          "rows": [
+            [
+              "Truyền thuyết Núi Đôi",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "Truyền thuyết hang Lùng Khúy",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "HG4, tr. 33–35"
         }
       ]
     },
