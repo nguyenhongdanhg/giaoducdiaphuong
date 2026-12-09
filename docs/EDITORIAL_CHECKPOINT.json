@@ -356,20 +356,21 @@
         "l5-nghe-lam-khen",
         "l5-tay-con-linh",
         "l6-lich-su-co",
-        "l6-am-nhac"
+        "l6-am-nhac",
+        "l6-truyen-thuyet"
       ],
       "registry_and_local_route_checks": 143,
       "production_revisions_verified": 0,
       "last_reviewed": {
-        "lesson": "l6-am-nhac",
-        "HG6_pdf": "16–24"
+        "lesson": "l6-truyen-thuyet",
+        "HG6_pdf": "25–33"
       },
       "next_review": {
-        "lesson": "l6-truyen-thuyet",
-        "source_unit": "HG6.3",
-        "start_pdf": 25,
-        "end_pdf": 33,
-        "scope": "Đối chiếu tên truyện, lời kể dị bản, ảnh và nhiệm vụ đọc hiểu."
+        "lesson": "l6-co-tich",
+        "source_unit": "HG6.4",
+        "start_pdf": 34,
+        "end_pdf": 39,
+        "scope": "Đối chiếu văn bản truyện, từ ngữ địa phương và nhiệm vụ đọc hiểu."
       },
       "ledger": "docs/DOI_CHIEU_TRANG_NGUON_143_BAI.csv",
       "release_gate": "Chỉ hợp nhất khi đã đối chiếu toàn bộ 143 bài, kiểm thử đạt và ghi rõ những vấn đề cần xác minh. Hai bản nháp lớp 10 được theo dõi riêng."
