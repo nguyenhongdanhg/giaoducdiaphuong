@@ -57,6 +57,7 @@
    url='';
   }
   function stopReading(message=''){
+   document.dispatchEvent(new CustomEvent('lesson-narration-stop',{detail:{message}}));
    run++;
    controller?.abort();
    controller=null;
@@ -78,7 +79,7 @@
    }
    const fallback=[cfg.title,...[...document.querySelectorAll('.sl-reading-column [data-lesson-prose] > p')].map(el=>el.textContent)];
    const source=cfg.readingParts?.length?cfg.readingParts.slice(startPart):fallback;
-   const phrases=source.flatMap(part=>part.replace(/\s+/gu,' ').match(/.{1,280}(?:\s|$)|.{1,280}/gu)||[]);
+   const phrases=source.flatMap((part,i)=>(part.replace(/\s+/gu,' ').match(/.{1,280}(?:\s|$)|.{1,280}/gu)||[]).map(text=>({text,index:startPart+i})));
    waitingForTap=false;
    usingDevice=true;
    speechStatus.textContent=startPart>0?'Gemini chưa phát được đoạn tiếp theo. Đang đọc phần còn lại bằng giọng thiết bị.':'Đang đọc bằng giọng thiết bị · bấm lại để dừng.';
@@ -87,7 +88,9 @@
    function speakNext(){
     if(id!==run)return;
     if(cursor===phrases.length){stopReading('Đã đọc xong.');return;}
-    const utterance=new SpeechSynthesisUtterance(phrases[cursor++].trim());
+    const phrase=phrases[cursor++];
+    document.dispatchEvent(new CustomEvent('lesson-narration-part',{detail:{index:phrase.index}}));
+    const utterance=new SpeechSynthesisUtterance(phrase.text.trim());
     utterance.lang='vi-VN';
     utterance.rate=.85;
     utterance.voice=voice;
@@ -100,6 +103,7 @@
   async function playAudio(id){
    try{
     await audio.play();
+    document.dispatchEvent(new CustomEvent('lesson-narration-audio',{detail:{audio}}));
     if(id===run&&!usingDevice)speechStatus.textContent='Đang đọc bằng giọng Gemini · đoạn '+(currentPart+1)+'/'+speech.parts+' · bấm lại để dừng.';
    }catch(error){
     if(id!==run)return;
@@ -113,6 +117,7 @@
   async function readPart(index,id){
    if(index===speech.parts){stopReading('Đã đọc xong.');return;}
    currentPart=index;
+   document.dispatchEvent(new CustomEvent('lesson-narration-part',{detail:{index}}));
    releaseAudio();
    speechStatus.textContent='Đang chuẩn bị đoạn '+(index+1)+'/'+speech.parts+'…';
    try{
@@ -141,6 +146,7 @@
    if(speech?.parts){controller=new AbortController();void readPart(0,id);}
    else readOnDevice(id);
   });
+  window.GDDP_NARRATION={start(index=0){stopReading();const id=++run;read.setAttribute('aria-pressed','true');if(speech?.parts){controller=new AbortController();void readPart(index,id);}else readOnDevice(id,index);},stop:()=>stopReading(),pause(){if(usingDevice)speechSynthesis.pause();else audio.pause();},resume(){if(usingDevice)speechSynthesis.resume();else if(audio.src)void playAudio(run);},get audio(){return usingDevice?null:audio;}};
   window.addEventListener('pagehide',()=>stopReading());
  }
  document.querySelectorAll('[data-load-lesson-map]').forEach(button=>button.addEventListener('click',()=>{const frame=button.parentElement.querySelector('[data-lesson-map]');frame.src='/ban-do-bai-hoc.php?lesson='+encodeURIComponent(button.dataset.loadLessonMap);frame.hidden=false;button.hidden=true;}));
