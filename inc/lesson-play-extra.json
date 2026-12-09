@@ -454,5 +454,233 @@
       "answer": 3,
       "explain": "Bài dẫn kế hoạch năm 2022 để mô tả diễn biến năm 2021 trong phạm vi tỉnh cũ."
     }
+  ],
+  "l2-que-huong": [
+    {
+      "type": "single",
+      "anchor": "so-do-noi-o",
+      "q": "Khi vẽ sơ đồ về nơi ở, em viết thông tin gì vào giữa sơ đồ?",
+      "options": [
+        "Tên trường của bạn em",
+        "Tên xã hoặc phường em ở",
+        "Tên một lễ hội"
+      ],
+      "answer": 1,
+      "explain": "Từ tên nơi ở, em vẽ các nhánh mô tả những đặc điểm của địa phương."
+    },
+    {
+      "type": "single",
+      "anchor": "so-do-noi-o",
+      "q": "Nhánh nào giúp em giới thiệu một nét văn hóa ở nơi mình sống?",
+      "options": [
+        "Lịch làm bài tập",
+        "Nghệ thuật truyền thống",
+        "Đồ dùng học tập"
+      ],
+      "answer": 1,
+      "explain": "Nghệ thuật truyền thống là một trong bốn nhánh của sơ đồ."
+    },
+    {
+      "type": "single",
+      "anchor": "cong-trinh-cong-cong",
+      "q": "Nơi nào trong bài giúp em xem hiện vật và tìm hiểu về quê hương?",
+      "options": [
+        "Chợ phiên",
+        "Bảo tàng",
+        "Quảng trường"
+      ],
+      "answer": 1,
+      "explain": "Bảo tàng trưng bày và giới thiệu hiện vật cho khách tham quan."
+    }
+  ],
+  "l2-trai-nghiem-nghe": [
+    {
+      "type": "single",
+      "anchor": "nen-khong-nen",
+      "q": "Nếu muốn thử một dụng cụ ở làng nghề, em nên làm gì trước?",
+      "options": [
+        "Tự ý lấy dụng cụ",
+        "Hỏi người hướng dẫn",
+        "Đưa cho bạn thử trước"
+      ],
+      "answer": 1,
+      "explain": "Em cần xin phép và làm theo chỉ dẫn để sử dụng dụng cụ an toàn."
+    },
+    {
+      "type": "single",
+      "anchor": "gioi-thieu-sau",
+      "q": "Sau chuyến đi, chi tiết nào giúp các bạn lắng nghe hiểu rõ hơn về làng nghề em đến?",
+      "options": [
+        "Tên trò chơi em chơi ở nhà",
+        "Tên nghề và điều em tìm hiểu được",
+        "Điểm số môn Toán của em"
+      ],
+      "answer": 1,
+      "explain": "Bài gợi ý giới thiệu tên, hiểu biết về nghề, cảm xúc và việc bảo vệ môi trường làng nghề."
+    },
+    {
+      "type": "single",
+      "anchor": "gioi-thieu-sau",
+      "q": "Việc làm nào phù hợp với nội dung bảo vệ môi trường làng nghề?",
+      "options": [
+        "Vứt vật liệu thừa ra lối đi",
+        "Bỏ rác đúng chỗ sau khi trải nghiệm",
+        "Để lại rác ở bàn làm việc"
+      ],
+      "answer": 1,
+      "explain": "Giữ sạch nơi trải nghiệm là một cách bảo vệ môi trường làng nghề."
+    }
+  ],
+  "l2-trai-nghiem-nghe-thuat": [
+    {
+      "type": "single",
+      "anchor": "chuan-bi",
+      "q": "Hoạt động trong hình gợi ý ở bảo tàng là gì?",
+      "options": [
+        "Tập gặt lúa",
+        "Học hát Páo dung",
+        "Học làm giấy bản"
+      ],
+      "answer": 1,
+      "explain": "Hình minh họa một buổi học hát Páo dung ở bảo tàng."
+    },
+    {
+      "type": "single",
+      "anchor": "cam-nhan",
+      "q": "Khi chia sẻ cảm nhận, em có thể nói điều gì?",
+      "options": [
+        "Mật khẩu của người hướng dẫn",
+        "Điều em thích nhất và điều em học được",
+        "Điểm kiểm tra của bạn em"
+      ],
+      "answer": 1,
+      "explain": "Bài gợi ý kể điều em thích, điều đã học và điều muốn tìm hiểu thêm."
+    },
+    {
+      "type": "single",
+      "anchor": "cam-nhan",
+      "q": "Nếu sau buổi trải nghiệm em vẫn còn thắc mắc về làn điệu, em có thể làm gì?",
+      "options": [
+        "Kể rằng em đã biết hết về làn điệu",
+        "Nêu điều em muốn tìm hiểu thêm",
+        "Bỏ qua mọi câu hỏi về làn điệu"
+      ],
+      "answer": 1,
+      "explain": "Điều muốn tìm hiểu thêm là một nội dung trong phần chia sẻ sau trải nghiệm."
+    }
+  ],
+  "l1-di-tich": [
+    {
+      "type": "single",
+      "anchor": "cac-di-tich",
+      "q": "Di tích nào được giới thiệu là dấu ấn thiêng liêng nơi địa đầu Tổ quốc?",
+      "options": [
+        "Căng Bắc Mê",
+        "Cột cờ Lũng Cú",
+        "Tiểu khu Trọng Con"
+      ],
+      "answer": 1,
+      "explain": "Đó là Cột cờ Lũng Cú."
+    },
+    {
+      "type": "single",
+      "anchor": "pham-vi-nguon",
+      "q": "Theo địa danh được ghi trong sách, Căng Bắc Mê thuộc huyện nào khi sách được biên soạn?",
+      "options": [
+        "Đồng Văn",
+        "Bắc Mê",
+        "Bắc Quang"
+      ],
+      "answer": 1,
+      "explain": "Đây là tên huyện tại thời điểm biên soạn tài liệu."
+    },
+    {
+      "type": "single",
+      "anchor": "cac-tinh-huong",
+      "q": "Khi ban quản lý di tích có biển chỉ lối đi, em nên làm gì?",
+      "options": [
+        "Đi vào khu vực đang đóng cửa",
+        "Đi theo lối đã được chỉ dẫn",
+        "Tự tìm lối qua khu trưng bày"
+      ],
+      "answer": 1,
+      "explain": "Em cần làm theo chỉ dẫn của ban quản lý khi tham quan."
+    }
+  ],
+  "l6-chinh-quyen": [
+    {
+      "type": "single",
+      "anchor": "cong-viec",
+      "q": "Cơ quan nào tổ chức thực hiện trong phạm vi thẩm quyền theo bài học?",
+      "options": [
+        "Hội đồng nhân dân",
+        "Ủy ban nhân dân",
+        "Tòa án nhân dân"
+      ],
+      "answer": 1,
+      "explain": "Bài học phân biệt vai trò quyết nghị, giám sát của HĐND với việc tổ chức thực hiện của UBND."
+    },
+    {
+      "type": "single",
+      "anchor": "cong-viec",
+      "q": "Khi cần làm thủ tục chứng thực, người dân nên dựa vào thông tin nào?",
+      "options": [
+        "Tin nhắn chuyển tiếp không rõ nguồn",
+        "Thủ tục đã được công bố",
+        "Sơ đồ cơ quan thời trước in trong sách"
+      ],
+      "answer": 1,
+      "explain": "Người dân nên tra và thực hiện theo thủ tục được công bố."
+    },
+    {
+      "type": "single",
+      "anchor": "trach-nhiem",
+      "q": "Khi nhận được thông tin cá nhân chưa kiểm chứng về một vụ việc, cách xử lý nào phù hợp?",
+      "options": [
+        "Đăng công khai để mọi người cùng suy đoán",
+        "Không công khai thông tin và phản ánh đúng nơi nếu cần",
+        "Tự kết luận người bị nhắc đến có vi phạm"
+      ],
+      "answer": 1,
+      "explain": "Bài học yêu cầu phản ánh đúng nơi và tránh tự kết tội hay công khai thông tin cá nhân chưa kiểm chứng."
+    }
+  ],
+  "l7-phong-chong-bao-luc": [
+    {
+      "type": "single",
+      "anchor": "nhan-dien",
+      "q": "Hành vi nào có thể là bạo lực học đường trên mạng?",
+      "options": [
+        "Gửi bài tập cho bạn hỏi bài",
+        "Đe dọa, làm nhục bạn trong nhóm trò chuyện",
+        "Chia sẻ nội quy của lớp"
+      ],
+      "answer": 1,
+      "explain": "Bạo lực có thể xảy ra trên mạng và xâm phạm tinh thần, không chỉ thể chất."
+    },
+    {
+      "type": "single",
+      "anchor": "yeu-to-nguy-co",
+      "q": "Khi phân tích nguyên nhân của một vụ việc, em nên làm gì?",
+      "options": [
+        "Kết luận ngay từ hoàn cảnh gia đình",
+        "Tìm hiểu các yếu tố có căn cứ",
+        "Cho rằng mọi người chơi trò chơi đều gây bạo lực"
+      ],
+      "answer": 1,
+      "explain": "Bài học nêu các yếu tố cần tìm hiểu, không dùng một dấu hiệu để kết luận về từng người."
+    },
+    {
+      "type": "single",
+      "anchor": "hoat-dong",
+      "q": "Hoạt động nào được tài liệu nêu để hỗ trợ phòng, chống bạo lực trong trường?",
+      "options": [
+        "Công khai danh tính người bị hại",
+        "Tư vấn tâm lí và phối hợp với cha mẹ",
+        "Để người bị hại tự giải quyết"
+      ],
+      "answer": 1,
+      "explain": "Tư vấn tâm lí và phối hợp cha mẹ là những biện pháp được giới thiệu trong bài."
+    }
   ]
 }
