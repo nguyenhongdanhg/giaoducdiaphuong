@@ -319,6 +319,12 @@
         "HG5": {
           "pdf_pages": 55,
           "sha256": "c00e1d17d75b3e787a692465630c6fe33dec86fee6dd59ba07ef342c9d186251"
+        },
+        "HG6": {
+          "sha256": "4f7d145675066ad606d41be0bf957057244b4ba919438267da7ba305d8a3169f"
+        },
+        "TQ6": {
+          "sha256": "00566970b13e8a279b8dadc76f3b39073af6b847ae0b071a80ca33980d379036"
         }
       },
       "lessons_reviewed_across_assigned_pages": [
@@ -348,20 +354,22 @@
         "l5-san-pham-nong-nghiep",
         "l5-am-thuc",
         "l5-nghe-lam-khen",
-        "l5-tay-con-linh"
+        "l5-tay-con-linh",
+        "l6-lich-su-co"
       ],
       "registry_and_local_route_checks": 143,
       "production_revisions_verified": 0,
       "last_reviewed": {
-        "lesson": "l5-tay-con-linh",
-        "HG5_pdf": "48–54"
+        "lesson": "l6-lich-su-co",
+        "HG6_pdf": "6–15",
+        "TQ6_pdf": "24–35"
       },
       "next_review": {
-        "lesson": "l6-lich-su-co",
-        "source_unit": "HG6.1",
-        "start_pdf": 6,
-        "end_pdf": 15,
-        "scope": "Đối chiếu chú thích hiện vật, mốc niên đại, câu đọc và hoạt động với bản quét."
+        "lesson": "l6-am-nhac",
+        "source_unit": "HG6.2",
+        "start_pdf": 16,
+        "end_pdf": 24,
+        "scope": "Đối chiếu các nhạc cụ, giai điệu, hình ảnh và nhiệm vụ nghe, thực hành."
       },
       "ledger": "docs/DOI_CHIEU_TRANG_NGUON_143_BAI.csv",
       "release_gate": "Chỉ hợp nhất khi đã đối chiếu toàn bộ 143 bài, kiểm thử đạt và ghi rõ những vấn đề cần xác minh. Hai bản nháp lớp 10 được theo dõi riêng."

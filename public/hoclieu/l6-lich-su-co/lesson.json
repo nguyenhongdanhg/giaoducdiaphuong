@@ -123,7 +123,7 @@
         {
           "id": "bang-chung",
           "type": "p",
-          "text": "Dọc các dòng sông Lô, Gâm, Chảy và Phó Đáy, hang động, mái đá và thềm sông lưu giữ dấu tích cư trú như công cụ, đồ gốm, bếp, mộ và đồ trang sức. Ở các di chỉ Lò Gạch – Đồi Thông, Cán Tỷ, Bó Khiếu và Mậu Duệ, sách giới thiệu công cụ đá cuội ghè đẽo, mảnh tước và các công cụ chặt, nạo, mũi nhọn thuộc văn hoá Sơn Vi. Khi đọc niên đại, hãy đối chiếu hiện vật với tầng văn hoá và kết quả khảo cổ.",
+          "text": "Dọc các dòng sông Lô, Gâm, Chảy và Phó Đáy, hang động, mái đá và thềm sông lưu giữ dấu tích cư trú như công cụ, đồ gốm, bếp, mộ và đồ trang sức. Ở các di chỉ Lò Gạch – Đồi Thông, Cán Tỷ, Bó Khiếu và Mậu Duệ, sách giới thiệu công cụ đá cuội ghè đẽo, mảnh tước và các công cụ chặt, nạo, mũi nhọn thuộc văn hoá Sơn Vi. Khi đọc niên đại, hãy đối chiếu hiện vật với tầng văn hoá và kết quả khảo cổ. HG6 ghi nhận việc phát hiện dấu tích người nguyên thuỷ từ thập kỉ 1970. Sách ghi hang Đán Cúm và Nà Chảo được công nhận di tích khảo cổ quốc gia năm 2001.",
           "source": "HG6, tr. 7–12; TQ6, tr. 25–28"
         },
         {
@@ -226,7 +226,7 @@
             ],
             [
               "Thẩm Vài",
-              "Công cụ Hoà Bình muộn và hậu kì đá mới; rìu, mảnh tước, dấu vỏ nhuyễn thể."
+              "Công cụ văn hoá Hoà Bình muộn, khoảng 8.000 năm trước, và hậu kì đá mới, khoảng 4.000 năm trước theo TQ6; rìu, mảnh tước và vỏ nhuyễn thể nước ngọt."
             ],
             [
               "Nà Thìn, Khuổi Bốc, Pá Van",
@@ -281,7 +281,7 @@
             },
             {
               "path": "assets/tq6-27-2.svg",
-              "caption": "Vỏ ốc tìm thấy ở Phia Vài",
+              "caption": "Hình 4.6. Vỏ ốc núi ở hang Phia Vài",
               "source": "TQ6",
               "pdf": 27,
               "bbox": [
@@ -506,7 +506,7 @@
         {
           "id": "trong-dong",
           "type": "p",
-          "text": "Trống Thiện Kế trong nguồn có mặt trang trí sao, chim, người hoá trang, cóc, các dải hoa văn; trống Lô Lô được giới thiệu trong văn hoá cộng đồng. Trống vừa là nhạc cụ, vật quý, vừa có ý nghĩa quyền lực và tín ngưỡng ở bối cảnh được nghiên cứu. Không mặc định mọi trống đang dùng có cùng niên đại với một hiện vật khảo cổ.",
+          "text": "Trống Thiện Kế trong nguồn có mặt trang trí sao, chim, người hoá trang, cóc, các dải hoa văn; trống Lô Lô được giới thiệu trong văn hoá cộng đồng. Trống vừa là nhạc cụ, vật quý, vừa có ý nghĩa quyền lực và tín ngưỡng ở bối cảnh được nghiên cứu. Không mặc định mọi trống đang dùng có cùng niên đại với một hiện vật khảo cổ. TQ6 mô tả ngôi sao 12 cánh, chim lạc, hình người hoá trang, tượng cóc ở tang và vành trống, cùng hoa văn tam giác ở chân. Theo cách phân loại nêu trong sách, hiện vật thuộc loại I Heger.",
           "source": "HG6, tr. 13; TQ6, tr. 30–32"
         },
         {
@@ -530,7 +530,7 @@
         {
           "id": "doc-hai-thoi-ki",
           "type": "question",
-          "text": "So sánh nông nghiệp, nghề thủ công, công cụ, trao đổi, xã hội, tinh thần thời Văn Lang – Âu Lạc với nguyên thuỷ; nét nào được duy trì trong thời Bắc thuộc? Nêu ý nghĩa giữ văn hoá gắn chống đô hộ.",
+          "text": "Nêu nét nổi bật về kinh tế trong từng thời Văn Lang – Âu Lạc và Bắc thuộc. Quan sát hình 4.10, nhận xét hoạ tiết trên mặt trống Thiện Kế. Nêu các tầng lớp xã hội theo sách và giải thích một nét văn hoá được duy trì đến thời Bắc thuộc.",
           "source": "HG6, tr. 6–15; TQ6, tr. 24–35"
         },
         {
@@ -550,8 +550,40 @@
         {
           "id": "he-thong",
           "type": "question",
-          "text": "Lập bảng di chỉ – hiện vật – nhóm văn hoá – nguồn niên đại, vẽ trục thời gian. Lập sơ đồ hai thời kì theo kinh tế, văn hoá, xã hội; giải thích vai trò cải tiến công cụ.",
+          "text": "Lập bảng di chỉ – hiện vật – nhóm văn hoá – nguồn niên đại cho phần Hà Giang. Vẽ trục thời gian thể hiện các giai đoạn qua di chỉ; giải thích ý nghĩa cải tiến công cụ. Vẽ sơ đồ hai nhánh cho vùng Tuyên Quang (nguyên thuỷ và từ Văn Lang – Âu Lạc đến thế kỉ X), mỗi nhánh có kinh tế, văn hoá và xã hội.",
           "source": "HG6, tr. 6–15; TQ6, tr. 24–35"
+        },
+        {
+          "id": "phieu-so-sanh-kinh-te",
+          "type": "table",
+          "head": [
+            "Nội dung",
+            "Thời nguyên thuỷ",
+            "Thời Văn Lang – Âu Lạc"
+          ],
+          "rows": [
+            [
+              "Công cụ lao động",
+              "…",
+              "…"
+            ],
+            [
+              "Nghề nông nghiệp",
+              "…",
+              "…"
+            ],
+            [
+              "Nghề thủ công",
+              "…",
+              "…"
+            ],
+            [
+              "Hoạt động trao đổi",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "TQ6, tr./PDF 33"
         }
       ]
     },
@@ -584,7 +616,7 @@
         {
           "id": "van-dung-viet",
           "type": "question",
-          "text": "Chọn viết khoảng bảy câu giới thiệu di chỉ ấn tượng hoặc khoảng 150 chữ nhận xét thời Văn Lang – Âu Lạc. Khi tham quan bảo tàng theo kế hoạch, ghi tên hiện vật, chú thích, nguồn và điều còn băn khoăn; không tự thu nhặt, khai quật di chỉ.",
+          "text": "Nếu có hoạt động tham quan bảo tàng hoặc di tích theo kế hoạch của lớp, ghi tên hiện vật, chú thích, nguồn và điều còn băn khoăn. Giữ nguyên hiện trạng di chỉ. Chọn viết khoảng bảy câu giới thiệu một di chỉ ở Hà Giang hoặc khoảng 150 chữ mô tả và nhận xét vùng đất Tuyên Quang thời Văn Lang – Âu Lạc.",
           "source": "HG6, tr. 15; TQ6, tr. 34"
         }
       ]
