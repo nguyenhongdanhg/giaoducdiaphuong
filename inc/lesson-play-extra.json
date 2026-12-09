@@ -1,0 +1,458 @@
+{
+  "l1-dan-lat": [
+    {
+      "anchor": "nguyen-lieu",
+      "q": "Loại cây nào được dùng để đan lát trong bài?",
+      "options": [
+        "Cây vầu",
+        "Cây chuối",
+        "Cây cam",
+        "Cây ổi"
+      ],
+      "answer": 0,
+      "explain": "Bài học kể tre, nứa, giang, vầu, trúc, mây và guột."
+    },
+    {
+      "anchor": "quy-trinh",
+      "q": "Theo cách làm trong bài, người thợ làm gì sau khi lát?",
+      "options": [
+        "Chẻ nan",
+        "Hun khói",
+        "Vót nan",
+        "Chọn tre"
+      ],
+      "answer": 1,
+      "explain": "Hun khói là bước cuối trong quy trình được giới thiệu."
+    },
+    {
+      "anchor": "san-pham",
+      "q": "Đồ vật nào là sản phẩm đan lát?",
+      "options": [
+        "Nồi đồng",
+        "Bát sứ",
+        "Nong phơi",
+        "Chum đất"
+      ],
+      "answer": 2,
+      "explain": "Nong phơi là một trong những sản phẩm đan lát được nêu trong bài."
+    }
+  ],
+  "l2-nha-o": [
+    {
+      "anchor": "vat-lieu",
+      "q": "Vật liệu nào được giới thiệu để làm mái nhà truyền thống?",
+      "options": [
+        "Kính màu",
+        "Tấm nhựa",
+        "Vải lụa",
+        "Lá cọ"
+      ],
+      "answer": 3,
+      "explain": "Lá cọ là một trong những vật liệu làm nhà truyền thống được nêu."
+    },
+    {
+      "anchor": "dan-toc-va-nha",
+      "q": "Trong các hình của bài, kiểu nhà nào được giới thiệu của người Giáy?",
+      "options": [
+        "Nhà sàn",
+        "Nhà trình tường",
+        "Nhà nổi",
+        "Nhà lều"
+      ],
+      "answer": 0,
+      "explain": "Bài giới thiệu hình nhà sàn của người Giáy và người Tày."
+    },
+    {
+      "anchor": "net-dep-nha",
+      "q": "Điều gì giúp giải thích vì sao có nhiều kiểu nhà truyền thống?",
+      "options": [
+        "Mọi gia đình đều làm nhà theo một mẫu",
+        "Nơi ở và phong tục khác nhau",
+        "Chỉ vì màu sơn khác nhau",
+        "Mỗi kiểu nhà chỉ phụ thuộc số cửa"
+      ],
+      "answer": 1,
+      "explain": "Bài học liên hệ kiểu nhà với nơi ở và phong tục của các cộng đồng."
+    }
+  ],
+  "l3-ma-pi-leng": [
+    {
+      "anchor": "duong-hanh-phuc",
+      "q": "Đèo Mã Pì Lèng nằm trên con đường nào?",
+      "options": [
+        "Đường Hồ Chí Minh",
+        "Đường Trường Sơn Đông",
+        "Đường Hạnh Phúc",
+        "Đường xuyên Việt"
+      ],
+      "answer": 2,
+      "explain": "Đường Hạnh Phúc đi qua đèo Mã Pì Lèng."
+    },
+    {
+      "anchor": "duong-hanh-phuc",
+      "q": "Đèo Mã Pì Lèng nằm trong cảnh quan công viên địa chất toàn cầu nào?",
+      "options": [
+        "Non nước Cao Bằng",
+        "Cao nguyên đá Đồng Văn",
+        "Đắk Nông",
+        "Lạng Sơn"
+      ],
+      "answer": 1,
+      "explain": "Bài học xác định đèo thuộc cảnh quan Công viên Địa chất toàn cầu Cao nguyên đá Đồng Văn."
+    },
+    {
+      "anchor": "ten-goi",
+      "q": "Theo bài học, danh thắng Mã Pì Lèng được xếp hạng cấp quốc gia năm nào?",
+      "options": [
+        "2009",
+        "1999",
+        "2019",
+        "2024"
+      ],
+      "answer": 0,
+      "explain": "Bài học ghi mốc xếp hạng cấp quốc gia năm 2009."
+    }
+  ],
+  "l4-thien-nhien": [
+    {
+      "anchor": "ba-vung-dia-hinh",
+      "q": "Trong tư liệu về Hà Giang cũ, vùng cao núi đá nằm về phía nào?",
+      "options": [
+        "Phía Tây",
+        "Phía Bắc",
+        "Phía Nam",
+        "Phía Đông Nam"
+      ],
+      "answer": 1,
+      "explain": "Tư liệu phân biệt vùng cao núi đá phía Bắc với vùng cao núi đất phía Tây."
+    },
+    {
+      "anchor": "kinh-te",
+      "q": "Sản vật nào trong bài gắn với Hồng Thái?",
+      "options": [
+        "Cà phê Robusta",
+        "Hồ tiêu",
+        "Chè Shan tuyết",
+        "Dừa sáp"
+      ],
+      "answer": 2,
+      "explain": "Tư liệu nêu chè Shan tuyết Hồng Thái khi giới thiệu sản vật địa phương."
+    },
+    {
+      "anchor": "con-nguoi",
+      "q": "Nhóm nào thể hiện bản sắc văn hóa được nêu trong bài?",
+      "options": [
+        "Nhiệt độ, lượng mưa và độ ẩm",
+        "Sườn dốc, thung lũng và đèo cao",
+        "Chiều dài sông, hướng gió và diện tích",
+        "Tiếng nói, trang phục và lễ hội"
+      ],
+      "answer": 3,
+      "explain": "Tiếng nói, trang phục và lễ hội là những biểu hiện văn hóa."
+    }
+  ],
+  "l5-tuc-ngu": [
+    {
+      "anchor": "vi-du-tuc-ngu-dia-phuong",
+      "q": "Câu “Ai dậy sớm thì cơm mới ngon” khuyên điều gì?",
+      "options": [
+        "Cố gắng chăm chỉ",
+        "Chọn ngày gieo mạ",
+        "Đợi người khác làm giúp",
+        "Nên suy nghĩ rồi mới nói"
+      ],
+      "answer": 0,
+      "explain": "Bài học dẫn câu nói của người Cờ Lao để nhắc về tính chăm chỉ."
+    },
+    {
+      "anchor": "vi-du-tuc-ngu-dia-phuong",
+      "q": "Câu “Tháng Tư gieo mạ, tháng Năm cấy lúa” đúc kết kinh nghiệm gì?",
+      "options": [
+        "Dựng nhà sàn",
+        "Chọn thời vụ trồng lúa",
+        "Tìm đường qua đèo",
+        "Chọn vật liệu đan lát"
+      ],
+      "answer": 1,
+      "explain": "Các tháng trong câu nhắc thời điểm gieo mạ và cấy lúa."
+    },
+    {
+      "anchor": "doc-y-nghia",
+      "q": "Theo bài, nên làm gì khi muốn hiểu lời khuyên của một câu tục ngữ?",
+      "options": [
+        "Chỉ đếm số từ trong câu",
+        "Chỉ đọc từ cuối cùng",
+        "Đặt câu vào tình huống sử dụng",
+        "Bỏ qua người nghe"
+      ],
+      "answer": 2,
+      "explain": "Tình huống cho biết người nói đang khuyên, nhắc hay phê bình điều gì."
+    }
+  ],
+  "l6-am-nhac": [
+    {
+      "anchor": "luon",
+      "q": "Theo nghĩa hẹp trong bài, Lượn là gì?",
+      "options": [
+        "Nghi thức dựng nhà",
+        "Một loại đàn dây",
+        "Điệu múa với trống",
+        "Điệu hát giao duyên"
+      ],
+      "answer": 3,
+      "explain": "Lượn theo nghĩa hẹp là điệu hát giao duyên."
+    },
+    {
+      "anchor": "cuoc-luon",
+      "q": "Phần sử của Lượn slương gắn với nội dung nào?",
+      "options": [
+        "Truyện dân gian",
+        "Hướng dẫn chế tác khèn",
+        "Lịch sản xuất nông nghiệp",
+        "Bản đồ đường làng"
+      ],
+      "answer": 0,
+      "explain": "Phần sử gắn với truyện dân gian, còn phần đi đường gợi làm quen, đối đáp."
+    },
+    {
+      "anchor": "pao-dung",
+      "q": "Nhóm bài Páo dung nghi lễ được lưu bằng loại chữ nào theo bài?",
+      "options": [
+        "Chữ Nôm Tày",
+        "Chữ Nôm Dao",
+        "Chữ Quốc ngữ",
+        "Chữ cái La-tinh cổ"
+      ],
+      "answer": 1,
+      "explain": "Tư liệu cho biết nhóm bài nghi lễ của người Dao được ghi bằng chữ Nôm Dao."
+    }
+  ],
+  "l7-lich-su-x-xvi": [
+    {
+      "anchor": "quan-li",
+      "q": "Thời Lý, điều kiện để tù trưởng tiếp tục cai quản theo lệ cha truyền con nối là gì?",
+      "options": [
+        "Dời toàn bộ cư dân khỏi vùng",
+        "Bỏ hẳn các hoạt động trao đổi",
+        "Thần phục và cống nạp cho triều đình",
+        "Chỉ tổ chức việc học chữ"
+      ],
+      "answer": 2,
+      "explain": "Đây là điều kiện của chính sách viễn nhu được trình bày trong bài."
+    },
+    {
+      "anchor": "thu-cong-thuong-mai",
+      "q": "Nhóm nghề nào được nêu trong phần thủ công?",
+      "options": [
+        "Đóng máy bay và sản xuất chip",
+        "May công nghiệp và lắp ô tô",
+        "Làm điện mặt trời và điện gió",
+        "Rèn sắt, đúc đồng, dệt, đan lát"
+      ],
+      "answer": 3,
+      "explain": "Bài nêu các nghề rèn, đúc, dệt và đan lát phục vụ sản xuất, sinh hoạt, trao đổi."
+    },
+    {
+      "anchor": "van-hoc-giao-duc",
+      "q": "Văn bia trong bài có ích cho việc nghiên cứu điều gì?",
+      "options": [
+        "Lai lịch và công đức được ghi chép",
+        "Dự báo thời tiết hằng ngày",
+        "Kết quả thi đấu hiện đại",
+        "Hướng gió qua mùa"
+      ],
+      "answer": 0,
+      "explain": "Văn bia chữ Hán ghi lai lịch và công đức, là tư liệu nghiên cứu lịch sử."
+    }
+  ],
+  "l8-nhac-cu-truyen-thong": [
+    {
+      "anchor": "dan-tinh",
+      "q": "Bầu đàn tính trong bài được làm từ gì?",
+      "options": [
+        "Một ống trúc nguyên",
+        "Nửa quả bầu khô",
+        "Một tấm đồng phẳng",
+        "Đất sành nung"
+      ],
+      "answer": 1,
+      "explain": "Nửa quả bầu khô được dùng làm bầu cộng hưởng của đàn."
+    },
+    {
+      "anchor": "khen",
+      "q": "Khèn Mông vừa là nhạc khí hơi, vừa được dùng làm gì?",
+      "options": [
+        "Dụng cụ dệt",
+        "Vật đựng hạt giống",
+        "Đạo cụ múa",
+        "Dụng cụ đan"
+      ],
+      "answer": 2,
+      "explain": "Bài học giới thiệu khèn trong cả diễn tấu và múa."
+    },
+    {
+      "anchor": "pi-le",
+      "q": "Bộ phận loe ở cuối kèn pí lè được làm bằng gì theo bài?",
+      "options": [
+        "Vải",
+        "Giấy bản",
+        "Đá",
+        "Đồng"
+      ],
+      "answer": 3,
+      "explain": "Bài mô tả phần loa loe bằng đồng."
+    }
+  ],
+  "l9-ngon-ngu-dan-toc": [
+    {
+      "anchor": "truyen-day",
+      "q": "Vì sao cần truyền dạy tiếng nói và chữ viết của cộng đồng?",
+      "options": [
+        "Để có người kế tục và lưu giữ tri thức",
+        "Để mọi phương ngữ trở nên giống nhau",
+        "Vì biết nói luôn đồng nghĩa biết viết",
+        "Để thay tất cả tiếng địa phương bằng một tiếng"
+      ],
+      "answer": 0,
+      "explain": "Bài nêu nhu cầu truyền dạy khi người nắm giữ tri thức đã cao tuổi và ít người kế tục."
+    },
+    {
+      "anchor": "dac-diem-chung",
+      "q": "Những phương tiện nào giúp biểu đạt quan hệ ngữ pháp trong các ví dụ được nêu?",
+      "options": [
+        "Chỉ cách viết hoa",
+        "Trật tự từ, hư từ và ngữ điệu",
+        "Chỉ số chữ trong câu",
+        "Chỉ các dấu ngắt dòng"
+      ],
+      "answer": 1,
+      "explain": "Bài giới thiệu trật tự từ, hư từ và ngữ điệu trong các ngôn ngữ đơn lập."
+    },
+    {
+      "anchor": "nom-tay",
+      "q": "Chữ Nôm Tày được dùng để ghi tiếng nào?",
+      "options": [
+        "Tiếng Cao Lan",
+        "Tiếng Mông",
+        "Tiếng Tày",
+        "Tiếng Dao"
+      ],
+      "answer": 2,
+      "explain": "Chữ Nôm Tày dựa trên chất liệu chữ Hán để ghi tiếng Tày."
+    }
+  ],
+  "l10-kien-truc-truyen-thong": [
+    {
+      "anchor": "nha-cao-lan-khung",
+      "q": "Việc kê đá dưới phần lớn cột nhà sàn Cao Lan có tác dụng gì?",
+      "options": [
+        "Tạo thêm cửa sổ",
+        "Đổi hướng mái",
+        "Thay cho cầu thang",
+        "Hạn chế mối mọt ở chân cột"
+      ],
+      "answer": 3,
+      "explain": "Tư liệu mô tả các cột kê đá để chống mối mọt."
+    },
+    {
+      "anchor": "dinh-hong-thai",
+      "q": "Trước khi mang tên Hồng Thái, ngôi đình trong bài có tên gì?",
+      "options": [
+        "Kim Trận",
+        "Minh Xuân",
+        "An Vinh",
+        "Tân Quang"
+      ],
+      "answer": 0,
+      "explain": "Tư liệu ghi đình dựng năm 1919 với tên Kim Trận."
+    },
+    {
+      "anchor": "chua-an-vinh",
+      "q": "Kiến trúc chữ đinh của chùa An Vinh gồm hai phần nào theo bài?",
+      "options": [
+        "Tiền cung và hậu cung",
+        "Tòa thiêu hương và thượng điện",
+        "Nhà bếp và kho lương",
+        "Sàn dưới và sàn lửng"
+      ],
+      "answer": 1,
+      "explain": "Bài nêu tòa thiêu hương và thượng điện là hai phần của bố cục chữ đinh."
+    }
+  ],
+  "l11-lang-xa": [
+    {
+      "anchor": "xa",
+      "q": "Theo bài, xã có thể bao gồm những cộng đồng dân cư nào?",
+      "options": [
+        "Nhiều tỉnh",
+        "Nhiều quốc gia",
+        "Nhiều thôn, bản",
+        "Chỉ một hộ gia đình"
+      ],
+      "answer": 2,
+      "explain": "Xã là đơn vị hành chính, một xã có thể có nhiều thôn hoặc bản."
+    },
+    {
+      "anchor": "dia-vuc",
+      "q": "Tiêu chí địa vực khi phân loại làng nhấn mạnh yếu tố nào?",
+      "options": [
+        "Cùng một dòng họ",
+        "Cùng một nghề",
+        "Cùng một thú vui",
+        "Không gian cùng cư trú"
+      ],
+      "answer": 3,
+      "explain": "Địa vực xét không gian cư trú chung; cư dân có thể thuộc nhiều dòng họ, dân tộc."
+    },
+    {
+      "anchor": "huong-uoc",
+      "q": "Trong bài, hương ước có tác dụng gì?",
+      "options": [
+        "Hỗ trợ tự quản và giữ phong tục tốt đẹp",
+        "Thay thế toàn bộ pháp luật",
+        "Chia lại địa giới cấp tỉnh",
+        "Quy định thời tiết trong mùa vụ"
+      ],
+      "answer": 0,
+      "explain": "Hương ước điều chỉnh quan hệ cộng đồng và góp phần đưa pháp luật vào đời sống."
+    }
+  ],
+  "l12-bdkh": [
+    {
+      "anchor": "b-88abd869ec50",
+      "q": "Yếu tố thời gian nào giúp phân biệt biến đổi khí hậu với một đợt thời tiết riêng lẻ?",
+      "options": [
+        "Chỉ xét nhiệt độ buổi trưa một ngày",
+        "Quan sát biến đổi qua một khoảng thời gian, so với trung bình nhiều năm",
+        "Chỉ xét một cơn mưa đầu mùa",
+        "Chỉ xét một bản tin thời tiết"
+      ],
+      "answer": 1,
+      "explain": "Bài phân biệt thay đổi của hệ thống khí hậu với một hiện tượng thời tiết đơn lẻ."
+    },
+    {
+      "anchor": "b-c42eeb562802",
+      "q": "Nhóm nào gồm các biểu hiện của biến đổi khí hậu được nêu trong bài?",
+      "options": [
+        "Ngày ngắn đi, đêm dài ra và tuần dài hơn",
+        "Sông đổi tên, tỉnh đổi tên và đường đổi tên",
+        "Nhiệt độ trung bình tăng, băng tan và nước biển dâng",
+        "Mưa xuất hiện đúng giờ, gió thổi đúng hướng và trời luôn quang"
+      ],
+      "answer": 2,
+      "explain": "Bài nêu nhiệt độ trung bình tăng, băng tan, biển dâng và thời tiết cực đoan."
+    },
+    {
+      "anchor": "b-8e56661781ca",
+      "q": "Dẫn chứng 9 đợt mưa vừa, mưa to trong bài nói về thời điểm và địa bàn nào?",
+      "options": [
+        "Năm 2021, trên toàn quốc",
+        "Năm 2025, ở toàn tỉnh Tuyên Quang sau sắp xếp",
+        "Năm 2015, ở toàn vùng Trung du và miền núi Bắc Bộ",
+        "Năm 2021, trên địa bàn tỉnh Tuyên Quang trước sắp xếp"
+      ],
+      "answer": 3,
+      "explain": "Bài dẫn kế hoạch năm 2022 để mô tả diễn biến năm 2021 trong phạm vi tỉnh cũ."
+    }
+  ]
+}

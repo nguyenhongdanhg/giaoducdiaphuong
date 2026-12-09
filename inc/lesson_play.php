@@ -75,6 +75,7 @@ function lesson_play_question(array $raw, string $asset): ?array
 
 function lesson_play_lessons(int $grade): array
 {
+    $extra = json_decode(file_get_contents(__DIR__.'/lesson-play-extra.json'), true, 512, JSON_THROW_ON_ERROR);
     $result = [];
     foreach (digital_lessons() as $entry) {
         if ((int)$entry['grade'] !== $grade || !$entry['enabled'] || !digital_lesson_structure_valid($entry)) continue;
@@ -91,10 +92,29 @@ function lesson_play_lessons(int $grade): array
         foreach ($practice as $raw) {
             if (is_array($raw) && ($question = lesson_play_question($raw, $entry['asset_path']))) $questions[] = $question;
         }
+        $baseUrl = '/bai-hoc.php?lesson='.rawurlencode($key);
+        if (isset($extra[$key])) {
+            $blocks = [];
+            foreach ($lesson['sections'] as $section) {
+                foreach ($section['blocks'] as $block) {
+                    if (isset($block['id'])) $blocks[$block['id']] = [$section['id'], $block['source'] ?? ''];
+                }
+            }
+            foreach ($extra[$key] as $raw) {
+                $source = $blocks[$raw['anchor']] ?? null;
+                if (!$source) continue;
+                [$sectionId, $raw['source']] = $source;
+                $question = lesson_play_question($raw, $entry['asset_path']);
+                if ($question) {
+                    $question['reviewUrl'] = $baseUrl.'#'.rawurlencode($sectionId);
+                    $questions[] = $question;
+                }
+            }
+        }
         if (!$questions) continue;
         $result[] = [
             'key'=>$key, 'title'=>$entry['title'],
-            'url'=>'/bai-hoc.php?lesson='.rawurlencode($key).(($entry['renderer'] ?? '') === 'structured' ? '#luyen-tap' : '#luyentap'),
+            'url'=>$baseUrl.(($entry['renderer'] ?? '') === 'structured' ? '#luyen-tap' : '#luyentap'),
             'questions'=>$questions,
         ];
     }
