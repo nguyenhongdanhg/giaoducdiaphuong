@@ -46,10 +46,11 @@
  const read=document.getElementById('readLesson'),speechStatus=document.getElementById('speechStatus');
  if(read&&speechStatus){
   const audio=new Audio();
-  let run=0, controller, url='', waitingForTap=false, usingDevice=false;
+  let run=0, controller, url='', waitingForTap=false, usingDevice=false, currentPart=0;
   const speech=cfg.speech;
   function releaseAudio(){
    audio.onended=null;
+   audio.onerror=null;
    audio.pause();
    audio.removeAttribute('src');
    if(url)URL.revokeObjectURL(url);
@@ -66,38 +67,54 @@
    read.setAttribute('aria-pressed','false');
    speechStatus.textContent=message;
   }
-  function readOnDevice(id){
+  function readOnDevice(id,startPart=0){
+   if(id!==run||usingDevice)return;
+   releaseAudio();
+   controller?.abort();
+   controller=null;
    if(!('speechSynthesis'in window)){
     stopReading('Thiết bị chưa hỗ trợ đọc văn bản.');
     return;
    }
-   const text=[cfg.title,...[...document.querySelectorAll('.sl-reading-column [data-lesson-prose] > p')].map(el=>el.textContent)].join('. ');
-   const utterance=new SpeechSynthesisUtterance(text);
-   utterance.lang='vi-VN';
-   utterance.rate=.85;
-   utterance.voice=speechSynthesis.getVoices().find(voice=>/^vi(?:-|$)/i.test(voice.lang))||null;
-   utterance.onend=()=>{if(id===run)stopReading('Đã đọc xong.');};
-   utterance.onerror=()=>{if(id===run)stopReading('Thiết bị chưa phát được giọng đọc tiếng Việt.');};
+   const fallback=[cfg.title,...[...document.querySelectorAll('.sl-reading-column [data-lesson-prose] > p')].map(el=>el.textContent)];
+   const source=cfg.readingParts?.length?cfg.readingParts.slice(startPart):fallback;
+   const phrases=source.flatMap(part=>part.replace(/\s+/gu,' ').match(/.{1,280}(?:\s|$)|.{1,280}/gu)||[]);
+   waitingForTap=false;
    usingDevice=true;
-   speechStatus.textContent='Đang đọc bằng giọng thiết bị · bấm lại để dừng.';
-   speechSynthesis.speak(utterance);
+   speechStatus.textContent=startPart>0?'Gemini chưa phát được đoạn tiếp theo. Đang đọc phần còn lại bằng giọng thiết bị.':'Đang đọc bằng giọng thiết bị · bấm lại để dừng.';
+   const voice=speechSynthesis.getVoices().find(item=>/^vi(?:-|$)/i.test(item.lang))||null;
+   let cursor=0;
+   function speakNext(){
+    if(id!==run)return;
+    if(cursor===phrases.length){stopReading('Đã đọc xong.');return;}
+    const utterance=new SpeechSynthesisUtterance(phrases[cursor++].trim());
+    utterance.lang='vi-VN';
+    utterance.rate=.85;
+    utterance.voice=voice;
+    utterance.onend=speakNext;
+    utterance.onerror=()=>{if(id===run)stopReading('Thiết bị chưa phát được giọng đọc tiếng Việt.');};
+    speechSynthesis.speak(utterance);
+   }
+   speakNext();
   }
   async function playAudio(id){
    try{
     await audio.play();
-    if(id===run)speechStatus.textContent='Đang đọc bằng giọng Gemini · bấm lại để dừng.';
+    if(id===run&&!usingDevice)speechStatus.textContent='Đang đọc bằng giọng Gemini · đoạn '+(currentPart+1)+'/'+speech.parts+' · bấm lại để dừng.';
    }catch(error){
     if(id!==run)return;
+    if(usingDevice)return;
     if(error.name==='NotAllowedError'){
      waitingForTap=true;
      speechStatus.textContent='Âm thanh đã sẵn sàng. Bấm lại để phát.';
-    }else stopReading('Chưa phát được âm thanh. Bấm để thử lại.');
+    }else readOnDevice(id,currentPart);
    }
   }
   async function readPart(index,id){
    if(index===speech.parts){stopReading('Đã đọc xong.');return;}
+   currentPart=index;
    releaseAudio();
-   speechStatus.textContent='Đang chuẩn bị âm thanh bài học…';
+   speechStatus.textContent='Đang chuẩn bị đoạn '+(index+1)+'/'+speech.parts+'…';
    try{
     const response=await fetch('/nghe-bai-hoc.php',{
      method:'POST', signal:controller.signal,
@@ -109,11 +126,11 @@
     url=URL.createObjectURL(blob);
     audio.src=url;
     audio.onended=()=>{if(id===run)readPart(index+1,id);};
+    audio.onerror=()=>readOnDevice(id,index);
     await playAudio(id);
    }catch(error){
     if(id!==run)return;
-    if(index===0)readOnDevice(id);
-    else stopReading('Chưa tải được đoạn tiếp theo. Hãy thử lại.');
+    readOnDevice(id,index);
    }
   }
   read.addEventListener('click',()=>{
