@@ -32,6 +32,27 @@
           "type": "question",
           "text": "Ghi tên nghề hoặc làng nghề em sẽ đến. Tìm hiểu người thợ dùng nguyên liệu gì, làm ra sản phẩm nào, thực hiện những bước nào và nghề có ích gì cho địa phương.",
           "source": "HG2, hoạt động 1, tr. 35"
+        },
+        {
+          "id": "phieu-truoc-chuyen-di",
+          "type": "table",
+          "head": [
+            "Tên nghề hoặc làng nghề",
+            "Nguyên liệu",
+            "Sản phẩm chính",
+            "Các bước làm",
+            "Lợi ích"
+          ],
+          "rows": [
+            [
+              "…",
+              "…",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "HG2, tr. 35"
         }
       ],
       "collapsible": true
@@ -149,6 +170,25 @@
           "type": "question",
           "text": "Giới thiệu nghề/làng nghề em đã trải nghiệm: tên, hiểu biết về nghề, cảm xúc và những việc giữ gìn, bảo vệ môi trường làng nghề.",
           "source": "HG2, hoạt động 6, tr. 37"
+        },
+        {
+          "id": "phieu-sau-chuyen-di",
+          "type": "table",
+          "head": [
+            "Tên nghề",
+            "Điều em biết thêm",
+            "Cảm xúc của em",
+            "Việc giữ gìn nghề và bảo vệ môi trường"
+          ],
+          "rows": [
+            [
+              "…",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "HG2, tr. 37"
         }
       ],
       "collapsible": true
