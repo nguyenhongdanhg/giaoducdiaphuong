@@ -924,6 +924,10 @@ geolocateControl.on("trackuserlocationstart", () => {
     let cachedGeoJSON = null; 
     let boundaryData = null; 
     let lookupData = [];
+    const lessonCommune = new URLSearchParams(location.search).get('commune');
+    let lessonFocusDone=false;
+    function focusLessonCommune(){if(!lessonCommune||lessonFocusDone||!boundaryData||!lookupData.length||!map.getSource('boundary-highlight'))return;lessonFocusDone=true;document.getElementById('welcome-overlay').style.display='none';const input=document.getElementById('old-name-input');if(input)input.value=lessonCommune;drawCommuneBoundary(lessonCommune);}
+
     let myChart = null;
     
     
@@ -1070,7 +1074,7 @@ function closeWelcome() {
                 boundaryData = d;
                 map.getSource('boundary-highlight').setData(d);
                 map.fitBounds(turf.bbox(d), { padding: 50 });
-                console.info('Đường bao từ kho bản đồ gốc: chưa xác minh ranh giới hành chính hiện hành.');
+                console.info('Đường bao từ kho bản đồ gốc: chưa xác minh ranh giới hành chính hiện hành.');focusLessonCommune();
             });
 
         fetch('https://raw.githubusercontent.com/daohoangson/dvhcvn/master/data/08.json');
@@ -1268,7 +1272,7 @@ window.playMp3 = (url) => {
         const searchInput = cleanName(communeName);
         
         let targetNewName = communeName; 
-        const entry = lookupData.find(i => cleanName(i.NewName) === searchInput || cleanName(i.OldName) === searchInput || (i.MergedFrom && cleanName(i.MergedFrom).includes(searchInput)));
+        const entry = lookupData.find(i => cleanName(i.NewName) === searchInput);
         
         if (entry) {
             targetNewName = entry.NewName; 
@@ -1284,7 +1288,7 @@ window.playMp3 = (url) => {
 
         const matches = boundaryData.features.filter(f => {
             const fName = cleanName(f.properties.NAME_3 || f.properties.Name || "");
-            return targets.some(t => fName === t || fName.includes(t));
+            return targets.some(t => t && fName === t);
         });
 
         if (matches.length > 0) {
@@ -1320,7 +1324,7 @@ window.playMp3 = (url) => {
             paint: { 'text-color': '#333', 'text-halo-color': '#fff', 'text-halo-width': 2 } 
         });
     }
-    function loadLookup() { Papa.parse(lookupCsvUrl, { download: true, header: true, complete: (res) => { lookupData = res.data; } }); }
+    function loadLookup() { Papa.parse(lookupCsvUrl, { download: true, header: true, complete: (res) => { lookupData = res.data; focusLessonCommune(); } }); }
 
     // UPDATED SEARCH LISTENER
     document.getElementById('old-name-input').addEventListener('keyup', (e) => {
