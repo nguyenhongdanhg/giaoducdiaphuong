@@ -15,7 +15,14 @@ $improvements = survey_improvements();
 $answers = ['respondent_role' => '', 'improvements' => [], 'comment' => ''];
 $errors = [];
 $notice = '';
-$showStats = $_SERVER['REQUEST_METHOD'] !== 'POST' && ($_GET['tab'] ?? '') === 'thong-ke';
+$tab = match ($_GET['tab'] ?? '') {
+    'gop-y' => 'gop-y',
+    'thong-ke' => $_SERVER['REQUEST_METHOD'] === 'POST' ? 'khao-sat' : 'thong-ke',
+    default => 'khao-sat',
+};
+$showFeedback = $tab === 'gop-y';
+$showStats = $tab === 'thong-ke';
+$formUrl = $showFeedback ? '/khao-sat.php?tab=gop-y' : '/khao-sat.php';
 $summary = null;
 $sent = !empty($_SESSION['website_survey_sent']);
 unset($_SESSION['website_survey_sent']);
@@ -40,7 +47,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $notice = 'Biểu mẫu đã hết phiên. Vui lòng kiểm tra nội dung và gửi lại.';
     } elseif ($errors) {
         http_response_code(422);
-        $notice = 'Vui lòng kiểm tra các mục được đánh dấu bên dưới.';
+        $notice = isset($errors['response'])
+            ? ($showFeedback ? 'Hãy chọn đề xuất, nhập góp ý hoặc đính kèm văn bản.' : 'Hãy chọn vai trò và trả lời các câu hỏi khảo sát.')
+            : 'Vui lòng kiểm tra các mục được đánh dấu bên dưới.';
     } elseif (time() - (int)($_SESSION['website_survey_last_sent'] ?? 0) < 15) {
         http_response_code(429);
         header('Retry-After: 15');
@@ -51,7 +60,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $_SESSION['website_survey_last_sent'] = time();
             $_SESSION['website_survey_sent'] = true;
             unset($_SESSION['website_survey_token']);
-            header('Location: /khao-sat.php', true, 303);
+            header('Location: '.$formUrl, true, 303);
             exit;
         } catch (PDOException $e) {
             error_log('Website survey could not save (SQLSTATE '.$e->getCode().')');
@@ -86,7 +95,7 @@ function survey_public_percent(string $label, int $value, int $total): void
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Khảo sát – Góp ý | Học liệu số giáo dục địa phương</title>
-    <link rel="stylesheet" href="/assets/css/website-survey.css?v=2">
+    <link rel="stylesheet" href="/assets/css/website-survey.css?v=3">
 </head>
 <body class="survey-page">
 <?php gddp_header('survey'); ?>
@@ -94,10 +103,11 @@ function survey_public_percent(string $label, int $value, int $total): void
     <div class="survey-intro">
         <h1>Khảo sát – Góp ý</h1>
         <p>Chia sẻ trải nghiệm của bạn để Học liệu số Giáo dục địa phương Tuyên Quang phục vụ việc dạy, học và tra cứu tốt hơn.</p>
-        <small>Khoảng 2 phút · Không cần đăng nhập</small>
+        <?php if (!$showStats): ?><small><?= $showFeedback ? 'Không cần đăng nhập' : 'Khoảng 2 phút · Không cần đăng nhập' ?></small><?php endif; ?>
     </div>
     <nav class="survey-tabs" aria-label="Khảo sát và thống kê">
-        <a href="/khao-sat.php"<?= !$showStats ? ' aria-current="page"' : '' ?>>Khảo sát &amp; Góp ý</a>
+        <a href="/khao-sat.php"<?= $tab === 'khao-sat' ? ' aria-current="page"' : '' ?>>Khảo sát</a>
+        <a href="/khao-sat.php?tab=gop-y"<?= $showFeedback ? ' aria-current="page"' : '' ?>>Góp ý</a>
         <a href="/khao-sat.php?tab=thong-ke"<?= $showStats ? ' aria-current="page"' : '' ?>>Thống kê</a>
     </nav>
     <?php if ($showStats): ?>
@@ -139,14 +149,14 @@ function survey_public_percent(string $label, int $value, int $total): void
         </div>
     <?php else: ?>
         <?php if ($notice !== ''): ?><p class="survey-alert" role="alert"><?= e($notice) ?></p><?php endif; ?>
-        <?php if (isset($errors['response'])): ?><p class="survey-alert" role="alert"><?= e($errors['response']) ?></p><?php endif; ?>
-        <form action="/khao-sat.php" method="post" enctype="multipart/form-data" class="survey-form">
+        <form action="<?= e($formUrl) ?>" method="post"<?= $showFeedback ? ' enctype="multipart/form-data"' : '' ?> class="survey-form<?= $showFeedback ? ' survey-form-feedback' : '' ?>">
             <input type="hidden" name="_token" value="<?= e($token) ?>">
+            <?php if (!$showFeedback): ?>
             <section class="survey-card" aria-labelledby="survey-evaluation">
                 <h2 id="survey-evaluation">Trải nghiệm của bạn</h2>
-                <p class="survey-help">Bạn có thể trả lời khảo sát, gửi góp ý hoặc làm cả hai.</p>
+                <p class="survey-help">Chọn vai trò và một phương án cho mỗi câu.</p>
                 <label class="survey-role" for="respondent_role">Bạn sử dụng website với vai trò nào?</label>
-                <select id="respondent_role" name="respondent_role"<?= isset($errors['respondent_role']) ? ' aria-invalid="true" aria-describedby="error-respondent_role"' : '' ?>>
+                <select id="respondent_role" name="respondent_role" required<?= isset($errors['respondent_role']) ? ' aria-invalid="true" aria-describedby="error-respondent_role"' : '' ?>>
                     <option value="">Chọn vai trò</option>
                     <?php foreach ($roles as $key => $label): ?>
                         <option value="<?= e($key) ?>"<?= $key === $answers['respondent_role'] ? ' selected' : '' ?>><?= e($label) ?></option>
@@ -154,10 +164,11 @@ function survey_public_percent(string $label, int $value, int $total): void
                 </select>
                 <?php if (isset($errors['respondent_role'])): ?><p class="survey-error" id="error-respondent_role"><?= e($errors['respondent_role']) ?></p><?php endif; ?>
 
+                <div class="survey-question-grid">
                 <?php foreach ($questions as $key => $question): ?>
                     <div class="survey-question">
                         <label for="<?= e($key) ?>"><?= e($question['prompt']) ?></label>
-                        <select id="<?= e($key) ?>" name="<?= e($key) ?>"<?= isset($errors[$key]) ? ' aria-invalid="true" aria-describedby="error-'.e($key).'"' : '' ?>>
+                        <select id="<?= e($key) ?>" name="<?= e($key) ?>" required<?= isset($errors[$key]) ? ' aria-invalid="true" aria-describedby="error-'.e($key).'"' : '' ?>>
                             <option value="">Chọn mức đánh giá</option>
                             <?php foreach ($question['scale'] as $index => $label): $rating = $index + 1; ?>
                                 <option value="<?= $rating ?>"<?= ($answers[$key] ?? 0) === $rating ? ' selected' : '' ?>><?= e($label) ?></option>
@@ -166,8 +177,9 @@ function survey_public_percent(string $label, int $value, int $total): void
                         <?php if (isset($errors[$key])): ?><p class="survey-error" id="error-<?= e($key) ?>"><?= e($errors[$key]) ?></p><?php endif; ?>
                     </div>
                 <?php endforeach; ?>
+                </div>
             </section>
-
+            <?php else: ?>
             <section class="survey-card" aria-labelledby="survey-improvement-title">
                 <h2 id="survey-improvement-title">Góp ý cải tiến</h2>
                 <fieldset class="survey-priorities">
@@ -180,6 +192,9 @@ function survey_public_percent(string $label, int $value, int $total): void
                     </div>
                     <?php if (isset($errors['improvements'])): ?><p class="survey-error"><?= e($errors['improvements']) ?></p><?php endif; ?>
                 </fieldset>
+            </section>
+            <section class="survey-card" aria-labelledby="survey-feedback-title">
+                <h2 id="survey-feedback-title">Nội dung góp ý</h2>
                 <label class="survey-role" for="comment">Nhập góp ý <small>(không bắt buộc)</small></label>
                 <textarea id="comment" name="comment" maxlength="1500" rows="3" aria-describedby="survey-comment-help<?= isset($errors['comment']) ? ' error-comment' : '' ?>"<?= isset($errors['comment']) ? ' aria-invalid="true"' : '' ?> placeholder="Bạn muốn thay đổi hoặc bổ sung điều gì?"><?= e($answers['comment']) ?></textarea>
                 <p class="survey-help" id="survey-comment-help">Tối đa 1.500 ký tự. Vui lòng tránh ghi tên riêng, số điện thoại hoặc thông tin của học sinh.</p>
@@ -189,7 +204,8 @@ function survey_public_percent(string $label, int $value, int $total): void
                 <p class="survey-help" id="survey-attachment-help">PDF, DOCX hoặc TXT (UTF-8), tối đa 2 MB. Có thể gửi tệp, nhập góp ý hoặc dùng cả hai.</p>
                 <?php if (isset($errors['attachment'])): ?><p class="survey-error" id="error-attachment"><?= e($errors['attachment']) ?></p><?php endif; ?>
             </section>
-            <button class="survey-submit" type="submit">Gửi phản hồi</button>
+            <?php endif; ?>
+            <button class="survey-submit" type="submit"><?= $showFeedback ? 'Gửi góp ý' : 'Gửi khảo sát' ?></button>
         </form>
     <?php endif; ?>
 </main>
