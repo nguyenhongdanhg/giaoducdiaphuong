@@ -16,7 +16,7 @@ $seen=[];
    foreach($lesson['sections']??[] as $section)foreach($section['blocks']??[] as $block)if(($block['type']??'')==='gallery')foreach($block['items']??[] as $im)$images[]=$im;
    foreach($images as $im){
     $p=(string)($im['path']??'');$box=$im['bbox']??[];
-    if(!preg_match('~^assets/[a-zA-Z0-9_.-]+\.(jpg|jpeg|png|webp)$~iD',$p)||!is_array($box)||count($box)!==4||!is_file($base.'/'.$p)||empty($im['source'])||empty($im['pdf']))continue;
+    if(!preg_match('~^assets/[a-zA-Z0-9_.-]+\.(jpg|jpeg|png|webp|svg)$~iD',$p)||!is_array($box)||count($box)!==4||!is_file($base.'/'.$p)||empty($im['source'])||empty($im['pdf']))continue;
     $url=$entry['asset_path'].$p;$finger=$topic['id'].'|'.$im['source'].'|'.$im['pdf'].'|'.json_encode($box);
     if(isset($seen[$finger]))continue;$seen[$finger]=true;
     $topicGroups[$topic['id']]=['title'=>$topic['title'],'grade'=>$topic['grade']];
