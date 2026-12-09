@@ -32,13 +32,13 @@
         {
           "id": "muc-tieu",
           "type": "p",
-          "text": "Hiểu cốt truyện, nhân vật và bài học cảnh giác, dũng cảm, biết ơn; rèn đọc, nghe, nói, viết và tình yêu vật nuôi.",
+          "text": "Hiểu nội dung và ý nghĩa truyện ngụ ngôn Sự tích trâu nhà. Luyện đọc, viết, nghe và nói. Biết yêu thương loài vật, rút ra bài học về sự cảnh giác và lòng biết ơn.",
           "source": "HG4, tr. 36–40"
         },
         {
           "id": "khoi-dong",
           "type": "question",
-          "text": "Bắt chước tiếng kêu của một con vật để các bạn đoán. Sau đó đọc câu đố ở trang 36 và ghép các manh mối: ăn cỏ, đầu có hai sừng, lỗ mũi buộc thừng và kéo cày giỏi.",
+          "text": "Bắt chước tiếng kêu để các bạn đoán tên một con vật. Giải câu đố: Con gì ăn cỏ, đầu có hai sừng, lỗ mũi buộc thừng, kéo cày rất giỏi?",
           "source": "HG4, tr. 36"
         }
       ]
@@ -52,19 +52,19 @@
         {
           "id": "tac-gia",
           "type": "p",
-          "text": "Sách giới thiệu Nguyễn Trần Bé sinh năm 1960 ở Hoa Lư, Ninh Bình; là hội viên Hội Nhà văn Việt Nam, từng công tác tại Hội Văn học nghệ thuật Hà Giang. Sự tích trâu nhà được dẫn từ tập Đá núi, xuất bản năm 2002. Địa danh quê tác giả là địa danh tiểu sử trong sách; không dùng để xác định đơn vị hành chính hiện nay.",
+          "text": "Nguyễn Trần Bé sinh năm 1960 tại Hoa Lư, Ninh Bình (địa danh theo tiểu sử). Ông là hội viên Hội Nhà văn Việt Nam và từng giữ chức Phó Chủ tịch Hội Văn học nghệ thuật tỉnh Hà Giang. Sự tích trâu nhà được trích từ tập truyện Đá Núi, xuất bản năm 2002.",
           "source": "HG4, tr. 38"
         },
         {
           "id": "ban-doc",
           "type": "source_note",
-          "text": "Phần dưới kể lại cốt truyện bằng lời biên tập. Mở HG4 tr. 36–38 trong hồ sơ nguồn để đọc bản văn, đối chiếu lời nhân vật và tìm dẫn chứng chính xác.",
+          "text": "Đọc bản văn Sự tích trâu nhà ở ba trang 36–38 trong mục Nguồn đối chiếu. Phần kể tóm tắt dưới đây giúp em theo dõi cốt truyện; hãy trở lại bản văn khi cần tìm từ ngữ hoặc lời nhân vật.",
           "source": "HG4, tr. 36–38"
         },
         {
           "id": "doan-mot",
           "type": "p",
-          "text": "Thuở các loài vật còn hiểu tiếng người, gia đình Trâu Bố, Trâu Mẹ, Trâu Con sống yên bình trong rừng. Một con hổ chột mắt tìm cách săn bắt họ. Nhờ Trâu Bố luôn để ý mùi và tiếng hổ, cả nhà nhiều lần kịp tìm chỗ tránh. Hổ kiên trì rình sơ hở.",
+          "text": "Thuở con người và loài vật còn hiểu tiếng nói của nhau, gia đình Trâu Bố, Trâu Mẹ và Trâu Con sống yên bình trong rừng. Mỗi ngày, Trâu Bố dẫn cả nhà đi ăn cỏ. Một con hổ vằn chột mắt vào rừng rình bắt Trâu Mẹ và Trâu Con. Hễ ngửi thấy mùi hổ hoặc nghe tiếng gầm, Trâu Bố đưa cả nhà đi ẩn nấp. Hổ đổi cách săn: lặng lẽ bám theo, chờ Trâu Bố sơ hở.",
           "source": "HG4, tr. 36–37"
         },
         {
@@ -74,7 +74,7 @@
           "items": [
             {
               "path": "assets/hg4-37-1.svg",
-              "caption": "Minh hoạ hổ rình gia đình trâu",
+              "caption": "Hình 1. Hổ chột mắt rình bắt gia đình nhà Trâu",
               "source": "HG4",
               "pdf": 37,
               "bbox": [
@@ -90,7 +90,7 @@
         {
           "id": "doan-hai",
           "type": "p",
-          "text": "Một hôm, Trâu Con trượt gần hồ; Trâu Bố dùng sừng đỡ con. Đúng lúc ấy, hổ từ bụi cây lao đến. Trâu Bố báo động và chống cự nhưng không thoát được. Một người thợ săn bắn hạ hổ, cứu Trâu Bố. Trâu Bố cảm tạ; người thợ săn coi giúp người gặp nạn là điều nên làm.",
+          "text": "Một hôm, Trâu Con trượt chân suýt ngã xuống hồ. Trâu Bố đưa đôi sừng đỡ con. Lúc ấy, hổ từ bụi cây chồm lên mình Trâu Bố. Trâu Bố kêu báo động, tránh vuốt hổ và cố hất hổ xuống đất. Trâu Mẹ và Trâu Con kêu lên. Một người thợ săn bắn hạ hổ, cứu Trâu Bố. Trâu Bố quỳ xuống cảm tạ. Người thợ săn cho rằng giúp người gặp nạn là điều nên làm.",
           "source": "HG4, tr. 37–38"
         },
         {
@@ -100,7 +100,7 @@
           "items": [
             {
               "path": "assets/hg4-38-1.svg",
-              "caption": "Minh hoạ hổ tấn công Trâu Bố",
+              "caption": "Hình 2. Hổ chột mắt chồm lên mình Trâu Bố",
               "source": "HG4",
               "pdf": 38,
               "bbox": [
@@ -116,13 +116,43 @@
         {
           "id": "doan-ba",
           "type": "p",
-          "text": "Thấy người thợ săn khó mang con hổ về, Trâu Bố đề nghị chở giúp. Trên đường, biết gia đình người thợ săn làm ruộng vất vả, trâu muốn dùng sức khoẻ để giúp. Người thợ săn nghĩ đến cày, bừa. Trâu Bố đưa cả nhà về cùng giúp việc đồng áng. Truyện dùng cách kể tưởng tượng để giải thích trâu rừng thành trâu nhà và ca ngợi sự biết ơn.",
+          "text": "Thấy con hổ quá nặng, Trâu Bố đề nghị mang giúp người thợ săn. Trên đường về, người thợ săn kể gia đình làm nông, vất vả nhất là làm đất. Trâu Bố muốn dùng sức mình giúp người. Người thợ săn nghĩ cách làm cày, bừa để trâu kéo. Trâu Bố gọi Trâu Mẹ và Trâu Con cùng về giúp làm ruộng nương. Truyện giải thích bằng tưởng tượng việc trâu rừng trở thành trâu nhà và ca ngợi lòng biết ơn.",
           "source": "HG4, tr. 38"
         },
         {
           "id": "doc-hieu",
           "type": "question",
-          "text": "Cuộc sống gia đình trâu trước khi hổ đến ra sao? Hổ có đặc điểm, mục đích gì? Trâu Bố đề phòng thế nào, hổ thay đổi cách săn ra sao? Vì sao Trâu Bố bị vồ, phản ứng thế nào? Ai cứu, trâu báo đáp bằng việc gì? Theo truyện, vì sao có trâu nhà?",
+          "text": "1. Trước khi hổ chột mắt xuất hiện, gia đình trâu sống như thế nào?",
+          "source": "HG4, tr. 39"
+        },
+        {
+          "id": "doc-hieu-2",
+          "type": "question",
+          "text": "2. Hổ có đặc điểm gì? Nó vào khu rừng để làm gì? Quan sát hình 1 để tìm chi tiết minh họa.",
+          "source": "HG4, tr. 39"
+        },
+        {
+          "id": "doc-hieu-3",
+          "type": "question",
+          "text": "3. Thói quen nào của Trâu Bố khiến hổ không bắt được Trâu Mẹ và Trâu Con? Hổ thay đổi cách săn mồi ra sao?",
+          "source": "HG4, tr. 39"
+        },
+        {
+          "id": "doc-hieu-4",
+          "type": "question",
+          "text": "4. Vì sao Trâu Bố bị hổ vồ? Sau đó Trâu Bố đã làm gì? Đối chiếu câu trả lời với hình 2.",
+          "source": "HG4, tr. 39"
+        },
+        {
+          "id": "doc-hieu-5",
+          "type": "question",
+          "text": "5. Ai cứu Trâu Bố? Trâu Bố đã làm gì để đền đáp ơn cứu mạng?",
+          "source": "HG4, tr. 39"
+        },
+        {
+          "id": "doc-hieu-6",
+          "type": "question",
+          "text": "6. Theo truyện, vì sao trâu rừng trở thành trâu nhà?",
           "source": "HG4, tr. 39"
         }
       ]
@@ -144,39 +174,6 @@
           "type": "question",
           "text": "Đọc một bài thơ về trâu mà em biết; mô tả hình dáng, nêu lợi ích của trâu trong đời sống.",
           "source": "HG4, tr. 39"
-        },
-        {
-          "id": "bang-dan-chung",
-          "type": "table",
-          "head": [
-            "Nội dung",
-            "Chi tiết hoặc câu trong bản văn"
-          ],
-          "rows": [
-            [
-              "Thiếu cảnh giác",
-              "Em tìm trong sách"
-            ],
-            [
-              "Dũng cảm",
-              "Em tìm trong sách"
-            ],
-            [
-              "Biết ơn",
-              "Em tìm trong sách"
-            ],
-            [
-              "Giá trị bản thân",
-              "Em tìm trong sách"
-            ]
-          ],
-          "source": "HG4, tr. 40"
-        },
-        {
-          "id": "tim-dan-chung",
-          "type": "question",
-          "text": "Điền bảng bằng từ, câu từ bản văn gốc; trao đổi cách hiểu, không chỉ nêu tên phẩm chất.",
-          "source": "HG4, tr. 40"
         }
       ]
     },
@@ -187,9 +184,54 @@
       "color": "rose",
       "blocks": [
         {
+          "id": "bang-dan-chung",
+          "type": "table",
+          "head": [
+            "Nội dung",
+            "Câu hoặc từ"
+          ],
+          "rows": [
+            [
+              "Thiếu cảnh giác",
+              "…"
+            ],
+            [
+              "Dũng cảm",
+              "…"
+            ],
+            [
+              "Lòng biết ơn",
+              "…"
+            ],
+            [
+              "Giá trị bản thân",
+              "…"
+            ]
+          ],
+          "source": "HG4, tr. 40"
+        },
+        {
+          "id": "tim-dan-chung",
+          "type": "question",
+          "text": "Ghi theo thứ tự bốn dòng trong bảng. Với mỗi dòng, tìm một từ hoặc câu trong bản văn trang 36–38 và ghi số trang.",
+          "source": "HG4, tr. 40"
+        },
+        {
           "id": "viet-doan",
           "type": "question",
-          "text": "Chọn viết về một lần thiếu cảnh giác và hậu quả, sự dũng cảm, lòng biết ơn hoặc nhận ra giá trị bản thân. Vẽ cảnh trâu cày, gặm cỏ; hoặc tả vật nuôi yêu thích theo hình dáng, hoạt động, ích lợi, tình cảm và việc chăm sóc.",
+          "text": "Viết đoạn văn ngắn về một trong bốn đề tài: bài học từ một lần thiếu cảnh giác và hậu quả; sự dũng cảm của em hoặc bạn bè; lòng biết ơn; nhận ra giá trị bản thân.",
+          "source": "HG4, tr. 40"
+        },
+        {
+          "id": "ve-trau",
+          "type": "question",
+          "text": "Vẽ tranh về con trâu, chẳng hạn trâu cày ruộng hoặc gặm cỏ trên cánh đồng. Em có thể nộp ảnh bức tranh.",
+          "source": "HG4, tr. 40"
+        },
+        {
+          "id": "ta-vat-nuoi",
+          "type": "question",
+          "text": "Tả một con vật nuôi em yêu thích: giới thiệu con vật, tả hình dáng, hoạt động và thói quen hằng ngày; nêu ích lợi, tình cảm của em và việc em muốn làm để chăm sóc nó.",
           "source": "HG4, tr. 40"
         }
       ]
@@ -231,7 +273,7 @@
   ],
   "assignment": {
     "title": "Sản phẩm đọc truyện",
-    "prompt": "Nộp bảng dẫn chứng và đoạn văn liên hệ hoặc bài tả vật nuôi; nếu trích lời truyện, ghi trang nguồn.",
+    "prompt": "Nộp bảng dẫn chứng và đoạn văn liên hệ. Nộp thêm ảnh tranh vẽ và bài tả con vật nuôi theo hướng dẫn của giáo viên. Ghi số trang nếu trích lời truyện.",
     "source": "HG4, tr. 36–40",
     "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
   },
@@ -251,38 +293,110 @@
   "coverage": [
     {
       "unit": "HG4.5",
-      "source_activity": "HG4, tr. 36 · Chơi mô phỏng tiếng kêu để đoán con vật; giải câu đố trong sách về con vật ăn cỏ",
+      "source_activity": "HG4, tr. 36 · Mục tiêu đọc hiểu, giao tiếp và thái độ",
+      "target": "muc-tieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.5",
+      "source_activity": "HG4, tr. 36 · Mô phỏng tiếng kêu và câu đố về trâu",
       "target": "khoi-dong",
       "treatment": "adapted_with_source_scope"
     },
     {
       "unit": "HG4.5",
-      "source_activity": "HG4, tr. 39 · Cuộc sống gia đình trâu trước khi hổ đến ra sao? Hổ có đặc điểm, mục đích gì? Tr",
+      "source_activity": "HG4, tr. 36–38 · Bản văn ngụ ngôn và lời nhân vật",
+      "target": "ban-doc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.5",
+      "source_activity": "HG4, tr. 37 · Hình 1: hổ rình gia đình trâu",
+      "target": "ho-rinh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.5",
+      "source_activity": "HG4, tr. 38 · Hình 2: hổ tấn công Trâu Bố",
+      "target": "ho-tan-cong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.5",
+      "source_activity": "HG4, tr. 38 · Tiểu sử và nguồn tác phẩm",
+      "target": "tac-gia",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.5",
+      "source_activity": "HG4, tr. 39 · Câu đọc hiểu 1",
       "target": "doc-hieu",
       "treatment": "adapted_with_source_scope"
     },
     {
       "unit": "HG4.5",
-      "source_activity": "HG4, tr. 39 · Phân vai người dẫn chuyện, hổ, Trâu Bố, Trâu Mẹ, Trâu Con và thợ săn. Diễn lại; ",
+      "source_activity": "HG4, tr. 39 · Câu đọc hiểu 2",
+      "target": "doc-hieu-2",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.5",
+      "source_activity": "HG4, tr. 39 · Câu đọc hiểu 3",
+      "target": "doc-hieu-3",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.5",
+      "source_activity": "HG4, tr. 39 · Câu đọc hiểu 4",
+      "target": "doc-hieu-4",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.5",
+      "source_activity": "HG4, tr. 39 · Câu đọc hiểu 5",
+      "target": "doc-hieu-5",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.5",
+      "source_activity": "HG4, tr. 39 · Câu đọc hiểu 6",
+      "target": "doc-hieu-6",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.5",
+      "source_activity": "HG4, tr. 39 · Đóng vai và nhận xét",
       "target": "dong-vai",
       "treatment": "adapted_with_source_scope"
     },
     {
       "unit": "HG4.5",
-      "source_activity": "HG4, tr. 39 · Đọc một bài thơ về trâu mà em biết; mô tả hình dáng, nêu lợi ích của trâu trong ",
+      "source_activity": "HG4, tr. 39 · Đọc thơ, miêu tả và nêu ích lợi của trâu",
       "target": "con-trau",
       "treatment": "adapted_with_source_scope"
     },
     {
       "unit": "HG4.5",
-      "source_activity": "HG4, tr. 40 · Điền bảng bằng từ, câu từ bản văn gốc; trao đổi cách hiểu, không chỉ nêu tên phẩ",
-      "target": "tim-dan-chung",
+      "source_activity": "HG4, tr. 40 · Bảng dẫn chứng bốn nội dung",
+      "target": "bang-dan-chung",
       "treatment": "adapted_with_source_scope"
     },
     {
       "unit": "HG4.5",
-      "source_activity": "HG4, tr. 40 · Chọn viết về một lần thiếu cảnh giác và hậu quả, sự dũng cảm, lòng biết ơn hoặc ",
+      "source_activity": "HG4, tr. 40 · Viết đoạn văn liên hệ",
       "target": "viet-doan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.5",
+      "source_activity": "HG4, tr. 40 · Vẽ tranh về con trâu",
+      "target": "ve-trau",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.5",
+      "source_activity": "HG4, tr. 40 · Viết bài tả vật nuôi",
+      "target": "ta-vat-nuoi",
       "treatment": "adapted_with_source_scope"
     }
   ],

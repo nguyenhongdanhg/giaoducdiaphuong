@@ -298,6 +298,46 @@
         "commit": "fb457a769db3cf78598ebaeda61e84c67895eadb",
         "status": "in_review"
       }
-    ]
+    ],
+    "continuation_2026_12_10": {
+      "branch": "feature/complete-143-lesson-source-audit",
+      "pull_request": 95,
+      "status": "in_progress",
+      "verified_source_files": {
+        "HG4": {
+          "pdf_pages": 66,
+          "sha256": "d3df47076847fa8f9ee1f643ab9b4421b6ddd012b9f0b059d6cb0654e8a6a658"
+        },
+        "TQ4": {
+          "pdf_pages": 46,
+          "sha256": "9be80197e07166700c8aca41c44ae3c1860733a58e26ace70e5afc52d08eeb5b"
+        }
+      },
+      "lessons_reviewed_across_assigned_pages": [
+        "l4-su-tich-trau-nha",
+        "l4-khuoi-pin",
+        "l4-soong-co",
+        "l4-nghe-che",
+        "l4-le-hoi-dong-tien",
+        "l4-am-thuc",
+        "l4-thien-nhien",
+        "l4-khi-hau"
+      ],
+      "registry_and_local_route_checks": 143,
+      "production_revisions_verified": 0,
+      "last_reviewed": {
+        "lesson": "l4-khi-hau",
+        "HG4_pdf": "14–20"
+      },
+      "next_review": {
+        "lesson": "l4-nhan-vat",
+        "source_unit": "HG4.3",
+        "start_pdf": 21,
+        "end_pdf": 28,
+        "scope": "Kiểm tra lại phiếu tám chỗ trống, tên và mốc lịch sử sau các sửa đổi trước."
+      },
+      "ledger": "docs/DOI_CHIEU_TRANG_NGUON_143_BAI.csv",
+      "release_gate": "Chỉ hợp nhất khi đã đối chiếu toàn bộ 143 bài, kiểm thử đạt và ghi rõ những vấn đề cần xác minh. Hai bản nháp lớp 10 được theo dõi riêng."
+    }
   }
 }

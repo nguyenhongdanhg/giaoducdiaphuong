@@ -42,7 +42,7 @@
           "items": [
             {
               "path": "assets/tq4-29-1.svg",
-              "caption": "Ảnh mở đầu: một lễ hội trong tư liệu",
+              "caption": "Hình 1. Đoàn rước trong lễ hội",
               "source": "TQ4",
               "pdf": 29,
               "bbox": [
@@ -55,7 +55,7 @@
             },
             {
               "path": "assets/tq4-29-2.svg",
-              "caption": "Ảnh mở đầu: hoạt động lễ hội",
+              "caption": "Hình 2. Sinh hoạt cộng đồng tại sân hội",
               "source": "TQ4",
               "pdf": 29,
               "bbox": [
@@ -68,7 +68,7 @@
             },
             {
               "path": "assets/tq4-29-3.svg",
-              "caption": "Ảnh mở đầu: lễ hội quê hương",
+              "caption": "Hình 3. Đua thuyền",
               "source": "TQ4",
               "pdf": 29,
               "bbox": [
@@ -81,7 +81,7 @@
             },
             {
               "path": "assets/tq4-29-4.svg",
-              "caption": "Ảnh mở đầu: lễ hội quê hương",
+              "caption": "Hình 4. Trình diễn đèn trong lễ hội",
               "source": "TQ4",
               "pdf": 29,
               "bbox": [
@@ -130,7 +130,7 @@
           "items": [
             {
               "path": "assets/tq4-30-1.svg",
-              "caption": "Khai mạc lễ hội Động Tiên",
+              "caption": "Hình 5. Khai mạc lễ hội Động Tiên",
               "source": "TQ4",
               "pdf": 30,
               "bbox": [
@@ -143,7 +143,7 @@
             },
             {
               "path": "assets/tq4-30-2.svg",
-              "caption": "Lễ tế tại đình Vị Khê",
+              "caption": "Hình 6. Lễ tế tại đình Vị Khê",
               "source": "TQ4",
               "pdf": 30,
               "bbox": [
@@ -156,7 +156,7 @@
             },
             {
               "path": "assets/tq4-30-3.svg",
-              "caption": "Dâng lễ lên Động Tiên",
+              "caption": "Hình 7. Dâng lễ lên Động Tiên",
               "source": "TQ4",
               "pdf": 30,
               "bbox": [
@@ -169,7 +169,7 @@
             },
             {
               "path": "assets/tq4-30-4.svg",
-              "caption": "Rước lễ xuống",
+              "caption": "Hình 8. Rước lễ xuống",
               "source": "TQ4",
               "pdf": 30,
               "bbox": [
@@ -191,7 +191,7 @@
         {
           "id": "phan-hoi",
           "type": "p",
-          "text": "Phần hội có hát Then, múa khèn, hoạt cảnh sự tích nàng tiên thứ bảy và chàng mồ côi; các trò chơi, thể thao dân gian như bịt mắt đập niêu, tung còn và chơi đu. Người dân trưng bày, trao đổi sản vật và món ăn như thịt trâu khô, thịt lợn muối chua, mắm cá chép ruộng trộn thính, bánh sừng bò, cơm lam ngũ sắc, mật ong, rượu Cham Chu, vịt bầu Minh Hương, thổ cẩm. Đây là mô tả sản vật, không phải hoạt động học sinh phải sử dụng mọi sản phẩm.",
+          "text": "Phần hội có hát Then, múa khèn, hoạt cảnh sự tích nàng tiên thứ bảy và chàng mồ côi; các trò chơi, thể thao dân gian như bịt mắt đập niêu, tung còn; hình tư liệu còn ghi nhận hoạt động chọi dê. Người dân trưng bày, trao đổi sản vật và món ăn như thịt trâu khô, thịt lợn muối chua, mắm cá chép ruộng trộn thính, bánh sừng bò, cơm lam ngũ sắc, mật ong, rượu Cham Chu, vịt bầu Minh Hương, thổ cẩm. Đây là mô tả sản vật, không phải hoạt động học sinh phải sử dụng mọi sản phẩm.",
           "source": "TQ4, tr. 29–30"
         },
         {
@@ -201,7 +201,7 @@
           "items": [
             {
               "path": "assets/tq4-31-1.svg",
-              "caption": "Hoạt cảnh nàng tiên thứ bảy và chàng mồ côi",
+              "caption": "Hình 9. Hoạt cảnh nàng tiên thứ bảy và chàng mồ côi",
               "source": "TQ4",
               "pdf": 31,
               "bbox": [
@@ -214,7 +214,7 @@
             },
             {
               "path": "assets/tq4-31-2.svg",
-              "caption": "Bịt mắt đập niêu",
+              "caption": "Hình 10. Bịt mắt đập niêu",
               "source": "TQ4",
               "pdf": 31,
               "bbox": [
@@ -227,7 +227,7 @@
             },
             {
               "path": "assets/tq4-31-3.svg",
-              "caption": "Tung còn",
+              "caption": "Hình 11. Tung còn",
               "source": "TQ4",
               "pdf": 31,
               "bbox": [
@@ -240,7 +240,7 @@
             },
             {
               "path": "assets/tq4-31-4.svg",
-              "caption": "Chọi dê",
+              "caption": "Hình 12. Chọi dê",
               "source": "TQ4",
               "pdf": 31,
               "bbox": [
@@ -253,7 +253,7 @@
             },
             {
               "path": "assets/tq4-31-5.svg",
-              "caption": "Vịt bầu Minh Hương",
+              "caption": "Hình 13. Vịt bầu Minh Hương",
               "source": "TQ4",
               "pdf": 31,
               "bbox": [
@@ -266,7 +266,7 @@
             },
             {
               "path": "assets/tq4-31-6.svg",
-              "caption": "Sản vật tại lễ hội",
+              "caption": "Hình 14. Sản vật tại lễ hội",
               "source": "TQ4",
               "pdf": 31,
               "bbox": [
@@ -288,7 +288,25 @@
         {
           "id": "doc-hieu",
           "type": "question",
-          "text": "Lễ hội ở đâu, tổ chức khi nào, thể hiện mong ước gì? Người dân mang sản vật đến để làm gì? Phân biệt phần lễ và phần hội bằng ví dụ trong bài.",
+          "text": "1. Lễ hội Động Tiên được tổ chức ở địa điểm nào của tỉnh Tuyên Quang?",
+          "source": "TQ4, tr. 31"
+        },
+        {
+          "id": "doc-hieu-lich",
+          "type": "question",
+          "text": "2. Theo lịch truyền thống, lễ hội diễn ra khi nào?",
+          "source": "TQ4, tr. 31"
+        },
+        {
+          "id": "doc-hieu-uoc-nguyen",
+          "type": "question",
+          "text": "3. Lễ hội thể hiện những mong ước nào của người dân?",
+          "source": "TQ4, tr. 31"
+        },
+        {
+          "id": "doc-hieu-san-vat",
+          "type": "question",
+          "text": "4. Người dân mang sản vật đến lễ hội để làm gì?",
           "source": "TQ4, tr. 31"
         }
       ]
@@ -302,7 +320,42 @@
         {
           "id": "huong-dan",
           "type": "question",
-          "text": "Đóng vai hướng dẫn viên: tên, thời gian, địa điểm, mục đích, hoạt động và cảm xúc, điều ấn tượng.",
+          "text": "Đóng vai hướng dẫn viên, chuẩn bị lời giới thiệu theo sáu ô của sơ đồ: tên lễ hội → thời gian → địa điểm → mục đích → hoạt động chính → cảm xúc hoặc điều em ấn tượng nhất.",
+          "source": "TQ4, tr. 31"
+        },
+        {
+          "id": "phieu-huong-dan",
+          "type": "table",
+          "head": [
+            "Nội dung",
+            "Gợi ý của em"
+          ],
+          "rows": [
+            [
+              "Tên lễ hội",
+              "…"
+            ],
+            [
+              "Thời gian tổ chức",
+              "…"
+            ],
+            [
+              "Địa điểm tổ chức",
+              "…"
+            ],
+            [
+              "Mục đích",
+              "…"
+            ],
+            [
+              "Một số hoạt động chính",
+              "…"
+            ],
+            [
+              "Cảm xúc, suy nghĩ hoặc điều ấn tượng nhất",
+              "…"
+            ]
+          ],
           "source": "TQ4, tr. 31"
         }
       ]
@@ -316,7 +369,13 @@
         {
           "id": "giu-gin",
           "type": "question",
-          "text": "Nêu việc giữ gìn lễ hội. Chọn viết đoạn giới thiệu hoặc tạo áp phích, tranh, khẩu hiệu, bưu thiếp, kịch, bài thuyết trình về lễ hội quê em; thể hiện hoạt động tôn trọng văn hoá và môi trường.",
+          "text": "Nêu những việc em có thể làm để giữ gìn lễ hội truyền thống của quê hương và giữ vệ sinh nơi tổ chức.",
+          "source": "TQ4, tr. 32"
+        },
+        {
+          "id": "san-pham-le-hoi",
+          "type": "question",
+          "text": "Chọn một trong hai nhiệm vụ. A. Viết đoạn văn ngắn giới thiệu lễ hội Động Tiên. B. Giới thiệu một lễ hội quê em bằng áp phích, tranh, khẩu hiệu, bưu thiếp, tiểu phẩm hoặc bài viết kèm thuyết trình. Có thể xem áp phích Động Tiên năm 2023 ở hình 15, trang 32 trong mục Nguồn đối chiếu.",
           "source": "TQ4, tr. 32"
         }
       ]
@@ -375,26 +434,50 @@
   "coverage": [
     {
       "unit": "TQ4.5",
-      "source_activity": "TQ4, tr. 28 · Quan sát các ảnh mở đầu; nói về một lễ hội mà em biết, phân biệt ảnh có chú thíc",
+      "source_activity": "TQ4, tr. 28 · Ảnh mở đầu 1–4 và kể về lễ hội",
       "target": "khoi-dong",
       "treatment": "adapted_with_source_scope"
     },
     {
       "unit": "TQ4.5",
-      "source_activity": "TQ4, tr. 31 · Lễ hội ở đâu, tổ chức khi nào, thể hiện mong ước gì? Người dân mang sản vật đến ",
+      "source_activity": "TQ4, tr. 28 · Địa điểm và lịch âm truyền thống",
+      "target": "thoi-gian",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.5",
+      "source_activity": "TQ4, tr. 29 · Nghi thức và đoàn rước, hình 5–8",
+      "target": "phan-le",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.5",
+      "source_activity": "TQ4, tr. 30 · Trò chơi và trưng bày sản vật, hình 9–14",
+      "target": "phan-hoi-anh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.5",
+      "source_activity": "TQ4, tr. 31 · Bốn câu đọc hiểu",
       "target": "doc-hieu",
       "treatment": "adapted_with_source_scope"
     },
     {
       "unit": "TQ4.5",
-      "source_activity": "TQ4, tr. 31 · Đóng vai hướng dẫn viên: tên, thời gian, địa điểm, mục đích, hoạt động và cảm xú",
-      "target": "huong-dan",
+      "source_activity": "TQ4, tr. 31 · Mẫu hướng dẫn viên đủ sáu ô",
+      "target": "phieu-huong-dan",
       "treatment": "adapted_with_source_scope"
     },
     {
       "unit": "TQ4.5",
-      "source_activity": "TQ4, tr. 32 · Nêu việc giữ gìn lễ hội. Chọn viết đoạn giới thiệu hoặc tạo áp phích, tranh, khẩ",
+      "source_activity": "TQ4, tr. 32 · Gìn giữ lễ hội",
       "target": "giu-gin",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.5",
+      "source_activity": "TQ4, tr. 32 · Hai lựa chọn vận dụng và áp phích mẫu hình 15",
+      "target": "san-pham-le-hoi",
       "treatment": "adapted_with_source_scope"
     }
   ],

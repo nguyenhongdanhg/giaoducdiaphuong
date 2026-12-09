@@ -48,7 +48,7 @@
           "items": [
             {
               "path": "assets/tq4-18-1.svg",
-              "caption": "Sinh hoạt Soọng cô tại Ninh Lai trước sắp xếp, nay thuộc Sơn Thủy",
+              "caption": "Hình 1. Sinh hoạt câu lạc bộ Soọng cô tại Ninh Lai (nay thuộc xã Sơn Thủy, tỉnh Tuyên Quang)",
               "source": "TQ4",
               "pdf": 18,
               "bbox": [
@@ -94,7 +94,7 @@
           "items": [
             {
               "path": "assets/tq4-19-1.svg",
-              "caption": "Chứng nhận di sản trong tư liệu sách",
+              "caption": "Hình 2. Chứng nhận di sản hát Soọng cô của người Sán Dìu ở Sơn Nam, Thiện Kế và Ninh Lai (địa danh theo chứng nhận)",
               "source": "TQ4",
               "pdf": 19,
               "bbox": [
@@ -119,7 +119,19 @@
         {
           "id": "doc-hieu",
           "type": "question",
-          "text": "Ghép các ý: dân tộc – Sán Dìu; thể loại – ví đối đáp; số dạng – ba; nguồn nội dung – cuộc sống; loại di sản – phi vật thể. Những sự vật nào đi vào lời ca? Nêu đặc điểm thơ, âm nhạc, ngôn từ, nơi và dịp diễn xướng.",
+          "text": "Trang phục, nhà ở và các chi tiết nào khác của đời sống được tái hiện trong lời ca Soọng cô?",
+          "source": "TQ4, tr. 19"
+        },
+        {
+          "id": "doc-hieu-dac-diem",
+          "type": "question",
+          "text": "Nêu đặc điểm về thể thơ, âm nhạc và ngôn từ của hát Soọng cô.",
+          "source": "TQ4, tr. 19"
+        },
+        {
+          "id": "doc-hieu-dien-xuong",
+          "type": "question",
+          "text": "Hát Soọng cô thường được trình diễn ở đâu và trong những dịp nào?",
           "source": "TQ4, tr. 19"
         }
       ]
@@ -133,7 +145,7 @@
         {
           "id": "so-do",
           "type": "question",
-          "text": "Vẽ sơ đồ tư duy với các nhánh dân tộc, thể loại, môi trường trình diễn, nội dung và đặc điểm. Trao đổi cách góp phần gìn giữ, phát triển.",
+          "text": "Vẽ sơ đồ tư duy với “Hát Soọng cô” ở giữa và năm nhánh: dân tộc; thể loại; đặc điểm, nội dung; các dạng chính; môi trường diễn xướng. Điền thông tin cho từng nhánh.",
           "source": "TQ4, tr. 19–20"
         },
         {
@@ -143,7 +155,7 @@
           "items": [
             {
               "path": "assets/tq4-21-1.svg",
-              "caption": "Câu lạc bộ Soọng cô ở trường học",
+              "caption": "Hình 3. Câu lạc bộ hát Soọng cô của Trường Tiểu học Ninh Lai",
               "source": "TQ4",
               "pdf": 21,
               "bbox": [
@@ -156,7 +168,7 @@
             },
             {
               "path": "assets/tq4-21-2.svg",
-              "caption": "Truyền dạy tiếng Sán Dìu và Soọng cô",
+              "caption": "Hình 4. Truyền dạy tiếng Sán Dìu và hát Soọng cô trong trường học",
               "source": "TQ4",
               "pdf": 21,
               "bbox": [
@@ -169,7 +181,7 @@
             },
             {
               "path": "assets/tq4-21-3.svg",
-              "caption": "Hát Soọng cô trong lao động sản xuất",
+              "caption": "Hình 5. Hát Soọng cô trong lao động sản xuất",
               "source": "TQ4",
               "pdf": 21,
               "bbox": [
@@ -181,6 +193,12 @@
               "method": "reviewed_figure_crop"
             }
           ]
+        },
+        {
+          "id": "giu-gin-soong-co",
+          "type": "question",
+          "text": "Quan sát hình 3–5. Từ các hoạt động câu lạc bộ, truyền dạy và diễn xướng trong lao động, đề xuất một việc em có thể làm để góp phần giữ gìn làn điệu.",
+          "source": "TQ4, tr. 20"
         }
       ]
     },
@@ -193,7 +211,7 @@
         {
           "id": "tim-hieu",
           "type": "question",
-          "text": "Chọn một nhiệm vụ: cùng bạn, người thân tìm một làn điệu theo tên, lời ca, đặc điểm, nội dung; hoặc tập hát làn điệu Soọng cô/dân ca quê em với người hướng dẫn. Tr. 21 có bài Ca ngợi công lao Bác Hồ, sáng tác và dịch của Nghệ nhân ưu tú Lục Văn Bảy; mở nguồn để đọc lời, không dùng nghe đọc văn bản thay bản hát.",
+          "text": "Chọn một trong hai nhiệm vụ. Cùng bạn bè hoặc người thân tìm hiểu một làn điệu Soọng cô hay làn điệu dân ca quê em theo ba mục: tên, lời ca, đặc điểm và nội dung. Hoặc thực hành hát một làn điệu với người hướng dẫn. Tham khảo lời tiếng Sán Dìu và lời dịch bài Ca ngợi công lao Bác Hồ của Nghệ nhân ưu tú Lục Văn Bảy ở trang 21, trong mục Nguồn đối chiếu.",
           "source": "TQ4, tr. 20–21"
         }
       ]
@@ -234,24 +252,30 @@
     {
       "id": "quiz-ghep-soong-co",
       "type": "match",
-      "q": "Ghép đặc điểm với thông tin phù hợp.",
+      "q": "Ghép năm ô ở cột A với nội dung phù hợp ở cột B.",
       "items": [
         "Dân tộc",
         "Thể loại",
-        "Nguồn nội dung"
+        "Số dạng chính",
+        "Nguồn nội dung",
+        "Loại hình di sản"
       ],
       "choices": [
         "Cuộc sống",
-        "Sán Dìu",
-        "Ví đối đáp"
+        "Dân tộc Sán Dìu",
+        "Hát ví đối đáp",
+        "Di sản văn hóa phi vật thể",
+        "Ba dạng"
       ],
       "answer": [
         "1",
         "2",
-        "0"
+        "4",
+        "0",
+        "3"
       ],
       "source": "TQ4, tr. 17–19",
-      "explain": "Đối chiếu ba ý đã nêu trong đoạn đọc."
+      "explain": "Soọng cô của người Sán Dìu là hát ví đối đáp, có ba dạng chính, lấy chất liệu từ đời sống và thuộc loại hình di sản văn hóa phi vật thể."
     }
   ],
   "assignment": {
@@ -276,25 +300,43 @@
   "coverage": [
     {
       "unit": "TQ4.3",
-      "source_activity": "TQ4, tr. 17 · Xem trích đoạn trình diễn do thầy cô lựa chọn hoặc quan sát ảnh. Chia sẻ cảm nhậ",
+      "source_activity": "TQ4, tr. 17 · Hình 1 và gợi ý xem trình diễn",
       "target": "khoi-dong",
       "treatment": "adapted_with_source_scope"
     },
     {
       "unit": "TQ4.3",
-      "source_activity": "TQ4, tr. 19 · Ghép các ý: dân tộc – Sán Dìu; thể loại – ví đối đáp; số dạng – ba; nguồn nội du",
+      "source_activity": "TQ4, tr. 18 · Hình 2: chứng nhận di sản",
+      "target": "chung-nhan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.3",
+      "source_activity": "TQ4, tr. 19 · Ghép đủ năm cặp",
+      "target": "quiz-ghep-soong-co",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.3",
+      "source_activity": "TQ4, tr. 19 · Ba câu hỏi về nội dung, đặc điểm và môi trường diễn xướng",
       "target": "doc-hieu",
       "treatment": "adapted_with_source_scope"
     },
     {
       "unit": "TQ4.3",
-      "source_activity": "TQ4, tr. 19–20 · Vẽ sơ đồ tư duy với các nhánh dân tộc, thể loại, môi trường trình diễn, nội dung",
+      "source_activity": "TQ4, tr. 19 · Sơ đồ tư duy năm nhánh",
       "target": "so-do",
       "treatment": "adapted_with_source_scope"
     },
     {
       "unit": "TQ4.3",
-      "source_activity": "TQ4, tr. 20–21 · Chọn một nhiệm vụ: cùng bạn, người thân tìm một làn điệu theo tên, lời ca, đặc đ",
+      "source_activity": "TQ4, tr. 20 · Quan sát hình 3–5 về gìn giữ di sản",
+      "target": "giu-gin-soong-co",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.3",
+      "source_activity": "TQ4, tr. 20–21 · Hai lựa chọn vận dụng; dẫn tới lời bài hát và lời dịch",
       "target": "tim-hieu",
       "treatment": "adapted_with_source_scope"
     }
