@@ -259,3 +259,57 @@
 .play-feedback-medal{font-size:clamp(2rem,5vw,4rem);animation:play-arrive .6s ease-out;}
 #play-feedback strong{font-size:clamp(1.4rem,3vw,2.2rem);}
 @media(max-width:550px){.play-room .play-scene{min-height:320px}.play-answer{min-height:48px}[data-theme="doors"] .play-stage-button{min-height:105px}}
+
+/* v6: viewport-first classroom stage and compact question/result views */
+.play-room .play-layout{margin:8px auto;padding-inline:12px}
+.play-room .play-room-hero>div{padding:12px 20px}
+.play-room .play-room-hero h1{font-size:clamp(1.35rem,3vw,2.2rem)}
+.play-active .play-room-hero,.play-active .play-grades,.play-active .play-back{display:none}
+.play-active .play-arena{display:flex;flex-direction:column;gap:6px;min-height:calc(100dvh - 16px);padding:10px}
+.play-active .play-scoreboard{margin:0}
+.play-active .play-team{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 10px;padding:5px}
+.play-active #play-progress{margin:0}
+.play-active .play-scene{flex:1;min-height:0;height:clamp(220px,60dvh,650px);padding:12px;gap:6px}
+.play-active .play-arena:fullscreen{min-height:100dvh}
+.play-modal-head{display:flex;align-items:center;gap:8px}
+#play-context{flex:1;min-width:0}
+#play-close{flex:none;width:42px;height:42px;border:0;border-radius:50%;background:#e9e5f4;color:#30204e;font-size:1.65rem;font-weight:bold}
+#play-dialog{width:min(1040px,calc(100% - 24px));max-height:94dvh;overflow:auto}
+.play-dialog-body{padding:clamp(10px,1.5vw,20px)}
+#play-dialog .play-eyebrow{padding:6px 10px;font-size:.85rem}
+#play-prompt{font-size:clamp(1.05rem,2vw,1.55rem);line-height:1.25;margin:8px 0}
+.play-clock{margin:3px 0}
+#play-choices.has-photo{display:grid;grid-template-columns:minmax(0, .8fr) minmax(0,1.2fr);align-items:center;gap:12px}
+.play-question-photo{width:100%;height:auto;max-height:clamp(100px,26dvh,240px);object-fit:contain;margin:0 auto}
+.play-options{gap:6px;margin:0 0 6px}
+.play-answer{min-height:40px;padding:6px 9px;font-size:clamp(.9rem,1.4vw,1.15rem);box-shadow:none}
+.play-answer.answer-correct{background:#d7f8df!important;border-color:#18804b;outline:2px solid #18804b}
+.play-answer.answer-wrong{background:#ffe1df!important;border-color:#b93838;outline:2px solid #b93838}
+#play-feedback:not(:empty){padding:8px 12px;text-align:left;margin-top:6px;font-size:.9rem;line-height:1.35}
+#play-feedback strong{font-size:clamp(1rem,1.8vw,1.35rem)}
+.play-feedback-medal{display:inline-block;font-size:1.4rem;margin-right:8px;vertical-align:middle}
+#play-feedback p{margin:3px 0}
+#play-next:not(:empty){display:flex;justify-content:flex-end;position:sticky;bottom:0;background:#fff;padding:6px 0 0;z-index:2}
+.play-answered .play-question-photo{max-height:110px}
+.play-answered #play-choices .play-answer{min-height:32px;padding:4px 8px}
+.play-stage-button{position:relative;isolation:isolate;overflow:hidden}
+.play-stage-glow{position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 30%,#fff7 48%,transparent 65%);transform:translateX(-120%)}
+.is-current .play-stage-glow{animation:stage-shimmer 2.8s infinite}
+.is-current .play-stage-icon{animation:stage-float 1.8s ease-in-out infinite}
+.is-entering .play-stage-icon{animation:play-arrive .45s both}
+@keyframes stage-shimmer{70%,100%{transform:translateX(120%)}}
+@keyframes stage-float{50%{transform:translateY(-6px) scale(1.08)}}
+[data-theme="doors"] .play-stage-button{min-height:clamp(82px,19dvh,180px);box-shadow:inset 0 0 0 5px #e9b75b66,0 7px 0 #392247}
+[data-theme="treasure"] .play-board{padding:10px;gap:12px 24px}
+[data-theme="treasure"] .play-stage-button{min-height:65px}
+[data-theme="peak"] .play-stage:nth-child(2){margin-bottom:12px}
+[data-theme="peak"] .play-stage:nth-child(3){margin-bottom:24px}
+[data-theme="peak"] .play-stage:nth-child(4){margin-bottom:36px}
+.play-racer.wood-cart{width:42px;height:23px;top:3px;border-radius:6px;background:linear-gradient(#f4d28a,#a7662f);border:2px solid #674021;box-shadow:inset 0 4px var(--team-color)}
+.wood-cart::before,.wood-cart::after{content:"";position:absolute;bottom:-6px;width:13px;height:13px;border:3px solid #63401f;border-radius:50%;background:#d6a15d}
+.wood-cart::before{left:0}.wood-cart::after{right:0}
+[data-theme="race"] .play-lane{min-height:32px;padding-block:1px}
+[data-theme="race"] .play-rail{height:28px}
+@media(max-height:650px) and (min-width:700px){.play-active .play-scene{height:50dvh}.play-stage-button{min-height:60px}.play-question-photo{max-height:110px}.play-answered .play-question-photo{max-height:70px}}
+@media(max-width:600px){#play-choices.has-photo{grid-template-columns:1fr}.play-question-photo{max-height:120px}.play-active .play-scene{height:auto;min-height:300px}.play-active .play-team{font-size:.8rem}.play-answered #play-choices.has-photo{grid-template-columns:1fr 1.5fr}.play-answered .play-question-photo{max-height:80px}}
+@media(prefers-reduced-motion:reduce){.play-stage-glow,.play-stage-icon{animation:none!important}}
