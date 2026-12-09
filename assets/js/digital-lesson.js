@@ -46,7 +46,7 @@
  const read=document.getElementById('readLesson'),speechStatus=document.getElementById('speechStatus');
  if(read&&speechStatus){
   const audio=new Audio();
-  let run=0, controller, url='', waitingForTap=false, usingDevice=false, currentPart=0;
+  let run=0, controller, url='', waitingForTap=false, usingDevice=false, currentPart=0, pausedByUser=false, playbackRate=1;
   const speech=cfg.speech;
   function releaseAudio(){
    audio.onended=null;
@@ -59,6 +59,7 @@
   function stopReading(message=''){
    document.dispatchEvent(new CustomEvent('lesson-narration-stop',{detail:{message}}));
    run++;
+   pausedByUser=false;
    controller?.abort();
    controller=null;
    waitingForTap=false;
@@ -92,16 +93,19 @@
     document.dispatchEvent(new CustomEvent('lesson-narration-part',{detail:{index:phrase.index}}));
     const utterance=new SpeechSynthesisUtterance(phrase.text.trim());
     utterance.lang='vi-VN';
-    utterance.rate=.85;
+    utterance.rate=.85*playbackRate;
     utterance.voice=voice;
     utterance.onend=speakNext;
     utterance.onerror=()=>{if(id===run)stopReading('Thiết bị chưa phát được giọng đọc tiếng Việt.');};
     speechSynthesis.speak(utterance);
+    if(pausedByUser)speechSynthesis.pause();
    }
    speakNext();
   }
   async function playAudio(id){
    try{
+    if(pausedByUser)return;
+    audio.playbackRate=playbackRate;
     await audio.play();
     document.dispatchEvent(new CustomEvent('lesson-narration-audio',{detail:{audio}}));
     if(id===run&&!usingDevice)speechStatus.textContent='Đang đọc bằng giọng Gemini · đoạn '+(currentPart+1)+'/'+speech.parts+' · bấm lại để dừng.';
@@ -146,7 +150,7 @@
    if(speech?.parts){controller=new AbortController();void readPart(0,id);}
    else readOnDevice(id);
   });
-  window.GDDP_NARRATION={start(index=0){stopReading();const id=++run;read.setAttribute('aria-pressed','true');if(speech?.parts){controller=new AbortController();void readPart(index,id);}else readOnDevice(id,index);},stop:()=>stopReading(),pause(){if(usingDevice)speechSynthesis.pause();else audio.pause();},resume(){if(usingDevice)speechSynthesis.resume();else if(audio.src)void playAudio(run);},get audio(){return usingDevice?null:audio;}};
+  window.GDDP_NARRATION={start(index=0){stopReading();const id=++run;read.setAttribute('aria-pressed','true');if(speech?.parts){controller=new AbortController();void readPart(index,id);}else readOnDevice(id,index);},stop:()=>stopReading(),setRate(rate){playbackRate=rate;audio.playbackRate=rate;},pause(){pausedByUser=true;if(usingDevice)speechSynthesis.pause();else audio.pause();},resume(){pausedByUser=false;if(usingDevice)speechSynthesis.resume();else if(audio.src)void playAudio(run);},get audio(){return usingDevice?null:audio;}};
   window.addEventListener('pagehide',()=>stopReading());
  }
  document.querySelectorAll('[data-load-lesson-map]').forEach(button=>button.addEventListener('click',()=>{const frame=button.parentElement.querySelector('[data-lesson-map]');frame.src='/ban-do-bai-hoc.php?lesson='+encodeURIComponent(button.dataset.loadLessonMap);frame.hidden=false;button.hidden=true;}));

@@ -24,7 +24,7 @@ if ($key === '') { http_response_code(503); exit; }
 $lessonKey = $_POST['lesson'] ?? null;
 $index = filter_var($_POST['part'] ?? null, FILTER_VALIDATE_INT, ['options'=>['min_range'=>0]]);
 $entry = is_string($lessonKey) && preg_match('/^[a-z0-9-]{1,100}$/D', $lessonKey) ? digital_lesson($lessonKey) : null;
-if (!$entry || ($entry['renderer'] ?? '') !== 'structured' || $index === false) { http_response_code(404); exit; }
+if (!$entry || $index === false) { http_response_code(404); exit; }
 
 try {
     $source = gddp_lesson_source($lessonKey);
