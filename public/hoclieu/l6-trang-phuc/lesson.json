@@ -93,11 +93,11 @@
             ],
             [
               "Dao Đỏ",
-              "Áo chàm có thêu trắng, đỏ, tua và cườm; quần, thắt lưng, khăn kết hợp. Trang phục nam thường giản dị hơn."
+              "Nữ Dao Đỏ mặc áo dài chàm, nẹp áo trang trí, tay áo và quần thêu trắng, đỏ, dùng tua, cườm, thắt lưng đỏ và khăn vấn tóc. Nam mặc áo ngắn xẻ ngực và quần chàm, nẹp áo và cổ tay có hoa văn."
             ],
             [
               "Pà Thẻn",
-              "Màu đỏ nổi bật, áo vắt chéo, váy ghép vải, thắt lưng, khăn nhiều vòng với tua."
+              "Trang phục nữ Pà Thẻn nổi bật màu đỏ, áo cổ tròn với hai thân trước vắt chéo, váy ghép vải và thắt lưng trắng. Khăn nhiều vòng có hoa văn và tua vải."
             ],
             [
               "Lô Lô",
@@ -105,7 +105,7 @@
             ],
             [
               "Pu Péo",
-              "Vải tối, các dải viền nhiều màu, váy, yếm và khăn; trang phục nam có biến thể theo dịp."
+              "Nữ Pu Péo mặc áo cài khuy lệch, vải tối có dải viền màu, váy hình ống xoè rộng ở dưới, hai dải yếm xanh và khăn. Trong dịp lễ, trang phục nam có thêm khăn và dải khăn chéo ngực."
             ]
           ],
           "source": "HG6, tr. 48–50"
@@ -117,7 +117,7 @@
           "items": [
             {
               "path": "assets/hg6-48-1.svg",
-              "caption": "Trang phục nữ Mông Trắng",
+              "caption": "Hình 2. Trang phục nữ Mông Trắng",
               "source": "HG6",
               "pdf": 48,
               "bbox": [
@@ -130,7 +130,7 @@
             },
             {
               "path": "assets/hg6-48-2.svg",
-              "caption": "Trang phục nữ Mông Hoa",
+              "caption": "Hình 3. Trang phục nữ Mông Hoa",
               "source": "HG6",
               "pdf": 48,
               "bbox": [
@@ -143,7 +143,7 @@
             },
             {
               "path": "assets/hg6-49-1.svg",
-              "caption": "Trang phục nam Mông",
+              "caption": "Hình 4. Trang phục nam Mông",
               "source": "HG6",
               "pdf": 49,
               "bbox": [
@@ -156,7 +156,7 @@
             },
             {
               "path": "assets/hg6-49-2.svg",
-              "caption": "Trang phục Dao Đỏ trong nguồn",
+              "caption": "Hình 5. Trang phục nữ Dao Đỏ",
               "source": "HG6",
               "pdf": 49,
               "bbox": [
@@ -169,7 +169,7 @@
             },
             {
               "path": "assets/hg6-49-3.svg",
-              "caption": "Trang phục Dao Đỏ trong nguồn",
+              "caption": "Hình 5. Trang phục nam Dao Đỏ",
               "source": "HG6",
               "pdf": 49,
               "bbox": [
@@ -182,7 +182,7 @@
             },
             {
               "path": "assets/hg6-49-4.svg",
-              "caption": "Trang phục nữ Pà Thẻn",
+              "caption": "Hình 6. Trang phục nữ Pà Thẻn",
               "source": "HG6",
               "pdf": 49,
               "bbox": [
@@ -195,7 +195,7 @@
             },
             {
               "path": "assets/hg6-50-1.svg",
-              "caption": "Trang phục nữ Lô Lô",
+              "caption": "Hình 7. Trang phục nữ Lô Lô",
               "source": "HG6",
               "pdf": 50,
               "bbox": [
@@ -208,7 +208,7 @@
             },
             {
               "path": "assets/hg6-50-2.svg",
-              "caption": "Trang phục nữ Pu Péo",
+              "caption": "Hình 9. Trang phục nữ Pu Péo",
               "source": "HG6",
               "pdf": 50,
               "bbox": [
@@ -312,10 +312,37 @@
                 150.86
               ],
               "method": "reviewed_figure_crop"
-            },
+            }
+          ]
+        },
+        {
+          "id": "chat-lieu",
+          "type": "p",
+          "text": "Vải lanh giữ vị trí quan trọng trong văn hoá Mông. Tước, nối, xử lí sợi, dệt và hoàn thiện đòi hỏi công phu; ý nghĩa tín ngưỡng cần được giới thiệu như quan niệm cộng đồng. Không tự gán một nghĩa biểu tượng giống nhau cho mọi hoạ tiết.",
+          "source": "HG6, tr. 52"
+        },
+        {
+          "id": "doc-hoa-van",
+          "type": "question",
+          "text": "Nêu các loại hoạ tiết tiêu biểu và nhận xét cách giản lược, bố trí và phối màu trong hình 10–13.",
+          "source": "HG6, tr. 52"
+        }
+      ]
+    },
+    {
+      "id": "thuc-hanh",
+      "title": "3. Thực hành và chia sẻ",
+      "icon": "pencil",
+      "color": "violet",
+      "blocks": [
+        {
+          "id": "anh-phieu-so-sanh",
+          "type": "gallery",
+          "layout": "slides",
+          "items": [
             {
               "path": "assets/hg6-52-2.svg",
-              "caption": "Ảnh trang phục so sánh 1",
+              "caption": "Hình 14. Bộ trang phục để so sánh",
               "source": "HG6",
               "pdf": 52,
               "bbox": [
@@ -328,7 +355,7 @@
             },
             {
               "path": "assets/hg6-52-3.svg",
-              "caption": "Ảnh trang phục so sánh 2",
+              "caption": "Hình 15. Bộ trang phục để so sánh",
               "source": "HG6",
               "pdf": 52,
               "bbox": [
@@ -342,25 +369,11 @@
           ]
         },
         {
-          "id": "chat-lieu",
-          "type": "p",
-          "text": "Vải lanh giữ vị trí quan trọng trong văn hoá Mông. Tước, nối, xử lí sợi, dệt và hoàn thiện đòi hỏi công phu; ý nghĩa tín ngưỡng cần được giới thiệu như quan niệm cộng đồng. Không tự gán một nghĩa biểu tượng giống nhau cho mọi hoạ tiết.",
+          "id": "nhan-dien-va-so-sanh",
+          "type": "question",
+          "text": "Quan sát hình 14–15. Hai bộ trang phục trong ảnh có thể thuộc cộng đồng nào? So sánh kiểu dáng, màu sắc và hoa văn; nêu chi tiết quan sát được và ghi điều cần kiểm chứng.",
           "source": "HG6, tr. 52"
         },
-        {
-          "id": "doc-hoa-van",
-          "type": "question",
-          "text": "Nêu nhóm hoạ tiết, nhận xét cách giản lược, bố trí và màu. So sánh hai ảnh ở tr. 52: giống, khác về kiểu dáng, màu, hoa văn; điều chưa chắc cần hỏi người có hiểu biết.",
-          "source": "HG6, tr. 52"
-        }
-      ]
-    },
-    {
-      "id": "thuc-hanh",
-      "title": "3. Thực hành và chia sẻ",
-      "icon": "pencil",
-      "color": "violet",
-      "blocks": [
         {
           "id": "viet-gioi-thieu",
           "type": "question",
