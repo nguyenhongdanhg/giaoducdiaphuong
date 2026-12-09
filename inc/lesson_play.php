@@ -211,3 +211,42 @@ function lesson_play_lessons(int $grade): array
     usort($result, fn($a, $b) => strnatcasecmp($a['title'], $b['title']));
     return $result;
 }
+
+function lesson_play_grade($value): int
+{
+    return is_string($value) && preg_match('/^(?:[1-9]|1[0-2])$/D', $value) ? (int)$value : 1;
+}
+
+function lesson_play_games(): array
+{
+    return [
+        'doors'=>[
+            'title'=>'Giải mã lâu đài thần bí', 'alias'=>'Ô cửa bí mật',
+            'description'=>'Thu thập chìa khóa vàng qua năm căn phòng phép thuật.',
+            'place'=>'Phố cổ Đồng Văn · Hà Giang cũ', 'action'=>'Khám phá lâu đài',
+            'stages'=>['Cổng phép thuật', 'Phòng ánh sáng', 'Tháp bản đồ', 'Phòng tinh thể', 'Điện vương miện'],
+            'icons'=>['🗝️', '✨', '🗺️', '🔮', '👑'], 'prize'=>'Vương miện tri thức', 'reward'=>'🗝️',
+        ],
+        'race'=>[
+            'title'=>'Đường đua siêu trí tuệ', 'alias'=>'Đường đua tri thức',
+            'description'=>'Đưa xe qua bốn chặng đèo và tranh cúp vàng.',
+            'place'=>'Mã Pì Lèng – sông Nho Quế · Hà Giang cũ', 'action'=>'Vào đường đua',
+            'stages'=>['Vạch xuất phát', 'Khúc cua Nho Quế', 'Dốc Mã Pì Lèng', 'Cờ ca rô'],
+            'icons'=>['🚦', '🏞️', '⛰️', '🏁'], 'prize'=>'Cúp Đường đua siêu trí tuệ', 'reward'=>'🏁',
+        ],
+        'treasure'=>[
+            'title'=>'Truy tìm kho báu', 'alias'=>'Săn kho báu',
+            'description'=>'Vượt mê cung trên đảo, mở rương và gom kim cương.',
+            'place'=>'Na Hang – Lâm Bình · Tuyên Quang cũ', 'action'=>'Lên đường thám hiểm',
+            'stages'=>['Bãi biển bí ẩn', 'Rừng thần kỳ', 'Cây cầu thử thách', 'Hang động kim cương', 'Kho báu tri thức'],
+            'icons'=>['🏝️', '🌳', '🌉', '💎', '🧰'], 'prize'=>'Nhà thám hiểm tri thức', 'reward'=>'💎',
+        ],
+        'peak'=>[
+            'title'=>'Chinh phục đỉnh Chiêu Lầu Thi', 'alias'=>'Thử thách leo núi',
+            'description'=>'Tích lũy sao, vượt bốn chặng để chạm tới đỉnh núi.',
+            'place'=>'Chiêu Lầu Thi · Hà Giang cũ', 'action'=>'Bắt đầu leo núi',
+            'stages'=>['Khởi động', 'Vượt chướng ngại vật', 'Tăng tốc', 'Về đích'],
+            'icons'=>['🥾', '🧗', '⚡', '🏔️'], 'prize'=>'Chinh phục kiến thức – Tự tin về đích cuối kì I', 'reward'=>'⭐',
+        ],
+    ];
+}

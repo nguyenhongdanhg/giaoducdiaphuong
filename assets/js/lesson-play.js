@@ -1,45 +1,174 @@
 'use strict';
 
-const bank = JSON.parse(document.querySelector('#play-bank').textContent);
-const allLessons = document.querySelector('#play-all');
+const byId = id => document.getElementById(id);
+const {lessons, game, mode, offline, images} = JSON.parse(byId('play-data').textContent);
+const dialog = byId('play-dialog');
+const form = byId('play-question');
+const setup = byId('play-setup');
+const arena = byId('play-arena');
+const finish = byId('play-finish');
+const board = byId('play-board');
+const lanes = byId('play-lanes');
+const choices = byId('play-choices');
+const prompt = byId('play-prompt');
+const feedback = byId('play-feedback');
+const check = form.querySelector('[type="submit"]');
+const all = byId('play-all');
 const lessonChecks = [...document.querySelectorAll('#play-lessons input')];
-const scope = document.querySelector('#play-scope');
-const selectionNote = document.querySelector('#play-selection-note');
-const timeSelect = document.querySelector('#play-time');
-const limitSelect = document.querySelector('#play-limit');
-const teamSelect = document.querySelector('#play-team-count');
-const soundButton = document.querySelector('#play-sound');
-const arenaSound = document.querySelector('#play-arena-sound');
-const fullscreen = document.querySelector('#play-fullscreen');
-const scoreboard = document.querySelector('#play-scoreboard');
-const clock = document.querySelector('#play-clock');
-const seconds = document.querySelector('#play-seconds');
-const meter = document.querySelector('#play-time-meter');
-const confetti = document.querySelector('#play-confetti');
-const arena = document.querySelector('#play-arena');
-const title = document.querySelector('#play-title');
-const progress = document.querySelector('#play-progress');
-const board = document.querySelector('#play-board');
-const form = document.querySelector('#play-question');
-const prompt = document.querySelector('#play-prompt');
-const choices = document.querySelector('#play-choices');
-const feedback = document.querySelector('#play-feedback');
-const finish = document.querySelector('#play-finish');
-const checkButton = form.querySelector('[type="submit"]');
-const games = document.querySelectorAll('[data-game]');
-const teamNames = ['Đội Sao Vàng', 'Đội Cầu Vồng', 'Đội Mây Xanh', 'Đội Núi Hồng'];
-const mascots = ['🦊', '🐼', '🐸', '🦉', '🐯', '🐰', '🐻', '🐨'];
-let round;
-let timer;
-let melodyTimer;
-let audio;
+const teamNames = [...document.querySelectorAll('#play-team-names input')];
+const soundButtons = [...document.querySelectorAll('[data-sound]')];
+const teamCount = byId('play-team-count');
+const limit = byId('play-limit');
+const time = byId('play-time');
+const fullscreen = byId('play-fullscreen');
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const AudioEngine = window.AudioContext || window.webkitAudioContext;
-const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-const melody = [60, 64, 67, 72, 69, 67, 64, 67, 62, 65, 69, 74, 72, 69, 67, 65];
+const teamColors = ['#efb649', '#f16fa3', '#5adadd', '#b28df8'];
+const melodies = {
+    doors: [57, 60, 64, 69, 64, 62, 60, 64],
+    race: [48, 55, 60, 55, 50, 57, 62, 57],
+    treasure: [55, 62, 67, 66, 62, 59, 57, 62],
+    peak: [60, 64, 67, 72, 67, 65, 69, 74],
+};
+let round;
+let audio;
+let sound = false;
+let musicTimer;
+let clockTimer;
 let noteIndex = 0;
-soundButton.disabled = arenaSound.disabled = !AudioEngine;
-fullscreen.hidden = !document.fullscreenEnabled;
 
+function element(tag, text = '', className = '') {
+    const node = document.createElement(tag);
+    node.textContent = text;
+    node.className = className;
+    return node;
+}
+
+function button(text, className, handler) {
+    const node = element('button', text, className);
+    node.type = 'button';
+    node.addEventListener('click', handler);
+    return node;
+}
+
+function playNotes(notes, volume, pace = .12, shape = 'sine') {
+    if (!sound || audio?.state !== 'running') return;
+    notes.forEach((note, i) => {
+        const start = audio.currentTime + i * pace;
+        const oscillator = audio.createOscillator();
+        const gain = audio.createGain();
+        oscillator.type = shape;
+        oscillator.frequency.value = 440 * 2 ** ((note - 69) / 12);
+        gain.gain.setValueAtTime(.001, start);
+        gain.gain.linearRampToValueAtTime(volume, start + .025);
+        gain.gain.exponentialRampToValueAtTime(.001, start + .25);
+        oscillator.connect(gain).connect(audio.destination);
+        oscillator.start(start);
+        oscillator.stop(start + .27);
+    });
+}
+
+function applause() {
+    if (!sound || audio?.state !== 'running') return;
+    const samples = audio.createBuffer(1, Math.round(audio.sampleRate * .65), audio.sampleRate);
+    const wave = samples.getChannelData(0);
+    for (let i = 0; i < wave.length; i++) {
+        const seconds = i / audio.sampleRate;
+        wave[i] = (Math.random() * 2 - 1) * Math.exp(-20 * (seconds % .085)) * (1 - i / wave.length) * .09;
+    }
+    const source = audio.createBufferSource();
+    source.buffer = samples;
+    source.connect(audio.destination);
+    source.start();
+}
+
+function syncMusic() {
+    clearInterval(musicTimer);
+    if (!sound || !round || round.finished) return;
+    const tune = melodies[mode];
+    musicTimer = setInterval(() => {
+        if (!document.hidden) playNotes([tune[noteIndex++ % tune.length]], .028);
+    }, mode === 'race' ? 315 : 435);
+}
+
+soundButtons.forEach(control => {
+    control.disabled = !AudioEngine;
+    control.addEventListener('click', async () => {
+        sound = !sound;
+        for (const toggle of soundButtons) {
+            toggle.setAttribute('aria-pressed', String(sound));
+            toggle.textContent = sound ? 'Tắt âm thanh' : 'Bật âm thanh';
+        }
+        audio ??= new AudioEngine();
+        try {
+            if (sound) await audio.resume();
+            else await audio.suspend();
+        } catch {}
+        syncMusic();
+    });
+});
+
+function celebrate(layer, final = false) {
+    if (reduceMotion.matches) return;
+    layer.replaceChildren();
+    for (let i = 0; i < (final ? 48 : 22); i++) {
+        const piece = element('span', i % 5 === 0 ? (mode === 'treasure' ? '💎' : '✦') : '');
+        piece.style.setProperty('--x', Math.random() * 100 + '%');
+        piece.style.setProperty('--angle', Math.round(Math.random() * 540 - 270) + 'deg');
+        piece.style.setProperty('--delay', Math.random() * .45 + 's');
+        piece.style.setProperty('--color', teamColors[i % teamColors.length]);
+        piece.addEventListener('animationend', () => piece.remove(), {once: true});
+        layer.append(piece);
+    }
+}
+
+function selectedLessons() {
+    if (all.checked) return lessons;
+    const selected = new Set(lessonChecks.filter(box => box.checked).map(box => box.value));
+    return lessons.filter(lesson => selected.has(lesson.key));
+}
+
+function updateSelection() {
+    const selected = selectedLessons();
+    const total = selected.reduce((sum, lesson) => sum + lesson.questions.length, 0);
+    byId('play-scope').textContent = `${all.checked ? 'Tất cả bài đã nạp' : selected.length + ' bài đã chọn'} · ${total} câu`;
+    byId('play-selection-note').hidden = total > 0;
+}
+
+function updateTeams() {
+    teamNames.forEach((input, index) => {
+        input.parentElement.hidden = Number(teamCount.value) === 1 || index >= Number(teamCount.value);
+    });
+}
+
+all.addEventListener('change', () => {
+    if (all.checked) lessonChecks.forEach(box => { box.checked = false; });
+    updateSelection();
+});
+lessonChecks.forEach(box => box.addEventListener('change', () => {
+    all.checked = lessonChecks.every(item => item.checked);
+    updateSelection();
+}));
+teamCount.addEventListener('change', updateTeams);
+updateTeams();
+updateSelection();
+
+byId('play-download')?.addEventListener('click', () => {
+    const selection = selectedLessons();
+    if (!selection.length) return;
+    const link = new URL(location.href);
+    link.searchParams.set('offline', '1');
+    link.searchParams.set('giay', time.value);
+    link.searchParams.set('cau', limit.value);
+    link.searchParams.set('doi', teamCount.value);
+    if (!all.checked) selection.forEach(lesson => link.searchParams.append('bai[]', lesson.key));
+    if (Number(teamCount.value) > 1) teamNames.slice(0, Number(teamCount.value)).forEach(input => {
+        link.searchParams.append('ten[]', input.value.trim());
+    });
+    location.assign(link);
+});
+
+fullscreen.hidden = !document.fullscreenEnabled;
 fullscreen.addEventListener('click', async () => {
     try {
         if (document.fullscreenElement === arena) await document.exitFullscreen();
@@ -52,378 +181,389 @@ document.addEventListener('fullscreenchange', () => {
     fullscreen.textContent = document.fullscreenElement === arena ? 'Thu nhỏ' : '⛶ Toàn màn hình';
 });
 
-function playNotes(notes, volume, pace = .12) {
-    if (!audio || soundButton.getAttribute('aria-pressed') !== 'true' || audio.state !== 'running') return;
-    notes.forEach((note, i) => {
-        const start = audio.currentTime + i * pace;
-        const oscillator = audio.createOscillator();
-        const gain = audio.createGain();
-        oscillator.type = 'sine';
-        oscillator.frequency.value = 440 * 2 ** ((note - 69) / 12);
-        gain.gain.setValueAtTime(0, start);
-        gain.gain.linearRampToValueAtTime(volume, start + .025);
-        gain.gain.exponentialRampToValueAtTime(.001, start + .26);
-        oscillator.connect(gain).connect(audio.destination);
-        oscillator.start(start);
-        oscillator.stop(start + .28);
-    });
-}
-
-function syncMusic() {
-    clearInterval(melodyTimer);
-    if (!round || round.finished || soundButton.getAttribute('aria-pressed') !== 'true') return;
-    melodyTimer = setInterval(() => {
-        if (!document.hidden) playNotes([melody[noteIndex++ % melody.length]], .025);
-    }, 420);
-}
-
-function toggleSound() {
-    const on = soundButton.getAttribute('aria-pressed') !== 'true';
-    [soundButton, arenaSound].forEach(control => {
-        control.setAttribute('aria-pressed', String(on));
-        control.textContent = on ? '🔊 Tắt nhạc' : '🔇 Bật nhạc';
-    });
-    if (on) {
-        audio ??= new AudioEngine();
-        audio.resume().catch(() => {});
-    } else if (audio) {
-        audio.suspend().catch(() => {});
+function shuffle(list) {
+    const copy = [...list];
+    for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
     }
-    syncMusic();
-}
-soundButton.addEventListener('click', toggleSound);
-arenaSound.addEventListener('click', toggleSound);
-
-function celebrate() {
-    if (reducedMotion.matches) return;
-    confetti.replaceChildren();
-    for (let i = 0; i < 24; i++) {
-        const particle = element('span');
-        particle.style.setProperty('--x', (8 + Math.random() * 84) + '%');
-        particle.style.setProperty('--spin', (180 + Math.random() * 540) + 'deg');
-        particle.style.setProperty('--wait', Math.random() * .22 + 's');
-        particle.style.setProperty('--color', ['#f88b76', '#ffe178', '#61dfc4', '#b4a2ff', '#69aaff'][i % 5]);
-        particle.addEventListener('animationend', () => particle.remove(), {once: true});
-        confetti.append(particle);
-    }
+    return copy;
 }
 
-function stopClock() {
-    clearInterval(timer);
-    clock.hidden = true;
-}
-
-function startClock() {
-    stopClock();
-    const limit = Number(timeSelect.value);
-    if (!limit) return;
-    const deadline = performance.now() + limit * 1000;
-    const update = () => {
-        const remaining = Math.max(0, Math.ceil((deadline - performance.now()) / 1000));
-        seconds.textContent = `${remaining} giây`;
-        meter.value = remaining;
-        clock.classList.toggle('play-clock-urgent', remaining <= 8);
-        if (!remaining) closeQuestion(false, 'Hết giờ! Cùng xem đáp án.');
-    };
-    meter.max = limit;
-    clock.hidden = false;
-    update();
-    timer = setInterval(update, 150);
-}
-
-function selectedLessons() {
-    if (allLessons.checked) return bank;
-    const keys = new Set(lessonChecks.filter(input => input.checked).map(input => input.value));
-    return bank.filter(lesson => keys.has(lesson.key));
-}
-
-function selectDeck(selection, max) {
-    const pools = shuffled(selection).map(lesson => shuffled(lesson.questions.map(q =>
-        ({...q, lessonTitle: lesson.title, lessonUrl: q.reviewUrl || lesson.url}))));
+function makeDeck(selection) {
+    let remaining = Number(limit.value) || Infinity;
+    const pools = shuffle(selection).map(lesson => shuffle(lesson.questions).map(question => ({
+        ...question,
+        lesson: lesson.title,
+        link: question.reviewUrl || lesson.url,
+        image: question.image || images[question.offlineImage],
+    })));
     const deck = [];
-    while (deck.length < max) {
-        let added = false;
+    while (remaining && pools.some(pool => pool.length)) {
         for (const pool of pools) {
             if (!pool.length) continue;
             deck.push(pool.pop());
-            added = true;
-            if (deck.length === max) break;
+            if (!--remaining) break;
         }
-        if (!added) break;
+    }
+    if (mode === 'race') {
+        const complexity = {single: 0, image: 0, tf: 1, multiple: 1, match: 2, order: 2};
+        deck.sort((a, b) => (complexity[a.type] ?? 0) - (complexity[b.type] ?? 0));
     }
     return deck;
 }
 
-function element(tag, label = '', css = '') {
-    const node = document.createElement(tag);
-    node.textContent = label;
-    if (css) node.className = css;
-    return node;
+function start() {
+    const deck = makeDeck(selectedLessons());
+    if (!deck.length) return;
+    stopClock();
+    if (dialog.open) dialog.close();
+    const count = Number(teamCount.value);
+    const teams = Array.from({length: count}, (_, i) => ({
+        name: count === 1 ? 'Cả lớp' : teamNames[i].value.trim() || teamNames[i].dataset.default,
+        score: 0, color: teamColors[i],
+    }));
+    const stageCount = Math.min(deck.length, game.stages.length);
+    round = {
+        total: deck.length, stages: Array.from({length: stageCount}, (_, i) => ({
+            questions: deck.slice(Math.floor(i * deck.length / stageCount), Math.floor((i + 1) * deck.length / stageCount)),
+            right: 0, unavailable: 0,
+        })),
+        teams, turn: 0, stage: 0, cursor: 0, answered: 0, finished: false,
+        busy: false, locked: false, retry: false, question: null, seconds: Number(time.value),
+    };
+    finish.hidden = true;
+    arena.hidden = false;
+    renderBoard();
+    syncMusic();
+    byId('play-title').focus();
 }
 
-function button(label, css, action) {
-    const node = element('button', label, css);
-    node.type = 'button';
-    node.addEventListener('click', action);
-    return node;
-}
+setup.addEventListener('submit', event => {
+    event.preventDefault();
+    start();
+});
 
-function shuffled(items) {
-    const deck = [...items];
-    for (let i = deck.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [deck[i], deck[j]] = [deck[j], deck[i]];
-    }
-    return deck;
-}
-
-function showProgress() {
-    const done = round.results.size;
-    const total = round.deck.length;
-    const team = round.teams[round.turn];
-    progress.textContent = round.teams.length > 1
-        ? `${done}/${total} ô đã mở${round.finished ? '' : ' · Lượt của ' + team.name}`
-        : `Đã trả lời ${done}/${total} · ${round.correct * 10} điểm`;
-    scoreboard.hidden = round.teams.length < 2;
-    scoreboard.replaceChildren(...round.teams.map((entry, index) => {
+function showScore() {
+    const scoreboard = byId('play-scoreboard');
+    const ranked = round.finished ? [...round.teams].sort((a, b) => b.score - a.score) : round.teams;
+    scoreboard.replaceChildren(...ranked.map(team => {
         const card = element('div', '', 'play-team');
-        card.classList.toggle('play-team-active', !round.finished && index === round.turn);
-        if (!round.finished && index === round.turn) card.append(element('small', 'Đến lượt'));
-        card.append(element('span', entry.name), element('strong', String(entry.score)));
+        card.style.setProperty('--team-color', team.color);
+        const active = !round.finished && round.teams[round.turn] === team;
+        if (active) card.classList.add('play-team-active');
+        const reward = mode === 'race' ? '🏎️' : game.reward;
+        card.append(element('small', active ? 'Đến lượt' : (round.finished ? 'Kết quả' : 'Đang chờ')),
+            element('span', team.name), element('strong', `${team.score} điểm`), element('small', `${reward} ${team.score / 10} câu đúng`));
         return card;
     }));
 }
 
 function renderBoard() {
-    board.replaceChildren();
-    board.hidden = round.mode === 'doors' && round.index !== null;
-    if (board.hidden) return;
-    if (round.mode === 'doors') {
-        round.deck.forEach((_, index) => {
-            const complete = round.results.has(index);
-            const door = button('', 'play-door', () => openQuestion(index));
-            door.append(element('strong', String(index + 1)),
-                element('span', complete ? (round.results.get(index) ? '★' : '–') : mascots[index % mascots.length]));
-            door.classList.toggle('play-door-open', complete);
-            door.setAttribute('aria-label', complete
-                ? `Cửa ${index + 1} đã mở, ${round.results.get(index) ? 'trả lời đúng' : 'chưa ghi điểm'}`
-                : `Mở cửa ${index + 1}`);
-            door.disabled = complete || round.index !== null;
-            board.append(door);
-        });
-    } else if (round.mode === 'race') {
-        const rail = element('div', '', 'play-track');
-        const car = element('span', '🏎️', 'play-car');
-        rail.setAttribute('aria-label', `Đường đua: đã tiến ${round.correct} trong ${round.deck.length} chặng`);
-        car.setAttribute('aria-hidden', 'true');
-        car.style.setProperty('--distance', 100 * round.correct / round.deck.length + '%');
-        rail.append(car, element('span', '🏁', 'play-flag'));
-        rail.lastChild.setAttribute('aria-hidden', 'true');
-        board.append(rail);
+    showScore();
+    const stage = round.stages[round.stage];
+    const collected = round.stages.filter(entry => entry.right > 0).length;
+    const unlocked = mode === 'doors' ? ` · 🗝️ ${collected}/${round.stages.length} chìa khóa` : '';
+    const progress = round.finished
+        ? `Hoàn thành ${round.answered}/${round.total} câu · ${game.reward} ${collected}/${round.stages.length} chặng có câu đúng`
+        : `Chặng ${round.stage + 1}/${round.stages.length} · Câu ${round.cursor + 1}/${stage.questions.length} · ${round.teams[round.turn].name}${unlocked}`;
+    byId('play-progress').textContent = progress;
+    board.replaceChildren(...round.stages.map((entry, i) => {
+        const tile = element('li', '', 'play-stage');
+        const active = !round.finished && i === round.stage;
+        const done = round.finished || i < round.stage;
+        const door = button('', 'play-stage-button', () => enterStage(i));
+        door.disabled = !active || round.busy;
+        if (active) {
+            door.setAttribute('aria-current', 'step');
+            tile.classList.add('is-current');
+        }
+        if (done) tile.classList.add('is-done');
+        door.append(element('span', game.icons[i], 'play-stage-icon'),
+            element('span', game.stages[i], 'play-stage-name'),
+            element('small', active
+                ? (round.retry ? 'Thử lại để lấy chìa khóa' : round.cursor ? 'Tiếp tục chặng' : 'Bắt đầu chặng')
+                : done ? (entry.right ? game.reward + ' Đã hoàn thành' : 'Đã đi qua') : '🔒 Chưa mở'));
+        tile.append(door);
+        return tile;
+    }));
+    if (mode === 'race' || mode === 'peak') renderLanes();
+}
+
+function renderLanes() {
+    while (lanes.children.length < round.teams.length) {
+        const lane = element('div', '', 'play-lane');
+        const rail = element('div', '', 'play-rail');
+        rail.append(element('span', '', 'play-racer'));
+        lane.append(element('span', '', 'play-lane-name'), rail);
+        lanes.append(lane);
+    }
+    while (lanes.children.length > round.teams.length) lanes.lastChild.remove();
+    round.teams.forEach((team, i) => {
+        const lane = lanes.children[i];
+        const rail = lane.lastChild;
+        const maxTurns = Math.max(1, Math.ceil((round.total - i) / round.teams.length));
+        lane.firstChild.textContent = team.name;
+        lane.style.setProperty('--team-color', team.color);
+        const winner = mode === 'race' && round.finished && team.score > 0
+            && round.teams.every(other => team.score >= other.score);
+        rail.style.setProperty('--distance', (winner ? 100 : Math.min(100, (team.score / 10) * 100 / maxTurns)) + '%');
+        rail.firstChild.textContent = mode === 'race' ? ['🏎️', '🚕', '🚙', '🚗'][i] : '🧗';
+    });
+}
+
+function enterStage(index) {
+    if (round.finished || round.busy || index !== round.stage) return;
+    round.busy = true;
+    const current = round;
+    const tile = board.children[index];
+    tile.classList.add('is-entering');
+    tile.querySelector('button').disabled = true;
+    if (mode === 'race') {
+        lanes.children[round.turn].classList.add('play-lane-driving');
+        playNotes([39, 42, 47, 51, 55], .055, .09, 'triangle');
     } else {
-        round.deck.forEach((_, index) => {
-            const state = round.results.get(index);
-            const jewel = element('span', state ? '💎' : state === false ? '–' : '🔒', 'play-jewel');
-            jewel.setAttribute('aria-label', state ? 'Đã tìm được viên ngọc' : state === false ? 'Rương đã mở' : 'Rương chưa mở');
-            board.append(jewel);
-        });
+        playNotes([60, 64, 69], .05);
     }
+    setTimeout(() => {
+        if (round !== current) return;
+        lanes.children[round.turn]?.classList.remove('play-lane-driving');
+        openQuestion();
+    }, reduceMotion.matches ? 0 : (mode === 'race' ? 720 : 430));
 }
 
-function start(mode) {
-    const selection = selectedLessons();
-    selectionNote.hidden = selection.length > 0;
-    if (!selection.length) return;
-    stopClock();
-    confetti.replaceChildren();
-    const limit = Number(limitSelect.value) || selection.reduce((sum, lesson) => sum + lesson.questions.length, 0);
-    const teams = mode === 'doors'
-        ? teamNames.slice(0, Number(teamSelect.value)).map(name => ({name, score: 0}))
-        : [];
-    round = {mode, deck: selectDeck(selection, limit), teams, turn: 0,
-        results: new Map(), correct: 0, index: null, finished: false};
-    syncMusic();
-    games.forEach(game => game.setAttribute('aria-pressed', String(game.dataset.game === mode)));
-    title.textContent = [...games].find(game => game.dataset.game === mode).querySelector('strong').textContent;
-    arena.dataset.mode = mode;
-    arena.hidden = false;
-    finish.hidden = true;
-    form.hidden = true;
-    showProgress();
-    renderBoard();
-    if (mode === 'doors') title.focus();
-    else openQuestion(0);
-}
-
-function openQuestion(index) {
-    const q = round.deck[index];
-    round.index = index;
-    form.hidden = false;
-    prompt.textContent = q.prompt;
-    choices.replaceChildren();
-    feedback.replaceChildren();
-    checkButton.hidden = false;
-    renderBoard();
-    if (q.image) {
-        const photo = element('img', '', 'play-question-photo');
-        photo.alt = q.alt;
-        photo.src = q.image;
-        photo.addEventListener('error', () => {
-            if (!form.contains(photo) || checkButton.hidden) return;
-            photo.remove();
-            checkButton.hidden = true;
-            closeQuestion(false, 'Ảnh chưa tải được. Có thể sang câu tiếp.', false);
-        }, {once:true});
-        choices.append(photo);
-    }
-    if (['tf', 'match', 'order'].includes(q.type)) {
-        q.items.forEach((item, i) => {
-            const label = element('label', q.type === 'order' ? `Vị trí ${i + 1}` : item, 'play-select-row');
+function choiceControls(question) {
+    if (['tf', 'match', 'order'].includes(question.type)) {
+        const indexed = question.options.map((label, index) => ({label, index}));
+        const displayed = question.type === 'tf' ? indexed : shuffle(indexed);
+        question.items.forEach((item, i) => {
+            const label = element('label', question.type === 'order' ? `Vị trí ${i + 1}` : item, 'play-select-row');
             const select = element('select');
             select.name = 'option';
-            select.required = true;
             select.append(new Option('Chọn đáp án…', ''));
-            q.options.forEach((option, j) => select.append(new Option(option, String(j))));
+            displayed.forEach(option => select.append(new Option(option.label, String(option.index))));
             label.append(select);
             choices.append(label);
         });
-    } else {
-        const group = element('fieldset', '', 'play-options');
-        const many = q.type === 'multiple';
-        group.append(element('legend', many ? 'Chọn các đáp án phù hợp' : 'Chọn một đáp án'));
-        q.options.forEach((option, i) => {
-            const label = element('label', '', 'play-answer');
-            const input = element('input');
-            input.type = many ? 'checkbox' : 'radio';
-            input.name = 'option';
-            input.value = String(i);
-            label.append(input, element('span', option));
-            group.append(label);
-        });
-        choices.append(group);
+        return;
     }
+    const group = element('fieldset', '', 'play-options');
+    const multiple = question.type === 'multiple';
+    group.append(element('legend', multiple ? 'Chọn các đáp án phù hợp' : 'Chọn một đáp án'));
+    shuffle(question.options.map((_, i) => i)).forEach(i => {
+        const label = element('label', '', 'play-answer');
+        const input = element('input');
+        input.type = multiple ? 'checkbox' : 'radio';
+        input.name = 'option';
+        input.value = String(i);
+        label.append(input, element('span', question.options[i]));
+        group.append(label);
+    });
+    choices.append(group);
+}
+
+function openQuestion() {
+    const stage = round.stages[round.stage];
+    const question = stage.questions[round.cursor];
+    round.question = question;
+    round.locked = false;
+    byId('play-context').textContent = `${game.stages[round.stage]} · ${round.teams[round.turn].name} · Câu ${round.cursor + 1}/${stage.questions.length}`;
+    prompt.textContent = question.prompt;
+    choices.replaceChildren();
+    feedback.replaceChildren();
+    feedback.removeAttribute('data-result');
+    check.hidden = false;
+    let photo;
+    if (question.type === 'image' && question.image) {
+        photo = element('img', '', 'play-question-photo');
+        photo.alt = question.alt || 'Tư liệu của câu hỏi';
+        choices.append(photo);
+    }
+    choiceControls(question);
+    dialog.showModal();
     prompt.focus();
-    startClock();
-}
-
-function solution(q) {
-    if (q.type === 'match' || q.type === 'tf') {
-        return q.answer.map((value, i) => `${q.items[i]} → ${q.options[value]}`).join(' · ');
+    if (question.type === 'image' && !photo) {
+        gradeAnswer(false, 'Ảnh tư liệu chưa có. Mời lớp sang câu tiếp theo.', false);
+        return;
     }
-    return (Array.isArray(q.answer) ? q.answer : [q.answer]).map(i => q.options[i]).join(q.type === 'order' ? ' → ' : ' · ');
+    if (photo) {
+        photo.addEventListener('error', () => {
+            if (round.question !== question || round.locked) return;
+            photo.remove();
+            gradeAnswer(false, 'Ảnh tư liệu chưa mở được. Mời lớp sang câu tiếp theo.', false);
+        }, {once: true});
+        photo.src = question.image;
+    }
+    startClock(round.seconds);
 }
 
-function closeQuestion(correct, notice = '', reveal = true) {
-    if (!round || round.index === null || round.results.has(round.index)) return;
+function stopClock() {
+    clearInterval(clockTimer);
+    byId('play-clock').hidden = true;
+}
+
+function startClock(duration) {
     stopClock();
-    const q = round.deck[round.index];
-    round.results.set(round.index, correct);
+    if (!duration) return;
+    const clock = byId('play-clock');
+    const meter = byId('play-time-meter');
+    const end = performance.now() + duration * 1000;
+    meter.max = duration;
+    clock.hidden = false;
+    const update = () => {
+        const remaining = Math.max(0, Math.ceil((end - performance.now()) / 1000));
+        byId('play-seconds').textContent = `${remaining} giây`;
+        meter.value = remaining;
+        clock.classList.toggle('play-clock-urgent', remaining <= 8);
+        if (!remaining) gradeAnswer(false, 'Hết giờ rồi. Cùng xem lại kiến thức và thử sức ở câu kế tiếp nhé!');
+    };
+    update();
+    clockTimer = setInterval(update, 150);
+}
+
+function solution(question) {
+    if (['tf', 'match'].includes(question.type)) {
+        return question.answer.map((value, i) => `${question.items[i]} → ${question.options[value]}`).join(' · ');
+    }
+    return [question.answer].flat().map(i => question.options[i]).join(question.type === 'order' ? ' → ' : ' · ');
+}
+
+form.addEventListener('submit', event => {
+    event.preventDefault();
+    if (!round?.question || round.locked) return;
+    const question = round.question;
+    const raw = new FormData(form).getAll('option');
+    if (!raw.length || raw.includes('')) {
+        feedback.replaceChildren(element('p', 'Hãy hoàn thành lựa chọn trước khi chốt đáp án.'));
+        return;
+    }
+    const values = raw.map(Number);
+    if (question.type === 'order' && new Set(values).size !== values.length) {
+        feedback.replaceChildren(element('p', 'Hãy sử dụng mỗi bước đúng một lần.'));
+        return;
+    }
+    const expected = [question.answer].flat();
+    if (question.type === 'multiple') {
+        expected.sort((a, b) => a - b);
+        values.sort((a, b) => a - b);
+    }
+    gradeAnswer(expected.length === values.length && expected.every((value, i) => value === values[i]));
+});
+
+dialog.addEventListener('cancel', event => {
+    event.preventDefault();
+    if (round?.locked) advance();
+});
+
+function gradeAnswer(correct, notice = '', reveal = true) {
+    if (!round?.question || round.locked) return;
+    round.locked = true;
+    stopClock();
+    check.hidden = true;
+    choices.querySelectorAll('input, select').forEach(control => { control.disabled = true; });
+    const team = round.teams[round.turn];
+    const stage = round.stages[round.stage];
+    if (!round.retry) round.answered++;
+    if (!reveal) stage.unavailable++;
+    const points = correct && !round.retry ? 10 : 0;
     if (correct) {
-        round.correct++;
-        if (round.teams.length) round.teams[round.turn].score += 10;
-        playNotes([72, 76, 79], .075);
-        celebrate();
+        team.score += points;
+        stage.right++;
+        playNotes([72, 76, 79, 84], .09);
+        applause();
+        celebrate(byId('play-dialog-confetti'));
+    } else {
+        playNotes([64, 62, 64], .045);
     }
-    form.querySelectorAll('input, select').forEach(control => { control.disabled = true; });
-    checkButton.hidden = true;
-    showProgress();
-    renderBoard();
-    feedback.replaceChildren(element('strong', notice || (correct ? 'Chính xác! +10 điểm' : 'Cùng xem lại đáp án!')));
+    showScore();
+    if (mode === 'race' || mode === 'peak') renderLanes();
+    const heading = correct
+        ? (round.retry ? 'Mở khóa thành công!' : `Chính xác! +${points} điểm`)
+        : notice || 'Chưa đúng. Cố lên, thử thách tiếp theo đang chờ!';
+    feedback.dataset.result = correct ? 'correct' : 'retry';
+    feedback.replaceChildren(element('strong', heading));
+    const question = round.question;
+    if (correct && mode !== 'race') feedback.append(element('p', mode === 'doors' ? '🗝️ Đã tìm được chìa khóa vàng!' : mode === 'treasure' ? '💎 Rương mở rồi! Em nhận được một viên kim cương.' : '⭐ Em đã tiến thêm một bậc lên đỉnh núi!'));
     if (reveal) {
-        feedback.append(element('p', 'Đáp án: ' + solution(q)));
-        if (q.explain) feedback.append(element('p', q.explain));
+        feedback.append(element('p', 'Đáp án · ' + solution(question)));
+        if (question.explain) feedback.append(element('p', question.explain));
     }
-    const link = element('a', 'Xem lại bài: ' + q.lessonTitle);
-    link.href = q.lessonUrl;
-    feedback.append(link);
-    if (q.source) feedback.append(element('small', q.source));
-    const next = button(round.results.size === round.deck.length ? 'Xem kết quả' : (round.mode === 'doors' ? 'Chọn cửa tiếp' : 'Câu tiếp theo'),
-        'play-action', advance);
+    if (question.source) feedback.append(element('small', question.source));
+    if (offline) {
+        feedback.append(element('small', 'Bài học · ' + question.lesson));
+    } else {
+        const source = element('a', 'Xem bài · ' + question.lesson);
+        source.href = question.link;
+        source.target = '_blank';
+        source.rel = 'noopener';
+        feedback.append(source);
+    }
+    const next = button(round.teams.length > 1 ? 'Tiếp tục · Chuyển lượt' : 'Tiếp tục', 'play-action', advance);
     feedback.append(next);
     next.focus();
 }
 
 function advance() {
-    if (round.results.size === round.deck.length) {
-        round.index = null;
-        round.finished = true;
-        syncMusic();
-        showProgress();
-        form.hidden = true;
-        finish.hidden = false;
-        renderBoard();
-        const result = element('h3', `Kết quả: ${round.correct}/${round.deck.length} câu đúng`);
-        result.tabIndex = -1;
-        const message = round.correct === round.deck.length ? 'Xuất sắc! Em đã trả lời đúng tất cả.'
-            : (round.correct > 0 ? 'Chúc mừng em đã hoàn thành lượt chơi!' : 'Hãy thử lại để ôn bài và cải thiện kết quả nhé!');
-        finish.replaceChildren(result, element('p', message, 'play-celebration'), button('Chơi lại', 'play-action', () => start(round.mode)));
-        if (round.teams.length > 1) {
-            const high = Math.max(...round.teams.map(team => team.score));
-            const leaders = round.teams.filter(team => team.score === high).map(team => team.name);
-            const standing = leaders.length === 1
-                ? `Chúc mừng ${leaders[0]} chiến thắng với ${high} điểm!`
-                : `${leaders.join(', ')} đồng hạng với ${high} điểm.`;
-            result.after(element('p', standing, 'play-team-result'));
+    if (!round.locked || !dialog.open) return;
+    dialog.close();
+    byId('play-dialog-confetti').replaceChildren();
+    const stage = round.stages[round.stage];
+    round.turn = (round.turn + 1) % round.teams.length;
+    round.busy = false;
+    round.question = null;
+    round.cursor++;
+    const completed = round.cursor === stage.questions.length || (round.retry && stage.right > 0);
+    if (completed) {
+        round.cursor = 0;
+        if (mode === 'doors' && stage.right === 0 && stage.unavailable < stage.questions.length) {
+            stage.unavailable = 0;
+            round.retry = true;
+        } else {
+            round.stage++;
+            round.retry = false;
         }
-        if (round.correct > 0) {
-            playNotes([67, 72, 76, 79, 84], .08);
-            celebrate();
-        }
-        result.focus();
-    } else if (round.mode === 'doors') {
-        round.index = null;
-        round.turn = (round.turn + 1) % round.teams.length;
-        form.hidden = true;
-        showProgress();
-        renderBoard();
-        board.querySelector('button:not([disabled])').focus();
+    }
+    if (round.stage === round.stages.length) {
+        finishRound();
     } else {
-        openQuestion(round.index + 1);
+        renderBoard();
+        board.querySelector('[aria-current]').focus();
     }
 }
 
-form.addEventListener('submit', event => {
-    event.preventDefault();
-    if (!round || round.index === null || round.results.has(round.index)) return;
-    const q = round.deck[round.index];
-    const entries = new FormData(form).getAll('option');
-    if (!entries.length || entries.includes('')) {
-        feedback.replaceChildren(element('p', 'Em hãy chọn câu trả lời trước khi kiểm tra.'));
-        return;
-    }
-    const values = entries.map(Number);
-    if (q.type === 'order' && new Set(values).size !== values.length) {
-        feedback.replaceChildren(element('p', 'Em hãy dùng mỗi bước đúng một lần.'));
-        return;
-    }
-    const expected = Array.isArray(q.answer) ? [...q.answer] : [q.answer];
-    if (q.type === 'multiple') {
-        expected.sort((a, b) => a - b);
-        values.sort((a, b) => a - b);
-    }
-    closeQuestion(JSON.stringify(values) === JSON.stringify(expected));
-});
-
-games.forEach(game => game.addEventListener('click', () => start(game.dataset.game)));
-function updateSelection() {
-    const lessons = selectedLessons();
-    const selected = lessons.length;
-    const count = lessons.reduce((total, lesson) => total + lesson.questions.length, 0);
-    scope.textContent = selected
-        ? `${allLessons.checked ? 'Tất cả bài học' : selected + ' bài học đã chọn'} · ${count} câu` : 'Chọn bài học';
-    selectionNote.hidden = selected > 0;
-    arena.hidden = true;
-    choices.replaceChildren();
-    games.forEach(game => game.setAttribute('aria-pressed', 'false'));
-    round = null;
-    stopClock();
+function finishRound() {
+    round.finished = true;
     syncMusic();
+    renderBoard();
+    const collected = round.stages.filter(stage => stage.right > 0).length;
+    const top = Math.max(...round.teams.map(team => team.score));
+    const leaders = round.teams.filter(team => team.score === top).map(team => team.name);
+    const achieved = (mode === 'doors' || mode === 'treasure') ? collected === round.stages.length : top > 0;
+    const heading = element('h3', achieved ? game.prize : 'Đã hoàn thành lượt chơi');
+    heading.tabIndex = -1;
+    const plaque = element('div', achieved ? (mode === 'doors' ? '👑' : mode === 'treasure' ? '🏅' : '🏆') : '✨', 'play-prize');
+    plaque.setAttribute('aria-hidden', 'true');
+    const message = round.teams.length > 1
+        ? `${leaders.join(', ')} ${leaders.length > 1 ? 'đồng hạng' : 'dẫn đầu'} với ${top} điểm.`
+        : `Cả lớp đạt ${top} điểm qua ${round.total} câu hỏi.`;
+    const encouragement = achieved
+        ? (mode === 'treasure' ? 'Rương kho báu đã mở! Chúc mừng các nhà thám hiểm.' : 'Chúc mừng các em đã vượt qua thử thách!')
+        : 'Hãy ôn lại các câu chưa đúng và thử mở thêm phần thưởng ở lượt sau.';
+    finish.replaceChildren(plaque, heading, element('p', message), element('p', encouragement),
+        button('Chơi lại', 'play-action', start));
+    if (achieved && mode === 'treasure') {
+        plaque.classList.add('play-chest');
+        plaque.replaceChildren(element('span', '💎', 'play-chest-gem'), element('span', '', 'play-chest-lid'));
+        finish.classList.add('play-certificate');
+        finish.append(button('In giấy chứng nhận', 'play-print', () => window.print()));
+    } else {
+        finish.classList.remove('play-certificate');
+    }
+    finish.hidden = false;
+    if (achieved) {
+        playNotes([67, 72, 76, 79, 84], .09, .17);
+        applause();
+        celebrate(byId('play-confetti'), true);
+    }
+    heading.focus();
 }
-allLessons.addEventListener('change', () => {
-    if (allLessons.checked) lessonChecks.forEach(item => { item.checked = false; });
-    updateSelection();
-});
-lessonChecks.forEach(item => item.addEventListener('change', () => {
-    allLessons.checked = false;
-    updateSelection();
-}));
