@@ -80,7 +80,7 @@ $jsonFlags = JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_INVALID_UTF8_SUBSTITUT
     <?php if ($offline): ?>
         <style><?= file_get_contents($root.'/assets/css/lesson-play.css') ?></style>
     <?php else: ?>
-        <link rel="stylesheet" href="/assets/css/lesson-play.css?v=5">
+        <link rel="stylesheet" href="/assets/css/lesson-play.css?v=6">
     <?php endif; ?>
 </head>
 <body class="play-page play-room" data-theme="<?= e($mode) ?>">
@@ -146,7 +146,7 @@ $jsonFlags = JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_INVALID_UTF8_SUBSTITUT
                 <h2 id="play-title" tabindex="-1"><?= e($game['alias']) ?></h2>
                 <div class="play-tools">
                     <button type="button" data-sound aria-pressed="false">Bật âm thanh</button>
-                    <button id="play-fullscreen" type="button" hidden>⛶ Toàn màn hình</button>
+                    <button id="play-reset" type="button">Thiết lập</button><button id="play-fullscreen" type="button" hidden>⛶ Toàn màn hình</button>
                 </div>
             </div>
             <div id="play-scoreboard" class="play-scoreboard"></div>
@@ -160,7 +160,7 @@ $jsonFlags = JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_INVALID_UTF8_SUBSTITUT
             <div id="play-confetti" class="play-confetti" aria-hidden="true"></div>
             <dialog id="play-dialog" aria-labelledby="play-prompt">
                 <div class="play-dialog-body">
-                    <p id="play-context" class="play-eyebrow"></p>
+                    <div class="play-modal-head"><p id="play-context" class="play-eyebrow"></p><button id="play-close" type="button" aria-label="Đóng câu hỏi">×</button></div>
                     <div id="play-clock" class="play-clock" hidden>
                         <span>Thời gian còn lại</span><strong id="play-seconds"></strong>
                         <meter id="play-time-meter" min="0" max="45" value="45" aria-label="Thời gian còn lại"></meter>
@@ -169,7 +169,7 @@ $jsonFlags = JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_INVALID_UTF8_SUBSTITUT
                         <h3 id="play-prompt" tabindex="-1"></h3>
                         <div id="play-choices"></div>
                         <button type="submit" class="play-action">Chốt đáp án</button>
-                        <div id="play-feedback" aria-live="polite"></div>
+                        <div id="play-feedback" aria-live="polite"></div><div id="play-next"></div>
                     </form>
                 </div>
                 <div id="play-dialog-confetti" class="play-confetti" aria-hidden="true"></div>
@@ -182,7 +182,7 @@ $jsonFlags = JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_INVALID_UTF8_SUBSTITUT
         <?php if ($offline): ?>
             <script><?= file_get_contents($root.'/assets/js/lesson-play.js') ?></script>
         <?php else: ?>
-            <script src="/assets/js/lesson-play.js?v=5" defer></script>
+            <script src="/assets/js/lesson-play.js?v=6" defer></script>
         <?php endif; ?>
     <?php endif; ?>
 </main>

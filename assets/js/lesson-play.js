@@ -234,6 +234,7 @@ function start() {
     };
     finish.hidden = true;
     setup.hidden = true;
+    document.body.classList.add('play-active');
     arena.hidden = false;
     renderBoard();
     syncMusic();
@@ -253,7 +254,7 @@ function showScore() {
         card.style.setProperty('--team-color', team.color);
         const active = !round.finished && round.teams[round.turn] === team;
         if (active) card.classList.add('play-team-active');
-        const reward = mode === 'race' ? '🏎️' : game.reward;
+        const reward = mode === 'race' ? '🏁' : game.reward;
         card.append(element('small', active ? 'Đến lượt' : (round.finished ? 'Kết quả' : 'Đang chờ')),
             element('span', team.name), element('strong', `${team.score} điểm`), element('small', `${reward} ${team.score / 10} câu đúng`));
         return card;
@@ -287,6 +288,7 @@ function renderBoard() {
             element('small', active
                 ? (round.retry ? 'Thử lại để lấy chìa khóa' : round.cursor ? 'Tiếp tục chặng' : 'Bắt đầu chặng')
                 : done ? (entry.right ? game.reward + ' Đã hoàn thành' : 'Đã đi qua') : '🔒 Chưa mở'));
+        door.append(element('span', '', 'play-stage-glow'));
         tile.append(door);
         return tile;
     }));
@@ -311,7 +313,8 @@ function renderLanes() {
         const winner = mode === 'race' && round.finished && team.score > 0
             && round.teams.every(other => team.score >= other.score);
         rail.style.setProperty('--distance', (winner ? 100 : Math.min(100, (team.score / 10) * 100 / maxTurns)) + '%');
-        rail.firstChild.textContent = mode === 'race' ? ['🏎️', '🚕', '🚙', '🚗'][i] : '🧗';
+        rail.firstChild.textContent = mode === 'race' ? '' : '🧗';
+        if (mode === 'race') rail.firstChild.classList.add('wood-cart');
         rail.setAttribute('aria-label', `${team.name}: ${team.score} điểm`);
     });
 }
@@ -375,6 +378,9 @@ function openQuestion() {
     prompt.textContent = question.prompt;
     choices.replaceChildren();
     feedback.replaceChildren();
+    byId('play-next').replaceChildren();
+    dialog.classList.remove('play-answered');
+    choices.classList.toggle('has-photo', question.type === 'image');
     feedback.removeAttribute('data-result');
     check.hidden = false;
     let photo;
@@ -392,7 +398,7 @@ function openQuestion() {
     }
     if (photo) {
         photo.addEventListener('error', () => {
-            if (round.question !== question || round.locked) return;
+            if (!round || round.question !== question || round.locked) return;
             photo.remove();
             gradeAnswer(false, 'Ảnh tư liệu chưa mở được. Mời lớp sang câu tiếp theo.', false);
         }, {once: true});
@@ -454,17 +460,37 @@ form.addEventListener('submit', event => {
     gradeAnswer(expected.length === values.length && expected.every((value, i) => value === values[i]));
 });
 
-dialog.addEventListener('cancel', event => {
-    event.preventDefault();
-    if (round?.locked) advance();
-});
+function closeQuestion() {
+    if (!dialog.open || !round) return;
+    if (round.locked) { advance(); return; }
+    stopClock();
+    round.question = null;
+    round.busy = false;
+    dialog.close();
+    renderBoard();
+    board.querySelector('[aria-current="step"]')?.focus();
+}
+byId('play-close').addEventListener('click', closeQuestion);
+dialog.addEventListener('cancel', event => { event.preventDefault(); closeQuestion(); });
+function resetSetup() {
+    stopClock(); clearInterval(musicTimer);
+    if (dialog.open) dialog.close();
+    round = null;
+    arena.hidden = true; setup.hidden = false;
+    document.body.classList.remove('play-active');
+    if (document.fullscreenElement === arena) document.exitFullscreen().catch(()=>{});
+    setup.querySelector('button').focus();
+}
+byId('play-reset').addEventListener('click', resetSetup);
 
 function gradeAnswer(correct, notice = '', reveal = true) {
     if (!round?.question || round.locked) return;
     round.locked = true;
+    dialog.classList.add('play-answered');
     stopClock();
     check.hidden = true;
     choices.querySelectorAll('input, select').forEach(control => { control.disabled = true; });
+    choices.querySelectorAll('.play-answer').forEach(label => { const input = label.querySelector('input'); if (reveal && [round.question.answer].flat().includes(Number(input.value))) label.classList.add('answer-correct'); else if (input.checked) label.classList.add('answer-wrong'); });
     const team = round.teams[round.turn];
     const stage = round.stages[round.stage];
     if (!round.retry) round.answered++;
@@ -483,10 +509,10 @@ function gradeAnswer(correct, notice = '', reveal = true) {
     if (mode === 'race' || mode === 'peak') renderLanes();
     const heading = correct
         ? (round.retry ? 'Mở khóa thành công!' : `Chính xác! +${points} điểm`)
-        : notice || 'Chưa đúng. Cố lên, thử thách tiếp theo đang chờ!';
+        : notice || 'Chưa đúng — cố lên nhé!';
     feedback.dataset.result = correct ? 'correct' : 'retry';
     feedback.replaceChildren(element('div', correct ? (mode === 'treasure' ? '💎' : mode === 'doors' ? '🗝️' : mode === 'peak' ? '⭐' : '🏁') : '🌟', 'play-feedback-medal'), element('strong', heading));
-    if (!correct) feedback.append(element('p', 'Không sao! Hãy đọc lời giải, ghi nhớ kiến thức và tự tin ở lượt tiếp theo.'));
+
     const question = round.question;
     if (correct && mode === 'race') feedback.append(element('p', 'Xe của đội đã tăng tốc! Tiến thêm một bước về đích.'));
     if (correct && mode !== 'race') feedback.append(element('p', mode === 'doors' ? '🗝️ Đã tìm được chìa khóa vàng!' : mode === 'treasure' ? '💎 Rương mở rồi! Em nhận được một viên kim cương.' : '⭐ Em đã tiến thêm một bậc lên đỉnh núi!'));
@@ -505,7 +531,7 @@ function gradeAnswer(correct, notice = '', reveal = true) {
         feedback.append(source);
     }
     const next = button(round.teams.length > 1 ? 'Tiếp tục · Chuyển lượt' : 'Tiếp tục', 'play-action', advance);
-    feedback.append(next);
+    byId('play-next').replaceChildren(next);
     next.focus();
 }
 
@@ -556,7 +582,7 @@ function finishRound() {
         ? (mode === 'treasure' ? 'Rương kho báu đã mở! Chúc mừng các nhà thám hiểm.' : 'Chúc mừng các em đã vượt qua thử thách!')
         : 'Hãy ôn lại các câu chưa đúng và thử mở thêm phần thưởng ở lượt sau.';
     finish.replaceChildren(plaque, heading, element('p', message), element('p', encouragement),
-        button('Chơi lại', 'play-action', start), button('Đổi thiết lập', 'play-print', () => { stopClock(); clearInterval(musicTimer); arena.hidden = true; setup.hidden = false; setup.querySelector('button').focus(); }));
+        button('Chơi lại', 'play-action', start), button('Đổi thiết lập', 'play-print', resetSetup));
     if (achieved && mode === 'treasure') {
         plaque.classList.add('play-chest');
         plaque.replaceChildren(element('span', '💎', 'play-chest-gem'), element('span', '', 'play-chest-lid'));
