@@ -233,6 +233,7 @@ function start() {
         busy: false, locked: false, retry: false, question: null, seconds: Number(time.value),
     };
     finish.hidden = true;
+    setup.hidden = true;
     arena.hidden = false;
     renderBoard();
     syncMusic();
@@ -270,6 +271,8 @@ function renderBoard() {
     byId('play-progress').textContent = progress;
     board.replaceChildren(...round.stages.map((entry, i) => {
         const tile = element('li', '', 'play-stage');
+        tile.style.setProperty('--stage-index', i);
+        tile.style.setProperty('--stage-count', round.stages.length);
         const active = !round.finished && i === round.stage;
         const done = round.finished || i < round.stage;
         const door = button('', 'play-stage-button', () => enterStage(i));
@@ -279,7 +282,7 @@ function renderBoard() {
             tile.classList.add('is-current');
         }
         if (done) tile.classList.add('is-done');
-        door.append(element('span', game.icons[i], 'play-stage-icon'),
+        door.append(element('span', mode === 'doors' ? (done && entry.right ? '🗝️' : '🚪') : mode === 'treasure' ? (done && entry.right ? '💎' : '🧰') : game.icons[i], 'play-stage-icon'),
             element('span', game.stages[i], 'play-stage-name'),
             element('small', active
                 ? (round.retry ? 'Thử lại để lấy chìa khóa' : round.cursor ? 'Tiếp tục chặng' : 'Bắt đầu chặng')
@@ -309,6 +312,7 @@ function renderLanes() {
             && round.teams.every(other => team.score >= other.score);
         rail.style.setProperty('--distance', (winner ? 100 : Math.min(100, (team.score / 10) * 100 / maxTurns)) + '%');
         rail.firstChild.textContent = mode === 'race' ? ['🏎️', '🚕', '🚙', '🚗'][i] : '🧗';
+        rail.setAttribute('aria-label', `${team.name}: ${team.score} điểm`);
     });
 }
 
@@ -481,8 +485,10 @@ function gradeAnswer(correct, notice = '', reveal = true) {
         ? (round.retry ? 'Mở khóa thành công!' : `Chính xác! +${points} điểm`)
         : notice || 'Chưa đúng. Cố lên, thử thách tiếp theo đang chờ!';
     feedback.dataset.result = correct ? 'correct' : 'retry';
-    feedback.replaceChildren(element('strong', heading));
+    feedback.replaceChildren(element('div', correct ? (mode === 'treasure' ? '💎' : mode === 'doors' ? '🗝️' : mode === 'peak' ? '⭐' : '🏁') : '🌟', 'play-feedback-medal'), element('strong', heading));
+    if (!correct) feedback.append(element('p', 'Không sao! Hãy đọc lời giải, ghi nhớ kiến thức và tự tin ở lượt tiếp theo.'));
     const question = round.question;
+    if (correct && mode === 'race') feedback.append(element('p', 'Xe của đội đã tăng tốc! Tiến thêm một bước về đích.'));
     if (correct && mode !== 'race') feedback.append(element('p', mode === 'doors' ? '🗝️ Đã tìm được chìa khóa vàng!' : mode === 'treasure' ? '💎 Rương mở rồi! Em nhận được một viên kim cương.' : '⭐ Em đã tiến thêm một bậc lên đỉnh núi!'));
     if (reveal) {
         feedback.append(element('p', 'Đáp án · ' + solution(question)));
@@ -550,7 +556,7 @@ function finishRound() {
         ? (mode === 'treasure' ? 'Rương kho báu đã mở! Chúc mừng các nhà thám hiểm.' : 'Chúc mừng các em đã vượt qua thử thách!')
         : 'Hãy ôn lại các câu chưa đúng và thử mở thêm phần thưởng ở lượt sau.';
     finish.replaceChildren(plaque, heading, element('p', message), element('p', encouragement),
-        button('Chơi lại', 'play-action', start));
+        button('Chơi lại', 'play-action', start), button('Đổi thiết lập', 'play-print', () => { stopClock(); clearInterval(musicTimer); arena.hidden = true; setup.hidden = false; setup.querySelector('button').focus(); }));
     if (achieved && mode === 'treasure') {
         plaque.classList.add('play-chest');
         plaque.replaceChildren(element('span', '💎', 'play-chest-gem'), element('span', '', 'play-chest-lid'));
