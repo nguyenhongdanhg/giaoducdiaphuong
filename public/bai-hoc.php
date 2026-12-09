@@ -15,13 +15,17 @@ if(($_GET['offline']??'')==='1'){
 if(($entry['renderer']??'')==='structured'){require dirname(__FILE__).(is_file(__DIR__.'/inc/structured_lesson.php')?'/inc/structured_lesson.php':'/../inc/structured_lesson.php');exit;}
 $html=file_get_contents(__DIR__.'/hoclieu/'.$key.'/index.html');
 $lessonSource = gddp_lesson_source($key);
+require_once (is_file(__DIR__.'/inc/lesson_speech.php') ? __DIR__ : dirname(__DIR__)).'/inc/lesson_speech.php';
+$readingParts = $lessonSource ? lesson_speech_parts(gddp_lesson_public_data($key,$lessonSource)) : [];
+$speech = null;
+if(lesson_speech_key() !== '') { $_SESSION['lesson_speech_csrf'] ??= bin2hex(random_bytes(32)); $speech=['parts'=>count($readingParts),'csrf'=>$_SESSION['lesson_speech_csrf']]; }
 if ($lessonSource) {
     $lessonData = json_encode(gddp_lesson_public_data($key, $lessonSource), JSON_HEX_TAG | JSON_INVALID_UTF8_SUBSTITUTE | JSON_THROW_ON_ERROR);
     $html = str_replace('</head>', '<script type="application/json" id="publicLessonData">'.$lessonData.'</script></head>', $html);
 }
-$html=str_replace('<div class="hero-buttons">','<div class="hero-buttons"><a class="button outline" href="'.e($offlineHref).'" download>Tải HTML dùng offline</a>',$html);
+$html=str_replace('<div class="hero-buttons">','<div class="hero-buttons"><a class="button outline" href="'.e($offlineHref).'" download>Tải HTML dùng offline</a><button type="button" class="button outline" id="watchLesson">▶ Xem video bài học</button>',$html);
 $html=str_replace('<head>','<head><base href="'.e($entry['asset_path']).'">',$html);
-$html=str_replace('<head>','<head><script>window.GDDP_LESSON='.json_encode(['key'=>$key,'grade'=>$entry['grade'],'title'=>$entry['title'],'topicTitle'=>digital_topic((string)($entry['topic_id']??''))['title']??''],JSON_UNESCAPED_UNICODE|JSON_HEX_TAG).';window.GDDP_LEARNER='.json_encode((int)($_SESSION['learning_uid']??0)).';</script>',$html);
+$html=str_replace('<head>','<head><script>window.GDDP_LESSON='.json_encode(['readingParts'=>$readingParts,'speech'=>$speech,'key'=>$key,'grade'=>$entry['grade'],'title'=>$entry['title'],'topicTitle'=>digital_topic((string)($entry['topic_id']??''))['title']??''],JSON_UNESCAPED_UNICODE|JSON_HEX_TAG).';window.GDDP_LEARNER='.json_encode((int)($_SESSION['learning_uid']??0)).';</script>',$html);
 $html=str_replace('app.js?v=20261128-map3d', 'app.js?v=20261202-public-edit', $html);
 $topic=digital_topic((string)($entry['topic_id']??''));
 $html=str_replace('</head>','<link rel="stylesheet" href="/assets/css/lesson-typography.css"></head>',$html);
@@ -31,5 +35,5 @@ $html=preg_replace('~<a class="brand"[^>]*>.*?</a>~s',$sharedBrand,$html,1);
 $html=str_replace('<header class="topbar">','<header class="topbar gddp-legacy-header">',$html);
 $html=str_replace('</head>','<link rel="stylesheet" href="/assets/css/site-ui.css?v=20261128-1"></head>',$html);
 $html=str_replace('</body>','<aside style="padding:16px;text-align:center"><a href="/tro-ly-ai.php?lesson='.rawurlencode($key).'">Hỏi trợ lý AI về bài học này</a></aside></body>',$html);
-$html=str_replace('</body>','<script src="/assets/js/learning-server.js" defer></script></body>',$html);
+$html=str_replace('</body>','<link rel="stylesheet" href="/assets/css/lesson-video.css?v=2"><script src="/assets/js/legacy-video-narration.js?v=2" defer></script><script src="/assets/js/learning-server.js" defer></script></body>',$html);
 header('Cache-Control: no-store');echo $html;
