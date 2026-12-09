@@ -28,8 +28,7 @@ if (!$entry || ($entry['renderer'] ?? '') !== 'structured' || $index === false) 
 
 try {
     $source = gddp_lesson_source($lessonKey);
-    $extraData = json_decode((string)file_get_contents($root.'/inc/lessons/extra-reading.json'), true);
-    $parts = $source ? lesson_speech_parts(gddp_lesson_public_data($lessonKey, $source), $extraData['items'][$lessonKey] ?? []) : [];
+    $parts = $source ? lesson_speech_parts(gddp_lesson_public_data($lessonKey, $source)) : [];
     if (!isset($parts[$index])) { http_response_code(404); exit; }
     $path = lesson_speech_cached(lesson_speech_payload($parts[$index]), lesson_speech_cache_dir(),
         static function (array $payload) use ($key): string {

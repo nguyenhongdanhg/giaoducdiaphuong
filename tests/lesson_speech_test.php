@@ -8,34 +8,41 @@ function speech_test(bool $ok, string $message): void {
 $long = trim(str_repeat('Giữ gìn bản sắc văn hóa Tuyên Quang. ', 190));
 $lesson = ['title'=>'Bản, làng, khu phố nơi em ở', 'sections'=>[['blocks'=>[
     ['type'=>'p','text'=>'<p>Đọc Pà Vầy Sủ, Xín Mần.</p>'],
-    ['type'=>'question','text'=>'Câu hỏi cần đọc'],
+    ['type'=>'question','text'=>'Câu hỏi luyện tập'],
     ['type'=>'P','text'=>$long],
 ]]]];
 $parts = lesson_speech_parts($lesson);
 speech_test(count($parts) > 1 && max(array_map('mb_strlen', $parts)) <= 1500, 'Long lessons must be split.');
 $flatten = preg_replace('/\s+/u', ' ', implode(' ', $parts));
-speech_test($flatten === $lesson['title'] .' Đọc Pà Vầy Sủ, Xín Mần. Câu hỏi cần đọc '.$long, 'Text changed during extraction.');
+speech_test($flatten === $lesson['title'] .' Đọc Pà Vầy Sủ, Xín Mần. '.$long, 'Text changed during extraction.');
 $sample = [
     'title'=>'Chủ đề', 'subtitle'=>'Giới thiệu',
     'sections'=>[
-        ['title'=>'Kiến thức', 'blocks'=>[
-            ['type'=>'source_note','text'=>'Thông tin nguồn được giữ.'],
+        ['id'=>'mo-dau', 'title'=>'Mở đầu', 'blocks'=>[
+            ['id'=>'muc-tieu','type'=>'p','text'=>'Yêu cầu cần đạt.'],
+            ['type'=>'discussion','text'=>'Thảo luận mở đầu.'],
+        ]],
+        ['id'=>'kien-thuc', 'title'=>'Kiến thức', 'blocks'=>[
+            ['type'=>'H2','text'=>'Đề mục nhỏ'],
+            ['type'=>'p','text'=>'Nội dung chính.','source'=>'Nguồn đoạn văn.'],
+            ['type'=>'B','text'=>'Ý chính trình bày dạng gạch đầu dòng.'],
+            ['type'=>'updated_evidence','title'=>'Địa danh cập nhật','text'=>'Tên xã hiện hành.','source_name'=>'Nguồn đối chiếu.'],
+            ['type'=>'source_note','text'=>'Thông tin nguồn.'],
             ['type'=>'gallery','items'=>[['caption'=>'Chú thích ảnh.']]],
             ['type'=>'table','head'=>['Tên','Nơi'], 'rows'=>[['Đình','Tân Trào']]],
         ]],
-        ['id'=>'van-dung','title'=>'Vận dụng','blocks'=>[['type'=>'discussion','text'=>'Trao đổi với bạn.']]],
+        ['id'=>'thuc-hanh','title'=>'Thực hành','blocks'=>[['type'=>'p','text'=>'Hướng dẫn thực hành.']]],
+        ['id'=>'luyentap','title'=>'Luyện tập','blocks'=>[['type'=>'H3','text'=>'Tình huống luyện tập.']]],
+        ['id'=>'van-dung','title'=>'Vận dụng','blocks'=>[['type'=>'p','text'=>'Trao đổi với bạn.']]],
+        ['id'=>'nguon','title'=>'Nguồn tư liệu','blocks'=>[['type'=>'P','text'=>'Tài liệu tham khảo.']]],
     ],
-    'practice'=>[['q'=>'Chọn địa danh.', 'options'=>['Tân Trào','Lũng Cú'], 'answer'=>0, 'explain'=>'Không đọc đáp án.']],
+    'practice'=>[['q'=>'Chọn địa danh.', 'options'=>['Tân Trào','Lũng Cú'], 'answer'=>0]],
     'assignment'=>['title'=>'Giới thiệu di tích', 'prompt'=>'Viết một đoạn giới thiệu.'],
 ];
-$spoken = implode(' ', lesson_speech_parts($sample, [['title'=>'Dẫn chứng mới','text'=>'Nội dung bổ sung.', 'question'=>'Em nghĩ sao?']]));
-$last = -1;
-foreach (['Giới thiệu','Kiến thức','Thông tin nguồn được giữ.','Chú thích ảnh.','Tên, Nơi','Đình, Tân Trào','Luyện tập','Chọn địa danh.','Lũng Cú','Vận dụng','Trao đổi với bạn.','Tìm hiểu thêm','Nội dung bổ sung.','Viết một đoạn giới thiệu.'] as $text) {
-    $position = strpos($spoken, $text);
-    speech_test($position !== false && $position > $last, 'Missing or out-of-order reading content: '.$text);
-    $last = $position;
-}
-speech_test(!str_contains($spoken, 'Không đọc đáp án.'), 'Narration should not reveal hidden answers.');
+speech_test(lesson_speech_parts($sample) === [implode("\n\n", [
+    'Chủ đề', 'Giới thiệu', 'Mở đầu', 'Kiến thức', 'Đề mục nhỏ', 'Nội dung chính.',
+    'Ý chính trình bày dạng gạch đầu dòng.', 'Địa danh cập nhật', 'Tên xã hiện hành.',
+])], 'Narration must contain only lesson headings and core prose, in order.');
 
 $payload = lesson_speech_payload($parts[0]);
 speech_test($payload['store'] === false && $payload['response_format']['mime_type'] === 'audio/wav', 'Wrong audio request.');

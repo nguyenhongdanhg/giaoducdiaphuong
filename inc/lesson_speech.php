@@ -8,52 +8,22 @@ function lesson_speech_key(): string {
     return lesson_speech_setting('GDDP_GEMINI_TTS_API_KEY');
 }
 
-function lesson_speech_parts(array $lesson, array $extraReading = []): array {
+function lesson_speech_parts(array $lesson): array {
     $blocks = [$lesson['title'] ?? '', $lesson['subtitle'] ?? ''];
-    $practice = [];
-    foreach ($lesson['practice'] ?? [] as $question) {
-        $practice[] = $question['q'] ?? '';
-        foreach (['options','items','choices'] as $field) {
-            foreach ($question[$field] ?? [] as $item) $practice[] = $item;
-        }
-    }
-    if ($practice) array_unshift($practice, 'Luyện tập');
+    // Both the unified lessons and the original grade 12 format use section IDs.
+    $excludedSections = ['muctieu', 'thuchanh', 'luyentap', 'vandung', 'dulieu', 'nguon'];
+    $spokenTypes = ['p', 'b', 'h2', 'h3', 'updated_evidence', 'update'];
     foreach ($lesson['sections'] ?? [] as $section) {
-        if (($section['id'] ?? '') === 'van-dung' && $practice) {
-            $blocks = array_merge($blocks, $practice);
-            $practice = [];
-        }
+        $sectionId = str_replace('-', '', (string)($section['id'] ?? ''));
+        if (in_array($sectionId, $excludedSections, true)) continue;
+
         $blocks[] = $section['title'] ?? '';
         foreach ($section['blocks'] ?? [] as $block) {
+            if (in_array($block['id'] ?? '', ['muc-tieu', 'muctieu'], true)) continue;
+            if (!in_array(strtolower((string)($block['type'] ?? '')), $spokenTypes, true)) continue;
             $blocks[] = $block['title'] ?? '';
             $blocks[] = $block['text'] ?? '';
-            if (($block['type'] ?? '') === 'gallery') {
-                foreach ($block['items'] ?? [] as $image) $blocks[] = $image['caption'] ?? '';
-            }
-            if (($block['type'] ?? '') === 'place_cards') {
-                foreach ($block['items'] ?? [] as $place) {
-                    $blocks[] = $place['name'] ?? '';
-                    $blocks[] = $place['locality'] ?? '';
-                }
-            }
-            if (($block['type'] ?? '') === 'table') {
-                foreach (array_merge([$block['head'] ?? []], $block['rows'] ?? []) as $row) {
-                    $blocks[] = implode(', ', array_map('strval', $row));
-                }
-            }
         }
-    }
-    $blocks = array_merge($blocks, $practice);
-    if ($extraReading) $blocks[] = 'Tìm hiểu thêm';
-    foreach ($extraReading as $extra) {
-        $blocks[] = $extra['title'] ?? '';
-        $blocks[] = $extra['text'] ?? '';
-        $blocks[] = $extra['question'] ?? '';
-    }
-    if (!empty($lesson['assignment']['prompt'])) {
-        $blocks[] = 'Bài nộp cho giáo viên';
-        $blocks[] = $lesson['assignment']['title'] ?? '';
-        $blocks[] = $lesson['assignment']['prompt'];
     }
 
     $parts = [];

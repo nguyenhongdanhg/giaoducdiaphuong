@@ -71,7 +71,7 @@ function sl_block(array $b,string $asset,string $fallbackId): string {
  }
 }
 require_once __DIR__.'/lesson_speech.php';
-$readingParts = lesson_speech_parts($lesson, $extraReading);
+$readingParts = lesson_speech_parts($lesson);
 $speech = null;
 if (lesson_speech_key() !== '') {
     $_SESSION['lesson_speech_csrf'] ??= bin2hex(random_bytes(32));
