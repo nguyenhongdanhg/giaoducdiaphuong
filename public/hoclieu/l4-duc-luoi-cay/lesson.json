@@ -440,6 +440,29 @@
           "type": "question",
           "text": "Giải thích cần cù, kiên trì, nhẫn nại; điền “thường xuyên”, “lao động”, “khó khăn”, “khả năng” vào định nghĩa tương ứng ở tr. 48.",
           "source": "HG4, tr. 47–48"
+        },
+        {
+          "id": "dien-tu-duc-tinh",
+          "type": "table",
+          "head": [
+            "Đức tính",
+            "Hoàn thành mô tả"
+          ],
+          "rows": [
+            [
+              "Cần cù",
+              "Chăm chỉ, chịu khó, thể hiện (1) … trong học tập và (2) …"
+            ],
+            [
+              "Kiên trì",
+              "Không dễ bỏ cuộc khi gặp (3) … hoặc trở ngại."
+            ],
+            [
+              "Nhẫn nại",
+              "(4) … chịu đựng và bền bỉ khi làm một việc."
+            ]
+          ],
+          "source": "HG4, tr. 48"
         }
       ]
     },
