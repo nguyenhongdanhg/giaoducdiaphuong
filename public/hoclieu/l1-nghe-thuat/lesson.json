@@ -121,7 +121,7 @@
         {
           "id": "dieu-em-biet",
           "type": "question",
-          "text": "Trong các hình: múa khèn, hát then, hát Páo dung, nhảy sạp, em đã biết hoặc từng xem loại hình nào?",
+          "text": "Quan sát bốn hình và chỉ vào những loại hình nghệ thuật mà em biết: múa khèn, hát then, hát Páo dung, nhảy sạp. Em đã từng xem hoặc nghe ở đâu?",
           "source": "HG1, hoạt động 3, tr. 28"
         }
       ],
@@ -496,6 +496,12 @@
             }
           ],
           "layout": "slides"
+        },
+        {
+          "id": "chuan-bi-ghep-nhac-cu",
+          "type": "question",
+          "text": "Nhìn ba hình múa trống, hát then và múa khèn. Chỉ vào hình có nhạc cụ hoặc đạo cụ em nhận ra, gọi tên rồi làm bài ghép ở phần Luyện tập.",
+          "source": "HG1, hoạt động 5, tr. 30; TQ1, hoạt động 5, tr. 25"
         }
       ],
       "collapsible": true
@@ -513,9 +519,32 @@
           "source": "HG1, hoạt động 6, tr. 30; TQ1, hoạt động 6, tr. 26"
         },
         {
+          "id": "phieu-nghe-thuat-que-em",
+          "type": "table",
+          "head": [
+            "Điều cần tìm hiểu",
+            "Em ghi hoặc kể cho bạn"
+          ],
+          "rows": [
+            [
+              "Tên loại hình nghệ thuật",
+              "…"
+            ],
+            [
+              "Dân tộc được giới thiệu",
+              "…"
+            ],
+            [
+              "Nhạc cụ hoặc đạo cụ khi biểu diễn",
+              "…"
+            ]
+          ],
+          "source": "HG1, hoạt động 6, tr. 30; TQ1, hoạt động 6, tr. 26"
+        },
+        {
           "id": "gioi-thieu",
           "type": "question",
-          "text": "Giới thiệu với thầy cô và các bạn về loại hình nghệ thuật truyền thống em đã tìm hiểu.",
+          "text": "Dựa vào phiếu, giới thiệu loại hình nghệ thuật em vừa tìm hiểu. Có thể xem hình hát Soọng cô trong bài để hình dung cách giới thiệu bằng tranh ảnh.",
           "source": "HG1, hoạt động 7, tr. 31; TQ1, hoạt động 7, tr. 26"
         },
         {
