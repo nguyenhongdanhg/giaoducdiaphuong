@@ -194,6 +194,33 @@
           "type": "question",
           "text": "Xác định ba vùng trên lược đồ gốc; đối chiếu chú giải để so sánh mưa, nhiệt độ giữa các vùng. Nêu thay đổi quan sát được ở địa phương, ảnh hưởng đến sản xuất và sinh hoạt; phân biệt quan sát cá nhân với kết luận khí hậu dài hạn.",
           "source": "HG4, tr. 18–19"
+        },
+        {
+          "id": "phieu-so-sanh-khi-hau",
+          "type": "table",
+          "head": [
+            "Vùng trên lược đồ",
+            "Mưa",
+            "Nhiệt độ"
+          ],
+          "rows": [
+            [
+              "Vùng 1",
+              "…",
+              "…"
+            ],
+            [
+              "Vùng 2",
+              "…",
+              "…"
+            ],
+            [
+              "Vùng 3",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "HG4, tr. 18–19"
         }
       ]
     },
