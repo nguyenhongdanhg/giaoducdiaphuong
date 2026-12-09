@@ -103,7 +103,7 @@
         {
           "id": "hai-ban-do",
           "type": "source_note",
-          "text": "Hai bản đồ nguồn dưới đây thể hiện địa giới trước sáp nhập; chỉ dùng đọc, so sánh tư liệu. Đường bao bản đồ số chưa được xác minh không được gọi là ranh giới hành chính hiện hành.",
+          "text": "Các bản đồ nguồn thể hiện địa giới trước sáp nhập. Dùng Hình 2 và Hình 5.1 để đối chiếu hai địa bàn cũ, và Hình 3 để đọc vị trí trong vùng Trung du và miền núi Bắc Bộ ở thời điểm của sách.",
           "source": "HG6, tr. 54–59; TQ6, tr. 36–39"
         },
         {
@@ -134,6 +134,19 @@
                 109.8,
                 487.15,
                 675.82
+              ],
+              "method": "reviewed_figure_crop"
+            },
+            {
+              "path": "assets/hg6-58-1.svg",
+              "caption": "Hình 3. Vị trí tỉnh Hà Giang cũ trong vùng Trung du và miền núi Bắc Bộ. Tỉ lệ in 1 : 4.000.000.",
+              "source": "HG6",
+              "pdf": 58,
+              "bbox": [
+                32,
+                165,
+                506,
+                461
               ],
               "method": "reviewed_figure_crop"
             }
@@ -265,7 +278,7 @@
         {
           "id": "bien-doi-lanh-tho",
           "type": "p",
-          "text": "Nguồn HG6 nêu các mốc thay đổi trước Cách mạng tháng Tám, năm 1959, hợp nhất Hà Tuyên năm 1976 và chia tỉnh năm 1991. Khi lập trục thời gian cần phân biệt thời điểm ban hành quyết định và tổ chức thực hiện; giữ nguyên tên Hà Tuyên và tên đơn vị lịch sử. Mốc 2025 bổ sung bằng nghị quyết riêng.",
+          "text": "Trước Cách mạng tháng Tám năm 1945, Hà Giang có bốn châu Bắc Quang, Vị Xuyên, Đồng Văn, Hoàng Su Phì và thị xã Hà Giang. Theo HG6, năm 1959 Hà Giang được sáp nhập vào Khu tự trị Việt Bắc; đầu tháng 4/1976, Hà Giang và Tuyên Quang hợp thành Hà Tuyên. Quốc hội quyết định chia Hà Tuyên ngày 12/8/1991. Thêm mốc hợp nhất năm 2025 từ nghị quyết ở đầu bài.",
           "source": "HG6, tr. 55; Nghị quyết 202/2025/QH15"
         },
         {
@@ -355,7 +368,7 @@
         {
           "id": "ket-noi",
           "type": "question",
-          "text": "Giải thích vai trò cửa khẩu, đường giao thông; tính khoảng cách trung tâm – Hà Nội theo tỉ lệ bản đồ nguồn và nói rõ là khoảng cách đường chim bay hay hành trình. Không coi độ dài tuyến ở sách là độ dài đường từ mọi xã.",
+          "text": "Dựa vào Hình 3, xác định vị trí của Hà Giang cũ trong vùng và ước tính khoảng cách đường chim bay từ trung tâm Hà Giang đến trung tâm Hà Nội. Với tỉ lệ in 1 : 4.000.000, 1 cm trên bản in tương ứng 40 km. Khi ảnh trên màn hình đã đổi kích thước, dùng thước tỉ lệ nếu có hoặc đối chiếu bản in đúng kích thước. Giải thích vai trò của cửa khẩu và đường giao thông.",
           "source": "HG6, tr. 58–59"
         },
         {

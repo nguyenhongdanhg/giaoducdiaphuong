@@ -360,20 +360,22 @@
         "l6-truyen-thuyet",
         "l6-co-tich",
         "l6-am-thuc",
-        "l6-trang-phuc"
+        "l6-trang-phuc",
+        "l6-vi-tri"
       ],
       "registry_and_local_route_checks": 143,
       "production_revisions_verified": 0,
       "last_reviewed": {
-        "lesson": "l6-trang-phuc",
-        "HG6_pdf": "47–53"
+        "lesson": "l6-vi-tri",
+        "HG6_pdf": "54–59",
+        "TQ6_pdf": "36–39"
       },
       "next_review": {
-        "lesson": "l6-vi-tri",
-        "source_unit": "HG6.7 và TQ6.5",
-        "start_pdf": 54,
-        "end_pdf": 59,
-        "scope": "Bắt đầu HG6 trang 54–59; rà cả TQ6.5, các lược đồ, bảng và địa giới cập nhật."
+        "lesson": "l6-lang-nghe",
+        "source_unit": "HG6.8",
+        "start_pdf": 60,
+        "end_pdf": 69,
+        "scope": "Đối chiếu tên các nghề, sản phẩm, ảnh, câu hỏi và nguồn hiện trạng."
       },
       "ledger": "docs/DOI_CHIEU_TRANG_NGUON_143_BAI.csv",
       "release_gate": "Chỉ hợp nhất khi đã đối chiếu toàn bộ 143 bài, kiểm thử đạt và ghi rõ những vấn đề cần xác minh. Hai bản nháp lớp 10 được theo dõi riêng."
