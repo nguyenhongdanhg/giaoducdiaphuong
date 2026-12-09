@@ -43,7 +43,7 @@
           "items": [
             {
               "path": "assets/hg4-51-1.svg",
-              "caption": "Lễ thụ đèn trong tư liệu người Dao — ảnh Chu Việt Bắc",
+              "caption": "Hình 1. Lễ thụ đèn của người Dao Đỏ ở Hoàng Su Phì (địa danh theo tư liệu) · ảnh Chu Việt Bắc",
               "source": "HG4",
               "pdf": 51,
               "bbox": [
@@ -85,7 +85,7 @@
         {
           "id": "truyen-ke",
           "type": "p",
-          "text": "Lời kể của các già làng giải thích nguồn gốc bằng câu chuyện quỷ dữ quấy phá, thần tiên giúp đỡ nhưng cần trai tráng chung sức. Các chàng trai được truyền phép, cùng bảo vệ bản làng; trước khi về trời, thần dặn tiếp tục truyền dạy cho thế hệ sau. Câu chuyện diễn đạt quan niệm truyền thống về trưởng thành và trách nhiệm. Chi tiết phép thuật, thần, quỷ thuộc truyện kể dân gian.",
+          "text": "Lời kể của các già làng giải thích nguồn gốc bằng câu chuyện quỷ dữ quấy phá, thần tiên giúp đỡ nhưng cần trai tráng chung sức. Trong truyện, Ngọc Hoàng cử các vị thần xuống giúp; họ truyền phép cho trai tráng cùng bảo vệ bản làng. Trước khi về trời, các vị thần dặn người Dao tiếp tục truyền dạy cho thế hệ sau. Câu chuyện diễn đạt quan niệm truyền thống về trưởng thành và trách nhiệm. Chi tiết phép thuật, thần, quỷ thuộc truyện kể dân gian.",
           "source": "HG4, tr. 50"
         },
         {
@@ -113,7 +113,7 @@
           "items": [
             {
               "path": "assets/hg4-52-1.svg",
-              "caption": "Ảnh nghi lễ trong sách — chú thích nguồn cần đối chiếu nhóm Dao",
+              "caption": "Hình 2. Lễ hóa kiếp ở Hoàng Su Phì (địa danh theo tư liệu; chú thích ảnh ghi người Dao Đỏ)",
               "source": "HG4",
               "pdf": 52,
               "bbox": [
@@ -212,7 +212,13 @@
         {
           "id": "ren-luyen",
           "type": "question",
-          "text": "Em đã có đức tính tốt nào, cần làm gì để rèn thêm? Nếu trải nghiệm nghi lễ qua màn ảnh hoặc theo kế hoạch của trường: tìm hiểu, chuẩn bị câu hỏi; quan sát, ghi chép, giao lưu; sau đó tổng hợp bằng tranh, ảnh, bài viết và báo cáo nhóm.",
+          "text": "Em đã có đức tính tốt nào? Nêu một việc em có thể làm để rèn thêm một đức tính.",
+          "source": "HG4, tr. 54"
+        },
+        {
+          "id": "phieu-trai-nghiem-cap-sac",
+          "type": "question",
+          "text": "Trước buổi trải nghiệm qua video hoặc theo kế hoạch của trường, tìm hiểu và chuẩn bị câu hỏi. Trong buổi, quan sát và ghi lại điều em hiểu về nghi lễ; xin phép trước khi ghi hình hoặc phỏng vấn. Sau buổi, cùng nhóm trình bày điều học được bằng tranh, ảnh hoặc bài viết.",
           "source": "HG4, tr. 54"
         }
       ]
@@ -303,6 +309,24 @@
       "unit": "HG4.7",
       "source_activity": "HG4, tr. 54 · Em đã có đức tính tốt nào, cần làm gì để rèn thêm? Nếu trải nghiệm nghi lễ qua m",
       "target": "ren-luyen",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.7",
+      "source_activity": "HG4, tr. 50 · Truyện nguồn gốc và nhân vật Ngọc Hoàng",
+      "target": "truyen-ke",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.7",
+      "source_activity": "HG4, tr. 51–52 · Hình 1–2 và cách ghi khác nhau về nhóm Dao",
+      "target": "mau-thuan-nhom-dao",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.7",
+      "source_activity": "HG4, tr. 54 · Hai nhiệm vụ vận dụng: rèn bản thân và trải nghiệm theo ba bước",
+      "target": "phieu-trai-nghiem-cap-sac",
       "treatment": "adapted_with_source_scope"
     }
   ],

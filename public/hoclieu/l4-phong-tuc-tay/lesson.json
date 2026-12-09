@@ -42,7 +42,7 @@
           "items": [
             {
               "path": "assets/hg4-55-1.svg",
-              "caption": "Lễ hội Lồng Tồng",
+              "caption": "Hình 1. Lễ hội Lồng Tồng",
               "source": "HG4",
               "pdf": 55,
               "bbox": [
@@ -55,7 +55,7 @@
             },
             {
               "path": "assets/hg4-55-2.svg",
-              "caption": "Xôi ngũ sắc",
+              "caption": "Hình 2. Xôi ngũ sắc",
               "source": "HG4",
               "pdf": 55,
               "bbox": [
@@ -68,7 +68,7 @@
             },
             {
               "path": "assets/hg4-56-1.svg",
-              "caption": "Nhà sàn",
+              "caption": "Hình 3. Nhà sàn",
               "source": "HG4",
               "pdf": 56,
               "bbox": [
@@ -81,7 +81,7 @@
             },
             {
               "path": "assets/hg4-56-2.svg",
-              "caption": "Đàn tính",
+              "caption": "Hình 4. Đàn tính",
               "source": "HG4",
               "pdf": 56,
               "bbox": [
@@ -117,7 +117,7 @@
         {
           "id": "an-o-mac",
           "type": "p",
-          "text": "Nhà truyền thống là nhà sàn, mái cọ. Trang phục nam, nữ giản dị, màu chàm hoặc đen là chủ đạo. Sách giới thiệu cá nướng, bánh chưng gù, thịt gác bếp; Then và đàn tính gắn với nhiều sinh hoạt văn hoá, nghi lễ.",
+          "text": "Nhà truyền thống là nhà sàn, mái cọ. Trang phục nam, nữ giản dị, màu chàm hoặc đen là chủ đạo. Sách giới thiệu cá nướng, bánh chưng gù, thịt gác bếp; Then và đàn tính gắn với nhiều sinh hoạt văn hóa, nghi lễ.",
           "source": "HG4, tr. 56–57"
         },
         {
@@ -127,7 +127,7 @@
           "items": [
             {
               "path": "assets/hg4-56-3.svg",
-              "caption": "Trang phục truyền thống người Tày",
+              "caption": "Hình 5. Trang phục truyền thống người Tày",
               "source": "HG4",
               "pdf": 56,
               "bbox": [
@@ -140,7 +140,7 @@
             },
             {
               "path": "assets/hg4-56-4.svg",
-              "caption": "Nghệ nhân truyền dạy Then",
+              "caption": "Hình 6. Nghệ nhân truyền dạy Then",
               "source": "HG4",
               "pdf": 56,
               "bbox": [
@@ -166,7 +166,7 @@
           "items": [
             {
               "path": "assets/hg4-57-1.svg",
-              "caption": "Cốm trong dịp Cơm mới",
+              "caption": "Hình 7. Cốm trong dịp Cơm mới",
               "source": "HG4",
               "pdf": 57,
               "bbox": [
@@ -179,7 +179,7 @@
             },
             {
               "path": "assets/hg4-57-2.svg",
-              "caption": "Mang lễ vật về ngoại dịp Rằm tháng Bảy",
+              "caption": "Hình 8. Mang lễ vật về ngoại dịp Rằm tháng Bảy",
               "source": "HG4",
               "pdf": 57,
               "bbox": [
@@ -221,13 +221,21 @@
         {
           "id": "khong-gian",
           "type": "question",
-          "text": "Lập kế hoạch tái hiện ba không gian: nghệ thuật với Then, đàn tính, nghề thủ công; trò chơi với tung còn, đánh yến, đánh cù; ẩm thực – chợ quê. Với gian hàng, dự kiến kinh phí, sản phẩm, chất lượng, giới thiệu và phân công dưới hướng dẫn của thầy cô.",
+          "text": "Lập kế hoạch cho ba không gian. 1. Sân khấu nghệ thuật: hát Then, đàn tính, thêu dệt hoa văn hoặc đan lát. 2. Trò chơi dân gian: tung còn, đánh yến, đánh cù. 3. Ẩm thực và chợ quê: dự kiến kinh phí, phân công, chuẩn bị và giới thiệu món như cốm, thịt treo gác bếp, măng cuốn hoặc bún; bảo đảm vệ sinh theo hướng dẫn của giáo viên.",
           "source": "HG4, tr. 58"
-        },
+        }
+      ]
+    },
+    {
+      "id": "van-dung",
+      "title": "4. Vận dụng",
+      "icon": "leaf",
+      "color": "rose",
+      "blocks": [
         {
-          "id": "nen-khong-nen",
+          "id": "gioi-thieu",
           "type": "question",
-          "text": "Lập bảng việc nên, không nên và giải thích: tham gia hay thờ ơ với văn hoá; giữ hay không quan tâm tiếng nói, chữ viết; tìm hiểu trang phục; học may thêu, dân ca, nhạc cụ; chỉ quan tâm nhạc hiện đại. Riêng trang phục cách tân, thảo luận theo hoàn cảnh, không tự xem mọi cách tân đều sai.",
+          "text": "Lập sơ đồ về phong tục của dân tộc em. Điền bốn nhánh theo gợi ý: kiến trúc nhà ở; nghi lễ và tập tục trong đời sống văn hóa; ẩm thực và trò chơi dân gian; trang phục. Chọn một giá trị em muốn giới thiệu với lớp.",
           "source": "HG4, tr. 59"
         },
         {
@@ -251,19 +259,11 @@
             ]
           ],
           "source": "HG4, tr. 59"
-        }
-      ]
-    },
-    {
-      "id": "van-dung",
-      "title": "4. Vận dụng",
-      "icon": "leaf",
-      "color": "rose",
-      "blocks": [
+        },
         {
-          "id": "gioi-thieu",
+          "id": "nen-khong-nen",
           "type": "question",
-          "text": "Giới thiệu phong tục dân tộc em theo nghi lễ vòng đời, lễ tết, thói quen ứng xử và trang phục. Chọn một việc giữ gìn văn hoá phù hợp để thực hiện, rồi báo cáo kết quả.",
+          "text": "Đọc các việc: tham gia hoặc thờ ơ với hoạt động văn hóa địa phương; giữ gìn hoặc không quan tâm tiếng nói và chữ viết của dân tộc; tìm hiểu trang phục; mặc trang phục cách tân trong ngày hội; học thêu, may; học dân ca, dân vũ, nhạc cụ; chỉ nghe nhạc hiện đại và bỏ qua âm nhạc truyền thống. Ghi việc nên hay không nên làm vào bảng và giải thích. Với trang phục cách tân, giải thích lựa chọn theo hoàn cảnh.",
           "source": "HG4, tr. 59"
         }
       ]
@@ -349,6 +349,24 @@
       "unit": "HG4.8",
       "source_activity": "HG4, tr. 59 · Giới thiệu phong tục dân tộc em theo nghi lễ vòng đời, lễ tết, thói quen ứng xử ",
       "target": "gioi-thieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.8",
+      "source_activity": "HG4, tr. 58 · Ba không gian trải nghiệm và ví dụ cho gian hàng",
+      "target": "khong-gian",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.8",
+      "source_activity": "HG4, tr. 59 · Sơ đồ bốn nhánh phong tục",
+      "target": "gioi-thieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.8",
+      "source_activity": "HG4, tr. 59 · Phân loại việc nên và không nên, giải thích trước lớp",
+      "target": "phieu-ung-xu-van-hoa",
       "treatment": "adapted_with_source_scope"
     }
   ],

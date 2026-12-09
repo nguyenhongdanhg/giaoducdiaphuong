@@ -73,7 +73,7 @@
           "items": [
             {
               "path": "assets/hg4-30-1.svg",
-              "caption": "Núi Đôi ở Quản Bạ",
+              "caption": "Hình 1. Núi Đôi ở Quản Bạ",
               "source": "HG4",
               "pdf": 30,
               "bbox": [
@@ -105,7 +105,7 @@
           "items": [
             {
               "path": "assets/hg4-31-1.svg",
-              "caption": "Cửa hang Lùng Khúy",
+              "caption": "Hình 2. Cửa hang Lùng Khúy",
               "source": "HG4",
               "pdf": 31,
               "bbox": [
@@ -118,7 +118,7 @@
             },
             {
               "path": "assets/hg4-31-2.svg",
-              "caption": "Thạch nhũ trong hang Lùng Khúy",
+              "caption": "Hình 3. Thạch nhũ trong hang Lùng Khúy",
               "source": "HG4",
               "pdf": 31,
               "bbox": [
@@ -134,7 +134,7 @@
         {
           "id": "hoi-hang",
           "type": "question",
-          "text": "Xác định vị trí, mô tả vẻ đẹp, chỉ ra giá trị và cách giữ gìn hang Lùng Khúy. Lập bảng so sánh Núi Đôi và hang theo ba cột giá trị văn hoá, địa chất, du lịch.",
+          "text": "Dùng lược đồ Quản Bạ trong Phụ lục 1 (HG4, trang 61) để đọc vị trí theo địa giới trong sách. Dựa vào hai hình trên, miêu tả vẻ đẹp, nêu giá trị và đề xuất cách giữ gìn hang Lùng Khúy.",
           "source": "HG4, tr. 31–32"
         },
         {
@@ -150,7 +150,7 @@
           "items": [
             {
               "path": "assets/hg4-32-1.svg",
-              "caption": "Minh hoạ truyền thuyết nàng Hoa Đào",
+              "caption": "Hình 4. Minh hoạ truyền thuyết nàng Hoa Đào",
               "source": "HG4",
               "pdf": 32,
               "bbox": [
@@ -163,7 +163,7 @@
             },
             {
               "path": "assets/hg4-33-1.svg",
-              "caption": "Minh hoạ Hoa Đào về trời",
+              "caption": "Hình 5. Minh hoạ Hoa Đào về trời",
               "source": "HG4",
               "pdf": 33,
               "bbox": [
@@ -176,7 +176,7 @@
             },
             {
               "path": "assets/hg4-33-2.svg",
-              "caption": "Minh hoạ hai cha con mong đợi",
+              "caption": "Hình 6. Minh hoạ hai cha con mong đợi",
               "source": "HG4",
               "pdf": 33,
               "bbox": [
@@ -208,7 +208,7 @@
           "items": [
             {
               "path": "assets/hg4-34-1.svg",
-              "caption": "Minh hoạ lời cầu mưa trong truyền thuyết",
+              "caption": "Hình 7. Minh hoạ lời cầu mưa trong truyền thuyết",
               "source": "HG4",
               "pdf": 34,
               "bbox": [
@@ -221,7 +221,7 @@
             },
             {
               "path": "assets/hg4-35-1.svg",
-              "caption": "Minh hoạ tiễn Thần Rồng",
+              "caption": "Hình 8. Minh hoạ tiễn Thần Rồng",
               "source": "HG4",
               "pdf": 35,
               "bbox": [
@@ -242,6 +242,37 @@
       "icon": "pencil",
       "color": "violet",
       "blocks": [
+        {
+          "id": "bang-gia-tri-danh-thang",
+          "type": "table",
+          "head": [
+            "Danh thắng",
+            "Giá trị văn hóa",
+            "Giá trị địa chất",
+            "Giá trị du lịch"
+          ],
+          "rows": [
+            [
+              "Núi Đôi",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "Hang Lùng Khúy",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "HG4, tr. 30–32"
+        },
+        {
+          "id": "so-sanh-gia-tri-danh-thang",
+          "type": "question",
+          "text": "Hoàn thành ba cột giá trị cho từng danh thắng. Với mỗi ý, dùng một chi tiết địa lí, cảnh quan hoặc truyền thuyết đã học để giải thích.",
+          "source": "HG4, tr. 32"
+        },
         {
           "id": "ke-chuyen",
           "type": "question",
@@ -322,7 +353,7 @@
   ],
   "assignment": {
     "title": "Thẻ giới thiệu danh thắng",
-    "prompt": "Nộp bảng so sánh hoặc bài thuyết trình; tách thông tin địa lí, truyền thuyết và việc bảo vệ.",
+    "prompt": "Nộp bảng so sánh hai danh thắng và phần giới thiệu theo vai hướng dẫn viên. Nêu rõ thông tin địa lí, giá trị và một việc bảo vệ cảnh quan; ghi nguồn cho phần truyền thuyết.",
     "source": "HG4, tr. 29–35",
     "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
   },
@@ -368,6 +399,12 @@
       "unit": "HG4.4",
       "source_activity": "HG4, tr. 35 · Đóng vai hướng dẫn viên giới thiệu hai danh thắng: vị trí, vẻ đẹp, giá trị, truy",
       "target": "huong-dan-vien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.4",
+      "source_activity": "HG4, tr. 32 · Bảng ba nhóm giá trị của Núi Đôi và hang Lùng Khúy",
+      "target": "bang-gia-tri-danh-thang",
       "treatment": "adapted_with_source_scope"
     }
   ],

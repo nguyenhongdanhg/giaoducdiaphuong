@@ -311,6 +311,14 @@
         "TQ4": {
           "pdf_pages": 46,
           "sha256": "9be80197e07166700c8aca41c44ae3c1860733a58e26ace70e5afc52d08eeb5b"
+        },
+        "TQ5": {
+          "pdf_pages": 46,
+          "sha256": "bb79fda27f06b6c13d45592e632cf8411641de02f47d699a915d77ac815dbe26"
+        },
+        "HG5": {
+          "pdf_pages": 55,
+          "sha256": "c00e1d17d75b3e787a692465630c6fe33dec86fee6dd59ba07ef342c9d186251"
         }
       },
       "lessons_reviewed_across_assigned_pages": [
@@ -321,20 +329,27 @@
         "l4-le-hoi-dong-tien",
         "l4-am-thuc",
         "l4-thien-nhien",
-        "l4-khi-hau"
+        "l4-khi-hau",
+        "l4-nhan-vat",
+        "l4-nui-doi-lung-khuy",
+        "l4-duc-luoi-cay",
+        "l4-cap-sac",
+        "l4-phong-tuc-tay",
+        "l5-tu-hao-que-huong",
+        "l5-na-hang-lam-binh"
       ],
       "registry_and_local_route_checks": 143,
       "production_revisions_verified": 0,
       "last_reviewed": {
-        "lesson": "l4-khi-hau",
-        "HG4_pdf": "14–20"
+        "lesson": "l5-na-hang-lam-binh",
+        "TQ5_pdf": "11–16"
       },
       "next_review": {
-        "lesson": "l4-nhan-vat",
-        "source_unit": "HG4.3",
-        "start_pdf": 21,
-        "end_pdf": 28,
-        "scope": "Kiểm tra lại phiếu tám chỗ trống, tên và mốc lịch sử sau các sửa đổi trước."
+        "lesson": "l5-sinh-ca",
+        "source_unit": "TQ5.3",
+        "start_pdf": 17,
+        "end_pdf": 23,
+        "scope": "Đối chiếu lời ca, chú thích ảnh và các hoạt động nghe, hát với bản quét."
       },
       "ledger": "docs/DOI_CHIEU_TRANG_NGUON_143_BAI.csv",
       "release_gate": "Chỉ hợp nhất khi đã đối chiếu toàn bộ 143 bài, kiểm thử đạt và ghi rõ những vấn đề cần xác minh. Hai bản nháp lớp 10 được theo dõi riêng."
