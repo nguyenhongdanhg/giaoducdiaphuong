@@ -183,6 +183,23 @@
           "type": "question",
           "text": "Chia sẻ điều thú vị. Những điều ba người thầy dạy có điểm tương đồng ở dân tộc khác không? Lập ba cột: điều đã biết, điều đang học, điều mong rèn; nêu ví dụ.",
           "source": "HG4, tr. 53–54"
+        },
+        {
+          "id": "phieu-ba-nguoi-thay",
+          "type": "table",
+          "head": [
+            "Điều em đã biết",
+            "Điều em đang học",
+            "Điều em muốn rèn luyện"
+          ],
+          "rows": [
+            [
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "HG4, tr. 54"
         }
       ]
     },
