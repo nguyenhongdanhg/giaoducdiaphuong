@@ -104,6 +104,38 @@
           "source": "HG7, tr. 12,17; TQ7, tr. 6"
         },
         {
+          "id": "trich-tuc-ngu-tu-nguyen-ban",
+          "type": "table",
+          "head": [
+            "Câu trích",
+            "Cộng đồng và trang",
+            "Câu hỏi đọc"
+          ],
+          "rows": [
+            [
+              "Đom đóm bay cao, muỗi bay thấp, trời sắp mưa.",
+              "Tày, TQ7 tr. 6",
+              "Những dấu hiệu nào được quan sát? Khi nào cần xem dự báo khí tượng?"
+            ],
+            [
+              "Ruộng sâu thu nhiều lúa, / Ao sâu thu nhiều cá.",
+              "Dao, TQ7 tr. 6",
+              "Tìm các hình ảnh tương ứng trong hai vế."
+            ],
+            [
+              "Một lời hay quả ớt cay cũng ngọt / Một lời dở quả vả chát thành chua.",
+              "Cao Lan, TQ7 tr. 7",
+              "Từ nào đối nhau và gợi điều gì về lời nói?"
+            ],
+            [
+              "Trồng ngô chọn đất chân đồi / Trồng lúa chọn đất cuối khe.",
+              "Dao, HG7 tr. 17",
+              "Nêu nghĩa của câu và một tình huống có thể vận dụng."
+            ]
+          ],
+          "source": "HG7, tr. 17; TQ7, tr. 6–7"
+        },
+        {
           "id": "hinh-thuc-tuc-ngu",
           "type": "p",
           "text": "Nguồn Hà Giang có bản phiên âm tiếng dân tộc và bản dịch, gồm cấu trúc một câu hai vế hoặc hai dòng, thường cân xứng, có điệp, đối, vần. Nguồn nêu nhiều ví dụ năm tiếng, nhưng không suy rằng mọi tục ngữ đều đúng năm tiếng. Đếm tiếng, chỉ vần trên nguyên bản đã kiểm chứng; bản dịch có thể thay đổi nhịp, vần. Phiên âm OCR chưa chắc phải mở ảnh sách, hỏi người am hiểu trước khi dùng dạy đọc.",
@@ -161,7 +193,7 @@
           "items": [
             {
               "path": "assets/hg7-18-1.svg",
-              "caption": "Người dân giúp nhau xây nhà – ảnh trong sách, nguồn Báo Hà Giang",
+              "caption": "Bà con ở Xín Mần, Hà Giang trước sáp nhập, giúp nhau xây nhà (Báo Hà Giang)",
               "source": "HG7",
               "pdf": 18,
               "bbox": [
@@ -187,6 +219,12 @@
           "source": "TQ7, tr. 8–9"
         },
         {
+          "id": "hinh-anh-con-duong",
+          "type": "question",
+          "text": "Đọc câu mở đầu “Con đường tốt là con đường đi tìm nhau” trong bài ca dao Pà Thẻn ở trang 9. Giải thích hình ảnh con đường bằng các câu tiếp theo; đối chiếu với cặp xa – gần trong bài ca dao Sán Chay trên cùng trang.",
+          "source": "TQ7, tr. 9"
+        },
+        {
           "id": "dia-danh-trong-loi",
           "type": "source_note",
           "text": "Địa danh Mèo Vạc trong lời ca là thành phần văn bản dân gian, giữ nguyên khi đọc. Chú thích ảnh về vùng Xín Mần dùng phạm vi nơi chụp trong sách; không suy ra ảnh ở xã Xín Mần hiện nay chỉ từ tên huyện cũ.",
@@ -207,6 +245,31 @@
           "source": "HG7, tr. 18,20; TQ7, tr. 9"
         },
         {
+          "id": "phieu-doc-tuc-ngu-ca-dao",
+          "type": "table",
+          "head": [
+            "Câu tục ngữ hoặc bài ca dao",
+            "Đặc điểm hình thức",
+            "Nội dung",
+            "Bài học và đánh giá"
+          ],
+          "rows": [
+            [
+              "…",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "HG7, tr. 20"
+        },
+        {
           "id": "viet-cam-nhan",
           "type": "question",
           "text": "Chọn câu tục ngữ hoặc bài ca dao, viết đoạn 5–7 câu nêu cảm nghĩ; nêu một tình huống vận dụng cụ thể và giới hạn áp dụng. Dẫn trang hoặc người cung cấp.",
@@ -215,7 +278,7 @@
         {
           "id": "nghi-luan",
           "type": "question",
-          "text": "Viết bài văn ngắn về lời khuyên coi trọng lao động trong tục ngữ ở HG7, tr. 19: nêu ý kiến, lí lẽ, bằng chứng, phản hồi ý kiến khác. Không dùng lời đề cao lao động để quy kết người gặp bệnh tật hoặc khó khăn là lười.",
+          "text": "Viết bài văn ngắn nêu ý kiến về lời khuyên trong câu “Có trồng mới có ăn, không trồng bụng đói quanh năm”. Dùng lí lẽ và dẫn chứng, rồi phản hồi một ý kiến khác. Khi giải thích, xét cả hoàn cảnh sống và khả năng lao động của từng người.",
           "source": "HG7, tr. 19–20"
         }
       ]
@@ -231,6 +294,37 @@
           "type": "question",
           "text": "Sưu tầm khoảng 2–3 câu tục ngữ hoặc 1–2 bài ca dao từ người thân, người địa phương, sách nghiên cứu, báo. Xin phép khi thu âm; ghi tên người cung cấp nếu được đồng ý, ngôn ngữ, bản dịch, nơi và ngày thu thập, dị bản. Sắp theo chủ đề hoặc thứ tự chữ cái; tạo sổ tay, thẻ rồi chia sẻ với thầy cô và bạn.",
           "source": "HG7, tr. 20; TQ7, tr. 10"
+        },
+        {
+          "id": "phieu-suu-tam-loi-dan-gian",
+          "type": "table",
+          "head": [
+            "STT",
+            "Chủ đề",
+            "Câu tục ngữ hoặc bài ca dao",
+            "Cộng đồng"
+          ],
+          "rows": [
+            [
+              "1",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "2",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "3",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "TQ7, tr. 10"
         },
         {
           "id": "giu-gin",
