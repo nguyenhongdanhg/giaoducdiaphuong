@@ -382,21 +382,22 @@
         "l7-mua-dan-gian",
         "l7-nha-o-truyen-thong",
         "l7-le-hoi",
-        "l7-di-tich-danh-thang"
+        "l7-di-tich-danh-thang",
+        "l7-nghe-nghiep"
       ],
       "registry_and_local_route_checks": 143,
       "production_revisions_verified": 0,
       "last_reviewed": {
-        "lesson": "l7-di-tich-danh-thang",
-        "HG7_pdf": "35–42",
-        "TQ7_pdf": "26–32"
+        "lesson": "l7-nghe-nghiep",
+        "HG7_pdf": "43–49",
+        "TQ7_pdf": "54–60"
       },
       "next_review": {
-        "lesson": "l7-nghe-nghiep",
-        "source_unit": "HG7.6",
-        "start_pdf": 43,
-        "end_pdf": 49,
-        "scope": "Đối chiếu ví dụ nghề nghiệp, phiếu hoạt động và dữ kiện hiện hành."
+        "lesson": "l7-phong-chong-bao-luc",
+        "source_unit": "HG7.7",
+        "start_pdf": 50,
+        "end_pdf": 54,
+        "scope": "Đối chiếu ảnh, tình huống, nhiệm vụ và căn cứ hiện hành về phòng chống bạo lực học đường."
       },
       "ledger": "docs/DOI_CHIEU_TRANG_NGUON_143_BAI.csv",
       "release_gate": "Chỉ hợp nhất khi đã đối chiếu toàn bộ 143 bài, kiểm thử đạt và ghi rõ những vấn đề cần xác minh. Hai bản nháp lớp 10 được theo dõi riêng."

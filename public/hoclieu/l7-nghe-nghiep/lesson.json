@@ -96,7 +96,7 @@
           "items": [
             {
               "path": "assets/hg7-44-1.svg",
-              "caption": "Trồng lúa – ảnh Nguyễn Quang Chung",
+              "caption": "Hình 1 (HG7). Trồng lúa – ảnh Nguyễn Quang Chung",
               "source": "HG7",
               "pdf": 44,
               "bbox": [
@@ -109,7 +109,7 @@
             },
             {
               "path": "assets/hg7-44-2.svg",
-              "caption": "Hướng dẫn viên du lịch – ảnh Nguyễn Quang Chung",
+              "caption": "Hình 2 (HG7). Hướng dẫn viên du lịch – ảnh Nguyễn Quang Chung",
               "source": "HG7",
               "pdf": 44,
               "bbox": [
@@ -122,7 +122,7 @@
             },
             {
               "path": "assets/hg7-45-1.svg",
-              "caption": "Chế biến gỗ – nguồn Báo Hà Giang",
+              "caption": "Hình 3 (HG7). Chế biến gỗ – nguồn Báo Hà Giang",
               "source": "HG7",
               "pdf": 45,
               "bbox": [
@@ -135,7 +135,7 @@
             },
             {
               "path": "assets/hg7-45-2.svg",
-              "caption": "Trồng chè Shan tuyết – nguồn Báo Hà Giang",
+              "caption": "Hình 4 (HG7). Trồng chè Shan tuyết – nguồn Báo Hà Giang",
               "source": "HG7",
               "pdf": 45,
               "bbox": [
@@ -148,7 +148,7 @@
             },
             {
               "path": "assets/hg7-45-3.svg",
-              "caption": "Nuôi cá lồng – nguồn Báo Hà Giang",
+              "caption": "Hình 5 (HG7). Nuôi cá lồng – nguồn Báo Hà Giang",
               "source": "HG7",
               "pdf": 45,
               "bbox": [
@@ -161,7 +161,7 @@
             },
             {
               "path": "assets/hg7-45-4.svg",
-              "caption": "Nuôi ong mật – ảnh Nguyễn Công Dũng",
+              "caption": "Hình 6 (HG7). Nuôi ong mật – ảnh Nguyễn Công Dũng",
               "source": "HG7",
               "pdf": 45,
               "bbox": [
@@ -174,7 +174,7 @@
             },
             {
               "path": "assets/hg7-45-5.svg",
-              "caption": "Trồng cam sành – nguồn Báo Hà Giang",
+              "caption": "Hình 7 (HG7). Trồng cam sành – nguồn Báo Hà Giang",
               "source": "HG7",
               "pdf": 45,
               "bbox": [
@@ -187,7 +187,7 @@
             },
             {
               "path": "assets/hg7-45-6.svg",
-              "caption": "Trồng nấm rơm – nguồn Báo Hà Giang",
+              "caption": "Hình 8 (HG7). Trồng nấm rơm – nguồn Báo Hà Giang",
               "source": "HG7",
               "pdf": 45,
               "bbox": [
@@ -200,7 +200,7 @@
             },
             {
               "path": "assets/hg7-45-7.svg",
-              "caption": "Sửa chữa ô tô – ảnh Nguyễn Công Dũng",
+              "caption": "Hình 9 (HG7). Sửa chữa ô tô – ảnh Nguyễn Công Dũng",
               "source": "HG7",
               "pdf": 45,
               "bbox": [
@@ -213,7 +213,7 @@
             },
             {
               "path": "assets/tq7-56-1.svg",
-              "caption": "Chế biến gỗ xuất khẩu trong tư liệu",
+              "caption": "Hình 7.1. Công nhân nhà máy chế biến gỗ xuất khẩu ở Yên Sơn",
               "source": "TQ7",
               "pdf": 56,
               "bbox": [
@@ -226,7 +226,7 @@
             },
             {
               "path": "assets/tq7-56-2.svg",
-              "caption": "Chăm sóc rừng keo trong tư liệu",
+              "caption": "Hình 7.2. Chăm sóc rừng keo ở Hàm Yên",
               "source": "TQ7",
               "pdf": 56,
               "bbox": [
@@ -239,7 +239,7 @@
             },
             {
               "path": "assets/tq7-56-3.svg",
-              "caption": "Thu hái chè Shan tuyết trong tư liệu",
+              "caption": "Hình 7.3. Thu hái chè Shan tuyết ở Sinh Long, Na Hang theo địa danh trong sách",
               "source": "TQ7",
               "pdf": 56,
               "bbox": [
@@ -252,7 +252,7 @@
             },
             {
               "path": "assets/tq7-56-4.svg",
-              "caption": "Tham quan Lán Nà Nưa trong tư liệu",
+              "caption": "Hình 7.4. Du khách tham quan Lán Nà Nưa ở Tân Trào",
               "source": "TQ7",
               "pdf": 56,
               "bbox": [
@@ -330,6 +330,15 @@
           "source": "HG7, tr. 46–47; TQ7, tr. 56"
         },
         {
+          "id": "vi-du-duong-di-ocop",
+          "type": "updated_evidence",
+          "title": "Một ví dụ chuỗi nghề chè tại xã Hồng Thái",
+          "text": "Ngày 24/4/2026, Báo Tuyên Quang đưa tin một sản phẩm chè Shan tuyết Hồng Thái 1 tôm, 1 lá của Hợp tác xã Sơn Trà được công nhận OCOP quốc gia 5 sao. Đọc bài báo để nhận diện công việc trong chuỗi trồng, chế biến, nâng chất lượng và đưa sản phẩm ra thị trường. Kết quả công nhận áp dụng cho sản phẩm được nêu.",
+          "source_name": "Báo Tuyên Quang, Chè Shan tuyết Hồng Thái đạt OCOP quốc gia 5 sao, 24/4/2026",
+          "source_url": "https://baotuyenquang.com.vn/kinh-te/202604/che-shan-tuyet-hong-thai-dat-ocop-quoc-gia-5-sao-d5b11e2/",
+          "checked_at": "2026-12-10"
+        },
+        {
           "id": "ban-than",
           "type": "p",
           "text": "Tìm hiểu yêu cầu về tri thức, phẩm chất, kĩ năng, điều kiện lao động rồi đối chiếu hứng thú, năng lực học tập và hoàn cảnh bản thân. Đây là tự khám phá và kế hoạch rèn luyện ở lớp 7, không phải quyết định nghề cố định hay cam kết có việc làm. Không giới hạn nghề theo giới hoặc dân tộc.",
@@ -338,7 +347,7 @@
         {
           "id": "so-do-ban-than",
           "type": "question",
-          "text": "Chọn một nghề, chẳng hạn hướng dẫn viên: nêu hiểu biết địa phương và những phẩm chất, kĩ năng cần có; ghi điểm mình phù hợp, chưa phù hợp, bằng chứng và cách rèn luyện.",
+          "text": "Chọn một nghề, chẳng hạn hướng dẫn viên. Bắt đầu từ nhánh “Hiểu biết về danh lam thắng cảnh địa phương”, điền năm nhánh khác về năng lực và phẩm chất. Sau đó, ghi nghề em yêu thích, việc nghề đó có thể làm tại địa phương, yêu cầu của nghề và những điểm em cần rèn.",
           "source": "TQ7, tr. 57–58"
         }
       ]
@@ -383,8 +392,61 @@
         {
           "id": "phieu-thu-thap",
           "type": "question",
-          "text": "Lập bảng người thực hiện – nhiệm vụ – nguồn – thời hạn và phiếu nghề – nơi làm việc – đóng góp – yêu cầu phẩm chất, năng lực. Chỉ thu thông tin cá nhân cần thiết, được đồng ý; không yêu cầu công khai thu nhập riêng. Thực hiện phỏng vấn, đọc nguồn, tổng hợp và trình bày.",
+          "text": "Phân công trong nhóm, rồi tổng hợp thông tin vào hai phiếu. Khi phỏng vấn, chỉ ghi thông tin cá nhân cần thiết và có sự đồng ý.",
           "source": "TQ7, tr. 58–59; HG7, tr. 48–49"
+        },
+        {
+          "id": "phieu-phan-cong-tim-nghe",
+          "type": "table",
+          "head": [
+            "STT",
+            "Người thực hiện",
+            "Nhiệm vụ",
+            "Nguồn thu thập"
+          ],
+          "rows": [
+            [
+              "1",
+              "Bạn A",
+              "Tìm hiểu nghề của người lớn trong gia đình",
+              "Phỏng vấn người thân"
+            ],
+            [
+              "2",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "TQ7, tr. 59"
+        },
+        {
+          "id": "phieu-thong-tin-nghe",
+          "type": "table",
+          "head": [
+            "Người cung cấp (nếu đồng ý)",
+            "Nghề nghiệp",
+            "Nơi làm việc",
+            "Đóng góp của nghề",
+            "Năng lực và phẩm chất cần có"
+          ],
+          "rows": [
+            [
+              "…",
+              "…",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "TQ7, tr. 59"
         }
       ]
     },
