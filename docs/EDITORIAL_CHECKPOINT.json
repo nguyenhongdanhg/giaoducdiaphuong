@@ -331,6 +331,12 @@
         },
         "TQ7": {
           "sha256": "897347ef476d989661ee36854040604dba2f4686dd7a778f095ca5861001ced1"
+        },
+        "HG8": {
+          "sha256": "b06c06124565f90734079193e3fcc14e2419f040f2ec8b8066af42a26e77efea"
+        },
+        "TQ8": {
+          "sha256": "7c121966bd0e4f727e8a7a07a943f7b9318fbb2e5cb519bee374dad4e6e94c88"
         }
       },
       "lessons_reviewed_across_assigned_pages": [
@@ -391,20 +397,22 @@
         "l7-dan-cu-lao-dong",
         "l7-kinh-te",
         "l7-uong-nuoc-nho-nguon",
-        "l7-tai-nguyen-rung"
+        "l7-tai-nguyen-rung",
+        "l8-lich-su-the-ki-xvi-1918"
       ],
       "registry_and_local_route_checks": 143,
       "production_revisions_verified": 0,
       "last_reviewed": {
-        "lesson": "l7-tai-nguyen-rung",
-        "TQ7_pdf": "67–75"
+        "lesson": "l8-lich-su-the-ki-xvi-1918",
+        "HG8_pdf": "5–11",
+        "TQ8_pdf": "25–34"
       },
       "next_review": {
-        "lesson": "l8-lich-su-the-ki-xvi-1918",
-        "source_unit": "HG8.1 và TQ8.3",
-        "start_pdf": 5,
-        "end_pdf": 11,
-        "scope": "HG8 PDF 5–11 và TQ8 PDF 25–34; đối chiếu cả hai nguồn, tư liệu và hoạt động."
+        "lesson": "l8-phong-tuc-tap-quan",
+        "source_unit": "HG8.2",
+        "start_pdf": 12,
+        "end_pdf": 17,
+        "scope": "Đối chiếu ảnh, nội dung tập quán, câu đọc hiểu và vận dụng."
       },
       "ledger": "docs/DOI_CHIEU_TRANG_NGUON_143_BAI.csv",
       "release_gate": "Chỉ hợp nhất khi đã đối chiếu toàn bộ 143 bài, kiểm thử đạt và ghi rõ những vấn đề cần xác minh. Hai bản nháp lớp 10 được theo dõi riêng."
