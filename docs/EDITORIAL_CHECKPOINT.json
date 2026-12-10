@@ -362,21 +362,22 @@
         "l6-am-thuc",
         "l6-trang-phuc",
         "l6-vi-tri",
-        "l6-lang-nghe"
+        "l6-lang-nghe",
+        "l6-tai-san-cong",
+        "l6-le-hoi"
       ],
       "registry_and_local_route_checks": 143,
       "production_revisions_verified": 0,
       "last_reviewed": {
-        "lesson": "l6-lang-nghe",
-        "HG6_pdf": "60–69",
-        "TQ6_pdf": "47–62"
+        "lesson": "l6-le-hoi",
+        "TQ6_pdf": "6–11"
       },
       "next_review": {
-        "lesson": "l6-tai-san-cong",
-        "source_unit": "HG6.9",
-        "start_pdf": 70,
-        "end_pdf": 75,
-        "scope": "Đối chiếu bảng, hình, tình huống và hiệu lực văn bản về tài sản công."
+        "lesson": "l6-truyen-co",
+        "source_unit": "TQ6.2",
+        "start_pdf": 12,
+        "end_pdf": 17,
+        "scope": "Đối chiếu văn bản, tranh minh hoạ, bài tập đọc và vận dụng."
       },
       "ledger": "docs/DOI_CHIEU_TRANG_NGUON_143_BAI.csv",
       "release_gate": "Chỉ hợp nhất khi đã đối chiếu toàn bộ 143 bài, kiểm thử đạt và ghi rõ những vấn đề cần xác minh. Hai bản nháp lớp 10 được theo dõi riêng."
