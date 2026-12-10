@@ -309,6 +309,33 @@
           "type": "question",
           "text": "Lập chuỗi nguy cơ – hậu quả – biện pháp với hình ảnh, nguồn; nêu người chịu trách nhiệm và việc học sinh có thể hỗ trợ.",
           "source": "TQ7, tr. 72–73"
+        },
+        {
+          "id": "phieu-nguyen-nhan-bao-ve-rung",
+          "type": "table",
+          "head": [
+            "Nguyên nhân",
+            "Hậu quả",
+            "Biện pháp"
+          ],
+          "rows": [
+            [
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "TQ7, tr. 72–73"
         }
       ]
     },
@@ -325,9 +352,59 @@
           "source": "TQ7, tr. 73–74"
         },
         {
+          "id": "phan-cong-tim-hieu-rung",
+          "type": "table",
+          "head": [
+            "STT",
+            "Người thực hiện",
+            "Nhiệm vụ",
+            "Nguồn thu thập"
+          ],
+          "rows": [
+            [
+              "1",
+              "Bạn A",
+              "Tìm số liệu diện tích rừng",
+              "Báo, đài hoặc phỏng vấn người thân"
+            ],
+            [
+              "2",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "TQ7, tr. 73"
+        },
+        {
+          "id": "phieu-thu-thap-tai-nguyen-rung",
+          "type": "table",
+          "head": [
+            "STT",
+            "Nội dung thu thập",
+            "Số liệu, đơn vị, năm và địa bàn",
+            "Hình ảnh hoặc nguồn"
+          ],
+          "rows": [
+            [
+              "1",
+              "Diện tích rừng",
+              "…",
+              "…"
+            ],
+            [
+              "2",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "TQ7, tr. 73"
+        },
+        {
           "id": "y-tuong",
           "type": "question",
-          "text": "Xây dựng ý tưởng tuyên truyền: tranh, thi tái chế, tái sử dụng giấy hoặc hình thức khác. Chọn thông điệp đúng, vật liệu an toàn, đối tượng và cách nhận phản hồi.",
+          "text": "Lập sơ đồ bốn nhánh cho ý tưởng tuyên truyền bảo vệ rừng. Giữ hai nhánh “Vẽ tranh cổ động” và “Thu gom, tái chế, tái sử dụng giấy”, rồi thêm hai ý tưởng phù hợp. Chọn một nhánh để thực hiện.",
           "source": "TQ7, tr. 74"
         },
         {
@@ -367,7 +444,7 @@
         {
           "id": "doan-van",
           "type": "question",
-          "text": "Viết đoạn 10–15 câu về sự gắn bó của cư dân với rừng, có ví dụ, nguồn hoặc lời kể được đồng ý. Phân biệt trải nghiệm với thông tin đọc được.",
+          "text": "Viết 10–15 câu về sự gắn bó của người dân quê em với tài nguyên rừng. Nêu một ví dụ có căn cứ và việc có thể làm để bảo vệ giá trị đó.",
           "source": "TQ7, tr. 75"
         },
         {

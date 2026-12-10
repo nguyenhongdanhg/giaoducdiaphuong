@@ -180,6 +180,37 @@
           ]
         },
         {
+          "id": "bang-toc-do-grdp",
+          "type": "table",
+          "head": [
+            "Năm",
+            "Tốc độ tăng GRDP theo giá so sánh 2010 (%)"
+          ],
+          "rows": [
+            [
+              2015,
+              "8,51"
+            ],
+            [
+              2017,
+              "6,42"
+            ],
+            [
+              2018,
+              "7,07"
+            ],
+            [
+              2019,
+              "6,43"
+            ],
+            [
+              2020,
+              "5,36"
+            ]
+          ],
+          "source": "TQ7, Hình 6.6, tr. 50"
+        },
+        {
           "id": "quy-mo",
           "type": "p",
           "text": "GRDP là tổng sản phẩm trên địa bàn; chỉ tiêu bình quân đầu người được tính theo tổng sản phẩm và dân số tương ứng, không phải thu nhập thực nhận của mỗi người. Biểu đồ quy mô theo giá hiện hành phản ánh cả thay đổi giá, khác biểu đồ tăng trưởng giá so sánh.",
@@ -204,6 +235,37 @@
               "method": "reviewed_figure_crop"
             }
           ]
+        },
+        {
+          "id": "bang-quy-mo-grdp",
+          "type": "table",
+          "head": [
+            "Năm",
+            "GRDP theo giá hiện hành (tỉ đồng)"
+          ],
+          "rows": [
+            [
+              2015,
+              "21.572,5"
+            ],
+            [
+              2017,
+              "25.437,4"
+            ],
+            [
+              2018,
+              "28.169,6"
+            ],
+            [
+              2019,
+              "31.999,9"
+            ],
+            [
+              2020,
+              "35.400,6"
+            ]
+          ],
+          "source": "TQ7, Hình 6.7, tr. 51"
         },
         {
           "id": "grdp-binh-quan",
@@ -269,6 +331,55 @@
           ]
         },
         {
+          "id": "bang-co-cau-grdp",
+          "type": "table",
+          "head": [
+            "Năm",
+            "Nông, lâm nghiệp và thuỷ sản (%)",
+            "Công nghiệp và xây dựng (%)",
+            "Dịch vụ (%)",
+            "Thuế sản phẩm trừ trợ cấp sản phẩm (%)"
+          ],
+          "rows": [
+            [
+              2015,
+              "29,7",
+              "25,9",
+              "40,4",
+              "4,0"
+            ],
+            [
+              2017,
+              "27,9",
+              "25,4",
+              "42,7",
+              "4,0"
+            ],
+            [
+              2018,
+              "27,4",
+              "25,8",
+              "42,7",
+              "4,1"
+            ],
+            [
+              2019,
+              "25,9",
+              "28,6",
+              "41,6",
+              "3,9"
+            ],
+            [
+              2020,
+              "28,2",
+              "28,8",
+              "39,3",
+              "3,7"
+            ]
+          ],
+          "source": "TQ7, Hình 6.8, tr. 52; theo giá hiện hành"
+        },
+        {
           "id": "thanh-tuu-han-che",
           "type": "p",
           "text": "Nguồn mô tả sản xuất hàng hoá, nâng giá trị nông lâm sản, đổi mới công nghiệp, du lịch và đầu tư; đồng thời nêu chuyển dịch còn chậm, kết cấu hạ tầng, tính bền vững và đời sống vùng khó khăn là thách thức. Mô tả chỉ có đường bộ hoặc thành tựu “hơn 30 năm tái lập” thuộc bối cảnh sách, cần kiểm tra lại trước khi nói về tỉnh hiện tại.",
@@ -292,6 +403,37 @@
           "id": "bang-nganh",
           "type": "question",
           "text": "Lập bảng ngành – sản phẩm – tiềm năng – điều kiện – hạn chế – nguồn. Bắt đầu từ cây ăn quả rồi thêm nông lâm thuỷ sản, công nghiệp hoặc dịch vụ.",
+          "source": "TQ7, tr. 53"
+        },
+        {
+          "id": "phieu-nganh-kinh-te",
+          "type": "table",
+          "head": [
+            "STT",
+            "Ngành kinh tế",
+            "Tiềm năng hoặc thế mạnh",
+            "Ví dụ và nguồn"
+          ],
+          "rows": [
+            [
+              "1",
+              "Trồng cây ăn quả",
+              "…",
+              "…"
+            ],
+            [
+              "2",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "3",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
           "source": "TQ7, tr. 53"
         },
         {
