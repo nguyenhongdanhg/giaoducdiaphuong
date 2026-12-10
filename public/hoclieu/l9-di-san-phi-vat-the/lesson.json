@@ -338,10 +338,10 @@
           "id": "nguon-danh-hieu",
           "type": "updated_evidence",
           "title": "🏛️ Nguồn đối chiếu danh hiệu",
-          "text": "Danh mục chính thức được dùng kiểm tra ba mốc trong bảng. Tên đơn vị hành chính của quyết định giữ bối cảnh khi ban hành; không suy ra mọi địa bàn mở rộng sau sáp nhập đều đã có hồ sơ ghi danh.",
+          "text": "Danh mục quốc gia của Cục Di sản văn hoá ghi Nghi lễ Cấp sắc của người Dao ở mục 46, Lễ hội Đình Thọ Vực ở mục 262 và Lễ Đại Phan của người Sán Dìu ở mục 442. Ghi tên và địa bàn theo quyết định đối với từng mục; chỉ số mục trong danh sách không thay số hiệu quyết định.",
           "source_name": "Cục Di sản văn hoá, Danh mục quốc gia, các mục 46,262,442",
           "source_url": "https://dsvh.gov.vn/danh-muc-di-san-van-hoa-phi-vat-the-quoc-gia-1789",
-          "checked_at": "2026-11-29"
+          "checked_at": "2026-12-10"
         },
         {
           "id": "doc-hieu-chung",
@@ -386,6 +386,41 @@
           "type": "question",
           "text": "Tìm hiểu một di sản khác: tên, nguồn gốc, đặc điểm, giá trị/ý nghĩa, danh hiệu và năm/quyết định nếu có. Ghi nguồn, địa bàn cũ–mới có căn cứ; chưa thấy quyết định thì không tự điền danh hiệu.",
           "source": "TQ9, tr.20 (PDF21)"
+        },
+        {
+          "id": "phieu-gioi-thieu-di-san-phi-vat-the",
+          "type": "table",
+          "head": [
+            "Mục",
+            "Thông tin em tìm được"
+          ],
+          "rows": [
+            [
+              "Tên di sản",
+              "…"
+            ],
+            [
+              "Nguồn gốc",
+              "…"
+            ],
+            [
+              "Đặc điểm",
+              "…"
+            ],
+            [
+              "Giá trị, ý nghĩa",
+              "…"
+            ],
+            [
+              "Danh hiệu và năm công nhận nếu có",
+              "…"
+            ],
+            [
+              "Nguồn và thời điểm",
+              "…"
+            ]
+          ],
+          "source": "TQ9, tr. 20 (PDF 21)"
         }
       ]
     },
