@@ -9,6 +9,14 @@ $editorPreview=($_GET['preview']??'')==='1' && isset($_SESSION['uid']) && in_arr
 if (!$book || (!$editorPreview && !in_array($book['status'], ['da_duyet','da_xuat_ban']))) { http_response_code(404); exit('Không tìm thấy sách hoặc sách chưa được duyệt.'); }
 if ($editorPreview) header('Cache-Control: private, no-store');
 
+$gradeId = (int)$book['grade_id'];
+if (!$editorPreview && ($book['source_type'] ?? '') === 'hop_nhat'
+    && (int)($_GET['p'] ?? 0) === 0 && ($_GET['offline'] ?? '') !== '1'
+    && $gradeId >= 1 && $gradeId <= 12) {
+    header('Location: /thu-vien.php?lop='.$gradeId, true, 302);
+    exit;
+}
+
 $st = db()->prepare("SELECT id,page_no,title,content,needs_review FROM pages WHERE book_id=? ORDER BY page_no");
 $st->execute([$bookId]); $pages = $st->fetchAll();
 if (!$pages) exit('Sách chưa có trang nào.');
