@@ -70,7 +70,7 @@
           "items": [
             {
               "path": "assets/tq6-41-1.svg",
-              "caption": "Cảnh sắc Lâm Bình trong nguồn",
+              "caption": "Hình 6.1. Cảnh sắc Lâm Bình",
               "source": "TQ6",
               "pdf": 41,
               "bbox": [
@@ -83,7 +83,7 @@
             },
             {
               "path": "assets/tq6-41-2.svg",
-              "caption": "Núi Cham Chu",
+              "caption": "Hình 6.2. Núi Cham Chu",
               "source": "TQ6",
               "pdf": 41,
               "bbox": [
@@ -96,7 +96,7 @@
             },
             {
               "path": "assets/tq6-41-3.svg",
-              "caption": "Cánh đồng Hoàng Khai, nay thuộc phường An Tường",
+              "caption": "Hình 6.3. Cánh đồng Hoàng Khai, nay thuộc phường An Tường, tỉnh Tuyên Quang",
               "source": "TQ6",
               "pdf": 41,
               "bbox": [
@@ -121,7 +121,7 @@
         {
           "id": "hoi-dia-hinh",
           "type": "question",
-          "text": "Đọc bản đồ nguồn, kể dạng địa hình, hướng nghiêng, dãy núi, đỉnh cao; phân biệt đặc điểm chung và ví dụ.",
+          "text": "Dùng chú giải bản đồ Hình 6.8 ở cuối phần kiến thức để xác định địa hình, hướng nghiêng và đỉnh cao. Chỉ ra Cham Chu và một vùng thấp, rồi nêu sự khác biệt. Đọc địa danh theo địa giới tại thời điểm lập bản đồ.",
           "source": "TQ6, tr. 41"
         },
         {
@@ -137,7 +137,7 @@
           "items": [
             {
               "path": "assets/tq6-42-1.svg",
-              "caption": "Biểu đồ nhiệt độ, lượng mưa giai đoạn 2015–2019 của địa bàn nguồn",
+              "caption": "Hình 6.4. Nhiệt độ và lượng mưa trung bình tháng ở Tuyên Quang trước sắp xếp, giai đoạn 2015–2019",
               "source": "TQ6",
               "pdf": 42,
               "bbox": [
@@ -153,7 +153,7 @@
         {
           "id": "doc-bieu-do",
           "type": "question",
-          "text": "Từ biểu đồ hình 6.4, lập hai bảng tháng, giá trị cao nhất/thấp nhất của nhiệt và mưa; nêu đặc điểm khí hậu. Nếu hình không đủ rõ để đọc số lẻ, mở trang đối chiếu, không đoán.",
+          "text": "Hình 6.4 có cột xanh cho lượng mưa (đọc trục trái, đơn vị mm) và đường đỏ cho nhiệt độ (đọc trục phải, đơn vị °C). Tìm tháng có giá trị cao nhất và thấp nhất của từng đại lượng, rồi điền hai bảng. Đối chiếu giá trị của tháng cao nhất với tháng ngay trước và sau nếu cần.",
           "source": "TQ6, tr. 42"
         },
         {
@@ -413,7 +413,13 @@
         {
           "id": "the-manh",
           "type": "question",
-          "text": "Chọn một điều kiện tự nhiên hoặc tài nguyên nơi em sống, tìm nguồn và giải thích thế mạnh, hạn chế; đề xuất hoạt động sử dụng hợp lí, bảo vệ môi trường phù hợp tuổi, vận động người khác tham gia.",
+          "text": "Chọn một điều kiện tự nhiên hoặc tài nguyên làm thế mạnh ở nơi em sống. Ghi nguồn và giải thích thuận lợi, hạn chế.",
+          "source": "TQ6, tr. 46"
+        },
+        {
+          "id": "bao-ve-tai-nguyen",
+          "type": "question",
+          "text": "Chia sẻ một việc sử dụng hợp lí tài nguyên và bảo vệ môi trường phù hợp với em. Nêu việc có thể làm cùng người thân và cách theo dõi kết quả.",
           "source": "TQ6, tr. 46"
         }
       ]

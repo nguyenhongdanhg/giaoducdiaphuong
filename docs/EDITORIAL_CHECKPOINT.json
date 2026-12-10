@@ -366,20 +366,24 @@
         "l6-tai-san-cong",
         "l6-le-hoi",
         "l6-truyen-co",
-        "l6-tro-choi"
+        "l6-tro-choi",
+        "l6-thien-nhien",
+        "l6-chinh-quyen",
+        "l6-da-dang-sinh-hoc",
+        "l6-dong-vat-hoang-da"
       ],
       "registry_and_local_route_checks": 143,
       "production_revisions_verified": 0,
       "last_reviewed": {
-        "lesson": "l6-tro-choi",
-        "TQ6_pdf": "18–23"
+        "lesson": "l6-dong-vat-hoang-da",
+        "TQ6_pdf": "77–83"
       },
       "next_review": {
-        "lesson": "l6-thien-nhien",
-        "source_unit": "TQ6.6",
-        "start_pdf": 40,
-        "end_pdf": 46,
-        "scope": "Đối chiếu lược đồ, bảng số liệu, ảnh thiên nhiên và các nhiệm vụ."
+        "lesson": "l7-lich-su-x-xvi",
+        "source_unit": "HG7.1 và TQ7.3",
+        "start_pdf": 5,
+        "end_pdf": 10,
+        "scope": "HG7 in/PDF 5–10 và TQ7 PDF 19–25; đối chiếu niên đại, địa danh, tư liệu và nhiệm vụ."
       },
       "ledger": "docs/DOI_CHIEU_TRANG_NGUON_143_BAI.csv",
       "release_gate": "Chỉ hợp nhất khi đã đối chiếu toàn bộ 143 bài, kiểm thử đạt và ghi rõ những vấn đề cần xác minh. Hai bản nháp lớp 10 được theo dõi riêng."
