@@ -104,7 +104,7 @@
           ],
           "rows": [
             [
-              "Khu vực xã Linh Hồ, tỉnh Tuyên Quang (trước là xã Ngọc Linh), mỏ manganese",
+              "Khu vực xã Linh Hồ, tỉnh Tuyên Quang (trước là xã Ngọc Linh), mỏ mangan",
               "2020",
               "BOD5, COD vượt giới hạn theo báo cáo được sách dẫn"
             ],
@@ -199,7 +199,7 @@
           "text": "EPA phân biệt oxygen hoà tan với BOD, COD: hai chỉ tiêu sau mô tả khả năng tiêu thụ oxygen qua quá trình sinh học và oxi hoá hoá học. Không gọi BOD là một đơn vị; phải đọc kết quả cùng đơn vị, phương pháp và điều kiện thử.",
           "source_name": "Cơ quan Bảo vệ Môi trường Hoa Kỳ (EPA), Dissolved Oxygen",
           "source_url": "https://www.epa.gov/caddis/dissolved-oxygen",
-          "checked_at": "2026-11-29"
+          "checked_at": "2026-12-10"
         },
         {
           "id": "doi-chieu-amoni",
@@ -252,7 +252,7 @@
           "text": "WHO nêu phơi nhiễm ô nhiễm không khí ngoài trời có thể gây bệnh tim mạch, hô hấp và ung thư, trong đó có ung thư phổi. Đây là kết luận sức khoẻ cộng đồng, không đủ để chẩn đoán một người hoặc quy một bệnh tại địa phương cho một điểm ô nhiễm chỉ từ ảnh.",
           "source_name": "WHO, Ambient (outdoor) air pollution,24/10/2024",
           "source_url": "https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health",
-          "checked_at": "2026-11-29"
+          "checked_at": "2026-12-10"
         },
         {
           "id": "khong-quy-ket-benh",
@@ -263,8 +263,39 @@
         {
           "id": "hoi-thuc-trang",
           "type": "question",
-          "text": "Nêu biểu hiện ô nhiễm/suy thoái ở từng thành phần, nguyên nhân và tác động tới sản xuất, đời sống; minh hoạ bằng điểm, thời gian trong bảng. Điều gì cần kiểm chứng trước khi nói về nơi ở hiện nay?",
+          "text": "Chọn một ví dụ về đất, nước hoặc không khí. Ghi địa điểm, thời gian và chỉ tiêu đo được nếu tư liệu có. Giải thích một tác động được đề cập và nêu dữ kiện còn thiếu trước khi nhận xét về hiện trạng.",
           "source": "HG8, tr.74"
+        },
+        {
+          "id": "phieu-doc-quan-trac-moi-truong",
+          "type": "table",
+          "head": [
+            "Thành phần",
+            "Điểm hoặc phạm vi",
+            "Năm, chỉ tiêu và đơn vị",
+            "Nhận xét có căn cứ"
+          ],
+          "rows": [
+            [
+              "Đất",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "Nước",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "Không khí",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "HG8, tr. 71–74"
         },
         {
           "id": "y-nghia",
@@ -350,6 +381,34 @@
           "type": "question",
           "text": "Nhóm xây dựng dự án nhỏ: chọn vấn đề có thể quan sát an toàn, mục tiêu, việc làm, phân công, thời gian, cách thu gom đúng nơi và minh chứng trước/sau không gây xâm phạm riêng tư. Giáo viên kiểm tra trước khi thực hiện; báo cáo phần thực tế, phần chưa làm và điều chỉnh.",
           "source": "HG8, tr.75"
+        },
+        {
+          "id": "phieu-du-an-moi-truong",
+          "type": "table",
+          "head": [
+            "Mục tiêu",
+            "Việc vừa sức",
+            "Người phụ trách",
+            "Thời gian",
+            "Minh chứng kết quả"
+          ],
+          "rows": [
+            [
+              "…",
+              "…",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "HG8, tr. 75"
         },
         {
           "id": "poster",
