@@ -324,7 +324,7 @@
         {
           "id": "hoi-khai-quat-tq",
           "type": "question",
-          "text": "Từ mục 1, lược đồ mỏ than và sơ đồ nguồn, khái quát 1919–1939, 1940–1945, 1946–1954; nêu quan hệ kinh tế/xã hội với phong trào, không đồng nhất các giai đoạn.",
+          "text": "Quan sát Hình 3.3, lược đồ mỏ than Tuyên Quang năm 1930. Đọc Tư liệu 1–2 để phân biệt ví dụ về tổ chức đồn điền và việc khai thác mỏ. Dùng Sơ đồ 1 để tóm tắt ba giai đoạn, rồi ghi một sự kiện có mốc thời gian cho mỗi giai đoạn.",
           "source": "TQ9,tr.24(PDF25)"
         }
       ]
@@ -652,7 +652,7 @@
         {
           "id": "hoi-cuoi1945",
           "type": "question",
-          "text": "Nêu diễn biến 8–12/1945, nguyên nhân và ý nghĩa thành công tại Hà Giang; vì sao thời điểm khác tình hình chung cả nước? Phân biệt ngày tỉnh lị với toàn tỉnh và vai trò nhân dân/các cơ sở.",
+          "text": "Đọc lược đồ ở hình 7 và trục mốc trên hai trang 10–11. Xác định lần lượt các mốc ở Yên Minh, Bắc Quang, Quản Bạ, thị xã và toàn tỉnh Hà Giang. Đối chiếu mốc tháng 8 của Tuyên Quang trong phần trước, rồi giải thích sự khác nhau theo tài liệu.",
           "source": "HG9,tr.11"
         }
       ]
@@ -822,7 +822,7 @@
         {
           "id": "hoi-chien-dau-tq",
           "type": "question",
-          "text": "Nêu thắng lợi quân sự tiêu biểu 1946–1954, phân biệt tác chiến độc lập và phối hợp; không cộng số kết quả một trận vào toàn chiến dịch hai lần.",
+          "text": "Dùng hình 3.7–3.8 và Tư liệu 5 để trình bày một trận đánh trong Chiến dịch Việt Bắc thu – đông 1947. Tách số liệu của một trận khỏi kết quả cả chiến dịch. Chọn thêm một dẫn chứng về việc phối hợp lực lượng khi chống cuộc hành quân tháng 5/1949.",
           "source": "TQ9,tr.31(PDF32)"
         },
         {
@@ -889,7 +889,7 @@
         {
           "id": "hoi-hau-phuong-tq",
           "type": "question",
-          "text": "Nêu thành tựu bảo vệ hậu phương, ATK, chi viện; giải thích đoàn kết và vai trò Thủ đô kháng chiến bằng chứng cứ.",
+          "text": "Đọc Tư liệu 6–8 và hình 3.11. Giải thích ba vai trò: bảo vệ vành ngoài An toàn khu, nơi tổ chức hoạt động liên minh và cung cấp vật lực cho tiền tuyến. Với số liệu chi viện, ghi cùng thời kì, đơn vị và phạm vi, tránh cộng các khoản chưa rõ có trùng nhau hay không.",
           "source": "TQ9,tr.34(PDF35)"
         }
       ]
@@ -1555,6 +1555,37 @@
           "type": "question",
           "text": "Lập trục sự kiện Hà Giang từ sau Chiến tranh thế giới thứ nhất đến 1975; bảng STT–Thời gian–Sự kiện/Kết quả giành chính quyền 1945, so với cả nước. Không đổi ngày toàn tỉnh thành ngày tỉnh lị.",
           "source": "HG9,tr.16"
+        },
+        {
+          "id": "phieu-truc-moc-khoi-nghia",
+          "type": "table",
+          "head": [
+            "STT",
+            "Thời gian",
+            "Sự kiện chính và kết quả",
+            "Nguồn đối chiếu"
+          ],
+          "rows": [
+            [
+              "1",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "2",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "3",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "HG9, tr. 16"
         },
         {
           "id": "he-thong-tq-truoc1954",

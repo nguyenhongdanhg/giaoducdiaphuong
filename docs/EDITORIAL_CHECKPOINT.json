@@ -337,6 +337,12 @@
         },
         "TQ8": {
           "sha256": "7c121966bd0e4f727e8a7a07a943f7b9318fbb2e5cb519bee374dad4e6e94c88"
+        },
+        "HG9": {
+          "sha256": "b03beb29bd2d4ce116101ca00e7bc621e193edb481e8410e1d1bbdd2ccc7fa69"
+        },
+        "TQ9": {
+          "sha256": "a30da8dc3fb43906c73a682bb95011ff1d9e3c00d36ea65a47da02ee2d40a4a5"
         }
       },
       "lessons_reviewed_across_assigned_pages": [
@@ -413,20 +419,22 @@
         "l8-nhan-vat-lich-su",
         "l8-nong-lam-thuy-san",
         "l8-cong-nghiep",
-        "l8-lao-dong-dao-tao"
+        "l8-lao-dong-dao-tao",
+        "l9-lich-su-que-huong"
       ],
       "registry_and_local_route_checks": 143,
       "production_revisions_verified": 0,
       "last_reviewed": {
-        "lesson": "l8-lao-dong-dao-tao",
-        "TQ8_pdf": "71–77"
+        "lesson": "l9-lich-su-que-huong",
+        "HG9_pdf": "5–23",
+        "TQ9_pdf": "22–43"
       },
       "next_review": {
-        "lesson": "l9-lich-su-que-huong",
-        "source_unit": "HG9.1, HG9.2, TQ9.3 và TQ9.4",
-        "start_pdf": 5,
-        "end_pdf": 23,
-        "scope": "Bắt đầu HG9 PDF 5–23 và TQ9 PDF 22–43; đối chiếu bốn đơn vị nguồn, mốc, ảnh và hoạt động."
+        "lesson": "l9-ngon-ngu-dan-toc",
+        "source_unit": "TQ9.1",
+        "start_pdf": 6,
+        "end_pdf": 14,
+        "scope": "Đối chiếu ví dụ tiếng nói, chữ viết, ảnh, bài phân tích và phiếu sưu tầm."
       },
       "ledger": "docs/DOI_CHIEU_TRANG_NGUON_143_BAI.csv",
       "release_gate": "Chỉ hợp nhất khi đã đối chiếu toàn bộ 143 bài, kiểm thử đạt và ghi rõ những vấn đề cần xác minh. Hai bản nháp lớp 10 được theo dõi riêng."
