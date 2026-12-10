@@ -50,7 +50,7 @@
           "items": [
             {
               "path": "assets/tq5-24-1.svg",
-              "caption": "Xưởng mài dao",
+              "caption": "Hình 1. Xưởng mài dao",
               "source": "TQ5",
               "pdf": 24,
               "bbox": [
@@ -84,7 +84,7 @@
           "items": [
             {
               "path": "assets/tq5-25-1.svg",
-              "caption": "Các loại dao",
+              "caption": "Hình 2. Các loại dao",
               "source": "TQ5",
               "pdf": 25,
               "bbox": [
@@ -97,7 +97,7 @@
             },
             {
               "path": "assets/tq5-25-2.svg",
-              "caption": "Dập phôi bằng máy",
+              "caption": "Hình 3. Dập phôi bằng máy",
               "source": "TQ5",
               "pdf": 25,
               "bbox": [
@@ -110,7 +110,7 @@
             },
             {
               "path": "assets/tq5-26-1.svg",
-              "caption": "Nông cụ trong tư liệu",
+              "caption": "Hình 4. Nông cụ trong tư liệu",
               "source": "TQ5",
               "pdf": 26,
               "bbox": [
@@ -167,7 +167,7 @@
           "items": [
             {
               "path": "assets/tq5-27-1.svg",
-              "caption": "Chặt phôi",
+              "caption": "Hình 5. Công đoạn cắt phôi",
               "source": "TQ5",
               "pdf": 27,
               "bbox": [
@@ -180,7 +180,7 @@
             },
             {
               "path": "assets/tq5-27-2.svg",
-              "caption": "Tôi dao trong tư liệu",
+              "caption": "Hình 6. Tôi dao trong tư liệu",
               "source": "TQ5",
               "pdf": 27,
               "bbox": [
@@ -193,7 +193,7 @@
             },
             {
               "path": "assets/tq5-28-1.svg",
-              "caption": "Kiểm tra độ phẳng sản phẩm",
+              "caption": "Hình 7. Kiểm tra độ phẳng sản phẩm",
               "source": "TQ5",
               "pdf": 28,
               "bbox": [
@@ -206,7 +206,7 @@
             },
             {
               "path": "assets/tq5-28-2.svg",
-              "caption": "Làm chuôi dao",
+              "caption": "Hình 8. Làm chuôi dao",
               "source": "TQ5",
               "pdf": 28,
               "bbox": [
@@ -219,7 +219,7 @@
             },
             {
               "path": "assets/tq5-29-1.svg",
-              "caption": "Mài thô bằng máy",
+              "caption": "Hình 9. Mài thô bằng máy",
               "source": "TQ5",
               "pdf": 29,
               "bbox": [
@@ -232,7 +232,7 @@
             },
             {
               "path": "assets/tq5-29-2.svg",
-              "caption": "Mài tinh",
+              "caption": "Hình 10. Mài tinh",
               "source": "TQ5",
               "pdf": 29,
               "bbox": [
@@ -245,7 +245,7 @@
             },
             {
               "path": "assets/tq5-30-1.svg",
-              "caption": "Phơi đồ dùng có chuôi",
+              "caption": "Hình 11. Rèn phôi thủ công",
               "source": "TQ5",
               "pdf": 30,
               "bbox": [
@@ -265,9 +265,15 @@
           "source": "TQ5, tr. 26–28"
         },
         {
+          "id": "dung-cu-mai",
+          "type": "question",
+          "text": "Quan sát hình 9 và hình 10. Phân biệt dụng cụ dùng để mài thô và mài mịn. Em chỉ đọc hình để tìm hiểu nghề.",
+          "source": "TQ5, tr. 28"
+        },
+        {
           "id": "doc-hieu",
           "type": "question",
-          "text": "Kể tên sản phẩm; địa bàn nghề được sách giới thiệu có phạm vi thời gian nào? Trình bày các phần việc và phẩm chất cần có của người thợ.",
+          "text": "Kể tên một số nông cụ trong ảnh. Chọn hai nông cụ, nêu công dụng và giải thích vai trò của người thợ trong việc giữ nghề.",
           "source": "TQ5, tr. 25–28"
         }
       ]
@@ -295,7 +301,19 @@
         {
           "id": "giu-nghe",
           "type": "question",
-          "text": "Chia sẻ phẩm chất nghề truyền thống góp phần hình thành; học sinh cần làm gì để giữ nghề? Nêu một ý tưởng bảo vệ môi trường làng nghề, có người phối hợp và cách đánh giá kết quả.",
+          "text": "Quan sát hình 11. Nêu những phẩm chất và kỹ năng người thợ cần khi làm việc theo nhóm.",
+          "source": "TQ5, tr. 29"
+        },
+        {
+          "id": "thong-diep-giu-nghe",
+          "type": "question",
+          "text": "Viết một thông điệp ngắn giới thiệu nghề truyền thống của quê hương. Nêu một việc học sinh có thể làm để góp phần gìn giữ nghề.",
+          "source": "TQ5, tr. 29"
+        },
+        {
+          "id": "moi-truong-lang-nghe",
+          "type": "question",
+          "text": "Đề xuất một việc bảo vệ môi trường ở làng nghề và cho biết em cần phối hợp với ai để thực hiện.",
           "source": "TQ5, tr. 29"
         }
       ]
@@ -382,6 +400,30 @@
       "unit": "TQ5.4",
       "source_activity": "TQ5, tr. 29 · Chia sẻ phẩm chất nghề truyền thống góp phần hình thành; học sinh cần làm gì để ",
       "target": "giu-nghe",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.4",
+      "source_activity": "TQ5, tr. 25 · Câu hỏi công dụng nông cụ và giữ nghề",
+      "target": "doc-hieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.4",
+      "source_activity": "TQ5, tr. 28 · Phân biệt dụng cụ mài từ hình 9–10",
+      "target": "dung-cu-mai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.4",
+      "source_activity": "TQ5, tr. 29 · Hình 11: rèn phôi thủ công và phẩm chất nghề",
+      "target": "giu-nghe",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.4",
+      "source_activity": "TQ5, tr. 29 · Thông điệp giữ nghề và bảo vệ môi trường",
+      "target": "moi-truong-lang-nghe",
       "treatment": "adapted_with_source_scope"
     }
   ],

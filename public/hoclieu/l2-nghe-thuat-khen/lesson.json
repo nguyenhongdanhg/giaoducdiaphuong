@@ -78,8 +78,31 @@
         {
           "id": "cau-tao",
           "type": "question",
-          "text": "Quan sát sơ đồ. Chỉ lần lượt thân khèn, ống khèn và lưỡi khèn, rồi nói mỗi bộ phận được làm bằng vật liệu gì.",
+          "text": "Chỉ thân khèn, ống khèn và lưỡi khèn, rồi dùng bảng để kiểm tra vật liệu của từng bộ phận.",
           "source": "HG2, hoạt động 1, tr. 24"
+        },
+        {
+          "id": "so-do-cau-tao-khen",
+          "type": "table",
+          "head": [
+            "Bộ phận",
+            "Vật liệu"
+          ],
+          "rows": [
+            [
+              "Thân khèn",
+              "Gỗ"
+            ],
+            [
+              "Ống khèn",
+              "Trúc"
+            ],
+            [
+              "Lưỡi khèn",
+              "Đồng"
+            ]
+          ],
+          "source": "HG2, tr. 24"
         }
       ],
       "collapsible": true
@@ -102,7 +125,7 @@
           "items": [
             {
               "path": "assets/hg2-25-2.jpg",
-              "caption": "Múa khèn tại Sảng Tủng; địa danh theo chú thích nguồn trước sáp nhập",
+              "caption": "Múa khèn tại xã Sà Phìn, tỉnh Tuyên Quang (trước là xã Sảng Tủng, huyện Đồng Văn).",
               "source": "HG2",
               "pdf": 25,
               "bbox": [
@@ -115,7 +138,7 @@
             },
             {
               "path": "assets/hg2-25-3.jpg",
-              "caption": "Múa khèn tại phố cổ Đồng Văn",
+              "caption": "Múa khèn tại phố cổ Đồng Văn, xã Đồng Văn, tỉnh Tuyên Quang (trước thuộc thị trấn Đồng Văn).",
               "source": "HG2",
               "pdf": 25,
               "bbox": [
@@ -128,6 +151,15 @@
             }
           ],
           "layout": "slides"
+        },
+        {
+          "id": "dia-danh-mua-khen",
+          "type": "updated_evidence",
+          "title": "Địa danh trong hai ảnh múa khèn",
+          "text": "Xã Sảng Tủng cũ nay thuộc xã Sà Phìn. Thị trấn Đồng Văn cũ nay thuộc xã Đồng Văn.",
+          "source_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1684-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-tuyen-quang-nam-2025-119250616211706973.htm",
+          "source_name": "Nghị quyết 1684/NQ-UBTVQH15, Điều 1, khoản 45 và 46",
+          "checked_at": "2026-12-09"
         },
         {
           "id": "chia-se-khen",

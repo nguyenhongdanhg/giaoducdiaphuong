@@ -52,7 +52,7 @@
           "items": [
             {
               "path": "assets/hg7-66-1.svg",
-              "caption": "Cảnh quan minh hoạ vùng bảo tồn trong nguồn – ảnh Nguyễn Quang Chung",
+              "caption": "Hình 1. Cây sa mộc dầu trong cảnh quan bảo tồn Hà Giang theo chú thích sách (ảnh Nguyễn Quang Chung)",
               "source": "HG7",
               "pdf": 66,
               "bbox": [
@@ -167,12 +167,12 @@
           "text": "Không xếp pơ mu (Fokienia hodginsii) vào Hạt kín như ví dụ ở trang 71: cơ sở Kew ghi họ Cupressaceae, bộ Pinales, phân lớp Pinidae, thuộc nhóm cây hạt trần. Các tên thường gọi khác chưa định danh chắc cần tra tên khoa học trước khi xếp nhóm.",
           "source_url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262079-1",
           "source_name": "Royal Botanic Gardens, Kew – Plants of the World Online, Fokienia hodginsii",
-          "checked_at": "2026-11-29"
+          "checked_at": "2026-12-10"
         },
         {
           "id": "dong-vat",
           "type": "p",
-          "text": "Nguồn nêu cá, lưỡng cư, bò sát, chim, thú và động vật không xương sống; các ví dụ có voọc mũi hếch, khỉ mặt đỏ, cá bỗng, rùa bốn mắt, gà lôi, cu li. Số loài toàn vùng Hà Giang và số ở Cao nguyên đá là các phạm vi khác nhau, không cộng. Việc một loài từng có mặt không chứng minh quần thể còn ở đúng vị trí hôm nay.",
+          "text": "Nguồn nêu cá, lưỡng cư, bò sát, chim, thú và động vật không xương sống; các ví dụ có voọc mũi hếch, khỉ mặt đỏ, cá bỗng, rùa bốn mắt, gà lôi, cu li. Số loài toàn vùng Hà Giang và số ở Cao nguyên đá là các phạm vi khác nhau, không cộng. Việc một loài từng có mặt không chứng minh quần thể còn ở đúng vị trí hôm nay. Ở Cao nguyên đá Đồng Văn, HG7 nêu 53 loài thú, 161 loài chim, 33 loài bò sát và 39 loài ếch nhái. Đây là các nhóm ghi nhận trong tư liệu, dẫn Sách đỏ Việt Nam năm 2007 khi nói về loài quý hiếm.",
           "source": "HG7, tr. 68–73"
         },
         {
@@ -301,7 +301,7 @@
         {
           "id": "doc-so-do",
           "type": "source_note",
-          "text": "Trong sơ đồ, mũi tên từ thức ăn tới sinh vật sử dụng thức ăn. Đây là mô hình minh hoạ có cả sư tử, không phải danh sách loài đang sống cùng một rừng tại Hà Giang. Không lấy hình để khẳng định sư tử là động vật địa phương.",
+          "text": "Trong sơ đồ, mũi tên từ thức ăn tới sinh vật sử dụng thức ăn. Đây là mô hình minh hoạ có cả sư tử, không phải danh sách loài đang sống cùng một rừng tại Hà Giang. Không lấy hình để khẳng định sư tử là động vật địa phương. Chọn một đường có hai mũi tên liên tiếp đi từ thực vật, gọi tên sinh vật sử dụng thức ăn ở mỗi bước và dự đoán ảnh hưởng nếu mắt xích đầu giảm.",
           "source": "HG7, tr. 70"
         },
         {
@@ -393,7 +393,38 @@
         {
           "id": "bang-dia-phuong",
           "type": "question",
-          "text": "Tìm hiểu cây trồng, vật nuôi tại nơi sống; lập bảng tên – quy mô nhỏ lẻ/trang trại – đặc điểm quan sát – biện pháp bảo vệ, phát triển – nguồn, thời điểm. Không thu địa chỉ riêng hay bí mật cơ sở; không tới gần vật nuôi nguy hiểm.",
+          "text": "Tìm hiểu cây trồng và vật nuôi tại nơi sống. Điền phiếu từ quan sát ở nơi an toàn hoặc thông tin người dân cung cấp. Ghi quy mô nhỏ lẻ hay trang trại, năm ghi nhận và việc địa phương đang làm để giữ giống.",
+          "source": "HG7, tr. 74"
+        },
+        {
+          "id": "phieu-giong-dia-phuong",
+          "type": "table",
+          "head": [
+            "Tên cây trồng hoặc vật nuôi",
+            "Quy mô và cách nuôi trồng",
+            "Biện pháp bảo vệ hoặc phát triển",
+            "Nguồn và thời điểm"
+          ],
+          "rows": [
+            [
+              "…",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
           "source": "HG7, tr. 74"
         },
         {

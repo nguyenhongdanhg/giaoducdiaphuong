@@ -290,8 +290,14 @@
         {
           "id": "doc-hieu",
           "type": "question",
-          "text": "Liệt kê nguyên liệu thắng dền, phở chua; kể các dạng bánh tam giác mạch; xôi ngũ sắc có những màu nào và ý nghĩa gì? Không dùng mẹo thử vị để xác định thực phẩm có độc hay không.",
+          "text": "Kể nguyên liệu và các bước làm thắng dền. Dựa vào đoạn đọc, mô tả cách làm bánh tam giác mạch. Vẽ sơ đồ nguyên liệu làm phở chua.",
           "source": "HG5, tr. 38–42"
+        },
+        {
+          "id": "mau-xoi",
+          "type": "question",
+          "text": "Kể các màu của xôi ngũ sắc và các nguyên liệu tạo màu được sách nêu: gấc, lá gừng hoặc lá dứa, nghệ, lá cẩm và màu trắng tự nhiên của nếp. Nêu ý nghĩa văn hoá của các màu.",
+          "source": "HG5, tr. 41–42"
         }
       ]
     },
@@ -318,7 +324,7 @@
         {
           "id": "gioi-thieu",
           "type": "question",
-          "text": "Chọn đóng vai hướng dẫn viên giới thiệu món ăn hoặc làm áp phích phòng tránh ngộ độc thực phẩm. Ghi nguồn, phân biệt thông tin văn hoá với hướng dẫn sức khoẻ.",
+          "text": "Đóng vai hướng dẫn viên giới thiệu một món truyền thống của Hà Giang hoặc làm áp phích nhận biết nguy cơ ngộ độc ấu tẩu và cách tìm trợ giúp y tế. Ghi nguồn dùng cho sản phẩm.",
           "source": "HG5, tr. 42"
         }
       ]

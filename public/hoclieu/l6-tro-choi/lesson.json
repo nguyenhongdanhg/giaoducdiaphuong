@@ -73,7 +73,7 @@
         {
           "id": "vai-tro",
           "type": "p",
-          "text": "Một số trò chơi gắn với lễ hội, như tung còn ở lễ hội đình Giếng Tanh của người Cao Lan và đi cầu thăng bằng ở lễ hội Đầm Mây. Đánh yến, chơi quay, đá cầu, ô ăn quan hay thả diều cũng có thể diễn ra lúc nghỉ ngơi, sau giờ học hoặc lao động. Trò chơi giúp giải trí, rèn sự khéo léo, phối hợp và tuân thủ luật chơi.",
+          "text": "Trò chơi gắn với lễ hội gồm tung còn ở đình Giếng Tanh và đi cầu thăng bằng ở lễ hội Đầm Mây. Đánh yến, chơi quay, đá cầu, ô ăn quan và thả diều cũng diễn ra lúc nghỉ ngơi. Ngoài vui chơi, các trò rèn khéo léo, sức bền, ý thức tập thể và tuân thủ luật.",
           "source": "TQ6, tr. 19"
         },
         {
@@ -86,7 +86,7 @@
           "rows": [
             [
               "Ném, tung còn",
-              "Quả còn có túi và tua, dây; có hình thức tung qua lại và tung vào vòng. Gắn giao lưu, mong bình an, no ấm. Cột cao trong lễ hội là công trình người có trách nhiệm dựng, không phải bài tự làm của học sinh."
+              "Quả còn có túi vải và tua hoặc dây. Ném còn có thể tung qua lại giữa người chơi; ở hình thức tung còn lễ hội, người chơi ném lên vòng mặt nguyệt. Trò chơi gắn với mong ước may mắn, no ấm. Học sinh chỉ chơi với dụng cụ và không gian được giáo viên chuẩn bị."
             ],
             [
               "Đánh yến",
@@ -94,7 +94,7 @@
             ],
             [
               "Ô ăn quan",
-              "Bàn có 10 ô dân và 2 ô quan. Mỗi ô dân đặt 5 quân nhỏ, mỗi ô quan đặt 1 quân lớn. Đến lượt, bốc quân ở một ô dân bên mình rồi rải từng quân sang các ô tiếp theo. Trong biến thể mô tả ở sách, nếu ô ngay sau quân cuối có quân thì bốc tiếp để rải. Nếu ô đó trống và ô kế sau còn quân thì được ăn số quân ở ô kế sau. Thống nhất điều kiện dừng và cách tính thắng trước khi chơi."
+              "Bàn có 10 ô dân và 2 ô quan. Mỗi ô dân đặt 5 quân nhỏ, mỗi ô quan đặt 1 quân lớn. Đến lượt, bốc quân ở một ô dân bên mình rồi rải từng quân sang các ô tiếp theo. Trong biến thể mô tả ở sách, nếu ô ngay sau quân cuối có quân thì bốc tiếp để rải. Nếu ô đó trống và ô kế sau còn quân thì được ăn số quân ở ô kế sau. Thống nhất điều kiện dừng và cách tính thắng trước khi chơi. Theo bản mô tả trong sách, khi một người hết dân ở cả năm ô bên mình, có thể dùng dân đã ăn để rải lại mỗi ô một quân. Khi hai ô quan đã hết, mỗi bên thu số dân còn ở phía mình rồi tính kết quả theo luật đã thống nhất."
             ],
             [
               "Kéo co",
@@ -110,7 +110,7 @@
           "items": [
             {
               "path": "assets/tq6-20-1.svg",
-              "caption": "Ném còn",
+              "caption": "Hình 3.2. Ném còn",
               "source": "TQ6",
               "pdf": 20,
               "bbox": [
@@ -123,7 +123,7 @@
             },
             {
               "path": "assets/tq6-20-2.svg",
-              "caption": "Đánh yến",
+              "caption": "Hình 3.3. Đánh yến",
               "source": "TQ6",
               "pdf": 20,
               "bbox": [
@@ -136,7 +136,7 @@
             },
             {
               "path": "assets/tq6-21-1.svg",
-              "caption": "Ô ăn quan",
+              "caption": "Hình 3.4. Ô ăn quan",
               "source": "TQ6",
               "pdf": 21,
               "bbox": [
@@ -149,7 +149,7 @@
             },
             {
               "path": "assets/tq6-22-1.svg",
-              "caption": "Kéo co",
+              "caption": "Hình 3.5. Kéo co",
               "source": "TQ6",
               "pdf": 22,
               "bbox": [
@@ -202,6 +202,12 @@
           "type": "question",
           "text": "Chọn trò phù hợp, trình bày luật và tổ chức dưới hướng dẫn; thảo luận cách tôn trọng luật, trung thực, hợp tác, không chế giễu người thua, dừng khi nguy hiểm.",
           "source": "TQ6, tr. 23"
+        },
+        {
+          "id": "so-do-luat-choi",
+          "type": "question",
+          "text": "Vẽ sơ đồ “Việc nên làm khi chơi trò chơi”. Giữ nhánh “Tôn trọng luật chơi” và tự điền bốn nhánh còn lại; nêu một ví dụ cho mỗi việc.",
+          "source": "TQ6, tr. 23"
         }
       ]
     },
@@ -215,6 +221,25 @@
           "id": "the-tro-choi",
           "type": "question",
           "text": "Làm bộ thẻ: mặt trước tên, hình minh hoạ có nguồn; mặt sau dụng cụ, luật đã thống nhất, ý nghĩa và lưu ý an toàn. Đổi thẻ và góp ý rõ chỗ chưa hiểu.",
+          "source": "TQ6, tr. 23"
+        },
+        {
+          "id": "mau-the-tro-choi",
+          "type": "table",
+          "head": [
+            "Mặt thẻ",
+            "Em ghi hoặc vẽ"
+          ],
+          "rows": [
+            [
+              "Mặt trước: tên trò chơi và hình",
+              "…"
+            ],
+            [
+              "Mặt sau: luật chơi, dụng cụ và lưu ý",
+              "…"
+            ]
+          ],
           "source": "TQ6, tr. 23"
         }
       ]

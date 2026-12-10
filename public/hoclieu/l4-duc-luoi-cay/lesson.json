@@ -41,7 +41,7 @@
         {
           "id": "doc-tho",
           "type": "question",
-          "text": "Đọc bài thơ Tớ là lưỡi cày gang của Minh Nguyễn ở trang 41. Tìm những hình ảnh nói về hình dáng lưỡi cày, công việc trên nương đá và sự vất vả của cha mẹ. Chọn một câu em thích rồi giải thích.",
+          "text": "Đọc Tớ là lưỡi cày gang của Minh Nguyễn ở trang 41, mục Nguồn đối chiếu. Bài thơ nói về những nhân vật nào? Lưỡi cày được miêu tả ra sao? Chọn một câu em thích và giải thích vì sao.",
           "source": "HG4, tr. 41–42"
         }
       ]
@@ -65,7 +65,7 @@
           "items": [
             {
               "path": "assets/hg4-42-1.svg",
-              "caption": "Lưỡi cày thủ công",
+              "caption": "Hình 1. Lưỡi cày thủ công",
               "source": "HG4",
               "pdf": 42,
               "bbox": [
@@ -78,7 +78,7 @@
             },
             {
               "path": "assets/hg4-42-2.svg",
-              "caption": "Lưỡi cày đúc công nghiệp",
+              "caption": "Hình 2. Lưỡi cày đúc công nghiệp",
               "source": "HG4",
               "pdf": 42,
               "bbox": [
@@ -110,7 +110,7 @@
           "items": [
             {
               "path": "assets/hg4-43-1.svg",
-              "caption": "Chảo gang có thể tái sử dụng làm nguyên liệu",
+              "caption": "Hình 3. Chảo gang có thể tái sử dụng làm nguyên liệu",
               "source": "HG4",
               "pdf": 43,
               "bbox": [
@@ -123,7 +123,7 @@
             },
             {
               "path": "assets/hg4-43-2.svg",
-              "caption": "Than chuẩn bị cho lò",
+              "caption": "Hình 4. Than chuẩn bị cho lò",
               "source": "HG4",
               "pdf": 43,
               "bbox": [
@@ -136,7 +136,7 @@
             },
             {
               "path": "assets/hg4-43-3.svg",
-              "caption": "Gang được đưa vào lò",
+              "caption": "Hình 5. Gang được đưa vào lò",
               "source": "HG4",
               "pdf": 43,
               "bbox": [
@@ -162,7 +162,7 @@
           "items": [
             {
               "path": "assets/hg4-44-1.svg",
-              "caption": "Kéo bễ",
+              "caption": "Hình 6. Kéo bễ",
               "source": "HG4",
               "pdf": 44,
               "bbox": [
@@ -175,7 +175,7 @@
             },
             {
               "path": "assets/hg4-44-2.svg",
-              "caption": "Rót gang nóng chảy vào khuôn",
+              "caption": "Hình 7. Rót gang nóng chảy vào khuôn",
               "source": "HG4",
               "pdf": 44,
               "bbox": [
@@ -188,7 +188,7 @@
             },
             {
               "path": "assets/hg4-44-3.svg",
-              "caption": "Dỡ khuôn",
+              "caption": "Hình 8. Dỡ khuôn",
               "source": "HG4",
               "pdf": 44,
               "bbox": [
@@ -201,7 +201,7 @@
             },
             {
               "path": "assets/hg4-44-4.svg",
-              "caption": "Chỉnh sửa, tạo hình",
+              "caption": "Hình 9. Chỉnh sửa, tạo hình",
               "source": "HG4",
               "pdf": 44,
               "bbox": [
@@ -214,7 +214,7 @@
             },
             {
               "path": "assets/hg4-44-5.svg",
-              "caption": "Để nguội",
+              "caption": "Hình 10. Để nguội",
               "source": "HG4",
               "pdf": 44,
               "bbox": [
@@ -227,7 +227,7 @@
             },
             {
               "path": "assets/hg4-44-6.svg",
-              "caption": "Sản phẩm",
+              "caption": "Hình 11. Sản phẩm",
               "source": "HG4",
               "pdf": 44,
               "bbox": [
@@ -259,7 +259,7 @@
           "items": [
             {
               "path": "assets/hg4-45-1.svg",
-              "caption": "Canh tác trên nương đá — ảnh Chu Việt Bắc",
+              "caption": "Hình 12. Canh tác trên nương đá — ảnh Chu Việt Bắc",
               "source": "HG4",
               "pdf": 45,
               "bbox": [
@@ -272,7 +272,7 @@
             },
             {
               "path": "assets/hg4-46-1.svg",
-              "caption": "Đi cày cùng cha",
+              "caption": "Hình 13. Đi cày cùng cha",
               "source": "HG4",
               "pdf": 46,
               "bbox": [
@@ -306,7 +306,7 @@
           "items": [
             {
               "path": "assets/hg4-46-2.svg",
-              "caption": "Các vật liệu trong câu hỏi nguồn",
+              "caption": "Gỗ",
               "source": "HG4",
               "pdf": 46,
               "bbox": [
@@ -319,7 +319,7 @@
             },
             {
               "path": "assets/hg4-46-3.svg",
-              "caption": "Tư liệu minh hoạ, trang 46, hình 3",
+              "caption": "Sắt",
               "source": "HG4",
               "pdf": 46,
               "bbox": [
@@ -332,7 +332,7 @@
             },
             {
               "path": "assets/hg4-46-4.svg",
-              "caption": "Tư liệu minh hoạ, trang 46, hình 4",
+              "caption": "Vàng",
               "source": "HG4",
               "pdf": 46,
               "bbox": [
@@ -345,7 +345,7 @@
             },
             {
               "path": "assets/hg4-47-1.svg",
-              "caption": "Các vật liệu trong câu hỏi nguồn",
+              "caption": "Vải",
               "source": "HG4",
               "pdf": 47,
               "bbox": [
@@ -358,7 +358,7 @@
             },
             {
               "path": "assets/hg4-47-2.svg",
-              "caption": "Tư liệu minh hoạ, trang 47, hình 2",
+              "caption": "Nhôm cuộn",
               "source": "HG4",
               "pdf": 47,
               "bbox": [
@@ -371,7 +371,7 @@
             },
             {
               "path": "assets/hg4-47-3.svg",
-              "caption": "Tư liệu minh hoạ, trang 47, hình 3",
+              "caption": "Đá",
               "source": "HG4",
               "pdf": 47,
               "bbox": [
@@ -384,7 +384,7 @@
             },
             {
               "path": "assets/hg4-47-4.svg",
-              "caption": "Tư liệu minh hoạ, trang 47, hình 4",
+              "caption": "Bạc",
               "source": "HG4",
               "pdf": 47,
               "bbox": [
@@ -397,7 +397,7 @@
             },
             {
               "path": "assets/hg4-47-5.svg",
-              "caption": "Tư liệu minh hoạ, trang 47, hình 5",
+              "caption": "Cao su",
               "source": "HG4",
               "pdf": 47,
               "bbox": [
@@ -410,7 +410,7 @@
             },
             {
               "path": "assets/hg4-47-6.svg",
-              "caption": "Tư liệu minh hoạ, trang 47, hình 6",
+              "caption": "Gang",
               "source": "HG4",
               "pdf": 47,
               "bbox": [
@@ -434,12 +434,6 @@
           "type": "question",
           "text": "Đóng vai người thợ giới thiệu các công đoạn, đặc điểm, công dụng, khác biệt của lưỡi cày nương đá và mong muốn giữ nghề.",
           "source": "HG4, tr. 47"
-        },
-        {
-          "id": "tu-ngu",
-          "type": "question",
-          "text": "Giải thích cần cù, kiên trì, nhẫn nại; điền “thường xuyên”, “lao động”, “khó khăn”, “khả năng” vào định nghĩa tương ứng ở tr. 48.",
-          "source": "HG4, tr. 47–48"
         }
       ]
     },
@@ -452,8 +446,49 @@
         {
           "id": "lien-he",
           "type": "question",
-          "text": "Đọc lại thơ: lưỡi cày sinh ra ở đâu, phẩm chất và giá trị gì, khiến em liên tưởng ai? Kể việc em đã kiên trì vượt khó, điều cần rèn. Theo kế hoạch của thầy cô, chọn tham quan nghề rèn, canh tác nương đá hoặc một nghề khác; ghi tên nghề, nơi có nghề, sản phẩm, cảm xúc, việc giữ nghề và môi trường.",
+          "text": "Đọc lại bài thơ. Nêu nơi lưỡi cày sinh ra, hình dáng, phẩm chất và ích lợi của nó. Hình ảnh ấy khiến em liên tưởng tới ai? Em học được điều gì?",
           "source": "HG4, tr. 47–48"
+        },
+        {
+          "id": "dien-tu-duc-tinh",
+          "type": "table",
+          "head": [
+            "Đức tính",
+            "Hoàn thành mô tả"
+          ],
+          "rows": [
+            [
+              "Cần cù",
+              "Chăm chỉ, chịu khó, thể hiện (1) … trong học tập và (2) …"
+            ],
+            [
+              "Kiên trì",
+              "Không dễ bỏ cuộc khi gặp (3) … hoặc trở ngại."
+            ],
+            [
+              "Nhẫn nại",
+              "(4) … chịu đựng và bền bỉ khi làm một việc."
+            ]
+          ],
+          "source": "HG4, tr. 48"
+        },
+        {
+          "id": "tu-ngu",
+          "type": "question",
+          "text": "Giải thích cần cù, kiên trì, nhẫn nại; điền “thường xuyên”, “lao động”, “khó khăn”, “khả năng” vào định nghĩa tương ứng ở tr. 48.",
+          "source": "HG4, tr. 47–48"
+        },
+        {
+          "id": "ren-duc-tinh",
+          "type": "question",
+          "text": "Trong ba đức tính cần cù, kiên trì và nhẫn nại, em muốn rèn thêm đức tính nào? Kể một lần em vượt khó trong học tập hoặc lao động, rồi nêu việc cụ thể em có thể làm để rèn đức tính đó.",
+          "source": "HG4, tr. 48"
+        },
+        {
+          "id": "trai-nghiem-nghe",
+          "type": "question",
+          "text": "Chọn tham quan nghề truyền thống, tìm hiểu canh tác nương đá hoặc tìm hiểu một nghề khác theo kế hoạch của giáo viên. Ghi tên nghề và địa điểm, sản phẩm, cảm xúc sau trải nghiệm và một việc bảo vệ môi trường ở nơi làm nghề.",
+          "source": "HG4, tr. 48"
         }
       ]
     }
@@ -558,6 +593,30 @@
       "unit": "HG4.6",
       "source_activity": "HG4, tr. 47–48 · Đọc lại thơ: lưỡi cày sinh ra ở đâu, phẩm chất và giá trị gì, khiến em liên tưởn",
       "target": "lien-he",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.6",
+      "source_activity": "HG4, tr. 41 · Bài thơ Tớ là lưỡi cày gang của Minh Nguyễn",
+      "target": "doc-tho",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.6",
+      "source_activity": "HG4, tr. 46–47 · Chín hình và tên vật liệu",
+      "target": "vat-lieu-cau-hoi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.6",
+      "source_activity": "HG4, tr. 48 · Chia sẻ về cần cù, kiên trì, nhẫn nại",
+      "target": "ren-duc-tinh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG4.6",
+      "source_activity": "HG4, tr. 48 · Phiếu trải nghiệm nghề đủ bốn mục",
+      "target": "trai-nghiem-nghe",
       "treatment": "adapted_with_source_scope"
     }
   ],

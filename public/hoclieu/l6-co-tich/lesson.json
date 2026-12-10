@@ -65,7 +65,7 @@
         {
           "id": "tam-giac-mach-truyen",
           "type": "p",
-          "text": "Bản do Ngọc Quảng kể lại có Tiên Gạo, Tiên Ngô gieo hạt cho con người, phần mày hạt còn lại được đổ vào khe núi. Khi dân bản hết lương thực giữa hai vụ, họ tìm thấy loài cây hoa nhỏ, hạt ăn được, từ đó thoát đói. Truyện gắn tên tam giác mạch với dáng lá, hạt và sự tích nguồn gốc, gửi gắm lòng biết ơn, ước vọng no ấm.",
+          "text": "Trong truyện cổ tích của người Mông do Ngọc Quảng kể lại, Tiên Gạo và Tiên Ngô gieo hạt, rồi đổ phần mày hạt còn trong túi vào khe núi. Khi lúa trong nhà đã cạn và ngô ngoài nương chưa tới vụ, dân bản lần theo hương lạ, tìm thấy cây hoa nhỏ có hạt ăn được và vượt qua nạn đói. Theo lời kể, cây mọc từ mày lúa, mày ngô, lá hình tam giác, hạt có ba mặt tam giác. Truyện gửi gắm lòng biết ơn và ước vọng ấm no.",
           "source": "HG6, tr. 35–36"
         },
         {
@@ -91,19 +91,19 @@
         {
           "id": "doc-truyen",
           "type": "question",
-          "text": "Đọc bản ở tr. 35–36: kể sự vật, sự việc, nhân vật; chia phần, đặt tên phần; tìm chi tiết thể hiện ước mơ no ấm. Theo truyện, tên cây được giải thích thế nào? Chỉ ra chi tiết kì ảo và tác dụng.",
+          "text": "Đọc bản ở trang 35–36. Nêu sự vật, sự việc và nhân vật. Chia truyện thành các phần và nêu nội dung từng phần. Tìm chi tiết thể hiện ước mơ no ấm, chi tiết kì ảo và tác dụng của chúng.",
           "source": "HG6, tr. 37"
         },
         {
           "id": "truyen-va-sinh-hoc",
           "type": "source_note",
-          "text": "Cây mọc từ mày lúa, mày ngô là cách lí giải trong cổ tích, không phải kiến thức sinh học về nguồn gốc loài. Khung thông tin lễ hội trong sách là tư liệu ở thời điểm biên soạn; muốn tham quan cần thông báo tổ chức mới.",
+          "text": "Chi tiết cây mọc từ mày lúa, mày ngô là cách lí giải của cổ tích. Trong truyện, “mày” là hai vảy nhỏ ở gốc hạt ngô, lúa hoặc trấu; “lóc óc” gợi âm thanh sôi bụng khi đói. Khung về lễ hội ở trang 37 mô tả hoạt động trải nghiệm làm sản phẩm từ hoa, biểu diễn âm nhạc và giới thiệu trang phục.",
           "source": "HG6, tr. 35–37"
         },
         {
           "id": "cao-chau-chau",
           "type": "p",
-          "text": "Truyện đọc thêm do Phạm Thu Yến tuyển chọn kể châu chấu cánh còn ướt gặp cáo định ăn thịt. Nó bình tĩnh kéo dài cuộc chờ, khiến cáo tưởng sẽ có thêm mồi; khi cánh khô, châu chấu thoát được. Sự đối lập nhỏ – lớn, bình tĩnh – tham lam làm nổi trí thông minh và kết thúc bất ngờ.",
+          "text": "Truyện cổ tích của người Lô Lô do Phạm Thu Yến tuyển chọn kể châu chấu cánh còn ướt gặp cáo định ăn thịt. Châu chấu kéo dài cuộc chờ bằng cách làm cáo tưởng sẽ có thêm mồi. Khi cánh khô, châu chấu bảo cáo nhắm mắt chờ cha mẹ nó tới, rồi lấy hai chân sau đạp mạnh vào mõm cáo và bay đi.",
           "source": "HG6, tr. 38–39"
         },
         {
@@ -123,7 +123,13 @@
         {
           "id": "ke-tam-giac-mach",
           "type": "question",
-          "text": "Viết bài kể lại Sự tích hoa tam giác mạch. Thử kể từ lời của loài hoa, chọn giọng, cảm xúc, hình ảnh, đạo cụ và cử chỉ phù hợp; ghi rõ đây là cách kể nhập vai của em.",
+          "text": "Viết bài văn kể lại Sự tích hoa tam giác mạch, giữ nhân vật và các sự việc chính.",
+          "source": "HG6, tr. 38"
+        },
+        {
+          "id": "ke-nhap-vai-hoa",
+          "type": "question",
+          "text": "Kể lại câu chuyện bằng lời của hoa tam giác mạch. Chọn giọng kể, hình ảnh minh hoạ và cử chỉ giúp người nghe nhận ra lời kể nhập vai.",
           "source": "HG6, tr. 38"
         }
       ]
@@ -147,15 +153,15 @@
     {
       "id": "quiz-ki-ao",
       "type": "single",
-      "q": "Chi tiết nào thuộc yếu tố kì ảo trong truyện nguồn?",
+      "q": "Theo truyện, vì sao dân bản gọi loài cây mới tìm được là tam giác mạch?",
       "options": [
-        "Tiên gieo hạt mang sự sống",
-        "Người dân cần lương thực",
-        "Một cây có lá và hạt"
+        "Vì cây nở hoa khắp núi rừng.",
+        "Vì cây cứu dân bản khỏi đói.",
+        "Vì cây mọc từ mày lúa, mày ngô; lá hình tam giác và hạt có ba mặt tam giác."
       ],
-      "answer": 0,
-      "source": "HG6, tr. 35–36",
-      "explain": "Sự giúp đỡ của tiên thuộc thế giới tưởng tượng dân gian."
+      "answer": 2,
+      "source": "HG6, tr. 36–37",
+      "explain": "Lời kể dùng nguồn gốc “mày” và hình dáng lá, hạt để giải thích tên cây."
     },
     {
       "id": "quiz-cach-doc",

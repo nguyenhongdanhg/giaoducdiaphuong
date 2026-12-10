@@ -298,6 +298,148 @@
         "commit": "fb457a769db3cf78598ebaeda61e84c67895eadb",
         "status": "in_review"
       }
-    ]
+    ],
+    "continuation_2026_12_10": {
+      "branch": "feature/complete-143-lesson-source-audit",
+      "pull_request": 95,
+      "status": "in_progress",
+      "verified_source_files": {
+        "HG4": {
+          "pdf_pages": 66,
+          "sha256": "d3df47076847fa8f9ee1f643ab9b4421b6ddd012b9f0b059d6cb0654e8a6a658"
+        },
+        "TQ4": {
+          "pdf_pages": 46,
+          "sha256": "9be80197e07166700c8aca41c44ae3c1860733a58e26ace70e5afc52d08eeb5b"
+        },
+        "TQ5": {
+          "pdf_pages": 46,
+          "sha256": "bb79fda27f06b6c13d45592e632cf8411641de02f47d699a915d77ac815dbe26"
+        },
+        "HG5": {
+          "pdf_pages": 55,
+          "sha256": "c00e1d17d75b3e787a692465630c6fe33dec86fee6dd59ba07ef342c9d186251"
+        },
+        "HG6": {
+          "sha256": "4f7d145675066ad606d41be0bf957057244b4ba919438267da7ba305d8a3169f"
+        },
+        "TQ6": {
+          "sha256": "00566970b13e8a279b8dadc76f3b39073af6b847ae0b071a80ca33980d379036"
+        },
+        "HG7": {
+          "sha256": "10635f2bb63ae59190eb2f8e07e1ceff7fc6bf421884369fa6d28b7c781d68c5"
+        },
+        "TQ7": {
+          "sha256": "897347ef476d989661ee36854040604dba2f4686dd7a778f095ca5861001ced1"
+        },
+        "HG8": {
+          "sha256": "b06c06124565f90734079193e3fcc14e2419f040f2ec8b8066af42a26e77efea"
+        },
+        "TQ8": {
+          "sha256": "7c121966bd0e4f727e8a7a07a943f7b9318fbb2e5cb519bee374dad4e6e94c88"
+        },
+        "HG9": {
+          "sha256": "b03beb29bd2d4ce116101ca00e7bc621e193edb481e8410e1d1bbdd2ccc7fa69"
+        },
+        "TQ9": {
+          "sha256": "a30da8dc3fb43906c73a682bb95011ff1d9e3c00d36ea65a47da02ee2d40a4a5"
+        }
+      },
+      "lessons_reviewed_across_assigned_pages": [
+        "l4-su-tich-trau-nha",
+        "l4-khuoi-pin",
+        "l4-soong-co",
+        "l4-nghe-che",
+        "l4-le-hoi-dong-tien",
+        "l4-am-thuc",
+        "l4-thien-nhien",
+        "l4-khi-hau",
+        "l4-nhan-vat",
+        "l4-nui-doi-lung-khuy",
+        "l4-duc-luoi-cay",
+        "l4-cap-sac",
+        "l4-phong-tuc-tay",
+        "l5-tu-hao-que-huong",
+        "l5-na-hang-lam-binh",
+        "l5-sinh-ca",
+        "l5-nghe-ren",
+        "l5-le-hoi-den",
+        "l5-tan-trao",
+        "l5-tuc-ngu",
+        "l5-tet-ca",
+        "l5-cang-bac-me",
+        "l5-cao-nguyen-da",
+        "l5-san-pham-nong-nghiep",
+        "l5-am-thuc",
+        "l5-nghe-lam-khen",
+        "l5-tay-con-linh",
+        "l6-lich-su-co",
+        "l6-am-nhac",
+        "l6-truyen-thuyet",
+        "l6-co-tich",
+        "l6-am-thuc",
+        "l6-trang-phuc",
+        "l6-vi-tri",
+        "l6-lang-nghe",
+        "l6-tai-san-cong",
+        "l6-le-hoi",
+        "l6-truyen-co",
+        "l6-tro-choi",
+        "l6-thien-nhien",
+        "l6-chinh-quyen",
+        "l6-da-dang-sinh-hoc",
+        "l6-dong-vat-hoang-da",
+        "l7-lich-su-x-xvi",
+        "l7-tuc-ngu-ca-dao",
+        "l7-mua-dan-gian",
+        "l7-nha-o-truyen-thong",
+        "l7-le-hoi",
+        "l7-di-tich-danh-thang",
+        "l7-nghe-nghiep",
+        "l7-phong-chong-bao-luc",
+        "l7-an-toan-giao-thong",
+        "l7-truyen-thong-gia-dinh",
+        "l7-da-dang-sinh-hoc",
+        "l7-dan-cu-lao-dong",
+        "l7-kinh-te",
+        "l7-uong-nuoc-nho-nguon",
+        "l7-tai-nguyen-rung",
+        "l8-lich-su-the-ki-xvi-1918",
+        "l8-phong-tuc-tap-quan",
+        "l8-ca-khuc-que-huong",
+        "l8-tu-nhien-tai-nguyen",
+        "l8-truyen-thong-du-lich",
+        "l8-cay-lau-nam-trai-nghiem",
+        "l8-phong-tranh-te-nan",
+        "l8-truyen-thong-doan-ket",
+        "l8-khi-hau-thien-tai",
+        "l8-bao-ve-moi-truong",
+        "l8-nhac-cu-truyen-thong",
+        "l8-hoa-van-trang-phuc",
+        "l8-nhan-vat-lich-su",
+        "l8-nong-lam-thuy-san",
+        "l8-cong-nghiep",
+        "l8-lao-dong-dao-tao",
+        "l9-lich-su-que-huong",
+        "l9-ngon-ngu-dan-toc",
+        "l9-di-san-phi-vat-the",
+        "l9-van-hoc-hien-dai"
+      ],
+      "registry_and_local_route_checks": 143,
+      "production_revisions_verified": 0,
+      "last_reviewed": {
+        "lesson": "l9-van-hoc-hien-dai",
+        "HG9_pdf": "24–40"
+      },
+      "next_review": {
+        "lesson": "l9-dan-cu-lao-dong-do-thi",
+        "source_unit": "HG9.4",
+        "start_pdf": 41,
+        "end_pdf": 51,
+        "scope": "Đối chiếu thống kê, lược đồ, biểu đồ lao động và phạm vi đô thị."
+      },
+      "ledger": "docs/DOI_CHIEU_TRANG_NGUON_143_BAI.csv",
+      "release_gate": "Chỉ hợp nhất khi đã đối chiếu toàn bộ 143 bài, kiểm thử đạt và ghi rõ những vấn đề cần xác minh. Hai bản nháp lớp 10 được theo dõi riêng."
+    }
   }
 }

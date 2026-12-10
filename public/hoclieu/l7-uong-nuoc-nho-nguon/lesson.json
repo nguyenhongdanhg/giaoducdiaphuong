@@ -89,7 +89,7 @@
           "items": [
             {
               "path": "assets/tq7-63-1.svg",
-              "caption": "Học sinh tưởng nhớ anh hùng liệt sĩ trong tư liệu",
+              "caption": "Hình 8.1. Học sinh tưởng nhớ anh hùng liệt sĩ trong tư liệu",
               "source": "TQ7",
               "pdf": 63,
               "bbox": [
@@ -102,7 +102,7 @@
             },
             {
               "path": "assets/tq7-63-2.svg",
-              "caption": "Học sinh tặng hoa cô giáo nhân Ngày Nhà giáo Việt Nam",
+              "caption": "Hình 8.2. Học sinh tặng hoa cô giáo nhân Ngày Nhà giáo Việt Nam",
               "source": "TQ7",
               "pdf": 63,
               "bbox": [
@@ -115,7 +115,7 @@
             },
             {
               "path": "assets/tq7-64-1.svg",
-              "caption": "Thắp nến tri ân tối 26/7/2021 trong tư liệu",
+              "caption": "Hình 8.3. Thắp nến tri ân tối 26/7/2021 trong tư liệu",
               "source": "TQ7",
               "pdf": 64,
               "bbox": [
@@ -128,7 +128,7 @@
             },
             {
               "path": "assets/tq7-64-2.svg",
-              "caption": "Thăm, tặng quà Bà mẹ Việt Nam Anh hùng trong tư liệu",
+              "caption": "Hình 8.4. Thăm, tặng quà Bà mẹ Việt Nam Anh hùng trong tư liệu",
               "source": "TQ7",
               "pdf": 64,
               "bbox": [
@@ -176,7 +176,30 @@
         {
           "id": "so-do",
           "type": "question",
-          "text": "Hoàn thành sơ đồ biểu hiện – ý nghĩa – ví dụ của đạo lí; thêm việc vừa sức và người cần phối hợp.",
+          "text": "Hoàn thành sơ đồ “Uống nước nhớ nguồn”: điền ít nhất hai biểu hiện và một ý nghĩa. Dùng câu chuyện hoặc ảnh trong bài làm ví dụ, sau đó thêm việc em có thể làm.",
+          "source": "TQ7, tr. 65"
+        },
+        {
+          "id": "phieu-bieu-hien-y-nghia",
+          "type": "table",
+          "head": [
+            "Nhánh của sơ đồ",
+            "Ghi chép"
+          ],
+          "rows": [
+            [
+              "Biểu hiện thứ nhất",
+              "…"
+            ],
+            [
+              "Biểu hiện thứ hai",
+              "…"
+            ],
+            [
+              "Ý nghĩa",
+              "…"
+            ]
+          ],
           "source": "TQ7, tr. 65"
         },
         {
@@ -196,13 +219,13 @@
         {
           "id": "san-pham",
           "type": "question",
-          "text": "Sưu tầm câu nói, bài hát, tư liệu, ảnh về hoạt động địa phương; ghi nguồn và quyền dùng. Chuẩn bị → làm báo tường hoặc video phóng sự → trưng bày, thuyết trình. Không phát tán danh sách gia đình chính sách, hoàn cảnh riêng hoặc hình ảnh chưa xin phép.",
+          "text": "Chuẩn bị ca dao, tục ngữ, bài hát, ảnh hoặc lời kể về hoạt động tri ân ở địa phương. Làm báo tường hoặc video phóng sự, ghi nguồn và xin phép người xuất hiện trong ảnh. Trưng bày hoặc chiếu sản phẩm rồi cử đại diện nhóm thuyết minh.",
           "source": "TQ7, tr. 65–66"
         },
         {
           "id": "thu",
           "type": "question",
-          "text": "Viết thư gửi cha mẹ, người nuôi dưỡng hoặc thầy cô: lí do, tình cảm chân thành, kỉ niệm và việc em muốn làm. Được giữ thư riêng hoặc chỉ nộp phần tự chọn; không bắt buộc công khai chuyện gia đình.",
+          "text": "Viết thư gửi cha mẹ, người chăm sóc hoặc thầy cô. Nêu lí do viết, bày tỏ tình cảm, kể một kỉ niệm và nói việc em muốn thực hiện để bày tỏ sự biết ơn.",
           "source": "TQ7, tr. 66"
         }
       ]

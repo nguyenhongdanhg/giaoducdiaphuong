@@ -70,7 +70,7 @@
           "items": [
             {
               "path": "assets/tq4-14-1.svg",
-              "caption": "Cửa hang Khuổi Pín",
+              "caption": "Hình 1. Cửa hang Khuổi Pín",
               "source": "TQ4",
               "pdf": 14,
               "bbox": [
@@ -83,7 +83,7 @@
             },
             {
               "path": "assets/tq4-14-2.svg",
-              "caption": "Nhũ đá trong hang",
+              "caption": "Hình 2. Nhũ đá trong hang",
               "source": "TQ4",
               "pdf": 14,
               "bbox": [
@@ -99,7 +99,7 @@
         {
           "id": "cau-truc",
           "type": "p",
-          "text": "Theo mô tả nguồn, từ bến thuyền Thượng Lâm, đường đến hang gồm đoạn đi thuyền và đi bộ lên dốc qua rừng. Hang có hai khe cửa đá, năm khoang dạng mai rùa và nhiều ngách; khoang rộng nhất trên 3.000 m², nơi cao nhất trên 30 m. Khoang đầu trên 100 m², nhiều nhũ đá. Từ khoang đầu sang khoang hai, vách đá phủ nhũ và lối qua gợi hình cửa võng; vào sâu có rèm đá, hình người, con vật, bông hoa, bình rượu, măng đá và những vùng nền tương đối bằng phẳng. Các kích thước là mô tả trong sách, chưa đo kiểm mới.",
+          "text": "Theo mô tả nguồn, từ bến thuyền Thượng Lâm, đường đến hang gồm đoạn đi thuyền và đi bộ khoảng một giờ lên dốc qua rừng nguyên sinh và đá tai mèo. Hang có hai khe cửa đá, năm khoang dạng mai rùa và nhiều ngách; khoang rộng nhất trên 3.000 m², nơi cao nhất trên 30 m. Khoang đầu trên 100 m², nhiều nhũ đá. Từ khoang đầu sang khoang hai, vách đá phủ nhũ và lối qua gợi hình cửa võng; khoang hai có nhũ dạng rèm, hình người và con vật. Khoang ba có vòm cao và rộng; nước nhỏ giọt góp phần tạo nhũ dạng trái tim, bông hoa, bình rượu và măng đá. Vào sâu hơn, có nơi nền hang tương đối bằng phẳng. Các kích thước là mô tả trong sách, chưa đo kiểm mới.",
           "source": "TQ4, tr. 13–14"
         },
         {
@@ -109,7 +109,7 @@
           "items": [
             {
               "path": "assets/tq4-15-1.svg",
-              "caption": "Nhũ đá tạo góc hang",
+              "caption": "Hình 3. Nhũ đá tạo thành một góc hang",
               "source": "TQ4",
               "pdf": 15,
               "bbox": [
@@ -122,7 +122,7 @@
             },
             {
               "path": "assets/tq4-15-2.svg",
-              "caption": "Nhũ đá với nhiều hình thù",
+              "caption": "Hình 4. Nhũ đá có nhiều hình thù",
               "source": "TQ4",
               "pdf": 15,
               "bbox": [
@@ -135,7 +135,7 @@
             },
             {
               "path": "assets/tq4-16-1.svg",
-              "caption": "Không gian bên trong hang",
+              "caption": "Hình 5. Không gian bên trong hang",
               "source": "TQ4",
               "pdf": 16,
               "bbox": [
@@ -157,7 +157,7 @@
         {
           "id": "doc-hieu",
           "type": "question",
-          "text": "Hang nằm ở đâu, vì sao gọi là hang Gió? Nêu điểm nổi bật. Trong các ý về giá trị, chọn và giải thích ý dịch vụ du lịch, việc làm, đời sống; phân tích vì sao ô nhiễm và cản trở giao lưu không phải giá trị cần phát huy.",
+          "text": "Hang Khuổi Pín nằm ở xã nào của tỉnh Tuyên Quang? Vì sao hang còn được gọi là hang Gió? Dựa vào các ảnh phía trên, nêu một đặc điểm của nhũ đá hoặc không gian trong hang.",
           "source": "TQ4, tr. 15"
         }
       ]
@@ -171,7 +171,13 @@
         {
           "id": "gioi-thieu",
           "type": "question",
-          "text": "Chia nhóm, phân công, chọn bài viết và ảnh có nguồn; thi giới thiệu bằng thuyết trình hoặc đóng vai. Kể những hoạt động tuyên truyền bảo vệ hang; viết bài giới thiệu cảnh đẹp nơi em ở.",
+          "text": "Thi giới thiệu hang Khuổi Pín: chia nhóm và phân công; chọn bài viết và ảnh minh họa có nguồn; chọn hình thức thuyết trình hoặc đóng vai, sau đó báo cáo sản phẩm.",
+          "source": "TQ4, tr. 16"
+        },
+        {
+          "id": "bao-ve-hang",
+          "type": "question",
+          "text": "Kể những việc có thể tuyên truyền để bảo vệ hang Khuổi Pín và cảnh quan quanh hang.",
           "source": "TQ4, tr. 16"
         }
       ]
@@ -183,9 +189,44 @@
       "color": "rose",
       "blocks": [
         {
+          "id": "viet-canh-dep",
+          "type": "question",
+          "text": "Viết bài giới thiệu một cảnh đẹp ở địa phương em.",
+          "source": "TQ4, tr. 16"
+        },
+        {
+          "id": "bang-viec-lam",
+          "type": "table",
+          "head": [
+            "Những việc em đã làm",
+            "Cảm nhận của em"
+          ],
+          "rows": [
+            [
+              "Thu gom rác ở khu di tích địa phương.",
+              "Em vui khi môi trường xanh, sạch, đẹp."
+            ],
+            [
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…"
+            ]
+          ],
+          "source": "TQ4, tr. 16"
+        },
+        {
           "id": "viec-lam",
           "type": "question",
-          "text": "Lập bảng hai cột “Việc em đã làm” và “Cảm nhận”. Cùng thầy cô, người thân tham quan theo kế hoạch hoặc xem tư liệu về cảnh đẹp, rồi chia sẻ điều em nhận thấy. Ví dụ, em có thể ghi việc thu gom rác ở khu di tích và cảm nhận khi thấy cảnh quan sạch hơn.",
+          "text": "Ghi hai việc em đã làm để bảo vệ cảnh đẹp địa phương. Với mỗi việc, ghi cảm nhận của em như mẫu trong bảng.",
+          "source": "TQ4, tr. 16"
+        },
+        {
+          "id": "tham-quan-canh-dep",
+          "type": "question",
+          "text": "Cùng thầy cô, bạn bè hoặc người thân tham quan theo kế hoạch hoặc xem video về một cảnh đẹp ở địa phương. Chia sẻ cảm nhận của em.",
           "source": "TQ4, tr. 16"
         }
       ]
@@ -195,18 +236,21 @@
     {
       "id": "quiz-gia-tri",
       "type": "multiple",
-      "q": "Theo đoạn đọc, phát triển du lịch gắn với bảo vệ hang có thể đem lại gì?",
+      "q": "Chọn ba ý đúng về giá trị của cảnh đẹp hang Khuổi Pín đối với địa phương.",
       "options": [
-        "Việc làm",
-        "Dịch vụ địa phương",
-        "Cản trở giao lưu"
+        "Thúc đẩy dịch vụ du lịch, nghỉ dưỡng và ăn uống.",
+        "Nâng cao đời sống vật chất và tinh thần của người dân.",
+        "Làm giảm chất lượng đời sống và gây ô nhiễm.",
+        "Cản trở giao lưu văn hóa giữa các địa phương.",
+        "Tạo việc làm cho người dân địa phương."
       ],
       "answer": [
         0,
-        1
+        1,
+        4
       ],
       "source": "TQ4, tr. 15",
-      "explain": "Việc làm và dịch vụ là các giá trị được nêu."
+      "explain": "Cảnh đẹp được bảo vệ có thể tạo việc làm, phát triển dịch vụ và cải thiện đời sống. Ô nhiễm và cản trở giao lưu không phải giá trị của cảnh đẹp."
     },
     {
       "id": "quiz-ten-hang",
@@ -224,7 +268,7 @@
   ],
   "assignment": {
     "title": "Bài giới thiệu cảnh đẹp",
-    "prompt": "Nộp bài giới thiệu hang hoặc cảnh đẹp địa phương; có ảnh đúng nguồn, tên địa danh hiện tại và đề xuất bảo vệ.",
+    "prompt": "Nộp bài giới thiệu cảnh đẹp địa phương và bảng ghi việc đã làm, cảm nhận. Ghi nguồn của hình ảnh sử dụng.",
     "source": "TQ4, tr. 13–16",
     "rubric": "Nội dung đúng, có căn cứ (4 điểm); trình bày rõ, đủ yêu cầu (3 điểm); liên hệ và hợp tác (3 điểm). Giáo viên nhận xét câu hỏi mở."
   },
@@ -244,26 +288,68 @@
   "coverage": [
     {
       "unit": "TQ4.2",
-      "source_activity": "TQ4, tr. 13 · Kể tên và giới thiệu một cảnh đẹp quê hương em đã biết.",
+      "source_activity": "TQ4, tr. 13 · Khởi động kể tên cảnh đẹp",
       "target": "khoi-dong",
       "treatment": "adapted_with_source_scope"
     },
     {
       "unit": "TQ4.2",
-      "source_activity": "TQ4, tr. 15 · Hang nằm ở đâu, vì sao gọi là hang Gió? Nêu điểm nổi bật. Trong các ý về giá trị",
+      "source_activity": "TQ4, tr. 13 · Hình 1–2: cửa hang và nhũ đá",
+      "target": "cua-hang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.2",
+      "source_activity": "TQ4, tr. 14 · Mô tả ba khoang được giới thiệu",
+      "target": "cau-truc",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.2",
+      "source_activity": "TQ4, tr. 14–15 · Hình 3–5: các dạng nhũ và không gian hang",
+      "target": "thach-nhu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.2",
+      "source_activity": "TQ4, tr. 15 · Ba câu đọc hiểu về vị trí, tên gọi và đặc điểm",
       "target": "doc-hieu",
       "treatment": "adapted_with_source_scope"
     },
     {
       "unit": "TQ4.2",
-      "source_activity": "TQ4, tr. 16 · Chia nhóm, phân công, chọn bài viết và ảnh có nguồn; thi giới thiệu bằng thuyết ",
+      "source_activity": "TQ4, tr. 15 · Chọn thông tin đúng trong năm ý",
+      "target": "quiz-gia-tri",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.2",
+      "source_activity": "TQ4, tr. 16 · Thi giới thiệu theo ba bước",
       "target": "gioi-thieu",
       "treatment": "adapted_with_source_scope"
     },
     {
       "unit": "TQ4.2",
-      "source_activity": "TQ4, tr. 16 · Lập bảng hai cột “Việc em đã làm” và “Cảm nhận”. Cùng thầy cô, người thân tham q",
-      "target": "viec-lam",
+      "source_activity": "TQ4, tr. 16 · Tuyên truyền bảo vệ hang",
+      "target": "bao-ve-hang",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.2",
+      "source_activity": "TQ4, tr. 16 · Viết giới thiệu cảnh đẹp",
+      "target": "viet-canh-dep",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.2",
+      "source_activity": "TQ4, tr. 16 · Bảng hai cột việc làm và cảm nhận",
+      "target": "bang-viec-lam",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.2",
+      "source_activity": "TQ4, tr. 16 · Tham quan hoặc xem video, nêu cảm nhận",
+      "target": "tham-quan-canh-dep",
       "treatment": "adapted_with_source_scope"
     }
   ],

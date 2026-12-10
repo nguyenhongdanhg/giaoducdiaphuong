@@ -66,7 +66,7 @@
           "items": [
             {
               "path": "assets/tq5-31-1.svg",
-              "caption": "Đền Hạ, hiện thuộc phường Minh Xuân",
+              "caption": "Hình 1. Đền Hạ, phường Minh Xuân",
               "source": "TQ5",
               "pdf": 31,
               "bbox": [
@@ -79,7 +79,7 @@
             },
             {
               "path": "assets/tq5-32-1.svg",
-              "caption": "Đền Thượng, hiện thuộc phường Nông Tiến",
+              "caption": "Hình 2. Đền Thượng, phường Nông Tiến",
               "source": "TQ5",
               "pdf": 32,
               "bbox": [
@@ -92,7 +92,7 @@
             },
             {
               "path": "assets/tq5-32-2.svg",
-              "caption": "Đền Ỷ La, hiện thuộc phường Minh Xuân",
+              "caption": "Hình 3. Đền Ỷ La, phường Minh Xuân",
               "source": "TQ5",
               "pdf": 32,
               "bbox": [
@@ -131,8 +131,8 @@
         {
           "id": "truyen-thuyet",
           "type": "source_note",
-          "text": "Tư liệu giới thiệu Đền Thượng thờ Mẫu thần, theo truyền thuyết là công chúa Ngọc Lân. Đền Ỷ La được sách mô tả khởi dựng thời Nguyễn, thế kỉ XIX. Theo truyền thuyết, đền thờ công chúa Phương Dung; sách còn nêu việc thờ Thổ công và tế danh nhân địa phương. Khi kể, em phân biệt phần truyền thuyết với thông tin về ngôi đền.",
-          "source": "TQ5, tr. 32–33"
+          "text": "Truyền thuyết kể hai công chúa Phương Dung (Quỳnh Hoa) và Ngọc Lân (Mai Hoa) cùng đi thuyền trên sông Lô. Trong một đêm mưa gió, hai công chúa bay về trời. Dân gian kể đền Hạ thờ Phương Dung, đền Thượng thờ Ngọc Lân. Khi đền Hạ bị tàn phá, tượng được rước về đền Ỷ La để gìn giữ. Câu chuyện lý giải mối liên hệ giữa ba ngôi đền theo truyền thuyết địa phương.",
+          "source": "TQ5, tr. 30–33"
         },
         {
           "id": "thoi-gian",
@@ -147,7 +147,7 @@
           "items": [
             {
               "path": "assets/tq5-33-1.svg",
-              "caption": "Lễ hội đền Hạ, đền Thượng, đền Ỷ La",
+              "caption": "Hình 4. Lễ hội đền Hạ, đền Thượng, đền Ỷ La",
               "source": "TQ5",
               "pdf": 33,
               "bbox": [
@@ -173,7 +173,7 @@
           "items": [
             {
               "path": "assets/tq5-34-1.svg",
-              "caption": "Lễ rước Mẫu trong tư liệu",
+              "caption": "Hình 5. Lễ rước Mẫu",
               "source": "TQ5",
               "pdf": 34,
               "bbox": [
@@ -186,7 +186,7 @@
             },
             {
               "path": "assets/tq5-34-2.svg",
-              "caption": "Hoạt động văn hoá trong lễ hội",
+              "caption": "Hình 6. Tế lễ",
               "source": "TQ5",
               "pdf": 34,
               "bbox": [
@@ -202,7 +202,7 @@
         {
           "id": "phan-hoi",
           "type": "p",
-          "text": "Hoạt động hội có trò chơi, thể thao dân gian, giao lưu văn hoá, giới thiệu sản vật và ẩm thực. Lễ hội gắn đời sống tinh thần, đoàn kết, giao lưu và quảng bá quê hương; cần bảo vệ di tích, môi trường, giữ sự trang trọng.",
+          "text": "Hoạt động hội có trò chơi, thể thao dân gian như kéo co, đẩy gậy, bịt mắt đánh trống và cờ tướng, giao lưu văn hoá, giới thiệu sản vật và ẩm thực. Lễ hội gắn đời sống tinh thần, đoàn kết, giao lưu và quảng bá quê hương; cần bảo vệ di tích, môi trường, giữ sự trang trọng.",
           "source": "TQ5, tr. 33–34"
         },
         {
@@ -212,7 +212,7 @@
           "items": [
             {
               "path": "assets/tq5-35-1.svg",
-              "caption": "Sản vật và trang trí lễ hội",
+              "caption": "Hình 7. Góc trưng bày ẩm thực địa phương",
               "source": "TQ5",
               "pdf": 35,
               "bbox": [
@@ -225,7 +225,7 @@
             },
             {
               "path": "assets/tq5-35-2.svg",
-              "caption": "Sản vật và trang trí lễ hội",
+              "caption": "Hình 8. Góc trưng bày ẩm thực địa phương",
               "source": "TQ5",
               "pdf": 35,
               "bbox": [
@@ -238,7 +238,7 @@
             },
             {
               "path": "assets/tq5-36-1.svg",
-              "caption": "Lễ rước Mẫu trong tư liệu",
+              "caption": "Hình 9. Lễ rước Mẫu",
               "source": "TQ5",
               "pdf": 36,
               "bbox": [
@@ -254,7 +254,19 @@
         {
           "id": "doc-hieu",
           "type": "question",
-          "text": "Lễ hội tổ chức khi nào, liên quan những ngôi đền nào? Kể phần lễ, phần hội, sản vật và ý nghĩa; xác định mốc ghi danh theo nguồn.",
+          "text": "Theo đoạn đọc và hình 1–3, nêu địa điểm của từng ngôi đền theo địa danh hiện nay.",
+          "source": "TQ5, tr. 34"
+        },
+        {
+          "id": "doc-hieu-lich-le-hoi",
+          "type": "question",
+          "text": "Theo sách, lễ hội thường diễn ra vào những ngày nào của tháng Hai âm lịch? Lễ hội được ghi danh di sản văn hóa phi vật thể quốc gia vào năm nào?",
+          "source": "TQ5, tr. 34"
+        },
+        {
+          "id": "doc-hieu-hoat-dong-le-hoi",
+          "type": "question",
+          "text": "Kể một hoạt động của phần lễ và một hoạt động của phần hội. Dùng hình 5–8 để nêu điểm khác nhau.",
           "source": "TQ5, tr. 34"
         }
       ]
@@ -274,7 +286,34 @@
         {
           "id": "phong-van",
           "type": "question",
-          "text": "Đóng vai phóng viên hỏi về thời gian, nét nổi bật, ý nghĩa và việc nên, không nên làm khi dự hội; câu trả lời phải phân biệt điều có nguồn và cảm nhận cá nhân.",
+          "text": "Làm phóng viên và phỏng vấn bạn về bốn ý: ý nghĩa lễ hội; việc nên làm khi dự hội; việc không nên làm; việc giúp gìn giữ và phát huy lễ hội quê hương.",
+          "source": "TQ5, tr. 35"
+        },
+        {
+          "id": "phieu-phong-van",
+          "type": "table",
+          "head": [
+            "Ý phỏng vấn",
+            "Ghi lại câu trả lời"
+          ],
+          "rows": [
+            [
+              "Ý nghĩa lễ hội",
+              "…"
+            ],
+            [
+              "Việc nên làm",
+              "…"
+            ],
+            [
+              "Việc không nên làm",
+              "…"
+            ],
+            [
+              "Cách giữ gìn và phát huy",
+              "…"
+            ]
+          ],
           "source": "TQ5, tr. 35"
         }
       ]
@@ -373,6 +412,30 @@
       "unit": "TQ5.5",
       "source_activity": "TQ5, tr. 35 · Cùng người thân tìm hiểu một lễ hội địa phương, ghi nguồn, lịch âm, địa danh hiệ",
       "target": "gia-dinh-cong-dong",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.5",
+      "source_activity": "TQ5, tr. 31 · Đọc vị trí ba ngôi đền",
+      "target": "doc-hieu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.5",
+      "source_activity": "TQ5, tr. 32–33 · Truyền thuyết hai công chúa và liên hệ ba đền",
+      "target": "truyen-thuyet",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.5",
+      "source_activity": "TQ5, tr. 34 · Câu hỏi thời gian, ghi danh và các hoạt động",
+      "target": "doc-hieu-lich-le-hoi",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.5",
+      "source_activity": "TQ5, tr. 35 · Phiếu phỏng vấn bốn mục",
+      "target": "phieu-phong-van",
       "treatment": "adapted_with_source_scope"
     }
   ],

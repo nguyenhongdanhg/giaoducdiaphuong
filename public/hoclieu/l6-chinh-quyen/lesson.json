@@ -87,7 +87,7 @@
           "items": [
             {
               "path": "assets/tq6-63-1.svg",
-              "caption": "Trụ sở tại An Tường trong sách gốc, trước sắp xếp",
+              "caption": "Hình 8.1. Trụ sở tại An Tường trong sách gốc, trước sắp xếp",
               "source": "TQ6",
               "pdf": 63,
               "bbox": [
@@ -100,7 +100,7 @@
             },
             {
               "path": "assets/tq6-64-1.svg",
-              "caption": "Cử tri tham gia bầu cử trong tư liệu",
+              "caption": "Hình 8.2. Cử tri tham gia bầu cử trong tư liệu",
               "source": "TQ6",
               "pdf": 64,
               "bbox": [
@@ -113,7 +113,7 @@
             },
             {
               "path": "assets/tq6-64-2.svg",
-              "caption": "Người dân làm thủ tục trong tư liệu",
+              "caption": "Hình 8.3. Người dân làm thủ tục trong tư liệu",
               "source": "TQ6",
               "pdf": 64,
               "bbox": [
@@ -180,9 +180,67 @@
           "source": "TQ6, tr. 68–69"
         },
         {
+          "id": "mau-phieu-dich-vu",
+          "type": "table",
+          "head": [
+            "Thông tin cần tìm",
+            "Kết quả tra cứu"
+          ],
+          "rows": [
+            [
+              "Tên thủ tục",
+              "…"
+            ],
+            [
+              "Cơ quan giải quyết",
+              "…"
+            ],
+            [
+              "Hồ sơ",
+              "…"
+            ],
+            [
+              "Cách nộp và nhận kết quả",
+              "…"
+            ],
+            [
+              "Nguồn và ngày tra cứu",
+              "…"
+            ]
+          ],
+          "source": "Hoạt động từ TQ6, tr. 68–69, dùng thông tin công bố hiện hành"
+        },
+        {
           "id": "bon-tinh-huong",
           "type": "question",
-          "text": "Thảo luận bốn tình huống tr. 70: bò đi lạc cần báo và phối hợp trả người có quyền; xác nhận sơ yếu lí lịch cần làm rõ là chứng thực chữ kí hay xác nhận nội dung; nghĩa vụ quân sự phải theo quyết định hợp pháp, điều kiện hoãn, miễn cần căn cứ, không tự trốn tránh; phòng chống thiên tai có vai trò quyết định, giám sát và tổ chức thực hiện của các cơ quan, không đơn giản phủ nhận mọi vai trò của HĐND.",
+          "text": "Chia nhóm thảo luận bốn tình huống. Với mỗi tình huống, nêu việc cần làm, cơ quan có thể liên hệ và thông tin cần kiểm chứng theo quy định hiện hành.",
+          "source": "TQ6, tr. 70"
+        },
+        {
+          "id": "bon-tinh-huong-cong-dan",
+          "type": "table",
+          "head": [
+            "Tình huống",
+            "Cách xử lí và căn cứ cần tìm"
+          ],
+          "rows": [
+            [
+              "Một người nhốt bò đi lạc vào chuồng và chưa báo cho ai.",
+              "…"
+            ],
+            [
+              "Hai bạn tranh luận nên liên hệ ban giám hiệu hay cơ quan có thẩm quyền để làm thủ tục liên quan đến sơ yếu lí lịch.",
+              "…"
+            ],
+            [
+              "Một gia đình nhận giấy gọi liên quan đến nghĩa vụ quân sự và muốn biết điều kiện hoãn, miễn.",
+              "…"
+            ],
+            [
+              "Hai bạn tranh luận HĐND hay UBND có nhiệm vụ đối với công tác phòng, chống thiên tai.",
+              "…"
+            ]
+          ],
           "source": "TQ6, tr. 70"
         }
       ]
@@ -198,6 +256,25 @@
           "type": "question",
           "text": "Ghi việc gia đình đã giải quyết và cơ quan tương ứng; phỏng vấn người lớn về điều thuận tiện, điều chưa rõ khi liên hệ chính quyền, không thu hoặc công khai giấy tờ cá nhân của người khác.",
           "source": "TQ6, tr. 69–70"
+        },
+        {
+          "id": "phieu-viec-co-quan",
+          "type": "table",
+          "head": [
+            "Việc đã từng giải quyết",
+            "Cơ quan giải quyết"
+          ],
+          "rows": [
+            [
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…"
+            ]
+          ],
+          "source": "TQ6, tr. 69"
         }
       ]
     }

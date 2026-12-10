@@ -115,7 +115,7 @@
           "items": [
             {
               "path": "assets/tq7-20-1.svg",
-              "caption": "Hiện vật tìm thấy tại di tích Thành nhà Bầu",
+              "caption": "Hình 3.1. Gạch vồ xây thành trong nhóm hiện vật ở Thành nhà Bầu",
               "source": "TQ7",
               "pdf": 20,
               "bbox": [
@@ -128,7 +128,7 @@
             },
             {
               "path": "assets/tq7-21-1.svg",
-              "caption": "Đạn đá tại di tích Thành nhà Bầu",
+              "caption": "Hình 3.2. Đạn đá",
               "source": "TQ7",
               "pdf": 21,
               "bbox": [
@@ -141,7 +141,7 @@
             },
             {
               "path": "assets/tq7-21-2.svg",
-              "caption": "Súng thần công trong tư liệu",
+              "caption": "Hình 3.3. Súng thần công",
               "source": "TQ7",
               "pdf": 21,
               "bbox": [
@@ -179,7 +179,7 @@
           "items": [
             {
               "path": "assets/hg7-7-1.svg",
-              "caption": "Đồ gốm thời Lê trong tư liệu Bảo tàng tỉnh Hà Giang",
+              "caption": "Hình 1. Đồ gốm thời Lê tìm thấy tại Minh Ngọc, huyện Bắc Mê theo địa danh trong sách (Bảo tàng tỉnh Hà Giang)",
               "source": "HG7",
               "pdf": 7,
               "bbox": [
@@ -201,8 +201,40 @@
         {
           "id": "doc-kinh-te",
           "type": "question",
-          "text": "Đọc Tư liệu 1 và đoạn dẫn Đại Việt sử kí toàn thư về giao thương năm 1012 trong hồ sơ nguồn. Tìm dấu hiệu sản xuất, trao đổi; phân biệt điều người viết ghi nhận với suy luận của em. Hoàn thành bảng nông nghiệp – thủ công nghiệp – thương nghiệp – xã hội, có trang dẫn và điều chưa chắc.",
+          "text": "Đọc Tư liệu 1 ở HG7 trang 7: tìm từ, cụm từ về sản xuất lúa, sản vật và chợ. Đọc đoạn TQ7 trang 22 trích Đại Việt sử kí toàn thư: xác định năm, bến Kim Hoa, châu Vị Long và mục đích trao đổi được văn bản ghi. Từ hai tư liệu, nhận xét sự khác nhau về hoạt động được mô tả và thời điểm ghi chép.",
           "source": "HG7, tr. 7,10; TQ7, tr. 21–22,25"
+        },
+        {
+          "id": "phieu-kinh-te-xa-hoi",
+          "type": "table",
+          "head": [
+            "Lĩnh vực",
+            "Dẫn chứng",
+            "Tài liệu và trang"
+          ],
+          "rows": [
+            [
+              "Nông nghiệp",
+              "…",
+              "…"
+            ],
+            [
+              "Thủ công nghiệp",
+              "…",
+              "…"
+            ],
+            [
+              "Thương nghiệp",
+              "…",
+              "…"
+            ],
+            [
+              "Xã hội",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "HG7, tr. 6–7; TQ7, tr. 21–22"
         },
         {
           "id": "ton-giao",
@@ -217,7 +249,7 @@
           "items": [
             {
               "path": "assets/hg7-8-1.svg",
-              "caption": "Ngói ống gắn lá đề ở Hoàng thành Thăng Long – hiện vật đối chiếu",
+              "caption": "Hình 2. Ngói ống gắn lá đề ở Hoàng thành Thăng Long, hiện vật để đối chiếu (Viện Nghiên cứu Kinh thành)",
               "source": "HG7",
               "pdf": 8,
               "bbox": [
@@ -230,7 +262,7 @@
             },
             {
               "path": "assets/hg7-8-2.svg",
-              "caption": "Ngói lá đề tìm thấy tại chùa Nậm Dầu",
+              "caption": "Hình 3. Ngói lá đề tìm thấy ở chùa Nậm Dầu thời Lý, theo chú thích bản gốc (Bảo tàng tỉnh Hà Giang)",
               "source": "HG7",
               "pdf": 8,
               "bbox": [
@@ -243,7 +275,7 @@
             },
             {
               "path": "assets/hg7-8-3.svg",
-              "caption": "Bia đá chùa Sùng Khánh",
+              "caption": "Hình 4. Bia đá chùa Sùng Khánh (ảnh Nguyễn Quang Chung)",
               "source": "HG7",
               "pdf": 8,
               "bbox": [
@@ -385,7 +417,7 @@
         {
           "id": "doc-khang-chien",
           "type": "question",
-          "text": "Đọc Tư liệu 2, 3 ở HG7 và phần chống ngoại xâm ở TQ7. Nêu đóng góp theo từng cuộc kháng chiến; vì sao rút quân bảo toàn lực lượng và ngăn viện binh có ý nghĩa? Giải thích sự hưởng ứng chủ trương nhà Lý, có dẫn chứng.",
+          "text": "Đọc Tư liệu 2 ở HG7 trang 9 để giải thích cách rút quân bảo toàn lực lượng. Đọc Tư liệu 3 ở trang 10, trích Bình Ngô đại cáo của Nguyễn Trãi, và giải thích vì sao chặn cánh viện binh ở Lê Hoa có ý nghĩa đối với khởi nghĩa Lam Sơn. Từ TQ7 trang 24–25, nêu việc cư dân địa phương đã tham gia trong từng cuộc kháng chiến chống Tống và Nguyên.",
           "source": "HG7, tr. 9–10; TQ7, tr. 24–25"
         }
       ]
@@ -401,6 +433,29 @@
           "type": "question",
           "text": "Lập bảng chính trị – kinh tế, xã hội – văn hoá, kèm mốc thời gian, hiện vật hoặc tư liệu minh chứng. Tách chi tiết thống nhất, bổ sung riêng và điểm còn cần kiểm tra của hai sách.",
           "source": "HG7, tr. 10; TQ7, tr. 25"
+        },
+        {
+          "id": "phieu-thanh-tuu-trung-dai",
+          "type": "table",
+          "head": [
+            "Lĩnh vực",
+            "Thành tựu và dẫn chứng"
+          ],
+          "rows": [
+            [
+              "Chính trị",
+              "…"
+            ],
+            [
+              "Kinh tế",
+              "…"
+            ],
+            [
+              "Văn hoá",
+              "…"
+            ]
+          ],
+          "source": "TQ7, tr. 25"
         },
         {
           "id": "cam-nghi",
@@ -419,8 +474,14 @@
         {
           "id": "gioi-thieu-di-san",
           "type": "question",
-          "text": "Sưu tầm, giới thiệu một di sản thuộc giai đoạn bài học: tên, niên đại theo nguồn, đặc điểm, giá trị, việc bảo tồn; ảnh có tác giả hoặc xuất xứ. Có thể làm bài thuyết minh ngắn về Then theo yêu cầu sách, nhưng không đồng nhất hiện trạng thực hành với chứng cứ trung đại.",
+          "text": "Giới thiệu một di sản của Tuyên Quang thuộc giai đoạn bài học. Nêu tên, niên đại có nguồn, đặc điểm, giá trị và việc bảo tồn. Ghi xuất xứ ảnh hoặc hiện vật.",
           "source": "TQ7, tr. 25"
+        },
+        {
+          "id": "thuyet-minh-then",
+          "type": "question",
+          "text": "Viết bài thuyết minh ngắn về thực hành Then của người Tày, Nùng, Thái. Dùng hình lớp học Then để nhận xét việc truyền dạy; nếu dùng mốc ghi danh hoặc ảnh hiện nay, ghi rõ nguồn và thời điểm.",
+          "source": "TQ7, tr. 23, 25"
         }
       ]
     }

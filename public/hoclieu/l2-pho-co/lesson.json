@@ -244,6 +244,23 @@
           "type": "question",
           "text": "Tìm hiểu một di tích ở địa phương: tên, địa điểm và điều em ấn tượng nhất.",
           "source": "HG2, hoạt động 6, tr. 17"
+        },
+        {
+          "id": "phieu-di-tich-dia-phuong",
+          "type": "table",
+          "head": [
+            "Tên di tích",
+            "Địa chỉ hiện nay",
+            "Điều em ấn tượng nhất"
+          ],
+          "rows": [
+            [
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "HG2, tr. 17"
         }
       ],
       "collapsible": true

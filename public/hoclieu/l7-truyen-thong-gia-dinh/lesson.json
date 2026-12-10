@@ -73,7 +73,7 @@
           "items": [
             {
               "path": "assets/hg7-63-1.svg",
-              "caption": "Vận động xây dựng nếp sống văn minh – nguồn Báo Hà Giang",
+              "caption": "Hình 1. Vận động các gia đình ở Lao Chải xây dựng nếp sống văn minh (Báo Hà Giang)",
               "source": "HG7",
               "pdf": 63,
               "bbox": [
@@ -86,7 +86,7 @@
             },
             {
               "path": "assets/hg7-63-2.svg",
-              "caption": "Người có uy tín vận động đến trường – ảnh Vũ Ngọc Hải",
+              "caption": "Hình 2. Ông Hầu Phú Sình vận động gia đình cho con em đến trường (ảnh Vũ Ngọc Hà)",
               "source": "HG7",
               "pdf": 63,
               "bbox": [
@@ -99,7 +99,7 @@
             },
             {
               "path": "assets/hg7-63-3.svg",
-              "caption": "Phổ biến pháp luật tại chợ phiên – nguồn Báo Hà Giang",
+              "caption": "Hình 3. Bộ đội biên phòng tuyên truyền pháp luật tại chợ phiên Pác Ngàm, Thàng Tín (Báo Hà Giang)",
               "source": "HG7",
               "pdf": 63,
               "bbox": [
@@ -112,7 +112,7 @@
             },
             {
               "path": "assets/hg7-63-4.svg",
-              "caption": "Khuyến học trong dòng họ – nguồn Báo Hà Giang",
+              "caption": "Hình 4. Dòng họ Hoàng Nguyễn ở Hoàng Su Phì gìn giữ truyền thống hiếu học (Báo Hà Giang)",
               "source": "HG7",
               "pdf": 63,
               "bbox": [
@@ -154,13 +154,13 @@
         {
           "id": "hoa",
           "type": "question",
-          "text": "Trong tình huống nguồn, Hoa vừa học văn hoá vừa học thêu, may, mong giới thiệu sản phẩm truyền thống. Nêu truyền thống gia đình, mong muốn, việc Hoa có thể làm để học và giới thiệu đúng nguồn; không coi tình huống là điều tra xác nhận nghề của mọi gia đình tại địa danh nêu trong sách.",
+          "text": "Gia đình Hoa trong tình huống có nghề dệt thổ cẩm truyền thống của người Lô Lô. Hoa vừa học văn hoá, vừa học thêu, may và muốn giới thiệu trang phục với các hoạ tiết hình tam giác, hình vuông. Hoa có thể chọn việc gì để tiếp tục học nghề và giới thiệu sản phẩm?",
           "source": "HG7, tr. 64"
         },
         {
           "id": "nguyen-quyen",
           "type": "p",
-          "text": "Nguồn kể dòng họ Nguyễn Quyền tại Xuân Giang tổ chức hội đồng, ban liên lạc, quy chế và khuyến học; gặp mặt, khen thưởng vào 15 tháng Giêng. Mốc năm 2018 nêu trên 80% gia đình học tập; khoảng “10 năm trở lại” được nguồn nói có 145 người bằng đại học, 3 người đang học thạc sĩ. Khoảng tương đối này chưa xác định chắc năm đầu–cuối nên không dùng làm hiện trạng hay bài tính.",
+          "text": "Nguồn kể dòng họ Nguyễn Quyền tại Xuân Giang tổ chức hội đồng, ban liên lạc, quy chế và khuyến học; gặp mặt, khen thưởng vào 15 tháng Giêng. Mốc năm 2018 nêu trên 80% gia đình được công nhận là Gia đình học tập; khoảng “10 năm trở lại” được nguồn nói có 145 người bằng đại học, 3 người đang học thạc sĩ. Khoảng tương đối này chưa xác định chắc năm đầu–cuối nên không dùng làm hiện trạng hay bài tính.",
           "source": "HG7, tr. 64–65"
         },
         {
@@ -181,6 +181,37 @@
           "id": "phong-van",
           "type": "question",
           "text": "Hỏi người lớn tuổi hoặc người có uy tín về một gia đình, dòng họ; xin phép ghi lời kể, ảnh. Bài giới thiệu gồm tên, địa bàn ở mức cần thiết, truyền thống và việc làm, nguồn, thời gian. Không công khai địa chỉ riêng, thông tin nhạy cảm hay phả hệ khi chưa được đồng ý.",
+          "source": "HG7, tr. 65"
+        },
+        {
+          "id": "phieu-phong-van-truyen-thong",
+          "type": "table",
+          "head": [
+            "Thông tin",
+            "Ghi chép được phép chia sẻ"
+          ],
+          "rows": [
+            [
+              "Tên gia đình hoặc dòng họ",
+              "…"
+            ],
+            [
+              "Địa bàn khái quát",
+              "…"
+            ],
+            [
+              "Truyền thống tiêu biểu",
+              "…"
+            ],
+            [
+              "Việc làm minh hoạ",
+              "…"
+            ],
+            [
+              "Lời kể hoặc ảnh, nguồn và ngày ghi",
+              "…"
+            ]
+          ],
           "source": "HG7, tr. 65"
         }
       ]

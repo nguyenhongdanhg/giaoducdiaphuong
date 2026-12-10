@@ -40,7 +40,42 @@
         {
           "id": "khoi-dong",
           "type": "question",
-          "text": "Hoàn thành ô chữ ở trang 5 trong sách đối chiếu bằng các câu quen thuộc về anh em, đoàn kết, học ăn nói, chị em, kiên trì và tôn sư. Giải thích một câu em biết.",
+          "text": "Mở ô chữ ở trang 5 trong Nguồn đối chiếu. Điền sáu từ còn thiếu vào các hàng ngang, rồi đọc các chữ nằm trong ô tô màu để giải từ khóa.",
+          "source": "HG5, tr. 5"
+        },
+        {
+          "id": "goi-y-o-chu",
+          "type": "table",
+          "head": [
+            "Hàng",
+            "Câu gợi ý"
+          ],
+          "rows": [
+            [
+              "1",
+              "Anh … em hòa, là nhà có phúc."
+            ],
+            [
+              "2",
+              "Một cây làm chẳng nên non / Ba cây … lại nên hòn núi cao."
+            ],
+            [
+              "3",
+              "… ăn … nói … gói … mở."
+            ],
+            [
+              "4",
+              "Chị … em nâng."
+            ],
+            [
+              "5",
+              "Có … mài sắt, có ngày nên kim."
+            ],
+            [
+              "6",
+              "Một … cũng là thầy, nửa … cũng là thầy."
+            ]
+          ],
           "source": "HG5, tr. 5"
         }
       ]
@@ -87,21 +122,55 @@
           "id": "chum-tuc-ngu",
           "type": "table",
           "head": [
-            "Mảng nội dung",
-            "Ví dụ và ý nghĩa trong nguồn"
+            "Câu số",
+            "Câu tục ngữ",
+            "Cộng đồng lưu truyền"
           ],
           "rows": [
             [
-              "Thiên nhiên",
-              "Các câu Tày – Nùng, Mông nói về sấm, quầng Mặt Trời, hướng gió và mưa nắng. Đây là kinh nghiệm dân gian, không thay bản tin dự báo."
+              "1",
+              "Trời sấm trước thì không mưa.",
+              "Tày – Nùng"
             ],
             [
-              "Lao động",
-              "Người Mông đề cao đôi tay lao động; câu Tày – Nùng nói về cày ruộng tháng Chạp; câu Lô Lô nhắc biết ăn, biết nói thì phải biết làm. Không dùng lịch canh tác trong tục ngữ làm lịch chung cho mọi nơi hiện nay."
+              "2",
+              "Muốn ăn đủ nhờ có hai tay / Muốn ăn no nhờ hai tay mà có.",
+              "Mông"
             ],
             [
-              "Ứng xử",
-              "Người Mông khuyên nghĩ trước khi nói, giữ lễ phép; người Tày – Nùng đề cao lối sống hiền lành."
+              "3",
+              "Nghĩ trước, nói sau.",
+              "Mông"
+            ],
+            [
+              "4",
+              "Ruộng cày tháng Chạp, thóc gánh gãy đòn.",
+              "Tày – Nùng"
+            ],
+            [
+              "5",
+              "Biết ăn, biết nói thì phải biết làm.",
+              "Lô Lô"
+            ],
+            [
+              "6",
+              "Vòng (quầng) gần (Mặt Trời) thì chóng mưa / Vòng (quầng) xa (Mặt Trời) thì còn nắng.",
+              "Mông"
+            ],
+            [
+              "7",
+              "Ở hiền gặp điều tốt đẹp.",
+              "Tày – Nùng"
+            ],
+            [
+              "8",
+              "Gió phương bắc thì mưa / Gió phương đông thì nắng.",
+              "Tày – Nùng"
+            ],
+            [
+              "9",
+              "Người không lễ phép thì trời cũng ghét.",
+              "Mông"
             ]
           ],
           "source": "HG5, tr. 7–8"
@@ -109,7 +178,7 @@
         {
           "id": "phan-loai",
           "type": "question",
-          "text": "Đọc đủ chín câu ở tr. 7–8 trong sách đối chiếu, xếp vào ba nhóm thời tiết, lao động sản xuất và ứng xử; nêu căn cứ. Một câu có thể gợi thêm ý nghĩa nào?",
+          "text": "Xếp số của chín câu tục ngữ vào ba nhóm: thời tiết; lao động, sản xuất; ứng xử. Giải thích nghĩa của từng câu. Các câu về thời tiết phản ánh kinh nghiệm dân gian và cần được đối chiếu với bản tin dự báo khi ra quyết định.",
           "source": "HG5, tr. 7–9"
         },
         {
@@ -133,9 +202,26 @@
       "color": "violet",
       "blocks": [
         {
+          "id": "phieu-phan-loai",
+          "type": "table",
+          "head": [
+            "Thời tiết",
+            "Lao động, sản xuất",
+            "Ứng xử"
+          ],
+          "rows": [
+            [
+              "Câu số …",
+              "Câu số …",
+              "Câu số …"
+            ]
+          ],
+          "source": "HG5, tr. 9"
+        },
+        {
           "id": "ghep-y",
           "type": "question",
-          "text": "Ghép bốn câu ở tr. 10 với lời khuyên tương ứng: suy nghĩ trước khi nói; cố gắng học tập vì tương lai; lao động mới có của cải; đoàn kết mới làm nên việc. Đặt một câu có sử dụng “Nghĩ trước, nói sau”.",
+          "text": "Ghép bốn câu với lời khuyên ở phần Luyện tập. Sau đó đặt một câu có sử dụng tục ngữ “Nghĩ trước, nói sau”.",
           "source": "HG5, tr. 10"
         },
         {
@@ -169,7 +255,7 @@
         {
           "id": "suu-tam",
           "type": "question",
-          "text": "Sưu tầm tục ngữ ở gia đình hoặc cộng đồng, ghi người cung cấp và giải thích hoàn cảnh sử dụng. Đọc thêm hai câu Cao Lao, Tày – Nùng ở tr. 11, trao đổi về nghĩa của tình thân.",
+          "text": "Sưu tầm tục ngữ ở gia đình hoặc cộng đồng, ghi người cung cấp và giải thích hoàn cảnh sử dụng. Đọc thêm hai câu Cờ Lao, Tày – Nùng ở tr. 11, trao đổi về nghĩa của tình thân.",
           "source": "HG5, tr. 11"
         },
         {
@@ -198,18 +284,45 @@
     {
       "id": "quiz-ngai-lao-dong",
       "type": "multiple",
-      "q": "Câu tục ngữ phê bình người ngại nắng, ngại bùn gợi lời khuyên nào?",
+      "q": "“Ăn muốn ăn, mặc muốn mặc / Làm nương sợ nắng, làm ruộng sợ bùn.” Chọn các cách hiểu phù hợp.",
       "options": [
-        "Chăm chỉ lao động",
-        "Phê bình lười biếng",
-        "Muốn có của cải chỉ cần chờ đợi"
+        "Khuyên chăm chỉ lao động mới có ăn, có mặc.",
+        "Khen ngợi người chăm chỉ lao động.",
+        "Chế giễu người muốn ăn ngon, mặc đẹp.",
+        "Khuyên đoàn kết mới có ăn, có mặc.",
+        "Phê bình người muốn hưởng thành quả mà ngại lao động."
       ],
       "answer": [
         0,
-        1
+        4
       ],
       "source": "HG5, tr. 9",
-      "explain": "Cần lao động để có thành quả; không khuyến khích thụ động."
+      "explain": "Câu nói khuyên chăm chỉ và phê bình thái độ muốn hưởng thành quả nhưng ngại lao động."
+    },
+    {
+      "id": "quiz-ghep-bon-cau",
+      "type": "match",
+      "q": "Ghép câu tục ngữ với lời khuyên phù hợp.",
+      "items": [
+        "Lỡ bước còn được lùi / Lỡ lời không sao sửa.",
+        "Cố gắng học hành, đời sau không khổ.",
+        "Của cải ở dưới đất / Biết làm, ăn không hết.",
+        "Một chân đứng không vững / Một tay vỗ không vang."
+      ],
+      "choices": [
+        "Chăm chỉ lao động",
+        "Đoàn kết",
+        "Suy nghĩ kỹ trước khi nói",
+        "Cố gắng học tập"
+      ],
+      "answer": [
+        "2",
+        "3",
+        "0",
+        "1"
+      ],
+      "source": "HG5, tr. 10",
+      "explain": "Bốn lời khuyên theo thứ tự là suy nghĩ trước khi nói, học tập, lao động và đoàn kết."
     }
   ],
   "assignment": {
@@ -266,6 +379,30 @@
       "unit": "HG5.1",
       "source_activity": "HG5, tr. 11 · Chọn một câu đã học hoặc sưu tầm, viết đoạn văn hay hội thoại có tình huống giao",
       "target": "van-dung-loi-khuyen",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.1",
+      "source_activity": "HG5, tr. 5 · Ô chữ sáu hàng và câu gợi ý",
+      "target": "goi-y-o-chu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.1",
+      "source_activity": "HG5, tr. 7–8 · Đủ chín câu với tên cộng đồng",
+      "target": "chum-tuc-ngu",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.1",
+      "source_activity": "HG5, tr. 9 · Phiếu ba nhóm và năm phương án lựa chọn",
+      "target": "phieu-phan-loai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.1",
+      "source_activity": "HG5, tr. 10 · Ghép đủ bốn câu và lời khuyên",
+      "target": "quiz-ghep-bon-cau",
       "treatment": "adapted_with_source_scope"
     }
   ],

@@ -160,7 +160,26 @@
         {
           "id": "tinh-huong-ong-a",
           "type": "question",
-          "text": "Ông A phụ trách chuyển đổi đất nhưng cho chặt 5.200 m² rừng khi chưa có quyết định. Thảo luận vì sao nhiệm vụ được giao không tự cho phép thực hiện trái thẩm quyền; cần kiểm tra hành vi và căn cứ pháp luật. Không kết luận hình phạt chỉ từ diện tích trong tình huống: còn phải biết loại rừng, chủ thể, lỗi, hậu quả và quy định áp dụng.",
+          "text": "Ông A được giao phụ trách việc chuyển đổi đất lâm nghiệp sang đất nông nghiệp. Ông cho chặt 5.200 m² rừng khi chưa có quyết định chuyển mục đích sử dụng rừng của UBND tỉnh. Nhóm em hãy xem xét căn cứ của hai nhận định dưới đây và nêu thông tin cần biết thêm.",
+          "source": "HG6, tr. 72–73"
+        },
+        {
+          "id": "hai-nhan-dinh-tinh-huong",
+          "type": "table",
+          "head": [
+            "Nhận định trong tình huống",
+            "Em cần kiểm tra điều gì?"
+          ],
+          "rows": [
+            [
+              "Ý kiến 1: Ông A làm nhiệm vụ được giao nên chỉ bị kỉ luật.",
+              "…"
+            ],
+            [
+              "Ý kiến 2: Ông A có thể bị truy cứu trách nhiệm hình sự vì lợi dụng chức vụ, quyền hạn để phá rừng.",
+              "…"
+            ]
+          ],
           "source": "HG6, tr. 72–73"
         },
         {
@@ -173,10 +192,10 @@
           "id": "can-cu-bao-ve-rung",
           "type": "updated_evidence",
           "title": "Căn cứ đối chiếu tình huống",
-          "text": "Điều 9 Luật Lâm nghiệp số 16/2017/QH14 quy định các hành vi bị nghiêm cấm trong hoạt động lâm nghiệp, gồm phá rừng và khai thác rừng trái pháp luật. Tội hủy hoại rừng được quy định tại Điều 243 Bộ luật Hình sự, đã được sửa đổi, bổ sung bởi Luật số 86/2025/QH15. Học sinh dùng các thông tin đã cho để đặt câu hỏi cần xác minh trước khi đánh giá.",
-          "source_name": "Quốc hội, Luật số 86/2025/QH15",
-          "source_url": "https://vanban.chinhphu.vn/?classid=1&docid=214583&orggroupid=1&pageid=27160",
-          "checked_at": "2026-12-07"
+          "text": "Điều 9 Luật Lâm nghiệp số 16/2017/QH14 cấm phá rừng và khai thác rừng trái pháp luật. Khoản 15 Điều 1 Luật số 86/2025/QH15 sửa đổi các khoản 1, 4 và 5 Điều 243 Bộ luật Hình sự về tội hủy hoại rừng. Luật có hiệu lực từ ngày 1/7/2025 và có quy định chuyển tiếp. Dùng căn cứ này để đặt câu hỏi về loại rừng, thời điểm, hành vi và phạm vi thiệt hại trước khi đánh giá.",
+          "source_name": "Quốc hội, Luật 86/2025/QH15 ngày 25/6/2025, khoản 15 Điều 1 và Điều 3–4",
+          "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/86qh.signed.pdf",
+          "checked_at": "2026-12-10"
         }
       ]
     },
@@ -189,7 +208,35 @@
         {
           "id": "ke-hoach",
           "type": "question",
-          "text": "Sưu tầm ảnh việc nên, không nên ở địa phương, ghi nguồn và thời điểm. Chọn một việc: kiểm tra khoá vòi, giữ đồ dùng lớp, báo cơ sở vật chất hỏng, tuyên truyền không xả rác; lập mục tiêu, phân công, thời hạn, cách ghi kết quả.",
+          "text": "Sưu tầm ảnh hành động nên và không nên khi sử dụng tài sản chung ở địa phương. Ghi nguồn, thời điểm và giải thích tác động của mỗi việc.",
+          "source": "HG6, tr. 73"
+        },
+        {
+          "id": "phieu-bao-ve-tai-san",
+          "type": "table",
+          "head": [
+            "Mục tiêu",
+            "Việc cần làm",
+            "Người phối hợp",
+            "Thời hạn",
+            "Cách ghi kết quả"
+          ],
+          "rows": [
+            [
+              "…",
+              "…",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
           "source": "HG6, tr. 73"
         }
       ]

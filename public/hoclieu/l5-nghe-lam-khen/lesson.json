@@ -101,7 +101,7 @@
           "items": [
             {
               "path": "assets/hg5-44-1.svg",
-              "caption": "Dụng cụ chế tác khèn",
+              "caption": "Hình 7.3. Dụng cụ làm khèn",
               "source": "HG5",
               "pdf": 44,
               "bbox": [
@@ -114,7 +114,7 @@
             },
             {
               "path": "assets/hg5-44-2.svg",
-              "caption": "Chọn gỗ làm khèn",
+              "caption": "Hình 7.4. Làm bầu khèn",
               "source": "HG5",
               "pdf": 44,
               "bbox": [
@@ -161,7 +161,7 @@
           "items": [
             {
               "path": "assets/hg5-45-1.svg",
-              "caption": "Làm thân khèn",
+              "caption": "Hình 7.5. Làm thân ruột khèn",
               "source": "HG5",
               "pdf": 45,
               "bbox": [
@@ -174,7 +174,7 @@
             },
             {
               "path": "assets/hg5-45-2.svg",
-              "caption": "Tạo lỗ thoát âm",
+              "caption": "Hình 7.6. Khoét lỗ tạo âm thanh",
               "source": "HG5",
               "pdf": 45,
               "bbox": [
@@ -187,7 +187,7 @@
             },
             {
               "path": "assets/hg5-45-3.svg",
-              "caption": "Làm đai khèn",
+              "caption": "Hình 7.7. Cắt vỏ cây đào già làm dây",
               "source": "HG5",
               "pdf": 45,
               "bbox": [
@@ -200,7 +200,7 @@
             },
             {
               "path": "assets/hg5-46-1.svg",
-              "caption": "Chế tác lá khèn",
+              "caption": "Hình 7.8. Chế tác lam khèn",
               "source": "HG5",
               "pdf": 46,
               "bbox": [
@@ -213,7 +213,7 @@
             },
             {
               "path": "assets/hg5-46-2.svg",
-              "caption": "Các bộ phận thân và ống khèn",
+              "caption": "Hình 7.9. Thân và ống khèn đã làm xong",
               "source": "HG5",
               "pdf": 46,
               "bbox": [
@@ -236,6 +236,29 @@
           "id": "gia-tri",
           "type": "p",
           "text": "Nghề lưu giữ tri thức, thẩm mĩ, âm nhạc và bản sắc; tạo việc làm, thu nhập và sản phẩm giới thiệu địa phương. Việc truyền nghề, giao lưu và giáo dục giúp cộng đồng gắn kết, phát huy văn hoá. Những cơ hội thị trường được nguồn nêu là tiềm năng, không phải doanh số hay kết quả xuất khẩu đã cập nhật.",
+          "source": "HG5, tr. 47"
+        },
+        {
+          "id": "so-do-gia-tri-khen",
+          "type": "table",
+          "head": [
+            "Nhóm giá trị",
+            "Nội dung để tìm ví dụ minh hoạ"
+          ],
+          "rows": [
+            [
+              "Văn hoá",
+              "Truyền bí quyết nghề; gìn giữ âm nhạc, phong tục và tín ngưỡng."
+            ],
+            [
+              "Kinh tế",
+              "Việc làm, thu nhập, phát triển thương hiệu; sách nêu xuất khẩu như một hướng phát triển."
+            ],
+            [
+              "Xã hội",
+              "Gắn kết cộng đồng, giao lưu văn hoá, giáo dục tình yêu quê hương."
+            ]
+          ],
           "source": "HG5, tr. 47"
         },
         {

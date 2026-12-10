@@ -89,7 +89,7 @@
             ],
             [
               "Bánh tam giác mạch",
-              "Hạt làm bột, chế biến thành bánh mềm hoặc các dạng sản phẩm khác."
+              "Hạt tam giác mạch phơi khô được xay thành bột, trộn nước, đúc bánh rồi hấp. Sách còn mô tả một cách nướng bánh đã hấp để tạo thêm hương vị."
             ]
           ],
           "source": "HG6, tr. 42–45"
@@ -101,7 +101,7 @@
           "items": [
             {
               "path": "assets/hg6-42-1.svg",
-              "caption": "Cơm lam Bắc Mê",
+              "caption": "Hình 1. Cơm lam Bắc Mê",
               "source": "HG6",
               "pdf": 42,
               "bbox": [
@@ -114,7 +114,7 @@
             },
             {
               "path": "assets/hg6-43-2.svg",
-              "caption": "Thắng cố của người Mông trong tư liệu",
+              "caption": "Hình 3. Thắng cố của người Mông ở Đồng Văn",
               "source": "HG6",
               "pdf": 43,
               "bbox": [
@@ -127,7 +127,7 @@
             },
             {
               "path": "assets/hg6-44-1.svg",
-              "caption": "Thịt trâu gác bếp",
+              "caption": "Hình 4. Thịt trâu gác bếp",
               "source": "HG6",
               "pdf": 44,
               "bbox": [
@@ -140,7 +140,7 @@
             },
             {
               "path": "assets/hg6-44-2.svg",
-              "caption": "Thắng dền",
+              "caption": "Hình 5. Bánh thắng dền",
               "source": "HG6",
               "pdf": 44,
               "bbox": [
@@ -153,7 +153,7 @@
             },
             {
               "path": "assets/hg6-45-1.svg",
-              "caption": "Sơ đồ chế biến bánh tam giác mạch trong sách",
+              "caption": "Ba ảnh minh hoạ làm bánh tam giác mạch",
               "source": "HG6",
               "pdf": 45,
               "bbox": [
@@ -179,7 +179,7 @@
           "items": [
             {
               "path": "assets/hg6-43-1.svg",
-              "caption": "Cháo ấu tẩu – tư liệu văn hoá",
+              "caption": "Hình 2. Cháo ấu tẩu trong tư liệu ẩm thực",
               "source": "HG6",
               "pdf": 43,
               "bbox": [
@@ -218,7 +218,42 @@
         {
           "id": "bang-mon-an",
           "type": "question",
-          "text": "Lập bảng tên – nguyên liệu – cách chế biến được nguồn mô tả – đặc trưng, phân biệt mô tả văn hoá với chỉ dẫn bếp. Kể thêm món ở nơi em sống.",
+          "text": "Điền bảng món ăn, nguyên liệu, cách chế biến được mô tả và đặc trưng. Kể thêm món ở nơi em sống.",
+          "source": "HG6, tr. 45–46"
+        },
+        {
+          "id": "phieu-thong-ke-mon",
+          "type": "table",
+          "head": [
+            "STT",
+            "Tên món ăn",
+            "Nguyên liệu",
+            "Cách chế biến",
+            "Đặc trưng"
+          ],
+          "rows": [
+            [
+              "1",
+              "…",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "2",
+              "…",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "3",
+              "…",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
           "source": "HG6, tr. 45–46"
         }
       ]

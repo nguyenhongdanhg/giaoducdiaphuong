@@ -92,7 +92,7 @@
         {
           "id": "gieng-tanh",
           "type": "p",
-          "text": "Lễ hội đình Giếng Tanh gắn với cộng đồng Cao Lan, ngày mồng 10 tháng Giêng âm lịch theo lịch truyền thống. Nguồn kể các vị được thờ qua truyền thuyết khai phá, bảo hộ và nghề nông. Phần lễ bày tỏ tri ân, cầu thuận hoà; phần hội có Sình ca, múa Chuông, giao lưu, trò chơi. Tìm hiểu tín ngưỡng không có nghĩa học sinh phải thực hành nghi lễ.",
+          "text": "Lễ hội đình Giếng Tanh gắn với cộng đồng Cao Lan, theo lịch truyền thống vào mồng 10 tháng Giêng âm lịch. Tư liệu nêu hai vị được thờ là Ngọc Sơn quân linh ứng đại vương và Nghiêm Sơn trung chính lệnh ứng đại vương, cùng Quốc mẫu Thiểm Hoa công chúa và các vị gắn với nghề nông. Bà Lương Thị Hai được tưởng nhớ qua chuyện cung cấp nước cho nghĩa quân. Phần lễ có tế, dâng hương, dâng sản vật, tri ân và cầu mùa. Phần hội có hát Sình ca, múa Chuông, giao lưu văn nghệ và trò chơi.",
           "source": "TQ6, tr. 7–8"
         },
         {
@@ -166,14 +166,39 @@
         {
           "id": "ki-luc-va-lich",
           "type": "source_note",
-          "text": "Các ghi nhận kỉ lục năm 2012, 2013 và kích thước mô hình trong TQ6 tr. 9 là thông tin lịch sử nguồn; không tự coi là kỉ lục hiện nay hoặc gọi là kỉ lục Guinness thế giới. Lịch hoạt động thường gắn tháng 8 âm lịch, cần tra lịch tổ chức mới.",
+          "text": "Theo tư liệu, năm 2012 lễ hội được ghi nhận có nhiều mô hình lớn, năm 2013 được ghi nhận mâm cỗ Trung thu lớn. Đây là các ghi nhận tại Việt Nam ở thời điểm đó. Mùa lễ hội gắn với tháng 8 âm lịch.",
           "source": "TQ6, tr. 9"
         },
         {
           "id": "doc-hieu",
           "type": "question",
-          "text": "Nêu các loại hình, so sánh hai lễ hội theo thời gian, địa điểm, hoạt động; nguồn gốc Thành Tuyên khác Giếng Tanh ở điểm nào? Trình bày ý nghĩa tinh thần, đoàn kết, giáo dục, sáng tạo và sinh kế.",
+          "text": "Lễ hội đình Giếng Tanh là lễ hội đặc trưng của cộng đồng nào? Lễ hội Thành Tuyên bắt đầu như thế nào? Dùng đoạn đọc và hình để điền phiếu so sánh, rồi vẽ sơ đồ ý nghĩa của lễ hội. Có thể bắt đầu từ nhánh tăng cường tình đoàn kết.",
           "source": "TQ6, tr. 7–10"
+        },
+        {
+          "id": "phieu-so-sanh-le-hoi",
+          "type": "table",
+          "head": [
+            "Lễ hội",
+            "Thời gian",
+            "Địa điểm",
+            "Hoạt động chính"
+          ],
+          "rows": [
+            [
+              "Đình Giếng Tanh",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "Thành Tuyên",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "TQ6, tr. 10"
         }
       ]
     },
@@ -186,8 +211,36 @@
         {
           "id": "bang-le-hoi",
           "type": "question",
-          "text": "Lập bảng lễ hội – cộng đồng – lịch truyền thống – hoạt động – nguồn; giới thiệu một lễ hội đã tìm hiểu và chia sẻ việc nên làm khi tham gia.",
+          "text": "Tìm hiểu hai lễ hội khác ở nơi em sống. Điền bảng và ghi rõ bài báo, tài liệu hoặc người cung cấp thông tin.",
           "source": "TQ6, tr. 10–11"
+        },
+        {
+          "id": "phieu-khao-sat-le-hoi",
+          "type": "table",
+          "head": [
+            "STT",
+            "Lễ hội",
+            "Dân tộc hoặc cộng đồng",
+            "Thời gian",
+            "Hoạt động chính"
+          ],
+          "rows": [
+            [
+              "1",
+              "…",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "2",
+              "…",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "TQ6, tr. 10"
         },
         {
           "id": "gioi-thieu-minh-hoa",
@@ -208,6 +261,12 @@
               "method": "reviewed_figure_crop"
             }
           ]
+        },
+        {
+          "id": "gioi-thieu-le-hoi",
+          "type": "question",
+          "text": "Giới thiệu với lớp một lễ hội đã tìm hiểu và trao đổi việc nên làm khi tham gia.",
+          "source": "TQ6, tr. 11"
         }
       ]
     },

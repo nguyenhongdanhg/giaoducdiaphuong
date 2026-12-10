@@ -399,7 +399,7 @@
         {
           "id": "doc-ban-do",
           "type": "question",
-          "text": "Đọc hình 6.6, xác định tương đối sản phẩm và khu/cụm theo chú giải. Không lấy ranh giới trên bản đồ cũ làm địa giới hiện hành hoặc coi kí hiệu là ranh giới đất dự án.",
+          "text": "Dùng Hình 6.6 để tìm kí hiệu của một sản phẩm công nghiệp chính, một khu công nghiệp và một cụm công nghiệp. Xác định địa bàn theo ranh giới của bản đồ, rồi giải thích một lợi thế phân bố từ phần kiến thức.",
           "source": "TQ8, tr. 59 (PDF62)"
         },
         {
@@ -452,6 +452,37 @@
           "type": "question",
           "text": "Sưu tầm, giới thiệu một ngành em cho có tiềm năng: lợi thế, hiện trạng có nguồn/kì, biện pháp, môi trường và giới hạn thông tin. Có thể chọn ngành khác ví dụ; không cần tự vào nhà máy hoặc dùng số 2021 làm hiện trạng.",
           "source": "TQ8, tr. 59 (PDF62)"
+        },
+        {
+          "id": "phieu-nganh-cong-nghiep-tiem-nang",
+          "type": "table",
+          "head": [
+            "Nội dung",
+            "Thông tin em tìm được"
+          ],
+          "rows": [
+            [
+              "Ngành và địa bàn",
+              "…"
+            ],
+            [
+              "Tiềm năng hoặc lợi thế",
+              "…"
+            ],
+            [
+              "Hiện trạng, năm và phạm vi",
+              "…"
+            ],
+            [
+              "Biện pháp phát triển",
+              "…"
+            ],
+            [
+              "Nguồn và ngày kiểm tra",
+              "…"
+            ]
+          ],
+          "source": "TQ8, tr. 59 (PDF 62)"
         }
       ]
     }

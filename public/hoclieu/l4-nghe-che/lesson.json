@@ -53,7 +53,7 @@
         {
           "id": "vung-che-cu",
           "type": "source_note",
-          "text": "TQ4 nêu tổng diện tích chè trên 8.400 ha trong phạm vi Tuyên Quang cũ: vùng thấp trên 7.100 ha ở Yên Sơn, Sơn Dương, Hàm Yên, thành phố Tuyên Quang; vùng cao trên 1.300 ha ở Na Hang, Lâm Bình, chủ yếu shan tuyết. Đây là dữ liệu nguồn chưa có niên độ thống kê rõ; không coi là diện tích chè hiện tại của tỉnh mới.",
+          "text": "Khi tài liệu lớp 4 được biên soạn, tỉnh Tuyên Quang theo địa giới cũ có trên 8.400 ha chè. Vùng thấp có trên 7.100 ha, tập trung ở các địa bàn Yên Sơn, Sơn Dương, Hàm Yên và thành phố Tuyên Quang khi đó. Vùng cao có trên 1.300 ha, tập trung ở các địa bàn Na Hang và Lâm Bình, chủ yếu là chè Shan tuyết. Tài liệu không ghi năm của các số liệu này.",
           "source": "TQ4, tr. 22"
         },
         {
@@ -63,7 +63,7 @@
           "items": [
             {
               "path": "assets/tq4-23-1.svg",
-              "caption": "Vùng chè trong tư liệu Yên Sơn",
+              "caption": "Hình 1. Vùng chè trong tư liệu Yên Sơn",
               "source": "TQ4",
               "pdf": 23,
               "bbox": [
@@ -76,7 +76,7 @@
             },
             {
               "path": "assets/tq4-23-2.svg",
-              "caption": "Vùng chè trong tư liệu Sơn Dương",
+              "caption": "Hình 2. Vùng chè trong tư liệu Sơn Dương",
               "source": "TQ4",
               "pdf": 23,
               "bbox": [
@@ -92,7 +92,7 @@
         {
           "id": "san-pham",
           "type": "p",
-          "text": "Sách giới thiệu các giống chè Kim Tuyên, Phúc Vân Tiên và Đại Bạch Trà, cùng các sản phẩm chè xanh và chè đen. Những làng nghề được nêu gồm Vĩnh Tân và Trung Long ở vùng Sơn Dương, Làng Bát ở vùng Hàm Yên và Sử Anh ở vùng Yên Sơn, theo phạm vi khi sách được biên soạn. Áp dụng kĩ thuật, gắn cơ sở chế biến với vùng nguyên liệu, đăng kí nhãn hiệu và giới thiệu sản phẩm giúp nâng cao chất lượng và mở rộng thị trường.",
+          "text": "Sách giới thiệu các giống chè Kim Tuyên, Phúc Vân Tiên và Đại Bạch Trà, cùng các sản phẩm chè xanh và chè đen. Những làng nghề được nêu gồm Vĩnh Tân và Trung Long ở vùng Sơn Dương, Làng Bát ở vùng Hàm Yên và Sử Anh ở vùng Yên Sơn, theo phạm vi khi sách được biên soạn. Tài liệu ghi nhận có sản phẩm được đăng ký nhãn hiệu và sản xuất chè an toàn theo VietGAP ở thời điểm đó. Áp dụng kĩ thuật, gắn cơ sở chế biến với vùng nguyên liệu, đăng kí nhãn hiệu và giới thiệu sản phẩm giúp nâng cao chất lượng và mở rộng thị trường.",
           "source": "TQ4, tr. 22–23"
         },
         {
@@ -102,7 +102,7 @@
           "items": [
             {
               "path": "assets/tq4-24-1.svg",
-              "caption": "Ứng dụng kĩ thuật thu hái",
+              "caption": "Hình 3. Ứng dụng kĩ thuật thu hái",
               "source": "TQ4",
               "pdf": 24,
               "bbox": [
@@ -115,7 +115,7 @@
             },
             {
               "path": "assets/tq4-24-2.svg",
-              "caption": "Dây chuyền sản xuất chè",
+              "caption": "Hình 4. Dây chuyền sản xuất chè",
               "source": "TQ4",
               "pdf": 24,
               "bbox": [
@@ -128,7 +128,7 @@
             },
             {
               "path": "assets/tq4-24-3.svg",
-              "caption": "Dây chuyền sản xuất chè",
+              "caption": "Hình 5. Dây chuyền sản xuất chè",
               "source": "TQ4",
               "pdf": 24,
               "bbox": [
@@ -140,6 +140,15 @@
               "method": "reviewed_figure_crop"
             }
           ]
+        },
+        {
+          "id": "che-hong-thai-2026",
+          "type": "updated_evidence",
+          "title": "Chè Shan tuyết Hồng Thái năm 2026",
+          "text": "Ngày 24/4/2026, Báo Tuyên Quang đưa tin sản phẩm chè Shan tuyết Hồng Thái 1 tôm, 1 lá của Hợp tác xã Sơn Trà được công nhận OCOP quốc gia 5 sao. Hợp tác xã liên kết phát triển 64 ha chè Shan tuyết tại xã Hồng Thái, tỉnh Tuyên Quang, trong đó có 29 ha chè cổ thụ. Các số liệu này chỉ tính vùng liên kết của hợp tác xã tại thời điểm bài báo.",
+          "source_name": "Báo Tuyên Quang, Chè Shan tuyết Hồng Thái đạt OCOP quốc gia 5 sao (24/4/2026)",
+          "source_url": "https://baotuyenquang.com.vn/kinh-te/202604/che-shan-tuyet-hong-thai-dat-ocop-quoc-gia-5-sao-d5b11e2/",
+          "checked_at": "2026-12-10"
         },
         {
           "id": "so-sanh-vung",
@@ -160,7 +169,7 @@
           "items": [
             {
               "path": "assets/tq4-25-1.svg",
-              "caption": "Cây chè non",
+              "caption": "Hình 6. Cây chè non",
               "source": "TQ4",
               "pdf": 25,
               "bbox": [
@@ -173,7 +182,7 @@
             },
             {
               "path": "assets/tq4-25-2.svg",
-              "caption": "Hái chè bằng tay",
+              "caption": "Hình 7. Hái chè bằng tay",
               "source": "TQ4",
               "pdf": 25,
               "bbox": [
@@ -186,7 +195,7 @@
             },
             {
               "path": "assets/tq4-25-3.svg",
-              "caption": "Hái chè bằng máy",
+              "caption": "Hình 8. Hái chè bằng máy",
               "source": "TQ4",
               "pdf": 25,
               "bbox": [
@@ -212,7 +221,7 @@
           "items": [
             {
               "path": "assets/tq4-26-1.svg",
-              "caption": "Sao chè bằng máy",
+              "caption": "Hình 9. Sao chè bằng máy",
               "source": "TQ4",
               "pdf": 26,
               "bbox": [
@@ -225,7 +234,7 @@
             },
             {
               "path": "assets/tq4-26-2.svg",
-              "caption": "Sao chè thủ công",
+              "caption": "Hình 10. Sao chè thủ công",
               "source": "TQ4",
               "pdf": 26,
               "bbox": [
@@ -238,7 +247,7 @@
             },
             {
               "path": "assets/tq4-26-3.svg",
-              "caption": "Vò chè bằng máy",
+              "caption": "Hình 11. Vò chè bằng máy",
               "source": "TQ4",
               "pdf": 26,
               "bbox": [
@@ -251,7 +260,7 @@
             },
             {
               "path": "assets/tq4-26-4.svg",
-              "caption": "Chè đã làm khô",
+              "caption": "Hình 12. Chè đã làm khô",
               "source": "TQ4",
               "pdf": 26,
               "bbox": [
@@ -264,7 +273,7 @@
             },
             {
               "path": "assets/tq4-27-1.svg",
-              "caption": "Sản phẩm chè đóng gói",
+              "caption": "Hình 13. Sản phẩm chè đóng gói",
               "source": "TQ4",
               "pdf": 27,
               "bbox": [
@@ -295,47 +304,47 @@
           "id": "bang-quy-trinh",
           "type": "table",
           "head": [
-            "Công đoạn",
-            "Công cụ",
-            "Hoạt động",
-            "Lợi ích"
+            "Tên công đoạn",
+            "Công cụ hỗ trợ",
+            "Mô tả hoạt động",
+            "Lợi ích và ý nghĩa"
           ],
           "rows": [
             [
-              "Hái",
-              "Em tìm trong bài",
-              "Em mô tả",
-              "Em giải thích"
+              "Hái chè",
+              "…",
+              "…",
+              "…"
             ],
             [
-              "Sao/ốp",
-              "Em tìm trong bài",
-              "Em mô tả",
-              "Em giải thích"
+              "Sao chè (ốp chè)",
+              "…",
+              "…",
+              "…"
             ],
             [
-              "Vò",
-              "Em tìm trong bài",
-              "Em mô tả",
-              "Em giải thích"
+              "Vò chè",
+              "…",
+              "…",
+              "…"
             ],
             [
-              "Làm khô",
-              "Em tìm trong bài",
-              "Em mô tả",
-              "Em giải thích"
+              "Làm khô chè",
+              "…",
+              "…",
+              "…"
             ],
             [
-              "Lên hương",
-              "Em tìm trong bài",
-              "Em mô tả",
-              "Em giải thích"
+              "Lên hương chè",
+              "…",
+              "…",
+              "…"
             ],
             [
-              "Đóng gói",
-              "Em tìm trong bài",
-              "Em mô tả",
-              "Em giải thích"
+              "Đóng gói chè",
+              "…",
+              "…",
+              "…"
             ]
           ],
           "source": "TQ4, tr. 27"
@@ -343,7 +352,13 @@
         {
           "id": "hoan-thanh",
           "type": "question",
-          "text": "Hoàn thành bảng, chia sẻ giá trị kinh tế, văn hoá, du lịch của nghề; thảo luận an toàn lao động.",
+          "text": "Điền công cụ hỗ trợ, hoạt động và lợi ích của từng công đoạn vào bảng. Khi ghi câu trả lời, đánh số theo sáu dòng để dễ đối chiếu.",
+          "source": "TQ4, tr. 27"
+        },
+        {
+          "id": "gia-tri-nghe-che",
+          "type": "question",
+          "text": "Chia sẻ hai nhóm giá trị của nghề chè: kinh tế; văn hóa và du lịch. Có thể dùng ví dụ về sản phẩm chè ở xã Hồng Thái.",
           "source": "TQ4, tr. 27"
         }
       ]
@@ -355,9 +370,21 @@
       "color": "rose",
       "blocks": [
         {
+          "id": "an-toan-nghe-che",
+          "type": "question",
+          "text": "Thảo luận cách giữ an toàn khi lao động sản xuất chè. Nêu cách quan sát máy móc, chảo sao và khu vực sấy khi tham quan cùng người lớn.",
+          "source": "TQ4, tr. 27"
+        },
+        {
           "id": "trai-nghiem",
           "type": "question",
-          "text": "Chọn nghề địa phương: tìm tên, lịch sử, vật liệu, công cụ, sản phẩm, lợi ích; tham quan theo kế hoạch; chia sẻ cảm nghĩ và trao đổi bảo vệ môi trường. Nêu việc em có thể làm để giới thiệu sản phẩm chè.",
+          "text": "Chọn một nghề ở địa phương. 1. Tìm tên, lịch sử, nguyên liệu, công cụ, sản phẩm và ích lợi của nghề. 2. Tham quan, trải nghiệm theo kế hoạch có người hướng dẫn. 3. Chia sẻ cảm nghĩ. 4. Thảo luận cách bảo vệ môi trường khi phát triển nghề.",
+          "source": "TQ4, tr. 27"
+        },
+        {
+          "id": "gioi-thieu-san-pham-che",
+          "type": "question",
+          "text": "Chia sẻ việc em có thể làm để giới thiệu sản phẩm chè Tuyên Quang với mọi người.",
           "source": "TQ4, tr. 27"
         }
       ]
@@ -424,32 +451,62 @@
   "coverage": [
     {
       "unit": "TQ4.4",
-      "source_activity": "TQ4, tr. 22 · Thi gọi nhanh tên sản phẩm nghề truyền thống; chia sẻ điều em biết về chè.",
+      "source_activity": "TQ4, tr. 22 · Khởi động và hình 1–2",
       "target": "khoi-dong",
       "treatment": "adapted_with_source_scope"
     },
     {
       "unit": "TQ4.4",
-      "source_activity": "TQ4, tr. 23 · Theo tư liệu, vùng thấp và vùng cao ở địa bàn nào, giống chủ đạo vùng cao là gì?",
+      "source_activity": "TQ4, tr. 22–23 · Địa bàn và số liệu vùng chè, giá trị và hình 3–5",
       "target": "so-sanh-vung",
       "treatment": "adapted_with_source_scope"
     },
     {
       "unit": "TQ4.4",
-      "source_activity": "TQ4, tr. 26 · Chè được thu hái bằng gì? Kể công cụ sao chè và cách bảo quản được bài nêu. Vì s",
+      "source_activity": "TQ4, tr. 24 · Hai cách trồng, hai cách hái, hình 6–8",
+      "target": "trong-hai",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.4",
+      "source_activity": "TQ4, tr. 25–26 · Sao, vò, làm khô, lên hương và đóng gói, hình 9–13",
+      "target": "che-bien-anh",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.4",
+      "source_activity": "TQ4, tr. 26 · Câu hỏi thu hái, sao và bảo quản",
       "target": "cong-cu",
       "treatment": "adapted_with_source_scope"
     },
     {
       "unit": "TQ4.4",
-      "source_activity": "TQ4, tr. 27 · Hoàn thành bảng, chia sẻ giá trị kinh tế, văn hoá, du lịch của nghề; thảo luận a",
-      "target": "hoan-thanh",
+      "source_activity": "TQ4, tr. 27 · Phiếu bốn cột, sáu công đoạn",
+      "target": "bang-quy-trinh",
       "treatment": "adapted_with_source_scope"
     },
     {
       "unit": "TQ4.4",
-      "source_activity": "TQ4, tr. 27 · Chọn nghề địa phương: tìm tên, lịch sử, vật liệu, công cụ, sản phẩm, lợi ích; th",
+      "source_activity": "TQ4, tr. 27 · Giá trị kinh tế, văn hóa và du lịch",
+      "target": "gia-tri-nghe-che",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.4",
+      "source_activity": "TQ4, tr. 27 · An toàn trong sản xuất",
+      "target": "an-toan-nghe-che",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.4",
+      "source_activity": "TQ4, tr. 27 · Trải nghiệm nghề theo bốn bước",
       "target": "trai-nghiem",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ4.4",
+      "source_activity": "TQ4, tr. 27 · Giới thiệu sản phẩm chè",
+      "target": "gioi-thieu-san-pham-che",
       "treatment": "adapted_with_source_scope"
     }
   ],

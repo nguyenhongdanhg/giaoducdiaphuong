@@ -172,7 +172,7 @@
           "text": "Bài của Nguyễn Văn Khang dựa trên điền dã tháng 4/2019 tại Tuyên Quang trước sáp nhập, kết hợp quan sát, phỏng vấn và phiếu hỏi. Vì thế mô tả sử dụng ngôn ngữ trong nguồn là kết quả có địa bàn, mẫu và thời gian; không được mặc định thành thống kê hiện tại.",
           "source_name": "Nguyễn Văn Khang, Tạp chí Khoa học Đại học Tân Trào, số 16 (2020), tr.12–23; DOI 10.51453/2354-1431/2020/312",
           "source_url": "https://sjttu.tqu.edu.vn/index.php/sjttu/article/view/312",
-          "checked_at": "2026-11-29"
+          "checked_at": "2026-12-10"
         },
         {
           "id": "dac-diem-chung",
@@ -352,10 +352,10 @@
           "id": "cap-nhat-khao-sat",
           "type": "updated_evidence",
           "title": "🗣️ Nghiên cứu bổ sung năm 2026",
-          "text": "Viện Ngôn ngữ học công bố khảo sát từ 28/9 đến 18/10/2026 tại một số xã của tỉnh Tuyên Quang, thu thập tư liệu tiếng Na Mẻo, Mông Trắng, Mông Hoa, Pà Thẻn, Dao Quần Chẹt và chữ Nôm Dao. Báo cáo bước đầu ghi nhận khó khăn truyền nối ở một số nhóm trẻ, nhấn mạnh nhu cầu bảo tồn. Đây là khảo sát có địa bàn cụ thể, không phải tổng điều tra mọi người trẻ của tỉnh.",
+          "text": "Bài công bố ngày 21/10/2026 của Viện Ngôn ngữ học giới thiệu đợt khảo sát từ 28/9 đến 18/10/2026 tại một số xã của tỉnh Tuyên Quang, thu thập tư liệu tiếng Na Mẻo, Mông Trắng, Mông Hoa, Pà Thẻn, Dao Quần Chẹt và chữ Nôm Dao. Báo cáo bước đầu ghi nhận khó khăn truyền nối ở một số nhóm trẻ, nhấn mạnh nhu cầu bảo tồn. Đây là khảo sát có địa bàn cụ thể, không phải tổng điều tra mọi người trẻ của tỉnh.",
           "source_name": "Viện Ngôn ngữ học, tin nhiệm vụ xây dựng cơ sở dữ liệu các ngôn ngữ Mông–Dao,21/10/2026",
           "source_url": "https://vienngonnguhoc.vass.gov.vn/khoa-hoc/nhiem-vu-xay-dung-co-so-du-lieu-cac-ngon-ngu-mong-dao-o-viet-nam-tien-hanh-khao-sat-thuc-dia-tai-tu-583170",
-          "checked_at": "2026-11-29"
+          "checked_at": "2026-12-10"
         },
         {
           "id": "doc-hieu",
@@ -431,6 +431,33 @@
           "type": "question",
           "text": "Tìm hiểu, giới thiệu một tiếng nói/chữ viết khác theo ba mục tên ngôn ngữ–đặc điểm tiếng nói–chữ viết. Ghi người/tài liệu tham khảo, vùng/phương ngữ, ngày tìm hiểu và phần chưa chắc. Nếu ghi âm, có phép và chú thích người nói, ngôn ngữ; bài chưa đính kèm bản thu đã kiểm chứng.",
           "source": "TQ9, tr.13 (PDF14)"
+        },
+        {
+          "id": "phieu-tieng-noi-chu-viet",
+          "type": "table",
+          "head": [
+            "Mục giới thiệu",
+            "Thông tin có nguồn"
+          ],
+          "rows": [
+            [
+              "Tên ngôn ngữ",
+              "…"
+            ],
+            [
+              "Đặc điểm tiếng nói và biến thể được tìm hiểu",
+              "…"
+            ],
+            [
+              "Chữ viết hoặc hình thức lưu truyền",
+              "…"
+            ],
+            [
+              "Vùng, nguồn và ngày tìm hiểu",
+              "…"
+            ]
+          ],
+          "source": "TQ9, tr. 13 (PDF 14)"
         }
       ]
     }

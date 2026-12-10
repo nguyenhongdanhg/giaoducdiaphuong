@@ -72,7 +72,7 @@
           "items": [
             {
               "path": "assets/tq5-38-1.svg",
-              "caption": "Sơ đồ Khu di tích lịch sử ATK Tân Trào theo phạm vi nguồn",
+              "caption": "Hình 1. Sơ đồ Khu di tích lịch sử ATK Tân Trào theo phạm vi nguồn",
               "source": "TQ5",
               "pdf": 38,
               "bbox": [
@@ -104,7 +104,7 @@
           "items": [
             {
               "path": "assets/tq5-39-1.svg",
-              "caption": "Lán Nà Nưa",
+              "caption": "Hình 2. Lán Nà Nưa",
               "source": "TQ5",
               "pdf": 39,
               "bbox": [
@@ -130,7 +130,7 @@
           "items": [
             {
               "path": "assets/tq5-39-2.svg",
-              "caption": "Cây đa Tân Trào",
+              "caption": "Hình 3. Cây đa Tân Trào",
               "source": "TQ5",
               "pdf": 39,
               "bbox": [
@@ -162,7 +162,7 @@
           "items": [
             {
               "path": "assets/tq5-40-1.svg",
-              "caption": "Đình Tân Trào",
+              "caption": "Hình 4. Đình Tân Trào",
               "source": "TQ5",
               "pdf": 40,
               "bbox": [
@@ -175,7 +175,7 @@
             },
             {
               "path": "assets/tq5-40-2.svg",
-              "caption": "Đình Hồng Thái",
+              "caption": "Hình 5. Đình Hồng Thái",
               "source": "TQ5",
               "pdf": 40,
               "bbox": [
@@ -201,7 +201,7 @@
           "items": [
             {
               "path": "assets/tq5-41-1.svg",
-              "caption": "Giới thiệu hiện vật liên quan lán Nà Nưa",
+              "caption": "Hình 6. Giới thiệu lán Nà Nưa với du khách",
               "source": "TQ5",
               "pdf": 41,
               "bbox": [
@@ -217,7 +217,7 @@
         {
           "id": "doc-hieu",
           "type": "question",
-          "text": "Xác định địa điểm tiêu biểu và sự kiện gắn với mỗi nơi. Vì sao gọi Tân Trào là Thủ đô Khu giải phóng, Thủ đô Kháng chiến? Nêu việc phát huy giá trị khu di tích.",
+          "text": "Dùng sơ đồ trả lời: theo phạm vi trong sách, khu di tích thuộc các huyện nào? Vì sao Tân Trào được gọi là Thủ đô Khu giải phóng và Thủ đô Kháng chiến? Kể tên các điểm di tích và nêu một sự kiện gắn với mỗi nơi.",
           "source": "TQ5, tr. 40–41"
         }
       ]
@@ -231,7 +231,38 @@
         {
           "id": "the-di-tich",
           "type": "question",
-          "text": "Thiết kế poster hoặc thẻ giới thiệu một điểm: tên, thời gian, sự kiện, ý nghĩa, ảnh có nguồn và địa danh hiện tại đã tra cứu.",
+          "text": "Làm áp phích, báo tường hoặc thẻ về một điểm thuộc Khu di tích quốc gia đặc biệt Tân Trào. Ghi tên, thời gian xây dựng nếu có nguồn, mục đích hoặc vai trò, sự kiện, ảnh hoặc tranh, rồi giới thiệu sản phẩm trước lớp.",
+          "source": "TQ5, tr. 41"
+        },
+        {
+          "id": "khung-ap-phich-tan-trao",
+          "type": "table",
+          "head": [
+            "Mục giới thiệu",
+            "Nội dung em chuẩn bị"
+          ],
+          "rows": [
+            [
+              "Tên di tích hoặc điểm di tích",
+              "…"
+            ],
+            [
+              "Thời gian xây dựng",
+              "…"
+            ],
+            [
+              "Mục đích hoặc vai trò",
+              "…"
+            ],
+            [
+              "Sự kiện diễn ra",
+              "…"
+            ],
+            [
+              "Ảnh hoặc tranh và nguồn",
+              "…"
+            ]
+          ],
           "source": "TQ5, tr. 41"
         }
       ]
@@ -332,6 +363,24 @@
       "unit": "TQ5.6",
       "source_activity": "TQ5, tr. 41 · Cùng bạn, người thân tìm hiểu hoặc theo kế hoạch trường tham quan di tích; ghi c",
       "target": "tham-quan",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.6",
+      "source_activity": "TQ5, tr. 37 · Sơ đồ lịch sử ATK, phạm vi theo sách",
+      "target": "so-do",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.6",
+      "source_activity": "TQ5, tr. 40 · Hình 6: giới thiệu lán Nà Nưa với du khách",
+      "target": "hien-vat",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.6",
+      "source_activity": "TQ5, tr. 41 · Khôi phục khung thiết kế áp phích giới thiệu điểm di tích",
+      "target": "khung-ap-phich-tan-trao",
       "treatment": "adapted_with_source_scope"
     }
   ],

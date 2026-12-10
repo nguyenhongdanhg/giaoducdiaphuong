@@ -145,7 +145,7 @@
         {
           "id": "so-lieu-nguon",
           "type": "source_note",
-          "text": "Sách nêu 796 loài thực vật, 54 loài quý hiếm, 49 loài trong Sách đỏ Việt Nam và 213 loài động vật; trong đó 36 loài quý hiếm, 24 loài được dẫn theo Sách đỏ Việt Nam 2007. Đây là số liệu trong nguồn, không phải điều tra năm 2026; không tự cộng các nhóm chồng lấn hoặc đổi phân hạng sang IUCN.",
+          "text": "Sách nêu 796 loài thực vật, 54 loài quý hiếm, 49 loài trong Sách đỏ Việt Nam, trong đó ba loài thuộc cấp rất nguy hiếm. Trong 213 loài động vật, sách nêu 36 loài quý hiếm và 24 loài có trong Sách đỏ Việt Nam năm 2007. Đây là số liệu theo tư liệu HG5, cần kiểm kê mới để mô tả hiện trạng.",
           "source": "HG5, tr. 50"
         },
         {
@@ -186,7 +186,32 @@
         {
           "id": "khao-sat",
           "type": "question",
-          "text": "Theo tư liệu, hoàn thành phiếu: thực vật, động vật, số loài quý hiếm và nguồn thống kê; đánh dấu vai trò bảo vệ môi trường, duy trì loài, nơi sống và nguồn gen. Viết nhận xét, không gọi đây là kết quả khảo sát thực địa của em.",
+          "text": "Dùng số liệu và ví dụ trong đoạn đọc để điền phiếu. Đánh dấu các vai trò có căn cứ: bảo vệ môi trường và cân bằng sinh thái; duy trì loài quý hiếm; cung cấp nơi sống; giữ nguồn gen. Viết nhận xét và ghi nguồn.",
+          "source": "HG5, tr. 52"
+        },
+        {
+          "id": "phieu-da-dang-sinh-hoc",
+          "type": "table",
+          "head": [
+            "Nhóm",
+            "Tổng số loài",
+            "Số loài quý hiếm",
+            "Loài tiêu biểu"
+          ],
+          "rows": [
+            [
+              "Thực vật",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "Động vật",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
           "source": "HG5, tr. 52"
         },
         {
@@ -202,7 +227,7 @@
           "items": [
             {
               "path": "assets/hg5-53-1.svg",
-              "caption": "Tranh bảo vệ các loài chim",
+              "caption": "Hình 8.7. Tranh về tác hại của phá rừng",
               "source": "HG5",
               "pdf": 53,
               "bbox": [
@@ -215,7 +240,7 @@
             },
             {
               "path": "assets/hg5-53-2.svg",
-              "caption": "Tranh nhắc không chặt phá rừng",
+              "caption": "Hình 8.8. Tranh “Nói không với chặt phá rừng”",
               "source": "HG5",
               "pdf": 53,
               "bbox": [
@@ -228,7 +253,7 @@
             },
             {
               "path": "assets/hg5-53-3.svg",
-              "caption": "Rác nhựa trong rừng",
+              "caption": "Hình 8.9. Rác thải nhựa trong rừng",
               "source": "HG5",
               "pdf": 53,
               "bbox": [
@@ -241,7 +266,7 @@
             },
             {
               "path": "assets/hg5-53-4.svg",
-              "caption": "Phối hợp phòng cháy, chữa cháy rừng trong tư liệu",
+              "caption": "Hình 8.10. Diễn tập phối hợp phòng cháy, chữa cháy rừng",
               "source": "HG5",
               "pdf": 53,
               "bbox": [
@@ -277,7 +302,13 @@
         {
           "id": "huong-dan-vien",
           "type": "question",
-          "text": "Đóng vai hướng dẫn viên giới thiệu khu vực, nhắc việc du khách cần làm để không gây hại rừng.",
+          "text": "Nếu là hướng dẫn viên, em sẽ giới thiệu điều gì về khu bảo tồn Tây Côn Lĩnh? Dùng lược đồ và tư liệu hình để chọn các ý chính.",
+          "source": "HG5, tr. 54"
+        },
+        {
+          "id": "khach-tham-quan",
+          "type": "question",
+          "text": "Nếu là du khách, em sẽ làm gì để tránh gây hại đến khu bảo tồn? Giải thích hai lựa chọn của em.",
           "source": "HG5, tr. 54"
         }
       ]

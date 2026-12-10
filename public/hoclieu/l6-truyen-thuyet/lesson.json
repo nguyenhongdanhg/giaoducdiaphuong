@@ -117,7 +117,7 @@
         {
           "id": "khong-lo-tom-tat",
           "type": "p",
-          "text": "Trong truyện do Vũ Thị Lan kể lại, chàng Khổng Lồ yêu cô gái Tày ở miền Quản Bạ, nhận thử thách ngăn dòng sông hướng vào nơi cô ở. Đang gánh núi, nghe tin mẹ mất, chàng đánh rơi gánh rồi vội về quê. Cô gái chờ mãi, sau hoá thành núi; những địa danh trong thung lũng được lời kể gắn với công việc dang dở, gánh núi, bước chân và sự chờ đợi.",
+          "text": "Trong truyền thuyết của người Tày do Vũ Thị Lan kể lại, chàng Khổng Lồ yêu cô gái ở Quản Bạ. Gia đình cô thử thách chàng ngăn dòng Đông Hà, tức đoạn sông Miện được nhắc trong sách. Chàng gánh núi ngày đêm, nhưng nghe tin mẹ mất thì đánh rơi gánh, gãy đòn và vội về quê chịu tang. Cô gái chờ mãi, rồi hoá thành Núi Đôi. Lời kể ví dãy Phia Pới với đòn gánh gãy, gắn Pu Tỉnh, Pu Vang và Pu Phia Nú với những khối núi văng ra, và chín hồ với dấu chân chàng.",
           "source": "HG6, tr. 28–29"
         },
         {
@@ -168,13 +168,13 @@
         {
           "id": "nhap-vai",
           "type": "question",
-          "text": "Diễn hoạt cảnh thử thách tài năng, tình cảm chàng Khổng Lồ; đặt tên khác cho truyện và giải thích. Chia sẻ chi tiết em ấn tượng, phân biệt điều nhân vật làm với lời bình của em.",
+          "text": "Đóng vai và diễn hoạt cảnh gia đình cô gái thử thách tài năng, tình cảm của chàng Khổng Lồ.",
           "source": "HG6, tr. 30"
         },
         {
           "id": "khau-vai-doc-them",
           "type": "p",
-          "text": "Truyền thuyết Khâu Vai do Mai Thắng kể lại kể chàng Ba người Nùng và nàng Út người Giáy yêu nhau nhưng bị gia đình ngăn cản. Họ chia tay để tránh xung đột, hẹn gặp lại vào ngày 27 tháng 3; lời kể gắn chuyện tình với miếu Ông, miếu Bà và phiên chợ. Đây là nội dung đọc thêm về khát vọng tình yêu, chung thuỷ và hoà thuận, không phải quy định lựa chọn hôn nhân cho học sinh.",
+          "text": "Theo truyền thuyết người Nùng do Mai Thắng kể lại, chàng Ba người Nùng hát hay, thổi sáo giỏi, còn nàng Út là con một tộc trưởng người Giáy. Bị ngăn cản, họ lên hang núi Khâu Vai. Thấy hai làng bất hoà, họ chia tay, trở về làng vào ngày 27 tháng 3 và hẹn gặp lại hằng năm. Lời kể cho rằng họ qua đời cùng ngày ấy và dân làng dựng miếu Ông, miếu Bà để tưởng nhớ. Tập quán gặp gỡ ở phiên chợ được giải thích qua câu chuyện này.",
           "source": "HG6, tr. 31–32"
         },
         {
@@ -215,6 +215,12 @@
           "type": "question",
           "text": "Đọc thêm bản nguồn: nêu nội dung, ý nghĩa; nhận xét gia cảnh, tài năng, thử thách, phẩm chất chàng Ba và nàng Út; tìm chi tiết lạ kì, tác dụng và giá trị văn hoá của chợ. Không suy ra lịch tổ chức năm hiện tại từ câu chuyện.",
           "source": "HG6, tr. 31–33"
+        },
+        {
+          "id": "dia-danh-co-that",
+          "type": "question",
+          "text": "Địa danh có thật có tác dụng gì trong truyện: giới thiệu địa phương, phân biệt truyện với truyện khác, hay tạo tính xác thực cho lời kể? Chọn và giải thích.",
+          "source": "HG6, tr. 30"
         }
       ]
     },
@@ -229,6 +235,12 @@
           "type": "question",
           "text": "Lập dàn ý, viết và kể lại chuyện chàng Khổng Lồ; chọn giọng, từ ngữ, tranh hoặc đạo cụ, nét mặt, cử chỉ phù hợp, giữ sự kiện chính.",
           "source": "HG6, tr. 30"
+        },
+        {
+          "id": "dat-ten-truyen",
+          "type": "question",
+          "text": "Đặt tên khác cho truyện chàng Khổng Lồ và giải thích; sau khi kể, chia sẻ chi tiết em ấn tượng nhất với các bạn.",
+          "source": "HG6, tr. 30"
         }
       ]
     },
@@ -241,7 +253,13 @@
         {
           "id": "truyen-thuyet-gia-dinh",
           "type": "question",
-          "text": "Kể cho người thân một truyền thuyết; chọn ảnh hoặc tự vẽ địa danh gắn truyện, đặt tên, ghi tác giả hay nguồn ảnh. Có thể chọn Núi Đôi, Lũng Cú, Cấm Sơn; địa chỉ hiện tại phải tra cứu riêng.",
+          "text": "Kể cho người thân nghe một truyền thuyết của Hà Giang trong sách hoặc từ nguồn em đã ghi lại.",
+          "source": "HG6, tr. 31"
+        },
+        {
+          "id": "tranh-dia-danh",
+          "type": "question",
+          "text": "Sưu tầm, vẽ hoặc chụp một ảnh địa danh gắn với truyền thuyết. Đặt tên và ghi tác giả hoặc nguồn ảnh.",
           "source": "HG6, tr. 31"
         }
       ]

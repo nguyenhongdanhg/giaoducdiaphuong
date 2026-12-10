@@ -43,7 +43,7 @@
           "items": [
             {
               "path": "assets/hg5-24-1.svg",
-              "caption": "Cảnh quan cao nguyên đá trong ảnh mở đầu",
+              "caption": "Hình 4.1. Cảnh quan cao nguyên đá trong ảnh mở đầu",
               "source": "HG5",
               "pdf": 24,
               "bbox": [
@@ -56,7 +56,7 @@
             },
             {
               "path": "assets/hg5-24-2.svg",
-              "caption": "Thung lũng và núi đá",
+              "caption": "Hình 4.2. Thung lũng và núi đá",
               "source": "HG5",
               "pdf": 24,
               "bbox": [
@@ -69,7 +69,7 @@
             },
             {
               "path": "assets/hg5-24-3.svg",
-              "caption": "Một cảnh quan đá trong nguồn",
+              "caption": "Hình 4.3. Một cảnh quan đá trong nguồn",
               "source": "HG5",
               "pdf": 24,
               "bbox": [
@@ -115,7 +115,7 @@
           "items": [
             {
               "path": "assets/hg5-25-1.svg",
-              "caption": "Đá vôi Cao nguyên đá Đồng Văn",
+              "caption": "Hình 4.4. Đá vôi Cao nguyên đá Đồng Văn",
               "source": "HG5",
               "pdf": 25,
               "bbox": [
@@ -128,7 +128,7 @@
             },
             {
               "path": "assets/hg5-25-2.svg",
-              "caption": "Hoa trên cao nguyên đá",
+              "caption": "Hình 4.5. Hoa trên cao nguyên đá",
               "source": "HG5",
               "pdf": 25,
               "bbox": [
@@ -141,7 +141,7 @@
             },
             {
               "path": "assets/hg5-25-3.svg",
-              "caption": "Hẻm Tu Sản và sông Nho Quế",
+              "caption": "Hình 4.6. Hẻm Tu Sản và sông Nho Quế",
               "source": "HG5",
               "pdf": 25,
               "bbox": [
@@ -166,7 +166,7 @@
         {
           "id": "canh-quan-sinh-vat",
           "type": "p",
-          "text": "Nguồn kể các vườn đá ở Khâu Vai, Lũng Pù, nếp uốn Cán Tỷ, đứt gãy Lao Và Chải, hang Rồng, Khố Mỷ, hang Én; những địa danh cụ thể cần tra cứu theo xã hiện tại khi lập hành trình. Sự khác biệt độ cao, khí hậu tạo nơi sống cho thực vật, thú, chim, bò sát và lưỡng cư; cảnh quan còn thay đổi theo mùa hoa, mùa sản xuất.",
+          "text": "Nguồn kể các vườn đá ở Khâu Vai, Lũng Pù, nếp uốn Cán Tỷ, đứt gãy Lao Và Chải, hang Rồng, Khố Mỷ, hang Én; những địa danh cụ thể cần tra cứu theo xã hiện tại khi lập hành trình. Sự khác biệt độ cao, khí hậu tạo nơi sống cho thực vật, thú, chim, bò sát và lưỡng cư; cảnh quan còn thay đổi theo mùa hoa, mùa sản xuất. Theo kiểm kê được sách dẫn, các nhóm có 53 loài thú, 161 loài chim, 33 loài bò sát và 39 loài ếch nhái. Các số liệu mô tả nguồn sách, chưa phải kiểm kê hiện hành.",
           "source": "HG5, tr. 26–27"
         },
         {
@@ -179,19 +179,19 @@
           "rows": [
             [
               "Địa chất",
-              "Đá, địa tầng, hoá thạch phản ánh lịch sử Trái Đất."
+              "Đá, địa tầng và hóa thạch cho biết lịch sử hình thành, phát triển của cao nguyên."
             ],
             [
               "Khảo cổ",
-              "Dấu tích cư trú, công cụ và di vật cho thấy con người sinh sống qua nhiều thời kì."
+              "Sách nêu dấu tích thời đại đồ đá ở Cán Tỷ và Phố Bảng, dấu tích thời đại đồ đồng ở Bạch Đích và Yên Minh. Đây là ví dụ theo địa danh trong tư liệu."
             ],
             [
               "Sinh thái",
-              "Nơi lưu giữ nguồn gen, sinh cảnh và những loài cần bảo vệ."
+              "Đa dạng sinh cảnh và nguồn gen động, thực vật bản địa, gồm các loài cần được bảo vệ."
             ],
             [
-              "Văn hoá",
-              "Đời sống của nhiều cộng đồng dân tộc, tri thức, lễ hội, tiếng nói, nghề và nghệ thuật."
+              "Văn hóa",
+              "Nhiều cộng đồng lưu giữ tiếng nói, nghề, lễ hội và tri thức. Sách nêu lễ Cúng tổ tiên của người Lô Lô, lễ Cấp sắc của người Dao và lễ hội Gầu Tào của người Mông."
             ]
           ],
           "source": "HG5, tr. 28"
@@ -199,8 +199,14 @@
         {
           "id": "doc-hieu",
           "type": "question",
-          "text": "Tìm ví dụ cho bốn giá trị. Cảnh quan ảnh hưởng sản xuất, đời sống, du lịch như thế nào? Chia sẻ cảm nhận, kể một truyền thuyết có nguồn nếu biết; phân biệt truyền thuyết với giải thích địa chất.",
+          "text": "Chọn một ví dụ trong bảng cho mỗi giá trị. Giải thích vì sao đá, địa tầng và hóa thạch giúp nghiên cứu lịch sử Trái Đất, và vì sao bảo vệ sinh cảnh giúp bảo tồn nguồn gen.",
           "source": "HG5, tr. 27–29"
+        },
+        {
+          "id": "di-san-va-doi-song",
+          "type": "question",
+          "text": "Công viên địa chất có ý nghĩa gì với đời sống người dân? Nêu một điều em ấn tượng và một việc nên làm khi tham quan.",
+          "source": "HG5, tr. 29"
         }
       ]
     },
@@ -240,14 +246,16 @@
       "q": "Giá trị nào được bài giới thiệu?",
       "options": [
         "Địa chất",
-        "Văn hoá",
+        "Văn hóa",
         "Sinh thái",
+        "Khảo cổ",
         "Chỉ có giá trị mua bán"
       ],
       "answer": [
         0,
         1,
-        2
+        2,
+        3
       ],
       "source": "HG5, tr. 28",
       "explain": "Di sản có nhiều giá trị liên kết, còn có khảo cổ."
@@ -310,6 +318,30 @@
       "unit": "HG5.4",
       "source_activity": "HG5, tr. 29 · Chọn thuyết minh một nét đặc sắc hoặc viết 5–7 câu về việc em, bạn hay người thâ",
       "target": "huong-dan-vien",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.4",
+      "source_activity": "HG5, tr. 25 · Hình 4.4–4.6: đá vôi, mùa hoa và hẻm Tu Sản",
+      "target": "dia-chat",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.4",
+      "source_activity": "HG5, tr. 26 · Số liệu động vật có xương sống theo tư liệu",
+      "target": "canh-quan-sinh-vat",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.4",
+      "source_activity": "HG5, tr. 28 · Sơ đồ bốn nhóm giá trị và ví dụ",
+      "target": "bon-gia-tri",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "HG5.4",
+      "source_activity": "HG5, tr. 29 · Giá trị nghiên cứu, sinh thái và vai trò đối với đời sống",
+      "target": "di-san-va-doi-song",
       "treatment": "adapted_with_source_scope"
     }
   ],

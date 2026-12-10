@@ -236,7 +236,7 @@
         {
           "id": "che-vi-du",
           "type": "p",
-          "text": "Ví dụ nguồn: chè làng Bát ở Tân Thành/Hàm Yên, shan tuyết Hồng Thái/Na Hang, Vĩnh Tân ở Tân Trào/Sơn Dương, Kim Tuyên và Ngọc Thuý ở Phú Lâm; ảnh vùng nguyên liệu Mỹ Lâm ghi thuộc Yên Sơn theo thời sách. Nguồn ghi shan tuyết Na Hang đăng kí chỉ dẫn địa lí2021, tem truy xuất, hợp tác xã, VietGAP/OCOP; chưa đối chiếu văn bằng, danh sách hiện hành, không kết luận mọi sản phẩm cùng tên đều đạt chứng nhận.",
+          "text": "Ví dụ nguồn: chè làng Bát ở Tân Thành/Hàm Yên, shan tuyết Hồng Thái/Na Hang, Vĩnh Tân ở Tân Trào/Sơn Dương, Kim Tuyên và Ngọc Thuý ở Phú Lâm; ảnh vùng nguyên liệu Mỹ Lâm ghi thuộc Yên Sơn theo thời sách. Nguồn ghi shan tuyết Na Hang đăng kí chỉ dẫn địa lí năm 2021, tem truy xuất, hợp tác xã, VietGAP/OCOP; chưa đối chiếu văn bằng, danh sách hiện hành, không kết luận mọi sản phẩm cùng tên đều đạt chứng nhận.",
           "source": "TQ8, tr. 62–63 (PDF65–66)"
         },
         {
@@ -294,14 +294,14 @@
           ],
           "rows": [
             [
-              "Diện tích(nghìn ha)",
+              "Diện tích (nghìn ha)",
               "0,7",
               "1,9",
               "2,8",
               "4,2"
             ],
             [
-              "Sản lượng(nghìn tấn)",
+              "Sản lượng (nghìn tấn)",
               "6,1",
               "19,0",
               "30,8",
@@ -359,7 +359,7 @@
         {
           "id": "buoi-chung-nhan",
           "type": "source_note",
-          "text": "Hộp nguồn nêu bưởi Soi Hà được bình chọn2017 và chỉ dẫn địa lí2021. Chưa đọc quyết định/văn bằng gốc, giữ thông tin như tư liệu cần đối chiếu, không xác nhận hạng sao, quyền dùng nhãn hoặc chứng nhận hiện tại.",
+          "text": "Hộp nguồn nêu bưởi Soi Hà được bình chọn năm 2017 và chỉ dẫn địa lí năm 2021. Chưa đọc quyết định/văn bằng gốc, giữ thông tin như tư liệu cần đối chiếu, không xác nhận hạng sao, quyền dùng nhãn hoặc chứng nhận hiện tại.",
           "source": "TQ8, tr. 65 (PDF68)"
         },
         {
@@ -691,8 +691,45 @@
         {
           "id": "bieu-do-che",
           "type": "question",
-          "text": "Dùng đúng bảng7.1 để vẽ sản lượng chè Yên Sơn, Hàm Yên, Sơn Dương, Na Hang2020/2021, nhận xét kèm đơn vị. Câu nguồn dẫn “bảng6.1” là sai tham chiếu; không dùng bảng sản phẩm công nghiệp bài trước.",
+          "text": "Dùng Bảng 7.1 để vẽ biểu đồ cột ghép so sánh sản lượng chè, đơn vị tấn, của Yên Sơn, Hàm Yên, Sơn Dương, Na Hang trong hai năm 2020 và 2021. Ghi năm bằng hai màu, giữ tên huyện theo bảng lịch sử, nhận xét nơi tăng và giảm. Chỉ dẫn “bảng 6.1” ở bài tập nguồn trỏ nhầm bảng.",
           "source": "TQ8, tr. 67 (PDF70)"
+        },
+        {
+          "id": "phieu-so-sanh-san-luong-che",
+          "type": "table",
+          "head": [
+            "Địa bàn theo bảng lịch sử",
+            "Năm 2020 (tấn)",
+            "Năm 2021 (tấn)",
+            "Thay đổi (tấn)"
+          ],
+          "rows": [
+            [
+              "Yên Sơn",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "Hàm Yên",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "Sơn Dương",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "Na Hang",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "TQ8, tr. 62, 67 (PDF 65, 70)"
         },
         {
           "id": "ke-hoach",
@@ -787,6 +824,27 @@
           "type": "question",
           "text": "Giới thiệu mô hình cây lâu năm đã tham quan cho bạn/người thân với nguồn và sự đồng ý. Ghi địa chỉ hiện hành chỉ khi đúng vị trí, thời điểm, tình trạng chứng nhận đã kiểm chứng, không phóng đại công dụng dược liệu.",
           "source": "TQ8, tr. 67 (PDF70)"
+        },
+        {
+          "id": "phieu-tham-quan-cay-lau-nam",
+          "type": "table",
+          "head": [
+            "Mô hình",
+            "Địa điểm",
+            "Thời gian",
+            "Thành viên",
+            "Sản phẩm sau tham quan"
+          ],
+          "rows": [
+            [
+              "…",
+              "…",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "TQ8, tr. 67 (PDF 70)"
         },
         {
           "id": "thuan-loi-kho-khan",

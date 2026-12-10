@@ -181,7 +181,7 @@
         {
           "id": "huong-dan-vien",
           "type": "question",
-          "text": "Đóng vai hướng dẫn viên du lịch giới thiệu thắng cảnh Động Tiên.",
+          "text": "Đóng vai hướng dẫn viên. Chọn một ảnh bên ngoài và một ảnh bên trong Động Tiên, rồi giới thiệu tên thắng cảnh, vị trí và một chi tiết em quan sát được trong mỗi ảnh.",
           "source": "TQ2, hoạt động 4, tr. 12"
         },
         {
@@ -204,6 +204,29 @@
           "type": "question",
           "text": "Giới thiệu một cảnh đẹp nơi em ở: tên, địa điểm và điều em thích nhất.",
           "source": "TQ2, hoạt động 6, tr. 15"
+        },
+        {
+          "id": "phieu-canh-dep-noi-o",
+          "type": "table",
+          "head": [
+            "Điều cần giới thiệu",
+            "Em ghi hoặc kể cho bạn"
+          ],
+          "rows": [
+            [
+              "Tên cảnh đẹp",
+              "…"
+            ],
+            [
+              "Địa điểm",
+              "…"
+            ],
+            [
+              "Điều em thích nhất",
+              "…"
+            ]
+          ],
+          "source": "TQ2, trang in 15 (PDF tr. 16)"
         },
         {
           "id": "giu-gin-canh-dep",

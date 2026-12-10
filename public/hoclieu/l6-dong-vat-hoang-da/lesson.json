@@ -54,7 +54,7 @@
         {
           "id": "loai-va-pham-vi",
           "type": "p",
-          "text": "Sách giới thiệu khu bảo tồn Na Hang – Lâm Bình và rừng đặc dụng Cham Chu là những nơi có nhiều động vật hoang dã. Điều tra năm 2019 được sách dẫn ghi nhận trên 88 loài thú, 294 loài chim, 30 loài bò sát và trên 100 loài cá trên địa bàn tỉnh trước sáp nhập. Trong các ví dụ về động vật quý hiếm có voọc mũi hếch, voọc đen má trắng, gấu chó, gấu ngựa và gà lôi trắng.",
+          "text": "Sách giới thiệu khu bảo tồn Na Hang – Lâm Bình và rừng đặc dụng Cham Chu là những nơi có nhiều động vật hoang dã. Điều tra năm 2019 được sách dẫn ghi nhận trên 88 loài thú, 294 loài chim, 30 loài bò sát và trên 100 loài cá trên địa bàn tỉnh trước sáp nhập. Trong các ví dụ về động vật quý hiếm có voọc mũi hếch, voọc đen má trắng, gấu chó, gấu ngựa và gà lôi trắng. Các số liệu chỉ mô tả đợt điều tra năm 2019 và các nhóm được nêu. Chúng không phải tổng số loài động vật hoang dã của tỉnh sau sắp xếp.",
           "source": "TQ6, tr. 78"
         },
         {
@@ -252,7 +252,7 @@
             },
             {
               "path": "assets/tq6-81-3.svg",
-              "caption": "Kiểm lâm thả khỉ về rừng",
+              "caption": "Hình 10.13. Kiểm lâm thả khỉ mặt đỏ về rừng trong tư liệu",
               "source": "TQ6",
               "pdf": 81,
               "bbox": [
@@ -265,7 +265,7 @@
             },
             {
               "path": "assets/tq6-81-4.svg",
-              "caption": "Hoạt động thả động vật của cơ quan chuyên môn",
+              "caption": "Hình 10.14. Kiểm lâm thả một con cuốc về tự nhiên trong tư liệu",
               "source": "TQ6",
               "pdf": 81,
               "bbox": [
@@ -299,9 +299,34 @@
           "source": "TQ6, tr. 81–82"
         },
         {
+          "id": "phieu-ho-so-loai",
+          "type": "table",
+          "head": [
+            "Tên loài ở địa phương",
+            "Thực trạng, thời điểm và nguồn",
+            "Nguyên nhân",
+            "Việc nên làm"
+          ],
+          "rows": [
+            [
+              "Rắn hổ mang chúa (ví dụ ở trang 82)",
+              "TQ6 mô tả số lượng giảm tại thời điểm của tài liệu",
+              "Bắt để buôn bán theo ví dụ trong sách",
+              "Tuyên truyền tránh mua bán trái phép và tránh sử dụng sản phẩm từ các loài cần bảo vệ."
+            ],
+            [
+              "…",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "TQ6, tr. 82"
+        },
+        {
           "id": "nha-hang",
           "type": "question",
-          "text": "Minh đi ăn cùng gia đình, được giới thiệu món từ cầy, tê tê và động vật rừng. Em sẽ trao đổi thế nào để không tiếp tay khai thác, buôn bán trái phép; nếu cần phản ánh thì báo người lớn hoặc cơ quan có trách nhiệm, không tự đối đầu?",
+          "text": "Minh đi ăn cùng gia đình và được giới thiệu món từ cầy hương, cầy vòi, tê tê. Nếu là Minh, em sẽ nói gì với người thân và làm gì để tránh tiếp tay cho việc khai thác, buôn bán trái phép? Nêu cách phản ánh an toàn qua người lớn hoặc cơ quan có trách nhiệm.",
           "source": "TQ6, tr. 83"
         },
         {
@@ -322,6 +347,23 @@
           "id": "tuyen-truyen",
           "type": "question",
           "text": "Chọn tranh, áp phích, thẻ thông tin hoặc trình bày để vận động bảo vệ loài, nơi sống; ghi người thực hiện, nguồn, đối tượng, nơi chia sẻ, cách nhận phản hồi.",
+          "source": "TQ6, tr. 83"
+        },
+        {
+          "id": "phieu-truyen-thong-dong-vat",
+          "type": "table",
+          "head": [
+            "Chủ đề hoặc hình thức",
+            "Cách thực hiện",
+            "Người cùng thực hiện"
+          ],
+          "rows": [
+            [
+              "…",
+              "…",
+              "…"
+            ]
+          ],
           "source": "TQ6, tr. 83"
         }
       ]

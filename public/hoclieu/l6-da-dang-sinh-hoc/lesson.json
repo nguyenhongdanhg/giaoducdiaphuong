@@ -59,7 +59,7 @@
         {
           "id": "na-hang-lam-binh",
           "type": "p",
-          "text": "Sách giới thiệu khu bảo tồn Na Hang – Lâm Bình nằm giữa các cánh rừng dọc sông Gâm và sông Năng, có nhiều hang động và hệ sinh thái đa dạng. Voọc mũi hếch và cây hoàng đàn là hai ví dụ được minh hoạ. Các số liệu hơn 40 nghìn ha, 14 xã, thị trấn và gần 1.200 loài thực vật thuộc phạm vi thống kê của tài liệu trước sắp xếp.",
+          "text": "Sách giới thiệu khu bảo tồn Na Hang – Lâm Bình nằm giữa các cánh rừng dọc sông Gâm và sông Năng, có nhiều hang động và hệ sinh thái đa dạng. Voọc mũi hếch và cây hoàng đàn là hai ví dụ được minh hoạ. Các số liệu hơn 40 nghìn ha, 14 xã, thị trấn và gần 1.200 loài thực vật bậc cao thuộc phạm vi thống kê của tài liệu trước sắp xếp.",
           "source": "TQ6, tr. 72–73"
         },
         {
@@ -111,7 +111,7 @@
         {
           "id": "cham-chu",
           "type": "p",
-          "text": "Rừng đặc dụng Cham Chu gắn khu núi có nhiều loài được nguồn nêu: voọc, khỉ, cu li, tắc kè, một số loài rắn, bách xanh, gù hương, nghiến, thông, lan, đẳng sâm. Không suy từ việc có tên trong nguồn rằng bất cứ cá thể nào hiện cũng còn ở đúng một điểm; tên loài, tình trạng bảo tồn cần hồ sơ chuyên môn.",
+          "text": "Trong phạm vi quy hoạch nêu ở sách, Cham Chu trải trên Trung Hà, Hà Lang, Hoà Phú, Yên Thuận và Phù Lưu theo địa danh cũ. Rừng có các loài được sách ghi nhận như voọc đen má trắng, khỉ vàng, khỉ mặt đỏ, cu li lớn, cu li nhỏ, tắc kè và rắn cạp nia Bắc. Ví dụ thực vật gồm bách xanh, gù hương, trai lý, nghiến, thông Pà Cò và đẳng sâm. Các ghi nhận thuộc quy hoạch giai đoạn 2013–2020, định hướng đến 2030.",
           "source": "TQ6, tr. 73"
         },
         {
@@ -178,7 +178,32 @@
         {
           "id": "bang-bao-ton",
           "type": "question",
-          "text": "Lập bảng khu bảo tồn/rừng đặc dụng – vị trí theo nguồn và đối chiếu hiện tại – đặc điểm – vai trò. Sưu tầm thông tin, ảnh một loài quý hiếm có nguồn, phân biệt tên thường gọi và tên đã được xác định.",
+          "text": "Dùng thông tin đã đọc để hoàn thành phiếu. Ghi địa danh trong tài liệu và địa danh hiện hành đã xác minh. Khi sưu tầm ảnh loài, ghi tên và nguồn.",
+          "source": "TQ6, tr. 74"
+        },
+        {
+          "id": "phieu-hai-khu-bao-ton",
+          "type": "table",
+          "head": [
+            "Địa bàn",
+            "Vị trí",
+            "Đặc điểm đa dạng sinh học",
+            "Vai trò"
+          ],
+          "rows": [
+            [
+              "Khu bảo tồn Na Hang – Lâm Bình",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "Rừng đặc dụng Cham Chu",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
           "source": "TQ6, tr. 74"
         },
         {
@@ -239,6 +264,25 @@
           "type": "question",
           "text": "Chọn thông tin để giới thiệu một nơi bảo tồn; trưng bày ảnh, bài viết có tên, nguồn và thông điệp. Lập bảng việc nên, không nên; tránh gọi ảnh tư liệu là ảnh tự khảo sát.",
           "source": "TQ6, tr. 74–76"
+        },
+        {
+          "id": "phieu-ung-xu-da-dang",
+          "type": "table",
+          "head": [
+            "Việc nên làm",
+            "Việc không nên làm"
+          ],
+          "rows": [
+            [
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…"
+            ]
+          ],
+          "source": "TQ6, tr. 76"
         }
       ]
     },
@@ -272,6 +316,28 @@
           "id": "bien-phap",
           "type": "question",
           "text": "Đề xuất biện pháp, cách thực hiện, ý nghĩa; thực hiện chăm cây hoặc truyền thông cùng người lớn, không tự bắt, nuôi, di chuyển loài hoang dã để làm học liệu.",
+          "source": "TQ6, tr. 76"
+        },
+        {
+          "id": "phieu-bien-phap-da-dang",
+          "type": "table",
+          "head": [
+            "Biện pháp bảo tồn",
+            "Cách thực hiện",
+            "Ý nghĩa"
+          ],
+          "rows": [
+            [
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…",
+              "…"
+            ]
+          ],
           "source": "TQ6, tr. 76"
         }
       ]

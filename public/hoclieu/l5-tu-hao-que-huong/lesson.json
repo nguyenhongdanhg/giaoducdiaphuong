@@ -38,7 +38,7 @@
         {
           "id": "khoi-dong",
           "type": "question",
-          "text": "Hát hoặc nghe một bài về quê hương do thầy cô lựa chọn; nói điều khiến em tự hào.",
+          "text": "Hát hoặc vận động theo một bài hát về Tuyên Quang do thầy cô lựa chọn. Chia sẻ một hình ảnh trong bài hát khiến em tự hào về quê hương.",
           "source": "TQ5, tr. 5"
         }
       ]
@@ -56,7 +56,7 @@
           "items": [
             {
               "path": "assets/tq5-6-1.svg",
-              "caption": "Thành Tuyên Quang",
+              "caption": "Hình 1. Thành Tuyên Quang",
               "source": "TQ5",
               "pdf": 6,
               "bbox": [
@@ -69,7 +69,7 @@
             },
             {
               "path": "assets/tq5-6-2.svg",
-              "caption": "Đình Tân Trào",
+              "caption": "Hình 2. Đình Tân Trào",
               "source": "TQ5",
               "pdf": 6,
               "bbox": [
@@ -82,7 +82,7 @@
             },
             {
               "path": "assets/tq5-7-1.svg",
-              "caption": "Quảng trường Nguyễn Tất Thành",
+              "caption": "Hình 3. Quảng trường Nguyễn Tất Thành",
               "source": "TQ5",
               "pdf": 7,
               "bbox": [
@@ -95,7 +95,7 @@
             },
             {
               "path": "assets/tq5-7-2.svg",
-              "caption": "Bảo tàng tỉnh Tuyên Quang trong tư liệu",
+              "caption": "Hình 4. Bảo tàng tỉnh Tuyên Quang trong tư liệu",
               "source": "TQ5",
               "pdf": 7,
               "bbox": [
@@ -108,7 +108,7 @@
             },
             {
               "path": "assets/tq5-7-3.svg",
-              "caption": "Đền Hạ",
+              "caption": "Hình 5. Đền Hạ",
               "source": "TQ5",
               "pdf": 7,
               "bbox": [
@@ -121,7 +121,7 @@
             },
             {
               "path": "assets/tq5-7-4.svg",
-              "caption": "Thác Nặm Me",
+              "caption": "Hình 6. Thác Nặm Me",
               "source": "TQ5",
               "pdf": 7,
               "bbox": [
@@ -134,7 +134,7 @@
             },
             {
               "path": "assets/tq5-7-5.svg",
-              "caption": "Đền Pác Tạ",
+              "caption": "Hình 7. Đền Pác Tạ",
               "source": "TQ5",
               "pdf": 7,
               "bbox": [
@@ -147,7 +147,7 @@
             },
             {
               "path": "assets/tq5-7-6.svg",
-              "caption": "Cánh đồng Hoàng Khai, nay thuộc phường An Tường",
+              "caption": "Hình 8. Cánh đồng Hoàng Khai, nay thuộc phường An Tường",
               "source": "TQ5",
               "pdf": 7,
               "bbox": [
@@ -160,7 +160,7 @@
             },
             {
               "path": "assets/tq5-8-1.svg",
-              "caption": "Khu du lịch sinh thái Na Hang",
+              "caption": "Hình 9. Khu du lịch sinh thái Na Hang",
               "source": "TQ5",
               "pdf": 8,
               "bbox": [
@@ -173,7 +173,7 @@
             },
             {
               "path": "assets/tq5-8-2.svg",
-              "caption": "Động Tiên",
+              "caption": "Hình 10. Động Tiên",
               "source": "TQ5",
               "pdf": 8,
               "bbox": [
@@ -189,7 +189,7 @@
         {
           "id": "nhan-dien-dia-diem",
           "type": "question",
-          "text": "Quan sát các ảnh Thành Tuyên Quang, đình Tân Trào, Quảng trường Nguyễn Tất Thành, Bảo tàng Tuyên Quang, Đền Hạ, thác Nặm Me, Đền Pác Tạ cánh đồng Hoàng Khai, khu du lịch sinh thái Na Hang và Động Tiên. Chọn một nơi, giới thiệu điều em biết hoặc muốn tìm hiểu và nêu một việc có thể làm để giữ gìn nơi đó.",
+          "text": "Quan sát các ảnh Thành Tuyên Quang, đình Tân Trào, Quảng trường Nguyễn Tất Thành, Bảo tàng Tuyên Quang, Đền Hạ, thác Nặm Me, Đền Pác Tạ, cánh đồng Hoàng Khai, khu du lịch sinh thái Na Hang và Động Tiên. Chọn một nơi, giới thiệu điều em biết hoặc muốn tìm hiểu và nêu một việc có thể làm để giữ gìn nơi đó.",
           "source": "TQ5, tr. 5–7"
         },
         {
@@ -214,7 +214,7 @@
           "items": [
             {
               "path": "assets/tq5-8-3.svg",
-              "caption": "Cam sành",
+              "caption": "Hình 11. Cam sành",
               "source": "TQ5",
               "pdf": 8,
               "bbox": [
@@ -227,7 +227,7 @@
             },
             {
               "path": "assets/tq5-8-4.svg",
-              "caption": "Vùng nguyên liệu chè",
+              "caption": "Hình 12. Vùng nguyên liệu chè",
               "source": "TQ5",
               "pdf": 8,
               "bbox": [
@@ -240,7 +240,7 @@
             },
             {
               "path": "assets/tq5-9-1.svg",
-              "caption": "Nghề đan nón của người Tày ở Minh Quang trong tư liệu",
+              "caption": "Hình 13. Nghề đan nón của người Tày ở Minh Quang trong tư liệu",
               "source": "TQ5",
               "pdf": 9,
               "bbox": [
@@ -253,7 +253,7 @@
             },
             {
               "path": "assets/tq5-9-2.svg",
-              "caption": "Nghề nấu rượu ngô của người Dao Đỏ – tư liệu văn hoá",
+              "caption": "Hình 14. Nghề nấu rượu ngô của người Dao Đỏ – tư liệu văn hoá",
               "source": "TQ5",
               "pdf": 9,
               "bbox": [
@@ -266,7 +266,7 @@
             },
             {
               "path": "assets/tq5-9-3.svg",
-              "caption": "Múa chim gâu của người Cao Lan",
+              "caption": "Hình 15. Múa chim gâu của người Cao Lan",
               "source": "TQ5",
               "pdf": 9,
               "bbox": [
@@ -279,7 +279,7 @@
             },
             {
               "path": "assets/tq5-9-4.svg",
-              "caption": "Lễ hội Thành Tuyên",
+              "caption": "Hình 16. Lễ hội Thành Tuyên",
               "source": "TQ5",
               "pdf": 9,
               "bbox": [
@@ -292,7 +292,7 @@
             },
             {
               "path": "assets/tq5-9-5.svg",
-              "caption": "Cao tốc Tuyên Quang – Phú Thọ trong tư liệu",
+              "caption": "Hình 17. Cao tốc Tuyên Quang – Phú Thọ trong tư liệu",
               "source": "TQ5",
               "pdf": 9,
               "bbox": [
@@ -305,7 +305,7 @@
             },
             {
               "path": "assets/tq5-9-6.svg",
-              "caption": "Lễ hội khinh khí cầu quốc tế năm 2024",
+              "caption": "Hình 18. Lễ hội khinh khí cầu quốc tế năm 2024",
               "source": "TQ5",
               "pdf": 9,
               "bbox": [
@@ -347,7 +347,42 @@
         {
           "id": "ho-so-dia-phuong",
           "type": "question",
-          "text": "Sưu tầm tranh, bài viết, video về quê hương. Lập phiếu tên địa điểm hoặc nét văn hoá, đặc điểm, ý nghĩa, nguồn, nhận xét và hành động của em; có thể phỏng vấn gia đình, tìm ở sách hoặc nguồn chính thống.",
+          "text": "Chọn cảnh đẹp, di tích hoặc một hoạt động kinh tế, văn hóa. Điền phiếu từ sách báo, trang chính thống hoặc phỏng vấn người thân. Ghi nguồn và thời điểm tư liệu. Chọn hình thức trình bày, hoàn thành sản phẩm và tham gia triển lãm.",
+          "source": "TQ5, tr. 9"
+        },
+        {
+          "id": "phieu-thu-thap",
+          "type": "table",
+          "head": [
+            "Mục quan sát",
+            "Em ghi"
+          ],
+          "rows": [
+            [
+              "Địa điểm hoặc hoạt động",
+              "…"
+            ],
+            [
+              "Một số đặc điểm",
+              "…"
+            ],
+            [
+              "Ý nghĩa",
+              "…"
+            ],
+            [
+              "Nhận xét của em",
+              "…"
+            ],
+            [
+              "Việc em có thể làm để phát triển quê hương",
+              "…"
+            ],
+            [
+              "Nguồn và thời điểm tư liệu",
+              "…"
+            ]
+          ],
           "source": "TQ5, tr. 9"
         }
       ]
@@ -359,9 +394,15 @@
       "color": "rose",
       "blocks": [
         {
+          "id": "gioi-thieu-logo-2012",
+          "type": "question",
+          "text": "Xem biểu trưng trong khung Em có biết ở trang in 9, PDF 10, mục Nguồn đối chiếu. Ghi năm ra đời, tác giả, ý nghĩa hình cây đa Tân Trào và màu đỏ. Nêu rõ đây là biểu trưng được giới thiệu cho tỉnh trước hợp nhất.",
+          "source": "TQ5, tr. 9"
+        },
+        {
           "id": "san-pham",
           "type": "question",
-          "text": "Chọn làm album, tấm thẻ, video, sơ đồ tư duy, góc trưng bày hoặc bài thuyết trình. Cùng người thân tìm thêm thơ, bài hát, tranh; ghi tác giả, nguồn, không tự gán tác phẩm của người khác là của em.",
+          "text": "Cùng bạn bè hoặc người thân sưu tầm hoặc sáng tác bài hát, bài thơ, bài viết, tranh hoặc ảnh về cảnh đẹp, thiên nhiên, lịch sử, văn hóa và con người Tuyên Quang. Ghi tên tác giả và nguồn đối với tư liệu sưu tầm.",
           "source": "TQ5, tr. 9"
         }
       ]
@@ -446,6 +487,18 @@
       "unit": "TQ5.1",
       "source_activity": "TQ5, tr. 9 · Chọn làm album, tấm thẻ, video, sơ đồ tư duy, góc trưng bày hoặc bài thuyết trìn",
       "target": "san-pham",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.1",
+      "source_activity": "TQ5, tr. 9 · Phiếu thu thập đủ đặc điểm, ý nghĩa, nhận xét và việc làm",
+      "target": "phieu-thu-thap",
+      "treatment": "adapted_with_source_scope"
+    },
+    {
+      "unit": "TQ5.1",
+      "source_activity": "TQ5, tr. 9 · Phân tích biểu trưng năm 2012 theo hình nguồn",
+      "target": "gioi-thieu-logo-2012",
       "treatment": "adapted_with_source_scope"
     }
   ],

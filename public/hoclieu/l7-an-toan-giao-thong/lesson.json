@@ -60,7 +60,7 @@
         {
           "id": "chieu-dai",
           "type": "source_note",
-          "text": "Sách ghi khoảng 8 277 km đường bộ cùng các phần 522, 310, 220, 1 830 và trên 5 140 km; tổng các phần không khớp hoàn toàn con số tổng nên chưa dùng để tính tỷ trọng hoặc chấm tự động. Mốc 100% trung tâm xã có đường ô tô được nguồn nêu tính đến năm 2020, không phải đánh giá chất lượng mọi tuyến hay hiện trạng tỉnh mới.",
+          "text": "Theo HG7, Hà Giang trước sắp xếp có khoảng 8.277 km đường bộ, gồm 522 km đường quốc lộ, 310 km đường tỉnh, 220 km đường đô thị, 1.830 km đường cấp huyện và trên 5.140 km đường liên xã. Vì số cuối là một cận dưới và tổng là số gần đúng, các số này không đủ để tính tỉ trọng chính xác. Sách ghi đến năm 2020 có đường ô tô đến trung tâm 100% xã, phường, thị trấn; chỉ tiêu nói về kết nối đến trung tâm.",
           "source": "HG7, tr. 55–56"
         },
         {
@@ -159,13 +159,45 @@
         {
           "id": "doc-tuyen",
           "type": "question",
-          "text": "Giới thiệu tuyến ở nơi sống bằng thông tin đã kiểm tra: điểm đầu/cuối, đặc điểm, cảnh báo và cách đi an toàn. Thảo luận bốn trường hợp đường hẹp dốc, sát vực, vừa sạt lở, có nguy cơ lũ quét; nêu khi nào phải ngừng đi và nhờ hỗ trợ.",
+          "text": "Giới thiệu tuyến ở nơi em sống từ thông tin đã tra cứu. Dùng phiếu để thảo luận bốn dạng đường hoặc nguy cơ, nêu dấu hiệu nguy hiểm và lúc cần dừng để tìm phương án an toàn.",
+          "source": "HG7, tr. 58"
+        },
+        {
+          "id": "phieu-nhan-dien-rui-ro-giao-thong",
+          "type": "table",
+          "head": [
+            "Đoạn đường hoặc tình huống",
+            "Dấu hiệu cần chú ý",
+            "Việc em có thể làm an toàn"
+          ],
+          "rows": [
+            [
+              "Đường hẹp và dốc",
+              "…",
+              "…"
+            ],
+            [
+              "Đường cạnh vực sâu",
+              "…",
+              "…"
+            ],
+            [
+              "Đường vừa sạt lở",
+              "…",
+              "…"
+            ],
+            [
+              "Đường có nguy cơ lũ ống, lũ quét",
+              "…",
+              "…"
+            ]
+          ],
           "source": "HG7, tr. 58"
         },
         {
           "id": "tinh-hinh",
           "type": "p",
-          "text": "Nguồn nêu quý I/2021 có 5 872 trường hợp vi phạm bị xử lí, tổng tiền phạt 3 294 300 000 đồng trong vùng tỉnh cũ. Đây không phải số tai nạn hoặc hiện trạng hôm nay. Các ví dụ quanh cổng trường gồm tụ tập, dàn hàng, không chấp hành tín hiệu, không dùng trang bị cần thiết, lạng lách; đánh giá hành vi cụ thể thay vì quy kết cho dân tộc hay vùng cư trú.",
+          "text": "Nguồn nêu quý I/2021 có 5 872 trường hợp vi phạm bị xử lí, tổng tiền phạt 3 294 300 000 đồng trong vùng tỉnh cũ. Đây không phải số tai nạn hoặc hiện trạng hôm nay. Các ví dụ quanh cổng trường gồm tụ tập, dàn hàng, không chấp hành tín hiệu, không dùng trang bị cần thiết, lạng lách; đánh giá hành vi cụ thể thay vì quy kết cho dân tộc hay vùng cư trú. Riêng trong quý I/2021, tư liệu còn nêu 76 trường và 2.728 cán bộ, giáo viên, học sinh tham gia tuyên truyền giao thông. Đây là chỉ tiêu hoạt động giáo dục, tách khỏi số vụ bị xử lí.",
           "source": "HG7, tr. 58–59"
         },
         {

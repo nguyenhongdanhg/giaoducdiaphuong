@@ -478,6 +478,49 @@
           "type": "question",
           "text": "Lập bảng đặc điểm hoa văn của Dao Đỏ, Dao Tiền, Mông Hoa, Pà Thẻn, Nùng: vị trí – loại hình – kĩ thuật – ý nghĩa theo nguồn. Phân biệt điều trực tiếp quan sát được và ý nghĩa cần người thực hành hoặc tài liệu giải thích.",
           "source": "TQ8, tr. 21 (PDF24)"
+        },
+        {
+          "id": "phieu-so-sanh-hoa-van",
+          "type": "table",
+          "head": [
+            "Nhóm trang phục",
+            "Vị trí hoạ tiết",
+            "Hình, màu hoặc bố cục",
+            "Kĩ thuật và ý nghĩa theo tư liệu"
+          ],
+          "rows": [
+            [
+              "Dao Đỏ",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "Dao Tiền",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "Mông Hoa",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "Pà Thẻn",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "Nùng",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "TQ8, tr. 15–21 (PDF 18–24)"
         }
       ]
     },
@@ -496,7 +539,7 @@
         {
           "id": "gioi-thieu",
           "type": "question",
-          "text": "Viết đoạn ngắn giới thiệu hoạ tiết trang phục của một cộng đồng: màu, vị trí, kĩ thuật, ý nghĩa, nguồn ảnh; không biến lựa chọn mẫu thành nhận xét hơn kém giữa các cộng đồng.",
+          "text": "Viết đoạn ngắn về hoa văn trên trang phục truyền thống của một cộng đồng ở Tuyên Quang. Chọn một ảnh trong bài, nêu hình, màu, vị trí hoặc kĩ thuật và giải thích ý nghĩa nếu có nguồn.",
           "source": "TQ8, tr. 21 (PDF24)"
         }
       ]

@@ -96,7 +96,7 @@
         {
           "id": "doc-dia-hinh",
           "type": "question",
-          "text": "Dựa hình 1 và đoạn đọc, nêu dạng địa hình chủ yếu, sự phân hoá, độ dốc. Đọc chú giải, hướng bắc, thang độ cao trước khi giải thích màu, không dùng bản đồ này đo ranh giới mới.",
+          "text": "Dùng chú giải Hình 1 để đọc phân tầng độ cao, dạng địa hình, hướng nghiêng và nơi địa hình bị chia cắt. Chọn hai vị trí thuộc hai đai khác nhau làm ví dụ.",
           "source": "HG8, tr. 26"
         },
         {
@@ -314,7 +314,7 @@
               "60,62"
             ],
             [
-              "Mùn vàng đỏ núi cao900–1800 m",
+              "Mùn vàng đỏ trên núi cao (900–1.800 m)",
               "208 684,00",
               "26,37"
             ],
@@ -334,7 +334,7 @@
               "90,80"
             ],
             [
-              "Đất khác(núi đá,sông,hồ…)",
+              "Đất khác (núi đá, sông, hồ…)",
               "72 781,92",
               "9,20"
             ],
@@ -349,7 +349,7 @@
         {
           "id": "dat-mau-thuan",
           "type": "source_note",
-          "text": "Đoạn văn ghi phù sa+thung lũng22281 ha,2,81%; nhóm đen+đỏ vàng+các nhóm mùn696387,2 ha,88,33%, trong khi bảng cho số tổng hợp không hoàn toàn khớp. Các hàng tỉ lệ cũng có làm tròn; không dùng bảng/đoạn để tự tạo đáp án tính cộng khi chưa đối chiếu thống kê gốc. Nguồn nêu tiềm năng lâm nghiệp trên 520 nghìnha nhưng thiếu kì kiểm kê, không chuyển thành diện tích rừng hiện có.",
+          "text": "Cộng đúng các hàng trong bảng cho 22.281,00 ha đất phù sa và thung lũng, và 696.387,20 ha đất đen, đỏ vàng và hai nhóm mùn. Cả hai diện tích đều khớp đoạn văn. Riêng nhóm thứ hai, cộng các tỉ lệ từng hàng được 87,99%, trong khi đoạn văn ghi 88,33%. Giữ số đã in và nêu chênh lệch 0,34 điểm phần trăm khi đọc bảng; cần bảng thống kê gốc để xác minh tỉ lệ. Diện tích có tiềm năng lâm nghiệp không phải diện tích rừng hiện có.",
           "source": "HG8, tr. 32"
         },
         {
@@ -402,7 +402,7 @@
         {
           "id": "doc-dat",
           "type": "question",
-          "text": "Kể tên nhóm đất chính, cây phù hợp theo nguồn; đọc biểu đồ2021, phân biệt nhóm đất tự nhiên với mục đích sử dụng đất. Không dùng biểu đồ2021 để khẳng định hiện trạng năm nay.",
+          "text": "Kể các nhóm đất chính. Dùng diện tích và tỉ lệ trong bảng để so sánh hai nhóm; nếu dùng biểu đồ năm 2021, cho biết đó là cơ cấu sử dụng đất, với những nhóm khác cách phân loại theo loại đất ở bảng.",
           "source": "HG8, tr. 33"
         },
         {

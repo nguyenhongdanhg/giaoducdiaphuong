@@ -148,6 +148,29 @@
           "source": "HG2, hoạt động 3, tr. 11"
         },
         {
+          "id": "phieu-quan-sat-ruong-bac-thang",
+          "type": "table",
+          "head": [
+            "Thời điểm",
+            "Màu sắc hoặc hình ảnh em quan sát được"
+          ],
+          "rows": [
+            [
+              "Mùa nước đổ",
+              "…"
+            ],
+            [
+              "Khi lúa xanh",
+              "…"
+            ],
+            [
+              "Khi lúa chín",
+              "…"
+            ]
+          ],
+          "source": "HG2, tr. 11"
+        },
+        {
           "id": "dieu-em-thich",
           "type": "question",
           "text": "Chia sẻ điều em thích nhất về ruộng bậc thang Hoàng Su Phì.",
@@ -167,6 +190,23 @@
           "type": "question",
           "text": "Giới thiệu một cảnh đẹp nơi em ở: tên, địa điểm và điều em thích nhất.",
           "source": "HG2, hoạt động 5, tr. 12"
+        },
+        {
+          "id": "phieu-gioi-thieu-canh-dep",
+          "type": "table",
+          "head": [
+            "Tên cảnh đẹp",
+            "Địa chỉ hiện nay",
+            "Điều em thích nhất"
+          ],
+          "rows": [
+            [
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "HG2, tr. 12"
         },
         {
           "id": "bao-ve",

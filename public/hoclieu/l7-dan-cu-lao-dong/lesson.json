@@ -91,6 +91,37 @@
           ]
         },
         {
+          "id": "bang-quy-mo-dan-so",
+          "type": "table",
+          "head": [
+            "Năm",
+            "Dân số trung bình (nghìn người)"
+          ],
+          "rows": [
+            [
+              2009,
+              "725,2"
+            ],
+            [
+              2015,
+              "756,4"
+            ],
+            [
+              2017,
+              "770,5"
+            ],
+            [
+              2019,
+              "786,3"
+            ],
+            [
+              2020,
+              "792,9"
+            ]
+          ],
+          "source": "TQ7, Hình 5.1, tr. 35; phạm vi trước sắp xếp"
+        },
+        {
           "id": "tang-tu-nhien",
           "type": "table",
           "head": [
@@ -242,6 +273,60 @@
           ]
         },
         {
+          "id": "bang-co-cau-tuoi-2019",
+          "type": "table",
+          "head": [
+            "Nhóm tuổi",
+            "Tỉ lệ (%)"
+          ],
+          "rows": [
+            [
+              "0–14 tuổi",
+              "27,6"
+            ],
+            [
+              "15–64 tuổi",
+              "65,4"
+            ],
+            [
+              "Từ 65 tuổi trở lên",
+              "7,0"
+            ]
+          ],
+          "source": "TQ7, Hình 5.2, tr. 37; Tổng điều tra dân số và nhà ở năm 2019"
+        },
+        {
+          "id": "bang-thanh-phan-dan-toc-2019",
+          "type": "table",
+          "head": [
+            "Dân tộc hoặc nhóm thống kê",
+            "Tỉ lệ (%)"
+          ],
+          "rows": [
+            [
+              "Kinh",
+              "43,2"
+            ],
+            [
+              "Tày",
+              "26,2"
+            ],
+            [
+              "Dao",
+              "13,4"
+            ],
+            [
+              "Sán Chay",
+              "9,0"
+            ],
+            [
+              "Các dân tộc khác",
+              "8,2"
+            ]
+          ],
+          "source": "TQ7, Hình 5.3, tr. 37; Tổng điều tra dân số và nhà ở năm 2019"
+        },
+        {
           "id": "doc-co-cau",
           "type": "question",
           "text": "Trình bày cơ cấu giới tính, tuổi, thành phần dân tộc theo bảng, biểu đồ; nêu nguồn và năm. Mô tả nhóm thống kê không đồng nghĩa mọi người trong nhóm có cùng tập quán, nghề hoặc năng lực.",
@@ -260,7 +345,7 @@
           "items": [
             {
               "path": "assets/tq7-39-1.svg",
-              "caption": "Bản đồ dân cư theo địa giới trong sách, dữ liệu lịch sử",
+              "caption": "Hình 5.6. Bản đồ dân cư tỉnh Tuyên Quang trước sắp xếp. Đọc thang màu mật độ và chú giải quy mô dân số riêng.",
               "source": "TQ7",
               "pdf": 39,
               "bbox": [
@@ -450,6 +535,33 @@
           ]
         },
         {
+          "id": "bang-lao-dong-theo-khu-vuc",
+          "type": "table",
+          "head": [
+            "Khu vực kinh tế",
+            "Năm 2015 (%)",
+            "Năm 2020 (%)"
+          ],
+          "rows": [
+            [
+              "Nông – lâm – thuỷ sản",
+              "59,3",
+              "48,9"
+            ],
+            [
+              "Công nghiệp – xây dựng",
+              "14,0",
+              "21,8"
+            ],
+            [
+              "Dịch vụ",
+              "26,7",
+              "29,3"
+            ]
+          ],
+          "source": "TQ7, Hình 5.9, tr. 42; phạm vi trước sắp xếp"
+        },
+        {
           "id": "doc-lao-dong",
           "type": "question",
           "text": "Dùng hình 5.9 nhận xét cơ cấu ngành; nêu điểm mạnh, hạn chế và lí do quan tâm việc làm. Đánh dấu ô nghi vấn trong bảng 5.4, không lấy làm bằng chứng kết luận.",
@@ -611,6 +723,31 @@
           "id": "cac-dan-toc",
           "type": "question",
           "text": "Lập bảng cộng đồng – ví dụ sản xuất – sản phẩm tiêu biểu – nơi, thời điểm, nguồn; không coi mỗi dân tộc chỉ làm một nghề hoặc gán tính cách theo nhóm.",
+          "source": "TQ7, tr. 46"
+        },
+        {
+          "id": "phieu-san-xuat-dia-phuong",
+          "type": "table",
+          "head": [
+            "Cộng đồng",
+            "Ví dụ hoạt động sản xuất",
+            "Sản phẩm tiêu biểu",
+            "Địa bàn, nguồn và thời điểm"
+          ],
+          "rows": [
+            [
+              "…",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
           "source": "TQ7, tr. 46"
         }
       ]

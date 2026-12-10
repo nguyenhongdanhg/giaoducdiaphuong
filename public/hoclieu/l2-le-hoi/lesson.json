@@ -135,13 +135,13 @@
         {
           "id": "thoi-gian-nguon",
           "type": "source_note",
-          "text": "Tài liệu Hà Giang giới thiệu lễ hội vào những ngày đầu tháng Giêng. Tài liệu Tuyên Quang nêu các lễ hội Lồng tông của người Tày có thể diễn ra từ mùng 3 đến ngày 25 tháng Giêng âm lịch. Mỗi địa phương chọn ngày theo phong tục và một đợt hội thường kéo dài khoảng ba ngày. Tài liệu Tuyên Quang ghi lễ hội Lồng tông của người Tày ở tỉnh được đưa vào danh mục di sản văn hoá phi vật thể quốc gia năm 2012.",
+          "text": "Lễ hội Lồng tồng thường diễn ra vào đầu tháng Giêng âm lịch. Tùy địa phương, các lễ hội của người Tày có thể diễn ra từ mùng 3 đến ngày 25 tháng Giêng. Một đợt hội thường kéo dài khoảng ba ngày. Năm 2012, lễ hội Lồng tông của người Tày ở địa bàn Tuyên Quang trước sáp nhập được đưa vào danh mục di sản văn hoá phi vật thể quốc gia.",
           "source": "HG2, tr. 32; TQ2, tr. 27"
         },
         {
           "id": "dan-toc-thoi-gian",
           "type": "question",
-          "text": "Lễ hội được giới thiệu gắn với những dân tộc nào? Theo từng tư liệu nguồn, lễ hội được tổ chức vào thời gian nào?",
+          "text": "Lễ hội gắn với những dân tộc nào? Lễ hội thường diễn ra vào tháng nào? Vì sao các địa phương có thể chọn những ngày khác nhau?",
           "source": "HG2, hoạt động 1–2; TQ2, hoạt động 1–2"
         },
         {
@@ -287,6 +287,41 @@
           "type": "question",
           "text": "Đóng vai hướng dẫn viên giới thiệu lễ hội Lồng tồng: tên lễ hội, dân tộc, thời gian, địa điểm, hoạt động chính và điều em ấn tượng.",
           "source": "HG2, hoạt động 5"
+        },
+        {
+          "id": "phieu-gioi-thieu-long-tong",
+          "type": "table",
+          "head": [
+            "Điều cần giới thiệu",
+            "Em điền"
+          ],
+          "rows": [
+            [
+              "Tên lễ hội",
+              "…"
+            ],
+            [
+              "Dân tộc",
+              "…"
+            ],
+            [
+              "Thời gian",
+              "…"
+            ],
+            [
+              "Địa điểm",
+              "…"
+            ],
+            [
+              "Hoạt động chính",
+              "…"
+            ],
+            [
+              "Điều em ấn tượng",
+              "…"
+            ]
+          ],
+          "source": "HG2, tr. 34"
         }
       ],
       "collapsible": true

@@ -392,13 +392,40 @@
         {
           "id": "thiet-ke",
           "type": "question",
-          "text": "Từ bài viết, chọn tờ gấp, kịch bản/video hoặc hành trình học tập; bảo đảm nội dung và hình ảnh nhất quán. Có thể tạo nhiều loại nhưng không bắt buộc mua dịch vụ hoặc tự đi thực địa.",
+          "text": "Chọn một sản phẩm từ bài viết: tờ gấp, video hoặc hành trình học tập. Dùng phiếu để bố trí nội dung, nguồn cần kiểm tra và phần việc của nhóm.",
+          "source": "HG8, tr. 38–39"
+        },
+        {
+          "id": "phieu-thiet-ke-truyen-thong",
+          "type": "table",
+          "head": [
+            "Sản phẩm",
+            "Thông tin hoặc hình ảnh cần chuẩn bị",
+            "Việc cần xác minh"
+          ],
+          "rows": [
+            [
+              "Tờ gấp",
+              "Tên và vị trí của điểm đến, mô tả ngắn, ảnh tiêu biểu từng mặt.",
+              "Tên và địa chỉ hiện hành; quyền sử dụng ảnh."
+            ],
+            [
+              "Video",
+              "Cảnh tiêu biểu, lời giới thiệu, nguồn nhạc và phụ đề.",
+              "Ảnh quay có phép; nguồn, thời điểm và quyền sử dụng nhạc."
+            ],
+            [
+              "Hành trình",
+              "Thời gian dự kiến, điểm đến, đường đi và hoạt động.",
+              "Giờ mở cửa, điều kiện đường đi, thông báo có ngày và nguồn."
+            ]
+          ],
           "source": "HG8, tr. 38–39"
         },
         {
           "id": "dong-vai",
           "type": "question",
-          "text": "Chọn vai người truyền thông giới thiệu tờ gấp hoặc hướng dẫn viên giới thiệu hành trình/video. Báo cáo tóm tắt việc đã làm → trình bày bài giới thiệu → trình diễn sản phẩm; phân biệt bản thiết kế với sản phẩm đã thực hiện.",
+          "text": "Đóng vai hướng dẫn viên. Tóm tắt việc nhóm đã làm, giới thiệu điểm đến, rồi trình bày tờ gấp, video hoặc hành trình. Mời người nghe kiểm tra một thông tin thực tế và góp ý.",
           "source": "HG8, tr. 39–40"
         },
         {
