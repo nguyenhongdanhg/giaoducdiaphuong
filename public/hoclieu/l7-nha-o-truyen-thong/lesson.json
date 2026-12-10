@@ -50,7 +50,7 @@
           "items": [
             {
               "path": "assets/hg7-21-1.svg",
-              "caption": "Nhà cổ Chúng Pủa – ảnh Phan Văn Diện",
+              "caption": "Hình 1. Nhà cổ Chúng Pủa – ảnh Phan Văn Diện",
               "source": "HG7",
               "pdf": 21,
               "bbox": [
@@ -74,7 +74,7 @@
         {
           "id": "da-dang",
           "type": "p",
-          "text": "Sách giới thiệu nhà trình tường của người Mông, nhà sàn của người Tày, nhà xây bằng gạch, đá của người Giáy và các công trình giao thoa kiến trúc ở phố cổ Đồng Văn. Mỗi kiểu nhà phản ánh điều kiện nơi ở, quan niệm và sinh hoạt của người dân.",
+          "text": "Các ví dụ gồm nhà trình tường của người Mông, Lô Lô, nhà sàn của người Tày, nhà sàn và nhà đất của người Giáy, cùng các công trình giao thoa kiến trúc ở phố cổ Đồng Văn. Mỗi kiểu nhà có cách tổ chức không gian, kết cấu và vật liệu phù hợp với việc sinh hoạt ở từng nơi.",
           "source": "HG7, tr. 22"
         },
         {
@@ -111,7 +111,7 @@
           "items": [
             {
               "path": "assets/hg7-22-1.svg",
-              "caption": "Nhà trình tường người Mông trong tư liệu",
+              "caption": "Hình 2. Nhà trình tường người Mông trong tư liệu",
               "source": "HG7",
               "pdf": 22,
               "bbox": [
@@ -124,7 +124,7 @@
             },
             {
               "path": "assets/hg7-23-1.svg",
-              "caption": "Nhà người Lô Lô trong tư liệu",
+              "caption": "Hình 3. Nhà người Lô Lô trong tư liệu",
               "source": "HG7",
               "pdf": 23,
               "bbox": [
@@ -137,7 +137,7 @@
             },
             {
               "path": "assets/hg7-23-2.svg",
-              "caption": "Nhà sàn người Tày trong tư liệu",
+              "caption": "Hình 4. Nhà người Tày ở thôn Bản Lạn, thị trấn Yên Phú, huyện Bắc Mê theo địa danh trong sách (ảnh Nguyễn Quang Chung)",
               "source": "HG7",
               "pdf": 23,
               "bbox": [
@@ -150,7 +150,7 @@
             },
             {
               "path": "assets/hg7-24-1.svg",
-              "caption": "Nhà người Giáy trong tư liệu",
+              "caption": "Hình 5. Nhà người Giáy trong tư liệu",
               "source": "HG7",
               "pdf": 24,
               "bbox": [
@@ -182,7 +182,7 @@
           "items": [
             {
               "path": "assets/hg7-25-1.svg",
-              "caption": "Nhà tại phố cổ Đồng Văn",
+              "caption": "Hình 6. Nhà tại phố cổ Đồng Văn",
               "source": "HG7",
               "pdf": 25,
               "bbox": [
@@ -195,7 +195,7 @@
             },
             {
               "path": "assets/hg7-26-1.svg",
-              "caption": "Nhà cổ người Mông trong tư liệu Đồng Văn",
+              "caption": "Hình 7. Nhà cổ người Mông trong tư liệu Đồng Văn",
               "source": "HG7",
               "pdf": 26,
               "bbox": [
@@ -227,7 +227,7 @@
           "items": [
             {
               "path": "assets/hg7-27-1.svg",
-              "caption": "Nhà cộng đồng Nậm Đăm – ảnh Vàng Thị Hạnh",
+              "caption": "Hình 8. Nhà cộng đồng Nậm Đăm – ảnh Vàng Thị Hạnh",
               "source": "HG7",
               "pdf": 27,
               "bbox": [
@@ -265,6 +265,43 @@
           "type": "question",
           "text": "Lập bảng kiểu nhà – cộng đồng, ví dụ – thành phần cấu tạo – vật liệu – công năng – nguồn. Ghi “chưa rõ” ở chi tiết không đọc được, không điền bằng phỏng đoán.",
           "source": "HG7, tr. 26"
+        },
+        {
+          "id": "phieu-kieu-nha-truyen-thong",
+          "type": "table",
+          "head": [
+            "Kiểu nhà",
+            "Cộng đồng",
+            "Các thành phần cấu tạo",
+            "Vật liệu chính"
+          ],
+          "rows": [
+            [
+              "…",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "HG7, tr. 26"
+        },
+        {
+          "id": "so-sanh-nha-cong-dong",
+          "type": "question",
+          "text": "Quan sát hình 8 về nhà cộng đồng Nậm Đăm, xây năm 2016. Tìm một điểm giống và một điểm khác với kiểu nhà trình tường ở hình 2 hoặc 3. Nêu chi tiết trong ảnh làm căn cứ.",
+          "source": "HG7, tr. 26–27"
         },
         {
           "id": "mo-hinh",

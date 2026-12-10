@@ -378,21 +378,22 @@
         "l6-da-dang-sinh-hoc",
         "l6-dong-vat-hoang-da",
         "l7-lich-su-x-xvi",
-        "l7-tuc-ngu-ca-dao"
+        "l7-tuc-ngu-ca-dao",
+        "l7-mua-dan-gian",
+        "l7-nha-o-truyen-thong"
       ],
       "registry_and_local_route_checks": 143,
       "production_revisions_verified": 0,
       "last_reviewed": {
-        "lesson": "l7-tuc-ngu-ca-dao",
-        "HG7_pdf": "11–20",
-        "TQ7_pdf": "5–10"
+        "lesson": "l7-nha-o-truyen-thong",
+        "HG7_pdf": "21–27"
       },
       "next_review": {
-        "lesson": "l7-mua-dan-gian",
-        "source_unit": "TQ7.2",
-        "start_pdf": 11,
-        "end_pdf": 18,
-        "scope": "Đối chiếu chú thích ảnh, động tác minh hoạ và hoạt động trình diễn."
+        "lesson": "l7-le-hoi",
+        "source_unit": "HG7.4",
+        "start_pdf": 28,
+        "end_pdf": 34,
+        "scope": "Đối chiếu lễ hội, địa bàn, ảnh, hoạt động học tập và nguồn lịch theo năm."
       },
       "ledger": "docs/DOI_CHIEU_TRANG_NGUON_143_BAI.csv",
       "release_gate": "Chỉ hợp nhất khi đã đối chiếu toàn bộ 143 bài, kiểm thử đạt và ghi rõ những vấn đề cần xác minh. Hai bản nháp lớp 10 được theo dõi riêng."

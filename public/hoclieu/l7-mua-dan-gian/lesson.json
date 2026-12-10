@@ -61,7 +61,7 @@
         {
           "id": "mua-bat",
           "type": "p",
-          "text": "Múa bát của người Tày trong nguồn gắn hình ảnh ươm tơ, dệt vải. Bát và đũa trở thành đạo cụ, tiếng gõ hoà chuyển động cổ tay, chân, nhịp nhanh chậm; thường có nhóm 6–8 người trong mô tả, không phải số lượng bắt buộc. Điệu múa gợi công sức lao động, mong ước đủ ăn, mặc đẹp và niềm vui cộng đồng.",
+          "text": "Múa bát của người Tày gợi việc ươm tơ, dệt vải. Theo sách, chiếc bát gợi vật dùng khi ươm tơ, đôi đũa gợi dụng cụ để tách sợi tơ; khi múa, tiếng gõ bát hoà với chuyển động cổ tay và bước chân. Sách mô tả nhóm thường có 6–8 người. Nhịp lúc nhanh, lúc chậm gợi niềm vui lao động và ước mong đủ ăn, mặc đẹp.",
           "source": "TQ7, tr. 13"
         },
         {
@@ -71,7 +71,7 @@
           "items": [
             {
               "path": "assets/tq7-13-1.svg",
-              "caption": "Múa bát của người Tày",
+              "caption": "Hình 2.1. Múa bát của người Tày",
               "source": "TQ7",
               "pdf": 13,
               "bbox": [
@@ -97,7 +97,7 @@
           "items": [
             {
               "path": "assets/tq7-14-1.svg",
-              "caption": "Múa bắt ba ba của người Dao trong tư liệu",
+              "caption": "Hình 2.2. Múa bắt ba ba của người Dao trong tư liệu",
               "source": "TQ7",
               "pdf": 14,
               "bbox": [
@@ -113,7 +113,7 @@
         {
           "id": "pang-loong",
           "type": "p",
-          "text": "Pâng loóng của người Cao Lan gắn mừng cơm mới, bày tỏ cảm ơn về mùa màng. Động tác ước lệ nối quá trình làm nương, tra hạt, thu hoạch, giã gạo; trống và ống tre tạo thanh âm sôi nổi, có phối hợp nhiều người. Sách vừa diễn đạt là không diễn ra trong nghi lễ, vừa mô tả ý nghĩa tâm linh; cần phân biệt bối cảnh hội cơm mới với các nghi thức cụ thể, tránh kết luận tuyệt đối.",
+          "text": "Pâng loóng của người Cao Lan gắn với Tết mừng cơm mới, bày tỏ lòng biết ơn Thần Nông trong cách kể của cộng đồng. Động tác ước lệ nhắc quá trình làm nương từ tra hạt đến gặt và giã gạo. Tiếng trống và ống tre hoà với động tác của người múa. Sách tách dịp mừng cơm mới khỏi các nghi lễ tín ngưỡng khác.",
           "source": "TQ7, tr. 15–16"
         },
         {
@@ -123,7 +123,7 @@
           "items": [
             {
               "path": "assets/tq7-15-1.svg",
-              "caption": "Múa pâng loóng của người Cao Lan",
+              "caption": "Hình 2.3. Múa pâng loóng của người Cao Lan",
               "source": "TQ7",
               "pdf": 15,
               "bbox": [
@@ -149,7 +149,7 @@
           "items": [
             {
               "path": "assets/tq7-16-1.svg",
-              "caption": "Múa khèn của người Mông",
+              "caption": "Hình 2.4. Múa khèn của người Mông",
               "source": "TQ7",
               "pdf": 16,
               "bbox": [
@@ -178,6 +178,33 @@
           "id": "bang-dieu-mua",
           "type": "question",
           "text": "Lập bảng tên điệu múa – cộng đồng – bối cảnh – động tác, nhạc cụ, đạo cụ – nội dung, ý nghĩa – nguồn. Với thông tin chưa kiểm chứng, đặt câu hỏi cho nghệ nhân thay vì tự điền.",
+          "source": "TQ7, tr. 17"
+        },
+        {
+          "id": "phieu-quan-sat-dieu-mua",
+          "type": "table",
+          "head": [
+            "Tên điệu múa",
+            "Cộng đồng",
+            "Đặc điểm quan sát được"
+          ],
+          "rows": [
+            [
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…",
+              "…"
+            ]
+          ],
           "source": "TQ7, tr. 17"
         }
       ]
@@ -217,7 +244,7 @@
         {
           "id": "ho-so-dieu-mua",
           "type": "question",
-          "text": "Tìm hiểu một điệu múa qua người am hiểu, bảo tàng, thư viện hoặc nguồn số xác định tác giả. Chọn video, bài trình chiếu, sách ảnh hoặc áp phích; ghi nguồn, thời điểm, sự đồng ý khi ghi hình. Báo cáo bằng thuyết trình, triển lãm hoặc trình chiếu; chỉ trình diễn động tác được hướng dẫn phù hợp.",
+          "text": "Tìm tư liệu về một điệu múa qua người am hiểu, bảo tàng, thư viện hoặc nguồn trực tuyến xác định được tác giả. Chọn video, bài trình chiếu, sách ảnh hoặc áp phích. Sau đó báo cáo bằng thuyết trình, triển lãm, trình chiếu hoặc động tác đã được hướng dẫn. Ghi nguồn, thời điểm và xin phép khi ghi hình.",
           "source": "TQ7, tr. 18"
         },
         {
