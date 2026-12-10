@@ -39,7 +39,7 @@
         {
           "id": "khoi-dong",
           "type": "question",
-          "text": "Trao đổi lời cảnh báo trong hai câu ca dao, tục ngữ về cờ bạc và bói toán ở trang 49. Phân biệt phê phán hành vi gây hại, trục lợi với tôn trọng con người, phong tục và tín ngưỡng; không dùng câu nói để chế giễu một cộng đồng.",
+          "text": "Đọc câu “Cờ bạc là bác thằng bần / Cửa nhà bán hết tra chân vào cùm” trong sách. Em hiểu câu này muốn khuyên điều gì? Nêu hậu quả cụ thể đối với việc học, sinh hoạt hoặc gia đình.",
           "source": "HG8, tr. 49"
         }
       ]
@@ -181,7 +181,7 @@
         {
           "id": "mau-thuan-tong",
           "type": "source_note",
-          "text": "Ba nhóm được liệt kê có tổng 417, không bằng 776. Đoạn chưa làm rõ các nhóm còn lại hoặc sai lệch; giữ cả số tổng và số thành phần để đối chiếu, không tự sửa, tính cơ cấu hoặc chấm tự động.",
+          "text": "Tổng ba nhóm được liệt kê là 417 cơ sở, trong khi đoạn văn ghi tổng số 776. Phần mô tả không nói rõ ba nhóm có bao quát tất cả cơ sở hay không. Ghi cả hai kết quả và nêu dữ liệu còn cần có để tính cơ cấu.",
           "source": "HG8, tr. 50"
         },
         {
@@ -348,7 +348,39 @@
         {
           "id": "bon-tinh-huong",
           "type": "question",
-          "text": "Đóng vai bốn tình huống: bạn rủ chơi bài ăn tiền; rủ uống thuốc lạ để hưng phấn; người lạ nhờ chuyển gói đồ trả công; phát hiện nhóm có hành vi nghi liên quan ma tuý cuối bản. Nêu lời từ chối, cách rời nơi nguy cơ và người hỗ trợ. Không thử thuốc, mở gói kiểm tra, theo dõi hoặc đối đầu; kể lại sự việc an toàn với người lớn và cơ quan có trách nhiệm.",
+          "text": "Chọn một trong bốn tình huống để đóng vai. Nêu cách từ chối, rời khỏi nơi nguy hiểm và người cần báo. Nếu gặp vật hoặc đồ uống lạ, giữ khoảng cách và nhờ người có trách nhiệm hỗ trợ.",
+          "source": "HG8, tr. 54"
+        },
+        {
+          "id": "phieu-xu-ly-tinh-huong",
+          "type": "table",
+          "head": [
+            "Tình huống",
+            "Việc em có thể làm",
+            "Người em có thể nhờ hỗ trợ"
+          ],
+          "rows": [
+            [
+              "Bạn rủ chơi bài ăn tiền",
+              "…",
+              "…"
+            ],
+            [
+              "Bạn rủ uống một loại thuốc lạ",
+              "…",
+              "…"
+            ],
+            [
+              "Người lạ nhờ mang gói đồ và hứa trả công",
+              "…",
+              "…"
+            ],
+            [
+              "Thấy hành vi đáng lo ở nơi công cộng",
+              "…",
+              "…"
+            ]
+          ],
           "source": "HG8, tr. 54"
         }
       ]
