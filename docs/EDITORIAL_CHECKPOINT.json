@@ -381,20 +381,22 @@
         "l7-tuc-ngu-ca-dao",
         "l7-mua-dan-gian",
         "l7-nha-o-truyen-thong",
-        "l7-le-hoi"
+        "l7-le-hoi",
+        "l7-di-tich-danh-thang"
       ],
       "registry_and_local_route_checks": 143,
       "production_revisions_verified": 0,
       "last_reviewed": {
-        "lesson": "l7-le-hoi",
-        "HG7_pdf": "28–34"
+        "lesson": "l7-di-tich-danh-thang",
+        "HG7_pdf": "35–42",
+        "TQ7_pdf": "26–32"
       },
       "next_review": {
-        "lesson": "l7-di-tich-danh-thang",
-        "source_unit": "HG7.5 và TQ7.4",
-        "start_pdf": 35,
-        "end_pdf": 42,
-        "scope": "HG7 trang 35–42 và TQ7 trang 26–32; đối chiếu xếp hạng, ảnh, địa danh và hoạt động."
+        "lesson": "l7-nghe-nghiep",
+        "source_unit": "HG7.6",
+        "start_pdf": 43,
+        "end_pdf": 49,
+        "scope": "Đối chiếu ví dụ nghề nghiệp, phiếu hoạt động và dữ kiện hiện hành."
       },
       "ledger": "docs/DOI_CHIEU_TRANG_NGUON_143_BAI.csv",
       "release_gate": "Chỉ hợp nhất khi đã đối chiếu toàn bộ 143 bài, kiểm thử đạt và ghi rõ những vấn đề cần xác minh. Hai bản nháp lớp 10 được theo dõi riêng."

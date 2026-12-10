@@ -184,7 +184,7 @@
           "items": [
             {
               "path": "assets/hg7-39-1.svg",
-              "caption": "Chuông Bình Lâm – ảnh Nguyễn Quang Chung",
+              "caption": "Hình 4 (HG7). Chuông chùa Bình Lâm có quai hình rồng và minh văn chữ Hán (ảnh Nguyễn Quang Chung)",
               "source": "HG7",
               "pdf": 39,
               "bbox": [
@@ -271,7 +271,7 @@
         {
           "id": "bao-ninh",
           "type": "p",
-          "text": "Chùa Bảo Ninh Sùng Phúc gắn mốc 1107 thời Lý; nguồn mô tả cột gỗ, chân đá hoa sen, di vật ngói gạch và bia. Văn bia chữ Hán trên đá xanh đặt trên rùa, ghi nội dung Phật giáo, công đức dòng họ Hà và sự kiện vùng Vị Long; là nguồn nghiên cứu lịch sử, không chỉ vật trang trí. Nguồn nêu chùa xếp hạng 1998, văn bia là Bảo vật quốc gia năm 2013. Bia cao 1,39 m, rộng 0,8 m, dày 0,18 m theo mô tả, không nhầm kích thước rùa với bia.",
+          "text": "Chùa Bảo Ninh Sùng Phúc gắn mốc 1107 thời Lý; nguồn mô tả cột gỗ, chân đá hoa sen, di vật ngói gạch và bia. Văn bia chữ Hán trên đá xanh đặt trên rùa, ghi nội dung Phật giáo, công đức dòng họ Hà và sự kiện vùng Vị Long; là nguồn nghiên cứu lịch sử, không chỉ vật trang trí. Nguồn nêu chùa xếp hạng 1998, văn bia là Bảo vật quốc gia năm 2013. Bia cao 1,39 m, rộng 0,8 m, dày 0,18 m theo mô tả, không nhầm kích thước rùa với bia. Theo tư liệu, bia dựng năm 1107, trán bia trang trí rồng, đặt trên lưng rùa đá cao khoảng 0,45 m. Bài minh nhắc đến dòng họ Hà và việc lực lượng châu Vị Long tham gia cuộc chống Tống dưới thời Lý.",
           "source": "TQ7, tr. 27–28"
         },
         {
@@ -281,7 +281,7 @@
           "items": [
             {
               "path": "assets/tq7-27-1.svg",
-              "caption": "Chùa Bảo Ninh Sùng Phúc",
+              "caption": "Hình 4.1 (TQ7). Chùa Bảo Ninh Sùng Phúc",
               "source": "TQ7",
               "pdf": 27,
               "bbox": [
@@ -294,7 +294,7 @@
             },
             {
               "path": "assets/tq7-28-1.svg",
-              "caption": "Văn bia Bảo Ninh Sùng Phúc",
+              "caption": "Hình 4.2 (TQ7). Văn bia Bảo Ninh Sùng Phúc",
               "source": "TQ7",
               "pdf": 28,
               "bbox": [
@@ -326,7 +326,7 @@
           "items": [
             {
               "path": "assets/tq7-29-1.svg",
-              "caption": "Chùa Phúc Lâm ở Thượng Lâm",
+              "caption": "Hình 4.3 (TQ7). Chùa Phúc Lâm ở Thượng Lâm",
               "source": "TQ7",
               "pdf": 29,
               "bbox": [
@@ -339,7 +339,7 @@
             },
             {
               "path": "assets/tq7-30-1.svg",
-              "caption": "Tượng gỗ trong chùa Phúc Lâm",
+              "caption": "Hình 4.4 (TQ7). Tượng gỗ trong chùa Phúc Lâm",
               "source": "TQ7",
               "pdf": 30,
               "bbox": [
@@ -370,7 +370,7 @@
         {
           "id": "doc-di-tich",
           "type": "question",
-          "text": "Giới thiệu nét chính từng địa điểm; chọn nơi ấn tượng và lí do. Vì sao bảo tồn có ích cho nghiên cứu, đời sống, du lịch? Phân biệt tài nguyên du lịch, mục tiêu kế hoạch và kết quả thực hiện.",
+          "text": "Đọc Tư liệu 1 (HG7, trang 37), nêu một mục tiêu du lịch được công bố năm 2022 và giải thích vì sao cần số liệu kết quả để đánh giá việc thực hiện. Quan sát hình 5–7, nêu một đặc điểm kiến trúc em nhìn thấy và một việc học sinh có thể làm để bảo vệ di tích.",
           "source": "HG7, tr. 37,40"
         },
         {
@@ -394,6 +394,80 @@
           "source": "HG7, tr. 42; TQ7, tr. 32"
         },
         {
+          "id": "phieu-di-tich-hg",
+          "type": "table",
+          "head": [
+            "STT",
+            "Tên di tích",
+            "Địa bàn trong tài liệu",
+            "Năm xếp hạng"
+          ],
+          "rows": [
+            [
+              "1",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "2",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "3",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "HG7, tr. 42"
+        },
+        {
+          "id": "phieu-di-tich-tq",
+          "type": "table",
+          "head": [
+            "Di tích lịch sử, văn hoá",
+            "Thời gian khởi dựng",
+            "Địa điểm hiện nay (nếu có nguồn)",
+            "Nét nổi bật"
+          ],
+          "rows": [
+            [
+              "…",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "TQ7, tr. 32"
+        },
+        {
           "id": "huong-dan-vien",
           "type": "question",
           "text": "Đóng vai giới thiệu một địa điểm cho khách, kể cả khách quốc tế: lời rõ, ngắn, nguồn đúng, ứng xử phù hợp; không thêm sự kiện hấp dẫn nhưng chưa kiểm chứng.",
@@ -410,8 +484,14 @@
         {
           "id": "suu-tam-di-tich",
           "type": "question",
-          "text": "Sưu tầm và giới thiệu di tích, danh thắng địa phương; chọn bài thuyết minh văn bia Bảo Ninh Sùng Phúc nếu phù hợp. Ảnh có nguồn, địa chỉ hiện tại cần căn cứ, điều chưa xác minh ghi riêng.",
+          "text": "Sưu tầm tư liệu và giới thiệu một di tích lịch sử, văn hoá tiêu biểu. Ghi thời điểm khởi dựng, địa điểm có căn cứ và điều em cần tìm hiểu thêm.",
           "source": "HG7, tr. 42; TQ7, tr. 32"
+        },
+        {
+          "id": "thuyet-minh-van-bia",
+          "type": "question",
+          "text": "Viết bài thuyết minh ngắn về văn bia chùa Bảo Ninh Sùng Phúc. Dùng hình 4.2 để mô tả hiện vật và đoạn đọc để nêu nội dung, giá trị của văn bia.",
+          "source": "TQ7, tr. 28, 32"
         },
         {
           "id": "bao-ve-di-san",
