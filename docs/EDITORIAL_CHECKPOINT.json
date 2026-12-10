@@ -422,20 +422,21 @@
         "l8-lao-dong-dao-tao",
         "l9-lich-su-que-huong",
         "l9-ngon-ngu-dan-toc",
-        "l9-di-san-phi-vat-the"
+        "l9-di-san-phi-vat-the",
+        "l9-van-hoc-hien-dai"
       ],
       "registry_and_local_route_checks": 143,
       "production_revisions_verified": 0,
       "last_reviewed": {
-        "lesson": "l9-di-san-phi-vat-the",
-        "TQ9_pdf": "15–21"
+        "lesson": "l9-van-hoc-hien-dai",
+        "HG9_pdf": "24–40"
       },
       "next_review": {
-        "lesson": "l9-van-hoc-hien-dai",
-        "source_unit": "HG9.3",
-        "start_pdf": 24,
-        "end_pdf": 40,
-        "scope": "Đối chiếu tác giả, văn bản, hoạt động đọc hiểu và trang nguồn."
+        "lesson": "l9-dan-cu-lao-dong-do-thi",
+        "source_unit": "HG9.4",
+        "start_pdf": 41,
+        "end_pdf": 51,
+        "scope": "Đối chiếu thống kê, lược đồ, biểu đồ lao động và phạm vi đô thị."
       },
       "ledger": "docs/DOI_CHIEU_TRANG_NGUON_143_BAI.csv",
       "release_gate": "Chỉ hợp nhất khi đã đối chiếu toàn bộ 143 bài, kiểm thử đạt và ghi rõ những vấn đề cần xác minh. Hai bản nháp lớp 10 được theo dõi riêng."
