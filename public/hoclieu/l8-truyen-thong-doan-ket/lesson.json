@@ -492,7 +492,7 @@
         {
           "id": "ban-bung",
           "type": "p",
-          "text": "2.3. Cùng xây dựng nơi sống. Bản Bung được nguồn ghi có 48 hộ, chủ yếu Tày, Dao; nay thuộc xã Nà Hang, tỉnh Tuyên Quang (trước là xã Thanh Tương, huyện Na Hang). Từ hỗ trợ xi măng giữa 2018, cộng đồng góp sức làm tuyến 7 km từ Yên Thượng đến Bản Bung trong 3 năm; điện lưới đến đầu 2021. Câu chuyện nêu sức hợp tác vượt khó, không dùng sức lao động trẻ em làm mẫu huy động.",
+          "text": "2.3. Cùng xây dựng nơi sống. Bản Bung được nguồn ghi có 48 hộ, chủ yếu Tày, Dao; nay thuộc xã Nà Hang, tỉnh Tuyên Quang (trước là xã Thanh Tương, huyện Na Hang). Từ nguồn xi măng hỗ trợ giữa năm 2018, người dân góp sức làm khoảng 7 km đường bê tông nối Yên Thượng và Bản Bung trong ba năm theo tư liệu. Bài đọc cũng gắn việc có điện lưới với đầu năm 2021. Câu chuyện nêu sức hợp tác vượt khó, không dùng sức lao động trẻ em làm mẫu huy động.",
           "source": "TQ8, tr. 77–78 (PDF80–81); baotuyenquang.com.vn/phong-su/ban-bung-doan-ket được sách dẫn"
         },
         {
@@ -574,7 +574,7 @@
         {
           "id": "dong-ho",
           "type": "p",
-          "text": "Đọc thêm: câu chuyện Chiếc đồng hồ được sách dẫn từ Bác Hồ kính yêu, NXB Kim Đồng. Qua việc mỗi bộ phận của đồng hồ cần phối hợp, câu chuyện khuyên coi trọng từng nhiệm vụ, phát huy năng lực, hỗ trợ nhau và tránh so bì việc nặng–nhẹ. Bối cảnh mùa thu 1954, địa danh Hà Bắc là cách nguồn kể; chưa đối chiếu niên đại tên gọi nên không dùng làm đáp án lịch sử. Bản đầy đủ mở trong sách gốc.",
+          "text": "Đọc thêm Chiếc đồng hồ (TQ8 tr. 81–82, dẫn Bác Hồ kính yêu, NXB Kim Đồng). Nhân vật hỏi liệu bỏ một bộ phận thì đồng hồ còn chạy đúng hay không. Từ ví dụ ấy, câu chuyện nhấn mạnh giá trị của từng nhiệm vụ và sự phối hợp trong tập thể. Chọn một công việc ít được chú ý trong lớp và giải thích vai trò của nó.",
           "source": "TQ8, tr. 81–82 (PDF84–85)"
         }
       ]
@@ -601,6 +601,33 @@
           "id": "bang-trach-nhiem",
           "type": "question",
           "text": "Lập bảng ba truyền thống: yêu quê hương, đất nước – nhân ái – đoàn kết; mỗi truyền thống ghi việc cụ thể, thời gian, cách phối hợp.",
+          "source": "HG8, tr. 62"
+        },
+        {
+          "id": "phieu-phat-huy-truyen-thong",
+          "type": "table",
+          "head": [
+            "Tên truyền thống",
+            "Việc cụ thể em có thể làm",
+            "Cách phối hợp"
+          ],
+          "rows": [
+            [
+              "Yêu quê hương, đất nước",
+              "…",
+              "…"
+            ],
+            [
+              "Nhân ái, yêu thương con người",
+              "…",
+              "…"
+            ],
+            [
+              "Đoàn kết",
+              "…",
+              "…"
+            ]
+          ],
           "source": "HG8, tr. 62"
         },
         {
@@ -652,6 +679,29 @@
           "type": "question",
           "text": "Nhóm sưu tầm ảnh, bài viết hoặc tự ghi hình có phép về đoàn kết: chuẩn bị tư liệu có nguồn → thiết kế báo tường hoặc dựng phóng sự → trưng bày, thuyết trình và nhận xét. Chưa có video thì ghi sản phẩm dự kiến, không giả một tệp đã hoàn thành.",
           "source": "TQ8, tr. 80–81 (PDF83–84)"
+        },
+        {
+          "id": "phieu-san-pham-doan-ket",
+          "type": "table",
+          "head": [
+            "Bước",
+            "Việc nhóm cần thực hiện"
+          ],
+          "rows": [
+            [
+              "Chuẩn bị",
+              "Chọn tư liệu, ảnh hoặc video có nguồn về một hoạt động đoàn kết."
+            ],
+            [
+              "Thực hiện",
+              "Làm báo tường hoặc video phóng sự. Ghi nơi, thời điểm, người thực hiện và việc làm cụ thể."
+            ],
+            [
+              "Trưng bày",
+              "Treo báo tường hoặc chiếu video. Đại diện nhóm giới thiệu và tiếp nhận góp ý."
+            ]
+          ],
+          "source": "TQ8, tr. 81 (PDF 84)"
         }
       ]
     }

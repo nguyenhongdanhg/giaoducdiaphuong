@@ -404,20 +404,22 @@
         "l8-tu-nhien-tai-nguyen",
         "l8-truyen-thong-du-lich",
         "l8-cay-lau-nam-trai-nghiem",
-        "l8-phong-tranh-te-nan"
+        "l8-phong-tranh-te-nan",
+        "l8-truyen-thong-doan-ket"
       ],
       "registry_and_local_route_checks": 143,
       "production_revisions_verified": 0,
       "last_reviewed": {
-        "lesson": "l8-phong-tranh-te-nan",
-        "HG8_pdf": "49–54"
+        "lesson": "l8-truyen-thong-doan-ket",
+        "HG8_pdf": "55–62",
+        "TQ8_pdf": "78–85"
       },
       "next_review": {
-        "lesson": "l8-truyen-thong-doan-ket",
-        "source_unit": "HG8.8 và TQ8.9",
-        "start_pdf": 55,
-        "end_pdf": 62,
-        "scope": "HG8 PDF 55–62 và TQ8 PDF 78–85; đối chiếu hoạt động, ảnh và dữ kiện theo địa bàn."
+        "lesson": "l8-khi-hau-thien-tai",
+        "source_unit": "HG8.9 và TQ8.10",
+        "start_pdf": 63,
+        "end_pdf": 70,
+        "scope": "HG8 PDF 63–70 và TQ8 PDF 86–95; đối chiếu thiên tai, kịch bản, hướng dẫn ứng phó và ảnh."
       },
       "ledger": "docs/DOI_CHIEU_TRANG_NGUON_143_BAI.csv",
       "release_gate": "Chỉ hợp nhất khi đã đối chiếu toàn bộ 143 bài, kiểm thử đạt và ghi rõ những vấn đề cần xác minh. Hai bản nháp lớp 10 được theo dõi riêng."
