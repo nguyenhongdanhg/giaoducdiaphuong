@@ -50,7 +50,7 @@
           "items": [
             {
               "path": "assets/hg7-28-1.svg",
-              "caption": "Diễn tấu trống đồng trong lễ hội – ảnh Nguyễn Công Dũng",
+              "caption": "Hình 1. Diễn tấu trống đồng trong một lễ hội (ảnh Nguyễn Công Dũng)",
               "source": "HG7",
               "pdf": 28,
               "bbox": [
@@ -80,7 +80,7 @@
         {
           "id": "long-tong-hoat-dong",
           "type": "p",
-          "text": "Phần lễ chuẩn bị mâm lễ, cây nêu, quả còn, nước sạch và hạt giống. Sau nghi thức cúng là lễ xuống đồng và vạch luống cày đầu năm. Phần hội có đánh yến, đánh quay, kéo co, đẩy gậy, hát đối đáp, ném còn và thi cày cấy. Quả còn bay qua vòng trên cây nêu gửi gắm ước mong may mắn, bản làng bình yên và mùa màng thuận lợi.",
+          "text": "Phần lễ chuẩn bị mâm lễ, cây nêu, quả còn, nước sạch và hạt giống. Sau nghi thức cúng là lễ xuống đồng và vạch luống cày đầu năm. Phần hội có đánh yến, đánh quay, kéo co, đẩy gậy, hát đối đáp, ném còn và thi cày cấy. Quả còn bay qua vòng trên cây nêu gửi gắm ước mong may mắn, bản làng bình yên và mùa màng thuận lợi. HG7 còn kể việc gặp gỡ, hát Then, Sli và Lượn trong ngày hội.",
           "source": "HG7, tr. 29–30"
         },
         {
@@ -90,7 +90,7 @@
           "items": [
             {
               "path": "assets/hg7-29-1.svg",
-              "caption": "Vạch luống cày đầu năm trong lễ Lồng tồng",
+              "caption": "Hình 2. Lễ xuống đồng, vạch luống cày đầu năm (ảnh Nguyễn Quang Chung)",
               "source": "HG7",
               "pdf": 29,
               "bbox": [
@@ -103,7 +103,7 @@
             },
             {
               "path": "assets/hg7-30-1.svg",
-              "caption": "Ném còn",
+              "caption": "Hình 3a. Ném còn trong hội Lồng tồng",
               "source": "HG7",
               "pdf": 30,
               "bbox": [
@@ -116,7 +116,7 @@
             },
             {
               "path": "assets/hg7-30-2.svg",
-              "caption": "Đẩy gậy",
+              "caption": "Hình 3b. Đẩy gậy trong hội Lồng tồng",
               "source": "HG7",
               "pdf": 30,
               "bbox": [
@@ -154,7 +154,7 @@
           "items": [
             {
               "path": "assets/hg7-31-1.svg",
-              "caption": "Phụ nữ Lô Lô tham gia lễ Cầu mưa",
+              "caption": "Hình 4. Phụ nữ Lô Lô mặc trang phục truyền thống dự lễ Cầu mưa (ảnh Nguyễn Quang Chung)",
               "source": "HG7",
               "pdf": 31,
               "bbox": [
@@ -198,7 +198,7 @@
           "items": [
             {
               "path": "assets/hg7-32-1.svg",
-              "caption": "Lễ vật trong lễ Gầu tào – nguồn H’Mông Village",
+              "caption": "Hình 5. Lễ vật dâng cúng trong lễ hội Gầu tào (nguồn Khu du lịch HMông Village)",
               "source": "HG7",
               "pdf": 32,
               "bbox": [
@@ -211,7 +211,7 @@
             },
             {
               "path": "assets/hg7-33-1.svg",
-              "caption": "Trình diễn trong lễ Gầu tào – tư liệu Sở Văn hoá, Thể thao và Du lịch Hà Giang",
+              "caption": "Hình 6. Trình diễn trong lễ hội (nguồn Sở Văn hoá, Thể thao và Du lịch tỉnh Hà Giang)",
               "source": "HG7",
               "pdf": 33,
               "bbox": [
@@ -224,7 +224,7 @@
             },
             {
               "path": "assets/hg7-33-2.svg",
-              "caption": "Cuộc thi từ hoạt động đời sống – ảnh Nguyễn Công Dũng",
+              "caption": "Hình 7. Hoạt động thường ngày được đưa vào hội thi (ảnh Nguyễn Công Dũng)",
               "source": "HG7",
               "pdf": 33,
               "bbox": [
@@ -261,6 +261,41 @@
           "id": "bang-le-hoi",
           "type": "question",
           "text": "Lập bảng ba lễ hội: thời gian theo nguồn và điều kiện tổ chức, cộng đồng, mục đích, phần lễ, phần hội, ý nghĩa. Chỉ ra điểm chung về ước vọng nông nghiệp, đoàn kết và nét riêng của từng lễ.",
+          "source": "HG7, tr. 34"
+        },
+        {
+          "id": "phieu-ba-le-hoi",
+          "type": "table",
+          "head": [
+            "Tên lễ hội",
+            "Thời gian theo tư liệu",
+            "Mục đích",
+            "Hoạt động chính",
+            "Ý nghĩa"
+          ],
+          "rows": [
+            [
+              "Lồng tồng",
+              "…",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "Cầu mưa",
+              "…",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "Gầu tào",
+              "…",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
           "source": "HG7, tr. 34"
         },
         {
