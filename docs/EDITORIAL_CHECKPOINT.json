@@ -410,20 +410,23 @@
         "l8-bao-ve-moi-truong",
         "l8-nhac-cu-truyen-thong",
         "l8-hoa-van-trang-phuc",
-        "l8-nhan-vat-lich-su"
+        "l8-nhan-vat-lich-su",
+        "l8-nong-lam-thuy-san",
+        "l8-cong-nghiep",
+        "l8-lao-dong-dao-tao"
       ],
       "registry_and_local_route_checks": 143,
       "production_revisions_verified": 0,
       "last_reviewed": {
-        "lesson": "l8-nhan-vat-lich-su",
-        "TQ8_pdf": "35–43"
+        "lesson": "l8-lao-dong-dao-tao",
+        "TQ8_pdf": "71–77"
       },
       "next_review": {
-        "lesson": "l8-nong-lam-thuy-san",
-        "source_unit": "TQ8.5",
-        "start_pdf": 44,
-        "end_pdf": 55,
-        "scope": "TQ8 in 41–52, PDF 44–55; đối chiếu dữ liệu ngành, diện tích, sản lượng, lược đồ và biểu đồ."
+        "lesson": "l9-lich-su-que-huong",
+        "source_unit": "HG9.1, HG9.2, TQ9.3 và TQ9.4",
+        "start_pdf": 5,
+        "end_pdf": 23,
+        "scope": "Bắt đầu HG9 PDF 5–23 và TQ9 PDF 22–43; đối chiếu bốn đơn vị nguồn, mốc, ảnh và hoạt động."
       },
       "ledger": "docs/DOI_CHIEU_TRANG_NGUON_143_BAI.csv",
       "release_gate": "Chỉ hợp nhất khi đã đối chiếu toàn bộ 143 bài, kiểm thử đạt và ghi rõ những vấn đề cần xác minh. Hai bản nháp lớp 10 được theo dõi riêng."

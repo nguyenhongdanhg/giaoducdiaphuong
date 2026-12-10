@@ -668,8 +668,45 @@
         {
           "id": "ve-bieu-do",
           "type": "question",
-          "text": "Từ bảng5.3, vẽ biểu đồ số lượng một số vật nuôi năm 2015 và2021, nhận xét tăng/giảm bằng trị số, đơn vị, phạm vi. Cân nhắc tách gia cầm để gia súc không bị khó đọc; không coi số nghìn con là số con đơn lẻ.",
+          "text": "Từ Bảng 5.3, vẽ biểu đồ so sánh số lượng các vật nuôi năm 2015 và 2021. Lập chú giải cho hai năm, ghi đơn vị nghìn con và dùng cùng thang đo cho từng cặp. Có thể đặt gia cầm ở biểu đồ riêng để dễ đọc gia súc. Dẫn ít nhất một cặp số khi nhận xét.",
           "source": "TQ8, tr. 52 (PDF55)"
+        },
+        {
+          "id": "phieu-so-sanh-dan-vat-nuoi",
+          "type": "table",
+          "head": [
+            "Vật nuôi",
+            "Năm 2015 (nghìn con)",
+            "Năm 2021 (nghìn con)",
+            "Nhận xét thay đổi"
+          ],
+          "rows": [
+            [
+              "Trâu",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "Bò",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "Lợn",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "Gia cầm",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "TQ8, tr. 46 và 52 (PDF 49, 55)"
         }
       ]
     },
@@ -682,7 +719,7 @@
         {
           "id": "san-pham-dia-phuong",
           "type": "question",
-          "text": "Thu thập thông tin giới thiệu sản phẩm nông nghiệp đặc sản: nơi sản xuất hiện hành có căn cứ, đặc điểm, quy trình mô tả phù hợp, nguồn, mốc chứng nhận nếu có, hình ảnh được phép. Không khẳng định chất lượng/an toàn hay OCOP chỉ từ lời quảng cáo.",
+          "text": "Chọn một sản phẩm nông nghiệp đặc sản tại địa phương. Ghi nơi sản xuất, đặc điểm, điều kiện sản xuất và nguồn. Nếu nêu chứng nhận, ghi đúng sản phẩm, cơ quan công bố và thời điểm. Chuẩn bị bài giới thiệu ngắn kèm ảnh được phép.",
           "source": "TQ8, tr. 52 (PDF55)"
         }
       ]

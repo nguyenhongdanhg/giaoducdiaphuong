@@ -314,8 +314,27 @@
         {
           "id": "phan-loai",
           "type": "question",
-          "text": "Lập bảng hai mảng đào tạo nông nghiệp và phi nông nghiệp; chọn ví dụ, chỉ ra nhu cầu và lợi thế tương ứng trong đoạn đọc. Nêu thêm điều cần hỏi trước khi chọn một cơ sở đào tạo.",
+          "text": "Từ ví dụ trong bài, xếp nghề đào tạo vào hai mảng. Chọn một nghề và giải thích vì sao địa phương có nhu cầu hoặc lợi thế đào tạo nghề đó. Trước khi chọn cơ sở, tìm thông báo có ngày về điều kiện học, kĩ năng và thời lượng đào tạo.",
           "source": "TQ8, tr. 72 (PDF75)"
+        },
+        {
+          "id": "phieu-hai-nhom-dao-tao",
+          "type": "table",
+          "head": [
+            "Nội dung",
+            "Một số ngành, nghề được đào tạo ở địa phương"
+          ],
+          "rows": [
+            [
+              "Đào tạo nghề nông nghiệp",
+              "…"
+            ],
+            [
+              "Đào tạo nghề phi nông nghiệp",
+              "…"
+            ]
+          ],
+          "source": "TQ8, tr. 72 (PDF 75)"
         }
       ]
     },
@@ -405,6 +424,28 @@
           "type": "question",
           "text": "Lập kế hoạch ba cột: sở thích, khả năng – nghề mong muốn và yêu cầu – việc rèn luyện cụ thể. Ví dụ nguồn: thích hoạt động tập thể, kinh doanh; tìm hiểu nhân viên phát triển kinh doanh cần giao tiếp, tin học văn phòng, tiếng Anh; kế hoạch tham gia ngoại khoá, học tiếng Anh, Toán và tìm chương trình đào tạo. Tự điều chỉnh theo căn cứ, không xem sở thích là kết luận chắc chắn về nghề.",
           "source": "TQ8, tr. 74 (PDF77)"
+        },
+        {
+          "id": "phieu-ke-hoach-ren-nghe",
+          "type": "table",
+          "head": [
+            "Sở thích và khả năng",
+            "Nghề mong muốn và yêu cầu",
+            "Việc rèn luyện, thời hạn"
+          ],
+          "rows": [
+            [
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "TQ8, tr. 74 (PDF 77)"
         }
       ]
     }
