@@ -398,21 +398,22 @@
         "l7-kinh-te",
         "l7-uong-nuoc-nho-nguon",
         "l7-tai-nguyen-rung",
-        "l8-lich-su-the-ki-xvi-1918"
+        "l8-lich-su-the-ki-xvi-1918",
+        "l8-phong-tuc-tap-quan",
+        "l8-ca-khuc-que-huong"
       ],
       "registry_and_local_route_checks": 143,
       "production_revisions_verified": 0,
       "last_reviewed": {
-        "lesson": "l8-lich-su-the-ki-xvi-1918",
-        "HG8_pdf": "5–11",
-        "TQ8_pdf": "25–34"
+        "lesson": "l8-ca-khuc-que-huong",
+        "HG8_pdf": "18–24"
       },
       "next_review": {
-        "lesson": "l8-phong-tuc-tap-quan",
-        "source_unit": "HG8.2",
-        "start_pdf": 12,
-        "end_pdf": 17,
-        "scope": "Đối chiếu ảnh, nội dung tập quán, câu đọc hiểu và vận dụng."
+        "lesson": "l8-tu-nhien-tai-nguyen",
+        "source_unit": "HG8.4",
+        "start_pdf": 25,
+        "end_pdf": 35,
+        "scope": "Đối chiếu lược đồ, biểu đồ, số liệu tự nhiên và các phiếu hoạt động."
       },
       "ledger": "docs/DOI_CHIEU_TRANG_NGUON_143_BAI.csv",
       "release_gate": "Chỉ hợp nhất khi đã đối chiếu toàn bộ 143 bài, kiểm thử đạt và ghi rõ những vấn đề cần xác minh. Hai bản nháp lớp 10 được theo dõi riêng."

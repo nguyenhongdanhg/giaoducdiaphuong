@@ -86,7 +86,7 @@
         {
           "id": "ban-nhac",
           "type": "source_note",
-          "text": "Bản nhạc Hà Giang quê tôi nằm ở nguồn tr.19–20, ghi nhạc và lời Thanh Phúc, tính chất vừa phải, thắm thiết. Giữ vị trí đối chiếu để giáo viên hướng dẫn đọc nhạc, hát; không sao chép toàn bộ bản nhạc/lời ca lên bài biên tập. Chưa kèm tệp diễn tấu hoặc giọng hát có quyền sử dụng; nghe đọc thiết bị chỉ đọc văn bản.",
+          "text": "Đọc bản nhạc Hà Giang quê tôi ở trang 19–20. Tên tác giả dưới nhan đề là Thanh Phúc, viết cả nhạc và lời. Dòng chỉ dẫn ghi “Vừa phải – Thắm thiết”. Dùng bản in hoặc bản nhạc được giáo viên cung cấp để nhận ra chỗ trở lại của giai điệu và luyện hát.",
           "source": "HG8, tr. 19–20"
         },
         {
@@ -302,8 +302,36 @@
         {
           "id": "phieu-nghe",
           "type": "question",
-          "text": "Lập phiếu: tên ca khúc – tác giả, vai trò – bản nghe/người biểu diễn – hình ảnh quê hương – dấu hiệu giai điệu/âm sắc – cảm xúc – điều cần kiểm tra. Giáo viên nhận xét câu mở, không chấm cảm xúc bằng từ khoá.",
+          "text": "Chọn một ca khúc trong bài, ghi tên nhạc sĩ và tác giả thơ hoặc lời nếu nguồn nêu. Sau khi nghe bản thu có xuất xứ, ghi một chi tiết em nghe được và nhận xét bằng lời của mình.",
           "source": "HG8, tr. 18–24; hoạt động bổ trợ cho nghe và luyện tập"
+        },
+        {
+          "id": "bang-nghe-ca-khuc",
+          "type": "table",
+          "head": [
+            "Ca khúc và tác giả",
+            "Bản nghe hoặc người biểu diễn",
+            "Hình ảnh quê hương",
+            "Dấu hiệu âm nhạc",
+            "Cảm nhận"
+          ],
+          "rows": [
+            [
+              "…",
+              "…",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "…",
+              "…",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "HG8, tr. 18–24"
         }
       ]
     },

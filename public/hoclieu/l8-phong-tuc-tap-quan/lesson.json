@@ -97,7 +97,7 @@
         {
           "id": "pu-peo-nha",
           "type": "p",
-          "text": "Với người Pu Péo trong nguồn, việc chọn nơi dựng và về nhà mới mang ý nghĩa quan trọng. Các quan niệm về nhà ở được tìm hiểu như tín ngưỡng, không dùng để kết luận thành bại gia đình do vị trí đất. Nơi cư trú được sách nêu thuộc phạm vi xã, huyện trước sắp xếp, chưa tự gán sang xã mới khi chưa đối chiếu vị trí.",
+          "text": "Trong các ví dụ ở Phố Là, Sủng Tráng, Phú Lũng và Yên Cường, sách mô tả chọn đất, chọn cây và chọn ngày, trong đó về nhà mới là một nghi thức quan trọng với người Pu Péo. Địa danh chỉ nơi được ghi nhận trong sách. Tìm hiểu cách các nghi thức thể hiện mong ước gia đình yên ổn.",
           "source": "HG8, tr. 13"
         },
         {
@@ -109,7 +109,7 @@
         {
           "id": "pu-peo-tet",
           "type": "p",
-          "text": "Bánh chưng đen, trắng được sách gắn tiễn năm cũ, đón năm mới; tục lấy nước đầu năm thể hiện cầu may. Lễ Cúng thần rừng được nguồn nêu ngày 6 tháng 6 âm lịch nhằm cảm tạ, thể hiện quan hệ với rừng thiêng. Đây là mô tả tập quán, không phải lịch tổ chức năm hiện tại; không khuyến khích học sinh tự vào rừng hoặc lấy nước ở nơi nguy hiểm.",
+          "text": "Theo sách, bánh chưng đen dùng để tiễn năm cũ, bánh chưng trắng để mừng năm mới. Tục lấy nước đầu năm gắn với mong ước may mắn. Lễ Cúng thần rừng được sách mô tả vào ngày 6 tháng 6 âm lịch, thể hiện lòng cảm tạ và mối gắn bó với rừng thiêng. Lịch từng năm cần thông báo của cộng đồng tổ chức.",
           "source": "HG8, tr. 14"
         },
         {
@@ -171,6 +171,41 @@
           "source": "HG8, tr. 15"
         },
         {
+          "id": "phieu-phong-tuc-tap-quan",
+          "type": "table",
+          "head": [
+            "Cộng đồng",
+            "Tên phong tục, tập quán",
+            "Nguồn gốc nếu có căn cứ",
+            "Ý nghĩa",
+            "Nguồn"
+          ],
+          "rows": [
+            [
+              "Mông",
+              "…",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "Pu Péo",
+              "…",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "Dao",
+              "…",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "HG8, tr. 15"
+        },
+        {
           "id": "giu-gin",
           "type": "p",
           "text": "Các hoạt động trong nguồn gồm phát triển làng văn hoá, nghề truyền thống, lễ hội, nghệ thuật, truyền thông pháp luật, vận động cưới tang gọn, giảm ép buộc và lãng phí. Đây là ghi nhận giai đoạn biên soạn; các nhận định “cơ bản loại bỏ”, “giảm đáng kể” thiếu chuỗi số liệu trong đoạn nên không dùng xác nhận kết quả hôm nay.",
@@ -183,7 +218,7 @@
           "items": [
             {
               "path": "assets/hg8-16-1.svg",
-              "caption": "Cảnh quan thôn Tha trong tư liệu – ảnh Nguyễn Quang Chung",
+              "caption": "Hình 4. Làng Văn hoá du lịch cộng đồng thôn Tha, Phương Độ theo địa danh trong sách (ảnh Nguyễn Quang Chung)",
               "source": "HG8",
               "pdf": 16,
               "bbox": [
@@ -196,7 +231,7 @@
             },
             {
               "path": "assets/hg8-16-2.svg",
-              "caption": "Hoạt động văn hoá, văn nghệ – ảnh Nguyễn Quang Chung",
+              "caption": "Hình 5. Hoạt động lễ hội, văn hoá, văn nghệ của cộng đồng (ảnh Nguyễn Quang Chung)",
               "source": "HG8",
               "pdf": 16,
               "bbox": [
@@ -275,6 +310,38 @@
           "type": "question",
           "text": "Xem bốn trường hợp trong sách: kết hôn chưa đủ tuổi, đăng kí không đúng cơ quan, cưỡng ép/cản trở vì khác dân tộc hay tôn giáo, quan hệ họ hàng từ bốn đời. Đối chiếu khối luật trước khi nhận xét; không mặc nhiên chọn tất cả hoặc dùng một chi tiết để chốt tính hợp pháp toàn bộ quan hệ.",
           "source": "HG8, tr. 17"
+        },
+        {
+          "id": "phieu-tinh-huong-hon-nhan",
+          "type": "table",
+          "head": [
+            "Tình huống",
+            "Điều kiện hoặc điều cấm cần đối chiếu",
+            "Nhận xét"
+          ],
+          "rows": [
+            [
+              "Kết hôn khi chưa đủ tuổi",
+              "…",
+              "…"
+            ],
+            [
+              "Đăng kí ở nơi không có thẩm quyền",
+              "…",
+              "…"
+            ],
+            [
+              "Ép buộc hoặc cản trở vì khác dân tộc, tôn giáo",
+              "…",
+              "…"
+            ],
+            [
+              "Những người có quan hệ họ hàng từ bốn đời trở lên",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "HG8, tr. 17; đối chiếu Luật Hôn nhân và gia đình"
         }
       ]
     },
