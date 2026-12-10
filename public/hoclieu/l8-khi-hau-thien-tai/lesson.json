@@ -123,7 +123,7 @@
           "text": "Báo cáo tổng hợp 2023 của IPCC kết luận hoạt động con người, chủ yếu qua phát thải khí nhà kính, đã gây nóng lên toàn cầu. Mức nhiệt bề mặt toàn cầu 2011–2020 cao hơn khoảng 1,1°C so với 1850–1900. Đây là chỉ tiêu toàn cầu với mốc so sánh xác định, không phải mức tăng riêng của Tuyên Quang.",
           "source_name": "IPCC, AR 6 Synthesis Report 2023, Headline Statements A.1",
           "source_url": "https://www.ipcc.ch/report/ar6/syr/resources/spm-headline-statements/",
-          "checked_at": "2026-11-29"
+          "checked_at": "2026-12-10"
         },
         {
           "id": "bieu-hien-hg",
@@ -738,7 +738,7 @@
           "text": "Tài liệu trên cổng phòng chống thiên tai nhấn mạnh chuẩn bị nơi trú trước dông, tìm công trình phù hợp; tránh trú dưới cây đơn độc, khu vực cao trống, đồ kim loại và đường dây điện. Trong nhà, tránh cửa sổ, thiết bị có dây và nơi ẩm; việc ngắt thiết bị phải làm trước dông và do người có trách nhiệm. Bài chỉ dùng trao đổi tình huống trong lớp; không ra ngoài thử tư thế giữa dông, không tự cấp cứu nếu chưa được huấn luyện.",
           "source_name": "Cổng thông tin phòng chống thiên tai, Quy tắc chống sét bảo vệ con người; trang không xác định ngày ban hành",
           "source_url": "https://phongchongthientai.mard.gov.vn/Pages/quy-tac-chong-set-bao-ve-con-nguoi.aspx",
-          "checked_at": "2026-11-29"
+          "checked_at": "2026-12-10"
         }
       ]
     },
@@ -751,7 +751,7 @@
         {
           "id": "so-do",
           "type": "question",
-          "text": "Vẽ sơ đồ biểu hiện–nguyên nhân–tác động–ứng phó, giữ nhãn quan trắc/kịch bản và phạm vi hai nguồn.",
+          "text": "Vẽ sơ đồ biểu hiện – nguyên nhân – tác động – ứng phó. Ghi rõ dữ liệu nào là quan trắc ở trạm Hà Giang hoặc trạm Tuyên Quang, dữ liệu nào là kịch bản. Từ bảng tháng, chọn hai tháng để so sánh giữa năm 2020 và 2021. Hai năm quan trắc chỉ cho biết chênh lệch ở hai mốc đó.",
           "source": "HG8, tr.70"
         },
         {
@@ -761,10 +761,78 @@
           "source": "HG8, tr.70"
         },
         {
+          "id": "phieu-thien-tai-theo-thoi-gian",
+          "type": "table",
+          "head": [
+            "Tên thiên tai",
+            "Thời gian hoặc mùa theo nguồn",
+            "Đặc điểm và tác động",
+            "Biện pháp phòng, chống"
+          ],
+          "rows": [
+            [
+              "Lũ quét, sạt lở",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "Sương muối hoặc rét hại",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "Nắng nóng, hạn hán",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "Mưa đá",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "HG8, tr. 70"
+        },
+        {
           "id": "ke-hoach-truyen-thong",
           "type": "question",
           "text": "Chọn hình thức: tờ rơi, báo tường, kịch, trình diễn trang phục; hoặc trồng/chăm cây, đồ dùng từ vật liệu tái chế, sản phẩm thân thiện môi trường. Kế hoạch ghi nhóm, tên, mục tiêu, thời gian/địa điểm, trình tự, lưu ý an toàn, chuẩn bị và bảng phân công nhiệm vụ–thời gian–thành viên. Trình bày, góp ý, chỉnh sửa, thực hiện phù hợp và báo cáo kết quả/cảm nhận. Không coi dự kiến là việc đã hoàn thành.",
           "source": "TQ8, tr.90–91 (PDF93–94)"
+        },
+        {
+          "id": "phieu-chia-viec-thien-tai",
+          "type": "table",
+          "head": [
+            "STT",
+            "Nhiệm vụ",
+            "Thời gian thực hiện",
+            "Thành viên thực hiện"
+          ],
+          "rows": [
+            [
+              "1",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "2",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "3",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "TQ8, tr. 91 (PDF 94)"
         },
         {
           "id": "mo-phong",
