@@ -408,20 +408,22 @@
         "l8-truyen-thong-doan-ket",
         "l8-khi-hau-thien-tai",
         "l8-bao-ve-moi-truong",
-        "l8-nhac-cu-truyen-thong"
+        "l8-nhac-cu-truyen-thong",
+        "l8-hoa-van-trang-phuc",
+        "l8-nhan-vat-lich-su"
       ],
       "registry_and_local_route_checks": 143,
       "production_revisions_verified": 0,
       "last_reviewed": {
-        "lesson": "l8-nhac-cu-truyen-thong",
-        "TQ8_pdf": "8–15"
+        "lesson": "l8-nhan-vat-lich-su",
+        "TQ8_pdf": "35–43"
       },
       "next_review": {
-        "lesson": "l8-hoa-van-trang-phuc",
-        "source_unit": "TQ8.2",
-        "start_pdf": 16,
-        "end_pdf": 24,
-        "scope": "TQ8 in 13–21, PDF 16–24; đối chiếu hình, chú thích, tên hoa văn và phiếu thực hành."
+        "lesson": "l8-nong-lam-thuy-san",
+        "source_unit": "TQ8.5",
+        "start_pdf": 44,
+        "end_pdf": 55,
+        "scope": "TQ8 in 41–52, PDF 44–55; đối chiếu dữ liệu ngành, diện tích, sản lượng, lược đồ và biểu đồ."
       },
       "ledger": "docs/DOI_CHIEU_TRANG_NGUON_143_BAI.csv",
       "release_gate": "Chỉ hợp nhất khi đã đối chiếu toàn bộ 143 bài, kiểm thử đạt và ghi rõ những vấn đề cần xác minh. Hai bản nháp lớp 10 được theo dõi riêng."

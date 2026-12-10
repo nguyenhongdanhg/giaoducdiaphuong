@@ -144,7 +144,7 @@
         {
           "id": "doc-ha",
           "type": "question",
-          "text": "Giới thiệu thân thế, sự nghiệp Hà Di Khánh; từ hình4.1,4.2 và đoạn đọc, nhận xét đóng góp với lịch sử dân tộc và vùng Tuyên Quang. Ảnh bia không thay bản dịch đã kiểm chứng.",
+          "text": "Dựa vào hình 4.1–4.2 và Tư liệu 2, nêu một đóng góp của Hà Di Khánh về xây dựng địa phương, bảo vệ biên cương hoặc Phật giáo. Ghi chi tiết lấy từ ảnh, đoạn đọc hay phần trích văn bia.",
           "source": "TQ8, tr. 36 (PDF39)"
         },
         {
@@ -188,7 +188,7 @@
         {
           "id": "doc-tran",
           "type": "question",
-          "text": "Giới thiệu thân thế, sự nghiệp và đóng góp của Trần Nhật Duật với vùng Tuyên Quang. Phân tích cách bảo toàn lực lượng bằng chứng cứ, ghi điểm niên đại còn phải kiểm tra.",
+          "text": "Dùng Tư liệu 3 để nêu bối cảnh Trần Nhật Duật trấn giữ Tuyên Quang. Dùng Tư liệu 4 để giải thích một việc ông làm nhằm bảo toàn lực lượng. Ghi cách nguồn nêu năm và đối chiếu khi thấy mốc chưa thống nhất.",
           "source": "TQ8, tr. 37 (PDF40)"
         },
         {
@@ -226,7 +226,7 @@
         {
           "id": "doc-vu-mat",
           "type": "question",
-          "text": "Từ đoạn đọc, hình4.4 và tư liệu5, khái quát việc sản xuất, giao thương, phòng thủ của Vũ Văn Mật. Chọn một dấu tích để tìm tư liệu, ghi rõ chỗ chưa xác minh địa chỉ.",
+          "text": "Đọc Tư liệu 5 và chỉ ra các điểm được nêu trong hệ thống thành nhà Bầu. Nêu cách xây đồn thành và tổ chức sản xuất gắn với vai trò của Vũ Văn Mật. Giữ tên phủ, châu, huyện theo thời điểm của tư liệu.",
           "source": "TQ8, tr. 37–38 (PDF40–41); câu bổ trợ khai thác tư liệu"
         },
         {
@@ -418,6 +418,25 @@
           "type": "question",
           "text": "Sưu tầm, giới thiệu một nhân vật lịch sử ở địa phương và tìm di tích, công trình liên quan hiện nay. Ghi tên tư liệu, cơ quan/tác giả, thời điểm, link hoặc trang, quyền dùng ảnh; chỉ ghi địa chỉ hiện hành khi có căn cứ đúng vị trí. Có thể chọn nhân vật khác sáu ví dụ.",
           "source": "TQ8, tr. 40 (PDF43)"
+        },
+        {
+          "id": "phieu-tu-lieu-nhan-vat-lich-su",
+          "type": "table",
+          "head": [
+            "Nhân vật hoặc công trình",
+            "Chi tiết lịch sử có thể đối chiếu",
+            "Mốc thời gian và tên địa bàn",
+            "Nguồn đã kiểm tra"
+          ],
+          "rows": [
+            [
+              "…",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "TQ8, tr. 40 (PDF 43)"
         }
       ]
     }
