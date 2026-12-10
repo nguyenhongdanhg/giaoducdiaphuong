@@ -385,20 +385,21 @@
         "l7-di-tich-danh-thang",
         "l7-nghe-nghiep",
         "l7-phong-chong-bao-luc",
-        "l7-an-toan-giao-thong"
+        "l7-an-toan-giao-thong",
+        "l7-truyen-thong-gia-dinh"
       ],
       "registry_and_local_route_checks": 143,
       "production_revisions_verified": 0,
       "last_reviewed": {
-        "lesson": "l7-an-toan-giao-thong",
-        "HG7_pdf": "55–61"
+        "lesson": "l7-truyen-thong-gia-dinh",
+        "HG7_pdf": "62–65"
       },
       "next_review": {
-        "lesson": "l7-truyen-thong-gia-dinh",
-        "source_unit": "HG7.9",
-        "start_pdf": 62,
-        "end_pdf": 65,
-        "scope": "Đối chiếu bài đọc, hình, tình huống và phiếu vận dụng."
+        "lesson": "l7-da-dang-sinh-hoc",
+        "source_unit": "HG7.10",
+        "start_pdf": 66,
+        "end_pdf": 74,
+        "scope": "Đối chiếu số liệu loài, lược đồ, bảng, hình và hoạt động bảo tồn."
       },
       "ledger": "docs/DOI_CHIEU_TRANG_NGUON_143_BAI.csv",
       "release_gate": "Chỉ hợp nhất khi đã đối chiếu toàn bộ 143 bài, kiểm thử đạt và ghi rõ những vấn đề cần xác minh. Hai bản nháp lớp 10 được theo dõi riêng."
