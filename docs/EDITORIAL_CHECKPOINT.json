@@ -407,20 +407,21 @@
         "l8-phong-tranh-te-nan",
         "l8-truyen-thong-doan-ket",
         "l8-khi-hau-thien-tai",
-        "l8-bao-ve-moi-truong"
+        "l8-bao-ve-moi-truong",
+        "l8-nhac-cu-truyen-thong"
       ],
       "registry_and_local_route_checks": 143,
       "production_revisions_verified": 0,
       "last_reviewed": {
-        "lesson": "l8-bao-ve-moi-truong",
-        "HG8_pdf": "71–75"
+        "lesson": "l8-nhac-cu-truyen-thong",
+        "TQ8_pdf": "8–15"
       },
       "next_review": {
-        "lesson": "l8-nhac-cu-truyen-thong",
-        "source_unit": "TQ8.1",
-        "start_pdf": 8,
-        "end_pdf": 15,
-        "scope": "TQ8 in 5–12, PDF 8–15; đối chiếu ảnh, cấu tạo nhạc cụ và nhiệm vụ nghe, phân loại."
+        "lesson": "l8-hoa-van-trang-phuc",
+        "source_unit": "TQ8.2",
+        "start_pdf": 16,
+        "end_pdf": 24,
+        "scope": "TQ8 in 13–21, PDF 16–24; đối chiếu hình, chú thích, tên hoa văn và phiếu thực hành."
       },
       "ledger": "docs/DOI_CHIEU_TRANG_NGUON_143_BAI.csv",
       "release_gate": "Chỉ hợp nhất khi đã đối chiếu toàn bộ 143 bài, kiểm thử đạt và ghi rõ những vấn đề cần xác minh. Hai bản nháp lớp 10 được theo dõi riêng."

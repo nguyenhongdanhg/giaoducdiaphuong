@@ -285,6 +285,48 @@
           "source": "TQ8, tr. 12 (PDF15)"
         },
         {
+          "id": "phieu-bon-nhac-cu-truyen-thong",
+          "type": "table",
+          "head": [
+            "Nhạc cụ",
+            "Cộng đồng trong tư liệu",
+            "Đặc điểm cấu tạo",
+            "Hoàn cảnh sử dụng",
+            "Ý nghĩa"
+          ],
+          "rows": [
+            [
+              "Đàn tính",
+              "…",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "Khèn",
+              "…",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "Trống tang sành",
+              "…",
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "Kèn pí lè",
+              "…",
+              "…",
+              "…",
+              "…"
+            ]
+          ],
+          "source": "TQ8, tr. 12 (PDF 15)"
+        },
+        {
           "id": "nghe-am-sac",
           "type": "question",
           "text": "Nghe bản diễn tấu được giáo viên chọn có nguồn, người diễn, nhạc cụ; mô tả âm sắc, phân biệt bằng dấu hiệu nghe. Chưa có tệp thì giữ hoạt động chờ học liệu, không dùng TTS thay tiếng nhạc cụ.",
@@ -307,8 +349,14 @@
         {
           "id": "tap-va-suu-tam",
           "type": "question",
-          "text": "Tập động tác cơ bản với người hướng dẫn, xin phép sử dụng nhạc cụ; không tự làm nghi lễ hoặc nhào lộn, không dùng chung đầu thổi chưa vệ sinh phù hợp. Sưu tầm ảnh, video có nguồn, xin phép ghi hình.",
+          "text": "Tập sử dụng một nhạc cụ từ bài học ở mức cơ bản với giáo viên hoặc nghệ nhân. Xin phép khi mượn nhạc cụ; nếu dùng nhạc cụ hơi, thực hiện vệ sinh theo hướng dẫn của người phụ trách.",
           "source": "TQ8, tr. 12 (PDF15)"
+        },
+        {
+          "id": "suu-tam-hinh-anh-nhac-cu",
+          "type": "question",
+          "text": "Sưu tầm tranh, ảnh hoặc video về nhạc cụ truyền thống của Tuyên Quang. Ghi tên nhạc cụ, người xuất hiện hoặc biểu diễn nếu được phép, nguồn và thời điểm.",
+          "source": "TQ8, tr. 12 (PDF 15)"
         },
         {
           "id": "bao-ton",
