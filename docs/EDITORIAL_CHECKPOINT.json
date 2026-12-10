@@ -325,6 +325,12 @@
         },
         "TQ6": {
           "sha256": "00566970b13e8a279b8dadc76f3b39073af6b847ae0b071a80ca33980d379036"
+        },
+        "HG7": {
+          "sha256": "10635f2bb63ae59190eb2f8e07e1ceff7fc6bf421884369fa6d28b7c781d68c5"
+        },
+        "TQ7": {
+          "sha256": "897347ef476d989661ee36854040604dba2f4686dd7a778f095ca5861001ced1"
         }
       },
       "lessons_reviewed_across_assigned_pages": [
@@ -370,20 +376,22 @@
         "l6-thien-nhien",
         "l6-chinh-quyen",
         "l6-da-dang-sinh-hoc",
-        "l6-dong-vat-hoang-da"
+        "l6-dong-vat-hoang-da",
+        "l7-lich-su-x-xvi"
       ],
       "registry_and_local_route_checks": 143,
       "production_revisions_verified": 0,
       "last_reviewed": {
-        "lesson": "l6-dong-vat-hoang-da",
-        "TQ6_pdf": "77–83"
+        "lesson": "l7-lich-su-x-xvi",
+        "HG7_pdf": "5–10",
+        "TQ7_pdf": "19–25"
       },
       "next_review": {
-        "lesson": "l7-lich-su-x-xvi",
-        "source_unit": "HG7.1 và TQ7.3",
-        "start_pdf": 5,
-        "end_pdf": 10,
-        "scope": "HG7 in/PDF 5–10 và TQ7 PDF 19–25; đối chiếu niên đại, địa danh, tư liệu và nhiệm vụ."
+        "lesson": "l7-tuc-ngu-ca-dao",
+        "source_unit": "HG7.2 và TQ7.1",
+        "start_pdf": 11,
+        "end_pdf": 20,
+        "scope": "Đối chiếu ví dụ, câu ca dao/tục ngữ, ảnh và phiếu đọc ở cả hai nguồn."
       },
       "ledger": "docs/DOI_CHIEU_TRANG_NGUON_143_BAI.csv",
       "release_gate": "Chỉ hợp nhất khi đã đối chiếu toàn bộ 143 bài, kiểm thử đạt và ghi rõ những vấn đề cần xác minh. Hai bản nháp lớp 10 được theo dõi riêng."
