@@ -49,7 +49,7 @@
           "items": [
             {
               "path": "assets/tq6-12-1.svg",
-              "caption": "Kể chuyện dân gian trong gia đình Cao Lan ở tư liệu",
+              "caption": "Hình 2.1. Bà Lâm Thị Thức kể truyện dân gian của người Cao Lan cho con cháu ở thôn Hợp Hoà 2",
               "source": "TQ6",
               "pdf": 12,
               "bbox": [
@@ -97,7 +97,7 @@
         {
           "id": "pac-ta-tom-tat",
           "type": "p",
-          "text": "Sự tích núi Pác Tạ trong tuyển tập Truyện cổ Nà Hang của Phù Ninh kể người quản voi thuần phục con voi dữ, sau đó voi ra trận giúp đánh giặc. Voi được phong thưởng, uống rượu rồi chết đứng; sáng hôm sau, voi và nậm hoá đá, lời kể giải thích hình núi như voi bên nậm. Đây là tóm tắt truyện, không phải cách huấn luyện hay chăm sóc động vật.",
+          "text": "Trong truyện do Phù Ninh công bố trong Truyện cổ Nà Hang (NXB Văn hoá dân tộc, 2006), cư dân vùng sông Năng, sông Gâm dùng voi trong sản xuất và đi lại. Khi có giặc, một người quản voi nhận thuần phục voi dữ để đưa ra trận. Con voi, được gọi là Voi Rượu trong lời kể, góp công đánh tan giặc và được phong Voi Quận công. Voi chết đứng sau tiệc mừng. Sau đêm mưa gió, người ta thấy voi và nậm rượu đã hoá đá. Lời kể ví dáng núi Pác Tạ với voi cúi đầu bên nậm.",
           "source": "TQ6, tr. 14–15"
         },
         {
@@ -107,7 +107,7 @@
           "items": [
             {
               "path": "assets/tq6-15-1.svg",
-              "caption": "Núi Pác Tạ",
+              "caption": "Hình 2.2. Núi Pác Tạ",
               "source": "TQ6",
               "pdf": 15,
               "bbox": [
@@ -123,7 +123,7 @@
         {
           "id": "doc-truyen",
           "type": "question",
-          "text": "Đọc bản nguồn tr. 14–15: vì sao dùng voi trong sản xuất, chiến đấu; cách thuần dưỡng được kể thế nào; hình ảnh hoá thân cuối truyện gợi ý nghĩa gì? Nhận xét cốt truyện, yếu tố kì ảo, cách kể, ý nghĩa và trách nhiệm với quê hương. Không thực hành chi tiết cho voi uống rượu trong truyện.",
+          "text": "Đọc bản ở trang 14–15. Vì sao người xưa dùng voi trong sản xuất và chiến đấu? Người quản voi đã làm gì trong câu chuyện? Hình ảnh voi hoá đá có ý nghĩa gì? Nhận xét cách kể, rồi thảo luận về ý nghĩa của truyện.",
           "source": "TQ6, tr. 16"
         }
       ]
@@ -137,7 +137,34 @@
         {
           "id": "tom-tat-ke",
           "type": "question",
-          "text": "Tóm tắt theo sự kiện chính; thống kê truyện đã biết với tên, dân tộc, nguồn. Thi kể một truyện sinh động, giữ cốt truyện, nêu chi tiết thể hiện tình cảm với quê hương.",
+          "text": "Tóm tắt Sự tích núi Pác Tạ theo các sự kiện chính và nêu một việc em có thể làm cho quê hương. Sau đó tìm hiểu thêm truyện cổ của các cộng đồng ở Tuyên Quang và điền bảng.",
+          "source": "TQ6, tr. 16"
+        },
+        {
+          "id": "phieu-thong-ke-truyen",
+          "type": "table",
+          "head": [
+            "STT",
+            "Tên truyện",
+            "Dân tộc kể truyện"
+          ],
+          "rows": [
+            [
+              "1",
+              "…",
+              "…"
+            ],
+            [
+              "2",
+              "…",
+              "…"
+            ],
+            [
+              "3",
+              "…",
+              "…"
+            ]
+          ],
           "source": "TQ6, tr. 16"
         },
         {
@@ -159,6 +186,12 @@
               "method": "reviewed_figure_crop"
             }
           ]
+        },
+        {
+          "id": "thi-ke-truyen-dia-phuong",
+          "type": "question",
+          "text": "Thi kể một truyện em đã tìm hiểu. Giữ trình tự sự việc, đọc rõ tên riêng và ghi ai kể hoặc em đọc ở đâu.",
+          "source": "TQ6, tr. 16"
         }
       ]
     },
@@ -172,6 +205,37 @@
           "id": "phieu-doc",
           "type": "question",
           "text": "Làm phiếu theo ba bước: chọn hình thức; ghi tên truyện, cộng đồng, tóm tắt, ý nghĩa và nguồn; trang trí, trưng bày, trao đổi phản hồi.",
+          "source": "TQ6, tr. 17"
+        },
+        {
+          "id": "mau-phieu-doc-truyen",
+          "type": "table",
+          "head": [
+            "Nội dung",
+            "Ghi chép"
+          ],
+          "rows": [
+            [
+              "Tên truyện",
+              "…"
+            ],
+            [
+              "Cộng đồng kể truyện",
+              "…"
+            ],
+            [
+              "Tóm tắt nội dung",
+              "…"
+            ],
+            [
+              "Ý nghĩa",
+              "…"
+            ],
+            [
+              "Nguồn em đã đọc hoặc nghe",
+              "…"
+            ]
+          ],
           "source": "TQ6, tr. 17"
         }
       ]

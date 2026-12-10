@@ -364,20 +364,22 @@
         "l6-vi-tri",
         "l6-lang-nghe",
         "l6-tai-san-cong",
-        "l6-le-hoi"
+        "l6-le-hoi",
+        "l6-truyen-co",
+        "l6-tro-choi"
       ],
       "registry_and_local_route_checks": 143,
       "production_revisions_verified": 0,
       "last_reviewed": {
-        "lesson": "l6-le-hoi",
-        "TQ6_pdf": "6–11"
+        "lesson": "l6-tro-choi",
+        "TQ6_pdf": "18–23"
       },
       "next_review": {
-        "lesson": "l6-truyen-co",
-        "source_unit": "TQ6.2",
-        "start_pdf": 12,
-        "end_pdf": 17,
-        "scope": "Đối chiếu văn bản, tranh minh hoạ, bài tập đọc và vận dụng."
+        "lesson": "l6-thien-nhien",
+        "source_unit": "TQ6.6",
+        "start_pdf": 40,
+        "end_pdf": 46,
+        "scope": "Đối chiếu lược đồ, bảng số liệu, ảnh thiên nhiên và các nhiệm vụ."
       },
       "ledger": "docs/DOI_CHIEU_TRANG_NGUON_143_BAI.csv",
       "release_gate": "Chỉ hợp nhất khi đã đối chiếu toàn bộ 143 bài, kiểm thử đạt và ghi rõ những vấn đề cần xác minh. Hai bản nháp lớp 10 được theo dõi riêng."
