@@ -402,20 +402,22 @@
         "l8-phong-tuc-tap-quan",
         "l8-ca-khuc-que-huong",
         "l8-tu-nhien-tai-nguyen",
-        "l8-truyen-thong-du-lich"
+        "l8-truyen-thong-du-lich",
+        "l8-cay-lau-nam-trai-nghiem"
       ],
       "registry_and_local_route_checks": 143,
       "production_revisions_verified": 0,
       "last_reviewed": {
-        "lesson": "l8-truyen-thong-du-lich",
-        "HG8_pdf": "36–41"
+        "lesson": "l8-cay-lau-nam-trai-nghiem",
+        "HG8_pdf": "42–48",
+        "TQ8_pdf": "63–70"
       },
       "next_review": {
-        "lesson": "l8-cay-lau-nam-trai-nghiem",
-        "source_unit": "HG8.6 và TQ8.7",
-        "start_pdf": 42,
-        "end_pdf": 48,
-        "scope": "HG8 PDF 42–48 và TQ8 PDF 63–70; đối chiếu nội dung, ảnh, quy trình trồng và trải nghiệm."
+        "lesson": "l8-phong-tranh-te-nan",
+        "source_unit": "HG8.7",
+        "start_pdf": 49,
+        "end_pdf": 54,
+        "scope": "Đối chiếu nội dung, ảnh, tình huống và nguồn hỗ trợ đang áp dụng."
       },
       "ledger": "docs/DOI_CHIEU_TRANG_NGUON_143_BAI.csv",
       "release_gate": "Chỉ hợp nhất khi đã đối chiếu toàn bộ 143 bài, kiểm thử đạt và ghi rõ những vấn đề cần xác minh. Hai bản nháp lớp 10 được theo dõi riêng."
