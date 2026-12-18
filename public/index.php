@@ -475,7 +475,8 @@ html{scroll-padding-top:100px}
         <circle cx="12" cy="12" r="1.25" fill="currentColor" stroke="none"/>
       </svg>
       <div>
-        <p>Dự án đạt giải nhì cuộc thi KHKT cấp tỉnh dành cho học sinh trung học, năm học 2026–2027.</p>
+        <p><strong>Dự án đạt giải nhì cuộc thi khoa học kỹ thuật cấp tỉnh<br>
+          dành cho học sinh trung học, năm học 2026 - 2027</strong></p>
         <p>Đơn vị: Trường PTDTNT THCS&amp;THPT Xín Mần, Tuyên Quang</p>
       </div>
     </div>
