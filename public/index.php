@@ -108,6 +108,51 @@ html{scroll-padding-top:100px}
 .custom-section:nth-of-type(even){background:linear-gradient(120deg,#edf5fb,#f4f0fc)}
 .custom-section:nth-of-type(odd){background:linear-gradient(120deg,#f2fbf7,#eaf5f3)}
 .footer{background:linear-gradient(110deg,#edf4f8,#e3eff1);border-color:#cfdee5}
+.footer-identity {
+  min-width: 0;
+}
+.footer-award {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: 14px;
+  margin-bottom: 14px;
+  max-width: 42rem;
+  padding: 14px 16px;
+  border: 1px solid #e6d5a4;
+  border-left: 4px solid #b77e24;
+  border-radius: 14px;
+  background: linear-gradient(115deg, #fff4d8, #fffdf7 76%);
+}
+.footer-award-medal {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  aspect-ratio: 1;
+  border: 1px solid #c49549;
+  border-radius: 50%;
+  background: #f4d994;
+  box-shadow: inset 0 0 0 3px #fff0c9;
+  color: #634011;
+  font-size: .95rem;
+  font-weight: 800;
+}
+.footer-award h2 {
+  margin: 0 0 4px;
+  color: #704510;
+  font-size: clamp(1.05rem, 1.6vw, 1.3rem);
+  letter-spacing: -.02em;
+}
+.footer-award p {
+  color: #463a27;
+  font-size: .8rem;
+  line-height: 1.55;
+}
+.footer-award .footer-award-school {
+  margin-top: 5px;
+  color: #1c4b54;
+  font-weight: 700;
+}
 .grade,.book,.feature{transition:transform .25s,box-shadow .25s,border-color .25s}
 .book:hover,.feature:hover{border-color:#8ebbc1;box-shadow:0 15px 30px #23495c15}
 .flag-cloth{animation:flag-wave 1.7s ease-in-out infinite alternate;will-change:transform}
@@ -446,7 +491,30 @@ html{scroll-padding-top:100px}
 <section class="section" id="du-an"><div class="wrap"><div class="about reveal"><div><span class="eyebrow">Về dự án</span><h2>Kết nối tri thức.<br>Gìn giữ giá trị quê hương.</h2><p>Dự án sách điện tử Giáo dục địa phương Tuyên Quang hướng tới tổ chức học liệu lớp 1–12 từ hai bộ tài liệu Hà Giang cũ và Tuyên Quang cũ, phục vụ việc dạy và học trong bối cảnh mới.</p></div><div class="steps"><div class="step"><b>01</b><div><strong>Tài liệu gốc là nền tảng</strong><span>Lưu giữ bản nguồn để đối chiếu; không tự ý cắt, thêm hoặc suy diễn kiến thức.</span></div></div><div class="step"><b>02</b><div><strong>Hợp nhất có kiểm chứng</strong><span>Nhóm chủ đề liên quan, rà soát địa danh và ghi nhận các nội dung cần kiểm tra trước khi sử dụng.</span></div></div><div class="step"><b>03</b><div><strong>Học liệu bổ sung có phân biệt</strong><span>Ảnh, video, bản đồ và câu hỏi hỗ trợ học tập được tách rõ với nội dung nguyên bản.</span></div></div></div></div></div></section>
 <?php foreach($byType['html'] ?? [] as $custom): ?><section class="section custom-section"><div class="wrap"><?= $custom['body'] /* Content authored by administrators. */ ?></div></section><?php endforeach; ?>
 </main>
-<footer class="footer"><div class="wrap footer-inner"><div><strong>Giáo dục địa phương · Tuyên Quang</strong><small>© <?= date('Y') ?> Giaoducdiaphuong.com · Kết nối tri thức quê hương.</small><small>Ảnh minh họa: Pixabay, Wikimedia Commons. Họa tiết nền cách điệu từ mỹ thuật trống đồng Đông Sơn.</small></div><div class="footer-links"><a href="/thu-vien.php">Thư viện</a><a href="/khao-sat.php">Khảo sát – Góp ý</a><a href="#du-an">Về dự án</a><a href="/admin/">Quản trị</a><a href="#noi-dung">Về đầu trang ↑</a></div></div></footer>
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-identity">
+      <section class="footer-award" aria-labelledby="footer-award-title">
+        <span class="footer-award-medal" aria-hidden="true">II</span>
+        <div>
+          <h2 id="footer-award-title">Dự án đạt Giải Nhì</h2>
+          <p>Cuộc thi khoa học kỹ thuật cấp tỉnh dành cho học sinh trung học, năm học 2026–2027.</p>
+          <p class="footer-award-school">Đơn vị: Trường PTDTNT THCS&amp;THPT Xín Mần, Tuyên Quang</p>
+        </div>
+      </section>
+      <strong>Giáo dục địa phương · Tuyên Quang</strong>
+      <small>© <?= date('Y') ?> Giaoducdiaphuong.com · Kết nối tri thức quê hương.</small>
+      <small>Ảnh minh họa: Pixabay, Wikimedia Commons. Họa tiết nền cách điệu từ mỹ thuật trống đồng Đông Sơn.</small>
+    </div>
+    <div class="footer-links">
+      <a href="/thu-vien.php">Thư viện</a>
+      <a href="/khao-sat.php">Khảo sát – Góp ý</a>
+      <a href="#du-an">Về dự án</a>
+      <a href="/admin/">Quản trị</a>
+      <a href="#noi-dung">Về đầu trang ↑</a>
+    </div>
+  </div>
+</footer>
 <script>
 (()=>{
 const highlightsImage=document.querySelector('.hero-highlights-graphic');
